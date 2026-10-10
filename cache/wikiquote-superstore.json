@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wikiquote-superstore",
+    "url": "https://en.wikiquote.org/wiki/Superstore_%28TV_series%29",
+    "title": "Superstore — Wikiquote, Pilot [1.01]",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:32:18.999689Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn369view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-233c67ee550ddc7e14e1dd79",
+      "excerpt_pointer": "data/candidates.jsonl#w2-233c67ee550ddc7e14e1dd79/text_witness",
+      "excerpt_sha256": "99774dccfab1cfe66a1477e62f518fbdc764aab6b1f6c07c870c2e76e3ae788f"
+    }
+  ]
+}

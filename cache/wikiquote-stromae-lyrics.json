@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wikiquote-stromae-lyrics",
+    "url": "https://fr.wikiquote.org/wiki/Stromae",
+    "title": "Stromae — Wikiquote, oldid 414779",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:31:37.201768Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn367view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3096aa0caf1fbc1dfac0baab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3096aa0caf1fbc1dfac0baab/text_witness",
+      "excerpt_sha256": "37258574e711bad67b0b7ff0bb6832ba5e14659c7b9389e0489a10d12fd60dc8"
+    }
+  ]
+}

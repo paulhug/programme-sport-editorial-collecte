@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-community-season2",
+    "url": "https://en.wikiquote.org/wiki/Community/Season_2",
+    "title": "Community — Season 2, Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:32:19.001004Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn369view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-512a03ea42c2565d4a0580ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-512a03ea42c2565d4a0580ac/text_witness",
+      "excerpt_sha256": "199d774fa7b2ac507be994a4c7e13193382b7acbb1605b61cfc12aa4aeee9544"
+    },
+    {
+      "candidate_id": "w2-31470dc83bdbaca5a9dd4b8c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31470dc83bdbaca5a9dd4b8c/text_witness",
+      "excerpt_sha256": "f350b31c705bbb653b4757d76a264d9ce4dd61effd0d4dafd957e89eccda5c13"
+    },
+    {
+      "candidate_id": "w2-564efe2757dd14dfa4156cf8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-564efe2757dd14dfa4156cf8/text_witness",
+      "excerpt_sha256": "d3f554c81e84a9bf2179afd6e018f7ee159e61afc14f2e2398e8fb41d150603b"
+    }
+  ]
+}

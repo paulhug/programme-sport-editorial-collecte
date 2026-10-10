@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-visiteurs",
+    "url": "https://fr.wikiquote.org/wiki/Les_Visiteurs",
+    "title": "Les Visiteurs — Wikiquote, oldid 385111",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:32:19.000987Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn369view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-42e244ed32a2f9e37c349771",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42e244ed32a2f9e37c349771/text_witness",
+      "excerpt_sha256": "1df9aea06ddefcdbc8dfa62d88e701a494cd93a0c75ebed4a6c0df685e3c5c60"
+    },
+    {
+      "candidate_id": "w2-008ef4235b984f7ccae767d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-008ef4235b984f7ccae767d2/text_witness",
+      "excerpt_sha256": "c92bc1f72c9442923e87433664340137188ccc4811eafd2842cf0a49fa766474"
+    },
+    {
+      "candidate_id": "w2-3636251021aca61c7d2d7d53",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3636251021aca61c7d2d7d53/text_witness",
+      "excerpt_sha256": "5b3437127c01774b2bc6462638db6641254791ab03c3d04a67ecc1de5ad53ec8"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "eater-bourdain-punjab-2014",
+    "url": "https://www.eater.com/2014/4/14/6242089/parts-unknowns-punjab-episode-just-the-one-liners",
+    "title": "Hillary Dixler Canavan — Parts Unknown’s Punjab Episode: Just the One-Liners (14 avril 2014)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:31:37.201794Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn367view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c065f272c3d14e8a05df5da0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c065f272c3d14e8a05df5da0/text_witness",
+      "excerpt_sha256": "a6a82224136c0f78bcf9a45a181b93f7b83d1e7510d0449d39bead0d986fbcc7"
+    },
+    {
+      "candidate_id": "w2-e78da903436bf653767bfe01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e78da903436bf653767bfe01/text_witness",
+      "excerpt_sha256": "c5f366cfaea25981e7995ab7d93620cf4e5e1e878517c107b3db63f1ea87f5dc"
+    }
+  ]
+}

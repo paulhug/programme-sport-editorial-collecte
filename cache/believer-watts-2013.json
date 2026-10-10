@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "believer-watts-2013",
+    "url": "https://www.thebeliever.net/logger/2013-09-11-an-interview-with-reggie-watts/",
+    "title": "An Interview with Reggie Watts",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:34:20.893150Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn371view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cf472fa32dd1a64e9250b100",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf472fa32dd1a64e9250b100/text_witness",
+      "excerpt_sha256": "d3757051580add83a76ab53a97156742c7cb94b50dab9c00addbe57f98b49950"
+    },
+    {
+      "candidate_id": "w2-09f92f88e1e3eb841aae83da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-09f92f88e1e3eb841aae83da/text_witness",
+      "excerpt_sha256": "96121348b90389dac4f322f8ddffb656b44fe72a03d008af158cedd0a93e2533"
+    }
+  ]
+}

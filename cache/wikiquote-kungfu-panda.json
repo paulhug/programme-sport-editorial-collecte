@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-kungfu-panda",
+    "url": "https://en.wikiquote.org/wiki/Kung_Fu_Panda",
+    "title": "Kung Fu Panda — Wikiquote, oldid 4026776",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:32:19.001015Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn369view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f26d03d9c9d1baaecb0dd57",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f26d03d9c9d1baaecb0dd57/text_witness",
+      "excerpt_sha256": "50948c392ca4179b5bcbb178aacd178b8423fe1b669bb395e3b7300b8deb7422"
+    },
+    {
+      "candidate_id": "w2-aed64138423aae2f5e41cf6c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aed64138423aae2f5e41cf6c/text_witness",
+      "excerpt_sha256": "58b7cfa16bf731c9a30f700d35c8278f04fa5d8b4b395b769287da221d5335ed"
+    },
+    {
+      "candidate_id": "w2-d5bd4f416d19cc4436d75479",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d5bd4f416d19cc4436d75479/text_witness",
+      "excerpt_sha256": "73438890967d173ea347da8e1b71e09405f5537fcadb3223527e4d640486eea3"
+    }
+  ]
+}

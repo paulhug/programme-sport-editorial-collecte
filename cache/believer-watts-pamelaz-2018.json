@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "believer-watts-pamelaz-2018",
+    "url": "https://www.thebeliever.net/reggie-watts-in-conversation-with-pamela-z/",
+    "title": "Reggie Watts in Conversation with Pamela Z",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:34:20.893180Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn371view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f01f5b1358a1b7e1e556184c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f01f5b1358a1b7e1e556184c/text_witness",
+      "excerpt_sha256": "2a90440f196dad68192bc419d25ee8422aa175f852c417c9e39acbb7b84ac1c8"
+    },
+    {
+      "candidate_id": "w2-b4c55f5e8c591123a18478eb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4c55f5e8c591123a18478eb/text_witness",
+      "excerpt_sha256": "a22655937aa8c356c886ee6adb00716d1a9dd0820c84b2511d968ab0fa4f3b3d"
+    }
+  ]
+}

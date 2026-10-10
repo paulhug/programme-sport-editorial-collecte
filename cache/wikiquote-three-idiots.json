@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wikiquote-three-idiots",
+    "url": "https://en.wikiquote.org/wiki/3_Idiots",
+    "title": "3 Idiots — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:35:58.110325Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn381view0",
+    "note": "Page signalée comme nécessitant nettoyage et traductions ; transcription secondaire non confrontée au film."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c82f8b27949a100d04ffde90",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c82f8b27949a100d04ffde90/text_witness",
+      "excerpt_sha256": "12ea9b0d47f8764bfc8ecdc71750c1f002a57cf3cd848badc332549e3e79b832"
+    },
+    {
+      "candidate_id": "w2-1e08662380e6c58e8565cc52",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e08662380e6c58e8565cc52/text_witness",
+      "excerpt_sha256": "3950cb1c22b99028ef47682e5ac57739199fbd31d83e667eaeb8f212641269a9"
+    }
+  ]
+}

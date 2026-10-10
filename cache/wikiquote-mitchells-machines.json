@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-mitchells-machines",
+    "url": "https://en.wikiquote.org/wiki/The_Mitchells_vs._the_Machines",
+    "title": "The Mitchells vs. the Machines — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:35:08.827986Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn377view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c11afe79d0ec01354b7c5e34",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c11afe79d0ec01354b7c5e34/text_witness",
+      "excerpt_sha256": "48b0cc8f07920aeeb86337b36a9a883fbe41fad1dd17cc317b928f18a2f29d01"
+    },
+    {
+      "candidate_id": "w2-4cff7cc4c1d0fb736deb2eba",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cff7cc4c1d0fb736deb2eba/text_witness",
+      "excerpt_sha256": "a4f1d2002d13e2ed8d8eb86a08e8283d78c8f9a4e4e6d377725bdb9d2f85ee54"
+    }
+  ]
+}

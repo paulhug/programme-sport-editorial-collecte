@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "tci-leila-taylor-2019",
+    "url": "https://thecreativeindependent.com/people/writer-leila-taylor-on-subculture-as-a-creative-force/",
+    "title": "Writer Leila Taylor on subculture as a creative force",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:35:08.827978Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn377view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bca44f5e60c495893f754e75",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bca44f5e60c495893f754e75/text_witness",
+      "excerpt_sha256": "bc26896c218ebd0db736d9fa768036421d07629b9f569d8ae35def5801b88395"
+    },
+    {
+      "candidate_id": "w2-1f98707ce3418a3725b2da6f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f98707ce3418a3725b2da6f/text_witness",
+      "excerpt_sha256": "723b308049a696d74484935b28cc0709c2c0ec91b5811f40ac62a928abbcc2e4"
+    }
+  ]
+}

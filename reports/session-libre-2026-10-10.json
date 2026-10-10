@@ -5,18 +5,18 @@
   "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
   "baseline_candidates": 319,
   "baseline_rejected_duplicates": 26,
-  "elapsed_minutes_at_checkpoint": 29.4711,
-  "candidates": 559,
-  "new_candidates": 240,
-  "opened_text_proofs": 557,
-  "new_opened_text_proofs": 240,
-  "primary": 250,
-  "secondary": 307,
+  "elapsed_minutes_at_checkpoint": 35.2291,
+  "candidates": 593,
+  "new_candidates": 274,
+  "opened_text_proofs": 591,
+  "new_opened_text_proofs": 274,
+  "primary": 260,
+  "secondary": 331,
   "rejected_duplicates": 28,
   "new_rejected_duplicates": 2,
-  "distinct_source_urls": 272,
-  "source_manifest_entries": 288,
-  "next_lot": "092",
+  "distinct_source_urls": 289,
+  "source_manifest_entries": 305,
+  "next_lot": "099",
   "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
   "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
   "limits": [
@@ -85,6 +85,12 @@
       "url": "https://www.nobelprize.org/prizes/physics/2010/geim/169941-2010-physics-laureates-interview-transcript/",
       "ref": "turn364view1",
       "state": "403"
+    },
+    {
+      "url": "https://iwataasks.nintendo.com/interviews/3ds/how-nintendo-3ds-made/4/1/",
+      "status": "internal_error",
+      "retrieval_ref": "turn379view1",
+      "reason": "Ouverture non aboutie ; source reportée, aucune preuve acquise et aucune nouvelle tentative."
     }
   ],
   "budget_skips_this_session": [

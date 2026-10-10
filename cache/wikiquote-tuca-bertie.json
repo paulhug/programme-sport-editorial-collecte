@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-tuca-bertie",
+    "url": "https://en.wikiquote.org/wiki/Tuca_&_Bertie",
+    "title": "Tuca & Bertie — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:35:35.843624Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn379view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4ad7fbc1dda330737287e445",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ad7fbc1dda330737287e445/text_witness",
+      "excerpt_sha256": "7903a17ef5e00398b93c32cc09f4c474e01f0e2af4d592ed2235496a5871fb59"
+    },
+    {
+      "candidate_id": "w2-4142087c36ab69ac9ff0e3f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4142087c36ab69ac9ff0e3f9/text_witness",
+      "excerpt_sha256": "6060f7dcc2d347437d889a4a98dc14e1dac9747a3bbf391dec491f1a0b2ee67e"
+    },
+    {
+      "candidate_id": "w2-5d74bbd1b2cc731b3f69af11",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5d74bbd1b2cc731b3f69af11/text_witness",
+      "excerpt_sha256": "e990a507119fc8c7ccc9548509db3d3a1f0834c099f12a8a264b65b184fd49f3"
+    }
+  ]
+}

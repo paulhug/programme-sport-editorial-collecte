@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-kaamelott-arthur",
+    "url": "https://fr.wikiquote.org/wiki/Kaamelott/Arthur",
+    "title": "Kaamelott/Arthur — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:36:22.494138Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn382view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f511ad5704dcc2b9b64e3a74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f511ad5704dcc2b9b64e3a74/text_witness",
+      "excerpt_sha256": "c121025eb38972842fee0098ffc3dd5141201369f226497608d01d524be91e79"
+    },
+    {
+      "candidate_id": "w2-58bf4f32881775eefab1fc72",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58bf4f32881775eefab1fc72/text_witness",
+      "excerpt_sha256": "03c841d14d39e81d85a1fdb321a5c16e5b26e6d35e9fd558314e42155add06b4"
+    },
+    {
+      "candidate_id": "w2-9363e8da3bcd74795c257c8a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9363e8da3bcd74795c257c8a/text_witness",
+      "excerpt_sha256": "fd4c90e40ee8d253f817c48a7122f8dcfdde74ef4456de485981f9ee8e1b556a"
+    }
+  ]
+}

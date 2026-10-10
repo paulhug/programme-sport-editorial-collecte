@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "parisreview-lynda-barry-dec2017",
+    "url": "https://www.theparisreview.org/blog/2017/12/13/dear-lynda-kleptomaniac-canines-loveless-triangles/",
+    "title": "Dear Lynda: Loveless Triangles and Hopeless Indecision",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:35:58.110350Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn381view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b20860a8ef4b64118d04a90d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b20860a8ef4b64118d04a90d/text_witness",
+      "excerpt_sha256": "a7948e733b36a3a0c72dad73ba55261015d225446dc6d194e4d8d5cd88012ff0"
+    },
+    {
+      "candidate_id": "w2-e471fe28fdf9bb0616136995",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e471fe28fdf9bb0616136995/text_witness",
+      "excerpt_sha256": "d4b19ae5d87dc8311d63d6b74ecc7c699b9711c40a5be95f79144b33aff0aeb1"
+    }
+  ]
+}
