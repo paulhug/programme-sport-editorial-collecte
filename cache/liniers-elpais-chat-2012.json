@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "liniers-elpais-chat-2012",
+    "url": "https://elpais.com/cultura/2012/02/15/actualidad/1329325200_1329334010.html",
+    "title": "Entrevista con Liniers — EL PAÍS",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:00:15.717065Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn468view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b5fcc041bf97635f5f737945",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b5fcc041bf97635f5f737945/text_witness",
+      "excerpt_sha256": "2bfd7170292821bb31a50cc95dee82c49e2e9139e32dd6b981c38d4dfe4def26"
+    },
+    {
+      "candidate_id": "w2-1d3d9d49aa58350c832a73d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d3d9d49aa58350c832a73d5/text_witness",
+      "excerpt_sha256": "56d8f45843d39c543556bd7031f048dc2dc47c4fc1a9d0b670572549b97dae1d"
+    }
+  ]
+}

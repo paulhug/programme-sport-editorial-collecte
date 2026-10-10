@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "les-luthiers-elpais-chat-2015",
+    "url": "https://elpais.com/cultura/2015/06/08/actualidad/1433775600_1433787115.html",
+    "title": "Entrevista con Les Luthiers — Jorge Maronna",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:58:47.222728Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn463view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e47990b4807f2a2d6e52279c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e47990b4807f2a2d6e52279c/text_witness",
+      "excerpt_sha256": "841d5b9ce1a5df312c7ebba054a34d4ffef60faf722f257a702211473ecb3cee"
+    },
+    {
+      "candidate_id": "w2-dd221a75af73d1d8025e0864",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd221a75af73d1d8025e0864/text_witness",
+      "excerpt_sha256": "52fd06662be42a7ae075c1ff7920c9288f07f416d4646236bb171f4c32b4434f"
+    }
+  ]
+}

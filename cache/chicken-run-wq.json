@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "chicken-run-wq",
+    "url": "https://en.wikiquote.org/wiki/Chicken_Run",
+    "title": "Chicken Run — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:00:15.717051Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn468view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f4711f2303509cdfbc8f3ed0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f4711f2303509cdfbc8f3ed0/text_witness",
+      "excerpt_sha256": "b9fadd4aeba8e15a196e2e6a02badd7cd343e7083889dc4e47eb074e0ea47044"
+    },
+    {
+      "candidate_id": "w2-252d10303d2206ddffad14fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-252d10303d2206ddffad14fa/text_witness",
+      "excerpt_sha256": "58b4cb9b12ecd46d8850a529cb7c73599095a82088b67cf1b73fa82a2675fbb3"
+    },
+    {
+      "candidate_id": "w2-bceaf821100a8c62cce7088f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bceaf821100a8c62cce7088f/text_witness",
+      "excerpt_sha256": "1359e598b66fcf6f2feb7139052aadbd39a705788002af6feeb598a9d80accb2"
+    }
+  ]
+}

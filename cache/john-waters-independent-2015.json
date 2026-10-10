@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "john-waters-independent-2015",
+    "url": "https://www.the-independent.com/arts-entertainment/films/features/john-waters-interview-2015-art-for-the-people-is-a-terrible-idea-10476833.html",
+    "title": "John Waters — Art for the people is a terrible idea",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:58:47.222736Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn463view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-43f75e66d253295005b92cb4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-43f75e66d253295005b92cb4/text_witness",
+      "excerpt_sha256": "16d3605f1657a55028eba11650194798ab8fd301425724efd6a55caecf411d0e"
+    },
+    {
+      "candidate_id": "w2-96f8e0d4609e428ead1a07bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-96f8e0d4609e428ead1a07bd/text_witness",
+      "excerpt_sha256": "a1824e6ee99a5b6999c478de6511e8e5e0dc5cf396d5dd20c7695f38addc3853"
+    },
+    {
+      "candidate_id": "w2-4a0acde56949869eaf4533e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a0acde56949869eaf4533e5/text_witness",
+      "excerpt_sha256": "85661cc06f8b725b3fac960d5970bf89d6aec5af91103cc4b60c4902a492c36f"
+    }
+  ]
+}

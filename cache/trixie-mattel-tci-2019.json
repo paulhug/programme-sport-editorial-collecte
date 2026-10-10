@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "trixie-mattel-tci-2019",
+    "url": "https://thecreativeindependent.com/people/drag-queen-trixie-mattel-on-trusting-your-instincts-playing-to-your-strengths-and-not-trying-to-be-the-best-at-every-single-thing/",
+    "title": "Trixie Mattel — On trusting your instincts",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:00:15.717059Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn468view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-182d5ceb1bc9758d1715185a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-182d5ceb1bc9758d1715185a/text_witness",
+      "excerpt_sha256": "abd1611b0b3f4a162f115fc68938e4e549af16e236084444d0fa8e6a34dadcfe"
+    },
+    {
+      "candidate_id": "w2-1a255c5219054a9db5a8a288",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a255c5219054a9db5a8a288/text_witness",
+      "excerpt_sha256": "4fbeb2254d4780b0500b71f224fd16fcd03345667f19d7f99bb1ba8a43313aad"
+    }
+  ]
+}

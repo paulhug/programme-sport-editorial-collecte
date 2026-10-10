@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "jia-bomb-2016",
+    "url": "https://bombmagazine.org/articles/2016/02/12/jia-zhangke-interviewed/",
+    "title": "Jia Zhangke by Nicholas Elliott",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:04:36.268521Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn482view0",
+    "note": "Entretien réalisé avec l’interprète Vincent Chen fin septembre 2015 ; publié le 12 février 2016. Langue orale non explicitée dans cet article."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e7f1fd8bbdce1340d59ff28d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e7f1fd8bbdce1340d59ff28d/text_witness",
+      "excerpt_sha256": "72a1d13655a60096908fa9d0b8cb4522c67e41cca96b49ad0eedbc7fe9022f77"
+    },
+    {
+      "candidate_id": "w2-6e3183722c964274c9ee4295",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e3183722c964274c9ee4295/text_witness",
+      "excerpt_sha256": "3afa19ad9ea43b82cd619ce2f555c209a91e57d7795948465a04ef1ad0892467"
+    }
+  ]
+}

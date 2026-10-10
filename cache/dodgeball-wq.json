@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "dodgeball-wq",
+    "url": "https://en.wikiquote.org/wiki/DodgeBall:_A_True_Underdog_Story",
+    "title": "DodgeBall: A True Underdog Story — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:58:47.222698Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn463view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f045f4e08c49df87b7229967",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f045f4e08c49df87b7229967/text_witness",
+      "excerpt_sha256": "58a5c3c14dbb20f659b4ae4fc16a0772428a1f1aa9311f31777b9b5e331a0f08"
+    },
+    {
+      "candidate_id": "w2-a06639c8153478b959fa2544",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a06639c8153478b959fa2544/text_witness",
+      "excerpt_sha256": "99086891b41914f3b184910df4f3200ae0c3fe72ca080885ade0d6fb31419fea"
+    },
+    {
+      "candidate_id": "w2-bc241208172eda886d2aa9d8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bc241208172eda886d2aa9d8/text_witness",
+      "excerpt_sha256": "cb525e7f42a3ee344024a8c1833c87b5d955fd9aaa2359f600f4a0c355ea282d"
+    }
+  ]
+}

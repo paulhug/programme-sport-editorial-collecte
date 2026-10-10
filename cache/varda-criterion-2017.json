@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "varda-criterion-2017",
+    "url": "https://www.criterion.com/current/posts/4488-i-m-still-here-a-conversation-with-agnes-varda",
+    "title": "I’m Still Here: A Conversation with Agnès Varda",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:00:56.778519Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn472view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ad476865d3d2f8c9630e019c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ad476865d3d2f8c9630e019c/text_witness",
+      "excerpt_sha256": "428e42485e38467f5616525cff3503865b0b9c7c5f98f4a1b238627019db4f6f"
+    },
+    {
+      "candidate_id": "w2-041549e32cea6b15b60870dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-041549e32cea6b15b60870dc/text_witness",
+      "excerpt_sha256": "01c6bad73f911a7801e93feff77439678aeca73db08cd9f54ac59abc90b39a5e"
+    }
+  ]
+}

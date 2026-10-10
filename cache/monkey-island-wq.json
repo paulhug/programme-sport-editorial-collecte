@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "monkey-island-wq",
+    "url": "https://en.wikiquote.org/wiki/Monkey_Island",
+    "title": "Monkey Island — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:01:34.393234Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn475view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f2d011ea5a57758609bd8c55",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2d011ea5a57758609bd8c55/text_witness",
+      "excerpt_sha256": "b174b66ddcb9b87b9b6579438ca2a5809677e92b4d72c69a65299772eab794d8"
+    },
+    {
+      "candidate_id": "w2-35ba2bc54bbbd1d8b21f98d8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-35ba2bc54bbbd1d8b21f98d8/text_witness",
+      "excerpt_sha256": "aec8b05973d7375d10e1898b4ed9cb4a68f805b46754a1bd2346e6bb1e6e4c06"
+    },
+    {
+      "candidate_id": "w2-464e156823c70f2bcaf90c31",
+      "excerpt_pointer": "data/candidates.jsonl#w2-464e156823c70f2bcaf90c31/text_witness",
+      "excerpt_sha256": "fac0c7799c7a3aafb5c20e91f847a9414ae0688f07bf08c2c8ecc09f97620bc9"
+    }
+  ]
+}

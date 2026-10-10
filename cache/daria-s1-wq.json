@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "daria-s1-wq",
+    "url": "https://en.wikiquote.org/wiki/Daria_(season_1)",
+    "title": "Daria (season 1) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:59:42.509919Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn465view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2c4c1eac720bb6098c6ba11e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2c4c1eac720bb6098c6ba11e/text_witness",
+      "excerpt_sha256": "fa35640c7c7f6648014605c49ad21a7238fb4ad664206fbf74bd8327a5deeef2"
+    },
+    {
+      "candidate_id": "w2-aa25b1d5e7fc0fd8d007a02e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa25b1d5e7fc0fd8d007a02e/text_witness",
+      "excerpt_sha256": "ce57e6aa081c802ba477ac1e77a385a0166233d45f9a5c13f0baedd32d811332"
+    },
+    {
+      "candidate_id": "w2-fa671a92d73b389917177009",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fa671a92d73b389917177009/text_witness",
+      "excerpt_sha256": "501856f4d70ced3aa7e6aea0af925c1bc1b13b6758880059c9434aac9c40ae8f"
+    }
+  ]
+}

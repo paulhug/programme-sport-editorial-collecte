@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "napoleon-dynamite-wq",
+    "url": "https://en.wikiquote.org/wiki/Napoleon_Dynamite",
+    "title": "Napoleon Dynamite — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:59:42.509888Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn465view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b9db19f37f7451da2d836a7d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9db19f37f7451da2d836a7d/text_witness",
+      "excerpt_sha256": "fe4a75200ff566c7b393e69de82cd7ce3d3b15c207e269571c8473652e560534"
+    },
+    {
+      "candidate_id": "w2-d0868ef060740b0a6a587ba9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0868ef060740b0a6a587ba9/text_witness",
+      "excerpt_sha256": "6e38b4bf92c57836e88f25aa0ca8ec85d055f82775f86bf2049325b2f90192a3"
+    },
+    {
+      "candidate_id": "w2-bf59f433754ee342e96637e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bf59f433754ee342e96637e9/text_witness",
+      "excerpt_sha256": "95e2301beb934752146759a11f5e13041a62d066a5cfa0a30a550f0ae5e9d907"
+    }
+  ]
+}

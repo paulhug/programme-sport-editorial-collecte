@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "diawara-africultures-2011",
+    "url": "https://africultures.com/fatou-de-fatoumata-diawara-10405/",
+    "title": "Fatou, de Fatoumata Diawara — entretien Cécile Feza Bushidi",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:04:36.268497Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn481view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d3da0b397871d81aba61ac57",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d3da0b397871d81aba61ac57/text_witness",
+      "excerpt_sha256": "396af073bf566870fe8dd373ec47581aef304bb310b535cb1cd6d9470b9ed073"
+    },
+    {
+      "candidate_id": "w2-b5e19bffd17ea25cb7533d9e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b5e19bffd17ea25cb7533d9e/text_witness",
+      "excerpt_sha256": "d9f3f6707b58dcd642a76380d9ea3d7a0f478ae11ef57d0f7ea95c64e2982a93"
+    }
+  ]
+}

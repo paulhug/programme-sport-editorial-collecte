@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "iron-giant-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Iron_Giant",
+    "title": "The Iron Giant — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:00:56.778487Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn471view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e2701f0a404fa04c9d8e4b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e2701f0a404fa04c9d8e4b5/text_witness",
+      "excerpt_sha256": "9e63e1b8e2abf94f22dfee2f0b4f767fdc1293a1ef2c4435cbd66b2f65914ad5"
+    },
+    {
+      "candidate_id": "w2-94f123bd56bdb635c78a2d8b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-94f123bd56bdb635c78a2d8b/text_witness",
+      "excerpt_sha256": "7800511cbeac2a68346e220b465640ac0db740d9a7c9fffdf6539cce87f037b4"
+    }
+  ]
+}

@@ -5,18 +5,18 @@
   "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
   "baseline_candidates": 319,
   "baseline_rejected_duplicates": 26,
-  "elapsed_minutes_at_checkpoint": 56.5947,
-  "candidates": 736,
-  "new_candidates": 417,
-  "opened_text_proofs": 734,
-  "new_opened_text_proofs": 417,
-  "primary": 320,
-  "secondary": 414,
+  "elapsed_minutes_at_checkpoint": 63.5073,
+  "candidates": 784,
+  "new_candidates": 465,
+  "opened_text_proofs": 782,
+  "new_opened_text_proofs": 465,
+  "primary": 341,
+  "secondary": 441,
   "rejected_duplicates": 31,
   "new_rejected_duplicates": 5,
-  "distinct_source_urls": 357,
-  "source_manifest_entries": 373,
-  "next_lot": "124",
+  "distinct_source_urls": 378,
+  "source_manifest_entries": 394,
+  "next_lot": "131",
   "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
   "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
   "limits": [
@@ -140,6 +140,11 @@
       "url": "https://espacemedia.onf.ca/comm/alanis-obomsawin-au-mac-2024/",
       "retrieval_ref": "turn449view1",
       "reason": "Matériel promotionnel réservé aux médias autorisés ; usage de cette collecte non autorisé par les conditions affichées. Aucun extrait conservé."
+    },
+    {
+      "url": "https://news.disney.com/stitch-quotes",
+      "ref": "turn465view2",
+      "reason": "Source déjà présente dans le manifeste ; budget cumulé insuffisant. Aucune nouvelle citation Disney ingérée."
     }
   ],
   "publication_reference": "Commit contenant ce fichier, dans main."

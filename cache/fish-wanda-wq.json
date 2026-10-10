@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fish-wanda-wq",
+    "url": "https://en.wikiquote.org/wiki/A_Fish_Called_Wanda",
+    "title": "A Fish Called Wanda — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:02:12.956540Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn477view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-227f1bd24f428b20c1b5554c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-227f1bd24f428b20c1b5554c/text_witness",
+      "excerpt_sha256": "d11761c9a7595d58afca83ab8e63dfaec56c1710b4e4dc5b496c904377598b95"
+    },
+    {
+      "candidate_id": "w2-99728a7007fa894cf71cd6ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-99728a7007fa894cf71cd6ed/text_witness",
+      "excerpt_sha256": "985e7dbdfb1d63baeee5d974d9a38f7618de6923dbac27e57d016ac859fa0b4f"
+    }
+  ]
+}

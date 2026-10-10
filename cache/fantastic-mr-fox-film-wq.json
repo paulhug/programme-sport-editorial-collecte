@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fantastic-mr-fox-film-wq",
+    "url": "https://en.wikiquote.org/wiki/Fantastic_Mr._Fox_(film)",
+    "title": "Fantastic Mr. Fox (film) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:00:56.778512Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn471view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-55e5f7877232d1a79ebfada0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55e5f7877232d1a79ebfada0/text_witness",
+      "excerpt_sha256": "2e52a965e21a7b4f585adc5030a940e26b5ada5c7fc72ace28559079d3fd7d1f"
+    },
+    {
+      "candidate_id": "w2-cf5567144f23bbb40d95b76d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf5567144f23bbb40d95b76d/text_witness",
+      "excerpt_sha256": "f391802fc66be388291beefdf3e5ed14c4353e6b9264fb1cf941bf2d0b1b4970"
+    }
+  ]
+}

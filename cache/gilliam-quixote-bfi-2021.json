@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gilliam-quixote-bfi-2021",
+    "url": "https://www.bfi.org.uk/sight-and-sound/interviews/terry-gilliam-on-set-man-who-killed-don-quixote-adaptation-jonathan-pryce-adam-driver",
+    "title": "Terry Gilliam on his cursed Don Quixote adaptation",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:02:12.956547Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn478view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7137262f544bd18510ffb771",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7137262f544bd18510ffb771/text_witness",
+      "excerpt_sha256": "63e3f1bf4bd96c26e8798265454cf581a1b432164fdc050eb6439b195b3ff776"
+    },
+    {
+      "candidate_id": "w2-3137cd3f5c73ea8f2e57aa44",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3137cd3f5c73ea8f2e57aa44/text_witness",
+      "excerpt_sha256": "c6ee79eeed86d8a49c4a25c668359b6f584b546881fc32b134cd6432944e8ea2"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "undertale-wq",
+    "url": "https://en.wikiquote.org/wiki/Undertale",
+    "title": "Undertale — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:01:34.393210Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn474view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c4a0dd0b4b1b5909a418f548",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c4a0dd0b4b1b5909a418f548/text_witness",
+      "excerpt_sha256": "91920900b3eabaa9ba8b60706a00e8d47512f24770b69875716ee7f9d83cb915"
+    },
+    {
+      "candidate_id": "w2-495125e185a154138d7f0092",
+      "excerpt_pointer": "data/candidates.jsonl#w2-495125e185a154138d7f0092/text_witness",
+      "excerpt_sha256": "286e805ecd316a9d68e0db02a30c9ada07a27b7958e9e0fe8f2e133724908900"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "blues-brothers-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Blues_Brothers",
+    "title": "The Blues Brothers — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:02:12.956513Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn477view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e35b4497ce17049411eafad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e35b4497ce17049411eafad/text_witness",
+      "excerpt_sha256": "0fef584cb1cfab89d345fcd6f71c446922211d7c76f2d2cdf887f052b1e8cdad"
+    },
+    {
+      "candidate_id": "w2-d40578eece83a3a486387700",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d40578eece83a3a486387700/text_witness",
+      "excerpt_sha256": "2dacfab3037b994a7661aa5756b6c155c9e2fca960f35326a5e3dbf972fd05e6"
+    }
+  ]
+}

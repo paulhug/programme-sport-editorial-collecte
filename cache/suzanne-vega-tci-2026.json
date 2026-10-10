@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "suzanne-vega-tci-2026",
+    "url": "https://thecreativeindependent.com/people/singer-songwriter-suzanne-vega-on-having-a-clear-vision/",
+    "title": "Suzanne Vega — On having a clear vision",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:02:12.956554Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn478view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2b174170d8f7be0d67df7e2b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2b174170d8f7be0d67df7e2b/text_witness",
+      "excerpt_sha256": "60f7c65fa7e408d8b4042858dd3185aeea8093e0fa47d7ca25a32ff9cf2ef23d"
+    },
+    {
+      "candidate_id": "w2-d3b2da25d5ff6c3fcfdf8a50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d3b2da25d5ff6c3fcfdf8a50/text_witness",
+      "excerpt_sha256": "a34b2e719fa937c21376d036fc72e1c5ff4665368c230024dd388bf06b641b24"
+    }
+  ]
+}

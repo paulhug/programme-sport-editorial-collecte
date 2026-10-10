@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "jia-senses-2001",
+    "url": "https://www.sensesofcinema.com/2001/feature-articles/zhangke_interview/",
+    "title": "Cinema with an Accent — Interview with Jia Zhangke, Director of Platform",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:04:36.268530Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn483view0",
+    "note": "Entretien de Stephen Teo à Hong Kong le 18 avril 2001 ; mandarin traduit en anglais par l’auteur, précision contrôlée en L412, turn483view1."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4d97b10820d19d2950284b65",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d97b10820d19d2950284b65/text_witness",
+      "excerpt_sha256": "4c7e1a704a5ff2a27626fa9bbc4a7f012f6907405d2429335c4f16e235fdfd15"
+    },
+    {
+      "candidate_id": "w2-51a253e00452d30b181ae73c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-51a253e00452d30b181ae73c/text_witness",
+      "excerpt_sha256": "7d5a39f5027073405100c53f20b14609b495fe81cc4c7a331fdc06a1f307092f"
+    }
+  ]
+}

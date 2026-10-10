@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "school-rock-wq",
+    "url": "https://en.wikiquote.org/wiki/School_of_Rock",
+    "title": "School of Rock — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:00:15.717025Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn467view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ddb4ad33dcba31682bfce9fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ddb4ad33dcba31682bfce9fa/text_witness",
+      "excerpt_sha256": "2cbe1ec4e5d2de6fb2a65a96919719b708f3a393e61b0dbd073c6d8451c2fbf2"
+    },
+    {
+      "candidate_id": "w2-3437dd0225777b50b661b81a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3437dd0225777b50b661b81a/text_witness",
+      "excerpt_sha256": "e1785141d808a5e2113c37111e6149a79f5a59f5c375a5210b412ffb70e4cc27"
+    }
+  ]
+}
