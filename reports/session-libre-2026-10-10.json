@@ -5,18 +5,18 @@
   "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
   "baseline_candidates": 319,
   "baseline_rejected_duplicates": 26,
-  "elapsed_minutes_at_checkpoint": 85.8013,
-  "candidates": 907,
-  "new_candidates": 588,
-  "opened_text_proofs": 905,
-  "new_opened_text_proofs": 588,
-  "primary": 398,
-  "secondary": 507,
+  "elapsed_minutes_at_checkpoint": 91.9532,
+  "candidates": 968,
+  "new_candidates": 649,
+  "opened_text_proofs": 966,
+  "new_opened_text_proofs": 649,
+  "primary": 432,
+  "secondary": 534,
   "rejected_duplicates": 36,
   "new_rejected_duplicates": 10,
-  "distinct_source_urls": 435,
-  "source_manifest_entries": 451,
-  "next_lot": "150",
+  "distinct_source_urls": 458,
+  "source_manifest_entries": 474,
+  "next_lot": "160",
   "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
   "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
   "limits": [
@@ -148,6 +148,36 @@
       "url": "https://www.astridlindgren.com/gb/quotes",
       "ref": "turn547view2",
       "state": "dynamic_page_no_quote_text"
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Detectorists",
+      "ref": "turn558view1",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Untitled_Goose_Game",
+      "ref": "turn561view2",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Celeste_(video_game)",
+      "ref": "turn562view0",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/One-Punch_Man",
+      "ref": "turn562view2",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://www.upi.com/Archives/1982/03/30/TV-World/2441386312400/",
+      "ref": "turn564view0",
+      "state": "403"
+    },
+    {
+      "url": "https://gq.co.za/culture/entertainment/2021-03-24-the-loyiso-gola-interview-you-need-to-read/",
+      "ref": "turn566view0",
+      "state": "timeout"
     }
   ],
   "budget_skips_this_session": [

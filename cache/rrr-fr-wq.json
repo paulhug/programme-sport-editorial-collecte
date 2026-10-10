@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "rrr-fr-wq",
+    "url": "https://fr.wikiquote.org/wiki/RRRrrrr!!!",
+    "title": "RRRrrrr!!! — Wikiquote français",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:32:50.769263Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn575view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-88ecdb3b09cf1a2996091cbf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-88ecdb3b09cf1a2996091cbf/text_witness",
+      "excerpt_sha256": "dc712c650d88f74e1cba6e2c7803563678f875c52d7334d0bec75d8173def58d"
+    },
+    {
+      "candidate_id": "w2-41a7406d0bbd4a37b62f6e4b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-41a7406d0bbd4a37b62f6e4b/text_witness",
+      "excerpt_sha256": "948c0ae771714be50408e368a341b081bed3ade7022731c40d608751f9a0104b"
+    },
+    {
+      "candidate_id": "w2-56b16aafd21a97cc2657bd71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-56b16aafd21a97cc2657bd71/text_witness",
+      "excerpt_sha256": "c1309b9d497ca886fa51e89a44fc3c5e35e77094c9458cec29dea6b61873a9a1"
+    }
+  ]
+}

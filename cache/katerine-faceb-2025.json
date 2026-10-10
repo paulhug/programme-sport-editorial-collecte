@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "katerine-faceb-2025",
+    "url": "https://danstafaceb.com/philippe-katerine-interview",
+    "title": "Philippe Katerine — La Face B, Charles",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:32:50.769289Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn575view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cc9a0b5909fe96a647bac77a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc9a0b5909fe96a647bac77a/text_witness",
+      "excerpt_sha256": "e7b4f4f26a468db55ac392c385c3f2b17fefc5c0502b1db7fdd79ac96bef703a"
+    },
+    {
+      "candidate_id": "w2-db74c69ef23755ee71ce72c4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-db74c69ef23755ee71ce72c4/text_witness",
+      "excerpt_sha256": "b8c70c0d1674807c8c0683a9e2152f5fcff36e6406f5d103d7125f2f8aa5e1f7"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "dupieux-filmsactu-2010",
+    "url": "https://cinema.jeuxactu.com/interview-cinema-qui-se-cache-derriere-rubber-mr-oizo-et-steak-12176.htm",
+    "title": "Qui se cache derrière Rubber, Mr Oizo et Steak ?",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:28:29.447173Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn560view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fc2a25987295490f98e049c4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc2a25987295490f98e049c4/text_witness",
+      "excerpt_sha256": "f501c0f08ce3a4529e250d3d19436d6b2a9609e0c18b2c70cb3beb14cfc72179"
+    },
+    {
+      "candidate_id": "w2-6dc686e8e09832ce657f0bc2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6dc686e8e09832ce657f0bc2/text_witness",
+      "excerpt_sha256": "5d75c70b5079c442cb6844cb3b4f202b6b4fa1d35b2403fe51b0ca0e80bf7174"
+    }
+  ]
+}

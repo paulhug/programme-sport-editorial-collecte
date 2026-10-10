@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "vadivelu-indianexpress-2019",
+    "url": "https://indianexpress.com/article/express-sunday-eye/how-the-tamil-people-found-a-language-of-mockery-satire-and-memes-in-vadivelus-comedy-5874711/",
+    "title": "How Vadivelu’s comedy gave Tamil people a language of mockery and memes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:32:02.893405Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn573view0",
+    "note": "Article critique de Ranjani Krishnakumar et Vinay Kumaar ; témoins anglais ou tamoul romanisé, pas script officiel."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5262c55c3ce53396da41ac55",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5262c55c3ce53396da41ac55/text_witness",
+      "excerpt_sha256": "2a87c718448a57291fd67f6a6b0c5ac9ba7b25007ba4e306ae62c8401bca4b36"
+    },
+    {
+      "candidate_id": "w2-c31394350b13d2e09720a5dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c31394350b13d2e09720a5dd/text_witness",
+      "excerpt_sha256": "8aaff1278215e7a0a7a716fd9ba0bfd563d4ce4c36cb5c8dce82a8f52db460a9"
+    },
+    {
+      "candidate_id": "w2-1ce4d31ef652bc078a2190e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ce4d31ef652bc078a2190e2/text_witness",
+      "excerpt_sha256": "fa4ca517bf646acdc9c190bf79fb784634b6250b87f067e8485a1f773369b814"
+    },
+    {
+      "candidate_id": "w2-7a2856c5b86f6f61e8a47b7e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a2856c5b86f6f61e8a47b7e/text_witness",
+      "excerpt_sha256": "219652a346bdbe8622ee6d61fe6a6ac6ceec95959048bce098ba7eac4ecbb55e"
+    }
+  ]
+}

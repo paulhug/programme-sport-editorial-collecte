@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "vir-guardian-2019",
+    "url": "https://www.theguardian.com/stage/2019/nov/15/vir-das-i-do-not-like-goulash-screw-goulash",
+    "title": "Vir Das — The funniest thing, Harriet Gibsone",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:32:02.893390Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn572view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9a7942c57aaf4e9e8e43ed0b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a7942c57aaf4e9e8e43ed0b/text_witness",
+      "excerpt_sha256": "3f54e2372d8327088fa92dde1f85bcdb2eaad206f3e8a55254f227f48711da9a"
+    },
+    {
+      "candidate_id": "w2-d573b54e8c1a2787f3c1e347",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d573b54e8c1a2787f3c1e347/text_witness",
+      "excerpt_sha256": "a89238094bb0baf19b3505d35b4d5a077107d5039293f5dbd913d3d8d4e84c8d"
+    }
+  ]
+}

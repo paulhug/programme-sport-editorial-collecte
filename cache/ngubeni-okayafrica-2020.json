@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "ngubeni-okayafrica-2020",
+    "url": "https://www.okayafrica.com/interview-south-african-comedian-tyson-ngubenis-skits-shine-amid-lockdown/244551",
+    "title": "Tyson Ngubeni — Skits Shine Amid Lockdown",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:30:56.371294Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn569view1",
+    "note": "URL finale après redirection depuis south-african-comedian-tyson-ngubeni-viral-skits ; entretien raccourci et édité."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e57c2869b8c27e0bcda02986",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e57c2869b8c27e0bcda02986/text_witness",
+      "excerpt_sha256": "529db9e4eb1d79f597fd8b15dcad2be906cf7d69fd80d8bef04b01b7b6687242"
+    },
+    {
+      "candidate_id": "w2-66a2122b60a181d16e152db8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66a2122b60a181d16e152db8/text_witness",
+      "excerpt_sha256": "7cacd98b4dbec580259f1a04d4ea96e82160b270d7e9c9b8fcff3d8618615a9f"
+    },
+    {
+      "candidate_id": "w2-1cc852ae3ef7d4817fae9195",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1cc852ae3ef7d4817fae9195/text_witness",
+      "excerpt_sha256": "c1aeb278d8a39e2908fbddc176ee3bf9f9316eb8ab711cc1968afbe929cab0ad"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nawal-caf-fr-2025",
+    "url": "https://www.cafonline.com/fr/coupe-dafrique-des-nations-feminine/infos/nawal-el-moutawakel-j-espere-que-la-can-feminine-renforcera-la-place-des-femmes-dans-le-sport/",
+    "title": "Nawal El Moutawakel — entretien CAF",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:29:56.909793Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn566view2",
+    "note": "Page française publiée le 20 juin 2025 ; compétition nommée 2024 et parfois 2025 dans le témoin. Ne pas inférer la langue orale ni une année de compétition à partir de l’extrait."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7fbbe38f70c77351b5bef78c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7fbbe38f70c77351b5bef78c/text_witness",
+      "excerpt_sha256": "024622c5fdb0da3e516227827f7e15dee5d155382ec71bf76b09ffc612bfe7ff"
+    },
+    {
+      "candidate_id": "w2-ea8954bf6b83e7ccc89cc602",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea8954bf6b83e7ccc89cc602/text_witness",
+      "excerpt_sha256": "12d050805859bf7cbe6593e61f126371fbab7977ea2797f61d4515448108db89"
+    }
+  ]
+}

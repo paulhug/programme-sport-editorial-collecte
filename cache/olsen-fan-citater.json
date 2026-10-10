@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "olsen-fan-citater",
+    "url": "https://www.olsenbandenfanklub.dk/citater/",
+    "title": "Citater — Olsen Banden Fanklub",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:32:50.769298Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn576view0",
+    "note": "Compilation du fan-club danois ; films précis et timecodes non donnés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cf7ddc83d1adb271e666f938",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf7ddc83d1adb271e666f938/text_witness",
+      "excerpt_sha256": "4eea2b8d5b617113be9602100883c0522e7132fb8195f90ea6cca465511ea137"
+    },
+    {
+      "candidate_id": "w2-92eae58d85ff215bfcc87c0f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-92eae58d85ff215bfcc87c0f/text_witness",
+      "excerpt_sha256": "7d983f1277c31c0d21c91e5594cb1f5287f03959f2ddba8115a3145858d2ac74"
+    },
+    {
+      "candidate_id": "w2-fe81c3ac34c1191e7e7155f1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fe81c3ac34c1191e7e7155f1/text_witness",
+      "excerpt_sha256": "333ed381dc3d5773250074e307320e178df4aedbd6022328405390f0bb48c1ff"
+    }
+  ]
+}

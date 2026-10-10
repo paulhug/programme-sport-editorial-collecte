@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wanda-okayafrica-2025",
+    "url": "https://www.okayafrica.com/what-its-like-to-be-a-working-stand-up-comedian-and-satirist-in-kenya/299902",
+    "title": "Justine Wanda — stand-up et satire au Kenya",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:30:56.371265Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn569view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-082eee4f4fc2a6a7a7c04e28",
+      "excerpt_pointer": "data/candidates.jsonl#w2-082eee4f4fc2a6a7a7c04e28/text_witness",
+      "excerpt_sha256": "d5f011471f4b824d5748a517ee9616b765362dbd6e5022495dbb3d311a8c074b"
+    },
+    {
+      "candidate_id": "w2-e3a66b8e7d297475f489e0ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3a66b8e7d297475f489e0ea/text_witness",
+      "excerpt_sha256": "588716a3f52d3596e47facec4651f352cbac70ad31d513a99198f09480255fa9"
+    },
+    {
+      "candidate_id": "w2-ea24f72c73199483013acd17",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea24f72c73199483013acd17/text_witness",
+      "excerpt_sha256": "135160d0e6c85614b578c5b3494eb0b125df928f2730c4576473e7ed4b811028"
+    }
+  ]
+}

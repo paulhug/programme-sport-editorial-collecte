@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "park-interview-2016",
+    "url": "https://www.interviewmagazine.com/film/park-chan-wook",
+    "title": "Park Chan-Wook’s Humor and Heart — Emma Brown",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:32:02.893364Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn572view0",
+    "note": "Le texte indique une conversation par interprète ; langue de départ et interprète non nommés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-180caea91439e53d5bb7250a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-180caea91439e53d5bb7250a/text_witness",
+      "excerpt_sha256": "5862593f84116ddfc5c7a0eba94ccab57d4df5d333410a6a4f567b3e4ad911fe"
+    },
+    {
+      "candidate_id": "w2-10085e84d65d51da1cf9d575",
+      "excerpt_pointer": "data/candidates.jsonl#w2-10085e84d65d51da1cf9d575/text_witness",
+      "excerpt_sha256": "1abca79a98d36ca162d73f445ef20d250d7a2dab4f7caa39097347a340826628"
+    }
+  ]
+}

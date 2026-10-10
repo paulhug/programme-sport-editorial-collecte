@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "bun-mensuel-2021",
+    "url": "https://www.le-mensuel.com/bun-hay-mean-en-interview-pour-son-spectacle-le-monde-appartient-a-ceux-qui-le-fabriquent/",
+    "title": "Bun Hay Mean — Le Mensuel n°422",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:30:56.371311Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn570view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-458be5db8f69873d18e232af",
+      "excerpt_pointer": "data/candidates.jsonl#w2-458be5db8f69873d18e232af/text_witness",
+      "excerpt_sha256": "463b1e1c7eacaf740e4f72bf0c5f4727803af84f74b785375ba50b58458f927b"
+    }
+  ]
+}

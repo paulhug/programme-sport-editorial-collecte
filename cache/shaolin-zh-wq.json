@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "shaolin-zh-wq",
+    "url": "https://zh.wikiquote.org/wiki/少林足球",
+    "title": "少林足球 — Wikiquote chinois",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:32:02.893398Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn572view2",
+    "note": "Témoin mêlant chinois standard et tournures cantonaises ; ne pas confondre avec une version française officielle."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-566783606557960cc8c04a5b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-566783606557960cc8c04a5b/text_witness",
+      "excerpt_sha256": "199321776d4ab39dd350c62ffd024282dd7119178c6d28143f7164a5325def3b"
+    },
+    {
+      "candidate_id": "w2-1e1d90ee1f64fadfea4560df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e1d90ee1f64fadfea4560df/text_witness",
+      "excerpt_sha256": "8a7476fe42c5e4d56e893e0ff732a0fae4141bc2b4f427441314b6456045a304"
+    }
+  ]
+}

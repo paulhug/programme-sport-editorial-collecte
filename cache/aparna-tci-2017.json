@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "aparna-tci-2017",
+    "url": "https://thecreativeindependent.com/people/aparna-nancherla-on-being-more-than-just-funny/",
+    "title": "Aparna Nancherla on being more than just funny",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:28:29.447134Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn560view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-df718afecfd5785bce8c851e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df718afecfd5785bce8c851e/text_witness",
+      "excerpt_sha256": "cb610979113d540ce7e6edcff787463455182709780dd9029e65b98472fb2fb4"
+    },
+    {
+      "candidate_id": "w2-ad77ead6a6ba6b283aefef36",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ad77ead6a6ba6b283aefef36/text_witness",
+      "excerpt_sha256": "d48b655f3fe73ba88e67a80fe87d47267e40c5efb2d2f36590541e2fa0375034"
+    },
+    {
+      "candidate_id": "w2-3cf55817db9c3c3a0df9dde3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3cf55817db9c3c3a0df9dde3/text_witness",
+      "excerpt_sha256": "15117833557a7265534a248e5a735db6307973aa83c33ffde6bc82dd7aeeed84"
+    }
+  ]
+}

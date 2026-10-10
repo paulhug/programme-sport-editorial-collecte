@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "noah-mamba-2008",
+    "url": "https://www.mambaonline.com/2008/03/12/qa-trevor-noah/",
+    "title": "Q&A: Trevor Noah — MambaOnline",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:30:56.371303Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn570view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b065c71f1c2a26fc3f3d3721",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b065c71f1c2a26fc3f3d3721/text_witness",
+      "excerpt_sha256": "4f9a966d7ba64982241aed9129cfbf9ec01d5263d152bf12ff1180d456cb4191"
+    },
+    {
+      "candidate_id": "w2-77abfe1f1945fdeeac4fac74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-77abfe1f1945fdeeac4fac74/text_witness",
+      "excerpt_sha256": "0e29fe986dd6be01f0003941753bf617395af472f5db966a8b37a930524ed987"
+    },
+    {
+      "candidate_id": "w2-f3d81ec3ebe9757f345e4f3f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3d81ec3ebe9757f345e4f3f/text_witness",
+      "excerpt_sha256": "b896615510355fdb539b15ec8a1723d7dab20140dcd90d6f34838dea435ec91e"
+    }
+  ]
+}

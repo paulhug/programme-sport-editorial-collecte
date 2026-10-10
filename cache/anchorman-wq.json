@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "anchorman-wq",
+    "url": "https://en.wikiquote.org/wiki/Anchorman:_The_Legend_of_Ron_Burgundy",
+    "title": "Anchorman: The Legend of Ron Burgundy — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:28:48.100038Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn561view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-09df27512fc91ef26ac3ce32",
+      "excerpt_pointer": "data/candidates.jsonl#w2-09df27512fc91ef26ac3ce32/text_witness",
+      "excerpt_sha256": "befc3ac847c9b3f86c3fdb751bcd4ed3861216d2a062e20cc5ada54597eb343e"
+    },
+    {
+      "candidate_id": "w2-8efee77ffdaa8c9df6277d41",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8efee77ffdaa8c9df6277d41/text_witness",
+      "excerpt_sha256": "9491af99481d5aecfd9dbea5f55e0ada8c2e2f5a17dcd105fe69a9a308f173e3"
+    },
+    {
+      "candidate_id": "w2-86678f85832694ee1fe55850",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86678f85832694ee1fe55850/text_witness",
+      "excerpt_sha256": "1563a1db7f99afce39d859d97ecc45243183d23bae90f4e3985ebcc2f0b9e88d"
+    }
+  ]
+}

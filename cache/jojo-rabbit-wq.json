@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "jojo-rabbit-wq",
+    "url": "https://en.wikiquote.org/wiki/Jojo_Rabbit",
+    "title": "Jojo Rabbit — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:27:57.711488Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn558view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5afab21fac664a8ad935aa5b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5afab21fac664a8ad935aa5b/text_witness",
+      "excerpt_sha256": "3f5a4918532926057d85fc64a34a3172a4bb8c45569e44d0e38800abfa2c9f91"
+    },
+    {
+      "candidate_id": "w2-be6628258a8a05b6b80daff6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-be6628258a8a05b6b80daff6/text_witness",
+      "excerpt_sha256": "b705ea92568b396447ddfdc7021effab598cb7af0e5301be9375d7ecb3836300"
+    },
+    {
+      "candidate_id": "w2-37c42de0f0828155cca6b70c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-37c42de0f0828155cca6b70c/text_witness",
+      "excerpt_sha256": "69fceb769adaa61e797c58fde87b7a26ac7f429170cbaa397c2ef4e54b6968ee"
+    }
+  ]
+}

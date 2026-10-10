@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "izzard-interview-2014",
+    "url": "https://www.interviewmagazine.com/culture/eddie-izzard",
+    "title": "Eddie Izzard, Force of Nature — Gerry Visco",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:29:30.250566Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn564view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-40c2e97f5b5e105ee801ff07",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40c2e97f5b5e105ee801ff07/text_witness",
+      "excerpt_sha256": "798acaf8c907e34cb1b64dd57455c648212cd521a9c5bd50418f180a49ed79b9"
+    },
+    {
+      "candidate_id": "w2-b13c0467ccc5cfeac8756142",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b13c0467ccc5cfeac8756142/text_witness",
+      "excerpt_sha256": "bff39b5712154d86491a0938cd546987894834e7a7ac31ec232ae385f6562925"
+    },
+    {
+      "candidate_id": "w2-5c7b5991587536e783372739",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c7b5991587536e783372739/text_witness",
+      "excerpt_sha256": "60607d72da6ebfc5f391513cff02e4d559e49694db7f44eba8fae7bd0858b3dc"
+    }
+  ]
+}

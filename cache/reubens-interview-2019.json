@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "reubens-interview-2019",
+    "url": "https://www.interviewmagazine.com/culture/pee-wee-herman-revisits-and-revises-his-1987-interview-cover-story",
+    "title": "Pee-wee Herman Revisits (and Revises) His 1987 Interview Cover Story",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:27:57.711464Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn558view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a1ff3dc11eb4407782a849f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a1ff3dc11eb4407782a849f0/text_witness",
+      "excerpt_sha256": "dfc0299ac65fa7a31a39e5a175d86bcbb4227aa54957ec290feed6331d53f405"
+    },
+    {
+      "candidate_id": "w2-13ccde47f7824c481f3b5bb7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13ccde47f7824c481f3b5bb7/text_witness",
+      "excerpt_sha256": "c9cb54a027bd2fa5cc99cb7cb7a9902faee3d53fba79212cbd71b02bf65608ee"
+    }
+  ]
+}
