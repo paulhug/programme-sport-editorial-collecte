@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "abe-oddysee-wq",
+    "url": "https://en.wikiquote.org/wiki/Oddworld:_Abe's_Oddysee",
+    "title": "Oddworld: Abe’s Oddysee — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:11:23.181924Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn508view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4d6f588a5a1b5c66a31de7b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d6f588a5a1b5c66a31de7b2/text_witness",
+      "excerpt_sha256": "4e01c86254f6439f6fa77e37bd23b045a62b536997b42a19eb77d9244e981d07"
+    },
+    {
+      "candidate_id": "w2-0481a99a86110c7aaf0caa31",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0481a99a86110c7aaf0caa31/text_witness",
+      "excerpt_sha256": "5d81571abe78b944b67df6f9e528d29e722a5ea26317c371a095aafc8aea21c0"
+    }
+  ]
+}

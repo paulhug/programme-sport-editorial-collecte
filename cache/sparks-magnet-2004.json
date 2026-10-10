@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "sparks-magnet-2004",
+    "url": "https://magnetmagazine.com/2004/01/09/sparks-the-humorists/",
+    "title": "Sparks: The Humorists — Jud Cost",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:07:29.848505Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn494view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3cb2f3898dca65e8023feb19",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3cb2f3898dca65e8023feb19/text_witness",
+      "excerpt_sha256": "8b779f7051b09f3eaf954cf84ca7997a104bab149ad80e53ab2d39a3fbc120de"
+    },
+    {
+      "candidate_id": "w2-440b266393ef4dc716b4cc82",
+      "excerpt_pointer": "data/candidates.jsonl#w2-440b266393ef4dc716b4cc82/text_witness",
+      "excerpt_sha256": "613bdff5abd321daf8df4a73bc0f8e7246c99d0b578162a20b7b6664893dd514"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "pere-noel-fr-wq",
+    "url": "https://fr.wikiquote.org/wiki/Le_p%C3%A8re_No%C3%ABl_est_une_ordure",
+    "title": "Le père Noël est une ordure — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:06:24.776788Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn489view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fc0c9e37d7665b40d2cd4ba0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc0c9e37d7665b40d2cd4ba0/text_witness",
+      "excerpt_sha256": "8c8791d787820c25e2a919c0361f489a896c3e5d293e0e083265cf8d616eb6c5"
+    },
+    {
+      "candidate_id": "w2-a05364ea35b0a9b98e41e875",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a05364ea35b0a9b98e41e875/text_witness",
+      "excerpt_sha256": "a9d57d6947e60ef446f72d8a6244e0ef719c67cf325ebe696351de9fe0bc6984"
+    }
+  ]
+}

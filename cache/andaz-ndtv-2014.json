@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "andaz-ndtv-2014",
+    "url": "https://www.ndtv.com/entertainment/10-funny-andaz-apna-apna-dialogues-lost-in-translation-638508",
+    "title": "10 funny Andaz Apna Apna dialogues, lost in translation — Gitanjali Roy",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:08:34.095700Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn498view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aa67fd8d76ffd8b97bd95571",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa67fd8d76ffd8b97bd95571/text_witness",
+      "excerpt_sha256": "98c826049f81c0151128efc01b4a198cec55373596494494c2100dcb590cfda6"
+    },
+    {
+      "candidate_id": "w2-e488615d3e33c76d6205c0d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e488615d3e33c76d6205c0d3/text_witness",
+      "excerpt_sha256": "52206c7ead91b91b4ff30034b2582f93d82f32239e70769c7c62fdab81f2947e"
+    }
+  ]
+}

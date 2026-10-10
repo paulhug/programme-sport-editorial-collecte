@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "kiler-pl-wq",
+    "url": "https://pl.wikiquote.org/wiki/Kiler",
+    "title": "Kiler — Wikicytaty",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:09:18.760196Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn501view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-01a7861ea91b85a62363e930",
+      "excerpt_pointer": "data/candidates.jsonl#w2-01a7861ea91b85a62363e930/text_witness",
+      "excerpt_sha256": "e23bab25e6aabacb2f7f16e506f6ce8fa130e88467297b6f380c1804ea77f336"
+    },
+    {
+      "candidate_id": "w2-73e622cb0d311eb2c8e0c775",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73e622cb0d311eb2c8e0c775/text_witness",
+      "excerpt_sha256": "a55c8c0ec29e967b8a50b7ed1df8d927a997cdc7705551df81b837cf80ded5c7"
+    },
+    {
+      "candidate_id": "w2-d0cd4172ddc4bdf6b53f9563",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0cd4172ddc4bdf6b53f9563/text_witness",
+      "excerpt_sha256": "2ffa0fb2801b51e6d1518bde5a6213aea3d13f1434a5b5fbced82e7ce80d766e"
+    }
+  ]
+}

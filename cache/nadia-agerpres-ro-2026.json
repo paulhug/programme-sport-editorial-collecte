@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nadia-agerpres-ro-2026",
+    "url": "https://agerpres.ro/sport/2026/07/17/anulnadia-interviu-gimnastica-nadia-comaneci---omul-nadia-nu-s-a-schimbat-dupa-acel-10-de-la-montrea--1576921",
+    "title": "AnulNadia — interviu AGERPRES cu Nadia Comăneci",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:07:29.848469Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn492view2",
+    "note": "Notice L72 : reprise d’informations autorisée conformément à la législation dans la limite de 500 signes ; extraits conservés sous cette limite et sous 25 mots. Aucun usage éditorial final autorisé par la collecte."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9659dedf327d5ee4fd1cb6dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9659dedf327d5ee4fd1cb6dc/text_witness",
+      "excerpt_sha256": "97ab380d600ad52c93c468930a8d1e9d8d1597ab64bb8fa181c41cada0fd8f9c"
+    },
+    {
+      "candidate_id": "w2-3a951dd9b7f6f8e113abd094",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3a951dd9b7f6f8e113abd094/text_witness",
+      "excerpt_sha256": "1465070d9896ef4302eb222f44fd27b8967c077ff0c1a4e49f83f6b6299e9bb4"
+    }
+  ]
+}

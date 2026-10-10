@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "touch-cloth-wq",
+    "url": "https://en.wikiquote.org/wiki/A_Touch_of_Cloth",
+    "title": "A Touch of Cloth — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:06:24.776774Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn489view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cd0734f68a60899782d372d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cd0734f68a60899782d372d2/text_witness",
+      "excerpt_sha256": "9bf47c11a2c20752ff07a1bcc3b1ea2dbf0e923c56c25dccbee18f5e9283eba3"
+    }
+  ]
+}

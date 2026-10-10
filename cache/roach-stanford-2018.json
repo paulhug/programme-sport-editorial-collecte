@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "roach-stanford-2018",
+    "url": "https://med.stanford.edu/stanmed/2018winter/author-mary-roach-on-being-curious-about-the-body.html",
+    "title": "Exploring our miraculous icky parts — Paul Costello with Mary Roach",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:10:11.927274Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn505view0",
+    "note": "Entretien condensé et édité par Paul Costello, numéro hiver 2018."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3099c5eb459cc63473b45f88",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3099c5eb459cc63473b45f88/text_witness",
+      "excerpt_sha256": "f704150ae8c9c2eb2a5f3eaa3f7664345daec57d77dec5d65c8ba732d886b7a3"
+    },
+    {
+      "candidate_id": "w2-53e8809b7d77153aadbaf88d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53e8809b7d77153aadbaf88d/text_witness",
+      "excerpt_sha256": "64b7cc8aed261a90714aa26ebae13e56872c33223f0303a76da43a6572297113"
+    }
+  ]
+}

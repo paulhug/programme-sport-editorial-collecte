@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "tick-animation-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Tick_(1994_TV_series)",
+    "title": "The Tick (1994 TV series) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:10:11.927306Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn504view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5da524b5de2fc364b2f76c99",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5da524b5de2fc364b2f76c99/text_witness",
+      "excerpt_sha256": "05658def7137e2f1b3949ee3116391d983e5d76d2e145b565d7639c348797c85"
+    },
+    {
+      "candidate_id": "w2-ea9a4cf6724a10f31b28bfd0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea9a4cf6724a10f31b28bfd0/text_witness",
+      "excerpt_sha256": "ce1150dcb927ca5e044bfc98db4d7af18b64b693c85c66e99523c3248f733a19"
+    },
+    {
+      "candidate_id": "w2-831065c97db3fe8c63ba8a4f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-831065c97db3fe8c63ba8a4f/text_witness",
+      "excerpt_sha256": "7b99060a5b69c74b6056127c44d615e24d1c3a61b2ce4711630e48e62d2e521c"
+    }
+  ]
+}

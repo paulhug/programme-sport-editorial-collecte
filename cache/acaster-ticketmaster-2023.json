@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "acaster-ticketmaster-2023",
+    "url": "https://discover.ticketmaster.co.uk/interview/james-acaster-im-maybe-more-excited-about-this-than-anything-else-ive-ever-done-57542/",
+    "title": "James Acaster — entretien Spencer Hughes sur Temps",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:10:11.927299Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn505view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3df661d06ef5cd0e4ddaecb6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3df661d06ef5cd0e4ddaecb6/text_witness",
+      "excerpt_sha256": "ea602650961b51286b224130f152b9c0ce891924590489f008a65d23606f8cce"
+    },
+    {
+      "candidate_id": "w2-b9c62ec795e492b257be10b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9c62ec795e492b257be10b6/text_witness",
+      "excerpt_sha256": "dcd521da7a2f214cc57071efd2b4204cda4d71dada8504177e6b32c69c19d443"
+    }
+  ]
+}

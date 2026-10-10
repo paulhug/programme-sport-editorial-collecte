@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "mother-earth-dm-archives",
+    "url": "https://archives.depechemode.com/lyrics/neverturnyourbackonmotherearth.html",
+    "title": "Never Turn Your Back On Mother Earth — Depeche Mode official archives",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:11:23.181931Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn510view0",
+    "note": "Archive officielle de l’interprète ; auteur Ron Mael et interprétation originale par Sparks indiqués en L21. Un unique extrait de sept mots, sous la limite de dix mots par chanson."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-531df29644537af9aaa37fc9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-531df29644537af9aaa37fc9/text_witness",
+      "excerpt_sha256": "449e2bd6e4adf6c71a217db0ec6f2046e8649fc2a6a3bd41f5c6f8d411c872e0"
+    }
+  ]
+}

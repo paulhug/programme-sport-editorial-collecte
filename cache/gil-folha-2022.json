@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gil-folha-2022",
+    "url": "https://www1.folha.uol.com.br/ilustrissima/2022/06/gilberto-gil-faz-80-anos-e-diz-que-e-cada-vez-melhor-viver.shtml",
+    "title": "Gilberto Gil faz 80 anos e diz que é cada vez melhor viver — Claudio Leal",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:08:34.095731Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn498view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b8ed07182769d2989dc3cd95",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b8ed07182769d2989dc3cd95/text_witness",
+      "excerpt_sha256": "44eed1d770098f82128a862ae4a32f029f861ef3992fcc39c8c14027c8faae6b"
+    },
+    {
+      "candidate_id": "w2-c640b67e3db57e16b99cb6ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c640b67e3db57e16b99cb6ed/text_witness",
+      "excerpt_sha256": "f9f8db9c096160a1705ce734b6bd6d7b5962df6d18d7deef083ca20777c74dc5"
+    }
+  ]
+}

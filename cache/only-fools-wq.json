@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "only-fools-wq",
+    "url": "https://en.wikiquote.org/wiki/Only_Fools_and_Horses",
+    "title": "Only Fools and Horses — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:06:24.776780Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn489view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2bf6076ab23b18c458baaa1b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2bf6076ab23b18c458baaa1b/text_witness",
+      "excerpt_sha256": "54de8d5c5ce2da3985d2e6779cc8973e11a1f2a63f71b4c99d21065a15ad56a2"
+    },
+    {
+      "candidate_id": "w2-ff1d28fd71b97b95bd206e87",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff1d28fd71b97b95bd206e87/text_witness",
+      "excerpt_sha256": "aacfe30b01c2f2b5a5445a3386ff77337391ac75245199ca68bdf5fb605cf73f"
+    }
+  ]
+}
