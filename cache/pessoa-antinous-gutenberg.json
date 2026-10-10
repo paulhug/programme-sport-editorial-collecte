@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pessoa-antinous-gutenberg",
+    "url": "https://www.gutenberg.org/cache/epub/24262/pg24262-images.html",
+    "title": "Antinous: A Poem — Fernando Pessoa — Project Gutenberg 24262",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:33:42.445999Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn217view1",
+    "note": "Transcription d’une édition anglaise Lisbonne Monteiro 1918 ; datation finale Lisbonne 1915, distinguée de la publication. Pas de fac-similé comparé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-339812aad6cbbba4398293de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-339812aad6cbbba4398293de/text_witness",
+      "excerpt_sha256": "08bea42676c743f805a8b1268621868ddb0b8f8ca33fe25eb3aa900910db584c"
+    },
+    {
+      "candidate_id": "w2-a9a23b7895beca9852ea994c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a9a23b7895beca9852ea994c/text_witness",
+      "excerpt_sha256": "432e47a792799c9bf831386b2593be6f7c7df40cfdf12d8eec16663e0e1e8f9b"
+    }
+  ]
+}

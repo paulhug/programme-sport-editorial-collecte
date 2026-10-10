@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "guitry-comedie-programme",
+    "url": "https://www.comedie-francaise.fr/www/comedie/media/document/programme-guitry1415.pdf",
+    "title": "Si Guitry m’était conté — Programme Comédie-Française 2014",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:29:38.842046Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn202view0",
+    "note": "Programme contenant des citations de Guitry et une anecdote rapportée par Jacques Sereys ; ne pas confondre les locuteurs."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-849cad56522527ff261be2b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-849cad56522527ff261be2b6/text_witness",
+      "excerpt_sha256": "5f88adbf8e4051c067bd2724ed00623baea65499cfa753938d12777d8c329a1b"
+    },
+    {
+      "candidate_id": "w2-c64bdf5025cae5b07bc47b74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c64bdf5025cae5b07bc47b74/text_witness",
+      "excerpt_sha256": "aaf4875f675268b39658a8c86a7bb78f977f247b60388d146cb66a98bcb8024d"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cycle": 41,
+  "query": "Octavia Butler interview",
+  "collected_at": "2026-10-10T20:25:53.340Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Butler, Conversations with Octavia Butler – Xenotheka",
+      "url": "https://xenotheka.com/butler-conversations-with-octavia-butler/",
+      "retrieval_ref": "turn191view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Inside My 90-Minute Visit With Octavia Butler - Essence",
+      "url": "https://www.essence.com/entertainment/octavia-butler-interview",
+      "retrieval_ref": "turn190search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

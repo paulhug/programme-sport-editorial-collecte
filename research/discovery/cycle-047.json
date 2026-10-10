@@ -1,0 +1,41 @@
+{
+  "cycle": 47,
+  "query": "Fernando Pessoa poem",
+  "collected_at": "2026-10-10T20:31:53.347Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Contemplo o que não vejo · Casa Fernando Pessoa",
+      "url": "https://www.casafernandopessoa.pt/pt/cfp/visita/museu/poemas-e-textos-escolhidos/portugues/fernando-pessoa/contemplo-o-que-nao-vejo",
+      "retrieval_ref": "turn214view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "The Project Gutenberg eBook of Antinous: A Poem, by Fernando Pessoa",
+      "url": "https://www.gutenberg.org/cache/epub/24262/pg24262-images.html",
+      "retrieval_ref": "turn214view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only",
+      "review_disposition": "footer_navigation",
+      "review_note": "Fragment du pied de page de Project Gutenberg sur les dons ; pas un vers de Pessoa."
+    }
+  ],
+  "limits": []
+}

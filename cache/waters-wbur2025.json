@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "waters-wbur2025",
+    "url": "https://www.wbur.org/hereandnow/2025/05/30/john-waters-pink-flamingos",
+    "title": "John Waters on humor as terrorism",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:37:21.798746Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn228view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-869d1e3aa61d14875d9b82e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-869d1e3aa61d14875d9b82e0/text_witness",
+      "excerpt_sha256": "f0f93b44e5f2455606e1db877c40220f95f671c1a9f2914fb2b782186e146c7b"
+    },
+    {
+      "candidate_id": "w2-9435728a59c3e1b21f1a2397",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9435728a59c3e1b21f1a2397/text_witness",
+      "excerpt_sha256": "b5ab396c64335578406fbdbc75915f11df47390eac03b89be6cd431722944429"
+    }
+  ]
+}

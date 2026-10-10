@@ -1,0 +1,39 @@
+{
+  "cycle": 43,
+  "query": "Venus Williams interview",
+  "collected_at": "2026-10-10T20:27:53.343Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Venus Williams Trades Her Long Hair for a Bold Blunt Chop",
+      "url": "https://www.instyle.com/venus-williams-trades-long-hair-bold-blunt-chop-12159474",
+      "retrieval_ref": "turn198view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "There’s moments where I want to play with my hair,",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "“Serena And I Have So Much History Here”: Venus Williams Chats To Vogue Ahead Of Her Wimbledon Return | British Vogue",
+      "url": "https://www.vogue.co.uk/article/venus-williams-interview-wimbledon-2026",
+      "retrieval_ref": "turn198view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Serena And I Have So Much History Here",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

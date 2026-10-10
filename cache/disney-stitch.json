@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "disney-stitch",
+    "url": "https://news.disney.com/stitch-quotes",
+    "title": "The Ultimate List of Stitch Quotes From Lilo & Stitch",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:37:21.798708Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn228view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c41b2d884fdb178b482f73ba",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c41b2d884fdb178b482f73ba/text_witness",
+      "excerpt_sha256": "1601a05579bfd30bc762c04f9fa02c236a84363fb489de2dd37be9ddf0f49aeb"
+    },
+    {
+      "candidate_id": "w2-d7cd7fe4c6dc655b1824211e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7cd7fe4c6dc655b1824211e/text_witness",
+      "excerpt_sha256": "950199576ac82f987b00aef3d338d52e34b5b3bdab3cc63c010f25c3e8a4724b"
+    },
+    {
+      "candidate_id": "w2-fe73cc72eb557b661bed2f49",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fe73cc72eb557b661bed2f49/text_witness",
+      "excerpt_sha256": "e8f239f25463d0706e037226baa110c9f61aae3cdb4bcd8676241fe163e3354b"
+    }
+  ]
+}

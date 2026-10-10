@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "withnail-marwood",
+    "url": "https://www.withnail-links.com/quotes-marwood.htm",
+    "title": "Withnail & I — Marwood Quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:39:04.340722Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn240view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9da06bd7b64352725b7aef33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9da06bd7b64352725b7aef33/text_witness",
+      "excerpt_sha256": "22d633aa7f50a41b679fd84aa669611cc443e507cd4c29a0377fce382cb91c7c"
+    },
+    {
+      "candidate_id": "w2-17ad624e7f934ce47a93ca72",
+      "excerpt_pointer": "data/candidates.jsonl#w2-17ad624e7f934ce47a93ca72/text_witness",
+      "excerpt_sha256": "060dd5d1403d954e8aaedac7c454645cc01b570a925e51fa780d6e0a93dbcfdb"
+    }
+  ]
+}

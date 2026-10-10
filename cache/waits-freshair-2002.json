@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "waits-freshair-2002",
+    "url": "https://freshairarchive.org/segments/singer-and-songwriter-tom-waits",
+    "title": "Tom Waits — Fresh Air — Terry Gross",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:32:14.154597Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn212view2",
+    "note": "Transcription d’une rediffusion du 1 janvier 2003 ; entretien enregistré en mai 2002 selon l’introduction. Le début de la transcription est un autre entretien, avec Barry Manilow."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ae87fea85d9f87fb3f550b78",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ae87fea85d9f87fb3f550b78/text_witness",
+      "excerpt_sha256": "3d33052b8fab0bd41beb2c56a6bfd45311527b161c70712800c880718cf47460"
+    },
+    {
+      "candidate_id": "w2-14465f74b4ace2cdfc09cb12",
+      "excerpt_pointer": "data/candidates.jsonl#w2-14465f74b4ace2cdfc09cb12/text_witness",
+      "excerpt_sha256": "ffcfc55f7966ea124ada404d1221852e544ed89e4ce650aa4ad774c02ebd8110"
+    }
+  ]
+}

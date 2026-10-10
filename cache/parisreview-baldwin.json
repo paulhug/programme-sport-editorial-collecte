@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "parisreview-baldwin",
+    "url": "https://www.theparisreview.org/interviews/2994/the-art-of-fiction-no-78-james-baldwin",
+    "title": "James Baldwin, The Art of Fiction No. 78",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:37:02.148610Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn226view1",
+    "note": "Extrait public ; aucune consultation de la suite réservée aux abonnés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a057e8a8f95d3e25f7de29e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a057e8a8f95d3e25f7de29e3/text_witness",
+      "excerpt_sha256": "203a6607085ed9f30bc990e6c262c2e81b7778c623cf9bd6dc694829e3f4cf06"
+    },
+    {
+      "candidate_id": "w2-a535b972cfa847839b41b1a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a535b972cfa847839b41b1a3/text_witness",
+      "excerpt_sha256": "91829c354f52f23b17ab43915e822aa2189d228aa0d3bfba6d1911a6ffb8bf62"
+    }
+  ]
+}

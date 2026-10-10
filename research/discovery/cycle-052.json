@@ -1,0 +1,39 @@
+{
+  "cycle": 52,
+  "query": "Bjork interview",
+  "collected_at": "2026-10-10T20:37:40.486Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Björk Performs in the Mugler Collection She Inspired, the Same Day It Debuted in Paris | Vogue",
+      "url": "https://www.vogue.com/article/bjork-mugler-miguel-castro-freitas-10-04-2026",
+      "retrieval_ref": "turn232view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Björk: Ancestress, Sorrowful Soil & Nerve Bloom (remix),",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "Björk en interview sur France inter",
+      "url": "https://www.bjork.fr/Bjork-en-interview-sur-France-inter",
+      "retrieval_ref": "turn232view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

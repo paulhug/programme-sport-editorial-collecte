@@ -31,8 +31,10 @@
       "work": null,
       "original_language": "und",
       "translation_fr": null,
-      "quote": "Cachureos, ecopoemas, guatapiques, últimas prédicas",
-      "verification": "opened_text_fragment_pending_review"
+      "quote": null,
+      "verification": "opened_metadata_only",
+      "review_disposition": "non_quote_fragment",
+      "review_note": "Le fragment est un titre de recueil dans la biographie, PDF p2 L42, pas un vers ni une déclaration."
     }
   ],
   "limits": []

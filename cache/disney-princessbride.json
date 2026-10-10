@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "disney-princessbride",
+    "url": "https://news.disney.com/princess-bride-disney-plus",
+    "title": "6 Iconic Moments From The Princess Bride",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:38:18.107208Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn234view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-50f7a99559178acb6c7bcbc5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-50f7a99559178acb6c7bcbc5/text_witness",
+      "excerpt_sha256": "6a6a1359605905bf7d84a2cf0ee41402372bd0e7cc6c0ebc9898ff1d6f5c6048"
+    },
+    {
+      "candidate_id": "w2-8aeb65a77fc264ea00efa2e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8aeb65a77fc264ea00efa2e4/text_witness",
+      "excerpt_sha256": "8f46255271667335d8515a5ad87a030b6c79d365d22585b085d595ab7d13ade5"
+    }
+  ]
+}

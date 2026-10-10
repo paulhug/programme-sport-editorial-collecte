@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "margolyes-prospect-brief",
+    "url": "https://www.prospectmagazine.co.uk/culture/64148/miriam-margolyes-i-call-myself-the-poor-mans-joanna-lumley",
+    "title": "Miriam Margolyes — Brief Encounter — Prospect",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:29:38.842079Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn202view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ff35d49359b451ce3b1d4fcf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff35d49359b451ce3b1d4fcf/text_witness",
+      "excerpt_sha256": "e8cefdb1c980bacd4b895d12997b1b76c48badfad7491ae11f308297ac2f6e69"
+    },
+    {
+      "candidate_id": "w2-100978e8adf7c0bc7b80a435",
+      "excerpt_pointer": "data/candidates.jsonl#w2-100978e8adf7c0bc7b80a435/text_witness",
+      "excerpt_sha256": "56b1d68104a3052345ee5cc4e7c9f0502fd3c093d02726a20c376325ae0831f2"
+    },
+    {
+      "candidate_id": "w2-b74fda58f1a401bd94a86f73",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b74fda58f1a401bd94a86f73/text_witness",
+      "excerpt_sha256": "4523b2e59264c970c2ced5f9e673ae7acc4e3da7249c5772e098e3ebac2740db"
+    }
+  ]
+}

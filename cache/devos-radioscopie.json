@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "devos-radioscopie",
+    "url": "https://www.radiofrance.com/les-editions/disque/raymond-devos-radioscopie",
+    "title": "Raymond Devos — Radioscopie",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:40:06.093854Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn246view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a502f57288548ba65b4ed665",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a502f57288548ba65b4ed665/text_witness",
+      "excerpt_sha256": "6649b798ed1fd74db0cb82a96368bb05e1ded25bee9775df2e5b0a0d2636d87b"
+    },
+    {
+      "candidate_id": "w2-5f4676ef3fff94622f80bb71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f4676ef3fff94622f80bb71/text_witness",
+      "excerpt_sha256": "eb94a95ff155624bf343cb9fd04d2a47b3d4847b4845e28849a0549f1b2b6b94"
+    }
+  ]
+}

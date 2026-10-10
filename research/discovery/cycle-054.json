@@ -1,0 +1,33 @@
+{
+  "cycle": 54,
+  "query": "George Best interview",
+  "collected_at": "2026-10-10T20:39:40.489Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "George Best remembered: The Best interview I never did with boyhood idol George | Belfast Telegraph",
+      "url": "https://www.belfasttelegraph.co.uk/sport/football/george-best-remembered-the-best-interview-i-never-did-with-boyhood-idol-george/a/118761225.html",
+      "retrieval_ref": "turn243search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    },
+    {
+      "title": "An Interview with George Best",
+      "url": "https://www.tswkarate.com/An-Interview-with-George-Best/",
+      "retrieval_ref": "turn244view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "The way to success has no short cuts",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

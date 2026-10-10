@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "nfb-animation",
+    "url": "https://blog.nfb.ca/blog/2015/03/20/12-principles-animation/",
+    "title": "12 Principles of Animation",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:37:02.148639Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn221view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1f52e3545e12dc19baf83014",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f52e3545e12dc19baf83014/text_witness",
+      "excerpt_sha256": "790541f4fa4a244e59606491093c33fd33b21555b43a177cf3a4809a4efd3499"
+    },
+    {
+      "candidate_id": "w2-ffbc2831386c759f212e02e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffbc2831386c759f212e02e5/text_witness",
+      "excerpt_sha256": "56df3bc97ded901157da6d9ce90e0d650e679cc50da3afd93b8a76bcdfacaef4"
+    }
+  ]
+}

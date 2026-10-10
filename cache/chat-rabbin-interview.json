@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "chat-rabbin-interview",
+    "url": "https://www.dargaud.com/actualites/interview-le-chat-du-rabbin-nous-dit-tout-photo",
+    "title": "Interview : Le Chat du Rabbin nous dit tout !",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:40:06.093829Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn246view0",
+    "note": "Entretien fictif éditorial ; pas une transcription attestée de l’album."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4ff045de258b8e08cbd93b29",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ff045de258b8e08cbd93b29/text_witness",
+      "excerpt_sha256": "b49a8c1bee8446b0d18ed2f6bcbbf41927210ab598f217181e9c7119dc2f1c81"
+    },
+    {
+      "candidate_id": "w2-718bc14c4fed156ce3ee9def",
+      "excerpt_pointer": "data/candidates.jsonl#w2-718bc14c4fed156ce3ee9def/text_witness",
+      "excerpt_sha256": "cc155037fdcdd0d6f0e691640865686358d0f37fdb24d953a662582f4a8e2825"
+    }
+  ]
+}

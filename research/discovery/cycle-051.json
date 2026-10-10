@@ -1,0 +1,39 @@
+{
+  "cycle": 51,
+  "query": "Persian proverb university",
+  "collected_at": "2026-10-10T20:36:40.486Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Persian Online – Grammar & Resources » Proverbs & Maxims",
+      "url": "https://sites.la.utexas.edu/persian_online_resources/proverbs/",
+      "retrieval_ref": "turn225view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Seek knowledge from the cradle to the grave.",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "Persian · Proverbs and Sayings · Kahibaro",
+      "url": "https://kahibaro.com/course/49-persian/3661-proverbs-and-sayings",
+      "retrieval_ref": "turn225view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Speech is silver, silence is golden",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

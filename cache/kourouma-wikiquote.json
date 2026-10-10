@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "kourouma-wikiquote",
+    "url": "https://fr.wikiquote.org/wiki/Ahmadou_Kourouma",
+    "title": "Ahmadou Kourouma — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:30:29.845431Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn204view1",
+    "note": "Aphorismes figurant dans un roman ; auteur de l’œuvre distingué de l’origine éventuelle des proverbes."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-80e8b32c88d3b97b2906c25c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80e8b32c88d3b97b2906c25c/text_witness",
+      "excerpt_sha256": "14725529c53c9705ce750ccea8b46c60717134feb5ed91899713ed9c981e7b2e"
+    },
+    {
+      "candidate_id": "w2-d7c1fbc803e2bc8b047ae850",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7c1fbc803e2bc8b047ae850/text_witness",
+      "excerpt_sha256": "cd56f10508de463450dc18e0330a13cca96ea007ee5b981c27339b5281106f97"
+    },
+    {
+      "candidate_id": "w2-f8161936d02be193bcd99c05",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f8161936d02be193bcd99c05/text_witness",
+      "excerpt_sha256": "23bb7d1244fc96a3589d3f83671e796b0a6bfc6f5d70d7c0c6bab03d0da21bf8"
+    }
+  ]
+}

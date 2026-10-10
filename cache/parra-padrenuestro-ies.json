@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "parra-padrenuestro-ies",
+    "url": "https://www.iespolitecnico.es/wp-content/uploads/2020/12/Padre-Nuestro.pdf",
+    "title": "Padre nuestro — fiche pédagogique IES Politécnico",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:27:36.520666Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn194view1",
+    "note": "Fiche scolaire secondaire ; titre de recueil dans la biographie exclu des pistes de citations."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7ed7a241a889b99962c54ef0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ed7a241a889b99962c54ef0/text_witness",
+      "excerpt_sha256": "d1ab28fe92dd335d0bc41d4bea3dd53b1c87a2c6450d3a9a6dc87d69a0269b72"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "lebowitz-qa",
+    "url": "https://www.theguardian.com/lifeandstyle/2022/jun/18/fran-lebowitz-happiest-realised-i-knew-how-to-read",
+    "title": "Fran Lebowitz — The Q&A",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:37:51.750562Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn230view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-25d0e2dd60ab4b895d084edf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25d0e2dd60ab4b895d084edf/text_witness",
+      "excerpt_sha256": "1e2a54b497452f4ff97c28dc3a1cd80ee5f959278bb354f7656ed411265c9032"
+    },
+    {
+      "candidate_id": "w2-c5617c80c482bb9068cc56e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5617c80c482bb9068cc56e9/text_witness",
+      "excerpt_sha256": "28428d1654a5b2c7daa433958dcf19333f083e4d9d0861b934f957b73382f7cd"
+    },
+    {
+      "candidate_id": "w2-f464339a5e516d01a6203427",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f464339a5e516d01a6203427/text_witness",
+      "excerpt_sha256": "4caaee839d2b35b69ec2515c14d1ade72846d23cb1d6951d9e2c187d90f3c2ee"
+    }
+  ]
+}

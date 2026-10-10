@@ -1,0 +1,39 @@
+{
+  "cycle": 44,
+  "query": "Amalia Rodrigues entrevista",
+  "collected_at": "2026-10-10T20:28:53.344Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Entrevista a Amália Rodrigues – RTP Arquivos",
+      "url": "https://arquivos.rtp.pt/conteudos/entrevista-a-amalia-rodrigues-4/",
+      "retrieval_ref": "turn200view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Entrevista a Amália Rodrigues – RTP Arquivos",
+      "url": "https://arquivos.rtp.pt/conteudos/entrevista-a-amalia-rodrigues/",
+      "retrieval_ref": "turn200view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

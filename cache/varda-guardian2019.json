@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "varda-guardian2019",
+    "url": "https://www.theguardian.com/film/2019/mar/29/agnes-varda-last-interview-i-fought-for-radical-cinema-all-my-life",
+    "title": "Agnès Varda — September 2018 conversation",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:39:04.340714Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn240view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e1174251f1afc287ee62e62f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e1174251f1afc287ee62e62f/text_witness",
+      "excerpt_sha256": "0a3dee69342da2ff374eeba7acd3ea3d0a24871647ae82d334781a51c8e4fa7c"
+    },
+    {
+      "candidate_id": "w2-0ee03cb43bae1f4500305c12",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ee03cb43bae1f4500305c12/text_witness",
+      "excerpt_sha256": "c203401d3f575abf88b3d5ced67cd70246acd0dd962b055aaf6ddf065b96b0a8"
+    }
+  ]
+}

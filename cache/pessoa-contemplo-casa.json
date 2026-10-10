@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pessoa-contemplo-casa",
+    "url": "https://www.casafernandopessoa.pt/pt/cfp/visita/museu/poemas-e-textos-escolhidos/portugues/fernando-pessoa/contemplo-o-que-nao-vejo",
+    "title": "Contemplo o que não vejo — Casa Fernando Pessoa",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:33:42.445968Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn217view0",
+    "note": "Reproduction institutionnelle d’après Poesia: 1931–1935 E Não Datada, Assírio & Alvim, 2006, p155 ; poème daté 7 septembre 1933."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1ecf58d20aa986fb128397b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ecf58d20aa986fb128397b3/text_witness",
+      "excerpt_sha256": "3a9eb6d08b9219553f4e6d367599a79fb56a5d75ea573b53b9356970455d94a6"
+    },
+    {
+      "candidate_id": "w2-1e5e1ce75125b0f7fd7f9d08",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e5e1ce75125b0f7fd7f9d08/text_witness",
+      "excerpt_sha256": "e0f2bbb95761750f6fec45c2ab254d0af9fd36b7ba65962cdf6cc7cfb668f008"
+    }
+  ]
+}

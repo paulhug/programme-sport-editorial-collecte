@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "leguin-publicbooks",
+    "url": "https://www.publicbooks.org/the-storys-where-i-go-an-interview-with-ursula-k-le-guin/",
+    "title": "The Story’s Where I Go — An Interview with Ursula K. Le Guin",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:38:18.107200Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn234view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8ddca8ba308cf6408d116cf1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ddca8ba308cf6408d116cf1/text_witness",
+      "excerpt_sha256": "8eaa834e72ad481c580be8d926321589fd343e0ef1f19297e88c6981ea672690"
+    },
+    {
+      "candidate_id": "w2-458ed1484b6be3d4deb98e34",
+      "excerpt_pointer": "data/candidates.jsonl#w2-458ed1484b6be3d4deb98e34/text_witness",
+      "excerpt_sha256": "1423971a9c31c0065d6ab0aa2ce149b16b9cb315b7b4eacf426a01b855bbd1d4"
+    }
+  ]
+}

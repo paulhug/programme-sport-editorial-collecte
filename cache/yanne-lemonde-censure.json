@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "yanne-lemonde-censure",
+    "url": "https://www.lemonde.fr/m-le-mag/article/2023/12/31/l-humour-c-etait-mieux-avant_6208506_4500055.html",
+    "title": "L’humour et la censure, « c’était mieux avant » ? — Le Monde",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:32:14.154610Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn211view2",
+    "note": "Témoin journalistique secondaire ; source historique citée, non écoutée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-46bf6da1d752b2aa285b42b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-46bf6da1d752b2aa285b42b3/text_witness",
+      "excerpt_sha256": "3ce79e2820e51dfae90b8c2088fcedcde4d8ba76ff6e9d3111a0059bdcf75478"
+    },
+    {
+      "candidate_id": "w2-acae6596a03e8364eb8f9df9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-acae6596a03e8364eb8f9df9/text_witness",
+      "excerpt_sha256": "d18675768b7f947a0415bce4f32b6f3a1e1116a38d72d65a507b36cd0a67a497"
+    }
+  ]
+}

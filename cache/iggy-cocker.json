@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "iggy-cocker",
+    "url": "https://www.theguardian.com/music/2015/apr/02/jarvis-cocker-meets-iggy-pop-bbc-6-music",
+    "title": "Jarvis Cocker meets Iggy Pop",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:38:39.021766Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn236view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a06201531de23837c2ee702c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a06201531de23837c2ee702c/text_witness",
+      "excerpt_sha256": "cf96caf0f7550111af40378dc82701be30ab9a5a075f537289d50131fbed100e"
+    }
+  ]
+}

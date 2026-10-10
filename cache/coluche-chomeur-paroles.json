@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "coluche-chomeur-paroles",
+    "url": "https://www.paroles.net/coluche/paroles-le-chomeur",
+    "title": "Le Chômeur — Coluche — Paroles.net",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:30:29.845461Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn207view0",
+    "note": "Témoin écrit secondaire d’un sketch, non d’une interview ; un court fragment de 10 mots."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2bffad5f6dc97deb3b5804fd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2bffad5f6dc97deb3b5804fd/text_witness",
+      "excerpt_sha256": "2aa71f3680969a6321e62c12b04d1a24ac9c17fe49e27afdcc4cc3e2a6f8ef90"
+    }
+  ]
+}

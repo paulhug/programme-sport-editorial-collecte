@@ -1,0 +1,35 @@
+{
+  "cycle": 42,
+  "query": "Batman animated quotes",
+  "collected_at": "2026-10-10T20:26:53.342Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Batman: The Animated Series (TV Series 1992–1995) - Quotes - IMDb",
+      "url": "https://www.imdb.com/title/tt0103359/quotes/",
+      "retrieval_ref": "turn192search0",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    },
+    {
+      "title": "Batman: The Animated Series - Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/Batman%3A_The_Animated_Series",
+      "retrieval_ref": "turn193view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only",
+      "review_disposition": "hypothetical_example_not_series_dialogue",
+      "review_note": "La phrase figure dans l’entretien de Paul Dini (L2286) comme exemple hypothétique d’angoisse de Superman ; ce n’est pas une réplique identifiée de la série Batman."
+    }
+  ],
+  "limits": []
+}

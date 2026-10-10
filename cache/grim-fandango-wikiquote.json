@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "grim-fandango-wikiquote",
+    "url": "https://en.wikiquote.org/wiki/Grim_Fandango",
+    "title": "Grim Fandango — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:32:14.154624Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn212view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-669a2801d133e46861e3ffc8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-669a2801d133e46861e3ffc8/text_witness",
+      "excerpt_sha256": "6d92b304f2d2c0d5d382c5c19ce5204869f2ecd72179b54afaf631b6614345a9"
+    },
+    {
+      "candidate_id": "w2-482d4c1439659135ad862502",
+      "excerpt_pointer": "data/candidates.jsonl#w2-482d4c1439659135ad862502/text_witness",
+      "excerpt_sha256": "32b98f7a05948a599be0042df07c494e5c331c88c2a0b544dc174a29b647b220"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cycle": 53,
+  "query": "Shrek quotes",
+  "collected_at": "2026-10-10T20:38:40.487Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Shrek (film) - Wikiquote, le recueil de citations libres",
+      "url": "https://fr.wikiquote.org/wiki/Shrek_%28film%29",
+      "retrieval_ref": "turn239view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Let's get some parfait,",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "Shrek (2001) - Citations - IMDb",
+      "url": "https://www.imdb.com/fr/title/tt0126029/quotes/",
+      "retrieval_ref": "turn238search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

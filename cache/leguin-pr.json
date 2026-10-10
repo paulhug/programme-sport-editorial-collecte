@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "leguin-pr",
+    "url": "https://www.theparisreview.org/interviews/6253/the-art-of-fiction-no-221-ursula-k-le-guin",
+    "title": "Ursula K. Le Guin, The Art of Fiction No. 221",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:38:18.107170Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn234view0",
+    "note": "Extrait public uniquement."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a9319d33985457ce719e0c99",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a9319d33985457ce719e0c99/text_witness",
+      "excerpt_sha256": "27abbf88bd6d8611dc2f4af507371810d7402924af3531cd830a67c922cb0a17"
+    },
+    {
+      "candidate_id": "w2-ca14f10954ef1525d81a0053",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca14f10954ef1525d81a0053/text_witness",
+      "excerpt_sha256": "01351e6c608f7950de9fa345c34d71088a6864163f474533e69009e62db9b672"
+    }
+  ]
+}

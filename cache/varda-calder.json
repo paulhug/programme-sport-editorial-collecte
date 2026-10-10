@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "varda-calder",
+    "url": "https://calder.org/bibliography/cahiers-dart-2015/agnes-varda-in-conversation-with-joan-simon/",
+    "title": "Agnès Varda in conversation with Joan Simon",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:39:04.340690Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn240view0",
+    "note": "Réédition de l’entretien Cahiers d’Art 2015 ; classement secondaire prudent du témoin, comprenant une phrase filmique rapportée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-526bad31b80194ed3d63871e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-526bad31b80194ed3d63871e/text_witness",
+      "excerpt_sha256": "0a240cc3f7924bb9da3dc21e359acb15b980897f287a3f512e12cafbc2f11269"
+    },
+    {
+      "candidate_id": "w2-954a1496468370af9314f9c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-954a1496468370af9314f9c9/text_witness",
+      "excerpt_sha256": "059dda26d7e73710f9de61dfc9fe48b0b33b45e648ff86c9d015ef52b6b505c7"
+    }
+  ]
+}

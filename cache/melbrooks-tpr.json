@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "melbrooks-tpr",
+    "url": "https://www.tpr.org/2026-01-23/mel-brooks-delights-in-mixing-horrible-taste-with-lavish-production-numbers",
+    "title": "Mel Brooks — Fresh Air archived interviews",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:40:56.638626Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn248view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-99585bd3458f4e101faee8df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-99585bd3458f4e101faee8df/text_witness",
+      "excerpt_sha256": "065a8dbd51259f886da2475707158c426805f312ba47c13877a03350e5c8dcf5"
+    }
+  ]
+}

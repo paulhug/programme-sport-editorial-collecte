@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "parra-peregrino-cvc",
+    "url": "https://cvc.cervantes.es/literatura/escritores/parra/antologia/peregrino.htm",
+    "title": "El peregrino — Nicanor Parra — Centro Virtual Cervantes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:27:36.520636Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn194view0",
+    "note": "Reproduction institutionnelle du poème de Poemas y antipoemas (1954), sans fac-similé de l’édition."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-84516fef0c406ae4bc1666a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-84516fef0c406ae4bc1666a8/text_witness",
+      "excerpt_sha256": "5074e302275f0287453cc6a41e2748b79fe07d8cdde1f8a22996b53862670f84"
+    },
+    {
+      "candidate_id": "w2-094f1005b0f67ff17b25d6a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-094f1005b0f67ff17b25d6a3/text_witness",
+      "excerpt_sha256": "224fb654450a55cac5a4d907786aff1da46ae449137279e7c909a5c672aed041"
+    }
+  ]
+}

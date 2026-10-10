@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pratchett-obs1999",
+    "url": "https://www.theguardian.com/books/1999/oct/24/fiction.terrypratchett",
+    "title": "The Books Interview — Terry Pratchett",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:39:44.503449Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn242view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cbd4a694a41fee892a20e63d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cbd4a694a41fee892a20e63d/text_witness",
+      "excerpt_sha256": "40e753bb2af1eaab19ef0c3977f11f83d7daa272cb32ab0d1daf1fafec06ea8b"
+    }
+  ]
+}

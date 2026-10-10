@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "waters-npr2017",
+    "url": "https://www.nprillinois.org/arts-life/2017-04-15/filmmaker-john-waters-on-how-to-make-trouble",
+    "title": "Filmmaker John Waters On How To Make Trouble",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:37:21.798737Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn228view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9d5b40085838491b833cb4fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d5b40085838491b833cb4fa/text_witness",
+      "excerpt_sha256": "8837e83c31c23b49a881f6327c79bbafae28f9fe351dd5116f6fdc4081774207"
+    },
+    {
+      "candidate_id": "w2-cdb1d41e15b41ffd22e0cdf9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cdb1d41e15b41ffd22e0cdf9/text_witness",
+      "excerpt_sha256": "7a8c8000b987ae020b663c9171a4e5a3164d848d307d99a10adbf190e4f78df8"
+    }
+  ]
+}

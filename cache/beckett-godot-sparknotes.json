@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "beckett-godot-sparknotes",
+    "url": "https://www.sparknotes.com/lit/godot/quotes/",
+    "title": "Waiting for Godot — Famous Quotes Explained — SparkNotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:28:07.956554Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn196view2",
+    "note": "Extraits visibles publiquement ; pas d’accès aux contenus réservés ni d’édition complète reproduite."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-546cf9a76eb6923528377c07",
+      "excerpt_pointer": "data/candidates.jsonl#w2-546cf9a76eb6923528377c07/text_witness",
+      "excerpt_sha256": "ef24f9f442982ab08c8b811eefc02b782dd0ed8fa7acd7fcd3301fda4ed56a96"
+    },
+    {
+      "candidate_id": "w2-4cab9437e3ce20d5c7e050ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cab9437e3ce20d5c7e050ca/text_witness",
+      "excerpt_sha256": "3624f26853043bf956d6dc05ab88448ef59caae242c98d0fc29b2f52ac45fce2"
+    }
+  ]
+}

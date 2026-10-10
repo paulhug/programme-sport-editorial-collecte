@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "herzog-animals-bfi",
+    "url": "https://www.bfi.org.uk/features/herzogs-ark",
+    "title": "What Werner Herzog says about animals",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:40:56.638595Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn248view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-42e1e0a221c58b3b1101b2a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42e1e0a221c58b3b1101b2a7/text_witness",
+      "excerpt_sha256": "686b39f3e7f62f7663fcbd6aed6eea0b08c72eb012995f6afc294e9d909642cd"
+    },
+    {
+      "candidate_id": "w2-56ea577f47f379bf6f624059",
+      "excerpt_pointer": "data/candidates.jsonl#w2-56ea577f47f379bf6f624059/text_witness",
+      "excerpt_sha256": "d9d9a9ee60d532ab44b5cba5713573dfe089f2ac323576e99c27827301f8b923"
+    }
+  ]
+}

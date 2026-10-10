@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "disney-yoda",
+    "url": "https://news.disney.com/best-yoda-quotes-of-all-time-according-to-you",
+    "title": "The Best Yoda Quotes of All Time, According to You",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:37:02.148648Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn221view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7c88806ce9cd613e65e700a9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c88806ce9cd613e65e700a9/text_witness",
+      "excerpt_sha256": "0e8f8f0f806e86cd49aeb06eb9e9ef9a360d4aaf17aaa2a4e30a9f315ae90a1a"
+    },
+    {
+      "candidate_id": "w2-50a6f79e5260bf56cd1fde52",
+      "excerpt_pointer": "data/candidates.jsonl#w2-50a6f79e5260bf56cd1fde52/text_witness",
+      "excerpt_sha256": "4f610fe08a821f551b199f5f7870ec391125b6572d3f53d93f04bff961cfafce"
+    }
+  ]
+}

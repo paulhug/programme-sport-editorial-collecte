@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "biles-tudum",
+    "url": "https://www.netflix.com/tudum/features/simone-biles-cover-story",
+    "title": "Simone Biles Rises Above",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:38:39.021787Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn236view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ec15124e9b2920d71e1fa7bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec15124e9b2920d71e1fa7bf/text_witness",
+      "excerpt_sha256": "ee5e3c715d30c3a7a4df39b3b0ad9f6bb79ccb9d86f3839777fcb1578d3188c8"
+    },
+    {
+      "candidate_id": "w2-b3411e313ef8b45988ecd8ae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3411e313ef8b45988ecd8ae/text_witness",
+      "excerpt_sha256": "c4b4b452f2aadccbfaf93dab310f1c2679121edb436f6a55bc8d23a0c4e914a6"
+    }
+  ]
+}

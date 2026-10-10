@@ -1,0 +1,39 @@
+{
+  "cycle": 48,
+  "query": "Marie Curie letters archive",
+  "collected_at": "2026-10-10T20:32:53.348Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Les cahiers de Marie Curie conservés à la BnF sont-ils radioactifs ? | BnF - Site institutionnel",
+      "url": "https://www.bnf.fr/fr/les-cahiers-de-marie-curie-conserves-la-bnf-sont-ils-radioactifs",
+      "retrieval_ref": "turn216view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Letter from Marie Curie , 1911 | Guides to Institute Records and Manuscript Collections",
+      "url": "https://guides.archives.rpi.edu/repositories/2/archival_objects/2103",
+      "retrieval_ref": "turn216view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

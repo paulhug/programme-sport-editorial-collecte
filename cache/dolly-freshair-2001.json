@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "dolly-freshair-2001",
+    "url": "https://freshairarchive.org/segments/dolly-parton-fresh-air-interview",
+    "title": "Dolly Parton — Fresh Air — Terry Gross",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:32:14.154529Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn212view1",
+    "note": "Entretien de 2001 rediffusé le 6 septembre 2010 ; passages parlés distingués des extraits chantés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-15d698fda171888f0ca6980d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-15d698fda171888f0ca6980d/text_witness",
+      "excerpt_sha256": "3e0d6a5b2e77f53f27cac56975b123df06423833e1f45bec1bad9d39e4d22a40"
+    }
+  ]
+}

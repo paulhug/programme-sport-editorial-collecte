@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "psychonauts-wikiquote",
+    "url": "https://en.wikiquote.org/wiki/Psychonauts",
+    "title": "Psychonauts — Wikiquote, oldid 3927200",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:28:07.956546Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn196view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d7cdc73fd21cf4859eb62480",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7cdc73fd21cf4859eb62480/text_witness",
+      "excerpt_sha256": "a2aa53866fe16877421ce57afbaca4c7e2f47e4ae5915cf969724c7f950b3f7b"
+    },
+    {
+      "candidate_id": "w2-de986a88cfca6526e77f7432",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de986a88cfca6526e77f7432/text_witness",
+      "excerpt_sha256": "f339b0dfc6feb0b8e2202ed7b75419626e09cf32946fc6b852d14eacb4bdd89e"
+    }
+  ]
+}
