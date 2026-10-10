@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "classe-americaine-fr-wq",
+    "url": "https://fr.wikiquote.org/wiki/La_Classe_am%C3%A9ricaine",
+    "title": "La Classe américaine — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:19:25.374708Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn534view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-393c85bc1a71b03aa740809c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-393c85bc1a71b03aa740809c/text_witness",
+      "excerpt_sha256": "20b805a1c5afe28b51323f3d209eb02e3108a755b3031c87184f0ad664df4f5a"
+    },
+    {
+      "candidate_id": "w2-5b58098d1b140f7e03526766",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b58098d1b140f7e03526766/text_witness",
+      "excerpt_sha256": "8a251f60fdcd55edbc776358f29f8fc789689df93c5d949714f6444acf589e11"
+    }
+  ]
+}

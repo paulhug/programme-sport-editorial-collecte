@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pippi-estate-en",
+    "url": "https://www.astridlindgren.com/gb/astrid-lindgren-citat-mugg-hur-ska-jag-kunna-veta-det-112668",
+    "title": "Pippi — citations commerciales du détenteur des droits",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:26:51.677482Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn552view0",
+    "note": "Rendus anglais publiés par Astrid Lindgren Company ; éditions et traducteurs non indiqués."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4463420a44cab81004c0e380",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4463420a44cab81004c0e380/text_witness",
+      "excerpt_sha256": "7e3f104d10e038ea0201410cc765cee1e5bf890fe57f85cf50cbdf85bd6db522"
+    },
+    {
+      "candidate_id": "w2-2497c6c67c8e291c45a24500",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2497c6c67c8e291c45a24500/text_witness",
+      "excerpt_sha256": "92049a8d62640fa3e0e1361e665dc07b9e620d36d16c369e415bae83c8c9bfc1"
+    }
+  ]
+}

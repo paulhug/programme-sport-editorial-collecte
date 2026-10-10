@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "day-tentacle-wq",
+    "url": "https://en.wikiquote.org/wiki/Day_of_the_Tentacle",
+    "title": "Day of the Tentacle — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:21:50.402463Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn543view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c0e3cfcb492b0bb8c2675795",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c0e3cfcb492b0bb8c2675795/text_witness",
+      "excerpt_sha256": "3f836ea87925e769d90d9f1ba494dd9636d0dc8812e698c731816a9ad2b3f394"
+    },
+    {
+      "candidate_id": "w2-a4988c807358a305b2529f8a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4988c807358a305b2529f8a/text_witness",
+      "excerpt_sha256": "a7930895338024770f9a9c5a0bda5ba8d78f01c2257eefd9466526c1a7aa20ca"
+    },
+    {
+      "candidate_id": "w2-e7f072a0bd1e14764d14538f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e7f072a0bd1e14764d14538f/text_witness",
+      "excerpt_sha256": "b16b49227e70cfe771d30e0e02f9b76fae5378ec150b79212911468d09a41942"
+    }
+  ]
+}

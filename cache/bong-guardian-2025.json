@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "bong-guardian-2025",
+    "url": "https://www.theguardian.com/film/2025/feb/22/bong-joon-ho-interview-mickey-17-robert-pattinson-parasite-okja",
+    "title": "Bong Joon Ho — entretien Guardian autour de Mickey 17",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:22:40.182515Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn545view3",
+    "note": "22 février 2025 ; conversation via l’interprète Sharon Choi, mention explicite de la source."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9d81ea66a3d5759d48bbd95e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d81ea66a3d5759d48bbd95e/text_witness",
+      "excerpt_sha256": "4769f7589d8e4b1edfdd8b34fe304e2562731438ee77b8ae60423ca4aae8f0e7"
+    }
+  ]
+}

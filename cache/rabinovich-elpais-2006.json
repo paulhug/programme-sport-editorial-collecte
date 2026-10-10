@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "rabinovich-elpais-2006",
+    "url": "https://elpais.com/diario/2006/08/22/revistaverano/1156197634_850215.html",
+    "title": "Rabinovich: Ser solemne me suena desafinado",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:22:40.182498Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn545view1",
+    "note": "Entretien Juan Carlos Ortega, 22 août 2006."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3df28d7aee84082a9a10865d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3df28d7aee84082a9a10865d/text_witness",
+      "excerpt_sha256": "f4b33d5d2d3dad372d82afae14ed9e445f2462af8b4f0846b145d0cc6ebc3c4f"
+    },
+    {
+      "candidate_id": "w2-c73737cae2eb95d06b173772",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c73737cae2eb95d06b173772/text_witness",
+      "excerpt_sha256": "46f15e0c7bd122a7eab1b795e2e1424b1fb2a54ecfe2f1f924525349b592b6c7"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "early-tci-2018",
+    "url": "https://thecreativeindependent.com/people/comedian-john-early-on-learning-how-to-calm-the-fuck-down/",
+    "title": "John Early on learning how to calm the fuck down",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:21:05.706394Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn540view0",
+    "note": "Conversation avec Hannah Street Elliott, 17 juillet 2018."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2a9a451606501b390e6e3d49",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a9a451606501b390e6e3d49/text_witness",
+      "excerpt_sha256": "8683da2e33ac485c75f01c0509c8caf143751c92764413a3b9b3051d41efa87b"
+    },
+    {
+      "candidate_id": "w2-eb7f38701d8f253ecaba7f41",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb7f38701d8f253ecaba7f41/text_witness",
+      "excerpt_sha256": "70f7216cb6ab869082e29071dc3c2387091831e7b6c5d356f7e134ece2246552"
+    },
+    {
+      "candidate_id": "w2-f0ab346f00d4ee367bee6071",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f0ab346f00d4ee367bee6071/text_witness",
+      "excerpt_sha256": "1b974e98a8f9d0ef5d08fbfb3f7a5b844aa656913c54b52978f9067a75e72a9d"
+    }
+  ]
+}

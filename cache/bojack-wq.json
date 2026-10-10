@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bojack-wq",
+    "url": "https://en.wikiquote.org/wiki/BoJack_Horseman",
+    "title": "BoJack Horseman — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:21:50.402430Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn543view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2a23630f3c7fe657dfd1824b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a23630f3c7fe657dfd1824b/text_witness",
+      "excerpt_sha256": "aa224eed552979a467483c34a6847d5995174e542ee8037b9e8de998de4685b0"
+    },
+    {
+      "candidate_id": "w2-baf0db8632218855c3269057",
+      "excerpt_pointer": "data/candidates.jsonl#w2-baf0db8632218855c3269057/text_witness",
+      "excerpt_sha256": "8c258e0380756a70ef79c53486fedd578935c29fb417e4bc5ccc68559de5f4f5"
+    }
+  ]
+}

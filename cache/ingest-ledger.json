@@ -2995,5 +2995,187 @@
       "cf9e35840ed892ea3175e19ce360ec78d5d4e3a3206314ce4cc22d6e68b393db",
       "72bb476b950d0cdeb297ae24cad3a5202cc5f0b329823b42d769d5525e720c45"
     ]
+  },
+  "chavela-elpais-2009": {
+    "quoted_words": 18,
+    "processed": [
+      "c674ea09abe605cc66c93b5a34b4dc0039319aff098054973249d599f1c00607",
+      "9934c0bd4ddbe2c3835c6b84f05dbf9d9eeb1c1172df5628880f358cb8e8a2b4",
+      "8ca14079934dc47afb2c536f4512571198e88cea80e70a9f78b6c36d974237f8"
+    ]
+  },
+  "milla-fifa-2016": {
+    "quoted_words": 15,
+    "processed": [
+      "d86f14ecbcac66b1017cfc9398a347d49b5ba5a73356dbb2402dbfe0dee9da89"
+    ]
+  },
+  "zoolander-wq": {
+    "quoted_words": 21,
+    "processed": [
+      "1d46723b5ea144a02eb72ceb4a203707767d819662b234c1f6ab95e4c32f960c",
+      "8f2b961c9e5e49ee3d5f1bb56027d5b1450a6c3ce6f9b956502532b169f926c1",
+      "9b5c6ef0aa50389088fabb6355500f54f3464d49416b8b3495a8993d9288f4cb"
+    ]
+  },
+  "classe-americaine-fr-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "16b496ddaafb8417ba65920257f61f8a1c04fac7c82abeb619c3e47f0ff6c38d",
+      "8f64427e0fd59c8f516478a1b02985942ff406ceb539d7cd4c18d51cfbe40990",
+      "2d418391790a5e70bec59a3aa3e7f5a8ed3b45a71468f17bc6fc47c64473b706"
+    ]
+  },
+  "toast-london-wq": {
+    "quoted_words": 20,
+    "processed": [
+      "a4754ed459a1854d9cbc3b5e2bc414d4c69030df479dd5a4e96c65568f4617ff",
+      "712272aa53586914cbfab21020bc308e7c4e76482d007feccda0931a40b9e5d8",
+      "b67793c63eb4db186a9a8b8a62725b9145b807dd5a56f4c121f90499644ef548"
+    ]
+  },
+  "mighty-boosh-wq": {
+    "quoted_words": 21,
+    "processed": [
+      "4f7f9aff6e7aa43397804e9be0319decdccd44223b1f31da8cb4a6ec506c04e7",
+      "c1a39bb52e12f50c8c7b027dda7803e0054711f95d5da39615c477c6eb8d41f2",
+      "7f082a563d7f3114d71567b3d430e4a1ef25d184fa5db9f6e8c8ec26d9ea2867"
+    ]
+  },
+  "compadecida-gshow": {
+    "quoted_words": 15,
+    "processed": [
+      "c72d968ee7abac39614487cfc430e19fca861c27fa013aef6872745354846860",
+      "3150d2863e4357f0531179ae0ef215b2bb9322d677f1c24c5282a5f6f567cf6b"
+    ]
+  },
+  "formiga-noticia-preta-2019": {
+    "quoted_words": 21,
+    "processed": [
+      "5a21ba5088244452e6e07d4c6432559e94a6b0c7527189ab2eda1d8df98b1eb1",
+      "34d107bff0ebb6030e3b65eaa3d47d921bdbbe5ec026ae5b81ea1b72e537a29d"
+    ]
+  },
+  "early-tci-2018": {
+    "quoted_words": 18,
+    "processed": [
+      "c7e0d7813acfedb13089674cc93f453580403f55d1ed5f48a21d70b94cb5644f",
+      "926b3c09f8642fdb08e769ea3319c804e280646bd7894f2f59d2879bc3aa5970",
+      "4d5225f39ff41b27555878c909ef2ff090912e24b9bc03cec9be6f0b929e3ca0"
+    ]
+  },
+  "bell-naked-2024": {
+    "quoted_words": 19,
+    "processed": [
+      "aca284480c2b8bd88376aa29340e7fed3fb2662d9005e330a74ac251bdce5eaf",
+      "2b4b56b0fec6ab7bf44b3f45aea895e5ea9cc6749fc189c3bcf490bec338ede4"
+    ]
+  },
+  "peep-show-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "471becc9055995cca2a0245b3ba41f5bcfa7192a1f326dbcf715e691173d387b",
+      "31e05f03a710d2095ef221a67fb66875cdb9980ce5eb2b42cddc0e11b50b1873"
+    ]
+  },
+  "bojack-wq": {
+    "quoted_words": 20,
+    "processed": [
+      "b369171884ec61f93e4fc2f596351f90ad97fdb531baa7dbc62f26bffdce2589",
+      "49f68853036619a750c83ae4d640a8776e2059a57f905147c25430968f5445a5"
+    ]
+  },
+  "dac-fr-wq": {
+    "quoted_words": 24,
+    "processed": [
+      "f8927e0f19c30a67b9c4abfdc77fb7d9df75a62033a84dd4d4c1eae21d6092cc",
+      "5713525dda0d00e2a84d7bfa3050e3349d9103b6341c04647eeb8537233e55d7"
+    ]
+  },
+  "day-tentacle-wq": {
+    "quoted_words": 19,
+    "processed": [
+      "07c598256767d7bf4e04fc3b24bb67d55647c32c2f2c1e98f9151d3e8b9cd87e",
+      "5aaededcf202e1b51ffd30a6832f30b6196097e083894355fae45ba9a5b7cb4c",
+      "7dff162b436560160e7d77e64b0ee38bb1eeb2e8bcb5dbae1649118b845bfd99"
+    ]
+  },
+  "tinariwen-popnews-2009": {
+    "quoted_words": 24,
+    "processed": [
+      "8286fddfe459e2f37c994c63f8bd6fffc774a722dd8efa8a11257f389204121e",
+      "ff4957e1de7fb04e2cb6cee600adb056ba5c7a6bc877920fd3018614f53c106a"
+    ]
+  },
+  "rabinovich-elpais-2006": {
+    "quoted_words": 20,
+    "processed": [
+      "ec0e8abd28524391f85b24cfdda6ded5e24c5b7bf757d0ddd487dc218fc7e1a4",
+      "303b5bfcca8319592036e0e5b04ce4d40decd37b9c18211e656e95c66c056d4e"
+    ]
+  },
+  "bong-filmcomment-2014": {
+    "quoted_words": 17,
+    "processed": [
+      "45b79666b4526a9f17b9414011e7a5d630a929ed81daa45b35672156668a8b60",
+      "8ef47d8c4e892c8be4c2ccae50a23da07c7d1f4f1a8418a305241bd10927979b"
+    ]
+  },
+  "bong-guardian-2025": {
+    "quoted_words": 16,
+    "processed": [
+      "ab26543c1bbba7f12d14e87e83937db6723aea6b8dec2cc1be470b31075b48e0"
+    ]
+  },
+  "addams-1991-wq": {
+    "quoted_words": 16,
+    "processed": [
+      "d492e27cffb3deee0eefca692d35d1a6f6fabd851bc9e2c2ef265d5da2c78a62",
+      "d4f8661e88b6c9650633f132c161d0631f617e2330f443d3d6cf50af26c0fe89",
+      "bfc0dc83683eb3dff0d3aaef746d6cd59b5b6dc843760d7b7b6f6f6f7d1fea74"
+    ]
+  },
+  "furax-radio-wq": {
+    "quoted_words": 19,
+    "processed": [
+      "ad90dd9a84e49f2d337393757edaf9b844476896cfc5f766e58afbc958131cfa",
+      "f9123d4728a678e0c7c9eb5923227b753179b8f5d620ae38e223e08c91b97f58",
+      "2579327b54a9f531ca66c9724fdfba01bf5a69f54e6c94a96715779ea4812eba"
+    ]
+  },
+  "madicken-estate-sv": {
+    "quoted_words": 9,
+    "processed": [
+      "9eb2672fee2a7f497e56c9cb1344c1aae4a23899de9ddbe4f8a9ce8f31396933"
+    ]
+  },
+  "isle-dogs-wq": {
+    "quoted_words": 17,
+    "processed": [
+      "2dd5285747dede11e4946e7ddcca538626111172b7548fcca076f698017cf412",
+      "d60c94b03adeb932d436c5a067eeb779c9af33e342f0bf045a66e606062ffe33",
+      "8fb1496b52a35aa2089e377a4576ad037de1c7e58d0d4eda9eaf9f3c30387450"
+    ]
+  },
+  "pippi-estate-en": {
+    "quoted_words": 21,
+    "processed": [
+      "a77773c754acd5dac12d249f8d3f4d5c0a837154df5892f945b62f45d45d2246",
+      "5afad0ce7d10e800284723df9fd01b4b922a51c8acc67dda61115fd6fbb2c766"
+    ]
+  },
+  "bjork-tci-fr-2016": {
+    "quoted_words": 24,
+    "processed": [
+      "6386b10844b838ffcdb76fa6f78a8bdb0380d37e23eb94c915ef0f4f1f6e62b6",
+      "d9b5fd741012dff4f71bf74c1b57492b0f6a5f2bb843797b5199f0980be7e759"
+    ]
+  },
+  "karunatilaka-pen-2022": {
+    "quoted_words": 23,
+    "processed": [
+      "c134faaaf4235b9d1376ea0834ad764ab690b80ea92056ab0188d81922de8ee2",
+      "175b0333fa46cdab6336008a4f763f6e8476d7ea69d548f8aa088c65b8b7ac38"
+    ]
   }
 }

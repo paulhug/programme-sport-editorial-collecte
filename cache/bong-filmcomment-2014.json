@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bong-filmcomment-2014",
+    "url": "https://www.filmcomment.com/interview-bong-joon-ho/",
+    "title": "Interview: Bong Joon Ho — Film Comment",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:22:40.182507Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn545view2",
+    "note": "Entretien David Gregory Lawson, numéro mai–juin 2014 ; présence d’un traducteur mentionnée dans l’entretien. Texte accessible par ouverture web normale."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2c7d0366d33ba960269ece71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2c7d0366d33ba960269ece71/text_witness",
+      "excerpt_sha256": "207f8b844030426ffa01242a1cb658f6b128fcc9826a00f7f15047907cfafcc0"
+    },
+    {
+      "candidate_id": "w2-1a3887968d6ecab9e2ba7afb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a3887968d6ecab9e2ba7afb/text_witness",
+      "excerpt_sha256": "1a6ecb8ee79aa1b1ef159d6a69e23ae4258bc703fc6d584fe838ad0f636350cb"
+    }
+  ]
+}

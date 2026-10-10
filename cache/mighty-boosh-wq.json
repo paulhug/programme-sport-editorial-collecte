@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "mighty-boosh-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Mighty_Boosh_(TV_series)",
+    "title": "The Mighty Boosh — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:20:12.941455Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn536view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-167d8d4f667f339c8acc4b35",
+      "excerpt_pointer": "data/candidates.jsonl#w2-167d8d4f667f339c8acc4b35/text_witness",
+      "excerpt_sha256": "cb1910259e13c06c85db2846a6046982b6d09aac4087ea726fd97779f21be690"
+    },
+    {
+      "candidate_id": "w2-7c7c77e90f482b190d2a3075",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c7c77e90f482b190d2a3075/text_witness",
+      "excerpt_sha256": "e472486a9bd88f97cfeb590e660656f0c4fb99c82e0471fbf4efc725b353381b"
+    },
+    {
+      "candidate_id": "w2-ebe0e72e1d5999039c544616",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ebe0e72e1d5999039c544616/text_witness",
+      "excerpt_sha256": "0014f6dea498468d136e628a43971875a2f917536353a188a2babb22c71efd71"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "formiga-noticia-preta-2019",
+    "url": "https://noticiapreta.com.br/exclusivo-formiga-fala-sobre-copa-na-franca-selecao-brasileira-futebol-feminino-e-racismo/",
+    "title": "Formiga — entretien Notícia Preta",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:21:05.706386Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn540view1",
+    "note": "Entretien 4P, signé Cipriano Jr ; page datée juin 2019 avec contenu évoquant des rencontres plus tardives du tournoi, signe possible de mise à jour non indiquée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5c8e5c7115ebf77d9aaa2a45",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c8e5c7115ebf77d9aaa2a45/text_witness",
+      "excerpt_sha256": "bf2c312e5502e782bf7ab36569b2ddccb165d7082aa960927cc07c57cb842957"
+    },
+    {
+      "candidate_id": "w2-495a2c84e525b779d881eeae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-495a2c84e525b779d881eeae/text_witness",
+      "excerpt_sha256": "11b34a8549e406f4a6791faf8736539421e5746ddc45a562c0297dc1ca1ec2cd"
+    }
+  ]
+}

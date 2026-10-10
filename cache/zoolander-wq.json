@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "zoolander-wq",
+    "url": "https://en.wikiquote.org/wiki/Zoolander",
+    "title": "Zoolander — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:19:25.374698Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn534view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6e6d03937ddb05545e02eb1b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e6d03937ddb05545e02eb1b/text_witness",
+      "excerpt_sha256": "4946b35044b9a8cab92120e38d001fcfb7b9ec6442c6eaab634a268453c88a4c"
+    },
+    {
+      "candidate_id": "w2-2a1585d1fc083c27acd35ff1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a1585d1fc083c27acd35ff1/text_witness",
+      "excerpt_sha256": "43b4acbcc652a29fa55b90e30c3226477c37bf8d2f5eeeec408fa398539a18ed"
+    },
+    {
+      "candidate_id": "w2-3f03e7e9085a9759be8113f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f03e7e9085a9759be8113f5/text_witness",
+      "excerpt_sha256": "c0f1ac1c57386a2634e9a52513f7c8b440468cf79e8dcbfba3b587564b20e58d"
+    }
+  ]
+}

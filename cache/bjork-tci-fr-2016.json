@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bjork-tci-fr-2016",
+    "url": "https://thecreativeindependent.com/translations/bjork-revient-sur-la-nature-et-la-technologie/",
+    "title": "Björk revient sur la nature et la technologie — The Creative Independent",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:26:51.677506Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn555view0",
+    "note": "Traduction française publiée d’une conversation téléphonique avec Brandon Stosuy, 27 septembre 2016 ; traducteur non identifié."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c3f199946550c41f8005ba06",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3f199946550c41f8005ba06/text_witness",
+      "excerpt_sha256": "7de6f7846d0ad572d71fbe8336a293979e23a965373a1aee174ea71161565b55"
+    },
+    {
+      "candidate_id": "w2-14ae3b1def6552ba49b05112",
+      "excerpt_pointer": "data/candidates.jsonl#w2-14ae3b1def6552ba49b05112/text_witness",
+      "excerpt_sha256": "9ad0275f5e9d6b937711b0e3b8a630e973c5c3e0881da66807e93f5365c0f8cd"
+    }
+  ]
+}

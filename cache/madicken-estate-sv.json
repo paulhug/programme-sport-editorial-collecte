@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "madicken-estate-sv",
+    "url": "https://www.astridlindgren.com/se/shop/karaktarer/madicken",
+    "title": "Madicken — citation sur le site Astrid Lindgren Company",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:24:09.525911Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn549view0",
+    "note": "Citation suédoise attribuée à Lisabet dans Madicken par le site du détenteur des droits ; notice commerciale, pas une page numérisée du livre."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cd2b1756312ecf221e72408a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cd2b1756312ecf221e72408a/text_witness",
+      "excerpt_sha256": "6941b1147e6709b67471142e24014875bc7f01e54287182685ffdcc6936dad32"
+    }
+  ]
+}

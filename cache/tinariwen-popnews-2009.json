@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tinariwen-popnews-2009",
+    "url": "https://www.popnews.com/2009/12/21/tinariwen-interview/",
+    "title": "Tinariwen — entretien POPnews",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:22:40.182472Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn545view0",
+    "note": "Entretien Mickaël Choisi avec Alhousseini ag Abdoulahi (nom tel que donné par la source), publié le 21 décembre 2009 ; langue de conversation non explicitée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c54375b4938c73db6b79eb5c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c54375b4938c73db6b79eb5c/text_witness",
+      "excerpt_sha256": "ce68915eac9fe12671fbfdddf991dd0c7e3ba1a51a0aca7e01a9b2b272deccb9"
+    },
+    {
+      "candidate_id": "w2-9a5a86e2a68d099e1e1bd628",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a5a86e2a68d099e1e1bd628/text_witness",
+      "excerpt_sha256": "6cdb5d61c97b891f886d17b045eb3570f768dd2298204f12d510e15bf61db24b"
+    }
+  ]
+}

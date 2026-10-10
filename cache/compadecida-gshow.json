@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "compadecida-gshow",
+    "url": "https://gshow.globo.com/cultura-pop/filmes/colunista/o-auto-da-compadecida-2-revisita-icone-do-selton-mello-verso.ghtml",
+    "title": "O Auto da Compadecida 2 revisita ícone do Selton Mello-Verso",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:21:05.706362Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn538view0",
+    "note": "Chronique Ronald Villardo rappelant les répliques du premier film ; locuteur individuel non indiqué pour chaque phrase."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0ca86624e75a70bfdcc30a56",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ca86624e75a70bfdcc30a56/text_witness",
+      "excerpt_sha256": "1f488bc1b418ada737b4639e8ee790e2d5fe93976e7f74d5a9438dae50762f0f"
+    },
+    {
+      "candidate_id": "w2-b022822d0848a684590eea10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b022822d0848a684590eea10/text_witness",
+      "excerpt_sha256": "2d9dcd1198111d376dac6da5e76162edc1634b639a07e418f111330789d05f2f"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bell-naked-2024",
+    "url": "https://www.thenakedscientists.com/articles/interviews/jocelyn-bell-burnell-mystery-gravitational-waves",
+    "title": "Jocelyn Bell Burnell: The mystery of gravitational waves",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:21:05.706403Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn540view2",
+    "note": "Transcription publiée le 10 décembre 2024 ; intervenants Jocelyn et Chris."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-607a3d428b800e73757d1506",
+      "excerpt_pointer": "data/candidates.jsonl#w2-607a3d428b800e73757d1506/text_witness",
+      "excerpt_sha256": "a3fd903f6f2dfba68c7a93e68e37ca0f09fe6377726aefa9db4b03bc936cb679"
+    },
+    {
+      "candidate_id": "w2-42f021cfaba7cf53a206628f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42f021cfaba7cf53a206628f/text_witness",
+      "excerpt_sha256": "ad449fd8a088c432bbe93d4d05c236eb53cf7e58fc3870739970bc91c58f5347"
+    }
+  ]
+}

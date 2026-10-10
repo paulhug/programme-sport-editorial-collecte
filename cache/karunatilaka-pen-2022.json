@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "karunatilaka-pen-2022",
+    "url": "https://pentransmissions.com/2022/12/20/the-third-one-might-not-take-as-long-an-interview-with-shehan-karunatilaka/",
+    "title": "The Third One Might Not Take as Long — PEN Transmissions",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:26:51.677521Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn556view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b35dd96272b887aadd031e53",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b35dd96272b887aadd031e53/text_witness",
+      "excerpt_sha256": "ffaa11c577da3f698a45d41feebf483046f53cb2daf1189f879db308bd8f4653"
+    },
+    {
+      "candidate_id": "w2-79cf8dd6e1f91a22514b0793",
+      "excerpt_pointer": "data/candidates.jsonl#w2-79cf8dd6e1f91a22514b0793/text_witness",
+      "excerpt_sha256": "12ce336a9933cb27ae478462aff859a850db955d79a8ee40e23412f6e115a091"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "peep-show-wq",
+    "url": "https://en.wikiquote.org/wiki/Peep_Show",
+    "title": "Peep Show — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:21:05.706409Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn540view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33db1913d43529233e7a51c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33db1913d43529233e7a51c5/text_witness",
+      "excerpt_sha256": "dab5c2c934486e54c11bc97e4cb53ddf18da2dbf02ae52fd3dcb84872a883bc8"
+    },
+    {
+      "candidate_id": "w2-98800367112ad805c55f675f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98800367112ad805c55f675f/text_witness",
+      "excerpt_sha256": "9b9307316e32bce00ef4f3852b2dcb8e66964ad9e402e0b386f1d1a32c6f8a8c"
+    }
+  ]
+}

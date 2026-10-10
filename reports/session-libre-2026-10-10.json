@@ -5,18 +5,18 @@
   "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
   "baseline_candidates": 319,
   "baseline_rejected_duplicates": 26,
-  "elapsed_minutes_at_checkpoint": 76.9507,
-  "candidates": 852,
-  "new_candidates": 533,
-  "opened_text_proofs": 850,
-  "new_opened_text_proofs": 533,
-  "primary": 374,
-  "secondary": 476,
-  "rejected_duplicates": 34,
-  "new_rejected_duplicates": 8,
-  "distinct_source_urls": 410,
-  "source_manifest_entries": 426,
-  "next_lot": "142",
+  "elapsed_minutes_at_checkpoint": 85.8013,
+  "candidates": 907,
+  "new_candidates": 588,
+  "opened_text_proofs": 905,
+  "new_opened_text_proofs": 588,
+  "primary": 398,
+  "secondary": 507,
+  "rejected_duplicates": 36,
+  "new_rejected_duplicates": 10,
+  "distinct_source_urls": 435,
+  "source_manifest_entries": 451,
+  "next_lot": "150",
   "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
   "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
   "limits": [
@@ -138,6 +138,16 @@
       "url": "https://www.voicemag.uk/interview/2858/interview-with-julio-torres",
       "ref": "turn525view1",
       "state": "access_challenge_no_usable_text"
+    },
+    {
+      "url": "https://www.imdb.com/pt/title/tt0271383/quotes/",
+      "ref": "turn536view2",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://www.astridlindgren.com/gb/quotes",
+      "ref": "turn547view2",
+      "state": "dynamic_page_no_quote_text"
     }
   ],
   "budget_skips_this_session": [
@@ -170,6 +180,12 @@
       "url": "https://en.wikiquote.org/wiki/Lilo_&_Stitch",
       "ref": "turn514view2",
       "reason": "Écart de qualité : didascalies manifestement anormales dans le témoin communautaire (L257 notamment). Authenticité insuffisante ; aucun extrait ingéré."
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Kubo_and_the_Two_Strings",
+      "ref": "turn555view2",
+      "state": "quality_skip",
+      "reason": "Texte altéré : indications étrangères au film (« 165 minutes later logo », chanson Best of Friends) et formulations corrompues. Aucun candidat extrait de cette page."
     }
   ],
   "publication_reference": "Commit contenant ce fichier, dans main."

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "milla-fifa-2016",
+    "url": "https://inside.fifa.com/es/tournaments/mens/worldcup/1990italy/news/cuando-rene-encontro-a-roger-2764308",
+    "title": "Cuando René encontró a Roger",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:19:25.374691Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn533view0",
+    "note": "Récit FIFA du 8 février 2016 rapportant des propos rétrospectifs ; entretien et langue d’origine non identifiés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-59a7dfdbb5b3f96260b97815",
+      "excerpt_pointer": "data/candidates.jsonl#w2-59a7dfdbb5b3f96260b97815/text_witness",
+      "excerpt_sha256": "796c79f7449c6f18d8fd12a4351765393068f99e5bf2434d4944bfb5f7d26997"
+    }
+  ]
+}

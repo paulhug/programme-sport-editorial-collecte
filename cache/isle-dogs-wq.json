@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "isle-dogs-wq",
+    "url": "https://en.wikiquote.org/wiki/Isle_of_Dogs_(film)",
+    "title": "Isle of Dogs — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:24:09.525932Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn551view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dacff05f2872f1409b7c7679",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dacff05f2872f1409b7c7679/text_witness",
+      "excerpt_sha256": "57d2789d5a8b8abf906529d39137b3d958853b9cf614dc1f54dc728c51afe016"
+    },
+    {
+      "candidate_id": "w2-cacb520977d890a50ba1c595",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cacb520977d890a50ba1c595/text_witness",
+      "excerpt_sha256": "01c63163aba1933a3e4ee2a6bfd6f598b081af91dbcdcc7a8b3100cd533f9b11"
+    },
+    {
+      "candidate_id": "w2-f79c5b14a62f47ca1ee42e03",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f79c5b14a62f47ca1ee42e03/text_witness",
+      "excerpt_sha256": "c514ad9efec8011a89005763534de5ee36a8c7ff560811a223c3083c6654a270"
+    }
+  ]
+}
