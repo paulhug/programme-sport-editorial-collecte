@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "ramos-atarde-2014",
+    "url": "https://atarde.com.br/cultura/culturatelevisao/lazaro-ramos-fala-de-racismo-e-novela-geracao-brasil-599500",
+    "title": "Lázaro Ramos fala de racismo e novela Geração Brasil",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:58:33.428006Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn605view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4686ef6283c5a31cb63b1350",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4686ef6283c5a31cb63b1350/text_witness",
+      "excerpt_sha256": "8637a9ac953bc4cd6473263871041bd37e1a5840e3d3d473885f30de34e80296"
+    },
+    {
+      "candidate_id": "w2-4dbd6afb109b0ca7e31d11e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4dbd6afb109b0ca7e31d11e0/text_witness",
+      "excerpt_sha256": "4a5f38f0b3bb1cf774ebf9706fa49638f84a9acc8b98146f6f0b7559e85ab815"
+    }
+  ]
+}

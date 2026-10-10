@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "khoza-okayafrica-2026",
+    "url": "https://www.okayafrica.com/why-mbuso-khoza-matters-to-a-generation-rediscovering-heritage/1425849",
+    "title": "Why Mbuso Khoza Matters to a Generation Rediscovering Heritage",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:56:24.927872Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn596view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-26ff5f90c4120d7a331a17f2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-26ff5f90c4120d7a331a17f2/text_witness",
+      "excerpt_sha256": "a3b1eee33676f2db0b85014a92a260db373685066556e3575c0b2b8bd2c63314"
+    },
+    {
+      "candidate_id": "w2-16dcee068455458b8b9fed1a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16dcee068455458b8b9fed1a/text_witness",
+      "excerpt_sha256": "6e7a95dccb694757eaba878cb97844b2e16d2b7f22db6c3a09781a32640768f9"
+    }
+  ]
+}

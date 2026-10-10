@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "owl-house-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Owl_House",
+    "title": "The Owl House — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:57:30.898589Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn600view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c56d1563f351223f2e746b2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c56d1563f351223f2e746b2d/text_witness",
+      "excerpt_sha256": "ecee11078ff7229bc991ab5f3e137aabfdebde4aa7b7c9782db3cb44a52f11da"
+    },
+    {
+      "candidate_id": "w2-425816e881930e2c6e51f0d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-425816e881930e2c6e51f0d6/text_witness",
+      "excerpt_sha256": "5c10a562cf63591d5d07550169e241077c9c697fc65a36600b2fd35077a2b13a"
+    },
+    {
+      "candidate_id": "w2-d2c5c1117bdab6da083adde2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2c5c1117bdab6da083adde2/text_witness",
+      "excerpt_sha256": "2006dfbe72faae6f7c5a8f902513a2627dfa033dce43abe9fbac9615ba8975a7"
+    }
+  ]
+}

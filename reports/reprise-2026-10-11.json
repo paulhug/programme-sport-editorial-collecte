@@ -1,23 +1,27 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-10T23:54:21.946685+00:00",
+  "checked_at": "2026-10-10T23:58:48.266644+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 984,
-  "new_candidates": 16,
+  "candidates": 1003,
+  "new_candidates": 35,
   "lots_added": [
     "160",
-    "161"
+    "161",
+    "162",
+    "163",
+    "164",
+    "165"
   ],
-  "next_lot": "162",
-  "opened_text_proofs": 982,
-  "opened_primary_text_proofs": 443,
-  "opened_secondary_text_proofs": 539,
-  "distinct_source_urls": 465,
+  "next_lot": "166",
+  "opened_text_proofs": 1001,
+  "opened_primary_text_proofs": 458,
+  "opened_secondary_text_proofs": 543,
+  "distinct_source_urls": 475,
   "rejected_duplicates": 36,
   "new_rejected_duplicates": 0,
   "verification_levels": {
-    "opened_text_match": 982,
+    "opened_text_match": 1001,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -33,5 +37,25 @@
     "Aucune modification des outils versionnés restaurés",
     "Publication basée sur arbre distant ; absence de fichiers non restaurés ne constitue jamais une suppression"
   ],
-  "access_failures": []
+  "access_failures": [
+    {
+      "url": "https://katamari.fandom.com/wiki/Katamari_Damacy_Dialogue",
+      "ref": "turn594view1",
+      "reason": "restricted URL",
+      "action": "source différée ; aucune tentative de contournement"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt4698684/quotes/",
+      "ref": "turn599view0",
+      "reason": "403 Forbidden",
+      "action": "différée ; aucune autre URL IMDb pour contourner ce blocage"
+    }
+  ],
+  "source_decisions": [
+    {
+      "url": "https://armenpress.am/fr/article/1209723",
+      "ref": "turn601view0",
+      "reason": "L106/L109 : reproduction même partielle soumise à autorisation écrite ; aucun extrait conservé."
+    }
+  ]
 }

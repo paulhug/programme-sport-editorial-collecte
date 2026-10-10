@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "chaama-okayafrica-2026",
+    "url": "https://www.okayafrica.com/meet-chaama-the-person-behind-the-anonymous-moroccan-voice/1424645",
+    "title": "Meet Chaama, the Person Behind the Anonymous Moroccan Voice",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:56:24.927865Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn595view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9a2bb0e4f0e411e6612827e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a2bb0e4f0e411e6612827e5/text_witness",
+      "excerpt_sha256": "3d123483f78ec8e4b5dd3c0f5e1c3d7ad813248cd19ce77018cf5d8059d4c9af"
+    }
+  ]
+}

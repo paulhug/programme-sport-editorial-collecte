@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "geluck-bataillon-2020",
+    "url": "https://www.stephanebataillon.com/interview-de-philippe-geluck/",
+    "title": "Conversation avec Philippe Geluck — Stéphanie Janicot et Stéphane Bataillon",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:57:56.297941Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn602view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-414b44ecf99ffe16a5b5d249",
+      "excerpt_pointer": "data/candidates.jsonl#w2-414b44ecf99ffe16a5b5d249/text_witness",
+      "excerpt_sha256": "8e66304332f8fc73103c5d2e8a51d9a7b6858cec927bbdc366317617153fbbd7"
+    },
+    {
+      "candidate_id": "w2-0afa53b953402f4ae58180fe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0afa53b953402f4ae58180fe/text_witness",
+      "excerpt_sha256": "a6aa9916828621a9cd22da8f81bef5ea2cefda599f84b0c33205deacf8f8281a"
+    },
+    {
+      "candidate_id": "w2-4ffccc67907e346c66e04cc4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ffccc67907e346c66e04cc4/text_witness",
+      "excerpt_sha256": "999250ecb6977ba26083eeb1515f292876e43e6ec74aed08eda86d260ffb5e01"
+    }
+  ]
+}

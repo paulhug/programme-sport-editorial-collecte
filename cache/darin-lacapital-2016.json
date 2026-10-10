@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "darin-lacapital-2016",
+    "url": "https://www.lacapital.com.ar/edicion-impresa/ricardo-darin-hago-un-pobre-tipo-pero-no-busco-redimirlo-n785275.html",
+    "title": "Ricardo Darín: Hago a un pobre tipo, pero no busco redimirlo",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:58:33.427982Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn604view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0cdc36ed815be5eb454a7092",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0cdc36ed815be5eb454a7092/text_witness",
+      "excerpt_sha256": "5c75f461b43a245c7528abc9943124550634e3cd5a4ce03b323ef7a013e2fef9"
+    },
+    {
+      "candidate_id": "w2-19624123d7fdcf1caebb1610",
+      "excerpt_pointer": "data/candidates.jsonl#w2-19624123d7fdcf1caebb1610/text_witness",
+      "excerpt_sha256": "48c0b475f2fa6b7da876dd2f2ee6a7f4c00c7be7ba5b25fec13aa31cd6a5aef5"
+    }
+  ]
+}

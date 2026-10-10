@@ -3404,5 +3404,74 @@
       "e87dedb18222ca7f28c9d61f343f0c78be851f2678b13237a51643fad98c23dc",
       "ae488bcf5f4b400204c83139fa5d0ef7c26571ca43a3f6c8ca538044275f0d7b"
     ]
+  },
+  "gadsby-guardian-2024": {
+    "quoted_words": 22,
+    "processed": [
+      "cbad4f06f0a554f621b238148ecbe3c8d41485da188a2ef09890345e2dc47741",
+      "abcc093c8817f3e6a83ff620a4fac2e67ccdfc3b8553b30de816f4c4dd7debfb"
+    ]
+  },
+  "chaama-okayafrica-2026": {
+    "quoted_words": 17,
+    "processed": [
+      "b7cf25fbe07a9f9a37ce31785551187634982b2abe606baa4f1fe390bbd6f4ed"
+    ]
+  },
+  "khoza-okayafrica-2026": {
+    "quoted_words": 15,
+    "processed": [
+      "b457eab5ccc4f11207e6381a9568470dd3b1c53f03dac745d0abb885119f0519",
+      "45510ecc9f9796e9028b4f954cbb6dc03e768bbc207d63894ba5841339cf02a8"
+    ]
+  },
+  "owl-house-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "0755317f8b39818448de544bf057b018bc920064150dcf14596a3d12a6102344",
+      "c5afcd38523c003fe230d96709782e2410a2d0e8915581ff44f2d6070d7811d4",
+      "785813ee717db5825f91dbde198d077b610769d88b5de3c6a15699c1fd7f3974"
+    ]
+  },
+  "slay-narrative-gamedev": {
+    "quoted_words": 14,
+    "processed": [
+      "d69ba7ea96e8e28183f584761fbd2af0cd6521660ca8a3d799a975354de11622"
+    ]
+  },
+  "martinson-okayafrica-2025": {
+    "quoted_words": 23,
+    "processed": [
+      "d82e5bb68f0a8963abd235fb2581e8089c554add7d28b116e1e238455294eb8b",
+      "5989c859aaf48b546feed2bffcad7ae73d7c8ff89bc6eed459e5e2cf74121879"
+    ]
+  },
+  "geluck-bataillon-2020": {
+    "quoted_words": 22,
+    "processed": [
+      "76ebf51545d2470d9773d765017510b107b3086a3cd6454c0a9e3f31e4f4f148",
+      "3a3f6c8749099b1784dabd0b1b517883f1739c641ce959cd810eb9882deb3341",
+      "efff62d3cef57a8474d46329d51a4695e2551bd0cb3906c24075bdb40f7d14cd"
+    ]
+  },
+  "wilderpeople-gradesaver": {
+    "quoted_words": 13,
+    "processed": [
+      "c81cf89bd34baaa4dfca647a1d47c191dee0e5c38c43a0daac803c0fdf6c6264"
+    ]
+  },
+  "darin-lacapital-2016": {
+    "quoted_words": 21,
+    "processed": [
+      "94c9b1b61fb5488bf71f79a6eb0ee8275f5c9969b49037820551aa9f6932896f",
+      "01864fe9ae6c2a73b3b3733da4a93c26fe943fc5fb2983225db1fabb960068cf"
+    ]
+  },
+  "ramos-atarde-2014": {
+    "quoted_words": 18,
+    "processed": [
+      "935479f053b31e50f4b7c39622b778a095d29529a4e766ac61cd377edd674787",
+      "f451054b37feba1eb40d2077f4cf2a2e8979c7a72835f1942ef7fc368454f1d6"
+    ]
   }
 }

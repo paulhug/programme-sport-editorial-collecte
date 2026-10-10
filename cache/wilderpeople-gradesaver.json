@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wilderpeople-gradesaver",
+    "url": "https://www.gradesaver.com/hunt-for-the-wilderpeople/study-guide/quotes",
+    "title": "Hunt for the Wilderpeople — Quotes and Analysis",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:57:56.297969Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn602view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-809b62f15bf116a4fc6c4c4e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-809b62f15bf116a4fc6c4c4e/text_witness",
+      "excerpt_sha256": "591f540bd9ec9ca3487582ee1b6afd7542f46ff676726a4ae63c7f7c75dfa2f3"
+    }
+  ]
+}

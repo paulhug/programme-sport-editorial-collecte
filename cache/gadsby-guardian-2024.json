@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gadsby-guardian-2024",
+    "url": "https://www.theguardian.com/stage/2024/mar/04/hannah-gadsby-gender-agenda-netflix-comedy-special-interview",
+    "title": "Hannah Gadsby on culture wars, pot-stirring and Picasso",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:56:24.927836Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn594view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2ccc63d63e719aa6569dc093",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ccc63d63e719aa6569dc093/text_witness",
+      "excerpt_sha256": "a0449d20d8911adbce56ab653b73e6a3ce10dfe4a71c05b904274ffd8ffd3d6b"
+    },
+    {
+      "candidate_id": "w2-9cf8b08d843fc83a39b954ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cf8b08d843fc83a39b954ef/text_witness",
+      "excerpt_sha256": "a0ba6d72ae0421b019d0d77897e41a25db568408c7fed60426a8e5a8c226dbaf"
+    }
+  ]
+}

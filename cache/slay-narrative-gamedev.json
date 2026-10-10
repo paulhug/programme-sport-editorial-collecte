@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "slay-narrative-gamedev",
+    "url": "https://www.gamedeveloper.com/design/deep-dive-player-centered-narrative-design-in-slay-the-princess",
+    "title": "Deep Dive: Player-centered narrative design in Slay the Princess",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:57:30.898622Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn600view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-14b502aefcb000e8bc83105c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-14b502aefcb000e8bc83105c/text_witness",
+      "excerpt_sha256": "606030508ed3e4249a52fd5d32f1667b3192cf4d5731cab8f41ce9c014e8581c"
+    }
+  ]
+}

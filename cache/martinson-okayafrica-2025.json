@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "martinson-okayafrica-2025",
+    "url": "https://www.okayafrica.com/zoey-martinson-on-making-the-fisherman-its-venice-premiere-and-sharing-ghanaian-humor-and-color-with-the-world/1411668",
+    "title": "Zoey Martinson on Making The Fisherman",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:57:30.898628Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn597view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8897392c97a0459109a11984",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8897392c97a0459109a11984/text_witness",
+      "excerpt_sha256": "d112b1ef24191a846de4b63e5303d8a5435bbb506d307c13d662ef7bb0d05a94"
+    },
+    {
+      "candidate_id": "w2-f1ec5424b22e101aea23af4c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f1ec5424b22e101aea23af4c/text_witness",
+      "excerpt_sha256": "aa3efd5f889f6734842f9fdd849802468351301f982bfbe82c47b5f223b3929c"
+    }
+  ]
+}
