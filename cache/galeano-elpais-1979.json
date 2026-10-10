@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "galeano-elpais-1979",
+    "url": "https://elpais.com/diario/1979/08/12/cultura/303256808_850215.html",
+    "title": "Eduardo Galeano — entretien El País, 12 août 1979",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:10:53.060726Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn121view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-35035cdf15a4c6bc99ab7181",
+      "excerpt_pointer": "data/candidates.jsonl#w2-35035cdf15a4c6bc99ab7181/text_witness",
+      "excerpt_sha256": "7b474c2ecdeca5eeb29d11179c92001ab4fa7909e61c3aa10c0aa4ffbe123ed6"
+    },
+    {
+      "candidate_id": "w2-982c9c4009945724c9bb8734",
+      "excerpt_pointer": "data/candidates.jsonl#w2-982c9c4009945724c9bb8734/text_witness",
+      "excerpt_sha256": "940ebfa19081cc2b81454f6d6c0bd72520263d38f1066807c0b59cde6eca181f"
+    }
+  ]
+}

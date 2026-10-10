@@ -1,0 +1,39 @@
+{
+  "cycle": 18,
+  "query": "Billie Jean King interview",
+  "collected_at": "2026-10-10T20:02:03.905Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Billie Jean King on the Battle of the Sexes and Women’s Sports (Exclusive)",
+      "url": "https://www.cosmopolitan.com/entertainment/celebs/a73456864/billie-jean-king-blue-suede-shoe-interview-exclusive/",
+      "retrieval_ref": "turn100view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "I had to win,",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "'All In': Billie Jean King finally takes control of her story - Los Angeles Times",
+      "url": "https://www.latimes.com/entertainment-arts/books/story/2021-08-17/billie-jean-king-interview-all-in",
+      "retrieval_ref": "turn100view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Oh, I’ve had a great life,",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "king-latimes-elliott",
+    "url": "https://www.latimes.com/entertainment-arts/books/story/2021-08-17/billie-jean-king-interview-all-in",
+    "title": "Billie Jean King / Helene Elliott — Los Angeles Times, 17 août 2021",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:04:10.137795Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn106view1",
+    "note": "Compte rendu de première main d’un entretien audio Zoom ; enregistrement non acquis."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c7999208b8390b0eae35bdf9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c7999208b8390b0eae35bdf9/text_witness",
+      "excerpt_sha256": "baef98abc184228296bf8bb761f71aa47739356911d6cf845a81a86722f58e95"
+    },
+    {
+      "candidate_id": "w2-2f8aa991ab2dbb4224db2708",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f8aa991ab2dbb4224db2708/text_witness",
+      "excerpt_sha256": "85f2fd8a7b08a28dc1e705a6ac1243c46b8573a4b22c8f66a2191e299407b7c3"
+    }
+  ]
+}

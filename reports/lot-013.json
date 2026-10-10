@@ -1,12 +1,12 @@
 {
   "lot": "013",
   "scope": "batch",
-  "total_candidates": 96,
-  "total_rejected_duplicates": 16,
+  "total_candidates": 139,
+  "total_rejected_duplicates": 18,
   "status": "CANDIDATS_NON_INTEGRES",
   "candidates": 4,
   "sources_with_candidates": 3,
-  "source_manifest_entries": 65,
+  "source_manifest_entries": 92,
   "media": {
     "SERIES": 1,
     "INTERVIEW": 1,

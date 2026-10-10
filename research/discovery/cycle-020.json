@@ -1,0 +1,39 @@
+{
+  "cycle": 20,
+  "query": "Astérix Mission Cléopâtre répliques",
+  "collected_at": "2026-10-10T20:04:03.907Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Vidéo de Astérix et Obélix : Mission Cléopâtre - Les répliques cultes dans \"Astérix et Obélix : Mission Cléopâtre\" - AlloCiné",
+      "url": "https://www.allocine.fr/video/player_gen_cmedia%3D19563386%26cfilm%3D28537.html",
+      "retrieval_ref": "turn108view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Astérix et Obélix : Mission Cléopâtre",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "Astérix & Obélix: Mission Cléopâtre (2002) — répliques (MP3) & sonneries",
+      "url": "https://zonesons.com/films-de-comedie/asterix-obelix-mission-cleopatre-2002/",
+      "retrieval_ref": "turn108view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

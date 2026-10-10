@@ -1,0 +1,39 @@
+{
+  "cycle": 16,
+  "query": "Tom Waits interview",
+  "collected_at": "2026-10-10T20:00:03.903Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Tom Waits: 'I'm a night-owl reporter' – a classic interview from the vaults | Tom Waits | The Guardian",
+      "url": "https://www.theguardian.com/music/2012/aug/07/tom-waits-interview",
+      "retrieval_ref": "turn92view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Also you are extremely cruel and thoughtless",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "[Tom Waits interview in Carbondale 1979] - Media Burn Archive",
+      "url": "https://mediaburn.org/videos/tom-waits-interview/",
+      "retrieval_ref": "turn92view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Tom Waits Shryock Auditorium, Oct 9 ’79.",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

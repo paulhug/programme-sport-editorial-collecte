@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "parra-cvc-chronology",
+    "url": "https://cvc.cervantes.es/literatura/escritores/parra/cronologia/derivaciones.htm",
+    "title": "Nicanor Parra — chronologie CVC 1972–2018",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:05:40.172171Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn114view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-98713bc9ea3c0f717e3fc4e6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98713bc9ea3c0f717e3fc4e6/text_witness",
+      "excerpt_sha256": "7ca074471cdf34fb36c06c85c62583ef4ed8499788e6eda70b3d0a0c565b19f8"
+    }
+  ]
+}

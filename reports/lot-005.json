@@ -1,12 +1,12 @@
 {
   "lot": "005",
   "scope": "batch",
-  "total_candidates": 55,
-  "total_rejected_duplicates": 16,
+  "total_candidates": 139,
+  "total_rejected_duplicates": 18,
   "status": "CANDIDATS_NON_INTEGRES",
   "candidates": 6,
   "sources_with_candidates": 3,
-  "source_manifest_entries": 40,
+  "source_manifest_entries": 92,
   "media": {
     "POETRY": 2,
     "EPITAPH": 1,
@@ -132,6 +132,38 @@
       "observed": "2026-10-10",
       "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
       "retrieval_ref": "turn17view2",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/2006/pamuk/lecture/",
+      "status": "403",
+      "retrieval_ref": "turn31view0",
+      "observed": "2026-10-10",
+      "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.manutd.com/en/news/utd-podcast-5-things-we-learned-from-eric-cantona",
+      "status": "content_missing",
+      "retrieval_ref": "turn34view0",
+      "observed": "2026-10-10",
+      "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.ina.fr/ina-eclaire-actu/raymond-devos-sketch-ironie-humour-politique-parlons-de-la-situation",
+      "status": "internal_error",
+      "retrieval_ref": "turn35view0",
+      "observed": "2026-10-10",
+      "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.doncio.navy.mil/chips/ArticleDetails.aspx?id=3563",
+      "status": "request_rejected",
+      "retrieval_ref": "turn55view1",
+      "observed": "2026-10-10",
+      "reason": "Page ouverte mais refus d’accès affiché ; aucune preuve de citation confirmée sur cette URL.",
       "retry_after": null
     }
   ],

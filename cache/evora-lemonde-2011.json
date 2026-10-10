@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "evora-lemonde-2011",
+    "url": "https://www.lemonde.fr/culture/article/2011/09/23/au-bord-du-vide-cesaria-evora-tire-sa-reverence_1576683_3246.html",
+    "title": "Cesaria Evora — rencontre Véronique Mortaigne, Le Monde",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:07:21.009213Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn118view2",
+    "note": "Rencontre du 21 septembre 2011 ; article publié le 23 septembre et actualisé en décembre. Le récit indique qu’elle parle en créole ; formulation publiée en français."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-21a3ad82f1c2c7ba082796ec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-21a3ad82f1c2c7ba082796ec/text_witness",
+      "excerpt_sha256": "5e96003a14ee1f86b5726e05bf77a8ddb52cac8bfe50f2faf488b300193f91bc"
+    },
+    {
+      "candidate_id": "w2-9ccbd4c3faab8b1daf892d88",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ccbd4c3faab8b1daf892d88/text_witness",
+      "excerpt_sha256": "9b9f4f60a74afcdc062dbe11fe9b479834b4691976936722e260d01db14d0b95"
+    }
+  ]
+}

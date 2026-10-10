@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "porco-fr-wikiquote",
+    "url": "https://fr.wikiquote.org/wiki/Porco_Rosso",
+    "title": "Porco Rosso — Wikiquote français",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:02:23.217522Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn101view2",
+    "note": "Témoin de formulation française, avec crédits VF ; original japonais non acquis. Révision affichée oldid=365305."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ca24bda1cb11422c3320cb4f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca24bda1cb11422c3320cb4f/text_witness",
+      "excerpt_sha256": "ef6d8006d1802b8a0e48e3a04bbc44d02d77c13f1ad3a9e59dcdc84e7a9c6cfe"
+    },
+    {
+      "candidate_id": "w2-04c552a7ebf56a14433d3cea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04c552a7ebf56a14433d3cea/text_witness",
+      "excerpt_sha256": "2e35279fdba2b8e08a3d4307b82972683d109c1e9689ddb48d1256baaa13066d"
+    }
+  ]
+}

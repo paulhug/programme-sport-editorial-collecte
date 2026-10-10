@@ -1,0 +1,39 @@
+{
+  "cycle": 19,
+  "query": "Léo Ferré entretien",
+  "collected_at": "2026-10-10T20:03:03.906Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Notice bibliographique À Léo / Francis Lalanne, Léo Ferré, chant ; & Carré blanc, groupe instr.. Interview inédite [de] Francis Lalanne / par Paul Fargier | Accueil | Catalogue général | BnF- Bibliothèque nationale de France",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb45356375w",
+      "retrieval_ref": "turn103view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "1971 en détail - Léo Ferré by SCL",
+      "url": "https://leo-ferre.eu/bio/biohtml/1971-D.html",
+      "retrieval_ref": "turn103view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "c'est faire l'amour dix mille fois",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

@@ -1,0 +1,39 @@
+{
+  "cycle": 22,
+  "query": "Eduardo Galeano entrevista",
+  "collected_at": "2026-10-10T20:06:03.910Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Eduardo Galeano: \"No creo en la literatura política nacida de la razón\" | Cultura | EL PAÍS",
+      "url": "https://elpais.com/diario/1979/08/12/cultura/303256808_850215.html",
+      "retrieval_ref": "turn116view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "No creo en la literatura política nacida de la razón",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "One moment, please...",
+      "url": "https://uia-foundation.org/wp-content/el-bordo/06/Galeano.php",
+      "retrieval_ref": "turn116view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

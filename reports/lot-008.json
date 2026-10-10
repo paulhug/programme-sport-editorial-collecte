@@ -1,16 +1,16 @@
 {
   "lot": "008",
   "scope": "batch",
-  "total_candidates": 76,
-  "total_rejected_duplicates": 16,
+  "total_candidates": 139,
+  "total_rejected_duplicates": 18,
   "status": "CANDIDATS_NON_INTEGRES",
   "candidates": 6,
   "sources_with_candidates": 4,
-  "source_manifest_entries": 50,
+  "source_manifest_entries": 92,
   "media": {
     "TV": 2,
     "STANDUP": 3,
-    "INTERVIEW": 1
+    "REPORTED_REMARK": 1
   },
   "lots": {
     "008": 6
@@ -151,6 +151,14 @@
       "retrieval_ref": "turn35view0",
       "observed": "2026-10-10",
       "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.doncio.navy.mil/chips/ArticleDetails.aspx?id=3563",
+      "status": "request_rejected",
+      "retrieval_ref": "turn55view1",
+      "observed": "2026-10-10",
+      "reason": "Page ouverte mais refus d’accès affiché ; aucune preuve de citation confirmée sur cette URL.",
       "retry_after": null
     }
   ],

@@ -1,0 +1,33 @@
+{
+  "cycle": 21,
+  "query": "Fallout New Vegas quotes",
+  "collected_at": "2026-10-10T20:05:03.909Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Fallout: New Vegas - Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/Fallout%3A_New_Vegas",
+      "retrieval_ref": "turn112view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "In hoc signo taurus vinces.",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "Fallout: New Vegas (Video Game 2010) - Quotes - IMDb",
+      "url": "https://www.imdb.com/title/tt1706601/quotes/",
+      "retrieval_ref": "turn111search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

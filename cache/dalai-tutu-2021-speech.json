@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "dalai-tutu-2021-speech",
+    "url": "https://tutu.org.za/news/read-the-2021-peace-lecture-speeches",
+    "title": "2021 peace lecture speeches — Tutu Legacy Foundation",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:07:21.009232Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn118view3",
+    "note": "Discours du Dalaï-Lama publié par la fondation ; captation non consultée, langue orale non vérifiée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a06deb0ebc8cc73c64566773",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a06deb0ebc8cc73c64566773/text_witness",
+      "excerpt_sha256": "460f9102eb3835f88bb531bc083d4d4b718b53c1c10d50f4c29c5e840eea115b"
+    }
+  ]
+}

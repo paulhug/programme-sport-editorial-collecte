@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "parra-cvc-freud",
+    "url": "https://cvc.cervantes.es/literatura/escritores/parra/antologia/freud.htm",
+    "title": "Siegmund Freud — anthologie du Centro Virtual Cervantes",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:05:40.172135Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn114view0",
+    "note": "Témoin du texte dans une anthologie institutionnelle ; édition imprimée d’Obra gruesa non comparée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2de777b4f5fcdb4edb1286fb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2de777b4f5fcdb4edb1286fb/text_witness",
+      "excerpt_sha256": "30e2e02f212f3fef310f5218c958513d455f8e9eba04ca382e0cbc36d8517256"
+    },
+    {
+      "candidate_id": "w2-975d06051546f16dae5a2f91",
+      "excerpt_pointer": "data/candidates.jsonl#w2-975d06051546f16dae5a2f91/text_witness",
+      "excerpt_sha256": "7be4f6b04026659cdf0c1836b91bac9db7ad4712552244ce64868f3954017ce1"
+    }
+  ]
+}

@@ -214,7 +214,7 @@ def ingest(payload, root=ROOT):
                  proof={"nature": s["nature"], "url": s["url"], "revision": s["revision"],
                         "excerpt_pointer": "text_witness", "excerpt_sha256": digest(p["text_witness"]),
                         "checked_at": s["checked_at"], "scope": p["verified_fields"],
-                        "method": "human_read_of_public_web_retrieval", "retrieval_ref": s["retrieval_ref"]})
+                        "method": "assistant_read_of_public_web_retrieval", "retrieval_ref": s["retrieval_ref"]})
         # Original is represented by the witness pointer, not duplicated copyrighted text.
         c["text_original"] = {"pointer": "text_witness"} if p["witness_is_original"] else None
         batch["candidate_ids"].append(cid)
@@ -287,7 +287,7 @@ def report(root=ROOT, lot=None):
         for j, count in overlap.items():
             similarity = count / max(1, min(len(ag), len(sets[j])))
             if similarity >= .65:
-                neighbours.append({"left": cs[j]["id"], "right": cs[i]["id"], "similarity": round(similarity, 3), "decision": "human_review_only"})
+                neighbours.append({"left": cs[j]["id"], "right": cs[i]["id"], "similarity": round(similarity, 3), "decision": "editorial_review_only"})
         for g in ag:
             postings[g].append(i)
     summary = {"lot": lot, "scope": "cumulative" if lot is None else "batch",

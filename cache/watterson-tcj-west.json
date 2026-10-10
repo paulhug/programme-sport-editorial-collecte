@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "watterson-tcj-west",
+    "url": "https://www.tcj.com/the-bill-watterson-interview/",
+    "title": "Bill Watterson / Richard Samuel West — The Comics Journal #127",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:03:50.873847Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn105view3",
+    "note": "Entretien transcrit et édité, numéro de mars 1989, republication du 6 décembre 2013."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f342956898f2c46ea7f3f18",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f342956898f2c46ea7f3f18/text_witness",
+      "excerpt_sha256": "d100db0037fdf404c32a745dc685c2116a9672dc0e2d0b06e1b1637d47bf1507"
+    },
+    {
+      "candidate_id": "w2-8270abd2283cd7b30e9f16a9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8270abd2283cd7b30e9f16a9/text_witness",
+      "excerpt_sha256": "95db1a19a5aba2aca401e6f4de322bd71213328f91c96d885fd393ce158b6c7f"
+    }
+  ]
+}

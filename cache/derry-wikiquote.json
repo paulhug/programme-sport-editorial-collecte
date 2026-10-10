@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "derry-wikiquote",
+    "url": "https://en.wikiquote.org/wiki/Derry_Girls",
+    "title": "Derry Girls — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:58:47.461232Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn86view1",
+    "note": "Attributions et épisodes rapportés par une compilation contributive ; pas de captation comparée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0bb16b308541e71cc9a55099",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0bb16b308541e71cc9a55099/text_witness",
+      "excerpt_sha256": "08b73fae8c991c68fcb7451e3aac8e1dd418e7e768f0ef2eb7106fafee018fe3"
+    },
+    {
+      "candidate_id": "w2-1cf29606d0e3ed2f8808881b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1cf29606d0e3ed2f8808881b/text_witness",
+      "excerpt_sha256": "680960ea2da7e774f5dcd240b976a7d4dbdfc2942cc68b731660bdfa35b58cc5"
+    }
+  ]
+}

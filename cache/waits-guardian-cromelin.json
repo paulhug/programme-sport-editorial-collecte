@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "waits-guardian-cromelin",
+    "url": "https://www.theguardian.com/music/2012/aug/07/tom-waits-interview",
+    "title": "Tom Waits — entretien Richard Cromelin, 1976, republication 2012",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:01:05.853909Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn94view1",
+    "note": "Republication d’un entretien du Los Angeles Times de 1976 ; original imprimé et captation non comparés. Le fragment de courrier de fan dans la piste automatique n’est pas attribué à Waits."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f9649636df604d180d8c4e7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f9649636df604d180d8c4e7/text_witness",
+      "excerpt_sha256": "b3838f082cf925ccba600c808c3716d102cab8df93decd1fbf5a03a77a9815eb"
+    },
+    {
+      "candidate_id": "w2-23a07a27c2f7e400ca5254d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23a07a27c2f7e400ca5254d3/text_witness",
+      "excerpt_sha256": "c72e9d851c941c71c38ede3329df5b4f6adb5ca01fb5e27fbf294a662ea7ffe3"
+    }
+  ]
+}

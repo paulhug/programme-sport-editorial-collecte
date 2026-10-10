@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "chavela-moser-newyorker",
+    "url": "https://www.newyorker.com/culture/culture-desk/postscript-mexicos-majestic-lesbian-chanteuse-chavela-vargas",
+    "title": "Benjamin Moser — souvenir de rencontre avec Chavela Vargas",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:01:05.853897Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn91view1",
+    "note": "Témoin de première main rétrospectif publié le 17 août 2012, distinct de l’enregistrement oral non acquis."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4951cb85b7094af3007e2b41",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4951cb85b7094af3007e2b41/text_witness",
+      "excerpt_sha256": "5f5f9cc2f2df8ceb597d92da0077ebc88c1404cc3cdfa727e9adc3f0e070b1f0"
+    }
+  ]
+}

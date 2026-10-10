@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "swahili-maktaba-scheven",
+    "url": "https://www.maktaba.org/book/813",
+    "title": "Methali za Kiswahili — notice Maktaba.org",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:00:06.809087Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn89view0",
+    "note": "Notice secondaire reprenant le projet d’Albert Scheven. La valeur Published Year: 368 est aberrante et n’est pas utilisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cb147cb82eaf9c9753c8f2ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb147cb82eaf9c9753c8f2ee/text_witness",
+      "excerpt_sha256": "2a17b4ff53c80929a651fcbb84942edcc494d698a5d39d545bb208b22db3de6f"
+    }
+  ]
+}

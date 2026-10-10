@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "borges-parisreview-1966",
+    "url": "https://www.theparisreview.org/interviews/4331/the-art-of-fiction-no-39-jorge-luis-borges",
+    "title": "Jorge Luis Borges — The Art of Fiction No. 39",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:01:05.853874Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn91view0",
+    "note": "Ronald Christ, entretien de juillet 1966 publié dans Issue 40, Winter-Spring 1967. Seul l’extrait public est consulté ; suite sous abonnement non acquise."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2e1d4ade8c85aabda9a5b76a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2e1d4ade8c85aabda9a5b76a/text_witness",
+      "excerpt_sha256": "f9756c4f496968aa84c089cd66c7be11698b565157ae0dec7dee27fd5efb3e21"
+    }
+  ]
+}

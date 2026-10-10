@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "parra-cvc-binns",
+    "url": "https://cvc.cervantes.es/literatura/escritores/parra/acerca/binns.htm",
+    "title": "Parra y sus personajes — Niall Binns, CVC",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:05:40.172178Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn114view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-65b484217017e9c5ff292f15",
+      "excerpt_pointer": "data/candidates.jsonl#w2-65b484217017e9c5ff292f15/text_witness",
+      "excerpt_sha256": "170e68c9636d84007ecaee3d0447d43989a884d6bc8cd5f50f96739a26d8ff1d"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "cycle": 23,
+  "query": "Ursula Le Guin speech",
+  "collected_at": "2026-10-10T20:07:03.912Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Ursula K. Le Guin — Speeches",
+      "url": "https://www.ursulakleguin.com/speeches",
+      "retrieval_ref": "turn120view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "【40†Some Assumptions about Fantasy】,",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "Ursula K Le Guin's speech at National Book Awards: 'Books aren't just commodities' | National Book Awards | The Guardian",
+      "url": "https://www.theguardian.com/books/2014/nov/20/ursula-k-le-guin-national-book-awards-speech",
+      "retrieval_ref": "turn120view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

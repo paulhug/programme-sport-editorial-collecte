@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "leguin-mills-official",
+    "url": "https://www.ursulakleguin.com/lefthand-mills-college",
+    "title": "A Left-Handed Commencement Address — texte officiel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:10:53.635688Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn128view2",
+    "note": "La page déclare le discours hors copyright et autorise la citation ou reproduction ; aucune prise de contact effectuée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4ae694dcf7851db4e11b04b0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ae694dcf7851db4e11b04b0/text_witness",
+      "excerpt_sha256": "8ab522adf76c8f319d650a6b8a0ea87a1064851dfb4853bb85e0b03be84a7b4f"
+    },
+    {
+      "candidate_id": "w2-042e624ff9ce74d90e338090",
+      "excerpt_pointer": "data/candidates.jsonl#w2-042e624ff9ce74d90e338090/text_witness",
+      "excerpt_sha256": "d4cc3c4f4e47d767e3e6370efbbdd5f7bb9ca93da77346b1e45c082a2a361d2f"
+    }
+  ]
+}

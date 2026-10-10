@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "chavela-advocate-gund",
+    "url": "https://www.advocate.com/arts-entertainment/2017/10/06/chavela-vargas-lesbian-legend-mythmaker",
+    "title": "The Advocate — Chavela Vargas: Lesbian, Legend, Mythmaker",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:01:05.853904Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn91view3",
+    "note": "Compte rendu de 2017 citant une interview filmée de 1991 ; la captation n’a pas été visionnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea159c26ed9297f93b6c5574",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea159c26ed9297f93b6c5574/text_witness",
+      "excerpt_sha256": "38bd9c3fc711b915565e81c24c456e9e89adb7e9fc37b1b8bc3d8191f045214d"
+    }
+  ]
+}

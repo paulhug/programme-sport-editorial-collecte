@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "derry-whattowatch-2022",
+    "url": "https://www.whattowatch.com/features/best-derry-girls-quotes-the-funniest-lines-from-the-comedy",
+    "title": "Derry Girls — sélection Martin Shore, 12 avril 2022",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:58:47.461197Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn86view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b2f56afe9ff2a9ea01e13cbe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b2f56afe9ff2a9ea01e13cbe/text_witness",
+      "excerpt_sha256": "af2996b8dcf0111e07f0f24c1656454923b3a5db97e5c11c386d13510f1f433e"
+    },
+    {
+      "candidate_id": "w2-9fb905ceb91ccc51b34bf883",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9fb905ceb91ccc51b34bf883/text_witness",
+      "excerpt_sha256": "8f13f38622f2145f94c76deed9078800aef42396a852facc544200b35e6c5819"
+    }
+  ]
+}

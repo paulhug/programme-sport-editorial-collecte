@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "leguin-nbf-official",
+    "url": "https://www.ursulakleguin.com/nbf-medal",
+    "title": "National Book Foundation Medal — discours officiel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:10:53.635654Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn128view0",
+    "note": "Date du discours explicitement donnée : 19 novembre 2014 ; vidéo non visionnée. Notice autorise la citation du texte avec copyright © 2014 Ursula K. Le Guin."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4d1b2ce95bbdcba2d12a22e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d1b2ce95bbdcba2d12a22e4/text_witness",
+      "excerpt_sha256": "2f712d9f644e8de54733b77787edb1207e492116a36b77efe4a6efe694ca7ed7"
+    },
+    {
+      "candidate_id": "w2-26f739fbb3b81ff45d8aaee4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-26f739fbb3b81ff45d8aaee4/text_witness",
+      "excerpt_sha256": "42467bb30fea69dba5b1ffb69ba9045c5b79149211e11ddae55ec112b654ceb7"
+    }
+  ]
+}

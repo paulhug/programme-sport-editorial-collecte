@@ -1,0 +1,39 @@
+{
+  "cycle": 25,
+  "query": "Serena Williams interview",
+  "collected_at": "2026-10-10T20:09:03.915Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Serena Williams’ Barbie Doll Pays Homage to 2005 Australian Open Victory",
+      "url": "https://people.com/serena-williams-barbie-doll-pays-homage-to-2005-australian-open-victory-12162548",
+      "retrieval_ref": "turn126view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Serena Williams sur son retour à Wimbledon : « Jamais je n'aurais pensé revenir »",
+      "url": "https://www.lequipe.fr/Tennis/Actualites/Serena-williams-sur-son-retour-a-wimbledon-jamais-je-n-aurais-pense-revenir/1699234",
+      "retrieval_ref": "turn126view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

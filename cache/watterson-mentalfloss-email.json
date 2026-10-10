@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "watterson-mentalfloss-email",
+    "url": "https://www.mentalfloss.com/entertainment/comics/mental-floss-exclusive-our-interview-bill-watterson",
+    "title": "Bill Watterson / Jake Rossen — échange de courriels Mental Floss",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:03:50.873804Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn105view2",
+    "note": "Extrait d’un échange par courriel pour décembre 2013 ; page actuelle datée avril 2024 et portant une mise à jour de juin 2014."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-469b92a415ff505ca77d1e48",
+      "excerpt_pointer": "data/candidates.jsonl#w2-469b92a415ff505ca77d1e48/text_witness",
+      "excerpt_sha256": "918fc360fe2b0b426476af893a311e9fc950ff652be818bb906bea4dc109bb19"
+    },
+    {
+      "candidate_id": "w2-8e42c025d3b796923550f232",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e42c025d3b796923550f232/text_witness",
+      "excerpt_sha256": "5301a179d990aa645c6ad50e125f356d2e88871934397731c1e8c10798260575"
+    }
+  ]
+}

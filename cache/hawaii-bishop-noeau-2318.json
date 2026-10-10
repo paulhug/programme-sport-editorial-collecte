@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "hawaii-bishop-noeau-2318",
+    "url": "https://www.bishopmuseum.org/calendar/no%CA%BBeau-ka-hana-a-ka-ua-akamai-ka-%CA%BBimina-o-ka-no%CA%BBono%CA%BBo/",
+    "title": "ʻŌlelo Noʻeau 2318 — Bishop Museum",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:04:56.245393Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn110view1",
+    "note": "Le musée donne un numéro de recueil ; Mary Kawena Pukui est honorée comme collectrice et passeuse, pas désignée comme auteur de la formule."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e1a0c5b85ede7ed152c20e24",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e1a0c5b85ede7ed152c20e24/text_witness",
+      "excerpt_sha256": "8bda111adf58dad17e3ea9b9c7c379206e2884ff08938360e2a0da99c0997804"
+    }
+  ]
+}

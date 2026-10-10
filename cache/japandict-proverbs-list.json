@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "japandict-proverbs-list",
+    "url": "https://japandict.com/lists/misc/proverb",
+    "title": "JapanDict — liste proverb",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:04:56.245400Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn110view2",
+    "note": "Témoin lexical secondaire ; première attestation des proverbes non recherchée. Trois expressions distinctes, sans reproduction de la liste complète."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e7a6cb3bef4d32214135cbc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e7a6cb3bef4d32214135cbc/text_witness",
+      "excerpt_sha256": "8354591ae80406230594cde912b2f6c6db8979085320d2add779aee18ebb2e2a"
+    },
+    {
+      "candidate_id": "w2-d7df3b9033b2988b8ff46026",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7df3b9033b2988b8ff46026/text_witness",
+      "excerpt_sha256": "2941073f8641d9b2c776970c710f4cecf955bed11db2c4f1d04c396a0f99481d"
+    }
+  ]
+}

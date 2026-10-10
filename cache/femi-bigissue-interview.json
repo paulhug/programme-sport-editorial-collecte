@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "femi-bigissue-interview",
+    "url": "https://www.bigissue.com/culture/music/femi-kuti-interview-music-protest-afrobeat/",
+    "title": "Femi Kuti — entretien Big Issue",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:07:21.009176Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn118view0",
+    "note": "Entretien publié par le média ; date précise non extraite, audio non acquis. Femi n’est pas confondu avec son père Fela."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-56acde9238454010bbda69d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-56acde9238454010bbda69d3/text_witness",
+      "excerpt_sha256": "0fd921e8c3e8f3aca41181f4e8282cab6289c300c58583fa1d16a943ee37829f"
+    },
+    {
+      "candidate_id": "w2-1c8317b296a9b660bacefdd3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c8317b296a9b660bacefdd3/text_witness",
+      "excerpt_sha256": "78037b5f5179c8dae9bb4e3f5b43500614cf7fb7feba9d54814d31ae3b1db4b7"
+    }
+  ]
+}

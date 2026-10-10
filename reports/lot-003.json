@@ -1,12 +1,12 @@
 {
   "lot": "003",
   "scope": "batch",
-  "total_candidates": 34,
-  "total_rejected_duplicates": 16,
+  "total_candidates": 139,
+  "total_rejected_duplicates": 18,
   "status": "CANDIDATS_NON_INTEGRES",
   "candidates": 10,
   "sources_with_candidates": 5,
-  "source_manifest_entries": 26,
+  "source_manifest_entries": 92,
   "media": {
     "ANIMATION": 2,
     "CINEMA": 1,
@@ -86,6 +86,86 @@
       "status": "502",
       "observed": "2026-10-10",
       "reason": "Alternative inaccessible, recherche arrêtée pour ce lot.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.readersdigest.ca/culture/the-good-place-quotes/",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn20view0",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.rte.ie/culture/2018/0827/987775-the-big-lebowski-at-20-the-dude-still-abides/",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn20view1",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.pbs.org/newshour/show/irreverent-comedian-george-carlin-dies-at-71",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn22view1",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.hachette.fr/livre/lhorreur-est-humaine-9782253063711",
+      "status": "robots_denied",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn25view2",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.northcountrypublicradio.org/news/npr/477520580/george-carlin-s-stuff-gets-a-new-home-at-national-comedy-center",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn26view1",
+      "retry_after": null
+    },
+    {
+      "url": "https://assets.nintendo.com/image/upload/v1675114089/Microsites/zelda-breath-of-the-wild/pdf/ExplorersGuide.pdf",
+      "status": "retrieval_size_limit",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn17view2",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/2006/pamuk/lecture/",
+      "status": "403",
+      "retrieval_ref": "turn31view0",
+      "observed": "2026-10-10",
+      "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.manutd.com/en/news/utd-podcast-5-things-we-learned-from-eric-cantona",
+      "status": "content_missing",
+      "retrieval_ref": "turn34view0",
+      "observed": "2026-10-10",
+      "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.ina.fr/ina-eclaire-actu/raymond-devos-sketch-ironie-humour-politique-parlons-de-la-situation",
+      "status": "internal_error",
+      "retrieval_ref": "turn35view0",
+      "observed": "2026-10-10",
+      "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.doncio.navy.mil/chips/ArticleDetails.aspx?id=3563",
+      "status": "request_rejected",
+      "retrieval_ref": "turn55view1",
+      "observed": "2026-10-10",
+      "reason": "Page ouverte mais refus d’accès affiché ; aucune preuve de citation confirmée sur cette URL.",
       "retry_after": null
     }
   ],

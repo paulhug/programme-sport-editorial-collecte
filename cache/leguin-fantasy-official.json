@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "leguin-fantasy-official",
+    "url": "https://www.ursulakleguin.com/some-assumptions-about-fantasy",
+    "title": "Some Assumptions about Fantasy — discours officiel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:10:53.635680Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn128view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c64b7a9de0d243b73b5ddb75",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c64b7a9de0d243b73b5ddb75/text_witness",
+      "excerpt_sha256": "b86de0be0dd38cb248ab12ab0aece2c4d3126a393acb2f991fbd04ce205713fe"
+    },
+    {
+      "candidate_id": "w2-5017c3139ae130089cd548e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5017c3139ae130089cd548e2/text_witness",
+      "excerpt_sha256": "dbb74f90c07073d3a03720e26e3bc38db4b9b4c360d2951ce4cceeb7c021037f"
+    }
+  ]
+}

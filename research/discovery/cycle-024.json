@@ -1,0 +1,27 @@
+{
+  "cycle": 24,
+  "query": "Avatar The Last Airbender quotes",
+  "collected_at": "2026-10-10T20:08:03.913Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Avatar: The Last Airbender (TV Series 2005–2008) - Quotes - IMDb",
+      "url": "https://www.imdb.com/title/tt0417299/quotes/",
+      "retrieval_ref": "turn122search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    },
+    {
+      "title": "Avatar: The Last Airbender (TV Series 2005–2008) - Quotes - IMDb",
+      "url": "https://www.imdb.com/title/tt0417299/quotes/?item=qt4778412",
+      "retrieval_ref": "turn122search2",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

@@ -1,0 +1,39 @@
+{
+  "cycle": 17,
+  "query": "Porco Rosso quotes",
+  "collected_at": "2026-10-10T20:01:03.904Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Porco Rosso - Wikiquote, le recueil de citations libres",
+      "url": "https://fr.wikiquote.org/wiki/Porco_Rosso",
+      "retrieval_ref": "turn96view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Citations Porco Rosso [1995] | Répliques cultes du film d'animation & slogans | SciFi-Universe",
+      "url": "https://www.scifi-universe.com/films/1767/porco-rosso/citations",
+      "retrieval_ref": "turn96view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

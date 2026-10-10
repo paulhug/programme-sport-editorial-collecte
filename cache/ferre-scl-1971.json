@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ferre-scl-1971",
+    "url": "https://leo-ferre.eu/bio/biohtml/1971-D.html",
+    "title": "Léo Ferré by SCL — chronologie 1971",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:04:10.137763Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn106view0",
+    "note": "Compilation de notices et transcription d’entretien ; originaux des notices et du magazine non comparés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-93c147b29d53712187e36aa2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-93c147b29d53712187e36aa2/text_witness",
+      "excerpt_sha256": "2c83843ab31d6125cbccf141464581b7dbc9b2bb845acb7dc827d38d9bad82c9"
+    },
+    {
+      "candidate_id": "w2-7da2a90f8d840a52341634bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7da2a90f8d840a52341634bf/text_witness",
+      "excerpt_sha256": "cfdeca4a94801ff7efb65396dd9d0b1c28a0d4ec212c45df1466f5e1e42e8743"
+    }
+  ]
+}
