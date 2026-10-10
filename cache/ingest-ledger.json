@@ -3353,5 +3353,56 @@
       "c019bde27243789203242a980347ff7e349cbeda0ea967b4986c14c60c32b19a",
       "21ace81daf892be23f319d383750ab34b1c1d48f4812d20e3e4097c6b78fa3de"
     ]
+  },
+  "aki-criterion-top10": {
+    "quoted_words": 21,
+    "processed": [
+      "4da9df2b10e6dd5447d8cdbe8ba3ed4a47c8d452c5fe60bd81231c953b0f04ac",
+      "d552241545702eaacbcf2a0ef8cd5db8838c57aef619e1c359d62cc2098aa653"
+    ]
+  },
+  "ncube-okayafrica-ted": {
+    "quoted_words": 17,
+    "processed": [
+      "b3c39325b60da8cc30813c42268b7ebd875ce573e18c7050a537993d00c5b399",
+      "6ddb60c50919c80c695e56202c70faedfe522929e515cf71b497542f2754c220"
+    ]
+  },
+  "opio-okayafrica-2015": {
+    "quoted_words": 21,
+    "processed": [
+      "44bb390d93e63eb55595c83e9fb69a3e792e3179c836136459424b164c417f2a",
+      "879180d9d4ac5feb663c2ff5aea8bc3b7804c223dc2054e868125ee92f040c1a"
+    ]
+  },
+  "rhythm-tengoku-iwata-fr": {
+    "quoted_words": 22,
+    "processed": [
+      "ce92ef5ab72e2da6c21e919e4fda4ffcc23ca754c2736bd7ad6db5d8aa6c4a46",
+      "ff3f5a95eae0aaee9d1806eec5a19cc843894deba1e115bddb0213e2074f18ab"
+    ]
+  },
+  "nasa-day-space-2021": {
+    "quoted_words": 22,
+    "processed": [
+      "c3b0df3cb3f98fd3660d111f28ab8dee63417e3f56ef9e3537e8553aa433edef",
+      "b2879350474a5577c7a2e6caab1abf6041600035ff19e7e9469cca5ce9ac2799",
+      "61c71ead3fc316226884ee1629336513997049ff7e9c1a614aed8e9dda06945c"
+    ]
+  },
+  "folie-grandeurs-fr-wq": {
+    "quoted_words": 25,
+    "processed": [
+      "5a2066207fda5e0e649b990a3d30c72524875118ef32f1be62b2726c645ad547",
+      "ac5c55e89819ec691d9399ee6dad99d175bb4adcc58cde19ad30bbae101f7dd5"
+    ]
+  },
+  "hitchhiker-film-wq": {
+    "quoted_words": 25,
+    "processed": [
+      "a82da43d7e2eb69b988d97f8a7c22c1f0bf2c2c5f80eef0e93b1cc6500a50837",
+      "e87dedb18222ca7f28c9d61f343f0c78be851f2678b13237a51643fad98c23dc",
+      "ae488bcf5f4b400204c83139fa5d0ef7c26571ca43a3f6c8ca538044275f0d7b"
+    ]
   }
 }

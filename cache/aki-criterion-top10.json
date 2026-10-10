@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "aki-criterion-top10",
+    "url": "https://www.criterion.com/current/top-10-lists/163-aki-kaurismaki-s-top-10",
+    "title": "Aki Kaurismäki’s Top 10",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:53:16.160320Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn588view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a638cbb6eedbd4f1d8f76654",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a638cbb6eedbd4f1d8f76654/text_witness",
+      "excerpt_sha256": "29c295e9a03eba6a9f0b944a5380dc97df171b8ef166868bb7f6ce739a838085"
+    },
+    {
+      "candidate_id": "w2-9b9f2d0f58fc3fa1ed47ec77",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b9f2d0f58fc3fa1ed47ec77/text_witness",
+      "excerpt_sha256": "73d49aded8c5f579d7ae1920defc76989e719341a776c0b5551e88adb87f3195"
+    }
+  ]
+}

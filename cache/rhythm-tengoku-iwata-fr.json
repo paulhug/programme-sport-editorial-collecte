@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "rhythm-tengoku-iwata-fr",
+    "url": "https://www.nintendo.com/fr-fr/Iwata-demande/Iwata-demande-Rhythm-Paradise/Iwata-demande-Rhythm-Paradise/1-Rhythm-Tengoku-sur-Game-Boy-Advance/1-Rhythm-Tengoku-sur-Game-Boy-Advance-238693.html",
+    "title": "Iwata demande — Rhythm Paradise, chapitre 1",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:53:16.160357Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn589view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ca80b9bbd7946b3c4e7ade4f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca80b9bbd7946b3c4e7ade4f/text_witness",
+      "excerpt_sha256": "0fc10a1f688455d1659fa4f50a689e71f1ee33dda95063a035e80f693c1691e3"
+    },
+    {
+      "candidate_id": "w2-4cc226f553ff36ce313547a5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cc226f553ff36ce313547a5/text_witness",
+      "excerpt_sha256": "808b52dc51a982aa3923ecbed183c7ba8f3e6f2707c6999d116fc9bf2c49deab"
+    }
+  ]
+}

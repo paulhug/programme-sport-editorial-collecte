@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "ncube-okayafrica-ted",
+    "url": "https://www.okayafrica.com/the-ted-talk-questionnaire-zimbabwean-comedian-carl-ncube-is-so-nervous-its-shocking/229169",
+    "title": "The Ted Talk Questionnaire: Zimbabwean Comedian Carl Ncube is So Nervous It’s Shocking",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:53:16.160343Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn588view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-af14e5260a1ad8fd7403237f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af14e5260a1ad8fd7403237f/text_witness",
+      "excerpt_sha256": "944019047803f8b9b0b69cf8bb89dc0245cbd9bc1d2c7d2b22a8407d41060971"
+    },
+    {
+      "candidate_id": "w2-9d78172229202caf0be12394",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d78172229202caf0be12394/text_witness",
+      "excerpt_sha256": "3a432ce69f7a33e0e7588c6780c9b6fd5280df00b1d257fa00078120af3f8a10"
+    }
+  ]
+}

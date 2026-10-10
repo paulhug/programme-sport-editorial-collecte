@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "nasa-day-space-2021",
+    "url": "https://www.nasa.gov/podcasts/curious-universe/a-day-in-space/",
+    "title": "A Day in Space — NASA’s Curious Universe",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:53:44.987383Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn590view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-807200817adff39537832dcc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-807200817adff39537832dcc/text_witness",
+      "excerpt_sha256": "0e81ce090afcb56016df148dd631731da5f3e07a44601b26fa956937e2de6a18"
+    },
+    {
+      "candidate_id": "w2-19bf527a78598b03b330769c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-19bf527a78598b03b330769c/text_witness",
+      "excerpt_sha256": "b70b2e6eb4e865f0e6430f0d330ed48e86196c54a3d230bac0dc907aa9be26b6"
+    },
+    {
+      "candidate_id": "w2-c1c5f0f7c670cdbce3f66d77",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c1c5f0f7c670cdbce3f66d77/text_witness",
+      "excerpt_sha256": "fda50dc733176deb9c5b1f92e13cbbcf85deba33ff11b1436a2475034e0f6a94"
+    }
+  ]
+}

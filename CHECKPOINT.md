@@ -1,15 +1,11 @@
-# Collecte libre — checkpoint intermédiaire
+# Collecte libre — checkpoint de reprise
 
-La limite de 80/90 minutes est annulée par le propriétaire. Session active, sans minuteur d’arrêt.
+984 candidats cumulés, **16 nouveaux depuis la reprise** du HEAD `24a7d814`. 982 témoins textuels contrôlés : 443 primaires et 539 secondaires. 465 URL de preuve distinctes ; 36 doublons rejetés.
 
-968 candidats cumulés, **649 nouveaux** depuis `0a4f591`. 966 témoins textuels contrôlés (432 primaires, 534 secondaires), 36 doublons rejetés, 458 URL distinctes portant des candidats.
+Prochain lot : **162**. Dernier lot acquis : **161**. Les lots 001–159 sont préservés dans GitHub, même si la restauration locale est partielle. Aucun ancien lot réingéré.
 
-Prochain lot : **160**. Les lots précédents sont sauvegardés, ne pas les recommencer. Ce checkpoint est une sauvegarde intermédiaire, pas une fin de collecte.
+La copie scratch précédente a été supprimée par entretien automatique. GitHub n’avait pas reçu les lots 160–165 de cette copie. La cause de l’incident de session reste inconnue ; aucune corruption GitHub constatée. Bilan : `reports/reprise-2026-10-11.json`.
 
-Claude peut consulter la réserve à tout moment, sans demande de validation de Work 2. Index documentaire généré automatiquement à 500, 1 000, 1 500 puis tous les 500. Catégories et tonalités sont des suggestions, aucune sélection artistique imposée.
+Deux candidats historiques restent insuffisamment vérifiés. Les contrôles portent sur des témoins écrits, jamais sur un visionnage ou une écoute. Traductions de travail identifiées, droits non libérés.
 
-Données : `data/candidates.jsonl`, sources : `sources/manifest.json`, lots relisibles : `batches/` et `reports/`, bilan de session : `reports/session-libre-2026-10-10.json`.
-
-Deux candidats historiques restent insuffisamment vérifiés. Les pistes automatiques ne sont pas des candidats. Témoins écrits uniquement ; pas d’autorisation de republication déduite.
-
-Aucune modification du dépôt Programme Sport, aucun contact Claude, aucune intégration automatique.
+Collecte active sans plafond de durée ni quota. Ce checkpoint est une sauvegarde intermédiaire. Les index de consultation sont générés aux jalons de 500 candidats. Claude décide librement ; aucun contact ni intégration automatique. Programme Sport et les branches Work/Claude restent strictement en lecture seule.

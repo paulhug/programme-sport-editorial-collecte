@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "folie-grandeurs-fr-wq",
+    "url": "https://fr.wikiquote.org/wiki/La_Folie_des_grandeurs",
+    "title": "La Folie des grandeurs — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T23:53:44.987415Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn591view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e282ced2f6f1e904e4f9b03",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e282ced2f6f1e904e4f9b03/text_witness",
+      "excerpt_sha256": "eb700174570bb4dc010b0dec7a111423ef020822b6b51af7b8a1ec2f43609387"
+    },
+    {
+      "candidate_id": "w2-9512f9aaeb3b9cf43f4b0e70",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9512f9aaeb3b9cf43f4b0e70/text_witness",
+      "excerpt_sha256": "1a4c77239e7419f47dd093316885aee4b8841374df24fdc09f07980d8a9127eb"
+    }
+  ]
+}
