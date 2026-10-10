@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "ali-bbc-ownwords",
+    "url": "https://www.bbc.co.uk/sport/boxing/16146367",
+    "title": "Muhammad Ali — in his own words",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:37:12.060278Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn33view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-04a9239fcd709c0a1bec6c53",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04a9239fcd709c0a1bec6c53/text_witness",
+      "excerpt_sha256": "05d6b234df16c8985985646568fdb751858d5768eb00dbdca1d7d1bba724329a"
+    },
+    {
+      "candidate_id": "w2-b60acc274ba178319c0dfa83",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b60acc274ba178319c0dfa83/text_witness",
+      "excerpt_sha256": "2d0579d33f2061799f3bb7d3d7f419199df83606ad1983095a20dd82632845bc"
+    }
+  ]
+}

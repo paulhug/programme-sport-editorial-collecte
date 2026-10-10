@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "dolly-freshair-wrkf",
+    "url": "https://www.wrkf.org/npr-news/2026-08-26/dolly-parton-lived-her-motto-more-is-more?_amp=true",
+    "title": "Dolly Parton — Fresh Air, extraits repris par WRKF",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:37:54.673860Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn35view3",
+    "note": "Transcription NPR de son entretien Fresh Air de 2001, republiée par une station ; audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d1b8b40d9c55474f360f8929",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1b8b40d9c55474f360f8929/text_witness",
+      "excerpt_sha256": "764a109037ef4fed17b42935ee925619fa8d643bd7917f0c2af1f3ed17fb9ee2"
+    },
+    {
+      "candidate_id": "w2-d848bdc536c2860a8e4fc45b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d848bdc536c2860a8e4fc45b/text_witness",
+      "excerpt_sha256": "331109b46f638eb0b8072afc1de7aef556c5d094886aea843ca934a5fc609992"
+    }
+  ]
+}

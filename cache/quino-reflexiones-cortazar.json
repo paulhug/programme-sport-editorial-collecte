@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "quino-reflexiones-cortazar",
+    "url": "https://www.quino.com.ar/reflexiones",
+    "title": "Réflexions sur Quino — préface de Peridis",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210646Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn26view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e5031b3850d17e7a47b592e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5031b3850d17e7a47b592e9/text_witness",
+      "excerpt_sha256": "767604bd88d870fb2d7852668c23de21b7300992654e938dd5f205fdd6c8f380"
+    }
+  ]
+}

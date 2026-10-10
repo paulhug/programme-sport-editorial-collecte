@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "hedberg-guardian-hess",
+    "url": "https://www.theguardian.com/stage/2015/jul/24/mitch-hedberg-joke-sentences-comedy-heroes",
+    "title": "Mitch Hedberg — Comedy heroes, Adam Hess",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:38:57.785458Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn37view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a2fad78e52d9d95de42514d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a2fad78e52d9d95de42514d9/text_witness",
+      "excerpt_sha256": "74e043fb64ef24b8ca851e0dc13c7be7937bfb07ed82259892f43d8b25455d14"
+    },
+    {
+      "candidate_id": "w2-0f275475a1071cac6863bec2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f275475a1071cac6863bec2/text_witness",
+      "excerpt_sha256": "221302e25e3af772b65587b0ff5b67f2c06085ef350889357941fcdc113fab04"
+    }
+  ]
+}

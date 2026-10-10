@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "amrish-filmfare",
+    "url": "https://www.filmfare.com/news/bollywood/hail-mogambo-all-about-late-amrish-puris-journey-in-bollywood-34516.amp",
+    "title": "Hail Mogambo — Filmfare",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210650Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn27view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-58e948bfef39b78d8adea8ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58e948bfef39b78d8adea8ce/text_witness",
+      "excerpt_sha256": "747a08c552153ec1ad2e9a7afe79e47080c5df8bd43576504575fa8512a034db"
+    },
+    {
+      "candidate_id": "w2-995a7330529b5c5e76f16afd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-995a7330529b5c5e76f16afd/text_witness",
+      "excerpt_sha256": "47d93f7311e5e006e50a1338c230262fe3ea9b03b1973c78dcf1ac4aea826efa"
+    },
+    {
+      "candidate_id": "w2-b5c2e68b00c52c2b591dbb20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b5c2e68b00c52c2b591dbb20/text_witness",
+      "excerpt_sha256": "e6328f24fb49b025bd4e921066dc6df66f9e5b1a21f014760504f8c2a4b90f23"
+    }
+  ]
+}

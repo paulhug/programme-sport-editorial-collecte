@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "parasite-bfi-review",
+    "url": "https://www.bfi.org.uk/sight-and-sound/reviews/parasite-review-bong-joon-hos-masterfully-designed-crime-caper-comes-laced-with-satirical-venom",
+    "title": "Parasite — critique de Trevor Johnston",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210664Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn27view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c6ec47d08d531d49cf26f312",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c6ec47d08d531d49cf26f312/text_witness",
+      "excerpt_sha256": "73a6ff76ac96ad017810adbf0ec7f517fdf71c47b554a40677188ead62aba07f"
+    }
+  ]
+}

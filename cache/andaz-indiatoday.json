@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "andaz-indiatoday",
+    "url": "https://www.indiatoday.in/movies/bollywood/story/andaz-apna-apna-20-dialogues-you-cant-forget-188532-2014-04-11",
+    "title": "Andaz Apna Apna — 20 hilarious dialogues",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210669Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn29view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ba7fa3d6c00d646b125bcbe3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba7fa3d6c00d646b125bcbe3/text_witness",
+      "excerpt_sha256": "ddc01a985dc22df2f45b7fc02b33f999b9cdcf454e35f26d82c486458929aa23"
+    },
+    {
+      "candidate_id": "w2-172edad901f361d9a4ef79b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-172edad901f361d9a4ef79b6/text_witness",
+      "excerpt_sha256": "0f85dd41f6da76584d1bb556611efca1ce090228eaf7c0d8097f48c661515a90"
+    }
+  ]
+}

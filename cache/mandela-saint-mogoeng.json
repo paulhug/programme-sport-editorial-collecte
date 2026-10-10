@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "mandela-saint-mogoeng",
+    "url": "https://www.nelsonmandela.org/news/entry/transcript-17th-nelson-mandela-annual-lecture-by-chief-justice-mogoeng-mogoeng",
+    "title": "Mandela cité par Mogoeng — 17e conférence annuelle",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210686Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn29view0",
+    "note": "Fondation officielle ; preuve secondaire pour Mandela, cité par le conférencier."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bef9280f95884cd552421e0d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bef9280f95884cd552421e0d/text_witness",
+      "excerpt_sha256": "7f68e355296d726752b09bf5aeeca26e9b3a58547c923c87114ea745efafa1db"
+    }
+  ]
+}

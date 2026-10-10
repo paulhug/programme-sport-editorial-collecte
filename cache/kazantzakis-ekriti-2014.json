@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "kazantzakis-ekriti-2014",
+    "url": "https://www.ekriti.gr/kriti/den-elpizo-tipota-den-fobamai-tipota-eimai-lefteros-57-hronia-horis-to-niko-kazantzaki",
+    "title": "57 χρόνια χωρίς το Νίκο Καζαντζάκη",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:36:18.696539Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn31view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3b706d812170b1c75c05febb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b706d812170b1c75c05febb/text_witness",
+      "excerpt_sha256": "3cf5712ea034db405ad07a7dbeaf716dd6b30bc08a406ef6ac8a0f3aa9c71e1c"
+    },
+    {
+      "candidate_id": "w2-59816410f489d49f42273a6d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-59816410f489d49f42273a6d/text_witness",
+      "excerpt_sha256": "7ee5ea1b9b4454545824cf4da0298cb4c3c4bf52a7595fffa75e15f80037bc5e"
+    }
+  ]
+}

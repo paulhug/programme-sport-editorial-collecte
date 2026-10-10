@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "carlin-stuff-npr",
+    "url": "https://www.wwno.org/npr-news/2016-05-11/george-carlins-stuff-gets-a-new-home-at-national-comedy-center",
+    "title": "George Carlin’s Stuff — NPR sur WWNO",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210679Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn29view4"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-da52bc0a0b3454266adae61c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-da52bc0a0b3454266adae61c/text_witness",
+      "excerpt_sha256": "2893203d5e22503e2cea7d2da5c12bbe327cd7a1448ae3b3d32e3f4bbfe5db09"
+    }
+  ]
+}

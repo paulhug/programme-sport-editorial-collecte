@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "darwish-aljazeera-blog-2019",
+    "url": "https://www.aljazeera.net/blogs/2019/3/30/يوم-الأرض-يوما-من-أيام-فلسطين-الخالدة",
+    "title": "يوم الأرض.. يوما من أيام فلسطين الخالدة",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:36:18.696515Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn31view1",
+    "note": "Billet de blog hébergé par Al Jazeera ; ne constitue pas une édition originale du poème."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c5ccb13f1c1c4c205ecf6d62",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5ccb13f1c1c4c205ecf6d62/text_witness",
+      "excerpt_sha256": "78261db2e559032247c645c71a28fbfd80fcfc844a232892c963e16008cea910"
+    },
+    {
+      "candidate_id": "w2-fdada3892dd686ec1a23ee6a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fdada3892dd686ec1a23ee6a/text_witness",
+      "excerpt_sha256": "f705aab8e9336a277fb4d7415ebe47cdc05113c692fc1ee2731a0e75609c3e73"
+    }
+  ]
+}

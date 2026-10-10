@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "disco-wq",
+    "url": "https://en.wikiquote.org/wiki/Disco_Elysium",
+    "title": "Disco Elysium — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:41:28.204157Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn41view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d0df3120a18e3367679eea14",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0df3120a18e3367679eea14/text_witness",
+      "excerpt_sha256": "38219e275e7b06ec43989c7e38fbb7b2b8dc703b7a98d1c4449718b458037fbf"
+    },
+    {
+      "candidate_id": "w2-5a1371447a8c21dbe18c3b55",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a1371447a8c21dbe18c3b55/text_witness",
+      "excerpt_sha256": "90c45ccbbe6d3c076cdfd245c6e2b27be434e6d975af8a08fbbdb2fe8c588d49"
+    }
+  ]
+}

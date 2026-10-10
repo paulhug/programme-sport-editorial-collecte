@@ -1,0 +1,154 @@
+{
+  "lot": "005",
+  "scope": "batch",
+  "total_candidates": 55,
+  "total_rejected_duplicates": 16,
+  "status": "CANDIDATS_NON_INTEGRES",
+  "candidates": 6,
+  "sources_with_candidates": 3,
+  "source_manifest_entries": 40,
+  "media": {
+    "POETRY": 2,
+    "EPITAPH": 1,
+    "LETTER": 1,
+    "INTERVIEW": 2
+  },
+  "lots": {
+    "005": 6
+  },
+  "distinct_source_urls_with_candidates": 3,
+  "opened_text_proofs": 6,
+  "opened_primary_text_proofs": 0,
+  "opened_secondary_text_proofs": 6,
+  "verification_levels": {
+    "opened_text_match": 6
+  },
+  "rejected_duplicates": 0,
+  "rejection_reasons": {},
+  "categories": {
+    "POETRY": 2,
+    "EPITAPH": 1,
+    "LETTER": 1,
+    "INTERVIEW": 2
+  },
+  "tones": {
+    "CONTEMPLATIVE": 3,
+    "DEFIANT": 2,
+    "IRONIC": 1,
+    "UNEXPECTED": 1
+  },
+  "witness_languages": {
+    "ar": 2,
+    "el": 2,
+    "en": 2
+  },
+  "original_languages": {
+    "ar": 2,
+    "el": 2,
+    "en": 2
+  },
+  "unavailable_originals": [],
+  "near_neighbours": [],
+  "deferred": [
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/lecture/",
+      "status": "access_error",
+      "observed": "2026-10-10",
+      "reason": "Ouverture refusée ; variante print a répondu 403. Aucune tentative supplémentaire prévue dans ce lot.",
+      "alternative": "Chronologie de la Fondation, explicitement secondaire",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/",
+      "status": "access_error",
+      "observed": "2026-10-10",
+      "reason": "Page inaccessible à l’ouverture. Aucun candidat Morrison confirmé.",
+      "retry_after": null
+    },
+    {
+      "url": "https://nmaahc.si.edu/about/news/statement-passing-toni-morrison",
+      "status": "redirect_without_evidence",
+      "observed": "2026-10-10",
+      "reason": "Redirection vers la page générale Smithsonian Visit : la preuve de citation annoncée par la recherche n’y figure pas.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.poetryfoundation.org/poems/42889/hope-is-the-thing-with-feathers-314",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Piste de recherche conservée sans contrôle textuel externe.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.poetrysociety.org/poetry-in-motion/hope-is-the-thing-with-feathers",
+      "status": "502",
+      "observed": "2026-10-10",
+      "reason": "Alternative inaccessible, recherche arrêtée pour ce lot.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.readersdigest.ca/culture/the-good-place-quotes/",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn20view0",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.rte.ie/culture/2018/0827/987775-the-big-lebowski-at-20-the-dude-still-abides/",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn20view1",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.pbs.org/newshour/show/irreverent-comedian-george-carlin-dies-at-71",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn22view1",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.hachette.fr/livre/lhorreur-est-humaine-9782253063711",
+      "status": "robots_denied",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn25view2",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.northcountrypublicradio.org/news/npr/477520580/george-carlin-s-stuff-gets-a-new-home-at-national-comedy-center",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn26view1",
+      "retry_after": null
+    },
+    {
+      "url": "https://assets.nintendo.com/image/upload/v1675114089/Microsites/zelda-breath-of-the-wild/pdf/ExplorersGuide.pdf",
+      "status": "retrieval_size_limit",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn17view2",
+      "retry_after": null
+    }
+  ],
+  "official_snapshot": {
+    "repository": "paulhug/programme-sport",
+    "branch": "claude/v2-specialized-systems",
+    "commit": "bf21d4a4af682295f9757fc7c4ed0f898c8110db",
+    "files": 43,
+    "count": 3374,
+    "read_only": true
+  },
+  "limits": [
+    "No audio or video watched",
+    "No scan-level comparison",
+    "No legal publication clearance",
+    "Source-page hashes unavailable; stored hashes cover excerpt only",
+    "Exact/subtext dedup only; semantic and translation equivalents need Claude review",
+    "Snapshot dated; Claude may have added candidates since it was read"
+  ]
+}

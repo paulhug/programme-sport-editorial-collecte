@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "fdr-archives-1936",
+    "url": "https://www.archives.gov/milestone-documents/president-franklin-roosevelts-radio-address",
+    "title": "Campaign Address at Madison Square Garden, 31 octobre 1936",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:41:28.204192Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn41view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7c46cc46619a3894b9673991",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c46cc46619a3894b9673991/text_witness",
+      "excerpt_sha256": "5928b26f11731c6f86f58efa55cd5495f60662110513c0444ee3d0002cb08fb4"
+    }
+  ]
+}

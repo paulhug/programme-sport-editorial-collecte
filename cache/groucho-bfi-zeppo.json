@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "groucho-bfi-zeppo",
+    "url": "https://www.bfi.org.uk/sight-and-sound/features/kick-me-six-marx-brothers-sidekicks",
+    "title": "Kick me — six Marx Brothers sidekicks, Sabina Stent",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:38:57.785463Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn37view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aeda515f76cb50a14e4372c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aeda515f76cb50a14e4372c6/text_witness",
+      "excerpt_sha256": "c0dc83b19529fa5ec3d2c8d2420c2b1427f79a210ded0835e41bf5880475e14c"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "chaplin-quote-203",
+    "url": "https://www.charliechaplin.com/en/quotes/203",
+    "title": "Chaplin Explains Chaplin — citation 203",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:36:18.696546Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn31view3",
+    "note": "Site officiel citant un entretien ; document d’archive référencé mais scan non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ee6b108e65d96ff5cb42a517",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ee6b108e65d96ff5cb42a517/text_witness",
+      "excerpt_sha256": "02881efb134167d20705f58729267d4608319c5d9afe92217a6d039f69288896"
+    },
+    {
+      "candidate_id": "w2-c0b3f5ca52c373ed16f1efee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c0b3f5ca52c373ed16f1efee/text_witness",
+      "excerpt_sha256": "0c5c0465dfc38369e0f33607204a20bfd5ab3a1f857d5015115b2c8f4bfb5a9c"
+    }
+  ]
+}

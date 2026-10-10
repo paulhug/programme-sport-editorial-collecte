@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "jfk-rice-speech",
+    "url": "https://www.rice.edu/kennedy",
+    "title": "John F. Kennedy — Address at Rice University",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:41:28.204185Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn41view1",
+    "note": "Université où le discours a été prononcé ; transcription référencée aux Public Papers, 1962, vol.1, pp.669–670."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2a35762c719d4fc2df169e2b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a35762c719d4fc2df169e2b/text_witness",
+      "excerpt_sha256": "0a2a29a79bfe9ef3d9339db4f9d24aca2da668a9c1e5f15df52269e8bf678c49"
+    }
+  ]
+}

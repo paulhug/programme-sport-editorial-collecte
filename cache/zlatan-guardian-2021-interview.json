@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "zlatan-guardian-2021-interview",
+    "url": "https://www.theguardian.com/football/2021/nov/22/zlatan-ibrahimovic-interview-milan-cesar-azpilicueta-sweden",
+    "title": "Entretien de Zlatan Ibrahimovic avec Donald McRae",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:37:12.060286Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn33view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f354fac261ddc04264c36930",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f354fac261ddc04264c36930/text_witness",
+      "excerpt_sha256": "7380e3ebc363c9805993c5ca11d3406f616ad69ecdea75ffcc6823a92931009e"
+    },
+    {
+      "candidate_id": "w2-09c48b8c334588ea4ab6094c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-09c48b8c334588ea4ab6094c/text_witness",
+      "excerpt_sha256": "2ef9b3ee76ed476b90601a7ad018a9d5d44bf296133acbe5b473b7f3a3f59a50"
+    }
+  ]
+}

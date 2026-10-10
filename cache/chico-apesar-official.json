@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "chico-apesar-official",
+    "url": "https://www.chicobuarque.com.br/obra/cancao/94",
+    "title": "Apesar de você — paroles officielles",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210609Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn25view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6bae52f56bfadbb48606d178",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6bae52f56bfadbb48606d178/text_witness",
+      "excerpt_sha256": "2091ee6fbefcbbea977f746379f962a1da3895c0988d6fc5455758ad3ef77c1d"
+    }
+  ]
+}

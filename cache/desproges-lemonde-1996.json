@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "desproges-lemonde-1996",
+    "url": "https://www.lemonde.fr/archives/article/1996/12/01/desproges-tire-son-irreverence_3743846_1819218.html",
+    "title": "Desproges tire son irrévérence",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210674Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn29view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c6e847a7dcdffe46c17ccec1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c6e847a7dcdffe46c17ccec1/text_witness",
+      "excerpt_sha256": "bc9cbcc28ac04221b008a8388695ded4146c9052127f73767edc1d30135bd650"
+    }
+  ]
+}

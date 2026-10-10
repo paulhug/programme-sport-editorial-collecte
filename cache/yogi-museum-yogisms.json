@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "yogi-museum-yogisms",
+    "url": "https://yogiberramuseum.org/about-yogi/yogisms/",
+    "title": "Yogi-isms — Yogi Berra Museum & Learning Center",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:37:12.060248Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn33view0",
+    "note": "Répertoire du musée ; aucune captation ou publication contemporaine des paroles consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1dbc88fc05d0af3bd23d02a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1dbc88fc05d0af3bd23d02a8/text_witness",
+      "excerpt_sha256": "0af8a2a44c3ca4e4b74f79dac8f5bf0c8eab135e03b0cef002d424f616671701"
+    },
+    {
+      "candidate_id": "w2-bda27f30f940ce349d2c2b15",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bda27f30f940ce349d2c2b15/text_witness",
+      "excerpt_sha256": "000f4592202250c17ddb82599fc269474f92958c475bbac33891306aeb2e8125"
+    },
+    {
+      "candidate_id": "w2-f291545d927603f3bf62e374",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f291545d927603f3bf62e374/text_witness",
+      "excerpt_sha256": "e6b896403f4077f2f38d983d89198153e5dc862663284093c8278ea7b2df0489"
+    },
+    {
+      "candidate_id": "w2-58203f78db036b42b98d523a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58203f78db036b42b98d523a/text_witness",
+      "excerpt_sha256": "6a9bf7d3692617a7c43c4acedd2e2d0a726ee7a26fa1126799e66816cc62ad81"
+    }
+  ]
+}

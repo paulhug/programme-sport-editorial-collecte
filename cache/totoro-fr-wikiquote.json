@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "totoro-fr-wikiquote",
+    "url": "https://fr.wikiquote.org/wiki/Mon_voisin_Totoro",
+    "title": "Mon voisin Totoro — Wikiquote français",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:37:54.673852Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn35view2",
+    "note": "Revision 357648 affichée en pied de page ; version du doublage non précisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-59e22dc89a94aa9e82e1a36d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-59e22dc89a94aa9e82e1a36d/text_witness",
+      "excerpt_sha256": "c8e5bf38197b39fa773d5906543ee6cd0d31a1f611595c9d91ef8e6999ef28da"
+    },
+    {
+      "candidate_id": "w2-481d9170cba054a0e73822f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-481d9170cba054a0e73822f5/text_witness",
+      "excerpt_sha256": "5a518018933ad907a5d1ebbb93441df22bb56ff28a130328471e5903e6d40fbf"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "hedberg-npr-wprl",
+    "url": "https://www.wprl.org/2007-02-18/taking-a-second-look-at-comedian-mitch-hedberg",
+    "title": "Taking a Second Look at Comedian Mitch Hedberg — NPR",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:38:57.785452Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn37view1",
+    "note": "Transcription NPR incluant des extraits sonores de stand-up ; date du spectacle non donnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9cb121ca40f1720c5c61228a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cb121ca40f1720c5c61228a/text_witness",
+      "excerpt_sha256": "b94c094705bbdef8913afd7c6fd729cd55620349bc398ba593be4556da52a4e5"
+    }
+  ]
+}

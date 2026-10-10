@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "quino-interviews",
+    "url": "https://www.quino.com.ar/entrevistas",
+    "title": "Quino — entrevistas",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210630Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn25view1",
+    "note": "Compilation d’entretiens publiée sur la page officielle ; dates et supports des entretiens non précisés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b8e345f40a1d4d8b57ebed4a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b8e345f40a1d4d8b57ebed4a/text_witness",
+      "excerpt_sha256": "6229a3573d05c3bbe0ccd4d8890170fabf4db2f708af195ce5e3a2555f435bff"
+    },
+    {
+      "candidate_id": "w2-376e188230ef8a984a43c5b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-376e188230ef8a984a43c5b6/text_witness",
+      "excerpt_sha256": "54e429cf1eb82e8201cd84981f578e9c1055e482d7a700be16ec0c58fdc1a1a5"
+    }
+  ]
+}

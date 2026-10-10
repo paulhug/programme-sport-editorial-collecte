@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "sesame-pbs-resist",
+    "url": "https://www.pbs.org/video/sesame-street-ian-mckellan-resist/",
+    "title": "Sesame Street — Ian McKellan: Resist, transcription PBS",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:38:57.785427Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn37view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8ec5a85efa9c44ced2ff11ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ec5a85efa9c44ced2ff11ca/text_witness",
+      "excerpt_sha256": "5fea4f9fba0a4dc943748007813efdaf28c2582a264d964e11aa6e41a5ae1350"
+    },
+    {
+      "candidate_id": "w2-2f8f3f454f50480cac7c957a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f8f3f454f50480cac7c957a/text_witness",
+      "excerpt_sha256": "c9d089697bb9d72abb372ecdfccedf82ac4b3bb35b4a37b4c942a955ca799bbb"
+    }
+  ]
+}

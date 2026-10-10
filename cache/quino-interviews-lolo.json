@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "quino-interviews-lolo",
+    "url": "https://www.quino.com.ar/entrevistas",
+    "title": "Lolo Amengual cité par Quino",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:32:41.210641Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn25view1",
+    "note": "Quino rapporte un propos de Lolo Amengual ; origine autonome non contrôlée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d91352108c8a549c674229f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d91352108c8a549c674229f9/text_witness",
+      "excerpt_sha256": "33149a0a06546039fba4cead56eea72d71cb38fdf1a409b784c498050c7bb3c2"
+    }
+  ]
+}
