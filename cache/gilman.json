@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gilman",
+    "url": "https://www.gutenberg.org/cache/epub/1952/pg1952-images.html",
+    "title": "The Yellow Wallpaper, eBook 1952",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Texte ancien ; transcription Gutenberg. Autrice morte en 1935. Pas d’œuvre intégrale reproduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn13view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b9712724d5835de7020fc7f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9712724d5835de7020fc7f3/text_witness",
+      "excerpt_sha256": "35abc9582e866f1f8a0532676c3dfee5f3f708a54f4b68d3848c2d4712308c4c"
+    },
+    {
+      "candidate_id": "w2-c11a1def13e57225ad39c3b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c11a1def13e57225ad39c3b3/text_witness",
+      "excerpt_sha256": "fc6d67321a9ae4b270af94e0f468b22472cb54a8ef63008003fd08f1f6162cd0"
+    }
+  ]
+}

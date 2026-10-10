@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wilde",
+    "url": "https://www.gutenberg.org/cache/epub/790/pg790-images.html",
+    "title": "Lady Windermere’s Fan, eBook 790",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": "Updated 2021-06-07",
+    "rights": "Texte ancien ; transcription Gutenberg. Auteur mort en 1900. Licence du site à respecter, pas d’œuvre intégrale reproduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn13view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-440f8da851b806ab07bc73b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-440f8da851b806ab07bc73b3/text_witness",
+      "excerpt_sha256": "9605426e408a6b0196b0d4731b5db752f5d36e80daf96974c51bd326b288603d"
+    }
+  ]
+}

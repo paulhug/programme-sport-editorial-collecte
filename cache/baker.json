@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "baker",
+    "url": "https://projects.theplayerstribune.com/dusty-baker-mlb-baseball",
+    "title": "A Baseball Life — Dusty Baker",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn8view5"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-287e40fb6f807b479c65d670",
+      "excerpt_pointer": "data/candidates.jsonl#w2-287e40fb6f807b479c65d670/text_witness",
+      "excerpt_sha256": "7af31c2d19c5adf6624e69fbe6566d441e17437469a56efae9953aba458304bb"
+    }
+  ]
+}

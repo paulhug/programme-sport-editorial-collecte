@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ogwumike",
+    "url": "https://www.theplayerstribune.com/posts/chiney-ogwumike-wnba-basketball",
+    "title": "Allow Us to Reintroduce Ourselves",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn4view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7acf2ba5587a66007b2d284f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7acf2ba5587a66007b2d284f/text_witness",
+      "excerpt_sha256": "6ab88627385815b1979570f085db81d7d58cd23b93d176fbf96ee885c491cc15"
+    }
+  ]
+}

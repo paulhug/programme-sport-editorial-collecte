@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "renard47",
+    "url": "https://fr.wikisource.org/w/index.php?title=Poil_de_Carotte/47&oldid=5672413",
+    "title": "Poil de Carotte, chapitre 47, édition Flammarion 1902",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": 5672413,
+    "rights": "Texte ancien transcrit ; auteur mort en 1910. Graphie de l’édition 1902 ; scan non comparé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn12view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e36f8e196891950ded6425c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e36f8e196891950ded6425c/text_witness",
+      "excerpt_sha256": "94f033e39b50d1cb2012b1bf22ef9c3b01ee1e45a424b4338d831f76f28bfae4"
+    }
+  ]
+}

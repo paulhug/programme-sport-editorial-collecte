@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "baker-aaron",
+    "url": "https://projects.theplayerstribune.com/dusty-baker-mlb-baseball",
+    "title": "Hank Aaron rapporté par Dusty Baker",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn8view5",
+    "note": "Même article signé : primaire pour Baker, secondaire pour les paroles d’Aaron rapportées de mémoire."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-543497256a48b17ed5b7be76",
+      "excerpt_pointer": "data/candidates.jsonl#w2-543497256a48b17ed5b7be76/text_witness",
+      "excerpt_sha256": "b799c046b6e0bf33336483e1430b0223eb04d14eb480d86e63dcd25e3cf3d2ea"
+    }
+  ]
+}

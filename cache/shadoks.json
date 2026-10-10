@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "shadoks",
+    "url": "https://www.lemonde.fr/archives/article/1996/07/05/les-shadoks-en-grandes-pompes_3722747_1819218.html",
+    "title": "Les Shadoks en grandes pompes — Florence Noiville, 5 juillet 1996",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn13view4"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5d64c0d5d44e3dffcbe6d564",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5d64c0d5d44e3dffcbe6d564/text_witness",
+      "excerpt_sha256": "55244bfbcb6bf845f96261a7bb2e1e2f7140ff846f6c4de485450a1767fc5a61"
+    }
+  ]
+}

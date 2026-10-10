@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "barbara",
+    "url": "https://www.ina.fr/ina-eclaire-actu/1968-barbara-chante-ma-plus-belle-histoire-d-amour-c-est-vous",
+    "title": "1968, Barbara chante… — notice INA",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 10,
+    "retrieval_ref": "turn12view4",
+    "note": "Preuve primaire de notice/titre d’archive ; audio non écouté, paroles non contrôlées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d321174afdd724409d18e018",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d321174afdd724409d18e018/text_witness",
+      "excerpt_sha256": "03f0c3647f9868f27d9807f24942272a530a3052d03c4e8cfb0b01ea998c5693"
+    }
+  ]
+}

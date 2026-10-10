@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "tampopo",
+    "url": "https://s3.amazonaws.com/criterion-production/janus_promo_packages/30-/Tampopo_pressnotes_r2_(1)_original.pdf",
+    "title": "Tampopo — dossier de presse Janus/Criterion, page PDF 2",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn12view5",
+    "note": "Dossier officiel, mais fragment anglais de réplique japonaise sans personnage identifié."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-313a4059a78ae1c2d77407dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-313a4059a78ae1c2d77407dc/text_witness",
+      "excerpt_sha256": "7d28581f30d83dd065828760c28a1777dda8fefc9022d35772d71dcba67aa7b7"
+    }
+  ]
+}

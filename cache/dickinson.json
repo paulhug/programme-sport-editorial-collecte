@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "dickinson",
+    "url": "https://www.poetryfoundation.org/poems/42889/hope-is-the-thing-with-feathers-314",
+    "title": "Emily Dickinson — poème 314",
+    "nature": "secondary",
+    "access": "search_only",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn2search0",
+    "note": "Ouverture 403 ; phrase découverte par recherche, pas de preuve externe validée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d0916426a4a2da0900f990f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0916426a4a2da0900f990f7/text_witness",
+      "excerpt_sha256": "7919d6575a195fa31b2dd11e281c0b5a0f3cd68e439aea18753a966f52f26060"
+    }
+  ]
+}

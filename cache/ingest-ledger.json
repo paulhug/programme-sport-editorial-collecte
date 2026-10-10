@@ -1,0 +1,101 @@
+{
+  "portal": {
+    "quoted_words": 5,
+    "processed": [
+      "facd0ec0e2747b75e9dd24910018597dfc1a0bafbdea78af5d0f0da29af0776f"
+    ]
+  },
+  "apollo": {
+    "quoted_words": 22,
+    "processed": [
+      "7329730a39c050dc719864b86eda9f28641afd2e8f6b5a029883a825cfe5cc3a",
+      "1efc0be29f2e1b7f5c472b14c25ae9cebfa557e5f4ded8a8f5b433f3aed3dd0c"
+    ]
+  },
+  "withnail": {
+    "quoted_words": 14,
+    "processed": [
+      "fe7aa9c1e8a24cb547f1a69424f09802b518c4ebd045bb245c9dc2457cc9d770",
+      "82da850f918e735163beb85a1a78de23a707201f1b9377bc8d3e8c0d0e071bcf"
+    ]
+  },
+  "ogwumike": {
+    "quoted_words": 14,
+    "processed": [
+      "4c6c24670a522d1ff286f682fa6b2a5b801ffc9cfb1ecba21c574b0867e12def"
+    ]
+  },
+  "baker-aaron": {
+    "quoted_words": 8,
+    "processed": [
+      "12345b23022a88adb5f4559e398319f6a6f29e5791d0911ad79f658094901616"
+    ]
+  },
+  "baker": {
+    "quoted_words": 4,
+    "processed": [
+      "3ed406622df6b6917f60290ea4dcbf420919b23cdab7823a05d772421d82f128"
+    ]
+  },
+  "dylan": {
+    "quoted_words": 4,
+    "processed": [
+      "3ed84e53a365b0e0d8674fc5d004d4412b0f981e04393e6842b02dd1558819af"
+    ]
+  },
+  "szymborska": {
+    "quoted_words": 8,
+    "processed": [
+      "98ac1e77e7d84713b57a41c6137ae1f034563882654ea9386cf135e1b38e4be5"
+    ]
+  },
+  "wilde": {
+    "quoted_words": 16,
+    "processed": [
+      "aa5be4bc1c84956fc0b950dadcf720b027445ecec34414b4b69ef06d99ca7183"
+    ]
+  },
+  "gilman": {
+    "quoted_words": 22,
+    "processed": [
+      "798cc325263ac52479a590b31a298867f3b83bc16ae71dfc6031d82f5033e4bf",
+      "8951e1ba5136cf4056b407f58541affa59c8aecd1d88d5aa211e11662e495432"
+    ]
+  },
+  "renard47": {
+    "quoted_words": 5,
+    "processed": [
+      "affb26834fdb481341ff425cc0b3acbcf273d01db5e98502cef9ff5dd906e992"
+    ]
+  },
+  "renard06": {
+    "quoted_words": 16,
+    "processed": [
+      "07fe31f74d45a64909000ab9d6ad059767621ae1f6baedf55d220afb8035cd5c"
+    ]
+  },
+  "shadoks": {
+    "quoted_words": 15,
+    "processed": [
+      "eb1ccb858ba90b34ef9629489356445498d77c2bc9974e762ac31692ea89cd71"
+    ]
+  },
+  "barbara": {
+    "quoted_words": 7,
+    "processed": [
+      "6de5593350ac7873994b008515386363550a1bc61783550625c6742ef1e2f84a"
+    ]
+  },
+  "tampopo": {
+    "quoted_words": 7,
+    "processed": [
+      "c7a461e8f00a2c2b3522e14db56c12e28e7790b658c1f50d2c30d11f8f4c63f9"
+    ]
+  },
+  "dickinson": {
+    "quoted_words": 6,
+    "processed": [
+      "a362d8cc15180a7414bea307f5d80b2b633ce216700e0c687a46c2005862e5b7"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "portal",
+    "url": "https://theportalwiki.com/w/index.php?title=Cave_Johnson_voice_lines&oldid=185006",
+    "title": "Cave Johnson voice lines",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": 185006,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn14view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bd341690a3106f534d2961af",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bd341690a3106f534d2961af/text_witness",
+      "excerpt_sha256": "c0e44fea8c588ccefd0dc5fdb028f4f793901ee6c97f610397c95c4a2008131d"
+    }
+  ]
+}

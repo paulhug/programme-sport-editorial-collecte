@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "apollo",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/alsj/a11/a11.step.html",
+    "title": "Apollo 11 Lunar Surface Journal — One Small Step",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn9view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-68214ba2fc172842eabd1533",
+      "excerpt_pointer": "data/candidates.jsonl#w2-68214ba2fc172842eabd1533/text_witness",
+      "excerpt_sha256": "ffd26fa2d230b88b3c3773aae1c52cec442251cabfd9d241b65d34cdfd88af9c"
+    },
+    {
+      "candidate_id": "w2-8053af3642403cf90aedb5db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8053af3642403cf90aedb5db/text_witness",
+      "excerpt_sha256": "e8d5b099e6cbcf21eace75151a5c6a7019796d6f7d454756c5693a23692d211d"
+    }
+  ]
+}

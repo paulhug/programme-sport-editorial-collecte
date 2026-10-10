@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "withnail",
+    "url": "https://www.bfi.org.uk/features/withnail-i-richard-grant-paul-mcgann-locations",
+    "title": "In search of the Withnail & I locations 35 years on",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn8view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-34c1a2b0c565e926133e8afc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-34c1a2b0c565e926133e8afc/text_witness",
+      "excerpt_sha256": "c6bf95692e4addfbab124ceb6c2b27236577c6c4ef248925a41e192c86af0ee6"
+    },
+    {
+      "candidate_id": "w2-948f8a2ec1a076eb3e39aa97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-948f8a2ec1a076eb3e39aa97/text_witness",
+      "excerpt_sha256": "706809bbca5fc251f6d8f226ffe83076bc983f76fbfd2a21965769d288f7a1f2"
+    }
+  ]
+}

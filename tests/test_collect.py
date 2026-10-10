@@ -1,0 +1,104 @@
+import copy
+import json
+import sys
+import tempfile
+import unittest
+from datetime import datetime, timezone
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+import collect
+
+
+class CollectTest(unittest.TestCase):
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        self.source = dict(id="test", url="https://example.org/excerpt", title="Synthetic fixture",
+                           nature="secondary", access="opened", checked_at="2026-10-10T19:00:00Z",
+                           revision=None, rights="Synthetic test only", quote_budget_words=25, retrieval_ref=None)
+        self.p = dict(source_id="test", locator="fragment-1", text_witness="Synthetic fixture about a blue teapot.",
+                      witness_language="en", original_language="en", witness_is_original=True,
+                      translation_fr="Une fixture synthétique.", translation_by="test", author=None,
+                      character="Synthetic character", work=dict(title="Synthetic work", year=None, medium="BOOK"),
+                      context_fr="Fixture, not a cultural quotation.", reference="fragment-1", kind="fiction_quote",
+                      verification="opened_text_match", verified_fields=["text_witness"], uncertainties=[],
+                      categories=["HUMOR"], tones=["FUNNY"], protected=True, rights_review_required=True)
+
+    def ingest(self, proposals=None, sources=None):
+        return collect.ingest({"sources": sources or [self.source], "proposals": proposals or [self.p]}, self.root)
+
+    def test_replay_idempotent_and_different_locator_duplicate_rejected(self):
+        self.ingest()
+        before = (self.root / "data/candidates.jsonl").read_bytes()
+        self.ingest()
+        self.assertEqual(before, (self.root / "data/candidates.jsonl").read_bytes())
+        duplicate = dict(self.p, locator="rediscovery-2")
+        self.ingest([duplicate])
+        self.assertEqual(1, len(collect.read_rows(self.root / "data/rejected.jsonl")))
+        collect.verify(self.root)
+
+    def test_identity_does_not_depend_on_translation(self):
+        self.assertEqual(collect.candidate_id(self.p), collect.candidate_id(dict(self.p, translation_fr="Corrigée")))
+
+    def test_existing_candidate_cannot_be_silently_corrected(self):
+        self.ingest()
+        with self.assertRaisesRegex(ValueError, "explicit correction"):
+            self.ingest([dict(self.p, translation_fr="New translation")])
+
+    def test_official_subtext_and_apostrophes(self):
+        row = {"id": "fixture", "fingerprints": [collect.fingerprint("Prefix. Here’s a longer synthetic teapot fixture. Suffix.")]}
+        self.assertEqual(["fixture"], collect.exact_matches(collect.fingerprint("Here's a longer synthetic teapot fixture."), [row]))
+        self.assertEqual([], collect.exact_matches(collect.fingerprint("Completely unrelated orange forest."), [row]))
+
+    def test_quoted_words_budget_across_same_url_roles(self):
+        second_source = dict(self.source, id="other-role", nature="primary")
+        first = dict(self.p, text_witness=" ".join(["word"] * 14))
+        second = dict(self.p, source_id="other-role", locator="second", text_witness=" ".join(["other"] * 14))
+        with self.assertRaisesRegex(ValueError, "quotation budget"):
+            self.ingest([first, second], [self.source, second_source])
+        self.assertFalse((self.root / "data/candidates.jsonl").exists())
+
+    def test_search_snippet_cannot_claim_opened_verification(self):
+        with self.assertRaisesRegex(ValueError, "not an opened page"):
+            self.ingest(sources=[dict(self.source, access="search_only")])
+
+    def test_translated_witness_cannot_claim_original_language(self):
+        with self.assertRaisesRegex(ValueError, "cannot become an original"):
+            self.ingest([dict(self.p, original_language="ja")])
+
+    def test_tampered_excerpt_is_rejected_offline(self):
+        self.ingest()
+        path = self.root / "data/candidates.jsonl"
+        row = collect.read_rows(path)[0]
+        row["text_witness"] = "Tampered synthetic prose."
+        collect.write_rows(path, [row])
+        with self.assertRaises(ValueError):
+            collect.verify(self.root)
+
+    def test_secondary_proof_cannot_be_promoted_without_source(self):
+        self.ingest()
+        path = self.root / "data/candidates.jsonl"
+        row = collect.read_rows(path)[0]
+        row["proof"]["nature"] = "primary"
+        collect.write_rows(path, [row])
+        with self.assertRaisesRegex(ValueError, "Proof/source inconsistency"):
+            collect.verify(self.root)
+
+    def test_one_fragment_per_song(self):
+        first = dict(self.p, kind="lyric", text_witness="First synthetic chorus.")
+        second = dict(first, locator="second", text_witness="Second synthetic chorus.")
+        with self.assertRaisesRegex(ValueError, "one fragment per protected song"):
+            self.ingest([first, second])
+        self.assertFalse((self.root / "data/candidates.jsonl").exists())
+
+    def test_retry_after_seconds_and_date_no_retry(self):
+        now = datetime(2026, 10, 10, 19, 0, tzinfo=timezone.utc)
+        self.assertEqual("2026-10-10T19:00:45+00:00", collect.retry_after("45", now).isoformat())
+        self.assertEqual("2026-10-10T19:02:00+00:00", collect.retry_after("Sat, 10 Oct 2026 19:02:00 GMT", now).isoformat())
+        self.assertIsNone(collect.retry_after("invalid", now))
+
+
+if __name__ == "__main__":
+    unittest.main()

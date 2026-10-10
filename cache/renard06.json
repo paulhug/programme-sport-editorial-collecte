@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "renard06",
+    "url": "https://fr.wikisource.org/w/index.php?title=Poil_de_Carotte/06&oldid=5672372",
+    "title": "Poil de Carotte, chapitre 6, édition Flammarion 1902",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": 5672372,
+    "rights": "Texte ancien transcrit ; auteur mort en 1910. Graphie de l’édition 1902 ; scan non comparé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn12view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-017defabedbb0bd7a2bf4c24",
+      "excerpt_pointer": "data/candidates.jsonl#w2-017defabedbb0bd7a2bf4c24/text_witness",
+      "excerpt_sha256": "543d1ab398bff260be83023f46d73f06476a098d23e90d028c99c6572634f179"
+    }
+  ]
+}

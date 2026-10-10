@@ -1,0 +1,7 @@
+[
+  {"url":"https://www.nobelprize.org/prizes/literature/1996/szymborska/lecture/","status":"access_error","observed":"2026-10-10","reason":"Ouverture refusée ; variante print a répondu 403. Aucune tentative supplémentaire prévue dans ce lot.","alternative":"Chronologie de la Fondation, explicitement secondaire","retry_after":null},
+  {"url":"https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/","status":"access_error","observed":"2026-10-10","reason":"Page inaccessible à l’ouverture. Aucun candidat Morrison confirmé.","retry_after":null},
+  {"url":"https://nmaahc.si.edu/about/news/statement-passing-toni-morrison","status":"redirect_without_evidence","observed":"2026-10-10","reason":"Redirection vers la page générale Smithsonian Visit : la preuve de citation annoncée par la recherche n’y figure pas.","retry_after":null},
+  {"url":"https://www.poetryfoundation.org/poems/42889/hope-is-the-thing-with-feathers-314","status":"403","observed":"2026-10-10","reason":"Piste de recherche conservée sans contrôle textuel externe.","retry_after":null},
+  {"url":"https://www.poetrysociety.org/poetry-in-motion/hope-is-the-thing-with-feathers","status":"502","observed":"2026-10-10","reason":"Alternative inaccessible, recherche arrêtée pour ce lot.","retry_after":null}
+]

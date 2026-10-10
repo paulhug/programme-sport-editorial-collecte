@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "dylan",
+    "url": "https://www.bobdylan.com/quote/rainy-day-women-amp03-35-everybody-must-get-stoned/",
+    "title": "Rainy Day Women #12 & 35 — fragment officiel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 10,
+    "retrieval_ref": "turn4view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-25eaee317baca86abdb09751",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25eaee317baca86abdb09751/text_witness",
+      "excerpt_sha256": "bf1d50511a5a469cb013451512ad18dc9d075da3ba604a9268e4b2aaaed84ddb"
+    }
+  ]
+}

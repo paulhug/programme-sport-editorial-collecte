@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "szymborska",
+    "url": "https://www.szymborska.org.pl/en/wislawa/chronology/",
+    "title": "Chronology — Wisława Szymborska Foundation",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:06:23+00:00",
+    "revision": null,
+    "rights": "Extraits documentaires seulement ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn8view3",
+    "note": "Fondation officielle ; citation anglaise de discours polonais, témoin secondaire."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3eb29e5b7f05c2d0ae53ef8b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3eb29e5b7f05c2d0ae53ef8b/text_witness",
+      "excerpt_sha256": "08792025aa14d9f094cd1fe47c8bc6ccd42f514195a23b85db89b91ed2917325"
+    }
+  ]
+}
