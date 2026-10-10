@@ -2894,5 +2894,106 @@
     "processed": [
       "130891488c2a0bb5e00bd440c0b3184a1602091ff6a7ea783d0210160c952ddc"
     ]
+  },
+  "lego-movie-wq": {
+    "quoted_words": 15,
+    "processed": [
+      "49aaa566745c6e0e667562479d319d4ade58d65536cfda43619760671527d67f",
+      "89405ae0b9f88248b79ddfd7e0a63c845384f2b59bb8c94d41fbdc15187b2ea6",
+      "2d7d567fae83647cc39cb2e6f581089af819ee730471fbd9f918dd1918740e37"
+    ]
+  },
+  "sherman-backstage-2026": {
+    "quoted_words": 22,
+    "processed": [
+      "ff2c7774f1dce232e9f9152b5a9550db6661f360e9cfcd479848d305df243367",
+      "01d59939f1b7fd54ed188c38f824a381cc3a8cceabcb6298237d3945bcffd462"
+    ]
+  },
+  "apichatpong-bomb-2011": {
+    "quoted_words": 17,
+    "processed": [
+      "9f2772767737d7ab34e70412e1e22430e281d411dc08f01f5c4faf9af5f592ce",
+      "6debffa878a1099472d5e2322a0a1571094f69a73b4740c0ed3a1b7d4780b66f"
+    ]
+  },
+  "pete-pete-wq": {
+    "quoted_words": 17,
+    "processed": [
+      "646fed3da17becdb820afb7061aadae0f57e9d68d3bce88f9dc5dca4d06be67c",
+      "6e0781bdd95267e5c01aec46e4446da4a58ec51ed30f3c332167a0dc0113c055"
+    ]
+  },
+  "banjo-tooie-wq": {
+    "quoted_words": 19,
+    "processed": [
+      "65bab43b7662f4d77e87c989e0004ec9923ae9e693d143ccac0ddb750d392095",
+      "c89f9fbd7512f7d8039f0c0aba14478c3d0fd92c0c49cbe5f8a941e59eb33d9a"
+    ]
+  },
+  "sam-max-fr-wq": {
+    "quoted_words": 21,
+    "processed": [
+      "d4e75c99ef52f82056af9c12472e8e7bb959cd227b08c7d5fd5f2e4537f4ee3d",
+      "034600a9ae46d19d9cfd87caff2e9192c285d294a5e999d78ad942f06693eb73",
+      "498cdeb0e24eb6ca2f1569d5723788713334eac929d889eb040a4ecee8ea7dd6"
+    ]
+  },
+  "discworld-game-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "7bf1513fdec2dc39e393ce60abf8ea4eb4f47257ed2cc594164be7b64f51fad6",
+      "eb1a83c5897e6a620d2d1dcff5b3262bb38e1f2078c7f3bb9136e238c49e4967",
+      "6946d7aceeec1b085845ab119190125215b1f2a8630fe06a6ab09c6d8657e52c"
+    ]
+  },
+  "suzuki-bfi-2021": {
+    "quoted_words": 18,
+    "processed": [
+      "92a7d5987f5e5763ad5f107bef1ffb786b2659049e445a0bed25cd986039e4c6",
+      "606b151a5c5b182e4458c34dac7cf5e990a8fe9ba90fb7eb3df5e9fdbdc46603"
+    ]
+  },
+  "dudok-bfi-2017": {
+    "quoted_words": 21,
+    "processed": [
+      "b1978f2d5e8d6e801e0c2f21e243b6fa9457d53c8cc8640d282e198efe46e2d2",
+      "27295322cfa12e90a7e8a907311b58a63e7f99e4ee2b5640a9822c7fe095c628"
+    ]
+  },
+  "mabanckou-delibere-2022": {
+    "quoted_words": 24,
+    "processed": [
+      "9161a115a008c170a5ce335c8fee1e88f35408b5411304bb4e2c09c0964eab72",
+      "14683bdf8b39f48e2fe1297442c24b46b5969fff7a962330863d0e600606c1a8"
+    ]
+  },
+  "torres-guardian-2025": {
+    "quoted_words": 25,
+    "processed": [
+      "763c6b6f50cddcab4f279c57e0239d3d640bbca53edcc1c1dc3a576bc05ce144",
+      "f369f7ad51c64b360081022d3b0dcbdf637291493bc895a842795269a3481405"
+    ]
+  },
+  "wang-ldv-2021": {
+    "quoted_words": 19,
+    "processed": [
+      "b4434a11bbf69ed489c9437f418910e0db6acf5d1edbe191361ae8e8b7a63587",
+      "0fcd960d684ebae0140e937f49716ed8ea4efd41c1f986ad999875916c202c79"
+    ]
+  },
+  "fabrega-bullseye-transcript": {
+    "quoted_words": 19,
+    "processed": [
+      "2be0515aaed879162556f653eb8c66af915259eeadbab5c9e1bc45c67ae3b76a",
+      "323c2aadcf72d68be3b28944cfe62319c149208cfb969b62644ff024174ff52e"
+    ]
+  },
+  "torres-them-2022": {
+    "quoted_words": 15,
+    "processed": [
+      "cf9e35840ed892ea3175e19ce360ec78d5d4e3a3206314ce4cc22d6e68b393db",
+      "72bb476b950d0cdeb297ae24cad3a5202cc5f0b329823b42d769d5525e720c45"
+    ]
   }
 }

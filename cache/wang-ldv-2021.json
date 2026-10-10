@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wang-ldv-2021",
+    "url": "https://evan-nisselson.squarespace.com/blog/can-meta-learning-unlock-the-magic-of-ai-interview-with-jane-wang-senior-research-scientist-at-deepmind",
+    "title": "Can Meta-Learning Unlock the Magic of AI?",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:18:05.768287Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn529view1",
+    "note": "Entretien édité avec Abigail Hunter-Syed, événement du 18 mars, publication du 31 mars 2021."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-32e12577f8e2493b3f4c48f2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32e12577f8e2493b3f4c48f2/text_witness",
+      "excerpt_sha256": "621dfd01c0b1b108a38a2bcc19c8ca8e3f5e3ec56afb518e696901f9cdcc4825"
+    },
+    {
+      "candidate_id": "w2-012bdd84596ab4dc6ba7a763",
+      "excerpt_pointer": "data/candidates.jsonl#w2-012bdd84596ab4dc6ba7a763/text_witness",
+      "excerpt_sha256": "e0a2b5a9c95b65fdea966d044157db5d32131a5ff75461b94b61662e0373a29e"
+    }
+  ]
+}

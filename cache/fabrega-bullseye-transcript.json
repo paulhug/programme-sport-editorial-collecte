@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "fabrega-bullseye-transcript",
+    "url": "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-ana-fabrega-co-creator-of-los-espookys-2/",
+    "title": "Bullseye — transcription de l’entretien Ana Fabrega",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:18:05.768313Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn530view0",
+    "note": "Page de rediffusion 2025 ; entretien initial octobre 2022. Le site avertit que la transcription peut différer de l’audio actualisé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b217d3d315bc9578ed917a93",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b217d3d315bc9578ed917a93/text_witness",
+      "excerpt_sha256": "8ba2cf05b5bf51365df304ee12031fc0ababf35d2c8e7f5e51e76f30f074ddcc"
+    },
+    {
+      "candidate_id": "w2-fcf33d9dfcdc3bde6f668c2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fcf33d9dfcdc3bde6f668c2a/text_witness",
+      "excerpt_sha256": "9c1eb41fb7f7a0c84d0f857653e5101d6f2b3603f9268a2ec6e325202b4319e4"
+    }
+  ]
+}

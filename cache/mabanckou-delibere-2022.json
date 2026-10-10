@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "mabanckou-delibere-2022",
+    "url": "https://delibere.fr/livres-alain-mabanckou-le-connerce-des-allonges-entretien/",
+    "title": "Chez Alain Mabanckou, la mort s’invite",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:17:17.083611Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn525view2",
+    "note": "Rencontre littéraire à la Quincave le 3 octobre 2022 ; propos recueillis par Gianna Schmitter et Priscilla Coutinho."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-139e151c2bc6ebcbfaf2b61d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-139e151c2bc6ebcbfaf2b61d/text_witness",
+      "excerpt_sha256": "c003ab878e243a693a10a9772596a8eb632d3cd99c856a5b5b9e406661ddb37c"
+    },
+    {
+      "candidate_id": "w2-463eb2718cb6a12726638fb6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-463eb2718cb6a12726638fb6/text_witness",
+      "excerpt_sha256": "573089551c30a082344524a19fdf02cb262669daf89b721eea58054dc6fc3dde"
+    }
+  ]
+}

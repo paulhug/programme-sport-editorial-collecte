@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "sherman-backstage-2026",
+    "url": "https://www.backstage.com/magazine/article/sarah-sherman-saturday-night-live-interview-80087/",
+    "title": "Sarah Sherman on Auditioning for SNL, Roasting Colin Jost + Embracing the Weird — Jacqueline Tynes",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:12:49.813486Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn514view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b6e0ba69facf6d45143b2d33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6e0ba69facf6d45143b2d33/text_witness",
+      "excerpt_sha256": "5346dbc05166420a005da96a562f86e6a791415ee14a5b00043498c6876b14fa"
+    },
+    {
+      "candidate_id": "w2-9aa7eeb441961ab544d2926e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9aa7eeb441961ab544d2926e/text_witness",
+      "excerpt_sha256": "6694413d74a09170c9d83651c80ca452ba8dd7d4bbf6128b953c268f5a55e8e9"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "banjo-tooie-wq",
+    "url": "https://en.wikiquote.org/wiki/Banjo-Tooie",
+    "title": "Banjo-Tooie — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:13:59.518754Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn518view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0299d7cf23d2c259f2971620",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0299d7cf23d2c259f2971620/text_witness",
+      "excerpt_sha256": "67640ba1ebd6c0d05fc533ebcbbbff836606ca549294566e62adbc9edfd33da4"
+    },
+    {
+      "candidate_id": "w2-5e5119e484d23140b4db8ca3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5e5119e484d23140b4db8ca3/text_witness",
+      "excerpt_sha256": "bb749d83f447b72f47e9719420d94bb3350238eebc67437cac9f162e9d1947c3"
+    }
+  ]
+}

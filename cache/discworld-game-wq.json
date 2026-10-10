@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "discworld-game-wq",
+    "url": "https://en.wikiquote.org/wiki/Discworld",
+    "title": "Discworld — section jeux vidéo",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:16:38.516488Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn522view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6fe82864358f0a25194eb38a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6fe82864358f0a25194eb38a/text_witness",
+      "excerpt_sha256": "f219b16d97d68a7d3479cc0bd86f28c2452bd7212820bb62d6d685e8505a6bb1"
+    },
+    {
+      "candidate_id": "w2-14f9705bcd6b88197a98dd8c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-14f9705bcd6b88197a98dd8c/text_witness",
+      "excerpt_sha256": "e67c312c9010b34e126d245d443a807323c9f2f91a19be5b518853fb81a4f904"
+    },
+    {
+      "candidate_id": "w2-31fadc82c5af0603137daec4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31fadc82c5af0603137daec4/text_witness",
+      "excerpt_sha256": "10003a5bc3db721ae8ac768cb453e3c83104ce66152b58aa1e1e9545a48db1c0"
+    }
+  ]
+}

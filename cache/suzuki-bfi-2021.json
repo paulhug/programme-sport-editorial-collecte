@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "suzuki-bfi-2021",
+    "url": "https://www.bfi.org.uk/sight-and-sound/interviews/toshio-suzuki-producer-future-studio-ghibli-earwig-witch-goro-miyazaki",
+    "title": "Drawing ahead: Suzuki Toshio on the future of Studio Ghibli",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:16:38.516497Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn523view0",
+    "note": "Entretien Zoom par Alex Dudok de Wit, publié le 24 mars 2021 ; langue de conversation non explicitée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8adaaaa42c52878552d4a78c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8adaaaa42c52878552d4a78c/text_witness",
+      "excerpt_sha256": "98d562534a9d45a6e7fdb436b94b3aba750572551847ff9d197e8577dac7b822"
+    },
+    {
+      "candidate_id": "w2-19128808f2c00e0c4fe915ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-19128808f2c00e0c4fe915ff/text_witness",
+      "excerpt_sha256": "393f6c682d81845f10ceb5f1ded7b8be73acdf2bda0c281bd2db638a1f6d93ae"
+    }
+  ]
+}

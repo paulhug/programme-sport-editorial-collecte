@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "apichatpong-bomb-2011",
+    "url": "https://bombmagazine.org/articles/2011/01/01/apichatpong-weerasethakul-1/",
+    "title": "Apichatpong Weerasethakul by Lawrence Chua",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:13:59.518720Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn517view0",
+    "note": "Entretien en thaï réalisé à Bangkok en août 2010, publié en janvier 2011 ; traduction anglaise sous la responsabilité de Lawrence Chua, L153."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0472cd8850dfa03603963012",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0472cd8850dfa03603963012/text_witness",
+      "excerpt_sha256": "3fd1965ca5661fe0a0fc34f81b4086846ea230d51e4a56e7292552b6b0cc5ec3"
+    },
+    {
+      "candidate_id": "w2-81235743e9f7b25a7c792087",
+      "excerpt_pointer": "data/candidates.jsonl#w2-81235743e9f7b25a7c792087/text_witness",
+      "excerpt_sha256": "85b615535cb10c8f15a017bf2e60d7ca1a89419caf09766e5983716ae624dc4a"
+    }
+  ]
+}

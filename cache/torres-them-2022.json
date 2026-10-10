@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "torres-them-2022",
+    "url": "https://www.them.us/story/julio-torres-los-espookys-season-2-interview",
+    "title": "Julio Torres Is The Busiest Oddball in Hollywood",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:18:05.768322Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn526view1",
+    "note": "Entretien Zoom par Michael Cuby, 22 septembre 2022 ; édité et condensé. Seuls propos d’entretien extraits, pas les répliques de la série."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e5d2d54768d7b992d08c59c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5d2d54768d7b992d08c59c7/text_witness",
+      "excerpt_sha256": "2452d6c6ab8d1956ca71b89d53d87609061ac832a3542ea8b1af1792b761c166"
+    },
+    {
+      "candidate_id": "w2-b08ec9e96bc6571af010acb6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b08ec9e96bc6571af010acb6/text_witness",
+      "excerpt_sha256": "4f0ba73a2a274146f74aa060b0b5ab3fefad1ab62197483f298f96be5dd4cb12"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pete-pete-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Adventures_of_Pete_&_Pete",
+    "title": "The Adventures of Pete & Pete — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:13:59.518746Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn517view1",
+    "note": "La page signale explicitement un manque de sources et un besoin de nettoyage. Témoin documentaire faible : attribution à confirmer avant tout usage."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e9bc777577da82541b2526f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e9bc777577da82541b2526f/text_witness",
+      "excerpt_sha256": "3637b58912cd12e088f99a8a3de72caf6c8e89afb5358391fd0cac07807e9482"
+    },
+    {
+      "candidate_id": "w2-5721a40fb92717b41a8c521d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5721a40fb92717b41a8c521d/text_witness",
+      "excerpt_sha256": "479bcb84c9bf37cb6d39700f0d60c9122ae956fa12e7dada2c182122cba82446"
+    }
+  ]
+}

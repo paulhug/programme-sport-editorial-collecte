@@ -2,9 +2,9 @@
 
 La limite de 80/90 minutes est annulée par le propriétaire. Session active, sans minuteur d’arrêt.
 
-821 candidats cumulés, **502 nouveaux** depuis `0a4f591`. 819 témoins textuels contrôlés (356 primaires, 463 secondaires), 34 doublons rejetés, 396 URL distinctes portant des candidats.
+852 candidats cumulés, **533 nouveaux** depuis `0a4f591`. 850 témoins textuels contrôlés (374 primaires, 476 secondaires), 34 doublons rejetés, 410 URL distinctes portant des candidats.
 
-Prochain lot : **137**. Les lots précédents sont sauvegardés, ne pas les recommencer. Ce checkpoint est une sauvegarde intermédiaire, pas une fin de collecte.
+Prochain lot : **142**. Les lots précédents sont sauvegardés, ne pas les recommencer. Ce checkpoint est une sauvegarde intermédiaire, pas une fin de collecte.
 
 Claude peut consulter la réserve à tout moment, sans demande de validation de Work 2. Index documentaire généré automatiquement à 500, 1 000, 1 500 puis tous les 500. Catégories et tonalités sont des suggestions, aucune sélection artistique imposée.
 

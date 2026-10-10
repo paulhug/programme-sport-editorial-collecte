@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "torres-guardian-2025",
+    "url": "https://www.theguardian.com/culture/2025/apr/13/julio-torres-when-i-worked-at-snl-i-thought-shawn-mendes-was-an-intern",
+    "title": "Julio Torres — 10 Chaotic Questions",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:17:17.083620Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn526view0",
+    "note": "Entretien Michael Sun, 13 avril 2025 ; budget de 25 mots pour cette URL."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5e1261fc73f53282dfbbd882",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5e1261fc73f53282dfbbd882/text_witness",
+      "excerpt_sha256": "fc5c1c9fd63e747bdccbb890a872193fcefe621b11c1e2e380296c9df4eeedb7"
+    },
+    {
+      "candidate_id": "w2-f89be762283e8b420de3a3fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f89be762283e8b420de3a3fa/text_witness",
+      "excerpt_sha256": "3494dd688f8d36716096b9459760908e7836ae2042ba126bbc5282309e22dd87"
+    }
+  ]
+}

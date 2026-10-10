@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "dudok-bfi-2017",
+    "url": "https://www.bfi.org.uk/interviews/red-turtle-studio-ghibli-michael-dudok-wit-influences",
+    "title": "The Red Turtle: the films that influenced Studio Ghibli’s latest spellbinder",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T22:17:17.083555Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn525view0",
+    "note": "Entretien Lou Thomas, 26 mai 2017 ; réalisateur basé à Londres, témoin anglais publié."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0b60ce1ba2cf367083e1ce13",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b60ce1ba2cf367083e1ce13/text_witness",
+      "excerpt_sha256": "654a5ba8a46a860e588f220a3e0cabdf0332b500a1f055618c9ed189c0f02a70"
+    },
+    {
+      "candidate_id": "w2-b2576b445d063541f71afbf3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b2576b445d063541f71afbf3/text_witness",
+      "excerpt_sha256": "2b9cc4dabe06fac71b9b0f25c8856eb712ba6c9f564ab4292f79a3cdd10b1786"
+    }
+  ]
+}
