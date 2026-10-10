@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fuertes-postismo-cvc",
+    "url": "https://www.cervantesvirtual.com/obra-visor/gloria-fuertes-y-el-postismo/html/347947dc-8679-41d3-a191-029d91ec2499_2.html",
+    "title": "Gloria Fuertes y el postismo — Biblioteca Virtual Miguel de Cervantes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:17:07.927678Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn160view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3064bb3a51b338001207df8d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3064bb3a51b338001207df8d/text_witness",
+      "excerpt_sha256": "3289cdb373a88ea87d7084de56026d178c1a4e7f3d79cafb4ec20b35e23a2d67"
+    },
+    {
+      "candidate_id": "w2-509a75db1873a4116dcf8deb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-509a75db1873a4116dcf8deb/text_witness",
+      "excerpt_sha256": "6c23041eb113f409aac74bfdab451f6f9c5f042dda24ff7a3464d5075b22e173"
+    }
+  ]
+}

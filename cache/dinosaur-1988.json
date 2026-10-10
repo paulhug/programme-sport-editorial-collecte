@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "dinosaur-1988",
+    "url": "https://www.qwantz.com/index.php?comic=1988",
+    "title": "Dinosaur Comics #1988 — 24 juin 2011",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:18:23.688787Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn164view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8faa51c34d5527dbc7966233",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8faa51c34d5527dbc7966233/text_witness",
+      "excerpt_sha256": "39b5b57a372e2e6490b56ad49781dfc8db888e98c21a8bc58caf3562b8745592"
+    },
+    {
+      "candidate_id": "w2-47442a3c9f9bcbab85194f8f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-47442a3c9f9bcbab85194f8f/text_witness",
+      "excerpt_sha256": "ef989d48a434990fa9d4d13d6f305dbe73c136152870b42c7fb797f56f7de661"
+    }
+  ]
+}

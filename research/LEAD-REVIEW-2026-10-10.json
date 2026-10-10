@@ -1,0 +1,32 @@
+{
+  "reviewer": "Work 2 — assistant",
+  "discarded_metadata_fragments": [
+    {
+      "cycle": 10,
+      "url": "https://www.moviequotes.com/s-movie/the-muppet-christmas-carol/",
+      "reason": "Titre du film, pas une réplique."
+    },
+    {
+      "cycle": 13,
+      "url": "https://en.wikiquote.org/wiki/Derry_Girls",
+      "reason": "Titre de chanson dans une réplique ; pas un propos complet attribuable."
+    },
+    {
+      "cycle": 16,
+      "url": "https://mediaburn.org/videos/tom-waits-interview/",
+      "reason": "Légende d’un enregistrement, pas une phrase de l’entretien."
+    },
+    {
+      "cycle": 20,
+      "url": "https://www.allocine.fr/video/player_gen_cmedia%3D19563386%26cfilm%3D28537.html",
+      "reason": "Titre du film, pas une réplique."
+    },
+    {
+      "cycle": 23,
+      "url": "https://www.ursulakleguin.com/speeches",
+      "reason": "Libellé de lien avec balisage de recherche, pas une phrase du discours."
+    }
+  ],
+  "candidates_removed": 0,
+  "reason": "Pistes uniquement, sans admission ni attribution automatique."
+}

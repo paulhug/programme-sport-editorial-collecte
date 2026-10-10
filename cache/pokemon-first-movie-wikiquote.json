@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pokemon-first-movie-wikiquote",
+    "url": "https://en.wikiquote.org/wiki/Pok%C3%A9mon:_The_First_Movie",
+    "title": "Pokémon: The First Movie — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:23:26.648057Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn181view2",
+    "note": "Version anglophone ; distinguer le long métrage et le court Pikachu’s Vacation."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9dace24d8b67cdf31d978dba",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9dace24d8b67cdf31d978dba/text_witness",
+      "excerpt_sha256": "f340d0c837b874cf285a0919b5a2d9075d504f22f7ef6cd67b99ae47c7b520b4"
+    },
+    {
+      "candidate_id": "w2-d972c75345b589d56f420af1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d972c75345b589d56f420af1/text_witness",
+      "excerpt_sha256": "4ad99dd3c4944100518b99a38d032aa617fe7e15d7e1a8d6f63165fd40850ed3"
+    }
+  ]
+}

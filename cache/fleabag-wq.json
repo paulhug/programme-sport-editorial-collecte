@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "fleabag-wq",
+    "url": "https://en.wikiquote.org/wiki/Fleabag",
+    "title": "Fleabag — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:14:11.207830Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn144view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-39f8734dd991a2ee31c63b8b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-39f8734dd991a2ee31c63b8b/text_witness",
+      "excerpt_sha256": "61a4a2bc9c29caecd5f438fb4fce3fa8348b130d950d204a360d7effe8abe22b"
+    },
+    {
+      "candidate_id": "w2-4515c41297c437fa9134f286",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4515c41297c437fa9134f286/text_witness",
+      "excerpt_sha256": "436a9ea9c187921fa3bc1308a8d0a1f26419fe186d964f138467436995d40f87"
+    },
+    {
+      "candidate_id": "w2-e878d3b3efcf3f4352065fd8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e878d3b3efcf3f4352065fd8/text_witness",
+      "excerpt_sha256": "9171ca461b08317557ee9197054dcf3ba01a1722233a07c913394f3a5d3f9994"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "cycle": 31,
+  "query": "Fleabag quotes",
+  "collected_at": "2026-10-10T20:15:18.211Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Fleabag - Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/Fleabag",
+      "retrieval_ref": "turn153view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Authenticated quotes from Fleabag",
+      "url": "https://www.bonmots.com/source/fleabag",
+      "retrieval_ref": "turn153view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

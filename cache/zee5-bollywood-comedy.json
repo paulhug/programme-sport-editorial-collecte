@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "zee5-bollywood-comedy",
+    "url": "https://www.zee5.com/global/blog/25-funny-bollywood-dialogues-that-never-get-old/",
+    "title": "25+ Funny Bollywood Dialogues That Never Get Old — Shrudi Shyam",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:23:26.648019Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn181view0",
+    "note": "Article du diffuseur ; témoin secondaire romanisé en hindi, personnage et année non établis."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dbf1c121ed145efc76454785",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dbf1c121ed145efc76454785/text_witness",
+      "excerpt_sha256": "514417d188de61053539e6fdc606e3262e41fb82caef3afe9f89899bc01e999d"
+    },
+    {
+      "candidate_id": "w2-87bed5584c0fce1a483768df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-87bed5584c0fce1a483768df/text_witness",
+      "excerpt_sha256": "d1d6953fbe5b37f008f103079937d43adeac562752b14ca940c3b4a3c3119258"
+    }
+  ]
+}

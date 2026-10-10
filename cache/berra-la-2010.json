@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "berra-la-2010",
+    "url": "https://www.latimes.com/archives/blogs/sports-now/story/2010-01-05/yogi-berra-still-talks-a-good-game",
+    "title": "Yogi Berra still talks a good game — entretien téléphonique",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:12:42.333394Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn133view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d7c4038e75e02fe73fbc9948",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7c4038e75e02fe73fbc9948/text_witness",
+      "excerpt_sha256": "1ebbb9b63ffd53c6a784590775958033db1d064dbe7b5f4a316c43e1f9a13bb0"
+    },
+    {
+      "candidate_id": "w2-6a0482e0539aac2fd8b8204b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a0482e0539aac2fd8b8204b/text_witness",
+      "excerpt_sha256": "9fce72f21320503ae425777a158fab48d7e1e684d70e019b656babb2ef72b511"
+    },
+    {
+      "candidate_id": "w2-728c56ca3f23c03f71ecd191",
+      "excerpt_pointer": "data/candidates.jsonl#w2-728c56ca3f23c03f71ecd191/text_witness",
+      "excerpt_sha256": "6cc9676b2a87ec502f992f66c35ec21787437cd8d73e38ce30d8b28aecf667ef"
+    }
+  ]
+}

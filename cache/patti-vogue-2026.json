@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "patti-vogue-2026",
+    "url": "https://www.vogue.fr/article/interview-patti-smith-livre",
+    "title": "Rencontre avec Patti Smith — Sophie Rosemont",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:23:49.300829Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn182view0",
+    "note": "Entretien publié en français ; langue de l’échange et traducteur de l’entretien non indiqués. Claire Desserrey est créditée pour le livre, pas cet entretien."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67cb71189f6e6340e682e8a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67cb71189f6e6340e682e8a3/text_witness",
+      "excerpt_sha256": "ababa80731a84923dc8d51932209837002a5fb0c53fcea77f0f1e66587d81e3f"
+    },
+    {
+      "candidate_id": "w2-053d78e0b908de24e346e4c2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-053d78e0b908de24e346e4c2/text_witness",
+      "excerpt_sha256": "7dd1a04e19ec1bb4489cedaa4d5ce1b6596ea1df41c101e038db53c7fc84871e"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "cycle": 29,
+  "query": "Toni Morrison interview",
+  "collected_at": "2026-10-10T20:13:18.207Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "From the Archive: Toni Morrison on Love, Tradition, and the Past | Vogue",
+      "url": "https://www.vogue.com/article/toni-morrison-1981-vogue-interview",
+      "retrieval_ref": "turn141view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "a funky Barbie doll",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "Toni Morrison: 'I want to feel what I feel. Even if it's not happiness' | Toni Morrison | The Guardian",
+      "url": "https://www.theguardian.com/books/2012/apr/13/toni-morrison-home-son-love",
+      "retrieval_ref": "turn141view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "gets out the gate",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

@@ -1,0 +1,39 @@
+{
+  "cycle": 37,
+  "query": "Georges Brassens entretien",
+  "collected_at": "2026-10-10T20:21:53.334Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Notice bibliographique Georges Brassens parle / entretien avec Philippe Nemo | Accueil | Catalogue général | BnF- Bibliothèque nationale de France",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb42094348d",
+      "retrieval_ref": "turn175view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Georges Brassens  - Actualités, vidéos et infos en direct ",
+      "url": "https://www.lemonde.fr/georges-brassens/",
+      "retrieval_ref": "turn175view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

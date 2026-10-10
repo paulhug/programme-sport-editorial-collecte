@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "cruyff-guardian-2005",
+    "url": "https://www.theguardian.com/football/2005/oct/01/sport.comment6",
+    "title": "Cruyff says 4-5-1 is a sign of bunker mentality — Lawrence Donegan",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:23:49.300863Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn182view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-917321f50b10c2b8088d9b2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-917321f50b10c2b8088d9b2a/text_witness",
+      "excerpt_sha256": "4837a9a0403191f3ee467be01612730ab2a95dafe63d84bf600f346ad5ac639b"
+    },
+    {
+      "candidate_id": "w2-9cba01b08c6931da85f749fe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cba01b08c6931da85f749fe/text_witness",
+      "excerpt_sha256": "76e838533237acf30c440a5d38361ccc4c45a1c126173428f02d486a78e95374"
+    },
+    {
+      "candidate_id": "w2-ce280d27c53ae08a385e4bf4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce280d27c53ae08a385e4bf4/text_witness",
+      "excerpt_sha256": "40135943b40dd59c886a371ca2a24ad2dd5974e13977721287f65bdc08523389"
+    }
+  ]
+}

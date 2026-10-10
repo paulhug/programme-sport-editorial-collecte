@@ -1,0 +1,33 @@
+{
+  "cycle": 39,
+  "query": "Planescape Torment quotes",
+  "collected_at": "2026-10-10T20:23:53.338Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Planescape: Torment - Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/Planescape%3A_Torment",
+      "retrieval_ref": "turn184view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Planescape: Torment (Jeu vidéo 1999) - Citations - IMDb",
+      "url": "https://www.imdb.com/fr/title/tt0187405/quotes/",
+      "retrieval_ref": "turn183search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

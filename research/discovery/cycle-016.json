@@ -31,8 +31,10 @@
       "work": null,
       "original_language": "und",
       "translation_fr": null,
-      "quote": "Tom Waits Shryock Auditorium, Oct 9 ’79.",
-      "verification": "opened_text_fragment_pending_review"
+      "quote": null,
+      "verification": "opened_metadata_only",
+      "review_disposition": "non_quote_fragment",
+      "review_note": "Légende d’un enregistrement, pas une phrase de l’entretien."
     }
   ],
   "limits": []

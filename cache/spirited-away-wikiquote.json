@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "spirited-away-wikiquote",
+    "url": "https://en.wikiquote.org/wiki/Spirited_Away",
+    "title": "Spirited Away — Wikiquote, oldid 3993623",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:22:48.943692Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn176view1",
+    "note": "Témoin anglophone du doublage ; original japonais non contrôlé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-678a2a1cb08bb8ae6d51ff98",
+      "excerpt_pointer": "data/candidates.jsonl#w2-678a2a1cb08bb8ae6d51ff98/text_witness",
+      "excerpt_sha256": "8d37a75d6f01d1174e8cca9ffd4814b26c8efaedf4253335229d3ef2465669c8"
+    },
+    {
+      "candidate_id": "w2-be49f1ae0982fa781aabedb3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-be49f1ae0982fa781aabedb3/text_witness",
+      "excerpt_sha256": "68a1cd9c4393c3ae3306a605ca741c4783149a3b98485d8b9bf4c5041e19d5cf"
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
-  "cycles": 26,
-  "opened_pages": 36,
-  "unresolved_retrievals": 12,
-  "pending_fragments": 21,
+  "cycles": 40,
+  "opened_pages": 59,
+  "unresolved_retrievals": 17,
+  "pending_fragments": 24,
   "candidates_admitted_automatically": 0,
   "meaning": "pending_leads_not_confirmed_attributions"
 }

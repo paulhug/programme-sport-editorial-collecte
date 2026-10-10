@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "varda-darke-bfi",
+    "url": "https://www.bfi.org.uk/sight-and-sound/interviews/refuseniks-agnes-varda-gleaners-i",
+    "title": "Agnès Varda avec Chris Darke — Sight and Sound",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:12:42.333401Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn132view3",
+    "note": "Entretien paru en janvier 2001, republication en ligne du 3 juillet 2025 ; langue de l’entretien oral non établie."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-129680fb9e538d6f2d2305db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-129680fb9e538d6f2d2305db/text_witness",
+      "excerpt_sha256": "2170a030a816d569f419b4fea09d2dbafe6827d2e52fb7d981ae0f879c585197"
+    },
+    {
+      "candidate_id": "w2-8c06337b794b91161d78d6c4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8c06337b794b91161d78d6c4/text_witness",
+      "excerpt_sha256": "a5cd97871037860319ad55bbfacf48d5b6286c35e7964b6b62adaf30d0effe73"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "oss-rio-wq",
+    "url": "https://fr.wikiquote.org/wiki/OSS_117_:_Rio_ne_r%C3%A9pond_plus",
+    "title": "OSS 117 : Rio ne répond plus — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:13:28.185035Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn137view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a6802419ba28dd5a239689dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6802419ba28dd5a239689dd/text_witness",
+      "excerpt_sha256": "69e70877ca48184cd6680de4d6a211b47352b321f3769cde5e68b4b10c9ecdb9"
+    },
+    {
+      "candidate_id": "w2-1179c8e5f9e8cf999e422a27",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1179c8e5f9e8cf999e422a27/text_witness",
+      "excerpt_sha256": "2c807629507b86e721af3128c4b22ce7bc2efecdfe7e3870e432204a5cdd8baf"
+    }
+  ]
+}

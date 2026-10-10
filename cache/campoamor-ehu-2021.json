@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "campoamor-ehu-2021",
+    "url": "https://www.ehu.eus/es/web/campusa/-/el-error-historico-que-no-se-cometio",
+    "title": "Campusa / EHU — El error histórico que no se cometió",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:17:07.927651Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn156view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fe91ba21fe25ec457ffc9bc6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fe91ba21fe25ec457ffc9bc6/text_witness",
+      "excerpt_sha256": "bc9c10737190337f8c36a389238cf9d023ba192f30f382a551029d982611de42"
+    }
+  ]
+}

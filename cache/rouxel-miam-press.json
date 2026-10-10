@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "rouxel-miam-press",
+    "url": "https://miam.org/wp-content/uploads/2017/04/dp_shadoks.pdf",
+    "title": "MIAM — SHADOKS ! Ga Bu Zo Miam, dossier de presse",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:14:59.051798Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn145view0",
+    "note": "Source muséale secondaire pour les mots de Rouxel ; page PDF 3, astérisque explicitement relié à Jacques Rouxel."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-022d58f031158c15d3f2a103",
+      "excerpt_pointer": "data/candidates.jsonl#w2-022d58f031158c15d3f2a103/text_witness",
+      "excerpt_sha256": "a019220d2b8eda59ee27c8a158de801898827469c70d351f69e67ad4a84f7ea3"
+    }
+  ]
+}

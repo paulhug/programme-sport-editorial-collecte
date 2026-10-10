@@ -1,0 +1,39 @@
+{
+  "cycle": 36,
+  "query": "Johan Cruyff quotes",
+  "collected_at": "2026-10-10T20:20:18.219Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Johan Cruyff - Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/Johan_Cruyff",
+      "retrieval_ref": "turn173view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Johan Cruyff, une vie en aphorismes",
+      "url": "https://www.lemonde.fr/football/article/2016/03/24/johan-cruyff-une-vie-en-aphorismes_4889602_1616938.html",
+      "retrieval_ref": "turn173view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

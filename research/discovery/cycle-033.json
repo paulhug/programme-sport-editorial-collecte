@@ -1,0 +1,39 @@
+{
+  "cycle": 33,
+  "query": "Turkish proverb university",
+  "collected_at": "2026-10-10T20:17:18.214Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "A Compilation of Turkish Proverbs Written in the Twentieth Century: Türk Hikemiyatı Atalar Sözü · ÇÜTAM",
+      "url": "https://turkoloji.cu.edu.tr/makale_sistem/tum_view.php?id=1000037433",
+      "retrieval_ref": "turn162view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "A Turkish Proverb Poem by Şerifi | JSTOR",
+      "url": "https://www.jstor.org/stable/1178158",
+      "retrieval_ref": "turn162view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

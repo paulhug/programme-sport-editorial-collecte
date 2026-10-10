@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "soseki-penguin-2026",
+    "url": "https://www.penguin.co.uk/books/458709/i-am-a-cat-by-soseki-natsume/9781529998542",
+    "title": "Penguin — I Am a Cat, Volume One, traduction Nick Bradley",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:14:59.051834Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn149view2",
+    "note": "Témoin anglais fourni par l’éditeur ; édition audio indiquée 28 mai 2026, éditions livre 2025 ; date de la phrase originale non établie ici."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4f3caea710f582b005d9ffe7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f3caea710f582b005d9ffe7/text_witness",
+      "excerpt_sha256": "181ed9909d6f88bd66e9ecc0e50e0d395d3c3075d988a6a3eb9b6c8a651e9cb3"
+    }
+  ]
+}

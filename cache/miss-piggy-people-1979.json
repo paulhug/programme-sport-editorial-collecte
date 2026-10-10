@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "miss-piggy-people-1979",
+    "url": "https://people.com/miss-piggy-muppets-interview-from-1979-8656636",
+    "title": "Interview with Miss Piggy from 1979 — Brad Darrach",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:22:16.477156Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn171view2",
+    "note": "Republication en 2024 d’un entretien de 1979 ; dialogue fictif avec la marionnette et propos attribués à Frank Oz, distingués."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-afb3a9cd4984641df5a95732",
+      "excerpt_pointer": "data/candidates.jsonl#w2-afb3a9cd4984641df5a95732/text_witness",
+      "excerpt_sha256": "c2d119d165d69d1607213ba79456ae5e1de183ddb7001984b557f32a3867138b"
+    },
+    {
+      "candidate_id": "w2-6456bc86be0d55695a2ea370",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6456bc86be0d55695a2ea370/text_witness",
+      "excerpt_sha256": "69eb820939d658dd34dcf5644934585b9c8909b46263acab3bde33a1441c31c9"
+    },
+    {
+      "candidate_id": "w2-6d0327661651216c1900c0e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6d0327661651216c1900c0e0/text_witness",
+      "excerpt_sha256": "90e67b93423d00f892243f37d0c2dfb0b65f186ecc4ff2cebb3e9e0a5f164346"
+    }
+  ]
+}

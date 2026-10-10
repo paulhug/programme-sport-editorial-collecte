@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "milk-vod-copytext",
+    "url": "https://voicesofdemocracy.umd.edu/milk-youve-got-to-have-hope-speech-text/",
+    "title": "Harvey Milk — You’ve Got to Have Hope, transcription du manuscrit",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:16:04.572536Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn155view0",
+    "note": "Copie électronique du brouillon d’archive ; annotations éditoriales explicites. Provenance vérifiée par la notice d’authentification du même site."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-53a23c7e333bdaa291f78852",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53a23c7e333bdaa291f78852/text_witness",
+      "excerpt_sha256": "d73507690482050310d54f3c4ed01eed341e0d9d4149de720deb70c6c8d9bcef"
+    },
+    {
+      "candidate_id": "w2-04f4e73b22e29f0fecba37da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04f4e73b22e29f0fecba37da/text_witness",
+      "excerpt_sha256": "b12aa75f51a4b39fbaf079d72f1ed74d7cbf5734e82dc1a65e60661a46270d8c"
+    }
+  ]
+}

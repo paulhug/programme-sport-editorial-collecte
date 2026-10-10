@@ -1,12 +1,12 @@
 # Checkpoint intermédiaire — session du 10 octobre 2026
 
-Temps écoulé mesuré : 44.84 minutes. La session continue ; ce checkpoint n’est pas un arrêt.
+Temps écoulé mesuré : 59.49 minutes. La session continue ; ce checkpoint n’est pas un arrêt.
 
-- 148 candidats cumulés, dont 129 nouveaux pendant cette session.
-- 146 témoins écrits contrôlés, dont 129 nouveaux.
-- 19 doublons rejetés, dont 10 nouveaux.
-- 89 URL distinctes portant des candidats.
+- 216 candidats cumulés, dont 197 nouveaux pendant cette session.
+- 214 témoins écrits contrôlés, dont 197 nouveaux.
+- 24 doublons rejetés, dont 15 nouveaux.
+- 122 URL distinctes portant des candidats ; 135 entrées du manifeste.
 
-Pistes automatiques : aucune admission automatique ; attribution à revoir par l’assistant. Le contrôle textuel décrit une lecture de pages publiques par l’assistant, pas un examen humain, ni une comparaison audio, vidéo ou scan. Voir docs/REVIEW-SCOPE.md. 16 tests de pipeline réussis.
+Les pistes automatiques restent en attente d’attribution, sans admission automatique. Lecture de pages publiques par l’assistant ; pas de comparaison audio, vidéo ou scan. 16 tests de pipeline réussis ; intégrité des 216 enregistrements contrôlée hors ligne.
 
-Aucune intégration officielle, aucun contact avec Claude, aucune écriture dans Programme Sport. Horodatages anciens incertains : docs/TIMESTAMP-AUDIT.md. Les limites d’accès et de droits restent documentées dans les manifestes et rapports.
+Aucune intégration officielle, aucun contact avec Claude, aucune écriture dans Programme Sport. Horodatages anciens incertains : docs/TIMESTAMP-AUDIT.md. Manifestes, rapports par lot et sources reportées à reprendre sont conservés.

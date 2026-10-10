@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "devos-20minutes-text",
+    "url": "https://www.20minutes.fr/culture/92136-20060615-culture-raymond-devos-dans-le-texte",
+    "title": "Raymond Devos dans le texte — 20 Minutes, 15 juin 2006",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:16:04.572500Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn151view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-476e552ce6f616e1757b3adc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-476e552ce6f616e1757b3adc/text_witness",
+      "excerpt_sha256": "db362b090c10a28202c53c54c3172c0669d060a8d2eb44707741b134dc0be068"
+    },
+    {
+      "candidate_id": "w2-9c06f0efad824ca6b828c5ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9c06f0efad824ca6b828c5ef/text_witness",
+      "excerpt_sha256": "be5733c4961e206f31a761b048bc7d1ac51c9b7bfda7ede3f32240df5b472d6b"
+    },
+    {
+      "candidate_id": "w2-66240d4abdda691b1ee91299",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66240d4abdda691b1ee91299/text_witness",
+      "excerpt_sha256": "e23c2e8815d1c5e52d832152a788ef6a89beda3e1db059bf85c50b2fb8a4f6ea"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "cycle": 32,
+  "query": "Red Dead Redemption quotes",
+  "collected_at": "2026-10-10T20:16:18.212Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Red Dead Redemption - Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/Red_Dead_Redemption",
+      "retrieval_ref": "turn158view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Red Dead Redemption (Video Game 2010) - Quotes - IMDb",
+      "url": "https://www.imdb.com/title/tt1479962/quotes/",
+      "retrieval_ref": "turn157search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

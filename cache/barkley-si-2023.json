@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "barkley-si-2023",
+    "url": "https://www.si.com/nba/2023/03/27/charles-barkley-interview-daily-cover",
+    "title": "Charles Barkley on Everything — Jon Wertheim",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:25:17.803823Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn186view0",
+    "note": "Extraits d’entretien légèrement édités pour la brièveté et la clarté, selon l’éditeur."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0444f3686e7c1e5f3ff54552",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0444f3686e7c1e5f3ff54552/text_witness",
+      "excerpt_sha256": "34a1ed5fe719fc1f0de85386733c45a1ff576f94fb23e39985ce64f09664a6fa"
+    },
+    {
+      "candidate_id": "w2-e0c2faf13bedf58b2b548dd9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e0c2faf13bedf58b2b548dd9/text_witness",
+      "excerpt_sha256": "3363dcf4b089b639e2a3244300940a2a4d72a2e8d9a35f64cd8adcfa7360b851"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "otgw-wikiquote",
+    "url": "https://en.wikiquote.org/wiki/Over_the_Garden_Wall",
+    "title": "Over the Garden Wall — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:12:42.333386Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn133view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5164839fe4012bc53cf9273a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5164839fe4012bc53cf9273a/text_witness",
+      "excerpt_sha256": "105e387ed95e784df0babbebc73cb68293f78e1118509fdee5f9691d711ad217"
+    },
+    {
+      "candidate_id": "w2-a30edbae66a6fd212fff4090",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a30edbae66a6fd212fff4090/text_witness",
+      "excerpt_sha256": "4028b3925f2bc4776bf2708de3611cb2baea1d6708ff02908a0907ae16f4e57e"
+    }
+  ]
+}

@@ -32,7 +32,9 @@
       "original_language": "und",
       "translation_fr": null,
       "quote": null,
-      "verification": "opened_metadata_only"
+      "verification": "opened_metadata_only",
+      "retrieval_scope": "access_challenge_only",
+      "review_note": "Message d’accès seulement ; corps documentaire indisponible, pas de citation admise."
     }
   ],
   "limits": []

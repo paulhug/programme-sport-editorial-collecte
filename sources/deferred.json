@@ -114,5 +114,53 @@
     "observed": "2026-10-10",
     "reason": "Page ouverte mais refus d’accès affiché ; aucune preuve de citation confirmée sur cette URL.",
     "retry_after": null
+  },
+  {
+    "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202206/202206_12_en.html",
+    "status": "403",
+    "observed": "2026-10-10",
+    "retrieval_ref": "turn149view0",
+    "reason": "Haiku seulement disponible en résultat de recherche ; pas de nouveau candidat confirmé, aucune nouvelle tentative.",
+    "retry_after": null
+  },
+  {
+    "url": "https://docent.asia.si.edu/wp-content/uploads/Arts-of-Japan.pdf",
+    "status": "authentication_redirect",
+    "observed": "2026-10-10",
+    "retrieval_ref": "turn149view1",
+    "reason": "Redirection vers authentification ; collecte arrêtée pour cette URL sans contournement.",
+    "retry_after": null
+  },
+  {
+    "url": "https://www.cultura.gob.es/cultura/areas/archivos/mc/centros/cida/4-difusion-cooperacion/4-1-guias-de-lectura/escritoras/campoamor-clara",
+    "status": "internal_error",
+    "observed": "2026-10-10",
+    "retrieval_ref": "turn151view0",
+    "reason": "Ouverture non aboutie ; autre témoin universitaire examiné, pas de nouvelle tentative.",
+    "retry_after": null
+  },
+  {
+    "url": "https://www.grace.umd.edu/~jklumpp/ARD/MilkSpeech.pdf",
+    "status": "internal_error",
+    "observed": "2026-10-10",
+    "retrieval_ref": "turn151view2",
+    "reason": "Ouverture non aboutie ; autre édition universitaire datée 1977 utilisée, versions non confondues.",
+    "retry_after": null
+  },
+  {
+    "url": "https://www.fifa.com/pt/news/articles/morre-zagallo-homenagem-fifa",
+    "status": "content_missing",
+    "observed": "2026-10-10",
+    "retrieval_ref": "turn160view1",
+    "reason": "Page ouverte sans texte exploitable ; pas de preuve textuelle revendiquée, aucune nouvelle tentative.",
+    "retry_after": null
+  },
+  {
+    "url": "https://www.townsandcountrymag.com/leisure/arts-and-culture/a73346438/miss-piggy-interview-2026/",
+    "status": "timeout",
+    "observed": "2026-10-10",
+    "retrieval_ref": "turn171view1",
+    "reason": "Ouverture expirée ; source reportée sans nouvelle tentative, aucune preuve confirmée.",
+    "retry_after": null
   }
 ]

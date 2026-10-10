@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wwdits-film-wq",
+    "url": "https://en.wikiquote.org/wiki/What_We_Do_in_the_Shadows",
+    "title": "What We Do in the Shadows — film, Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:14:11.207857Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn143view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cc0cbbd27150e52e615ed97b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc0cbbd27150e52e615ed97b/text_witness",
+      "excerpt_sha256": "df6335926c766a611d8966e8e14bceae79bf4c5a32a6fe4ab784a41ccf9450fc"
+    },
+    {
+      "candidate_id": "w2-fd238808700e087f9f2898c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fd238808700e087f9f2898c6/text_witness",
+      "excerpt_sha256": "13725637b6fc7dc40d461c9347e1739565014a6ad5eb8e49561c6e7e119d2e53"
+    }
+  ]
+}

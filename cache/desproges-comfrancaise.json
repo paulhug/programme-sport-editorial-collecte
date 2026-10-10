@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "desproges-comfrancaise",
+    "url": "https://prod.comfran-vt-prod-www-lamp01.dcsrv.eu/2010-2011/la-seule-certitude-que-jai-cest-detre-dans-le-doute",
+    "title": "Comédie-Française — présentation du spectacle consacré à Desproges",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:14:59.051825Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn149view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f63a3fc2c81b246a8363c811",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f63a3fc2c81b246a8363c811/text_witness",
+      "excerpt_sha256": "bdb892c62448523c6ef8d3a3856518e7dc10a3757a1377cb9ac7907b13297371"
+    },
+    {
+      "candidate_id": "w2-976179382303fb279e812385",
+      "excerpt_pointer": "data/candidates.jsonl#w2-976179382303fb279e812385/text_witness",
+      "excerpt_sha256": "11ac1f9997ff40b06676634f29448cf3e08f001dde037719e936bf6087d9e488"
+    }
+  ]
+}

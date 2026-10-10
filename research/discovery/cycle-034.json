@@ -1,0 +1,39 @@
+{
+  "cycle": 34,
+  "query": "Patti Smith interview",
+  "collected_at": "2026-10-10T20:18:18.215Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Patti Smith, éternelle icône : \"L’essence de notre humanité, c’est l’amour\" | Vogue France",
+      "url": "https://www.vogue.fr/article/interview-patti-smith-livre",
+      "retrieval_ref": "turn167view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "L’essence de notre humanité, c’est l’amour",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "‘We’re catalysts of the new plague’ – from the archive, Patti Smith interviewed in 1976 | Patti Smith | The Guardian",
+      "url": "https://www.theguardian.com/music/2026/may/15/patti-smith-interview-catalysts-of-new-plague-1976",
+      "retrieval_ref": "turn167view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "though we want to obliterate definitions",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

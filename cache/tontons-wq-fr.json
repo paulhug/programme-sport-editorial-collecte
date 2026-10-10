@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "tontons-wq-fr",
+    "url": "https://fr.wikiquote.org/wiki/Les_Tontons_flingueurs",
+    "title": "Les Tontons flingueurs — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:13:28.185043Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn138view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-975fb6a9f8a03f4cbd27f587",
+      "excerpt_pointer": "data/candidates.jsonl#w2-975fb6a9f8a03f4cbd27f587/text_witness",
+      "excerpt_sha256": "4e15854cd60274a8909f84590eaf3455fb8ab2a9bc7adc94423b8cea3ce5ffb0"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "katamari-wq",
+    "url": "https://en.wikiquote.org/wiki/Katamari_Damacy",
+    "title": "Katamari Damacy — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:13:28.185006Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn138view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f690f349ea00523874a5a169",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f690f349ea00523874a5a169/text_witness",
+      "excerpt_sha256": "5015bc7ef9bd66a4c8daf3090c4d1b98429286d6d6f4a39e09f59d06e6219c7e"
+    },
+    {
+      "candidate_id": "w2-5ab19d7869907a2aab5e1cd5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ab19d7869907a2aab5e1cd5/text_witness",
+      "excerpt_sha256": "b867ca3bad674ea58c2278ed8ebcb95deb399fafc52eadb240b1b34b16629363"
+    }
+  ]
+}

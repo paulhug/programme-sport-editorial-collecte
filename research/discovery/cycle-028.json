@@ -1,0 +1,33 @@
+{
+  "cycle": 28,
+  "query": "Monkey Island quotes",
+  "collected_at": "2026-10-10T20:12:18.206Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Narrator/Quotes | Monkey Island Wiki | Fandom",
+      "url": "https://monkeyisland.fandom.com/wiki/Narrator/Quotes",
+      "retrieval_ref": "turn134search0",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    },
+    {
+      "title": "The best Quotes from Monkey Island",
+      "url": "https://www.thyquotes.com/monkey-island/",
+      "retrieval_ref": "turn135view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "You fight like a dairy farmer.",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

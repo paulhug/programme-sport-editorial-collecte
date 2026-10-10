@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "planescape-torment-wikiquote",
+    "url": "https://en.wikiquote.org/wiki/Planescape:_Torment",
+    "title": "Planescape: Torment — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:25:17.803859Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn189view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6c70ec398e8845a162e3d45d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c70ec398e8845a162e3d45d/text_witness",
+      "excerpt_sha256": "27b7b6ef3e0ce3591dd1ab57b0ebf146de5bf19528b0d452b428431844973d2b"
+    },
+    {
+      "candidate_id": "w2-a261b735b5aad11797446323",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a261b735b5aad11797446323/text_witness",
+      "excerpt_sha256": "6866b7753dd3f78dcf3750e58c98c74a9ad77150fa7bb75134d93a43f67b7f63"
+    }
+  ]
+}

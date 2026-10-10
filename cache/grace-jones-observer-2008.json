@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "grace-jones-observer-2008",
+    "url": "https://www.theguardian.com/music/2008/oct/12/grace-jones-hurricane",
+    "title": "Grace Jones: The other side of the mirror — Miranda Sawyer",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:22:16.477128Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn171view0",
+    "note": "Entretien journalistique de première main ; trois fragments, 21 mots cités."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-77af7dd64fff16a9a76c1c4e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-77af7dd64fff16a9a76c1c4e/text_witness",
+      "excerpt_sha256": "7a9b3bd0c9ff73c3cd688df2b7f4484638f58a31b6e41430e7d16b1f7c569ee9"
+    },
+    {
+      "candidate_id": "w2-5fd28856b58c77c4c727c3b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5fd28856b58c77c4c727c3b1/text_witness",
+      "excerpt_sha256": "0d799e95900d09b3feaee1c6ad8a5f240916b0d583f93c8d3195446882831c2b"
+    },
+    {
+      "candidate_id": "w2-8bca7cbad5fe1b2dacfcc4fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8bca7cbad5fe1b2dacfcc4fc/text_witness",
+      "excerpt_sha256": "3333a47eb962e8c60d390a0af23bff7c339c3b5541d79390aa14ae4a747933ac"
+    }
+  ]
+}

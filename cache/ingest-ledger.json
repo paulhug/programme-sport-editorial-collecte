@@ -641,5 +641,258 @@
       "f4b6bf143e0623606cbc5b3da65d2f7f927cd429b0ca63a5cac41e06238ac9a4",
       "513dfa613577dc44016896fa6300cdc9dd9d9d7adbf35c89f461db331516e853"
     ]
+  },
+  "disco-wikiquote": {
+    "quoted_words": 5,
+    "processed": [
+      "7eb1d8ec68a4a52e509ea0c6f539281976436e83782db8635908c2e95262be98"
+    ]
+  },
+  "otgw-wikiquote": {
+    "quoted_words": 16,
+    "processed": [
+      "eae17b3ee78f770f027d16f4ac35b2cc44d75620251a1bed1523df67a17799ae",
+      "e69c5608dd46b6957a0c5c6c147c87ed34661efaa5effdafb960ce8a768549f3"
+    ]
+  },
+  "berra-la-2010": {
+    "quoted_words": 22,
+    "processed": [
+      "10cf8cc3684d812a9b543c87fe2ce031af0dd3c1a5a9d961c3b2ed61fad4e98b",
+      "a1fd08e1b8339a2096bf663ec867760b0811e58a56c5d63265f1f069ddefc6a8",
+      "323700962d055b0cc05c9f9faf7997f781efe7c56968b67a8ac80bf247f1f259"
+    ]
+  },
+  "varda-darke-bfi": {
+    "quoted_words": 16,
+    "processed": [
+      "a12aa5b58d0b3b5ea195597e1e06706c86ee3daaf0b24a597d0d111d4c9e41dc",
+      "808686a12ff2291cb56da8c08b36a61d4b9465ed9a4b7f23a66bd8433aa22dfa"
+    ]
+  },
+  "katamari-wq": {
+    "quoted_words": 15,
+    "processed": [
+      "ed972f61f858b7f054ea4cdf6ccdccf1ae9e9959e421854625b1f110423a03f7",
+      "00d25279d0118d4f3543e5dfb828605bc63db22ee40123c35847f4ab3d7563c9"
+    ]
+  },
+  "oss-rio-wq": {
+    "quoted_words": 18,
+    "processed": [
+      "e797c27c6165aa0b9cf859800826cd2576d3a70389fefc0bdc628a4dd096a0a7",
+      "7908da8c128d4b9f5bd3f932665bba78398af2637d8be6d70e3f86205b3ab4aa"
+    ]
+  },
+  "tontons-wq-fr": {
+    "quoted_words": 24,
+    "processed": [
+      "24dcfb8888738e24a790ea0f2e63646b339648799cae27a8851c8908a832578e",
+      "bc91606c409d478c8a4c1247a7594835011bd4e01127e92a2db014be916f1d70"
+    ]
+  },
+  "xkcd-161": {
+    "quoted_words": 9,
+    "processed": [
+      "fcad36ede85062d338c06cea77f027d3a63992802dc6da4cfff9f98172816e28"
+    ]
+  },
+  "fleabag-wq": {
+    "quoted_words": 25,
+    "processed": [
+      "dabc1a89812c88a8e2cbaee61976cea464c5b7a11e6aafb0d625d80897880a27",
+      "6d27239062e491bfcabe0d475f0786f558a0c0ac86e2312f6a2f370ca2286f9b",
+      "8680a0d979d1f466a0c20fbe8f1779a0facb27b4a40c9a196ceabc9ead8a9d01"
+    ]
+  },
+  "wwdits-film-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "181504498b2334c6e5d818073d76bc5a9beaddd431bbdc0c7ca8057e8b562bb6",
+      "c230fef954262872238fa280a6cb8032564a3d2021eb879786491b4f5687371f"
+    ]
+  },
+  "shadoks-book-wq": {
+    "quoted_words": 11,
+    "processed": [
+      "bb86f63f200ae5cbd42d6997a79513b54954a2e79a4b05b2e29f3ad8777025a0"
+    ]
+  },
+  "rouxel-miam-press": {
+    "quoted_words": 8,
+    "processed": [
+      "e95e3589f4dd71736825b18847cc42091923ff32aa9f8f5b7bedd6e6a5d7d3aa"
+    ]
+  },
+  "desproges-comfrancaise": {
+    "quoted_words": 12,
+    "processed": [
+      "b82f39c8c91ca182011fd44a9a38ab3ce2c841ca0cb167e7be9b720609d8685a",
+      "909bf77e95f2969ad2ffdea5e104fe99c1338e338fd0db3f38921539bd866a7f"
+    ]
+  },
+  "soseki-penguin-2026": {
+    "quoted_words": 11,
+    "processed": [
+      "85e86c2f5c24b9f4c3dc6859677045f114d7ea0bd6347deb501038161ebccc66"
+    ]
+  },
+  "devos-20minutes-text": {
+    "quoted_words": 18,
+    "processed": [
+      "131a5ce0f6a47d3e885ab0636bfa4e236b24a4ce785855982f7c0a8f04ed3d8d",
+      "6784ce45c8b7f7495af76efe3367a7a3810dda4473a4eda91b7bcbc05c3cfba8",
+      "fdab23ffafe7ea8a6fdd495773b8da29b70e970012e309a4b0eefdeca9756f02"
+    ]
+  },
+  "morrison-parisreview-1993": {
+    "quoted_words": 22,
+    "processed": [
+      "db5f346f42380824bd9a128c6764a9719fe9efd04180ee398570a25367e4f415",
+      "ee976b2e940cffd29cf8ede4b7fc88d375a7ae902d0831e61ff7524a0425200e"
+    ]
+  },
+  "milk-vod-copytext": {
+    "quoted_words": 16,
+    "processed": [
+      "f92290bbcf05a0cbe8bb0bb68ed5f914d6273f4e6b2e470b9aa4189c0d464294",
+      "e348bad4f8996c2bae8de6459344204326f4391eaf0ead14f52f77bba485ab27"
+    ]
+  },
+  "campoamor-ehu-2021": {
+    "quoted_words": 13,
+    "processed": [
+      "3f3e21468e0b58b2439f3ceb0db990b9acddd8308f5a85d4f2608f6c460f6eac"
+    ]
+  },
+  "romario-globo-list": {
+    "quoted_words": 19,
+    "processed": [
+      "89e338fc690ca5089c194848da0a6cac011cc244d43e994ebf2212767b821d1a",
+      "778ea0120bc787111505d883f6d18d1b9e586c5da6c9d74d7be165656d18b280",
+      "264ca242c683128b99fec8a6bbad17e9b7386b84703b47167294b6d57d278e02"
+    ]
+  },
+  "fuertes-postismo-cvc": {
+    "quoted_words": 14,
+    "processed": [
+      "12b8b75476c20e133c0110752457b7d8a4b5de2a043113a203afe2c75665050b",
+      "2a5a2ae289b372bf4d48d33d8556494f1af9d166a9acf693f17609b07794f3a2"
+    ]
+  },
+  "dinosaur-1988": {
+    "quoted_words": 20,
+    "processed": [
+      "99bd7902c7d2a7832d05f855611a533daa68db8e8123f70d40d41c2a59a0ae74",
+      "406aa7f4e39cc590b259166a5c15c3aac66903b89b64395c8f263ba9ba3084c6"
+    ]
+  },
+  "dinosaur-2587": {
+    "quoted_words": 19,
+    "processed": [
+      "95aeedc1a67bb838f59630f5802571f8a0b208268748716faa31aec599495871",
+      "ed53ce75fce9e000d51905e057f394d87deb97a004c86ec3f356ac2ab585662d"
+    ]
+  },
+  "red-dwarf-wq": {
+    "quoted_words": 19,
+    "processed": [
+      "e2d789d24aef8078709764e7bab7297e0e8acd7156a915306f37e40f08c2b411",
+      "b8e305f622a46c2bcb5762329bdaadee071f6a49ae53b1271c2ecfd7493c74d1"
+    ]
+  },
+  "bambara-inalco-sheet": {
+    "quoted_words": 7,
+    "processed": [
+      "924efdc942e10da282c88f5d80624c829f459e3d04b6f8ca1261ed500a184a95"
+    ]
+  },
+  "grace-jones-observer-2008": {
+    "quoted_words": 19,
+    "processed": [
+      "da533c09140ec5f736acd9efd36e21e85b1c88b61b8087a0b52674a7293c13bb",
+      "173c046ea29f112826693da31912fb37a6f64f4ffe4488898b655be0a4a44490",
+      "3d6cbec569de1cfbc6c16dfd4fdd0fe23ab5d6276967101ed4324e7d8cdc5f6c"
+    ]
+  },
+  "miss-piggy-people-1979": {
+    "quoted_words": 23,
+    "processed": [
+      "df541b953d4d7521e5d765306575de43744ad9763d3531baa37976b253178021",
+      "1919241a91d983cd449b77770537df03edf3032cd07cfda8070a0df95ce2fe9d",
+      "76c88ee95a19deb90cecc6b3c8dd052c2bfc67ad6b0653582528700571f1f70f"
+    ]
+  },
+  "patti-smith-1976-guardian": {
+    "quoted_words": 18,
+    "processed": [
+      "509ab741ffb8b1abb9ebf1a1b199e804f915ab31a5c3bd2554ecf1839d8482f0",
+      "5d6fb0c524fd221b17fe09ddf1479d8308019feb875765d5943d4c22b05c9338"
+    ]
+  },
+  "spirited-away-wikiquote": {
+    "quoted_words": 18,
+    "processed": [
+      "9446d01e3aec4aef4596ae3800919f8ccb2e00776cafd6da2edaabdc203fc421",
+      "f9d67103545f4417350eb493a00b0c44a9a8b43c558dc7cec1373d96c3746052"
+    ]
+  },
+  "zee5-bollywood-comedy": {
+    "quoted_words": 15,
+    "processed": [
+      "e254af6a9dc11efe801762e7f9281d175fac3cd2734a8940acb5a5f3d463717b",
+      "54a8660575c6e467c8c40dabcfb4e0bbb6fc08996117c9c660d27a8efe866927",
+      "5ad810b9084b799bc6c2972756618a106e046400812641e79c0017c2eb2304bc"
+    ]
+  },
+  "parks-april-tvquotes": {
+    "quoted_words": 21,
+    "processed": [
+      "ebbfc98f817bb4b9fc313c0fdaced8d17afab7bba6ef81929bc031f05be2e938",
+      "189ecc513badf77a7a6087f1a9e4fcb91fe54adf60d12984ff34970f8c5439bb",
+      "36ac6888ac15c995a38e3b3108d6288f7cc55906eeeaa675dddcaa67141476a5"
+    ]
+  },
+  "pokemon-first-movie-wikiquote": {
+    "quoted_words": 14,
+    "processed": [
+      "7557ae75fbf1bb36a9870e5eb6ea0d38cafd2255dcb25f62d680761dd735e459",
+      "96c43ae2f2675f35b6447fee8a961f4ecbd1aa0a3166ac022a443bbd61be96a1"
+    ]
+  },
+  "patti-vogue-2026": {
+    "quoted_words": 15,
+    "processed": [
+      "f2dc81c78612c912f0724302b957727990c760c21b3b2ec7d9e7342c87486779",
+      "ded61ee3206831ae8f3c57819cb4d08ab5845ead0f54bc528b29c1472becbf79"
+    ]
+  },
+  "cruyff-guardian-2005": {
+    "quoted_words": 24,
+    "processed": [
+      "0e9c9990fcb4e2875f3d776ed43395709af2978ebdea520801e53adf76b87405",
+      "2729488bc55f7dd4c3cfd4001a2e2f7a3a2725881b7619404ca52cec8dce55aa",
+      "32fc976d9cdef2b5c9cb0c373c9c90e164b549bc9e482014dd722dea7fd7f922"
+    ]
+  },
+  "barkley-si-2023": {
+    "quoted_words": 20,
+    "processed": [
+      "79aa779f2141fea53eaf3eec246157f45b21185e420205560ee431bb6e4c5b8f",
+      "c8c8f4976b4775dfaa84550c6e8204d2a3c7bf802c9a5d628ac2a986edbec0a6"
+    ]
+  },
+  "apollo11-eva-alsj": {
+    "quoted_words": 2,
+    "processed": [
+      "997144ee4f465035a5c67eb097c529054eaf962132b705ebaab54f2dc46f4e1c"
+    ]
+  },
+  "planescape-torment-wikiquote": {
+    "quoted_words": 20,
+    "processed": [
+      "2187fc257056c4e0ceeaee7e5a32287a3fc6e5e5d07d412d8ce9e0be7e2e0eda",
+      "14cc2bc5d45ef3140a27ca4d6c85aa48a88846f475c181c8721646ec066f5a11"
+    ]
   }
 }

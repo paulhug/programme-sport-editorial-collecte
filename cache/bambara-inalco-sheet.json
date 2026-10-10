@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "bambara-inalco-sheet",
+    "url": "https://www.inalco.fr/sites/default/files/asset/document/fiche_mandingue.pdf",
+    "title": "Inalco — fiche mandingue, proverbes bambara",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:18:23.688808Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn164view0",
+    "note": "Page 2 : Charles Bailleul, Sagesse bambara mentionné comme référence, pas comme créateur des proverbes ; traduction française fournie par la fiche. 8 mots de témoin bambara + 10 mots de français environ, budget partagé inférieur à 25."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f4640e30b935aa4c77ce444",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f4640e30b935aa4c77ce444/text_witness",
+      "excerpt_sha256": "fca8e99e56e451578cafb5007277f9dc5d6741d549e7d19b129e05677e0a087f"
+    }
+  ]
+}

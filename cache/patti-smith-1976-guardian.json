@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "patti-smith-1976-guardian",
+    "url": "https://www.theguardian.com/music/2026/may/15/patti-smith-interview-catalysts-of-new-plague-1976",
+    "title": "Patti Smith interviewed in 1976 — Robin Denselow",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:22:48.943667Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn176view0",
+    "note": "Republication de l’entretien du 15 mai 1976 ; fragment de découverte partagé dans le budget des citations."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7726ef7e2fc09031ebefd995",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7726ef7e2fc09031ebefd995/text_witness",
+      "excerpt_sha256": "306d2fcf6ff5998ffafbd5fb1fdf905e057cf7b7da748576c30694d5eb1cc84a"
+    },
+    {
+      "candidate_id": "w2-4d2302b5a03d8ca3b1c54b6a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d2302b5a03d8ca3b1c54b6a/text_witness",
+      "excerpt_sha256": "6007ab979d4a08de35de680ca5a59ac036e1e858ee6fc9fd4e87bd9c59b462db"
+    }
+  ]
+}

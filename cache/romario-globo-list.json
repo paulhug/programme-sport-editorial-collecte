@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "romario-globo-list",
+    "url": "https://ge.globo.com/ESP/Noticia/Futebol/Vasco/0,,MUL9616-4283,00.html",
+    "title": "Frases memoráveis da carreira de Romário — GloboEsporte",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:17:07.927667Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn160view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-51b307a421abf7d4f1f7f7e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-51b307a421abf7d4f1f7f7e9/text_witness",
+      "excerpt_sha256": "2b1a386ca8b96ab1f8841bc51ee5ec95b6f078192312b2f48ab0473c67071fff"
+    },
+    {
+      "candidate_id": "w2-318c88bf9eedf5cc56ebf7a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-318c88bf9eedf5cc56ebf7a7/text_witness",
+      "excerpt_sha256": "fc9bc0323cee909a15e3b334a8a193fc509b89ccfb7b2670debaa87d75652363"
+    },
+    {
+      "candidate_id": "w2-21beb7319d4b2184f1825c4a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-21beb7319d4b2184f1825c4a/text_witness",
+      "excerpt_sha256": "4f9bca56b44020ee96065938c523ffc56f2c0f26355535afad03f1f73a9e36e6"
+    }
+  ]
+}

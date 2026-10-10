@@ -1,0 +1,33 @@
+{
+  "cycle": 38,
+  "query": "Les Tontons flingueurs répliques",
+  "collected_at": "2026-10-10T20:22:53.336Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Les Tontons flingueurs — Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/Les_Tontons_flingueurs",
+      "retrieval_ref": "turn179view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Georges Lautner, le père des Tontons Flingueurs, est mort",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "Répliques du film Les Tontons flingueurs :: cinelog.fr",
+      "url": "https://cinelog.fr/repliques_les_tontons_flingueurs",
+      "retrieval_ref": "turn178search0",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

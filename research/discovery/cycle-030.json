@@ -1,0 +1,39 @@
+{
+  "cycle": 30,
+  "query": "Jane Goodall interview",
+  "collected_at": "2026-10-10T20:14:18.209Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Jane Goodall : ''Il y a deux Jane. Il y a l'icône, et il y a moi'' | National Geographic | National Geographic",
+      "url": "https://www.nationalgeographic.fr/animaux/jane-goodall-il-y-deux-jane-il-y-a-icone-et-il-y-moi-primatologue-entretien-national-geographic-sciences",
+      "retrieval_ref": "turn147view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "In a previously unaired interview, Jane Goodall delivers call to action - The Washington Post",
+      "url": "https://www.washingtonpost.com/lifestyle/2026/04/21/jane-goodall-interview-advice/",
+      "retrieval_ref": "turn147view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "What do you care about in your community?",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

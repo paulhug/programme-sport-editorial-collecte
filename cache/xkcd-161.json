@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "xkcd-161",
+    "url": "https://xkcd.com/161/",
+    "title": "xkcd #161 — Accident",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:13:28.185049Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn139view0",
+    "note": "Transcription textuelle du site de l’auteur ; image non comparée. Licence affichée CC BY-NC 2.5, contexte de réutilisation commerciale à examiner."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-005fe7ce5ddb9a775c56a650",
+      "excerpt_pointer": "data/candidates.jsonl#w2-005fe7ce5ddb9a775c56a650/text_witness",
+      "excerpt_sha256": "68cf577e7d87fa1ef9f905f45e8c7fabd1e4625d9839aaf63e14930aee996e71"
+    }
+  ]
+}
