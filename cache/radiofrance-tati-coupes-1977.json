@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "radiofrance-tati-coupes-1977",
+    "url": "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/jacques-tati-on-m-a-fait-couper-playtime-pour-des-raisons-commerciales-mais-plus-on-coupe-le-film-plus-il-parait-long-5503906",
+    "title": "Jacques Tati — Les Nuits de France Culture",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:45:29.679260Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn268view2",
+    "note": "Extraits écrits éditoriaux du diffuseur ; audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3b716b6438e7d168e7664492",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b716b6438e7d168e7664492/text_witness",
+      "excerpt_sha256": "0ee540421040df991e737f01b6f3ae9c4351b83896e46e60842d4eb0fe86b09a"
+    },
+    {
+      "candidate_id": "w2-57d1e43913cd8fcd2072f031",
+      "excerpt_pointer": "data/candidates.jsonl#w2-57d1e43913cd8fcd2072f031/text_witness",
+      "excerpt_sha256": "6f30576236c74ccac1bd2da1a9430f4dfb34285a1fbe78ad01833e834b5adcf6"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "georgebest-karate",
+    "url": "https://www.tswkarate.com/An-Interview-with-George-Best/",
+    "title": "An Interview With George Best — The Shotokan Way",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:43:07.133178Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn262view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-022e1361fbd5e800ffa6e5d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-022e1361fbd5e800ffa6e5d4/text_witness",
+      "excerpt_sha256": "8a7edd7928cdd04e38cd55e0b70610b374db22ac43027d48c4d87e14a32b9ff4"
+    }
+  ]
+}

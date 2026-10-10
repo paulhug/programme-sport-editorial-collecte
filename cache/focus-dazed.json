@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "focus-dazed",
+    "url": "https://www.focusfeatures.com/article/dazed-and-confused_30th-anniversary_6-scenes",
+    "title": "Dazed and Confused — 30th anniversary",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:42:22.245893Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn256view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-877c4d29745d1ec9e7c75832",
+      "excerpt_pointer": "data/candidates.jsonl#w2-877c4d29745d1ec9e7c75832/text_witness",
+      "excerpt_sha256": "1e9882d37369d5778d29af4cc3781ff68e61f3174b471e0221c34e82a3f3f4dc"
+    },
+    {
+      "candidate_id": "w2-80aff7511c94ed74e5d28a7f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80aff7511c94ed74e5d28a7f/text_witness",
+      "excerpt_sha256": "54ec7ca5d03b942c52d0205411687c94f5347bd15f79c263105e91e5c18d6ea7"
+    },
+    {
+      "candidate_id": "w2-5ac411c9e0ffbb72e35b28dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ac411c9e0ffbb72e35b28dd/text_witness",
+      "excerpt_sha256": "5b122f95a9abdb2a7c6d311c8962fd0b0becb0e658e907a04c36787baccdb176"
+    }
+  ]
+}

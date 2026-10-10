@@ -1,0 +1,33 @@
+{
+  "cycle": 59,
+  "query": "James Baldwin interview",
+  "collected_at": "2026-10-10T20:44:40.496Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "James Baldwin : \"Quand les choses vont mal dans mon pays, cela va encore plus mal pour les Noirs\" : épisode 1/3 du podcast Je m'appelle James Baldwin | France Culture",
+      "url": "https://www.radiofrance.fr/franceculture/podcasts/les-nuits-de-france-culture/james-baldwin-quand-les-choses-vont-mal-dans-mon-pays-cela-va-encore-plus-mal-pour-les-noirs-8855105",
+      "retrieval_ref": "turn269search0",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    },
+    {
+      "title": "Native son: an interview with James Baldwin - archive, 1962 | James Baldwin | The Guardian",
+      "url": "https://www.theguardian.com/books/2017/nov/22/james-baldwin-interview-1962",
+      "retrieval_ref": "turn270view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Don’t forget this city has tried to kill me,",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

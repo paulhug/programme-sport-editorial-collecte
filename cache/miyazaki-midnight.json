@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "miyazaki-midnight",
+    "url": "https://www.midnighteye.com/interviews/hayao-miyazaki/",
+    "title": "Midnight Eye interview: Hayao Miyazaki",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:41:47.959402Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn252view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-59269c1454837a32124c5d6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-59269c1454837a32124c5d6b/text_witness",
+      "excerpt_sha256": "f49c0919926d55214ad656f4bbf3a34a0fa52d89b214025c13bb3e99bc018c3b"
+    },
+    {
+      "candidate_id": "w2-c11c26ea5a7c944d9d6379f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c11c26ea5a7c944d9d6379f9/text_witness",
+      "excerpt_sha256": "f1224d0ccd675e5ce96be937ae1f66a02b80ebb70a726d908e21402dc2cb3eef"
+    }
+  ]
+}

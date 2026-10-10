@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "calvino-pr",
+    "url": "https://www.theparisreview.org/interviews/2027/the-art-of-fiction-no-130-italo-calvino",
+    "title": "Italo Calvino, The Art of Fiction No. 130",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:42:43.125410Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn258view0",
+    "note": "Collage publié posthumément en 1992 : distinguer pensées signées Calvino, souvenirs Weaver et entretien filmé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c5be7893837b78349f0872a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5be7893837b78349f0872a1/text_witness",
+      "excerpt_sha256": "8c649ece6594e1e06ba4636a9a59ca81f4fe278f5dbe9ee06c929e21d5cdc84e"
+    },
+    {
+      "candidate_id": "w2-524a77bd394f3d52ad1768c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-524a77bd394f3d52ad1768c5/text_witness",
+      "excerpt_sha256": "6db5dbc808c63d60ce671912dcee679a5e0f4a12ec91f1d49bba43e168e33075"
+    }
+  ]
+}

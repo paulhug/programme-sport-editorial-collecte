@@ -194,5 +194,14 @@
     "retrieval_ref": "turn242view1",
     "reason": "Redirection vers recherche générale ; le titre trouvé n’est pas une preuve de réplique.",
     "retry_after": null
+  },
+  {
+    "url": null,
+    "status": "403",
+    "observed": "2026-10-10",
+    "reason": "403 observé sur turn256view2 ; URL exacte non recopiée. Relecture de la référence renvoie une erreur interne, aucune preuve acquise.",
+    "retrieval_ref": "turn256view2",
+    "retry_after": null,
+    "title": "Roots — Poetry Society"
   }
 ]

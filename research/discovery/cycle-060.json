@@ -1,0 +1,27 @@
+{
+  "cycle": 60,
+  "query": "Cowboy Bebop quotes",
+  "collected_at": "2026-10-10T20:45:40.497Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Memorable Quotes from Cowboy Bebop | Cowboy Bebop Wiki | Fandom",
+      "url": "https://cowboybebop.fandom.com/wiki/Memorable_Quotes_from_Cowboy_Bebop",
+      "retrieval_ref": "turn271search0",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    },
+    {
+      "title": "Cowboy Bebop (TV Series 1998–1999) - Quotes - IMDb",
+      "url": "https://www.imdb.com/title/tt0213338/quotes/",
+      "retrieval_ref": "turn271search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

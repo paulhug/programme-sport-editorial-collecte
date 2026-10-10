@@ -1,12 +1,12 @@
 {
   "lot": "002",
   "scope": "batch",
-  "total_candidates": 139,
-  "total_rejected_duplicates": 18,
+  "total_candidates": 319,
+  "total_rejected_duplicates": 26,
   "status": "CANDIDATS_NON_INTEGRES",
   "candidates": 5,
   "sources_with_candidates": 2,
-  "source_manifest_entries": 92,
+  "source_manifest_entries": 188,
   "media": {
     "CINEMA": 4,
     "SERIES": 1
@@ -161,6 +161,95 @@
       "observed": "2026-10-10",
       "reason": "Page ouverte mais refus d’accès affiché ; aucune preuve de citation confirmée sur cette URL.",
       "retry_after": null
+    },
+    {
+      "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202206/202206_12_en.html",
+      "status": "403",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn149view0",
+      "reason": "Haiku seulement disponible en résultat de recherche ; pas de nouveau candidat confirmé, aucune nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://docent.asia.si.edu/wp-content/uploads/Arts-of-Japan.pdf",
+      "status": "authentication_redirect",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn149view1",
+      "reason": "Redirection vers authentification ; collecte arrêtée pour cette URL sans contournement.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.cultura.gob.es/cultura/areas/archivos/mc/centros/cida/4-difusion-cooperacion/4-1-guias-de-lectura/escritoras/campoamor-clara",
+      "status": "internal_error",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn151view0",
+      "reason": "Ouverture non aboutie ; autre témoin universitaire examiné, pas de nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.grace.umd.edu/~jklumpp/ARD/MilkSpeech.pdf",
+      "status": "internal_error",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn151view2",
+      "reason": "Ouverture non aboutie ; autre édition universitaire datée 1977 utilisée, versions non confondues.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.fifa.com/pt/news/articles/morre-zagallo-homenagem-fifa",
+      "status": "content_missing",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn160view1",
+      "reason": "Page ouverte sans texte exploitable ; pas de preuve textuelle revendiquée, aucune nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.townsandcountrymag.com/leisure/arts-and-culture/a73346438/miss-piggy-interview-2026/",
+      "status": "timeout",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn171view1",
+      "reason": "Ouverture expirée ; source reportée sans nouvelle tentative, aucune preuve confirmée.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www1.rfi.fr/actufr/articles/048/article_25500.asp",
+      "status": "502",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn204view0",
+      "reason": "Entretien seulement visible en résultat de recherche ; aucun candidat confirmé sur cette URL, source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://ew.com/brooklyn-nine-nine-cast-creatives-tear-up-remembering-andre-braugher-12164808",
+      "status": "internal_error",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn226view0",
+      "reason": "Nouvelle ouverture de la piste non aboutie ; attribution de la courte phrase non établie, pas de candidat.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.pbs.org/wnet/americanmasters/she-was-no-angel-8-mae-west-quotes-that-will-get-your-blood-flowing/15059/",
+      "status": "403",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn230view1",
+      "reason": "Source reportée sans nouvelle tentative ; pas de candidat.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.comedie-francaise.fr/fr/evenements/la-seule-certitude-que-jai-cest-detre-dans-le-doute18-19",
+      "status": "redirect_without_evidence",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn242view1",
+      "reason": "Redirection vers recherche générale ; le titre trouvé n’est pas une preuve de réplique.",
+      "retry_after": null
+    },
+    {
+      "url": null,
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "403 observé sur turn256view2 ; URL exacte non recopiée. Relecture de la référence renvoie une erreur interne, aucune preuve acquise.",
+      "retrieval_ref": "turn256view2",
+      "retry_after": null,
+      "title": "Roots — Poetry Society"
     }
   ],
   "official_snapshot": {

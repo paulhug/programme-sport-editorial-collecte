@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "fela-handel-guardian",
+    "url": "https://www.theguardian.com/music/musicblog/2014/sep/05/fela-kuti-africas-answer-to-handel",
+    "title": "Fela Kuti — Africa’s answer to Handel",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:43:31.800635Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn264view0",
+    "note": "Souvenir rétrospectif du journaliste ; métadonnées biographiques de la page ne sont pas reprises."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4908b0e056eea4ac6837c7a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4908b0e056eea4ac6837c7a6/text_witness",
+      "excerpt_sha256": "2890875c123afd01aa218497c3e4b3acbfe03672b6b5bbe863935b1b86fb0786"
+    }
+  ]
+}

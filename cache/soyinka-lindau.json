@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "soyinka-lindau",
+    "url": "https://www.lindau-nobel.org/interview-wole-soyinka/",
+    "title": "Interview: Wole Soyinka — Lindau",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:41:47.959368Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn252view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0bd29b4d877652f97056bd57",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0bd29b4d877652f97056bd57/text_witness",
+      "excerpt_sha256": "5b270c2acc3b52cb61528cdda78d1bdbfffc763deeac69c45cb210e28345dc6c"
+    },
+    {
+      "candidate_id": "w2-1f92168382341c4cff3422cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f92168382341c4cff3422cb/text_witness",
+      "excerpt_sha256": "a14d4a7f840e6c38620fd3586259c13fd0378350833c376a11278f1fb7bb3c20"
+    }
+  ]
+}

@@ -1180,5 +1180,89 @@
     "processed": [
       "25ba88cd625bde667e9f0c16bb9a85eacaaafcab4031a449ea59cac2d9fa501e"
     ]
+  },
+  "soyinka-lindau": {
+    "quoted_words": 17,
+    "processed": [
+      "eea6c4cd9353befdb61cfd81f37d5e32b5225b0e51a7b2b3260b628060ecb2af",
+      "7ceab20a18e5fa0f03cd02c3b9a4538e6f2cae9ea971002d01581197b3e706a3"
+    ]
+  },
+  "miyazaki-midnight": {
+    "quoted_words": 17,
+    "processed": [
+      "3bd77e1fb993aea924c07b550b961433d574cbebea823dd49fd607b7cbf3a582",
+      "47cc95f475740695b3f917d4d496e24acdd611f1dfc3071f6a5cbc5d9f7b8d81"
+    ]
+  },
+  "miyazaki-guardian2005": {
+    "quoted_words": 10,
+    "processed": [
+      "632e51d2adc1f9dbb69b2c3095c993d6d826e148a94e76bea5267a204292daf5",
+      "b424d34a14d25522c69e39c6ee9b4c776b5227d0aab0fb283c051c497afb9197"
+    ]
+  },
+  "focus-dazed": {
+    "quoted_words": 19,
+    "processed": [
+      "69de92a4cf2840857304af662d69f73015532a28d98fe1f041069db83ca501e5",
+      "649d6f56b1d82dbab405cbeb5c5dab4b923414038b7408435fca8096632ecfb5",
+      "cb98f1431c44662e5c5799abf3cda4a3be951378221a8af7b5554892d7552603"
+    ]
+  },
+  "nina-guardian1985": {
+    "quoted_words": 20,
+    "processed": [
+      "db5bf17a4cd9721ec1001f8485d4686a5ebbc42582a2c2af596d4629923d6909",
+      "7f71a745b7a19243016acd66c011557250f36f877be51317fe6f93d6e5605994"
+    ]
+  },
+  "calvino-pr": {
+    "quoted_words": 23,
+    "processed": [
+      "b914f398fc10f340cc24d0f1a22e83602ddcb31849513669960d4f3a691fbdd7",
+      "0a41873ab16dbc6a4b4c1ec5d2c3737e1cfa529e4daeb263f1cf4f94d8a8b4ef"
+    ]
+  },
+  "georgebest-karate": {
+    "quoted_words": 12,
+    "processed": [
+      "b2bd763e526e070110ce8811d7779e5d4e852bbc8513c5fe40e0f91b731347b4"
+    ]
+  },
+  "fela-handel-guardian": {
+    "quoted_words": 13,
+    "processed": [
+      "726e6512fcd3402e4419652b6fb5990bffb5000506d031791a4d3ac1979254df"
+    ]
+  },
+  "youssou-spin2025": {
+    "quoted_words": 12,
+    "processed": [
+      "dc8a1647f019909329cb45c2735ede24b426d4c6b1124533fb688dccee15da36",
+      "e37e8d52c71eac736e2a9918f2018caae5f08cba5e4b38f12f9d76dd28f56d04"
+    ]
+  },
+  "makeba-npr2006": {
+    "quoted_words": 20,
+    "processed": [
+      "b1719bd8b2f2c986e0d08010114ead8c4d1a76354e8563eed14deee77a61edd4",
+      "82a7ab0631317994b6c531b96b1eac632de8df4d20bba9a9754bd2e5a43d84fb"
+    ]
+  },
+  "guardian-kermit-fozzie-2022": {
+    "quoted_words": 20,
+    "processed": [
+      "fa4aff2803f00e5e50150e88d2fd1732e42c5e50d4f3ccee184f781be9608597",
+      "88bbe1e81c197926b01599cafe2c26bdf11ab044548ad761bb2af8577ce55fb4",
+      "67240171c8a1eedfa85346ec00c3055de7687bbcd2ab92bd29efc903ecf5058a"
+    ]
+  },
+  "radiofrance-tati-coupes-1977": {
+    "quoted_words": 19,
+    "processed": [
+      "7d55b7096a1659f5056621afffc8aca1580e6d615bf49b448ade9967ba50a3e1",
+      "7bac50cbd667485f5e227640db7247147d718e4551d02778944435edee695162"
+    ]
   }
 }

@@ -1,0 +1,33 @@
+{
+  "cycle": 56,
+  "query": "La Cité de la peur répliques",
+  "collected_at": "2026-10-10T20:41:40.491Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "73 citations de La cité de la peur (Film) - Kaakook",
+      "url": "https://www.kaakook.fr/film-109",
+      "retrieval_ref": "turn253search0",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    },
+    {
+      "title": "La Cité de la peur (film, 1994) — Wikipédia",
+      "url": "https://fr.wikipedia.org/wiki/La_Cit%C3%A9_de_la_peur_%28film%2C_1994%29",
+      "retrieval_ref": "turn254view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Non, tu bluffles, Cattoni !",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

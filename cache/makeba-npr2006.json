@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "makeba-npr2006",
+    "url": "https://www.vpm.org/npr-news/2008-11-10/remembering-miriam-makeba-mama-africa/",
+    "title": "Remembering Miriam Makeba, Mama Africa",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:43:31.800679Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn264view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9093c491353c67a90c0f551f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9093c491353c67a90c0f551f/text_witness",
+      "excerpt_sha256": "af5bd6bbc3d34dd618019a285fa5be1ffefe7d2f69c1600aca057bcee0526cf9"
+    },
+    {
+      "candidate_id": "w2-25ad041b9738d9269bf9165b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25ad041b9738d9269bf9165b/text_witness",
+      "excerpt_sha256": "faf87c14a9b1cec84c01261091d4b6e94b5dc886417e1eec0e64b9e963a75932"
+    }
+  ]
+}

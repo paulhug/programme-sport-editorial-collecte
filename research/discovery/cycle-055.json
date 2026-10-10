@@ -18,8 +18,10 @@
       "work": null,
       "original_language": "und",
       "translation_fr": null,
-      "quote": "When It's Sleepy Time Down South",
-      "verification": "opened_text_fragment_pending_review"
+      "quote": null,
+      "verification": "opened_metadata_only",
+      "review_disposition": "discarded_non_quote",
+      "review_note": "Titre de morceau dans la liste des pistes ; aucune parole d’entretien extraite. Contrôlé turn261view1/2."
     },
     {
       "title": "Louis Armstrong interview, fifth hour - UNT Digital Library",
@@ -31,8 +33,10 @@
       "work": null,
       "original_language": "und",
       "translation_fr": null,
-      "quote": "Struttin' with Some Barbecue",
-      "verification": "opened_text_fragment_pending_review"
+      "quote": null,
+      "verification": "opened_metadata_only",
+      "review_disposition": "discarded_non_quote",
+      "review_note": "Titre de morceau dans la liste des pistes ; aucune parole d’entretien extraite. Contrôlé turn261view1/2."
     }
   ],
   "limits": []

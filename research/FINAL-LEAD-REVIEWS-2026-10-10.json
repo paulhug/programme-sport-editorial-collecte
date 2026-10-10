@@ -1,0 +1,104 @@
+[
+  {
+    "cycle": 10,
+    "url": "https://www.moviequotes.com/s-movie/the-muppet-christmas-carol/",
+    "verification": "opened_metadata_only",
+    "note": "Titre du film, pas une réplique."
+  },
+  {
+    "cycle": 13,
+    "url": "https://en.wikiquote.org/wiki/Derry_Girls",
+    "verification": "opened_metadata_only",
+    "note": "Titre de chanson dans une réplique ; pas un propos complet attribuable."
+  },
+  {
+    "cycle": 16,
+    "url": "https://mediaburn.org/videos/tom-waits-interview/",
+    "verification": "opened_metadata_only",
+    "note": "Légende d’un enregistrement, pas une phrase de l’entretien."
+  },
+  {
+    "cycle": 20,
+    "url": "https://www.allocine.fr/video/player_gen_cmedia%3D19563386%26cfilm%3D28537.html",
+    "verification": "opened_metadata_only",
+    "note": "Titre du film, pas une réplique."
+  },
+  {
+    "cycle": 22,
+    "url": "https://uia-foundation.org/wp-content/el-bordo/06/Galeano.php",
+    "verification": "opened_metadata_only",
+    "note": "Message d’accès seulement ; corps documentaire indisponible, pas de citation admise."
+  },
+  {
+    "cycle": 23,
+    "url": "https://www.ursulakleguin.com/speeches",
+    "verification": "opened_metadata_only",
+    "note": "Libellé de lien avec balisage de recherche, pas une phrase du discours."
+  },
+  {
+    "cycle": 38,
+    "url": "https://fr.wikipedia.org/wiki/Les_Tontons_flingueurs",
+    "verification": "discarded_metadata_title",
+    "note": "Titre d’article de presse cité dans la page ; aucune réplique attestée."
+  },
+  {
+    "cycle": 40,
+    "url": "https://www.iespolitecnico.es/wp-content/uploads/2020/12/Padre-Nuestro.pdf",
+    "verification": "opened_metadata_only",
+    "note": "Le fragment est un titre de recueil dans la biographie, PDF p2 L42, pas un vers ni une déclaration."
+  },
+  {
+    "cycle": 42,
+    "url": "https://en.wikiquote.org/wiki/Batman%3A_The_Animated_Series",
+    "verification": "opened_metadata_only",
+    "note": "La phrase figure dans l’entretien de Paul Dini (L2286) comme exemple hypothétique d’angoisse de Superman ; ce n’est pas une réplique identifiée de la série Batman."
+  },
+  {
+    "cycle": 43,
+    "url": "https://www.vogue.co.uk/article/venus-williams-interview-wimbledon-2026",
+    "verification": "discarded_metadata_title",
+    "note": "Titre d’entretien ; pas de réplique vérifiée."
+  },
+  {
+    "cycle": 46,
+    "url": "https://en.wikiquote.org/wiki/Grim_Fandango",
+    "verification": "opened_metadata_only",
+    "note": "Titre fictif d’un manuel de vente mentionné par Manny, L157 ; conservé comme métadonnée de piste, pas comme réplique autonome."
+  },
+  {
+    "cycle": 47,
+    "url": "https://www.gutenberg.org/cache/epub/24262/pg24262-images.html",
+    "verification": "opened_metadata_only",
+    "note": "Fragment du pied de page de Project Gutenberg sur les dons ; pas un vers de Pessoa."
+  },
+  {
+    "cycle": 52,
+    "url": "https://www.vogue.com/article/bjork-mugler-miguel-castro-freitas-10-04-2026",
+    "verification": "discarded_metadata_title",
+    "note": "Intitulé de morceaux/remix dans une liste ; pas de citation attestée."
+  },
+  {
+    "cycle": 54,
+    "url": "https://www.tswkarate.com/An-Interview-with-George-Best/",
+    "verification": "opened_text_fragment_pending_review",
+    "note": "Homonyme : karatéka George Best, pas le footballeur. Fragment de devise, pas création personnelle établie ; reste piste non candidate."
+  },
+  {
+    "cycle": 55,
+    "url": "https://digital.library.unt.edu/ark%3A/67531/metadc790430/",
+    "verification": "opened_metadata_only",
+    "note": "Titre de morceau dans la liste des pistes ; aucune parole d’entretien extraite. Contrôlé turn261view1/2."
+  },
+  {
+    "cycle": 55,
+    "url": "https://digital.library.unt.edu/ark%3A/67531/metadc790429/",
+    "verification": "opened_metadata_only",
+    "note": "Titre de morceau dans la liste des pistes ; aucune parole d’entretien extraite. Contrôlé turn261view1/2."
+  },
+  {
+    "cycle": 57,
+    "url": "https://burningforsuccess.com/night-in-the-woods-quotes/",
+    "verification": "discarded_metadata_title",
+    "note": "Titre du jeu, pas une réplique attestée."
+  }
+]

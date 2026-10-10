@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "guardian-kermit-fozzie-2022",
+    "url": "https://www.theguardian.com/film/2022/dec/15/kermit-and-fozzie-id-like-to-try-the-great-british-bake-off-especially-if-it-was-custard-pies",
+    "title": "Kermit and Fozzie — entretien fictif, Rich Pelley",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:45:29.679232Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn268view0",
+    "note": "Entretien construit avec des personnages ; aucune attribution à un interprète."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6dfc0a37581819a35a7d399a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6dfc0a37581819a35a7d399a/text_witness",
+      "excerpt_sha256": "55c1a41e69fedef8d0d1fde4aa868b42872ce91332b5a39b41c04f84a6aed083"
+    },
+    {
+      "candidate_id": "w2-e8eefb757a9501f610abd4ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e8eefb757a9501f610abd4ac/text_witness",
+      "excerpt_sha256": "21d0eca0aff11776d1908588d0709b9f406f7574045c11ae9c5dd487527af479"
+    },
+    {
+      "candidate_id": "w2-2d5afc060610d2d70a9983a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d5afc060610d2d70a9983a6/text_witness",
+      "excerpt_sha256": "4522a51b8b19d2b5888f58f9a436e64ff632978f3fd13e40cf855df802d61503"
+    }
+  ]
+}

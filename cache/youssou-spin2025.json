@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "youssou-spin2025",
+    "url": "https://www.spinmagazine.com/2025/04/the-spin-interview-youssou-ndour/",
+    "title": "The SPIN Interview: Youssou N’Dour",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T20:43:31.800666Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn264view1",
+    "note": "Entretien en anglais et français ; Patrick Tucker traduit au besoin, langue de chaque phrase non distinguée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ca43e87a90fc3fee5737f872",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca43e87a90fc3fee5737f872/text_witness",
+      "excerpt_sha256": "95814cfaea357332cd1d2d0ad73fbd5c201e70599241d51899e50df3eaeef5e4"
+    },
+    {
+      "candidate_id": "w2-6c3166f3b79b74d9c6a4fc80",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c3166f3b79b74d9c6a4fc80/text_witness",
+      "excerpt_sha256": "e89cfcadc891ab51521b378ac538f07cc13cde8964e8744aab2d79a1c983a33f"
+    }
+  ]
+}

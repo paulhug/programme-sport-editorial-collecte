@@ -1,12 +1,12 @@
 {
   "lot": "041",
   "scope": "batch",
-  "total_candidates": 232,
-  "total_rejected_duplicates": 25,
+  "total_candidates": 319,
+  "total_rejected_duplicates": 26,
   "status": "CANDIDATS_NON_INTEGRES",
   "candidates": 5,
   "sources_with_candidates": 2,
-  "source_manifest_entries": 144,
+  "source_manifest_entries": 188,
   "media": {
     "REPORTED_REMARK": 2,
     "INTERVIEW": 3
@@ -210,6 +210,47 @@
       "retrieval_ref": "turn171view1",
       "reason": "Ouverture expirée ; source reportée sans nouvelle tentative, aucune preuve confirmée.",
       "retry_after": null
+    },
+    {
+      "url": "https://www1.rfi.fr/actufr/articles/048/article_25500.asp",
+      "status": "502",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn204view0",
+      "reason": "Entretien seulement visible en résultat de recherche ; aucun candidat confirmé sur cette URL, source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://ew.com/brooklyn-nine-nine-cast-creatives-tear-up-remembering-andre-braugher-12164808",
+      "status": "internal_error",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn226view0",
+      "reason": "Nouvelle ouverture de la piste non aboutie ; attribution de la courte phrase non établie, pas de candidat.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.pbs.org/wnet/americanmasters/she-was-no-angel-8-mae-west-quotes-that-will-get-your-blood-flowing/15059/",
+      "status": "403",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn230view1",
+      "reason": "Source reportée sans nouvelle tentative ; pas de candidat.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.comedie-francaise.fr/fr/evenements/la-seule-certitude-que-jai-cest-detre-dans-le-doute18-19",
+      "status": "redirect_without_evidence",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn242view1",
+      "reason": "Redirection vers recherche générale ; le titre trouvé n’est pas une preuve de réplique.",
+      "retry_after": null
+    },
+    {
+      "url": null,
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "403 observé sur turn256view2 ; URL exacte non recopiée. Relecture de la référence renvoie une erreur interne, aucune preuve acquise.",
+      "retrieval_ref": "turn256view2",
+      "retry_after": null,
+      "title": "Roots — Poetry Society"
     }
   ],
   "official_snapshot": {
