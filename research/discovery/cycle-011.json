@@ -1,0 +1,27 @@
+{
+  "cycle": 11,
+  "query": "Shaquille O'Neal interview",
+  "collected_at": "2026-10-10T19:54:53.903Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Shaquille O'Neal Explains Why 1996 Was Such a Pivotal Year That Helped Him 'Grow as a Man' (Exclusive)",
+      "url": "https://people.com/shaquille-o-neal-explains-the-year-of-1996-helped-him-grow-as-a-man-exclusive-12033924",
+      "retrieval_ref": "turn75news15",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    },
+    {
+      "title": "Shaquille O’ Neal Is Reveling in His Second Act",
+      "url": "https://www.aarp.org/entertainment/celebrities/shaquille-oneal-lucky-13-interview.html",
+      "retrieval_ref": "turn75search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

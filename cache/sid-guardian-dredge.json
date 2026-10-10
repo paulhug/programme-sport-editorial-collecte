@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "sid-guardian-dredge",
+    "url": "https://www.theguardian.com/technology/2015/feb/27/civilization-sid-meier-interview-starships",
+    "title": "Sid Meier — entretien avec Stuart Dredge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:53:10.819186Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn66view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a30dd6f12e95a6c45d827a79",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a30dd6f12e95a6c45d827a79/text_witness",
+      "excerpt_sha256": "9a3dec74777aa73d4550515606206f613273a7a87db88d2e1b62821a69ceda1c"
+    }
+  ]
+}

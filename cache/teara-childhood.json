@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "teara-childhood",
+    "url": "https://teara.govt.nz/en/nga-tamariki-maori-childhoods/print",
+    "title": "Ngā tamariki — Te Ara",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:56:29.863111Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn79view0",
+    "note": "Témoin encyclopédique ; licence CC BY-NC 4.0 NZ signalée par le site. Les auteurs de la notice ne sont pas les auteurs des proverbes."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5212cfca3836a537bb70812b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5212cfca3836a537bb70812b/text_witness",
+      "excerpt_sha256": "8ee1567dea6fb1443300c3300b79b717ab8b512a68c96c00e58ba77aa6538954"
+    },
+    {
+      "candidate_id": "w2-f4830310bd440d7a47b5c44f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f4830310bd440d7a47b5c44f/text_witness",
+      "excerpt_sha256": "6a008ff91683d79b370467c584ed95f128340955d3c626c6c683ee7fb8502097"
+    }
+  ]
+}

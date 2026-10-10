@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "muppet-christmas-moviequotes",
+    "url": "https://www.moviequotes.com/s-movie/the-muppet-christmas-carol/",
+    "title": "The Muppet Christmas Carol — MovieQuotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:57:13.226793Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn81view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8b257f0284ba4fc2ce6b28e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8b257f0284ba4fc2ce6b28e2/text_witness",
+      "excerpt_sha256": "1fddb572286108b890fb8f9431cc367a6a670e3839bfea06c84d932b38294c7c"
+    },
+    {
+      "candidate_id": "w2-f2e011d67082e2e12f0dfba3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2e011d67082e2e12f0dfba3/text_witness",
+      "excerpt_sha256": "1498edd2494865caed416befc21046f780970c83be6b9ff93698dab69684cde0"
+    }
+  ]
+}

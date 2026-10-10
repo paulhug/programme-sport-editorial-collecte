@@ -1,0 +1,33 @@
+{
+  "cycle": 9,
+  "query": "Jacques Brel entretien",
+  "collected_at": "2026-10-10T19:52:53.902Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Notice bibliographique Radioscopie / Jacques Chancel, interview ; Jacques Chancel, Jacques Brel, participants | Accueil | Catalogue général | BnF- Bibliothèque nationale de France",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb383113666",
+      "retrieval_ref": "turn69view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "Notice bibliographique Radioscopie [de Jacques Brel avec Jacques Chancel] | Accueil | Catalogue général | BnF- Bibliothèque nationale de France",
+      "url": "https://catalogue.bnf.fr/ark%3A/12148/cb42028248n",
+      "retrieval_ref": "turn68search2",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

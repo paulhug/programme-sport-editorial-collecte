@@ -1,0 +1,39 @@
+{
+  "cycle": 12,
+  "query": "Carl Sagan interview",
+  "collected_at": "2026-10-10T19:56:03.896Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Carl Sagan | Psychology Today",
+      "url": "https://www.psychologytoday.com/us/articles/199601/carl-sagan",
+      "retrieval_ref": "turn78view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    },
+    {
+      "title": "NOVA Online/Kidnapped by UFOs/Carl Sagan",
+      "url": "https://www.pbs.org/wgbh/nova/aliens/carlsagan.html",
+      "retrieval_ref": "turn78view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

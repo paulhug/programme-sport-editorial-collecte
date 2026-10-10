@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "sagan-nova-aliens",
+    "url": "https://www.pbs.org/wgbh/nova/aliens/carlsagan.html",
+    "title": "NOVA — Interview With Carl Sagan",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:57:13.226785Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn81view0",
+    "note": "Transcription institutionnelle d’entretien ; copyright de page 1996, date de captation non indiquée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d68d71c55579794dae251410",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d68d71c55579794dae251410/text_witness",
+      "excerpt_sha256": "2356392eff81a9569300038ffdb365d4eca7618a00a31383a2cc7a45726c4e8c"
+    },
+    {
+      "candidate_id": "w2-4d0460b205092e9d1a749a58",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d0460b205092e9d1a749a58/text_witness",
+      "excerpt_sha256": "0ca589f02433f571101223551cfe255b524d4a9a866da20c3a2b9bda9044eedd"
+    }
+  ]
+}

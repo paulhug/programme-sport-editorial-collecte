@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "hopper-usni-profile",
+    "url": "https://www.usni.org/magazines/naval-history-magazine/1992/september/profile-grace-murray-hopper",
+    "title": "In Profile — Grace Murray Hopper, Naval History Magazine",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:49:31.045093Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn52view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a19ab4a344ca791f1b630b56",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a19ab4a344ca791f1b630b56/text_witness",
+      "excerpt_sha256": "ee17c13d3c81b4ab23866f207e12b5fd22c1894d8b9a778a7d639f8616d3da81"
+    },
+    {
+      "candidate_id": "w2-6539ddb5a16ceffa5461a9a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6539ddb5a16ceffa5461a9a7/text_witness",
+      "excerpt_sha256": "434b5ea6967af22b02948cace4ca2d706b8b4580887c609a0152a96330056675"
+    }
+  ]
+}

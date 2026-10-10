@@ -1,0 +1,36 @@
+{
+  "cycle": 1,
+  "query": "Akira Kurosawa interview funny",
+  "collected_at": "2026-10-10T19:43:33.944Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "sources": [
+    {
+      "title": "Ben Affleck Talks AI, Mortality, and Why He’s Clocking in at a 9 to 5 Office Job | GQ",
+      "url": "https://www.gq.com/story/ben-affleck-one-more-question",
+      "retrieval_ref": "turn43view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only",
+      "extraction_note": "Fragment écarté par le contrôle conservateur : longueur ou délimitation."
+    },
+    {
+      "title": "\"Je suis resté pétrifié\" : quand Akira Kurosawa raconte sa toute première rencontre avec la légende Toshirô Mifune - Actus Ciné - AlloCiné",
+      "url": "https://www.allocine.fr/article/fichearticle_gen_carticle%3D1000201453.html",
+      "retrieval_ref": "turn43view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Je suis resté pétrifié",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "bojack-moviequotes",
+    "url": "https://www.moviequotes.com/s-tv-series/bojack-horseman/",
+    "title": "BoJack Horseman — MovieQuotes.com",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:53:10.819158Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn65view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7a800a356fcaa6fd9496f487",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a800a356fcaa6fd9496f487/text_witness",
+      "excerpt_sha256": "cc2e1a53ef525c7d97dfc132789026fe3933e446c65ebf3b025fd00bdeb688d5"
+    }
+  ]
+}

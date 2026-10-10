@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "hibbs-mactutor-preface",
+    "url": "https://mathshistory.st-andrews.ac.uk/Extras/Feynman_joking/",
+    "title": "Albert R. Hibbs — introduction à Surely You’re Joking, Mr. Feynman!",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:49:31.045101Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn52view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8b5f28aa6959bff0e85fbbed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8b5f28aa6959bff0e85fbbed/text_witness",
+      "excerpt_sha256": "7128e5cae82e4c1461203f74ef28e6be6e4eec4d5ef23bd201aaf9833a7e7259"
+    }
+  ]
+}

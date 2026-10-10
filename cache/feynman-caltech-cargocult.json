@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "feynman-caltech-cargocult",
+    "url": "https://calteches.library.caltech.edu/51/2/CargoCult.htm?cid=71373971742",
+    "title": "Cargo Cult Science — Richard P. Feynman, Caltech 1974",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:49:31.045068Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn55view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-64814e4c86fccafd36cead67",
+      "excerpt_pointer": "data/candidates.jsonl#w2-64814e4c86fccafd36cead67/text_witness",
+      "excerpt_sha256": "f34696303ae12a020cd6c18cfe7a20b1d6ce42705bbafa249b4ac927ac219d9b"
+    },
+    {
+      "candidate_id": "w2-a124e7cae6024c4b83c703fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a124e7cae6024c4b83c703fc/text_witness",
+      "excerpt_sha256": "30b901a495fe5c151a42ba6d7083d8724450ae7ffae0ca81b3f9315b73764353"
+    }
+  ]
+}

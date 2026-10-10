@@ -1,0 +1,35 @@
+{
+  "cycle": 2,
+  "query": "Agnès Varda interview cats",
+  "collected_at": "2026-10-10T19:44:33.946Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "sources": [
+    {
+      "title": "Mort d'Agnès Varda : \"C'était la vieille tante excentrique qu'on adorait\" | France Culture",
+      "url": "https://www.radiofrance.fr/franceculture/mort-d-agnes-varda-c-etait-la-vieille-tante-excentrique-qu-on-adorait-6895945",
+      "retrieval_ref": "turn46view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "C'était la vieille tante excentrique qu'on adorait",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "At home (and away) with Agnès Varda | Sight and Sound",
+      "url": "https://www.bfi.org.uk/sight-and-sound/interviews/home-away-with-agnes-varda",
+      "retrieval_ref": "turn46view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "I believe very much in transmission,",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

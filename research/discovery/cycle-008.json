@@ -1,0 +1,26 @@
+{
+  "cycle": 8,
+  "query": "Māori whakatauki museum",
+  "collected_at": "2026-10-10T19:51:53.901Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Te Reo Māori Whakataukī",
+      "url": "https://whakatauki.learn.maori.nz/index.php",
+      "retrieval_ref": "turn64view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only"
+    }
+  ],
+  "limits": []
+}

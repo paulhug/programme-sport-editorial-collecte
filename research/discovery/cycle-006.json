@@ -1,0 +1,33 @@
+{
+  "cycle": 6,
+  "query": "Bojack Horseman quotes",
+  "collected_at": "2026-10-10T19:49:53.899Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "BoJack Horseman Quotes, TV Series quotes – Movie Quotes .com",
+      "url": "https://www.moviequotes.com/s-tv-series/bojack-horseman/",
+      "retrieval_ref": "turn60view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Everybody deserves to be loved.",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "BoJack Horseman (TV Series 2014–2020) - Quotes - IMDb",
+      "url": "https://www.imdb.com/title/tt3398228/quotes/",
+      "retrieval_ref": "turn59search1",
+      "access": "retrieval_error_or_unparsed",
+      "quote": null
+    }
+  ],
+  "limits": []
+}

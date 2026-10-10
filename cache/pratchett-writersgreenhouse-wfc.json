@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pratchett-writersgreenhouse-wfc",
+    "url": "https://blog.thewritersgreenhouse.co.uk/2013/11/sir-terry-pratchett-in-conversation.html",
+    "title": "Sir Terry Pratchett in conversation — World Fantasy Convention 2013",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:50:00.174027Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn56view0",
+    "note": "Compte rendu de présence ; voir réserve de transcription au paragraphe final."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f9bb46bf03e6ab339bf616a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f9bb46bf03e6ab339bf616a6/text_witness",
+      "excerpt_sha256": "b7af5d479b20d45957c9f2349385aeb34f9ba65a5eea76df102c7b19e190346e"
+    },
+    {
+      "candidate_id": "w2-85ac9ce0e38d62a163d1ea4e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-85ac9ce0e38d62a163d1ea4e/text_witness",
+      "excerpt_sha256": "059b871882a1f5f1966da82fd7581d97aab3cbc9ac4b3016a0dd8ad5f0c7ee0a"
+    }
+  ]
+}

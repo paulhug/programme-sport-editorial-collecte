@@ -1,0 +1,22 @@
+{
+  "cycle": 3,
+  "query": "Buster Keaton interview comedy",
+  "collected_at": "2026-10-10T19:45:33.947Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "sources": [
+    {
+      "title": "The Guardian Interview at the NFT with Richard Lester – part one | Movies | The Guardian",
+      "url": "https://www.theguardian.com/film/1999/nov/08/guardianinterviewsatbfisouthbank3",
+      "retrieval_ref": "turn50view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Do I have a choice?",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

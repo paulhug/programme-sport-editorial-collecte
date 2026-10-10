@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "pratchett-wilkins-wfc-secondary",
+    "url": "https://blog.thewritersgreenhouse.co.uk/2013/11/sir-terry-pratchett-in-conversation.html",
+    "title": "Terry Pratchett cité par Rob Wilkins au WFC 2013",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:50:00.174052Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn56view0",
+    "note": "Citation de Pratchett rapportée par son assistant devant la témoin."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ba25491d8b32d81c2dc2dc48",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba25491d8b32d81c2dc2dc48/text_witness",
+      "excerpt_sha256": "5314269a3ebfb32babcf4686e0209f099fd846806bb798fa6dc0c40d11f24a1f"
+    }
+  ]
+}

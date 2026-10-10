@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "godard-varda-bfi-trilling",
+    "url": "https://www.bfi.org.uk/sight-and-sound/interviews/home-away-with-agnes-varda",
+    "title": "Godard cité par Agnès Varda dans son entretien avec Daniel Trilling",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:46:00.457897Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn48view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-30978ceda40a30b560dda1ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-30978ceda40a30b560dda1ea/text_witness",
+      "excerpt_sha256": "5741760dd7b160083804f802b881b7cf474d360b1c7e5190b8dc41b6b521340f"
+    }
+  ]
+}

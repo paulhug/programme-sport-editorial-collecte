@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "sid-ars-firaxicon-2014",
+    "url": "https://arstechnica.com/gaming/2014/10/the-road-to-civilization-a-conversation-with-sid-meier/",
+    "title": "Sid Meier — conversation à Firaxicon, compte rendu de Kyle Orland",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:53:10.819193Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn66view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-628076fcdd59a881d6737b90",
+      "excerpt_pointer": "data/candidates.jsonl#w2-628076fcdd59a881d6737b90/text_witness",
+      "excerpt_sha256": "1b467508140bdbd85a9b77754d457f94c844bfd27ad69089a7ea9d76de0954a7"
+    },
+    {
+      "candidate_id": "w2-390b23df8081b4398a98567e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-390b23df8081b4398a98567e/text_witness",
+      "excerpt_sha256": "bb4a03a52747b8a153ada491488ea8917cc7fedcf3232262bac542940843d1d9"
+    }
+  ]
+}

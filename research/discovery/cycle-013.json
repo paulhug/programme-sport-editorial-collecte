@@ -1,0 +1,39 @@
+{
+  "cycle": 13,
+  "query": "Derry Girls quotes",
+  "collected_at": "2026-10-10T19:57:03.898Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "requests": [
+    "search2",
+    "open_batch"
+  ],
+  "sources": [
+    {
+      "title": "Derry Girls - Wikiquote",
+      "url": "https://en.wikiquote.org/wiki/Derry_Girls",
+      "retrieval_ref": "turn83view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Let’s Talk About Sex",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "Best Derry Girls quotes: The funniest lines from Derry Girls | What to Watch",
+      "url": "https://www.whattowatch.com/features/best-derry-girls-quotes-the-funniest-lines-from-the-comedy",
+      "retrieval_ref": "turn83view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "Macaulay Culkin might be divorcing his parents",
+      "verification": "opened_text_fragment_pending_review"
+    }
+  ],
+  "limits": []
+}

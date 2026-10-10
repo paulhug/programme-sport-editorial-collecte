@@ -350,5 +350,116 @@
     "processed": [
       "a23e48bc10e44dda0f7bb6d4cfa0ee9ff861875666bdd8a64ee52fa3230d11cf"
     ]
+  },
+  "affleck-gq-baron-2026": {
+    "quoted_words": 8,
+    "processed": [
+      "5c91ee13c5351a1bbb8f6993244794dadb345df0830a8111ad3dea2d14603d11"
+    ]
+  },
+  "mifune-allocine-audition": {
+    "quoted_words": 16,
+    "processed": [
+      "e8c9a9e0ed2ddfb8135460040aa3d5e9263cf878275529e9bf18f87bebc331c4"
+    ]
+  },
+  "varda-bfi-trilling": {
+    "quoted_words": 5,
+    "processed": [
+      "580f3d0d5db9e720496d6ef299be47fd9fbef8a60c84a6bda6b99194cb79c0c9"
+    ]
+  },
+  "godard-varda-bfi-trilling": {
+    "quoted_words": 8,
+    "processed": [
+      "ec69772d69cee15ec4621441440aee170cd77e074acf7bab80731359af7d0d0c"
+    ]
+  },
+  "feynman-caltech-cargocult": {
+    "quoted_words": 19,
+    "processed": [
+      "fd50d4d9d73c9b98cbf3ad052a8188b8c85aae68d5f942c3c9ecc2b82c0c2845",
+      "c40434bf2324cf76c84a890f799f76f13862dad80c8928ba9fa00ee431a71da8"
+    ]
+  },
+  "hopper-usni-profile": {
+    "quoted_words": 18,
+    "processed": [
+      "603dbe89ed6485ae5db67488d2abe6bd442d85ac343901bec17b9bca07bcccde",
+      "9c335d8414f0bec95ed4e291605af2a80e22e4d0757d43935b5e47090adabcdb"
+    ]
+  },
+  "hibbs-mactutor-preface": {
+    "quoted_words": 4,
+    "processed": [
+      "13f124a4c69e5ae9a79e8a925c414e575d3a9f29831f6b2601baccc9dad8504c"
+    ]
+  },
+  "pratchett-writersgreenhouse-wfc": {
+    "quoted_words": 16,
+    "processed": [
+      "df96b8ba1f8f0880a080d96bdd7e7c7f3a68b5ec34d4067dd2d5e9b76c35c61c",
+      "d4ddfaec76d07e81c613d4f6d3f16bcfd099a5ce79044a2812d4147a9b66efca"
+    ]
+  },
+  "pratchett-wilkins-wfc-secondary": {
+    "quoted_words": 7,
+    "processed": [
+      "f3559abf36f9423a889d89d82f27483a7b9bfe1820933e7fb03cdcdbb878d0e4"
+    ]
+  },
+  "bojack-moviequotes": {
+    "quoted_words": 15,
+    "processed": [
+      "6a8edcbb64785e7d04459838e70ceee55dc28366fed2ae3eb9fb26654a57cb80"
+    ]
+  },
+  "sid-guardian-dredge": {
+    "quoted_words": 15,
+    "processed": [
+      "01b0dc06bce35a158622dbfb814c7d15118dab3852239ce57f47f0687a655a2f"
+    ]
+  },
+  "sid-ars-firaxicon-2014": {
+    "quoted_words": 15,
+    "processed": [
+      "5ae158923a267e3570d2c28e5f883e6f90ea1318d19358488e77920a3d43f1ad",
+      "9dd5613a0d1cb7ad2b1a7f085a84828967db81f382195ffb43bcad92c7a2e562"
+    ]
+  },
+  "teara-childhood": {
+    "quoted_words": 17,
+    "processed": [
+      "bfdce8b7c7914b1d4dfff6bc74917f9bac403e9539a2b36e092d830c5932cde8",
+      "aef7eb0bccaed094f55b3481658b1753c68afbc4c24e839d54e9d5d24db1efb4"
+    ]
+  },
+  "tepapa-pounamu": {
+    "quoted_words": 5,
+    "processed": [
+      "e1bd3f32d51277f753de73cc8e58722d727008c58aa470baac954781abaa2746"
+    ]
+  },
+  "sagan-psychology-1996": {
+    "quoted_words": 22,
+    "processed": [
+      "b9a948a22f0a9c16cd20f36cb3ff34775a7c0dcbe8c0e017ed2427035a559e7d",
+      "bd9cf0bc8ddd34c698c2bb08162cf9410f9e8dfc79b843fba37a42646bb84de6",
+      "9fb02be68f9b5ce20e2b29e38ea19c9247d897ed05d018752ebf35a31a30ca54"
+    ]
+  },
+  "sagan-nova-aliens": {
+    "quoted_words": 11,
+    "processed": [
+      "6b764d578e24dde5408580ecc291bb06f48cab99080a436025839d4a138e6059",
+      "113fafe8f79b6259817dcd2b08ff8a7c10cb7962b8339d6b23f1dd1349bc9bfd"
+    ]
+  },
+  "muppet-christmas-moviequotes": {
+    "quoted_words": 18,
+    "processed": [
+      "c27bae826eb0f7ecea5ff9a577a058e319ee840d72afe2229aabd39c9a2dc4ed",
+      "66998383ce16273fb18531bbc59d9b2e5c6e65cd6dbd8b91be6a10f6498aefab"
+    ]
   }
 }

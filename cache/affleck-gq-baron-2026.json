@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "affleck-gq-baron-2026",
+    "url": "https://www.gq.com/story/ben-affleck-one-more-question",
+    "title": "Ben Affleck — One More Question, Zach Baron",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:46:00.457856Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn44view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f272ae3ed71057c62f0b39be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f272ae3ed71057c62f0b39be/text_witness",
+      "excerpt_sha256": "a205a2b29d115a7729a260085384cf7c7e1c8759555f9409473df7738337b9ae"
+    }
+  ]
+}

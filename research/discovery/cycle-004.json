@@ -1,0 +1,36 @@
+{
+  "cycle": 4,
+  "query": "Terry Pratchett interview absurd",
+  "collected_at": "2026-10-10T19:46:33.948Z",
+  "status": "PENDING_ATTRIBUTION_REVIEW",
+  "sources": [
+    {
+      "title": "« Délires d’Orphée », de Catherine Dufour : délires de chasseur",
+      "url": "https://www.lemonde.fr/livres/article/2007/10/04/catherine-dufour-delires-de-chasseur_962829_3260.html",
+      "retrieval_ref": "turn54view0",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": "A la manière de…",
+      "verification": "opened_text_fragment_pending_review"
+    },
+    {
+      "title": "The Writers' Greenhouse: Sir Terry Pratchett in conversation: Virtual WCF 2013",
+      "url": "https://blog.thewritersgreenhouse.co.uk/2013/11/sir-terry-pratchett-in-conversation.html",
+      "retrieval_ref": "turn54view1",
+      "access": "opened",
+      "author": null,
+      "character": null,
+      "work": null,
+      "original_language": "und",
+      "translation_fr": null,
+      "quote": null,
+      "verification": "opened_metadata_only",
+      "extraction_note": "Fragment écarté par le contrôle conservateur : longueur ou délimitation."
+    }
+  ],
+  "limits": []
+}
