@@ -1,0 +1,145 @@
+{
+  "lot": null,
+  "scope": "cumulative",
+  "total_candidates": 34,
+  "total_rejected_duplicates": 16,
+  "status": "CANDIDATS_NON_INTEGRES",
+  "candidates": 34,
+  "sources_with_candidates": 23,
+  "source_manifest_entries": 26,
+  "media": {
+    "GAME": 1,
+    "SPEECH": 3,
+    "FILM": 3,
+    "ARTICLE": 3,
+    "SONG": 2,
+    "PLAY": 1,
+    "BOOK": 4,
+    "INTERVIEW": 1,
+    "POEM": 1,
+    "CINEMA": 5,
+    "SERIES": 4,
+    "ANIMATION": 2,
+    "VIDEO_GAMES": 4
+  },
+  "lots": {
+    "001": 19,
+    "002": 5,
+    "003": 10
+  },
+  "distinct_source_urls_with_candidates": 22,
+  "opened_text_proofs": 32,
+  "opened_primary_text_proofs": 18,
+  "opened_secondary_text_proofs": 14,
+  "verification_levels": {
+    "opened_text_match": 32,
+    "opened_metadata_only": 1,
+    "search_snippet_only": 1
+  },
+  "rejected_duplicates": 16,
+  "rejection_reasons": {
+    "official_duplicate": 16
+  },
+  "categories": {
+    "VIDEO_GAMES": 5,
+    "HUMOR": 7,
+    "ABSURD": 3,
+    "SCIENCE": 2,
+    "HISTORY": 3,
+    "CINEMA": 8,
+    "MELANCHOLY": 2,
+    "SPORT": 3,
+    "POP_CULTURE": 2,
+    "MUSIC": 2,
+    "DOUBLE_MEANING": 1,
+    "PHILOSOPHY": 1,
+    "LITERATURE": 7,
+    "NOIR": 1,
+    "SERIES": 4,
+    "ANIMATION": 2
+  },
+  "tones": {
+    "ABSURD": 5,
+    "FUNNY": 10,
+    "CONTEMPLATIVE": 7,
+    "OFFBEAT": 7,
+    "MELANCHOLIC": 2,
+    "IRONIC": 10,
+    "CULTURAL": 1,
+    "MOTIVATING": 1,
+    "DOUBLE_MEANING": 1,
+    "TENDER": 3,
+    "DARK": 10,
+    "PHILOSOPHICAL": 1,
+    "CYNICAL": 2
+  },
+  "witness_languages": {
+    "en": 29,
+    "fr": 5
+  },
+  "original_languages": {
+    "en": 27,
+    "pl": 1,
+    "fr": 5,
+    "ja": 1
+  },
+  "unavailable_originals": [
+    "w2-3eb29e5b7f05c2d0ae53ef8b",
+    "w2-313a4059a78ae1c2d77407dc"
+  ],
+  "near_neighbours": [],
+  "deferred": [
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/lecture/",
+      "status": "access_error",
+      "observed": "2026-10-10",
+      "reason": "Ouverture refusée ; variante print a répondu 403. Aucune tentative supplémentaire prévue dans ce lot.",
+      "alternative": "Chronologie de la Fondation, explicitement secondaire",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/",
+      "status": "access_error",
+      "observed": "2026-10-10",
+      "reason": "Page inaccessible à l’ouverture. Aucun candidat Morrison confirmé.",
+      "retry_after": null
+    },
+    {
+      "url": "https://nmaahc.si.edu/about/news/statement-passing-toni-morrison",
+      "status": "redirect_without_evidence",
+      "observed": "2026-10-10",
+      "reason": "Redirection vers la page générale Smithsonian Visit : la preuve de citation annoncée par la recherche n’y figure pas.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.poetryfoundation.org/poems/42889/hope-is-the-thing-with-feathers-314",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Piste de recherche conservée sans contrôle textuel externe.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.poetrysociety.org/poetry-in-motion/hope-is-the-thing-with-feathers",
+      "status": "502",
+      "observed": "2026-10-10",
+      "reason": "Alternative inaccessible, recherche arrêtée pour ce lot.",
+      "retry_after": null
+    }
+  ],
+  "official_snapshot": {
+    "repository": "paulhug/programme-sport",
+    "branch": "claude/v2-specialized-systems",
+    "commit": "bf21d4a4af682295f9757fc7c4ed0f898c8110db",
+    "files": 43,
+    "count": 3374,
+    "read_only": true
+  },
+  "limits": [
+    "No audio or video watched",
+    "No scan-level comparison",
+    "No legal publication clearance",
+    "Source-page hashes unavailable; stored hashes cover excerpt only",
+    "Exact/subtext dedup only; semantic and translation equivalents need Claude review",
+    "Snapshot dated; Claude may have added candidates since it was read"
+  ]
+}

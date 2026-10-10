@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "goodplace-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Good_Place",
+    "title": "The Good Place — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:30:02.576503Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn23view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8000a698681ac645b10b23a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8000a698681ac645b10b23a4/text_witness",
+      "excerpt_sha256": "54d512834c9c0243cb7bb60c92e0b305e63d1d4c3406a9bd62168bbba601fb3d"
+    },
+    {
+      "candidate_id": "w2-820d5e858cdb2d2d6cfc032b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-820d5e858cdb2d2d6cfc032b/text_witness",
+      "excerpt_sha256": "bed6b59860cbf674c5532515d05775573e04ead07b211bd63a88d110ffb6e1df"
+    },
+    {
+      "candidate_id": "w2-e66a1720cfe5980b5e3f071f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e66a1720cfe5980b5e3f071f/text_witness",
+      "excerpt_sha256": "143b6ddd882ebe52ec9232435fa76bee3a0055bb83f2c4a35560d9c795a8d484"
+    }
+  ]
+}

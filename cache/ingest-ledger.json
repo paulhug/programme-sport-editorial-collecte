@@ -97,5 +97,77 @@
     "processed": [
       "a362d8cc15180a7414bea307f5d80b2b633ce216700e0c687a46c2005862e5b7"
     ]
+  },
+  "sw-newhope-official": {
+    "quoted_words": 23,
+    "processed": [
+      "21f9e59c5e3e747f3a0dece4863bc5cea54eff850793e54058055e4331d1589d",
+      "aa6049a9ee2ae8d665e47b8436c22b07e954d0f9ec07828b0e7df8fff958dfb9",
+      "18bfd05b3639a14035c072bc2c588e502e9f6e1a5da5bdb6de46873d9d8732f7",
+      "fd2fd3b23efe0356e2b58d11c978d8832abfa421e6e261bf8c76cf392e5395e6"
+    ]
+  },
+  "kaamelott-m6-2025": {
+    "quoted_words": 18,
+    "processed": [
+      "1fd63988bdca7b6c4e817e5dd00624e209a725c714f966f3f3697a0d6ec3cb2d",
+      "9710a54f489e6b3ff795264de9ebde7c2d9dbee1e190e100fa8821f34bdff131"
+    ]
+  },
+  "airplane-guardian-2020": {
+    "quoted_words": 20,
+    "processed": [
+      "3c2a401d89153d08b792a16ce4a645c25b1a894e4573a2110f44583273dc9edf",
+      "e101fbcf265a3472b91798b1769ce47743a57cdb8784f9a4bfd1fccaf1428f8e"
+    ]
+  },
+  "zelda-kym-alone": {
+    "quoted_words": 7,
+    "processed": [
+      "c97a5124623e150b0f17b5f5b261c24b9fc221892c025df30faab68d9854049f"
+    ]
+  },
+  "disney-timeless-2016": {
+    "quoted_words": 20,
+    "processed": [
+      "422d09d280cbc5ef1f3b23fda12f6b8d4e381053ab7a7e0e1223cb3c67a6873c",
+      "dc3560cb2da386b5fc746bdb47710fb6bd136740ba5860ce949e6d560e8740f8",
+      "84e9fefa08cdb9a100dbb2eab9232d0bf9c40594f42d11981101ae21a94a49d9"
+    ]
+  },
+  "python-brian-official": {
+    "quoted_words": 18,
+    "processed": [
+      "16a12f344ed198d7a059bfa025aaa72797424368257e413d5911ee563ff50d26",
+      "de7ba6b384569b9be5edaa0b1f7f0c58ee9298cd80ad4ddb8c9d9f26f449019f"
+    ]
+  },
+  "python-pbs-catchphrase": {
+    "quoted_words": 5,
+    "processed": [
+      "ad0c953d3eb22c46b50355371d6085dca52b3e1420e10a6acaee569ff1f8f580"
+    ]
+  },
+  "goodplace-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "02bd9e65816e6e5697237c111d635f4c63ac60822bd6e4015284d69096765d0a",
+      "1c8af09d846eb5f006f2f943cc0fb23a41078a12cbb4f6477fc55fae14d81c19",
+      "00ffbf8643f3b2d3e4d43e6a0b39b4db746a21ab3a4f50db75131d07c282418d"
+    ]
+  },
+  "bioshock-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "a8f0c1d82a1e54bb343c8243eb584c967e7c2a81ff1203c843053411252a2685",
+      "fc6c66004fd83d3c82be3e439a2705498ab4e6dfa89de31a201c19cc4a2edb56"
+    ]
+  },
+  "undertale-asgore-home": {
+    "quoted_words": 16,
+    "processed": [
+      "2dda67edb5c499fe09007f08dbbc1674d0a67ad642146fad7330007513dc1996",
+      "0fec397a6333160b7185c0996a1d96b146b6006c534feb013c7b5add9c8bd1cb"
+    ]
   }
 }

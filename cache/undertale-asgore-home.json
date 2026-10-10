@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "undertale-asgore-home",
+    "url": "https://undertale.wiki/w/Asgore%27s_Home?oldid=501617",
+    "title": "Asgore’s Home — Undertale Wiki",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:30:02.576516Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn21view1",
+    "note": "Version 501617 indiquée au pied de la page ; elle n’a pas été ouverte séparément."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b12322b98992f7badbb7e20e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b12322b98992f7badbb7e20e/text_witness",
+      "excerpt_sha256": "9c20a01ee3efb64c927d75032e34d26c1356dd251fb4fe147a9f94374bc2b0fb"
+    },
+    {
+      "candidate_id": "w2-012bd768b758012caa7d49a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-012bd768b758012caa7d49a7/text_witness",
+      "excerpt_sha256": "7508cba7712198be9fc17ced47e854553228c312caf9eaa3a3edfec036216067"
+    }
+  ]
+}

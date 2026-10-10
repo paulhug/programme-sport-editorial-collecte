@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bioshock-wq",
+    "url": "https://en.wikiquote.org/wiki/BioShock",
+    "title": "BioShock — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:30:02.576511Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn23view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c0ac0facb8d7dac09a5e5b8d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c0ac0facb8d7dac09a5e5b8d/text_witness",
+      "excerpt_sha256": "8ff6f100c852109c60095950a2c7b9f81aa3b71a6473cccc7a173f8a457cf931"
+    },
+    {
+      "candidate_id": "w2-1d173c12f232ad91570d6a95",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d173c12f232ad91570d6a95/text_witness",
+      "excerpt_sha256": "3199043c3d654527b46a41f1c7910cff7bed33b82f9086fc88977e724d0dbb5b"
+    }
+  ]
+}

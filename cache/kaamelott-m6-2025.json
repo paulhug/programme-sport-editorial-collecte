@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "kaamelott-m6-2025",
+    "url": "https://actu.m6.fr/series/kaamelott-sur-m6-les-livres-i-a-v-en-streaming-gratuit-des-ce-mercredi-8-octobre",
+    "title": "Kaamelott sur M6+ — répliques cultes",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:28:19.955348Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn17view1",
+    "note": "Citations publiées par le diffuseur ; épisodes précis non donnés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-da2bab680efc12cbccc95b73",
+      "excerpt_pointer": "data/candidates.jsonl#w2-da2bab680efc12cbccc95b73/text_witness",
+      "excerpt_sha256": "a5b0c6d2713a0c6c3ec04ac3d4ae3eb31f087eb671f3ee223688238282f5c4c2"
+    }
+  ]
+}

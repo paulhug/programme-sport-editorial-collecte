@@ -93,6 +93,27 @@ class CollectTest(unittest.TestCase):
             self.ingest([first, second])
         self.assertFalse((self.root / "data/candidates.jsonl").exists())
 
+    def test_reports_preserve_old_lot_and_cumulative_counts(self):
+        self.ingest()
+        old_bytes = (self.root / "data/candidates.jsonl").read_bytes()
+        source = dict(self.source, id="test2", url="https://example.org/second")
+        proposal = dict(self.p, source_id="test2", text_witness="An unrelated synthetic orange umbrella.")
+        collect.ingest({"lot": "002", "sources": [source], "proposals": [proposal]}, self.root)
+        self.assertTrue((self.root / "data/candidates.jsonl").read_bytes().startswith(old_bytes))
+        report = collect.report(self.root, "002")
+        self.assertEqual(1, report["candidates"])
+        self.assertEqual(2, report["total_candidates"])
+        self.assertEqual(2, collect.report(self.root)["candidates"])
+        self.assertEqual([collect.candidate_id(proposal)], collect.read_json(self.root / "batches/lot-002.json", {})["candidate_ids"])
+
+    def test_index_matches_reference_scan(self):
+        rows = [{"id": "a", "fingerprints": [collect.fingerprint("Synthetic orange umbrella in a blue forest.")]},
+                {"id": "b", "fingerprints": [collect.fingerprint("Synthetic violet teapot.")]}]
+        index = collect.FingerprintIndex(rows)
+        self.assertEqual(["a"], index.matches(collect.fingerprint("orange umbrella in a blue forest")))
+        self.assertEqual(["b"], index.matches(collect.fingerprint("Synthetic violet teapot.")))
+        self.assertEqual([], index.matches(collect.fingerprint("Unrelated distinctive railway.")))
+
     def test_retry_after_seconds_and_date_no_retry(self):
         now = datetime(2026, 10, 10, 19, 0, tzinfo=timezone.utc)
         self.assertEqual("2026-10-10T19:00:45+00:00", collect.retry_after("45", now).isoformat())

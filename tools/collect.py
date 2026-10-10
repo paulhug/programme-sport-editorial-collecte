@@ -101,18 +101,40 @@ def validate_proposal(p, source):
         raise ValueError("Candidate exceeds current review display length")
 
 
+class FingerprintIndex:
+    """Inverted hash/ngram index; built once per ingestion, never per phrase."""
+    def __init__(self, official):
+        self.exact = defaultdict(set)
+        self.grams = defaultdict(set)
+        self.rows = []
+        for row in official:
+            for fp in row["fingerprints"]:
+                pos = len(self.rows)
+                self.rows.append((row["id"], fp["length"], frozenset(fp["grams"])))
+                self.exact[fp["sha256"]].add(row["id"])
+                for g in fp["grams"]:
+                    self.grams[g].add(pos)
+
+    def matches(self, fp):
+        hits = set(self.exact.get(fp["sha256"], ()))
+        if fp["length"] >= 24 and fp["grams"]:
+            # Start with rarest gram; intersection avoids scanning the corpus.
+            postings = sorted((self.grams.get(g, set()) for g in fp["grams"]), key=len)
+            possible = set(postings[0])
+            for posting in postings[1:]:
+                possible.intersection_update(posting)
+                if not possible:
+                    break
+            for pos in possible:
+                cid, length, _ = self.rows[pos]
+                if fp["length"] <= length:
+                    hits.add(cid)
+        return sorted(hits)
+
+
 def exact_matches(fp, official):
-    hits = []
-    grams = set(fp["grams"])
-    for row in official:
-        for old in row["fingerprints"]:
-            if fp["sha256"] == old["sha256"] or (
-                fp["length"] >= 24 and fp["length"] <= old["length"]
-                and grams and grams.issubset(set(old["grams"]))
-            ):
-                hits.append(row["id"])
-                break
-    return hits
+    index = official if isinstance(official, FingerprintIndex) else FingerprintIndex(official)
+    return index.matches(fp)
 
 
 def ingest(payload, root=ROOT):
@@ -120,7 +142,7 @@ def ingest(payload, root=ROOT):
     rejected = read_rows(root / "data/rejected.jsonl")
     sources = {s["id"]: s for s in read_json(root / "sources/manifest.json", [])}
     official_snapshot = read_json(root / "reference/official-index.json", {"rows": []})
-    official = official_snapshot["rows"]
+    official = FingerprintIndex(official_snapshot["rows"])
     ledger = read_json(root / "cache/ingest-ledger.json", {})
     existing = {c["id"]: c for c in candidates}
     existing_hashes = {c["dedup"]["sha256"]: c["id"] for c in candidates}
@@ -132,6 +154,11 @@ def ingest(payload, root=ROOT):
         if s["id"] in sources and sources[s["id"]] != s:
             raise ValueError("Source changed: review explicitly, do not overwrite silently")
         sources[s["id"]] = s
+    lot = str(payload.get("lot", "001"))
+    if not re.fullmatch(r"[0-9]{3,}", lot):
+        raise ValueError("Lot must be a numeric identifier with at least three digits")
+    batch_path = root / f"batches/lot-{lot}.json"
+    batch = read_json(batch_path, {"lot": lot, "candidate_ids": [], "rejected_ids": []})
     prepared = []
     used_by_url = Counter()
     for sid, state in ledger.items():
@@ -169,7 +196,8 @@ def ingest(payload, root=ROOT):
         if hits or fp["sha256"] in existing_hashes:
             rejected.append({"id": cid, "source_id": p["source_id"], "locator": p["locator"],
                              "fingerprint": fp["sha256"], "reason": "official_duplicate" if hits else "reserve_duplicate",
-                             "matches": sorted(set(hits)) if hits else [existing_hashes[fp["sha256"]]]})
+                             "matches": sorted(set(hits)) if hits else [existing_hashes[fp["sha256"]]], "lot": lot})
+            batch["rejected_ids"].append(cid)
             continue
         if p["protected"]:
             w = p["work"]["title"]
@@ -180,7 +208,7 @@ def ingest(payload, root=ROOT):
             if p["kind"] == "lyric" and by_work[w][0] > 1:
                 raise ValueError("Only one fragment per protected song")
         s = sources[p["source_id"]]
-        c = dict(p, id=cid, status="CANDIDAT_NON_INTEGRE", collected_at=s["checked_at"],
+        c = dict(p, id=cid, lot=lot, status="CANDIDAT_NON_INTEGRE", collected_at=s["checked_at"],
                  text_original=p["text_witness"] if p["witness_is_original"] else None,
                  dedup=dict(fp, official_matches=[], official_commit=official_snapshot.get("commit")),
                  proof={"nature": s["nature"], "url": s["url"], "revision": s["revision"],
@@ -189,9 +217,11 @@ def ingest(payload, root=ROOT):
                         "method": "human_read_of_public_web_retrieval", "retrieval_ref": s["retrieval_ref"]})
         # Original is represented by the witness pointer, not duplicated copyrighted text.
         c["text_original"] = {"pointer": "text_witness"} if p["witness_is_original"] else None
+        batch["candidate_ids"].append(cid)
         candidates.append(c)
         existing[cid] = c
         existing_hashes[fp["sha256"]] = cid
+    write(batch_path, json.dumps(batch, ensure_ascii=False, indent=2) + "\n")
     write_rows(root / "data/candidates.jsonl", candidates)
     write_rows(root / "data/rejected.jsonl", rejected)
     write(root / "sources/manifest.json", json.dumps(list(sources.values()), ensure_ascii=False, indent=2) + "\n")
@@ -240,23 +270,31 @@ def verify(root=ROOT):
     return {"verified_offline": len(candidates), "meaning": "integrity_only_not_external_reverification"}
 
 
-def report(root=ROOT):
+def report(root=ROOT, lot=None):
     verify(root)
-    cs = read_rows(root / "data/candidates.jsonl")
-    rs = read_rows(root / "data/rejected.jsonl")
+    all_cs = read_rows(root / "data/candidates.jsonl")
+    all_rs = read_rows(root / "data/rejected.jsonl")
+    cs = all_cs if lot is None else [c for c in all_cs if c.get("lot", "001") == lot]
+    rs = all_rs if lot is None else [r for r in all_rs if r.get("lot", "001") == lot]
     sources = read_json(root / "sources/manifest.json", [])
     verified = [c for c in cs if c["verification"] == "opened_text_match"]
     counts = Counter(c["proof"]["nature"] for c in verified)
     neighbours = []
-    for i, a in enumerate(cs):
-        ag = set(a["dedup"]["grams"])
-        for b in cs[i + 1:]:
-            bg = set(b["dedup"]["grams"])
-            similarity = len(ag & bg) / max(1, min(len(ag), len(bg)))
+    postings = defaultdict(list)
+    sets = [set(c["dedup"]["grams"]) for c in cs]
+    for i, ag in enumerate(sets):
+        overlap = Counter(j for g in ag for j in postings[g])
+        for j, count in overlap.items():
+            similarity = count / max(1, min(len(ag), len(sets[j])))
             if similarity >= .65:
-                neighbours.append({"left": a["id"], "right": b["id"], "similarity": round(similarity, 3), "decision": "human_review_only"})
-    summary = {"lot": "001", "status": "CANDIDATS_NON_INTEGRES", "candidates": len(cs),
+                neighbours.append({"left": cs[j]["id"], "right": cs[i]["id"], "similarity": round(similarity, 3), "decision": "human_review_only"})
+        for g in ag:
+            postings[g].append(i)
+    summary = {"lot": lot, "scope": "cumulative" if lot is None else "batch",
+               "total_candidates": len(all_cs), "total_rejected_duplicates": len(all_rs), "status": "CANDIDATS_NON_INTEGRES", "candidates": len(cs),
                "sources_with_candidates": len({c["source_id"] for c in cs}), "source_manifest_entries": len(sources),
+               "media": dict(Counter(c["work"]["medium"] for c in cs)),
+               "lots": dict(Counter(c.get("lot", "001") for c in cs)),
                "distinct_source_urls_with_candidates": len({c["proof"]["url"] for c in cs}),
                "opened_text_proofs": len(verified), "opened_primary_text_proofs": counts["primary"],
                "opened_secondary_text_proofs": counts["secondary"],
@@ -273,8 +311,9 @@ def report(root=ROOT):
                           "Source-page hashes unavailable; stored hashes cover excerpt only",
                           "Exact/subtext dedup only; semantic and translation equivalents need Claude review",
                           "Snapshot dated; Claude may have added candidates since it was read"]}
-    write(root / "reports/lot-001.json", json.dumps(summary, ensure_ascii=False, indent=2) + "\n")
-    output = root / "reports/lot-001.tsv"
+    report_name = "cumulative" if lot is None else f"lot-{lot}"
+    write(root / f"reports/{report_name}.json", json.dumps(summary, ensure_ascii=False, indent=2) + "\n")
+    output = root / f"reports/{report_name}.tsv"
     output.parent.mkdir(parents=True, exist_ok=True)
     with output.open("w", encoding="utf-8", newline="") as f:
         writer = csv.writer(f, delimiter="\t")
@@ -292,6 +331,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("command", choices=["ingest", "verify", "report"])
     parser.add_argument("input", nargs="?")
+    parser.add_argument("--lot", help="Report one lot; omission produces the cumulative report")
     args = parser.parse_args()
     if args.command == "ingest":
         if not args.input:
@@ -300,7 +340,7 @@ def main():
     elif args.command == "verify":
         result = verify()
     else:
-        result = report()
+        result = report(lot=args.lot)
         result = {k: result[k] for k in ["candidates", "sources_with_candidates", "opened_text_proofs", "rejected_duplicates"]}
     print(json.dumps(result, ensure_ascii=False))
 

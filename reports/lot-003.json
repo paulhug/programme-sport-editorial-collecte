@@ -1,0 +1,108 @@
+{
+  "lot": "003",
+  "scope": "batch",
+  "total_candidates": 34,
+  "total_rejected_duplicates": 16,
+  "status": "CANDIDATS_NON_INTEGRES",
+  "candidates": 10,
+  "sources_with_candidates": 5,
+  "source_manifest_entries": 26,
+  "media": {
+    "ANIMATION": 2,
+    "CINEMA": 1,
+    "SERIES": 3,
+    "VIDEO_GAMES": 4
+  },
+  "lots": {
+    "003": 10
+  },
+  "distinct_source_urls_with_candidates": 5,
+  "opened_text_proofs": 10,
+  "opened_primary_text_proofs": 3,
+  "opened_secondary_text_proofs": 7,
+  "verification_levels": {
+    "opened_text_match": 10
+  },
+  "rejected_duplicates": 3,
+  "rejection_reasons": {
+    "official_duplicate": 3
+  },
+  "categories": {
+    "ANIMATION": 2,
+    "CINEMA": 1,
+    "SERIES": 3,
+    "VIDEO_GAMES": 4
+  },
+  "tones": {
+    "IRONIC": 2,
+    "FUNNY": 4,
+    "OFFBEAT": 3,
+    "ABSURD": 3,
+    "DARK": 3,
+    "CYNICAL": 1,
+    "CONTEMPLATIVE": 2,
+    "TENDER": 1
+  },
+  "witness_languages": {
+    "en": 10
+  },
+  "original_languages": {
+    "en": 10
+  },
+  "unavailable_originals": [],
+  "near_neighbours": [],
+  "deferred": [
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/lecture/",
+      "status": "access_error",
+      "observed": "2026-10-10",
+      "reason": "Ouverture refusée ; variante print a répondu 403. Aucune tentative supplémentaire prévue dans ce lot.",
+      "alternative": "Chronologie de la Fondation, explicitement secondaire",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/",
+      "status": "access_error",
+      "observed": "2026-10-10",
+      "reason": "Page inaccessible à l’ouverture. Aucun candidat Morrison confirmé.",
+      "retry_after": null
+    },
+    {
+      "url": "https://nmaahc.si.edu/about/news/statement-passing-toni-morrison",
+      "status": "redirect_without_evidence",
+      "observed": "2026-10-10",
+      "reason": "Redirection vers la page générale Smithsonian Visit : la preuve de citation annoncée par la recherche n’y figure pas.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.poetryfoundation.org/poems/42889/hope-is-the-thing-with-feathers-314",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Piste de recherche conservée sans contrôle textuel externe.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.poetrysociety.org/poetry-in-motion/hope-is-the-thing-with-feathers",
+      "status": "502",
+      "observed": "2026-10-10",
+      "reason": "Alternative inaccessible, recherche arrêtée pour ce lot.",
+      "retry_after": null
+    }
+  ],
+  "official_snapshot": {
+    "repository": "paulhug/programme-sport",
+    "branch": "claude/v2-specialized-systems",
+    "commit": "bf21d4a4af682295f9757fc7c4ed0f898c8110db",
+    "files": 43,
+    "count": 3374,
+    "read_only": true
+  },
+  "limits": [
+    "No audio or video watched",
+    "No scan-level comparison",
+    "No legal publication clearance",
+    "Source-page hashes unavailable; stored hashes cover excerpt only",
+    "Exact/subtext dedup only; semantic and translation equivalents need Claude review",
+    "Snapshot dated; Claude may have added candidates since it was read"
+  ]
+}

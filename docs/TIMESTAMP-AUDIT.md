@@ -1,0 +1,5 @@
+# Horodatages — audit de reprise, 10 octobre 2026
+
+Les reçus du lot 001 portent `2026-10-10T21:17:00Z`, postérieur à leur publication GitHub (vers 19:17 UTC). Une confusion heure locale Europe/Paris / UTC est plausible, mais la minute réelle de chaque consultation n’est pas reconstructible avec certitude. Ces horodatages hérités restent conservés pour traçabilité et sont marqués `legacy_timezone_uncertain` dans les sources et fiches. Ils ne constituent pas une heure de vérification fiable. La date civile du 10 octobre 2026 et les références de retrieval restent disponibles. Aucune preuve textuelle n’est promue sur la base de cette correction de métadonnées.
+
+La session suivante a démarré le 10 octobre 2026 à 19:26:18 UTC (21:26:18 à Paris). Les nouvelles sources utilisent l’heure UTC du runner au moment de leur enregistrement ; ce moment peut suivre de quelques instants l’ouverture effective. Le chronomètre de session utilise `time.monotonic()` et couvre lecture, recherche, traitement et publication.

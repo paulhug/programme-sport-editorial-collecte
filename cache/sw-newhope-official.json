@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "sw-newhope-official",
+    "url": "https://www.starwars.com/news/25-great-star-wars-a-new-hope-quotes",
+    "title": "25 Great Star Wars: A New Hope Quotes",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:28:19.955319Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn17view0",
+    "note": "Article rétrospectif officiel Lucasfilm ; pas une lecture du scénario ni un visionnage."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-72e05523183e08c7d5f6b133",
+      "excerpt_pointer": "data/candidates.jsonl#w2-72e05523183e08c7d5f6b133/text_witness",
+      "excerpt_sha256": "2bd94c1ff48a841fbf147fffc4e4b0251363b0cd5fbd41636fe4c4ad03156d7e"
+    },
+    {
+      "candidate_id": "w2-16f514ba08333bc1deb04a51",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16f514ba08333bc1deb04a51/text_witness",
+      "excerpt_sha256": "dd4e0233e633495bdd518ffe6850fa6eb96d9966c9da9e0bf4b079e0b9ee3082"
+    },
+    {
+      "candidate_id": "w2-ee81044a3165352c89a49a97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ee81044a3165352c89a49a97/text_witness",
+      "excerpt_sha256": "a1141d06408e2a77fe1748bd34327a2af3d9779706fa09937d697e04184ef88c"
+    },
+    {
+      "candidate_id": "w2-62165f22cab8e641ba8ae46b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-62165f22cab8e641ba8ae46b/text_witness",
+      "excerpt_sha256": "75bb759d3388ac02d7a10eba974e54204d502f2476b2e2d502feec9c3ec84ace"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "disney-timeless-2016",
+    "url": "https://news.disney.com/17-disney-quotes-that-will-never-get-old",
+    "title": "17 Disney Quotes That Will Never Get Old",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:30:02.576465Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn23view3",
+    "note": "Article officiel Disney, citations rétrospectives ; personnages non établis dans le texte accessible."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a29d1edfe2c7906bf5139936",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a29d1edfe2c7906bf5139936/text_witness",
+      "excerpt_sha256": "27aba94b1a08418ef47640541f2ec9c67bc1dd2c889ba322789d080f9328fa7f"
+    },
+    {
+      "candidate_id": "w2-ad76a3d6db06aa57bc9c7d6d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ad76a3d6db06aa57bc9c7d6d/text_witness",
+      "excerpt_sha256": "caa620e7c2068ab40e71cfdffb57188f9e404364c703f8e043707bc52c968e2d"
+    }
+  ]
+}

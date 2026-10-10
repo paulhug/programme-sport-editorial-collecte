@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "python-brian-official",
+    "url": "https://www.montypython.com/film_Monty%20Python's%20Life%20of%20Brian/14",
+    "title": "Monty Python’s Life of Brian — site officiel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T19:30:02.576491Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn22view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eb6b8b801f2236e45d5eec32",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb6b8b801f2236e45d5eec32/text_witness",
+      "excerpt_sha256": "4cb4e6e420fc8e692f8a72233fc226c1a15f6c1e4842a7202164d0d8f8478742"
+    }
+  ]
+}

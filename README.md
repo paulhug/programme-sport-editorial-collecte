@@ -26,6 +26,7 @@ Python 3.11+, bibliothèque standard, aucun paquet externe. Aucun appel réseau 
 ```bash
 python3 tools/collect.py verify
 python3 tools/collect.py report
+python3 tools/collect.py report --lot 002
 python3 -m unittest discover -s tests
 python3 tools/collect.py ingest /chemin/lot-prochain.json
 ```
@@ -38,6 +39,10 @@ Le budget de citation est compté sur **toutes les propositions soumises**, doub
 
 ## Accès et budgets
 
-Ce lot utilise la recherche et l’ouverture de pages publiques, puis un traitement local par lots. Pas de scraping direct non autorisé, pas de contournement, pas de vidéos téléchargées. La file `sources/deferred.json` conserve les blocages. Une 429 future doit enregistrer le délai `Retry-After` et reporter la source ; le script sait calculer ce délai (secondes ou date HTTP), sans relancer ni dormir. Les fournisseurs de recherche n’exposent pas ici leurs quotas : arrêter sur erreur et passer à une autre famille. Un lot finit avec un checkpoint ; aucun travail permanent ou planifié en arrière-plan n’est annoncé.
+Ce lot utilise la recherche et l’ouverture de pages publiques, puis un traitement local par lots. Pas de scraping direct non autorisé, pas de contournement, pas de vidéos téléchargées. La file `sources/deferred.json` conserve les blocages. Une 429 future doit enregistrer le délai `Retry-After` et reporter la source ; le script sait calculer ce délai (secondes ou date HTTP), sans relancer ni dormir. Les fournisseurs de recherche n’exposent pas ici leurs quotas : arrêter sur erreur et passer à une autre famille. Les checkpoints intermédiaires sauvegardent les lots ; ils ne terminent pas la session. aucun travail permanent ou planifié en arrière-plan n’est annoncé.
 
 Licence du code : MIT (`LICENSE`). **Les textes et documents cités ne sont pas couverts par cette licence.** Leurs auteurs et droits sont conservés dans les fiches.
+
+## Lots et bilan cumulatif
+
+Une entrée de lot ajoute `lot: "002"` (puis "003", etc.). Les IDs existants restent inchangés et les anciennes fiches sans ce champ appartiennent au lot 001. `batches/lot-NNN.json` conserve les IDs acceptés/rejetés. `report --lot NNN` produit une vue du seul lot ; `report` produit `reports/cumulative.json` et `.tsv`. Les compteurs de source du manifeste incluent les fiches conservées même après rejet. Les voisins sont proposés par index inversé, sans comparaison exhaustive de toutes les paires.
