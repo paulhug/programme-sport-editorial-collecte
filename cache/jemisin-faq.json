@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "jemisin-faq",
+    "url": "https://nkjemisin.com/about/press-kit/",
+    "title": "N. K. Jemisin — Press Kit, FAQ",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:24:03.755629Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn341view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9bc641bf5c651bf3846d7712",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9bc641bf5c651bf3846d7712/text_witness",
+      "excerpt_sha256": "ddb89dba4eadc864a195b4c3be50cfefc95cbc0e72c009c7143168d038cafcff"
+    },
+    {
+      "candidate_id": "w2-045627b112aab70600f3d79f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-045627b112aab70600f3d79f/text_witness",
+      "excerpt_sha256": "d46929c581fd3123a74640edd4e0ea4ba2a24960be5084dde3f4869be2629b4a"
+    }
+  ]
+}

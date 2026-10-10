@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "believer-ted-chiang-2019",
+    "url": "https://www.thebeliever.net/an-interview-with-ted-chiang/",
+    "title": "James Yeh — An Interview with Ted Chiang (2 décembre 2019)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:24:03.755603Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn340view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d9aee1156d0ebc1ea7bd4d20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d9aee1156d0ebc1ea7bd4d20/text_witness",
+      "excerpt_sha256": "db3adabb4588d48c39761647e7ea79554756c5d74287b152ddbe426e780ce8fc"
+    },
+    {
+      "candidate_id": "w2-9b0181e588cdc089c212fe7e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b0181e588cdc089c212fe7e/text_witness",
+      "excerpt_sha256": "9f3cb4296a97db979a21877d8efef0c0352918a31118fd469d78136c78ad3d13"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bfi-satrapi-persepolis-notes",
+    "url": "https://bfidatadigipres.github.io/pdf/2023-05-10-persepolis.pdf",
+    "title": "Persepolis — BFI programme notes",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:21:39.803439Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn337view0",
+    "note": "Notes reprenant l’entretien d’Ali Jaafar, Sight and Sound, mai 2008. Date du fichier 2023 distincte de celle de l’entretien."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ba25640d64a3f86552033c35",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba25640d64a3f86552033c35/text_witness",
+      "excerpt_sha256": "06c51982cffedf60a5a1fc026e7623ff7444e39e36123a4b65cfed6851c11199"
+    },
+    {
+      "candidate_id": "w2-d911b565a8adb9d665f33448",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d911b565a8adb9d665f33448/text_witness",
+      "excerpt_sha256": "8b827285e84ccebdfe37a4a480b736424796bdcab1a29e4ba9c7d187572de736"
+    }
+  ]
+}

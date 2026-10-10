@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "nookipedia-resetti-animal-crossing-dialogue",
+    "url": "https://nookipedia.com/wiki/Mr._Resetti/Animal_Crossing_dialogue",
+    "title": "Mr. Resetti / Animal Crossing dialogue",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:21:39.803418Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn336view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ed819bbe7e2bc76e5382af75",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed819bbe7e2bc76e5382af75/text_witness",
+      "excerpt_sha256": "83f2f986b9e9f7c1d9e2d61a6daf150e9624fdbb3b16b95bd1909517775e2ff7"
+    },
+    {
+      "candidate_id": "w2-c30101433a039858ba4cf181",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c30101433a039858ba4cf181/text_witness",
+      "excerpt_sha256": "9d14d8fbb5549d9823154d92339d80b2e3f5735dc99f35cd2996926cbde8b4e9"
+    },
+    {
+      "candidate_id": "w2-28683a25c52987c20c181fa1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28683a25c52987c20c181fa1/text_witness",
+      "excerpt_sha256": "d1d9f4ef3e2947f33d28e59ea407b63a882dc6b0070cb954d673df96635a0762"
+    }
+  ]
+}

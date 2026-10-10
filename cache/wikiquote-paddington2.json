@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-paddington2",
+    "url": "https://en.wikiquote.org/wiki/Paddington_2",
+    "title": "Paddington 2 — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:20:36.645690Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn333view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c11bfc8290b445443d68e327",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c11bfc8290b445443d68e327/text_witness",
+      "excerpt_sha256": "3658ef7dafdd49139b2468692b693768c955f2b0ba69849c5f5d7cbf485be77c"
+    },
+    {
+      "candidate_id": "w2-21cb0485d15748bc3d301c6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-21cb0485d15748bc3d301c6b/text_witness",
+      "excerpt_sha256": "85ce6a1620aa40b699293186a2e5142cbfb83b5e76d926ca3197e6552bfca8fc"
+    },
+    {
+      "candidate_id": "w2-2722bdf0c50682ff9b026e63",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2722bdf0c50682ff9b026e63/text_witness",
+      "excerpt_sha256": "86cbb4e49902e82609859a088beaf3ca1d10be24b2ab1fecbf997bd52ad8c3bd"
+    }
+  ]
+}

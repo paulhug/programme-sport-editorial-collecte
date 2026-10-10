@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wikisimpsons-movie-quotes",
+    "url": "https://simpsonswiki.com/wiki/The_Simpsons_Movie/Quotes",
+    "title": "The Simpsons Movie / Quotes — Wikisimpsons",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:21:39.803427Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn336view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a2ec7bd4ad4b172155922632",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a2ec7bd4ad4b172155922632/text_witness",
+      "excerpt_sha256": "6adc9b74a154fb270ae252ce26c3e2fcfe13937d529488acac509c4e649d705b"
+    },
+    {
+      "candidate_id": "w2-32a5058c9607169cdc1cbbb6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32a5058c9607169cdc1cbbb6/text_witness",
+      "excerpt_sha256": "39824eb5a8444b5bc7790d3d6ad2f97f1ef5d0bc241442a74ce4360017c6d1bd"
+    },
+    {
+      "candidate_id": "w2-2ee71060e828a38cd2611260",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ee71060e828a38cd2611260/text_witness",
+      "excerpt_sha256": "ee2624f7c02069dcb0128fa7193e3e7248a0e0b7230385118718060f1615d9ff"
+    },
+    {
+      "candidate_id": "w2-5377329b64c9e54a04df3efc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5377329b64c9e54a04df3efc/text_witness",
+      "excerpt_sha256": "960113513de4350e391ccbe0adb2703443369fd4f9630b5a809b7e00038c3731"
+    }
+  ]
+}

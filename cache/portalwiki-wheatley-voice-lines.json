@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "portalwiki-wheatley-voice-lines",
+    "url": "https://theportalwiki.com/wiki/Wheatley_voice_lines",
+    "title": "Wheatley voice lines — Portal Wiki",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:21:39.803394Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn335view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea8df2b8cdbe780960bc0ccd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea8df2b8cdbe780960bc0ccd/text_witness",
+      "excerpt_sha256": "e09387d1d45fcf6252375f6633bba7c84a6606fd025a017667cb2f03e075c8b4"
+    },
+    {
+      "candidate_id": "w2-e272c137472b4ee71dcf5322",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e272c137472b4ee71dcf5322/text_witness",
+      "excerpt_sha256": "55cb03d2475438701803d832e6122c97d2b81c0de12d223182ce0059a55897a1"
+    }
+  ]
+}

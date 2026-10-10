@@ -1747,5 +1747,87 @@
       "9bedaca4a4c4ae4240a9c5d694ffefa34fe4ece669fb30ad8f14bc18d375c29e",
       "72ec0dae84e78cbcba295b0e9a7db2fbb3279c5b03b3d311ab56ce47f6640192"
     ]
+  },
+  "wikiquote-barbie-film": {
+    "quoted_words": 20,
+    "processed": [
+      "79d77e4559d7d1bd22497a66f0ae28dded746126d2f9d00d5a0e950070eb618e",
+      "9bd0422264f6116711369c0dbb89d6f6e69905625fe4d1dde10ed10a39358c26",
+      "b5b20e25966ffe7be55a0cba4da75bf638d94ff56b2618268431f38426a546cd"
+    ]
+  },
+  "wikiquote-paddington2": {
+    "quoted_words": 21,
+    "processed": [
+      "7e048100190fcf694d1cdf66402b547023fc5e5660926c4a8d48138617872d1c",
+      "5d5ce6894dbe0d7ad7df371a3b1a1aaa37f27c2fc439a29b0324525cefce3b9f",
+      "6966973ddc5ea94e29b626ecfc7a14a64075056971e1765170cd410e1865126b"
+    ]
+  },
+  "bfi-bresson-kaurismaki-interview": {
+    "quoted_words": 14,
+    "processed": [
+      "3dfe3065a3628ad6fc2aafe9dc978bd939a808d390013c445cd12ba05d05fd4a"
+    ]
+  },
+  "wikiquote-everything-everywhere": {
+    "quoted_words": 19,
+    "processed": [
+      "94f868657a624dd2d17a746f990c99521f59a04c8c84ef178705d318731be401",
+      "b91da0a2eef1267dc3c174fb350d825a21407c2a6ca777ecbbf22d65533d9405",
+      "05b8214006a36ed65d0053fef35e84b00804540268461d50f6ba94ffcf1c7e8b"
+    ]
+  },
+  "portalwiki-wheatley-voice-lines": {
+    "quoted_words": 20,
+    "processed": [
+      "3d8bd5a3d866d280c7c25bfa1f284ab3469a98d2c9026f939c2fe4b2483b897f",
+      "61dd1e17a1e506828348f9206a70a74f5fa39c039b5abd9c2732656823a04fb9"
+    ]
+  },
+  "nookipedia-resetti-animal-crossing-dialogue": {
+    "quoted_words": 19,
+    "processed": [
+      "509a3c96783c8940b1084b9365c3b16a5093042bc6bf1cf4b63869de86ea0db2",
+      "3ac3718bcf15dd8e6faf0551d62a949e0957c114a59b15d0f63df0f27488977f",
+      "b8a7c708398848d453ef4ec5a97e03dc425f54f65d4f24962966980aeee52811"
+    ]
+  },
+  "wikisimpsons-movie-quotes": {
+    "quoted_words": 20,
+    "processed": [
+      "649ed8229ac6355ee78b2bab21d8189518f76d62a023e225b4ce446e920fd9d5",
+      "831812f4530babc62f304b0e02bbba8b49560e7e56e96b1212d6cae49e45d684",
+      "f2f2f5ab067b45180717c09b8ea79b8259b792e2751316f3fd7b00aef1ad48f4",
+      "26a1aadfe6f52c09a8943d80be1b5cf80c40cd1e560eaf152e86e46306ec714b"
+    ]
+  },
+  "bfi-satrapi-persepolis-notes": {
+    "quoted_words": 19,
+    "processed": [
+      "1aea8cfda6f02240d66912cdf4476ac8abd19da2fb0b185ee65832d874235b0d",
+      "1dba31fb6f37f3a2c0d00aa37cef55d8b992b76ccdec6b174c410c010b2115e5"
+    ]
+  },
+  "believer-ted-chiang-2019": {
+    "quoted_words": 21,
+    "processed": [
+      "2c194c9d07ab747849239b327d632d3bd20095a327c0eeab5d0c5881421595d3",
+      "e066642c7c2abc495a51f727dec95fad0a9869a527dbfcda35ae6e42c53d49d1"
+    ]
+  },
+  "jemisin-faq": {
+    "quoted_words": 18,
+    "processed": [
+      "86b87b7003caf8612799f5f212494f38e7412b283ef9e858c7a144ead526ff4f",
+      "214557b9a68fed29a75c5d60a847a6ed84d5978dc42acd0421287a21ef2917d1"
+    ]
+  },
+  "white-review-luiselli-2015": {
+    "quoted_words": 13,
+    "processed": [
+      "2670418971e0036cb2922d0df489b975a972584afa057a9c9a74a8b271cdcb0f",
+      "fe6b616bdd9678f168cae5b6a598728603f34b5ca01acabfe37fed560e382791"
+    ]
   }
 }

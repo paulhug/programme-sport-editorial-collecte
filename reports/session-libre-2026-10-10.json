@@ -5,18 +5,18 @@
   "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
   "baseline_candidates": 319,
   "baseline_rejected_duplicates": 26,
-  "elapsed_minutes_at_checkpoint": 18.0841,
-  "candidates": 476,
-  "new_candidates": 157,
-  "opened_text_proofs": 474,
-  "new_opened_text_proofs": 157,
-  "primary": 218,
-  "secondary": 256,
+  "elapsed_minutes_at_checkpoint": 23.2076,
+  "candidates": 503,
+  "new_candidates": 184,
+  "opened_text_proofs": 501,
+  "new_opened_text_proofs": 184,
+  "primary": 227,
+  "secondary": 274,
   "rejected_duplicates": 27,
   "new_rejected_duplicates": 1,
-  "distinct_source_urls": 237,
-  "source_manifest_entries": 253,
-  "next_lot": "080",
+  "distinct_source_urls": 248,
+  "source_manifest_entries": 264,
+  "next_lot": "083",
   "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
   "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
   "limits": [
@@ -75,6 +75,11 @@
       "url": "https://inside.fifa.com/news/the-week-in-quotes-27",
       "ref": "turn312view0",
       "state": "metadata_only"
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/2024/han/lecture/",
+      "ref": "turn339view0",
+      "state": "403"
     }
   ],
   "budget_skips_this_session": [

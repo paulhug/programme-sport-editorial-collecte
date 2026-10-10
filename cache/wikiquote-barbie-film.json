@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-barbie-film",
+    "url": "https://en.wikiquote.org/wiki/Barbie_(film)",
+    "title": "Barbie (film) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:20:36.645655Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn332view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6a099e4c5acc6ceb0353118a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a099e4c5acc6ceb0353118a/text_witness",
+      "excerpt_sha256": "c05de94e68c4289748a98fef0795616dbe883e71655d960facf5cd4299a391e6"
+    },
+    {
+      "candidate_id": "w2-20421983764ff07384ec0090",
+      "excerpt_pointer": "data/candidates.jsonl#w2-20421983764ff07384ec0090/text_witness",
+      "excerpt_sha256": "36427430a8e121022781621e634cd681c1932b8ac650220776f1e865af427d17"
+    },
+    {
+      "candidate_id": "w2-36c171e42b9776b726b8e2d1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36c171e42b9776b726b8e2d1/text_witness",
+      "excerpt_sha256": "725ef25a3943e22525a2892f974a6de8912e4fc9c65c6453b0ba033a3bf3384c"
+    }
+  ]
+}

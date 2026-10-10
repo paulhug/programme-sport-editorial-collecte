@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-everything-everywhere",
+    "url": "https://en.wikiquote.org/wiki/Everything_Everywhere_All_at_Once",
+    "title": "Everything Everywhere All at Once — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:20:36.645707Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn333view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7046a6f5d1e047d141cd34b9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7046a6f5d1e047d141cd34b9/text_witness",
+      "excerpt_sha256": "e34f1b583b9900dfc36147e13190e5d9282459dde730bcd13ee3812ee075684f"
+    },
+    {
+      "candidate_id": "w2-b54797d5e9988c421d9c8bac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b54797d5e9988c421d9c8bac/text_witness",
+      "excerpt_sha256": "6dd69898eb5740cdc03d8dc633f26032ed7979eb1148c212655f2a8a9bc60595"
+    },
+    {
+      "candidate_id": "w2-d524cbca598e1b62851a818a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d524cbca598e1b62851a818a/text_witness",
+      "excerpt_sha256": "152053b597865c7497727b40db0d2f7d44ed28872dad12545f8182a3e7ca35a9"
+    }
+  ]
+}

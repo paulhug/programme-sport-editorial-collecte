@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "white-review-luiselli-2015",
+    "url": "https://www.thewhitereview.org/feature/interview-with-valeria-luiselli/",
+    "title": "Stephen Sparks — Interview with Valeria Luiselli (octobre 2015)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:24:03.755637Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn341view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9cd123ef1f00630ce454f7b4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cd123ef1f00630ce454f7b4/text_witness",
+      "excerpt_sha256": "569e33366371a8d990240582da50c846044e4eecf8f2cb25efafca40f8edfb64"
+    },
+    {
+      "candidate_id": "w2-fe7402944a5209b4dd2bcaff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fe7402944a5209b4dd2bcaff/text_witness",
+      "excerpt_sha256": "e5f465185664e2ce182219dc85e6f37861c71020b06363242ea1485114879280"
+    }
+  ]
+}
