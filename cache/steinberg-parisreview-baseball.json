@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "steinberg-parisreview-baseball",
+    "url": "https://www.theparisreview.org/blog/2021/11/04/a-philosophical-game-an-interview-with-saul-steinberg/",
+    "title": "A Philosophical Game: An Interview with Saul Steinberg",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:47:38.752221Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn420view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b581919f8bcb36790eb809aa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b581919f8bcb36790eb809aa/text_witness",
+      "excerpt_sha256": "4e72d1106525458aef44530f36fec96609b8a1ff5cbf9f8b139a06039784d1d8"
+    },
+    {
+      "candidate_id": "w2-bf49d46e0f13f6626391169c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bf49d46e0f13f6626391169c/text_witness",
+      "excerpt_sha256": "03227e5876f78ce9ee99d011053b718c1454ec71672474a408202510d25da23d"
+    }
+  ]
+}

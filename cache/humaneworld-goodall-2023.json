@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "humaneworld-goodall-2023",
+    "url": "https://www.humaneworld.org/en/all-animals/exclusive-interview-animal-activist-dr-jane-goodall",
+    "title": "Exclusive interview with animal activist Dr. Jane Goodall",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:51:11.814962Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn439view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f4642e174ff8211775b7c741",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f4642e174ff8211775b7c741/text_witness",
+      "excerpt_sha256": "e98969bc2ec509e3508169dcbf4596cd016bf6bd4f1780bb95eb68394130ffdb"
+    },
+    {
+      "candidate_id": "w2-d7b5521c2bcb01fd4bd81c38",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7b5521c2bcb01fd4bd81c38/text_witness",
+      "excerpt_sha256": "3fb6908ac56a1494871891f34d0f2537cd087f6902f521a15ba5a787655defd2"
+    }
+  ]
+}

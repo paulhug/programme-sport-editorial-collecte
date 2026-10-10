@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "cnrs-cani-2023",
+    "url": "https://lejournal.cnrs.fr/articles/jessaie-de-rendre-lhumain-plus-creatif",
+    "title": "Marie-Paule Cani : « J’essaie de rendre l’humain plus créatif »",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:46:52.048796Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn418view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b1dd53a57806f49efea6b466",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b1dd53a57806f49efea6b466/text_witness",
+      "excerpt_sha256": "15ef5d9a434746604c50a130a03798c8ced10f481ee6621d7763e2aa22d0350c"
+    }
+  ]
+}

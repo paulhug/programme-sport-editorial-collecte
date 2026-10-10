@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "quino-elpais-chat2006",
+    "url": "https://elpais.com/cultura/2006/11/29/actualidad/1164812400_1164814867.html",
+    "title": "Entrevista con Joaquín Salvador 'Quino'",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:46:52.048821Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn418view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-87de7819fbd647e8ca76060d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-87de7819fbd647e8ca76060d/text_witness",
+      "excerpt_sha256": "f4eb6a100b02199e571ae9b2822630a629444c39e888fbd6170a0816b943df55"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "futurama-wq-season1",
+    "url": "https://en.wikiquote.org/wiki/Futurama/Season_1",
+    "title": "Futurama/Season 1 — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:49:02.039665Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn427view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-218bd3e7b9e8cf0ba1891b58",
+      "excerpt_pointer": "data/candidates.jsonl#w2-218bd3e7b9e8cf0ba1891b58/text_witness",
+      "excerpt_sha256": "942b93255caf46f21fa2b3cc13ff89c7a230bc06f02f2ba0d0d39211986ec052"
+    },
+    {
+      "candidate_id": "w2-706c187efab7962bfc96cd14",
+      "excerpt_pointer": "data/candidates.jsonl#w2-706c187efab7962bfc96cd14/text_witness",
+      "excerpt_sha256": "1bc312ba47d9aa8c943b67ba67eb361cb2ecbb327579002dc6da064c95c23bb1"
+    }
+  ]
+}

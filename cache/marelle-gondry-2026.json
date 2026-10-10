@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "marelle-gondry-2026",
+    "url": "https://marellelarevue.art/2026/01/30/entretien-avec-michel-gondry/",
+    "title": "Entretien avec Michel Gondry",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:48:25.430649Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn425view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a409d448431c5520829f735f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a409d448431c5520829f735f/text_witness",
+      "excerpt_sha256": "ba8c50d37b2b222b557c23a1b9c461205c84cd6acd0f327b00b3dfdbfe8b9161"
+    },
+    {
+      "candidate_id": "w2-afe426f445cc67dabb024e33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-afe426f445cc67dabb024e33/text_witness",
+      "excerpt_sha256": "29d699c8b028ea5b0cb1fb7c7b9e6ad18e2c6a2d756319f9110008f78d2af680"
+    }
+  ]
+}

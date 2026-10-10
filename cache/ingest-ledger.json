@@ -2315,5 +2315,166 @@
       "c9d380d391d80c0d0fdba5c3999a59766ed172487a1d2c2a3acac2914b04d4e7",
       "bdac5b2787f95ac16ae1be8b7136cda138ca0cefb80b0cb4c886655cb7178c2f"
     ]
+  },
+  "cnrs-cani-2023": {
+    "quoted_words": 19,
+    "processed": [
+      "c73c9c3b8735f050a57c3d8f78265f41f02a3a74b86c55744702b563f179788e"
+    ]
+  },
+  "quino-elpais-chat2006": {
+    "quoted_words": 20,
+    "processed": [
+      "8007c05c0943a3105841346f72f3f14227a6039add89e6ac950e9c6f187235c7"
+    ]
+  },
+  "fifa-buffon-2017": {
+    "quoted_words": 19,
+    "processed": [
+      "70a2a12447c6f2b19c2d1275c0118fe21d86f45cbbbf4596b7228b00ea545b72",
+      "bd02cde43b699b9f37c17664f5d34aa41c674344059cfe62549ad3452cbdfd02"
+    ]
+  },
+  "visitderry-season3": {
+    "quoted_words": 21,
+    "processed": [
+      "c9a8126da86dee36bc4a046c9659c19d7928a03ccbc213bd73a6f2c02903b1ec",
+      "1ed49ff7b124ff322f62b98fb9cb33f8ffeec678fd92f4921a77137ac661292d",
+      "47aa7b9afe61ed23848d4960facb6c5cef0e8873fa45c57d435d81eedb0ed973"
+    ]
+  },
+  "steinberg-parisreview-baseball": {
+    "quoted_words": 22,
+    "processed": [
+      "1d09ef5338e35e7b02f02d727576fe513eb1487d39b30a5b5c3f7b75a87c28f2",
+      "4846abd7adf275f17751aa83cf2570050d8866a1898861829379618a79febe05"
+    ]
+  },
+  "nintendo-warioware-3": {
+    "quoted_words": 22,
+    "processed": [
+      "9b25d43989957828581d56bfc85ce28be70f80b10df77ab5967ad46187f32013",
+      "16cc66d046d4d0ba034d6fc06a2c3bd41f939e35a9943203d863667aa323ff29"
+    ]
+  },
+  "marelle-gondry-2026": {
+    "quoted_words": 21,
+    "processed": [
+      "6e3203bfeae9d3370a3eb85029b2a9c7f57ca95408d84baaa5dada2c4a967c17",
+      "881228e974e1ce582dc41fe65a0b1e670fad16e4a1de65d084618c118015587d"
+    ]
+  },
+  "futurama-wq-season1": {
+    "quoted_words": 18,
+    "processed": [
+      "4d81373f28753e557b6725c5724bb481b80033416a6018fbb5c8dc4db04ad8aa",
+      "a1a2d83493bd7a7a337ad1a5b4b4bbcf1714d5b873ddb2782bb887c368726923",
+      "8c950dc74ccc0c1eaa83131a976323abf0147f8be68376db4c1a6e2eed5421c2"
+    ]
+  },
+  "archer-wq-season1": {
+    "quoted_words": 18,
+    "processed": [
+      "3078445d158ff5c5fca0193b260f268a67f6e216a36e5e0990b2edb1a9f3d4ec",
+      "bfb8e0d91afac993d59ebb23bcef3067108ca88fd2f486954cd6320f8025816c"
+    ]
+  },
+  "minisuper-yaeji-2024": {
+    "quoted_words": 18,
+    "processed": [
+      "cd6e19d10723fdd95c8a027d07b2f40980c890a6a2bd9d599cf774423524326d",
+      "7ebc6773e5ddaeab6186e257a602ec7ea4f10a5c10bb88cc138bed60e4f49821"
+    ]
+  },
+  "best-in-show-wq": {
+    "quoted_words": 21,
+    "processed": [
+      "51ee5bf922b316f8c06c157c52d92ca67e018d168d546e1d7357c4659923261d",
+      "db8c137785c5c66b0ad2e97ae6615a8d1d52f878221334a52c3c4f33846f653f"
+    ]
+  },
+  "young-frankenstein-wq": {
+    "quoted_words": 20,
+    "processed": [
+      "45fb3aca186af1dbed5e01c9203c9fae469ff0a296ea5a8a26ab44cba6fbf71b",
+      "af405305efe33c4c3b68ba37ff562f1dece97282f67f58bc97dd2fa78e20d920"
+    ]
+  },
+  "big-lebowski-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "8fe25a063c594f262849e8ee4ec3ee50a6e68788ea48243c2d56764c33c88539",
+      "d0aa547d405eefe95f377909f3d85ffa94f7a8bd31116f765d8eae423eccb255"
+    ]
+  },
+  "broad-kusama-interview": {
+    "quoted_words": 11,
+    "processed": [
+      "fb8adb81b7f595e8d0d0fdd0eb09c6ba7e03f07b45793d432e908da4b54cd50b"
+    ]
+  },
+  "cowboy-bebop-wq": {
+    "quoted_words": 20,
+    "processed": [
+      "ff35e54ddbcbc331492526bc3e537a5106bfe8ae2c94c318bdc286361cce6476",
+      "fbb9198874748e3142a8d983dedc07a371403dd7f1c6b9db553cb2ef662ae0ba"
+    ]
+  },
+  "samurai-champloo-wq": {
+    "quoted_words": 19,
+    "processed": [
+      "29c500d3ace6ab3417084599f7776e920a00329b353957010686d12ee2c3d8d4",
+      "a0d8f64b27f101bfe2a0c33b6707b47b0ddedb577957a25545831e629116e07b",
+      "47a005d79d063aee93903ca55968b9f667df72e108c490786c697158488d7a64"
+    ]
+  },
+  "classique-morel-2022": {
+    "quoted_words": 21,
+    "processed": [
+      "5010de5e65cbae4a574601cebf06d35b97c4f6b32e908447c490d364c0ac9fc9",
+      "66c46e3aff561eecb5c534569c658e8e04ddb7fc360eba1fb50aa5f20563b713"
+    ]
+  },
+  "shaun-dead-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "85f1a425b1a315407724b0fc968911f144eeed58de6f758cb7121c3d40eb3727",
+      "2611b4ca66537f6661052e4b2ffc0a583349b2f286471acb0cd90e5bfe1d98cf"
+    ]
+  },
+  "humaneworld-goodall-2023": {
+    "quoted_words": 21,
+    "processed": [
+      "e1c0b1b58e3b164ae29ff72a4ac068efddd7e07fd89825dd8ef0d3cc6b341b7b",
+      "9343e7aa55b576178cd628f420150b7f63de767d5f972923fb496febdb6bf09b"
+    ]
+  },
+  "spin-janelle-2013": {
+    "quoted_words": 22,
+    "processed": [
+      "57937287b78b1f49f6abef182aba0f1d009cc0b9cf40da14b19751a90ec1a5b4",
+      "4970bfeac33de5757849eef26087c2416d4af1c250bb12c5cf6252216dc97919",
+      "3c0f5b9ec0306a1dc29ea520687962ef8aa595da6ec1f0bcbde9a7074a6f4b4c"
+    ]
+  },
+  "castle-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "48663740c7b2fe63501fdc172da04d6c447f517457f75a9e469ce219114d72a1"
+    ]
+  },
+  "spinal-tap-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "52d240e52ed853f2053bb16d55fb4cb195ed792cfbd97c7301c63e037a002624",
+      "c4466cef7488dc0c6c09c267d9fad8cfe95fabcf38b6b86479c9437ae7bbd973",
+      "72a9ef215b708911b5a3b6608897835c7970c60f106057757e0488ba2d59e77b"
+    ]
+  },
+  "observatorio-violeta-2021": {
+    "quoted_words": 10,
+    "processed": [
+      "4efd0ce177cd1f131bc857ab659bfc97c0085c96b8452d797080ccd2bfc24377"
+    ]
   }
 }

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "spinal-tap-wq",
+    "url": "https://en.wikiquote.org/wiki/This_Is_Spinal_Tap",
+    "title": "This Is Spinal Tap — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:51:58.068759Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn442view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7b71f5b153ef447f8afab383",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b71f5b153ef447f8afab383/text_witness",
+      "excerpt_sha256": "482957302d722f9ca2906d03b1fd2aaa427a3868a5bf441908febcadda3c691e"
+    },
+    {
+      "candidate_id": "w2-acdab70d2eb7ea080a8d1237",
+      "excerpt_pointer": "data/candidates.jsonl#w2-acdab70d2eb7ea080a8d1237/text_witness",
+      "excerpt_sha256": "4d097a907b0ca9e4ccfaffb81586a67d54689fd1b74b3cbdcc6863ae729e26d1"
+    },
+    {
+      "candidate_id": "w2-371812bded2c2a9dbde758a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-371812bded2c2a9dbde758a1/text_witness",
+      "excerpt_sha256": "9f1853427dc066a2612da780246c20280b9241a7ee4843738abe8cdec02a85f2"
+    }
+  ]
+}

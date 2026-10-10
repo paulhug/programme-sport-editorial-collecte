@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "classique-morel-2022",
+    "url": "https://classiqueenprovence.fr/entretien-avec-francois-morel-pour-le-dictionnaire-amoureux-de-linutile-octobre-2022/",
+    "title": "Entretien avec François Morel, pour le « Dictionnaire amoureux de l’inutile » (octobre 2022)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:50:35.686867Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn436view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-258f08b4c39eeeafb404b607",
+      "excerpt_pointer": "data/candidates.jsonl#w2-258f08b4c39eeeafb404b607/text_witness",
+      "excerpt_sha256": "eb1d4c36c83b89673e1ce0124caef0ba356be85e8c4795538aacab4fc1395777"
+    },
+    {
+      "candidate_id": "w2-dadc050e8853a2dbab33b833",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dadc050e8853a2dbab33b833/text_witness",
+      "excerpt_sha256": "259114def85630bdc39f4792f8498ce94a7dd216e71ea5d75a51026279ccef0c"
+    }
+  ]
+}

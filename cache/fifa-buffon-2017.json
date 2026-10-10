@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fifa-buffon-2017",
+    "url": "https://inside.fifa.com/en/news/buffon-being-a-goalkeeper-is-in-my-nature-2917363",
+    "title": "Buffon: Being a goalkeeper is in my nature",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:46:52.048828Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn418view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7f255e4ec6cb207f78468749",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f255e4ec6cb207f78468749/text_witness",
+      "excerpt_sha256": "0b3f03b88865a9c4f8756f97701d69e7f304815348798be695ddb03bd492bd02"
+    },
+    {
+      "candidate_id": "w2-40aa87a442d259741f7cb057",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40aa87a442d259741f7cb057/text_witness",
+      "excerpt_sha256": "ab8e7c5f6dc0d7cac7fb348098336f00d103bae58d1a3df7d42fa689ea762e7e"
+    }
+  ]
+}

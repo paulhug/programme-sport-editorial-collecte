@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "archer-wq-season1",
+    "url": "https://en.wikiquote.org/wiki/Archer_(season_1)",
+    "title": "Archer (season 1) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:49:02.039692Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn428view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-55abdfb0e5e9d136b323fb54",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55abdfb0e5e9d136b323fb54/text_witness",
+      "excerpt_sha256": "e0d186f5b70c21289f5c5d2e80fb1e21d83226c337d30401839f5a04f2f0e2ed"
+    },
+    {
+      "candidate_id": "w2-baaf74252fa9c888cc148d66",
+      "excerpt_pointer": "data/candidates.jsonl#w2-baaf74252fa9c888cc148d66/text_witness",
+      "excerpt_sha256": "098e7f426e16e3df7b61d3e7a0228c733226ceb2edefc86df677521c2e3e9f6f"
+    }
+  ]
+}

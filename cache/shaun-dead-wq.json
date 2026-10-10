@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "shaun-dead-wq",
+    "url": "https://en.wikiquote.org/wiki/Shaun_of_the_Dead",
+    "title": "Shaun of the Dead — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:51:11.814936Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn438view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-edbace781800b114755d320a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-edbace781800b114755d320a/text_witness",
+      "excerpt_sha256": "551c715cd44b7537fa10ffd2c1f90b8dd5d6a38ade3d1b7777c70684eeda9f7e"
+    },
+    {
+      "candidate_id": "w2-162bff20f1fa31c20fcaa75b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-162bff20f1fa31c20fcaa75b/text_witness",
+      "excerpt_sha256": "a63f0c989e9dec10c4ea918d06b676c0c5145da9dff5e1a9ca58dd4dddfd2d9e"
+    }
+  ]
+}

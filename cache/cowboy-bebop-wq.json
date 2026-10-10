@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "cowboy-bebop-wq",
+    "url": "https://en.wikiquote.org/wiki/Cowboy_Bebop",
+    "title": "Cowboy Bebop — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:50:35.686829Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn434view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-66f2613297dc3db4730fce61",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66f2613297dc3db4730fce61/text_witness",
+      "excerpt_sha256": "8e0ea700c27672e4d0513fc0215d8b01d367416e8cf9428298efaae50d1ff4ea"
+    },
+    {
+      "candidate_id": "w2-9839ad0ea3ef86ce8a91b9de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9839ad0ea3ef86ce8a91b9de/text_witness",
+      "excerpt_sha256": "51f0d8bbc91803f676e51f4f1d7bb12827d039930d6d05fc1523f722649da004"
+    }
+  ]
+}

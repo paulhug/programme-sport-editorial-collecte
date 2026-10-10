@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "best-in-show-wq",
+    "url": "https://en.wikiquote.org/wiki/Best_in_Show",
+    "title": "Best in Show — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:49:52.974810Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn430view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e5bc50fa3d81b3caf79bf4a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5bc50fa3d81b3caf79bf4a8/text_witness",
+      "excerpt_sha256": "6e2583a524f3a4bba3805256539d1e9a05c79cc4e865d30c90b50e57def6f59e"
+    },
+    {
+      "candidate_id": "w2-eea2f1c3263b502bd1f2dcf9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eea2f1c3263b502bd1f2dcf9/text_witness",
+      "excerpt_sha256": "3dc9c451860534e8446ed5e766ac0507b33d7f613f9c2b9a4ecfc6c3db6fb0b5"
+    }
+  ]
+}

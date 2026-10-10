@@ -5,18 +5,18 @@
   "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
   "baseline_candidates": 319,
   "baseline_rejected_duplicates": 26,
-  "elapsed_minutes_at_checkpoint": 44.7507,
-  "candidates": 653,
-  "new_candidates": 334,
-  "opened_text_proofs": 651,
-  "new_opened_text_proofs": 334,
-  "primary": 281,
-  "secondary": 370,
-  "rejected_duplicates": 28,
-  "new_rejected_duplicates": 2,
-  "distinct_source_urls": 315,
-  "source_manifest_entries": 331,
-  "next_lot": "110",
+  "elapsed_minutes_at_checkpoint": 50.8236,
+  "candidates": 698,
+  "new_candidates": 379,
+  "opened_text_proofs": 696,
+  "new_opened_text_proofs": 379,
+  "primary": 301,
+  "secondary": 395,
+  "rejected_duplicates": 29,
+  "new_rejected_duplicates": 3,
+  "distinct_source_urls": 338,
+  "source_manifest_entries": 354,
+  "next_lot": "118",
   "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
   "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
   "limits": [
@@ -103,6 +103,21 @@
       "status": "restricted_url",
       "retrieval_ref": "turn403view0",
       "reason": "Première ouverture partielle exploitable seulement pour méthode de travail ; phrase recherchée absente du texte retourné. Ouverture suivante refusée, aucune citation ingérée, aucune nouvelle tentative."
+    },
+    {
+      "url": "https://discoelysium.wiki.gg/wiki/Page_quotes",
+      "ref": "turn423view1",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://nightinthewoods.fandom.com/wiki/Night_in_the_Woods",
+      "ref": "turn424view0",
+      "state": "402_payment_required"
+    },
+    {
+      "url": "https://www.nme.com/features/music-interviews/yaeji-with-a-hammer-interview-3425022",
+      "ref": "turn427view3",
+      "state": "internal_error"
     }
   ],
   "budget_skips_this_session": [

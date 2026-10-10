@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "observatorio-violeta-2021",
+    "url": "https://observatorio.cultura.gob.cl/index.php/2021/06/02/oc-34-articulo-7/",
+    "title": "Ni primitiva ni ingenua: contemporánea — Felipe Quijada",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:51:58.068769Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn443view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-76f5f6423613b5af8e96d3bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-76f5f6423613b5af8e96d3bf/text_witness",
+      "excerpt_sha256": "5a8e5c20af96dcaade946d3b67c5f64c4c6cd3c7c5ab7b31f682d5613b34d0df"
+    }
+  ]
+}

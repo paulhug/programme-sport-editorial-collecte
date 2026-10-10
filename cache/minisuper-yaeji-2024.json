@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "minisuper-yaeji-2024",
+    "url": "https://minisupersticker.club/blogs/blog/yaeji",
+    "title": "YAEJI: POWER IN CUTENESS",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:49:02.039699Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn428view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-64d428a39b2583588b1b4784",
+      "excerpt_pointer": "data/candidates.jsonl#w2-64d428a39b2583588b1b4784/text_witness",
+      "excerpt_sha256": "494e92bdf9871578c415235e724af99bbaefd24e3ccbb805f5c56be7a594df33"
+    },
+    {
+      "candidate_id": "w2-887f0a8ba5fd09c13a70a24f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-887f0a8ba5fd09c13a70a24f/text_witness",
+      "excerpt_sha256": "637ee183bc460ac23a658aa4ee7d91c029384c040d41dbca0d267df5c9614356"
+    }
+  ]
+}

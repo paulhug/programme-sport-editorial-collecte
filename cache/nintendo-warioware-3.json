@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "nintendo-warioware-3",
+    "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-Wii/Iwata-Asks-WarioWare-Smooth-Moves/3-Give-it-here-I-ll-show-you-how-it-s-done-/3-Give-it-here-I-ll-show-you-how-it-s-done--228579.html",
+    "title": "Iwata Asks — WarioWare: Smooth Moves — 3. Give it here, I’ll show you how it’s done!",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:47:38.752228Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn421view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-857a6d1cbed73dd94ed5523c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-857a6d1cbed73dd94ed5523c/text_witness",
+      "excerpt_sha256": "0b2a6454a76b86b992d5eaad5420b97269e599cc3d61f9fd3acfde6aa4463208"
+    },
+    {
+      "candidate_id": "w2-32aa21feb025854e7847e70c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32aa21feb025854e7847e70c/text_witness",
+      "excerpt_sha256": "e39e400a38665b4b2748bef72b9f895fd448c4cf5ea6d523f6d2335e1bfed9e4"
+    }
+  ]
+}

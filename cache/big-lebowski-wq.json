@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "big-lebowski-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Big_Lebowski",
+    "title": "The Big Lebowski — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:49:52.974835Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn431view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-12381f089002674ef0cfed32",
+      "excerpt_pointer": "data/candidates.jsonl#w2-12381f089002674ef0cfed32/text_witness",
+      "excerpt_sha256": "91f350e6a8d97140e2e1c3790136e8d7dfb74b186314cf6964ca4d823df086f3"
+    },
+    {
+      "candidate_id": "w2-cd9a91bc11217cdcba8026e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cd9a91bc11217cdcba8026e1/text_witness",
+      "excerpt_sha256": "7005352f5d93c68dc4077614e4812437347797f44e80b2f4230defc766312dff"
+    }
+  ]
+}

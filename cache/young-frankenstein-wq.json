@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "young-frankenstein-wq",
+    "url": "https://en.wikiquote.org/wiki/Young_Frankenstein",
+    "title": "Young Frankenstein — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:49:52.974828Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn431view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fec9bf9edc79f56a59d501a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fec9bf9edc79f56a59d501a6/text_witness",
+      "excerpt_sha256": "d346aa8ecf7927ff666bab8ec16c0dc8a82b0c3c80c5902d3bfcc2ad81d9efe4"
+    },
+    {
+      "candidate_id": "w2-1f30f9f1c46639d6e6d2931a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f30f9f1c46639d6e6d2931a/text_witness",
+      "excerpt_sha256": "a3860e2d78c527e8eaee57ef825f8a0c3b0e7b579c65b2b84d7f009f0e91cfd7"
+    }
+  ]
+}

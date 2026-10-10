@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "visitderry-season3",
+    "url": "https://www.visitderry.com/blog/read/2022/11/derry-girls-sayings-and-catch-phrases-b316",
+    "title": "DERRY GIRLS: Sayings & Catch Phrases",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:47:38.752188Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn420view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9799fbb6847fe8769b12ba3a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9799fbb6847fe8769b12ba3a/text_witness",
+      "excerpt_sha256": "ea63291c6187ec46c2430edd7daec90af33be06e881da5c936698f887c88c213"
+    },
+    {
+      "candidate_id": "w2-0c11bffc5face88716f68dfc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c11bffc5face88716f68dfc/text_witness",
+      "excerpt_sha256": "c66954f257538c4608f9577e1cf0d29f9400ec9a35f8458a26a1b3825da0ffca"
+    },
+    {
+      "candidate_id": "w2-03abd44566f1f85cc8b5af55",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03abd44566f1f85cc8b5af55/text_witness",
+      "excerpt_sha256": "fcc14dcc8a8559726533eb3a622e6c4edc5235afbe108832804beee1451cc82d"
+    }
+  ]
+}

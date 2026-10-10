@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "samurai-champloo-wq",
+    "url": "https://en.wikiquote.org/wiki/Samurai_Champloo",
+    "title": "Samurai Champloo — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:50:35.686858Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn435view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-02584cfa52af237c677aed40",
+      "excerpt_pointer": "data/candidates.jsonl#w2-02584cfa52af237c677aed40/text_witness",
+      "excerpt_sha256": "b7cc1bdbb00c19d18d86234b818bd22373733c970920ede7542dd6bf22fc5c10"
+    },
+    {
+      "candidate_id": "w2-3ac4baa875589549449174b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3ac4baa875589549449174b2/text_witness",
+      "excerpt_sha256": "cd7464fdb98924baa17e2aff7ec6316cd7d9f4b9c3d2c9dfbdb092ff1f20b52a"
+    },
+    {
+      "candidate_id": "w2-ba2add94b6308b6ca8a1dd76",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba2add94b6308b6ca8a1dd76/text_witness",
+      "excerpt_sha256": "ac97981851efe4a44f1b816d75a74bdd2851cf9fd155ab612ac828344ab06f75"
+    }
+  ]
+}

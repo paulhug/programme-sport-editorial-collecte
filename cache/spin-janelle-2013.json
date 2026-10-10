@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "spin-janelle-2013",
+    "url": "https://www.spinmagazine.com/2013/09/janelle-monae-prince-electric-lady-interview-2013/",
+    "title": "Does Janelle Monae Dream of Electric Sheep?",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:51:11.814969Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn439view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1b2d34f2f5e350dce921794c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1b2d34f2f5e350dce921794c/text_witness",
+      "excerpt_sha256": "def54e0018be6fbbc4d444d91b10c9c6d4ef80fa90b96dce4fd8a905df2a1b18"
+    },
+    {
+      "candidate_id": "w2-7f8ba1e44328aafd25ae681b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f8ba1e44328aafd25ae681b/text_witness",
+      "excerpt_sha256": "e63a758151fa998d9ed807a6ba5fd42b89329cb4ab3178618185bc47463629f0"
+    },
+    {
+      "candidate_id": "w2-1c7f1eb68798e067c72c76e7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c7f1eb68798e067c72c76e7/text_witness",
+      "excerpt_sha256": "99428a0c8cc9f4f93abbcaeeb971778efd1112a6520409ba735c07dee06db4cb"
+    }
+  ]
+}
