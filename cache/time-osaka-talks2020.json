@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "time-osaka-talks2020",
+    "url": "https://time.com/collections/time-100-talks/5851730/naomi-osaka-speaks-out-sports-justice/",
+    "title": "Naomi Osaka Says It’s Insulting to Tell Athletes to ‘Stick to Sports’",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:53:24.988427Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn446view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e46cc847130e8f52c6faaaf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e46cc847130e8f52c6faaaf/text_witness",
+      "excerpt_sha256": "7f07163d167ab3c3f57267e5c9f8b40bb87f3ce2a695c11ab7d26d167634081a"
+    }
+  ]
+}

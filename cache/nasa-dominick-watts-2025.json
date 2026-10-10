@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "nasa-dominick-watts-2025",
+    "url": "https://www.nasa.gov/podcasts/curious-universe/curious-universe-live-art-and-science-with-astronaut-matthew-dominick/",
+    "title": "Curious Universe Live: Art and Science with Astronaut Matthew Dominick",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:56:01.462723Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn453view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-229307efc5dce74881aa2795",
+      "excerpt_pointer": "data/candidates.jsonl#w2-229307efc5dce74881aa2795/text_witness",
+      "excerpt_sha256": "42469e4851e17c690e94eaa24b6608147af8a8dd2154940d131ce086eea5fff5"
+    },
+    {
+      "candidate_id": "w2-fccf1e19d47f2243cb457274",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fccf1e19d47f2243cb457274/text_witness",
+      "excerpt_sha256": "40d22662faba019331d7e1114d8aa440c481a41eef19d68e747b185f0944795f"
+    }
+  ]
+}

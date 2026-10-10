@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "police-squad-wq",
+    "url": "https://en.wikiquote.org/wiki/Police_Squad!",
+    "title": "Police Squad! — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:53:24.988413Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn446view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9aaf3c9a97aedbc6e34f8020",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9aaf3c9a97aedbc6e34f8020/text_witness",
+      "excerpt_sha256": "834b5751f623da1322293a47fe315efe44ff937339d2af1d148399d888595b43"
+    },
+    {
+      "candidate_id": "w2-6551fc3a03ae6e6025ba314b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6551fc3a03ae6e6025ba314b/text_witness",
+      "excerpt_sha256": "f52ff4028a333939dcce4843b3495771d29e47170ed8a0a896906778fc42a8de"
+    },
+    {
+      "candidate_id": "w2-4157408751bc9b0863f6e906",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4157408751bc9b0863f6e906/text_witness",
+      "excerpt_sha256": "3768681761c71ee9bec3d1db70e10043fb6534e2dea3e8c7f381cf8885e7efda"
+    }
+  ]
+}

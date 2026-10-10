@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "adventure-time-s1-wq",
+    "url": "https://en.wikiquote.org/wiki/Adventure_Time_(season_1)",
+    "title": "Adventure Time (season 1) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:57:16.120886Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn458view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-35351a94ef7bb008ffcbf8f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-35351a94ef7bb008ffcbf8f3/text_witness",
+      "excerpt_sha256": "e08cecd830abe87cba267148d5999f43b85d56437f1b96e53031628396a8fad6"
+    },
+    {
+      "candidate_id": "w2-5c694739368ae04cd736f0ec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c694739368ae04cd736f0ec/text_witness",
+      "excerpt_sha256": "b92437aeb61ed8f829601fff0fc1f50052da5c0c846c7cf505d04df61829c22c"
+    },
+    {
+      "candidate_id": "w2-25cfa919ac803cb683104f9e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25cfa919ac803cb683104f9e/text_witness",
+      "excerpt_sha256": "020ddf161a26824cf940e5f62c8c72e68de26d2d5e869abe012144917fe2b622"
+    }
+  ]
+}

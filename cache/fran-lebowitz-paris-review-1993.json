@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fran-lebowitz-paris-review-1993",
+    "url": "https://www.theparisreview.org/interviews/1931/a-humorist-at-work-fran-lebowitz",
+    "title": "Fran Lebowitz — A Humorist at Work",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:56:30.748471Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn455view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3808e011665f746bc0736b75",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3808e011665f746bc0736b75/text_witness",
+      "excerpt_sha256": "0df41a2eb0c7d57df732d324ab1c67e2b7f3fe68f14573f6670ba8d237a2f9a5"
+    },
+    {
+      "candidate_id": "w2-eb186bc7298b8171d43470ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb186bc7298b8171d43470ef/text_witness",
+      "excerpt_sha256": "a33c5bcc61aa21a5efa4a15445a37874984e702e6c266aa44698eea10b4fed84"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "jake-weisman-tci-2018",
+    "url": "https://thecreativeindependent.com/people/comedian-jake-weisman-on-what-it-means-to-work-hard/",
+    "title": "Jake Weisman — On what it means to work hard",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:56:01.462699Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn453view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-322463edbb1882d2de1b98f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-322463edbb1882d2de1b98f9/text_witness",
+      "excerpt_sha256": "4558800e392c89b900bee997337a10f2c4aec6218522fd1febd864626418b445"
+    },
+    {
+      "candidate_id": "w2-3fee840e40aa508b87488752",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3fee840e40aa508b87488752/text_witness",
+      "excerpt_sha256": "e5bf6904176f95d59284bd2b6296b8b6d919f24359c104c25715ca38671b894f"
+    }
+  ]
+}

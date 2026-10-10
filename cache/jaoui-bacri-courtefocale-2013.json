@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "jaoui-bacri-courtefocale-2013",
+    "url": "https://www.courte-focale.fr/cinema/entretiens/agnes-jaoui-et-jean-pierre-bacri/",
+    "title": "Entretien Agnès Jaoui et Jean-Pierre Bacri — Courte Focale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:57:44.458471Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn461view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7da02e957137877ded33dfc2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7da02e957137877ded33dfc2/text_witness",
+      "excerpt_sha256": "b04fea2213d861f7d22262eca7f3180c3fe291e23e4ad28ed065e092479ebebc"
+    },
+    {
+      "candidate_id": "w2-1da1d8afc169bbb42b025e1c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1da1d8afc169bbb42b025e1c/text_witness",
+      "excerpt_sha256": "20da6cc913a2e4e52b3022d47f4d365f0b55fb1a8ad3cb448d90de883df7a09c"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "shirley-campus-interview",
+    "url": "https://www.tupeuxsavoir.fr/publication/a-lecole-du-stand-up-entretien-avec-shirley-souagnon/",
+    "title": "A l’école du stand-up — Entretien avec Shirley Souagnon",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:53:24.988388Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn445view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d58a9980144b4185802ccf20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d58a9980144b4185802ccf20/text_witness",
+      "excerpt_sha256": "c76519380a281dbb16ef38f247e3c4259bfa680b943186bcdbf9ca4ac014b2d7"
+    },
+    {
+      "candidate_id": "w2-a63481fddcbe435a80a0cdfc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a63481fddcbe435a80a0cdfc/text_witness",
+      "excerpt_sha256": "d502e29592795bb9acaf02ccb1480e241e0209218fbce6de493753cbca8bf2df"
+    }
+  ]
+}

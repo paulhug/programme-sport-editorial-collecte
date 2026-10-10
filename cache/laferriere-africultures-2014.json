@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "laferriere-africultures-2014",
+    "url": "https://africultures.com/jecris-pour-ne-pas-mexpliquer-12540/",
+    "title": "Dany Laferrière — J’écris pour ne pas m’expliquer",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:57:44.458463Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn461view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2e0630c7a99dcd531fea7b6e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2e0630c7a99dcd531fea7b6e/text_witness",
+      "excerpt_sha256": "fcfee16e7ee0f4aeff5ab3c1b61403f8131ede73ce0b59fbb762c4fd7a596eeb"
+    },
+    {
+      "candidate_id": "w2-2d3c2142a723021a3e9b4136",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d3c2142a723021a3e9b4136/text_witness",
+      "excerpt_sha256": "39401d034a37f3c108481a0f6c7fe9ef267240e4426be60c623b2cd0d7f470f8"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "marta-fifa-meridian-2020",
+    "url": "https://inside.fifa.com/news/marta-and-brazil-s-mesmerising-meridian",
+    "title": "Marta and Brazil’s mesmerising meridian",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:57:16.120877Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn457view2",
+    "note": "FIFA reprend des paroles recueillies antérieurement ; entretien original non identifié."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e98ad3414cd0da2175d9666f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e98ad3414cd0da2175d9666f/text_witness",
+      "excerpt_sha256": "a555159ad8cbac1fe3e9cbaa93904918b36d4a9ad73c054da9baf9bf8bdc050d"
+    },
+    {
+      "candidate_id": "w2-32a603f77d4741767d5b12e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32a603f77d4741767d5b12e0/text_witness",
+      "excerpt_sha256": "3ad0bfc15f93fef4bf47eded85f599346211ba17350b024d9f48f0a9a0a9282e"
+    }
+  ]
+}

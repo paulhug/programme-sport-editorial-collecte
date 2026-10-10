@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "parks-recreation-s2-wq",
+    "url": "https://en.wikiquote.org/wiki/Parks_and_Recreation_(season_2)",
+    "title": "Parks and Recreation (season 2) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:56:30.748505Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn455view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aad94b19ca69f4f472cbdc42",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aad94b19ca69f4f472cbdc42/text_witness",
+      "excerpt_sha256": "7596e7aef4e66eda90c173458f94824ddbfc2355af4857483b96261237af241f"
+    },
+    {
+      "candidate_id": "w2-d3f8c9ae60dabe4c20c18fb0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d3f8c9ae60dabe4c20c18fb0/text_witness",
+      "excerpt_sha256": "f3e4d894a798a7da7239bbbf89de11a60c9677bd68ae355ab7ce8b6d808fa0a5"
+    }
+  ]
+}

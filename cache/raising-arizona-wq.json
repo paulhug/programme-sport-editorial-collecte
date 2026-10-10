@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "raising-arizona-wq",
+    "url": "https://en.wikiquote.org/wiki/Raising_Arizona",
+    "title": "Raising Arizona — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:55:21.639286Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn448view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1fe73c895fae2e7906506d2c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1fe73c895fae2e7906506d2c/text_witness",
+      "excerpt_sha256": "029e1d7a485d586d36431e08ddb31e1faa07e06b69b2111af5cf56522c7143c4"
+    },
+    {
+      "candidate_id": "w2-deb5cb2f56bb58c16e753214",
+      "excerpt_pointer": "data/candidates.jsonl#w2-deb5cb2f56bb58c16e753214/text_witness",
+      "excerpt_sha256": "5753b8c47d12da8bf5df586455da20daf1834f698148233a618cd75822aab419"
+    }
+  ]
+}

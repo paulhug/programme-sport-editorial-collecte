@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "naked-gun-saga-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Naked_Gun",
+    "title": "The Naked Gun — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:53:24.988422Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn446view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5000c8070e39dd489bef336c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5000c8070e39dd489bef336c/text_witness",
+      "excerpt_sha256": "188a5ff2f2d2780e80faf5748962a5ac9c686f46bae6991daafcd10c732f3329"
+    },
+    {
+      "candidate_id": "w2-e80c76e2ef31ab596ffae7d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e80c76e2ef31ab596ffae7d3/text_witness",
+      "excerpt_sha256": "4d5710c8742cd3a85b2f316add2c52254bc156ee6011234e1fe64cb19d56e3b7"
+    }
+  ]
+}

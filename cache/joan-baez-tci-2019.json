@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "joan-baez-tci-2019",
+    "url": "https://thecreativeindependent.com/people/musician-joan-baez-on-art-activism-and-letting-things-go/",
+    "title": "Joan Baez — On art, activism, and letting things go",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:57:16.120853Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn457view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7334c95d19b9c5a9fbaaf4e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7334c95d19b9c5a9fbaaf4e1/text_witness",
+      "excerpt_sha256": "bfc6b61af93d716429203e20e268c4b537fa662027ea5c57ec2341095dd4bb3b"
+    },
+    {
+      "candidate_id": "w2-806ff9ca985c2de088864e73",
+      "excerpt_pointer": "data/candidates.jsonl#w2-806ff9ca985c2de088864e73/text_witness",
+      "excerpt_sha256": "37319028e99005c2826fbc91185afe4f178087bd6c84d473908e10285a7e6dc5"
+    }
+  ]
+}

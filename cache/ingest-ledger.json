@@ -2476,5 +2476,140 @@
     "processed": [
       "4efd0ce177cd1f131bc857ab659bfc97c0085c96b8452d797080ccd2bfc24377"
     ]
+  },
+  "shirley-campus-interview": {
+    "quoted_words": 20,
+    "processed": [
+      "98b0d81169fcf26316058f9559a3f30868e1b45539c0c3fb51c3c60b3638e20e",
+      "231ea29f07e4b25349102256e5cfef038cb8d2ed0006a6d33c34acadd868f878"
+    ]
+  },
+  "police-squad-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "9be94329f8f9ece251c977bb26ececefb1d695766f8591e2ddc17f6106be2300",
+      "6e74b67b86d243dd06337b2fc404332d8db966f7b843628f2933269bd8bd8ad8",
+      "80de225bf85d03fbec26430eacfce97e6dd340f2f98dcfeeaec6f54aec67cf15"
+    ]
+  },
+  "naked-gun-saga-wq": {
+    "quoted_words": 20,
+    "processed": [
+      "933c4b2233e9b0f5049059dc4b6a5c768dbedf170fe3055d7b819eb80871393c",
+      "27542979e396f977dab1530544ff4b3a5dbfd65ccb62c4722aaae2b2b4ff6866"
+    ]
+  },
+  "time-osaka-talks2020": {
+    "quoted_words": 15,
+    "processed": [
+      "94827ef08cd1f60a98f6e7a85dd4647c8324098f4332fc4d017e8ede42ee7e44"
+    ]
+  },
+  "raising-arizona-wq": {
+    "quoted_words": 24,
+    "processed": [
+      "400143f35d51de361b51305d630ad057e61fef5b9c42b4375d488ee458266017",
+      "4e29b56ee468b5bd8a5c9712b8e183c03b98da4557ebbb48618759c976712d19"
+    ]
+  },
+  "dumb-dumber-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "83fbd87f933575808767a26e903ff38fc11304824db59a10bae1751b6677297c",
+      "284a653a78b026049d0ccd000c411938c96724365be1eefc07dc012753f51824"
+    ]
+  },
+  "bobs-burgers-s1-wq": {
+    "quoted_words": 24,
+    "processed": [
+      "833fe735c864459b6668a1b0c0e68221673316ff567f93b1069464d4d98dd8d7",
+      "5dd644eee1a9dbf4db9acd76a20f3a85d12cbeac595fe7969c03071ce3950fa5"
+    ]
+  },
+  "jake-weisman-tci-2018": {
+    "quoted_words": 17,
+    "processed": [
+      "a57fd23ee4d9e84da86288fdc9114b5dcc76367cc216be804a70805332a2722d",
+      "5eff52898e4c676d03bcbce97b1d0e979a6968130813c0e83264343ae30e1669"
+    ]
+  },
+  "nasa-dominick-watts-2025": {
+    "quoted_words": 22,
+    "processed": [
+      "878a116e18f0b986ee07a419db3bf971e22eee37fb57b7295dcba0284b288455",
+      "adea4be3453f5ec8350be757674b356470ec8dc409d1214ef4eb057deaae0030"
+    ]
+  },
+  "iwata-rhythm-paradise-fr-4": {
+    "quoted_words": 20,
+    "processed": [
+      "76ec52114b8bc5d7bae6a5df8ac0809be17e93a0a1a78b7a6c2396374171941c",
+      "38cde0eadcc0d537b31debd8ddeaa18e4892ccf2ce5aa1a4ffaf9f9a7de8ea22"
+    ]
+  },
+  "fran-lebowitz-paris-review-1993": {
+    "quoted_words": 12,
+    "processed": [
+      "c9391200e6d8f895e46733bd4f6b7e261e8a292b960d7ba357bd0412a7e71b13",
+      "209c208be880eacfb04f74af9888fd053bdf65faafacfbd47d7a13f35996f7a3"
+    ]
+  },
+  "maitena-elpais-2002": {
+    "quoted_words": 20,
+    "processed": [
+      "e917abe38f18a043f88ca4177405416e73763d82f17d8671593a1a19eb7d9654",
+      "406feb6d859dfdbeb8b936984f3d31904d1be29c7c93efdabe417ed32865d038"
+    ]
+  },
+  "parks-recreation-s2-wq": {
+    "quoted_words": 18,
+    "processed": [
+      "16eb9991bda2702e7b9a951a9bc2001e2964dfd39da35dd8b5ab5ea5f83d72ee",
+      "ece00fdcdcb9b6ae0243105c9039d1ba4ed704ed01f4dc0928c1fd598f73e4ff"
+    ]
+  },
+  "joan-baez-tci-2019": {
+    "quoted_words": 16,
+    "processed": [
+      "006945762c2389520ab2430cf1694e7cb529b287557235feca1a19ef7b1ea760",
+      "7b3bff383524cad92fb69dc1c0ff64ccd6f11c14c33eebb3220f6dc58be67273"
+    ]
+  },
+  "marta-fifa-meridian-2020": {
+    "quoted_words": 18,
+    "processed": [
+      "e08d9a51cc6b7fbb4ddfacfe435fa97c59efab311d98f9e7d442f3c350122786",
+      "cba4cb012872c539dfd6d6688a842903f2450e0c9dcd9521de39a785ae3ebee9"
+    ]
+  },
+  "adventure-time-s1-wq": {
+    "quoted_words": 21,
+    "processed": [
+      "c810c965534048074f50adc80ab3725fdb191dde33602a19b1fff4f05dca463f",
+      "1cc6f0345ba42fd7f8bbfecd987c21069aec1077675a3093a47130b72f84e59a",
+      "5df9d63ab40e07690a565da46f815387e09166fce7e3991a4a238942b33ceb8e"
+    ]
+  },
+  "princess-bride-film-wq": {
+    "quoted_words": 16,
+    "processed": [
+      "1c0b164c66bdc420de4e6ea1e12c1020f316033bbc227bd90b066e92b877b93d",
+      "b3800c71e07cbfa92c82b483821d0b2de0533549e3281f61566cd557c8396ae9",
+      "f27856a32e0c5add47dda5ef8c90638ed20717efb838785940a65ccad155689d"
+    ]
+  },
+  "laferriere-africultures-2014": {
+    "quoted_words": 15,
+    "processed": [
+      "712a50b363123c54f4515d5112abbfc09d39cd8eedef46243cf771091e116608",
+      "eebd56123f31d66fb27f01436871935bb27ebd55d13463683843f78d80825498"
+    ]
+  },
+  "jaoui-bacri-courtefocale-2013": {
+    "quoted_words": 22,
+    "processed": [
+      "8c21cf330ee7ba9550258d7cff4f8f9bf6d92845f54a4250585fee8cb35483b6",
+      "7365c346eaebba861fa27d5eb0584454e7a649d2f3c52ee2d05f3b760031a1c6"
+    ]
   }
 }

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "iwata-rhythm-paradise-fr-4",
+    "url": "https://www.nintendo.com/fr-fr/Iwata-demande/Iwata-demande-Beat-the-Beat-Rhythm-Paradise/Iwata-demande-Beat-the-Beat-Rhythm-Paradise/4-Un-air-dans-la-tete/4-Un-air-dans-la-tete-236588.html",
+    "title": "Iwata demande — Beat the Beat: Rhythm Paradise — Un air dans la tête",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:56:01.462731Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn453view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a729ed0861da0277db59a43a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a729ed0861da0277db59a43a/text_witness",
+      "excerpt_sha256": "6107036c5eef637b3d23d3c1f0c9ce40e3d1ebbb496922f07b21bc91bbafceca"
+    },
+    {
+      "candidate_id": "w2-e71b7a99a1756ac30ca31d1a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e71b7a99a1756ac30ca31d1a/text_witness",
+      "excerpt_sha256": "5385237d7a8cef72f572e128b5d44b407d1566b0e0b5bfb029d592bf862bb337"
+    }
+  ]
+}

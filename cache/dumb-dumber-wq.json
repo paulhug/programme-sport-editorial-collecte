@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "dumb-dumber-wq",
+    "url": "https://en.wikiquote.org/wiki/Dumb_and_Dumber",
+    "title": "Dumb and Dumber — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:55:21.639309Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn448view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-49185e70e108183badb1f83b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-49185e70e108183badb1f83b/text_witness",
+      "excerpt_sha256": "7a825172d58063240f8a3dbeb10cf6acafad90ce0cefed7feba74f29c3c6ec1d"
+    },
+    {
+      "candidate_id": "w2-656c30c76a898cc2b0158620",
+      "excerpt_pointer": "data/candidates.jsonl#w2-656c30c76a898cc2b0158620/text_witness",
+      "excerpt_sha256": "7b9c897e237092b83c8b677a4aa71749350b2e106c4a12ab6a651fe390221c78"
+    }
+  ]
+}

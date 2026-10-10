@@ -5,18 +5,18 @@
   "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
   "baseline_candidates": 319,
   "baseline_rejected_duplicates": 26,
-  "elapsed_minutes_at_checkpoint": 50.8236,
-  "candidates": 698,
-  "new_candidates": 379,
-  "opened_text_proofs": 696,
-  "new_opened_text_proofs": 379,
-  "primary": 301,
-  "secondary": 395,
-  "rejected_duplicates": 29,
-  "new_rejected_duplicates": 3,
-  "distinct_source_urls": 338,
-  "source_manifest_entries": 354,
-  "next_lot": "118",
+  "elapsed_minutes_at_checkpoint": 56.5947,
+  "candidates": 736,
+  "new_candidates": 417,
+  "opened_text_proofs": 734,
+  "new_opened_text_proofs": 417,
+  "primary": 320,
+  "secondary": 414,
+  "rejected_duplicates": 31,
+  "new_rejected_duplicates": 5,
+  "distinct_source_urls": 357,
+  "source_manifest_entries": 373,
+  "next_lot": "124",
   "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
   "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
   "limits": [
@@ -135,6 +135,11 @@
       "url": "https://en.wikiquote.org/wiki/Over_the_Garden_Wall",
       "reason": "Budget déjà utilisé dans les lots précédents ; nouvelles propositions retirées avant écriture.",
       "ref": "turn356view0"
+    },
+    {
+      "url": "https://espacemedia.onf.ca/comm/alanis-obomsawin-au-mac-2024/",
+      "retrieval_ref": "turn449view1",
+      "reason": "Matériel promotionnel réservé aux médias autorisés ; usage de cette collecte non autorisé par les conditions affichées. Aucun extrait conservé."
     }
   ],
   "publication_reference": "Commit contenant ce fichier, dans main."

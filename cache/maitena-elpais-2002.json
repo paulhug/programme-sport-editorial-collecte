@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "maitena-elpais-2002",
+    "url": "https://elpais.com/diario/2002/10/22/catalunya/1035248853_850215.html",
+    "title": "Maitena — Utilizo a los hombres para criticar a las mujeres",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:56:30.748498Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn455view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f6fbc447d58a3725638b96b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f6fbc447d58a3725638b96b5/text_witness",
+      "excerpt_sha256": "d42a43139157fe241b7628fce8251d46421d173cd9987d60446a87e88d303352"
+    },
+    {
+      "candidate_id": "w2-ceae14a26a0e3d3ca6994054",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ceae14a26a0e3d3ca6994054/text_witness",
+      "excerpt_sha256": "0c2d14577b81ff8fa52df00123bd99c0ed62bc9a268b4f131c3304a11752ee14"
+    }
+  ]
+}
