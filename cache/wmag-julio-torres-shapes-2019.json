@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wmag-julio-torres-shapes-2019",
+    "url": "https://www.wmagazine.com/story/julio-torres-shapes",
+    "title": "How Julio Torres Found His Favorite Shapes",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:17:02.332677Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn322view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2926231c1285fdd40a1a6023",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2926231c1285fdd40a1a6023/text_witness",
+      "excerpt_sha256": "1410907c09725ee8f9aeeada2a92f17381c9efb38969a37f6ec4b58262866b85"
+    },
+    {
+      "candidate_id": "w2-6da4b397d753b84e21e501b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6da4b397d753b84e21e501b7/text_witness",
+      "excerpt_sha256": "949cf427f16e4b0bb3c1d855cc10c947d3594faa53cad072d92b984bb18d584a"
+    },
+    {
+      "candidate_id": "w2-bd76d5a99d922fa3b242bc3c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bd76d5a99d922fa3b242bc3c/text_witness",
+      "excerpt_sha256": "d00696c64acdb52bcbb29a7cdddf0b8e8dec9b1827751b8f13dc9e978d4f4d73"
+    }
+  ]
+}

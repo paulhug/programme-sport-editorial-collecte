@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "nintendo-miyamoto-negative-2010",
+    "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Super-Mario-Bros-25th-Anniversary/Vol-1-Itoi-asks-Miyamoto/2-You-re-Pretty-Negative-/2-You-re-Pretty-Negative--217256.html",
+    "title": "Iwata Asks — You’re Pretty Negative!",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:12:11.864346Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn302view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d28c50804e2992072713eff3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d28c50804e2992072713eff3/text_witness",
+      "excerpt_sha256": "49726ca2cce69a7f86f75f825714e0731438f0e4a50c78aad2ddf1c4128ab7b5"
+    },
+    {
+      "candidate_id": "w2-86ab8da3a456deb5a20ff3f6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86ab8da3a456deb5a20ff3f6/text_witness",
+      "excerpt_sha256": "d29e475e04505b3e8402ed12931baa466efa4e8241d488d39f45862d4bd941cc"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "nasa-artemis-ii-curious-universe",
+    "url": "https://www.nasa.gov/podcasts/curious-universe/artemis-ii-meet-the-astronauts/",
+    "title": "Artemis II: Meet the Moonbound Astronauts",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:14:30.816490Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn312view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e9d382d17df4063a961fc99f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e9d382d17df4063a961fc99f/text_witness",
+      "excerpt_sha256": "c62f986454cf32e3d35f4f1b5ef55867666aa646dca67839a8af6155c47a6d10"
+    }
+  ]
+}

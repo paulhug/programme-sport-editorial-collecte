@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bfi-boots-riley-2018",
+    "url": "https://www.bfi.org.uk/interviews/boots-riley-sorry-to-bother-you",
+    "title": "Boots Riley — how we can change things",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:13:53.656082Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn308view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4b083ceddbc8fcb703621af9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b083ceddbc8fcb703621af9/text_witness",
+      "excerpt_sha256": "608615e1337bf217e76bb3a539aaa4d1b767b7cd8ffd20e707dd543f15a4c65e"
+    },
+    {
+      "candidate_id": "w2-0d729a6aba3db08ad449eaf7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d729a6aba3db08ad449eaf7/text_witness",
+      "excerpt_sha256": "2943d21a49ce8b2fe0b71cc696871fcf5bf531f2af27bd637bd200b0fa22c19b"
+    }
+  ]
+}

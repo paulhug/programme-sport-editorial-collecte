@@ -5,18 +5,18 @@
   "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
   "baseline_candidates": 319,
   "baseline_rejected_duplicates": 26,
-  "elapsed_minutes_at_checkpoint": 7.8596,
-  "candidates": 395,
-  "new_candidates": 76,
-  "opened_text_proofs": 393,
-  "new_opened_text_proofs": 76,
-  "primary": 180,
-  "secondary": 213,
+  "elapsed_minutes_at_checkpoint": 18.0841,
+  "candidates": 476,
+  "new_candidates": 157,
+  "opened_text_proofs": 474,
+  "new_opened_text_proofs": 157,
+  "primary": 218,
+  "secondary": 256,
   "rejected_duplicates": 27,
   "new_rejected_duplicates": 1,
-  "distinct_source_urls": 203,
-  "source_manifest_entries": 219,
-  "next_lot": "070",
+  "distinct_source_urls": 237,
+  "source_manifest_entries": 253,
+  "next_lot": "080",
   "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
   "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
   "limits": [
@@ -50,6 +50,38 @@
       "url": "https://www.imdb.com/title/tt2693972/quotes/",
       "ref": "turn288view1",
       "state": "no_usable_text"
+    },
+    {
+      "url": "https://www.ina.fr/ina-eclaire-actu/1971-jean-yanne-tout-rire-est-tabou",
+      "ref": "turn299view3",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/25586-wislawa-szymborska-odczyt-noblowski-1996/",
+      "ref": "turn302view2",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://www.rogerebert.com/interviews/dolly-parton-gee-shes-really-nice",
+      "ref": "turn302view3",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://ew.com/ayo-edebiri-dad-didnt-let-martin-scorsese-film-the-departed-at-house-villain-origin-story-8665242",
+      "ref": "turn321view2",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://inside.fifa.com/news/the-week-in-quotes-27",
+      "ref": "turn312view0",
+      "state": "metadata_only"
+    }
+  ],
+  "budget_skips_this_session": [
+    {
+      "url": "https://en.wikiquote.org/wiki/What_We_Do_in_the_Shadows",
+      "lot": "070",
+      "reason": "Budget d’extraits déjà consommé par le lot 029 ; aucune nouvelle citation ajoutée."
     }
   ],
   "publication_reference": "Commit contenant ce fichier, dans main."

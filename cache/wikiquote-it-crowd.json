@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-it-crowd",
+    "url": "https://en.wikiquote.org/wiki/The_IT_Crowd",
+    "title": "The IT Crowd — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:14:30.816451Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn311view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8009f78a18295dc31617fc29",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8009f78a18295dc31617fc29/text_witness",
+      "excerpt_sha256": "70dd307b2c12bd8256f2df8d783fec7757d96431c396d14d64f4fde141e501e2"
+    },
+    {
+      "candidate_id": "w2-82dd124fa8c0d57ed6e53b92",
+      "excerpt_pointer": "data/candidates.jsonl#w2-82dd124fa8c0d57ed6e53b92/text_witness",
+      "excerpt_sha256": "56398f722bf8c15a30f9b448a063fc93bb6ba497774ff5e614d767811bc9753e"
+    }
+  ]
+}

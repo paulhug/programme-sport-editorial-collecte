@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-kaamelott-perceval",
+    "url": "https://fr.wikiquote.org/wiki/Kaamelott/Perceval",
+    "title": "Kaamelott — Perceval",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:16:11.962723Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn318view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6bdf33cd538dadb2f9f2c35e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6bdf33cd538dadb2f9f2c35e/text_witness",
+      "excerpt_sha256": "fc4c5df0b4b7560dcce02e6ae8c45df4b3e531582923decd6c2f82334822e38c"
+    },
+    {
+      "candidate_id": "w2-8799c5cc022c6c0ccbd2d40d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8799c5cc022c6c0ccbd2d40d/text_witness",
+      "excerpt_sha256": "69988c1c284d032aa393a6033c3e277dac43d6dd4aca2a4694b9aa4ec3c22dfb"
+    }
+  ]
+}

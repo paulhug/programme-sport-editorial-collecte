@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "syfy-shadows-quotes-2022",
+    "url": "https://www.syfy.com/syfy-wire/what-we-do-in-the-shadows-fx-best-quotes",
+    "title": "The 9 greatest quotes from FX’s What We Do in the Shadows",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:11:46.248726Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn300view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3dd1ddc84ad1dcf9c98c301f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3dd1ddc84ad1dcf9c98c301f/text_witness",
+      "excerpt_sha256": "f8ad042b60c0141373859d3142ce5eb9a92e9584db4d4dedba9692277b1c9c8c"
+    },
+    {
+      "candidate_id": "w2-e4677809f980c9366ddbfc96",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e4677809f980c9366ddbfc96/text_witness",
+      "excerpt_sha256": "0764b9734935ec31ca08ac4fce41c5df7b4aa8ba1c090eb66ce3735d52bb243f"
+    },
+    {
+      "candidate_id": "w2-fd137cda21f66027ed82e2be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fd137cda21f66027ed82e2be/text_witness",
+      "excerpt_sha256": "4240abb60844a566a6fe19f326fd5e7109b769bb30821da46923c2e263f4bf5f"
+    }
+  ]
+}

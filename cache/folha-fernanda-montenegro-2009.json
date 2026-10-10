@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "folha-fernanda-montenegro-2009",
+    "url": "https://m.folha.uol.com.br/ilustrada/2009/05/565882-leia-integra-de-entrevista-com-fernanda-montenegro.shtml",
+    "title": "Leia íntegra de entrevista com Fernanda Montenegro",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:13:53.656134Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn309view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d6c17519c0eaaa2cced406f2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d6c17519c0eaaa2cced406f2/text_witness",
+      "excerpt_sha256": "9fd6298d2528989804747a621a229a94f62343a4b060fadedc92997eb4d9b0d3"
+    },
+    {
+      "candidate_id": "w2-b3bd5a6827ac1e9b036911d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3bd5a6827ac1e9b036911d3/text_witness",
+      "excerpt_sha256": "541d0e9ff2640ace2240ce084c7920ce6d9b7411a0418169bb9b1272706a7428"
+    }
+  ]
+}

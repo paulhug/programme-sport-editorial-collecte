@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-shrek-2",
+    "url": "https://en.wikiquote.org/wiki/Shrek_2",
+    "title": "Shrek 2 — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:15:22.710122Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn314view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b74d44126ee646a95b011bff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b74d44126ee646a95b011bff/text_witness",
+      "excerpt_sha256": "7420c2ef56126e62273729f536610e176a034ef312f508e4e3b3131f729eaf78"
+    },
+    {
+      "candidate_id": "w2-43786300a64487bb692c7d69",
+      "excerpt_pointer": "data/candidates.jsonl#w2-43786300a64487bb692c7d69/text_witness",
+      "excerpt_sha256": "059610ec1c58f7450d40b91d7532c677841c694ad480aa0635ad865b4c2577f3"
+    }
+  ]
+}

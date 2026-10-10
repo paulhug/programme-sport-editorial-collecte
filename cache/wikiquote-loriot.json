@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-loriot",
+    "url": "https://de.wikiquote.org/wiki/Loriot",
+    "title": "Loriot — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:16:11.962690Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn317view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d9ad1af729afa718ee1549ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d9ad1af729afa718ee1549ff/text_witness",
+      "excerpt_sha256": "0c93da93cfc902725a9d7d7ded6f6072ee20c2d07be87955f46aecee7c19e25e"
+    },
+    {
+      "candidate_id": "w2-0edc6028ddf6b8036c402f6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0edc6028ddf6b8036c402f6b/text_witness",
+      "excerpt_sha256": "ec26e4662e88254bdd8ed397e08ad38f1e0598d36a4614c1e8fa21ef5b2c270e"
+    }
+  ]
+}

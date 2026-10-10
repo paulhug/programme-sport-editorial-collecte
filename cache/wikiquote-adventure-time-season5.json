@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-adventure-time-season5",
+    "url": "https://en.wikiquote.org/wiki/Adventure_Time_(season_5)",
+    "title": "Adventure Time, season 5 — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:19:03.073466Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn330view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c81e43bb5b73f9a8df2e3850",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c81e43bb5b73f9a8df2e3850/text_witness",
+      "excerpt_sha256": "463acfe59bd0a496862c68bb85f9704419e0db19e6d9b490b3e0cf359f94ec87"
+    },
+    {
+      "candidate_id": "w2-564c6727ad999cf0d1758569",
+      "excerpt_pointer": "data/candidates.jsonl#w2-564c6727ad999cf0d1758569/text_witness",
+      "excerpt_sha256": "c5ee53a8a1dcd8ac654a6fa5e8ce11f6548c31ebd17b92cd34cbf5cba291ae3c"
+    },
+    {
+      "candidate_id": "w2-75ceb87b1e3fb74bcfbfe748",
+      "excerpt_pointer": "data/candidates.jsonl#w2-75ceb87b1e3fb74bcfbfe748/text_witness",
+      "excerpt_sha256": "a39bb3232a57c91803908e5fc49e0b7c9a4a132c4589e20ae270aca8e5eacf06"
+    }
+  ]
+}

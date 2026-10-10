@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-douze-travaux-asterix",
+    "url": "https://fr.wikiquote.org/wiki/Les_Douze_Travaux_d'Ast%C3%A9rix",
+    "title": "Les Douze Travaux d’Astérix — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:19:03.073456Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn329view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a38f385ee914556527d8fbad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a38f385ee914556527d8fbad/text_witness",
+      "excerpt_sha256": "cc495410b4045d6f99dad3afa25d9064011250e3d255c2cbc2ef406615cf2f2c"
+    },
+    {
+      "candidate_id": "w2-18b80c7c1d255b290b19f017",
+      "excerpt_pointer": "data/candidates.jsonl#w2-18b80c7c1d255b290b19f017/text_witness",
+      "excerpt_sha256": "6b6e668768eda13fd0e57fb9d15356f64ccbab0547c2214c0792c5d29710d9b4"
+    },
+    {
+      "candidate_id": "w2-6ae39a155de0b6ef22ac49a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ae39a155de0b6ef22ac49a6/text_witness",
+      "excerpt_sha256": "9a393d2e5f75dbfb83dd013d35a22c6b10c12944b19e40da8dc1a3fdf274191c"
+    }
+  ]
+}

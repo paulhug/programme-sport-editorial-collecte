@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-brooklyn-season4",
+    "url": "https://en.wikiquote.org/wiki/Brooklyn_Nine-Nine_(season_4)",
+    "title": "Brooklyn Nine-Nine, season 4 — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:16:11.962730Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn318view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8bf27b0458233cfc38480f7f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8bf27b0458233cfc38480f7f/text_witness",
+      "excerpt_sha256": "9b3a6e0fab0532b79aafdf1d579e422572af8bdf66ebfa0bd0522ae02b5532d9"
+    },
+    {
+      "candidate_id": "w2-7c69dbb7626a8341d9d86f2e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c69dbb7626a8341d9d86f2e/text_witness",
+      "excerpt_sha256": "0c84fa369de169117d57451f27a9485bbc40396cdc9182cf90c32eca9f84898c"
+    },
+    {
+      "candidate_id": "w2-1efbb4f24e267587e8d90145",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1efbb4f24e267587e8d90145/text_witness",
+      "excerpt_sha256": "5581e36ce28acaedacfd05d5f8704de1175b05682834f804ecbd0ed7fa9c1685"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "time-naomi-osaka-essay-2021",
+    "url": "https://time.com/6077128/naomi-osaka-essay-tokyo-olympics/",
+    "title": "Naomi Osaka: It’s O.K. Not to Be O.K.",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:18:10.020314Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn326view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-58eb9f03d96b8823fea21dc2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58eb9f03d96b8823fea21dc2/text_witness",
+      "excerpt_sha256": "55640a3dece26572890dff099d203b1041228172c6e6389f6af7051477cb7446"
+    },
+    {
+      "candidate_id": "w2-5c11d77b8240a42ab2a1b057",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c11d77b8240a42ab2a1b057/text_witness",
+      "excerpt_sha256": "2d7c883c8baa7ee630a4bd77a579f48e5c03c14b7587e61bfb2295825ad26b8c"
+    }
+  ]
+}

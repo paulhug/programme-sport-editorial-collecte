@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-pappa-ante-portas",
+    "url": "https://de.wikiquote.org/wiki/Pappa_ante_portas",
+    "title": "Pappa ante portas — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:16:11.962715Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn318view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-80a151578593b29a842b5605",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80a151578593b29a842b5605/text_witness",
+      "excerpt_sha256": "0ec6c78e85ed08f9b4253b78e3978e1b512f52c3fd53de293f723dc86ce655ec"
+    },
+    {
+      "candidate_id": "w2-c439e2f1f435914214dba6a5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c439e2f1f435914214dba6a5/text_witness",
+      "excerpt_sha256": "b2143cfa9ab12e5eb95b45a0d304b20df695f730412c56adab8e06e285e75cad"
+    }
+  ]
+}

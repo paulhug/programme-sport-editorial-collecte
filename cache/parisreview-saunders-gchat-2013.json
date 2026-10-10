@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "parisreview-saunders-gchat-2013",
+    "url": "https://www.theparisreview.org/blog/2013/12/23/gchatting-with-george-saunders/",
+    "title": "Gchatting with George Saunders",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:12:11.864371Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn302view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-63a382c37d96ef3b3613d96a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-63a382c37d96ef3b3613d96a/text_witness",
+      "excerpt_sha256": "b7a1cfc8dcc1840a1b43b0dc696a1031a32f526781472cd3934df6ffcf47bf31"
+    },
+    {
+      "candidate_id": "w2-3cb102b87de43fb6bcd40d2b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3cb102b87de43fb6bcd40d2b/text_witness",
+      "excerpt_sha256": "d5c6b8ee0097c5d621e3b6aab55af051f7733352779ccde16d3c5fee90c01790"
+    },
+    {
+      "candidate_id": "w2-54f00535d2e4eddd2554db66",
+      "excerpt_pointer": "data/candidates.jsonl#w2-54f00535d2e4eddd2554db66/text_witness",
+      "excerpt_sha256": "45f6839f01092eae31c8a8f48cb15d41663857323c9a3ae8a1cb1b53693b2653"
+    }
+  ]
+}

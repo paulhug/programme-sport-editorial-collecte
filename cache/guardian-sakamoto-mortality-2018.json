@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-sakamoto-mortality-2018",
+    "url": "https://www.theguardian.com/music/2018/feb/08/electronic-composer-ryuichi-sakamoto-my-great-regret-david-bowie",
+    "title": "Electronic pioneer Ryuichi Sakamoto",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:13:53.656110Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn308view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9dd544209f52cbf5765199c0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9dd544209f52cbf5765199c0/text_witness",
+      "excerpt_sha256": "2dd35027db56c5329da0e087ff1848334ba8f670638588fef668f230823e2a47"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "tci-mitski-learning-2017",
+    "url": "https://thecreativeindependent.com/people/mitski-on-learning-how-things-work/",
+    "title": "Mitski on learning how things work",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:12:50.067263Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn304view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-04a9d40597d19cae1aabcc2b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04a9d40597d19cae1aabcc2b/text_witness",
+      "excerpt_sha256": "c2507f21f63e5b955ab5cc97c6e56e4fa6c51d3c6e7b3a4733d4036f1bf39dc8"
+    },
+    {
+      "candidate_id": "w2-a90e217a21f1d0ee86bfba1e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a90e217a21f1d0ee86bfba1e/text_witness",
+      "excerpt_sha256": "6fe8853430c4eb95a6193776b6d09d5217375f958f5d3993beeb66b695a14145"
+    }
+  ]
+}

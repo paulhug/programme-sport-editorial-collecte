@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-spiderman-spiderverse",
+    "url": "https://en.wikiquote.org/wiki/Spider-Man:_Into_the_Spider-Verse",
+    "title": "Spider-Man: Into the Spider-Verse — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:19:03.073476Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn330view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6eda2e911e1fc5599a6b1b3c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6eda2e911e1fc5599a6b1b3c/text_witness",
+      "excerpt_sha256": "f91f7e472e49dbe864ae15f5cdc3e0362cf80712e97bdbfd1bccf8e42294f53d"
+    },
+    {
+      "candidate_id": "w2-7285ed7b360e31ec683622d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7285ed7b360e31ec683622d4/text_witness",
+      "excerpt_sha256": "b4b99c7b62c286c9391bd83e3c3390d4e83c73a033aba141900b9fcb2d10f618"
+    },
+    {
+      "candidate_id": "w2-5a9ba3ffe0f504df1acc4482",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a9ba3ffe0f504df1acc4482/text_witness",
+      "excerpt_sha256": "39b0693f1470def01361368a24a44fde55969aec7890c0b04cd7771509adad91"
+    }
+  ]
+}

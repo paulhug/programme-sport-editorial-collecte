@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bfi-mikkelsen-2021",
+    "url": "https://www.bfi.org.uk/sight-and-sound/features/minimalist-dramatic-stillness-mads-mikkelsen-another-round",
+    "title": "The dramatic stillness of Mads Mikkelsen",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:11:46.248699Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn299view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7465881c001cdeb2845ca1fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7465881c001cdeb2845ca1fc/text_witness",
+      "excerpt_sha256": "79c078f10df5c63ae4476b7dcebe2cb6850c492ee6b71d547d0354c84c4bcb34"
+    },
+    {
+      "candidate_id": "w2-ee7852a2f79a9d5ea0e89956",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ee7852a2f79a9d5ea0e89956/text_witness",
+      "excerpt_sha256": "0983bf84c03cdc0f10413b4605a1e4835e0cf361da14333f2b09d6bf9259665b"
+    }
+  ]
+}

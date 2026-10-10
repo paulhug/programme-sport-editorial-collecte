@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "tvquotes-derry-orla",
+    "url": "https://tvquot.es/derry-girls/orla/",
+    "title": "Orla McCool Quotes — Derry Girls",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:12:50.067290Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn304view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b7c7ac59cbc5a79f39fe6944",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b7c7ac59cbc5a79f39fe6944/text_witness",
+      "excerpt_sha256": "acde0d2165abd331f324791ef9ea2bcc178ccc495a887186e9b740a49f5e8c02"
+    },
+    {
+      "candidate_id": "w2-035915a1433a801e0af9fc4f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-035915a1433a801e0af9fc4f/text_witness",
+      "excerpt_sha256": "8d0a6ea158d34847f9e0182d2ee294ca9a5ac1de4dce4e309d90c8f1bbb6de64"
+    },
+    {
+      "candidate_id": "w2-be8689499be1ff9db9d675f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-be8689499be1ff9db9d675f7/text_witness",
+      "excerpt_sha256": "ee6453651bae9134191a7050133fb1858d22b514eb680fd584121b62a725a7a4"
+    }
+  ]
+}

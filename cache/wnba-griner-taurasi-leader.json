@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wnba-griner-taurasi-leader",
+    "url": "https://www.wnba.com/news/brittney-griner-becoming-leader-destined",
+    "title": "Brittney Griner Is Becoming The Leader She Was Destined To Be",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:18:10.020297Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn325view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bac34f3b7dbdd557d1ee0c7d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bac34f3b7dbdd557d1ee0c7d/text_witness",
+      "excerpt_sha256": "a12c6dd3f2b46b1a7531efc0afcc7bde7d1e4d8aa859bed0b7575e105ba9c90d"
+    },
+    {
+      "candidate_id": "w2-867d40cae3603653141ade7e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-867d40cae3603653141ade7e/text_witness",
+      "excerpt_sha256": "a95654f4cdd4cee061b3a67de6d1b7a7df24898c64710579ecb268feedcbb99e"
+    }
+  ]
+}

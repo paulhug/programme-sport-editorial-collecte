@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "freshair-reservation-dogs-excerpt",
+    "url": "https://freshairarchive.org/segments/reservation-dogs-co-creator-says-show-gives-audiences-permission-laugh-0",
+    "title": "Reservation Dogs — Fresh Air excerpt",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:13:53.656123Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn309view0",
+    "note": "Transcription par Fresh Air d’un extrait du pilote de la série, dans un entretien avec Sterlin Harjo ; secondaire par rapport au dialogue de fiction."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-85fdd38befcd1869716ca940",
+      "excerpt_pointer": "data/candidates.jsonl#w2-85fdd38befcd1869716ca940/text_witness",
+      "excerpt_sha256": "d0b491247ded42fa11b18a23253d3cdc6954c7412c96659110a952ff701a4985"
+    },
+    {
+      "candidate_id": "w2-55409da584e5e752e0e3d68a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55409da584e5e752e0e3d68a/text_witness",
+      "excerpt_sha256": "ae3177750c11b4713795680950c3c7389cfba191a81137f42739ca01f1be1110"
+    },
+    {
+      "candidate_id": "w2-b9d399080560ff3a3d43af0e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9d399080560ff3a3d43af0e/text_witness",
+      "excerpt_sha256": "d9b2d5f580e8c9c0c1d1f3c4990dc23b616d61f472ce20ddcf7463d46050c8dd"
+    }
+  ]
+}

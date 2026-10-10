@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-kung-fu-hustle",
+    "url": "https://en.wikiquote.org/wiki/Kung_Fu_Hustle",
+    "title": "Kung Fu Hustle — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:15:22.710091Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn315view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7ae6acae419065f9c1509940",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ae6acae419065f9c1509940/text_witness",
+      "excerpt_sha256": "ffe20b509ddf30b08090fb6bfd566a3569c9d41a7f241d9a048212956744e4f8"
+    },
+    {
+      "candidate_id": "w2-892a6377c9490b35d7e4da14",
+      "excerpt_pointer": "data/candidates.jsonl#w2-892a6377c9490b35d7e4da14/text_witness",
+      "excerpt_sha256": "d767c66e16efe13dd9f35d02302d8452940f6ca285cc565f5dcd745617f3109a"
+    },
+    {
+      "candidate_id": "w2-ef33172dbd29dcf40f20dd81",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ef33172dbd29dcf40f20dd81/text_witness",
+      "excerpt_sha256": "a4ec371fc726e5bf67bd907d2c47b181f940d99b0574c7f9d8565841885ddeb8"
+    }
+  ]
+}

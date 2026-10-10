@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "tpt-marta-carta-2023-pt",
+    "url": "https://www.theplayerstribune.com/br/posts/carta-marta-selecao-brasileira-copa-do-mundo-feminina",
+    "title": "Para Todas as Meninas Que Amam o Futebol",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:18:10.020306Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn327view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-17ab9843e03a4ad0136d5f97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-17ab9843e03a4ad0136d5f97/text_witness",
+      "excerpt_sha256": "b74f56d882a919cf4ae46be25ec87cfa5315e6c796341f7e58ee07297f384ff7"
+    },
+    {
+      "candidate_id": "w2-b060ec8194a047482f03efd0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b060ec8194a047482f03efd0/text_witness",
+      "excerpt_sha256": "629bc651f8737a4b96790afbd2dacff36efb8f5a0b595e223cec115246867463"
+    },
+    {
+      "candidate_id": "w2-829296abf07581be14177870",
+      "excerpt_pointer": "data/candidates.jsonl#w2-829296abf07581be14177870/text_witness",
+      "excerpt_sha256": "6c483dea5b98106b7186e8e6f6907d60bd227e7cda8ca078d0ac2720b91af6e2"
+    }
+  ]
+}

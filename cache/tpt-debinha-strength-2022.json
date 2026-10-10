@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "tpt-debinha-strength-2022",
+    "url": "https://www.theplayerstribune.com/posts/debinha-soccer-brazil-english",
+    "title": "The Strength to Go Beyond — Debinha",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:18:10.020272Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn325view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-277826b094fbd2d36bd5ffdf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-277826b094fbd2d36bd5ffdf/text_witness",
+      "excerpt_sha256": "896e9ed20f4af4a76928e518be3a28f8443b2088b26e4aba7e78c7b8134cc045"
+    },
+    {
+      "candidate_id": "w2-b6bba20fa352bdf595ec7318",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6bba20fa352bdf595ec7318/text_witness",
+      "excerpt_sha256": "adb199bf741600f4366777b5c515060e8ed47ab1c5a0a6e0812ae311f1242aab"
+    }
+  ]
+}

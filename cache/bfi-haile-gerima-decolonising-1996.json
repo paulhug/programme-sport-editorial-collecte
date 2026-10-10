@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bfi-haile-gerima-decolonising-1996",
+    "url": "https://www.bfi.org.uk/sight-and-sound/features/black-film-bulletin-haile-gerima-decolonising-film",
+    "title": "Haile Gerima: decolonising film",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:15:22.710140Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn315view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0592d1d8bc8ae20700ba3ef9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0592d1d8bc8ae20700ba3ef9/text_witness",
+      "excerpt_sha256": "f05a337a90eb058cccc7a09af8a8c5aa80fd1838421faa7a1c3d136a86c9ec00"
+    },
+    {
+      "candidate_id": "w2-bc4e1581e3375a4d1a7f6814",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bc4e1581e3375a4d1a7f6814/text_witness",
+      "excerpt_sha256": "3c8400f342d438986f6b97052156c4b4b1d1f913587c74719450661063485927"
+    }
+  ]
+}

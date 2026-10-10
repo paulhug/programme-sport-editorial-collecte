@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bfi-bong-memories-interview-2003",
+    "url": "https://www.bfi.org.uk/sight-and-sound/interviews/bong-joon-ho-memories-of-murder-2003-korean-cinema-breakthrough",
+    "title": "Bong Joon Ho on Memories of Murder",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:17:02.332639Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn322view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9c11e0464f6e83c0a0cd86ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9c11e0464f6e83c0a0cd86ff/text_witness",
+      "excerpt_sha256": "0e3086353a26a84ac6906163d67739cf6ceb3d6dafb75dd74419ee92f803bb21"
+    },
+    {
+      "candidate_id": "w2-415bc9a3e4e9999111203e3a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-415bc9a3e4e9999111203e3a/text_witness",
+      "excerpt_sha256": "7c9280d15a62e6483f332d52b4748dccca47def898c2b3f6a98183ab159bb0c0"
+    }
+  ]
+}

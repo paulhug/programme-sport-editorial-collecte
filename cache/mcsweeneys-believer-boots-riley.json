@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "mcsweeneys-believer-boots-riley",
+    "url": "https://www.mcsweeneys.net/articles/an-interview-with-filmmaker-and-musician-boots-riley",
+    "title": "Excerpts from The Believer — Boots Riley",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:13:53.656116Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn308view4",
+    "note": "Extrait d’entretien d’Annalee Newitz, republié par McSweeney’s depuis The Believer ; première date non contrôlée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-392f2cb2fd1936fb64c04457",
+      "excerpt_pointer": "data/candidates.jsonl#w2-392f2cb2fd1936fb64c04457/text_witness",
+      "excerpt_sha256": "95d075e6d49e0d1d39e0b9c307f0ad2429255dae7755d0dd57dd6e27736bb1c0"
+    },
+    {
+      "candidate_id": "w2-22af9b69d97b0ce9dea85463",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22af9b69d97b0ce9dea85463/text_witness",
+      "excerpt_sha256": "294cb56d3439972972f6ed64eb4d4496334248ab9ba78a821e1d6fc600520f58"
+    }
+  ]
+}

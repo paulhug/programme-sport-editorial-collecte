@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-emperor-new-groove",
+    "url": "https://en.wikiquote.org/wiki/The_Emperor's_New_Groove",
+    "title": "The Emperor’s New Groove — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:14:30.816480Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn312view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-73918c68f3f8a75b09083022",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73918c68f3f8a75b09083022/text_witness",
+      "excerpt_sha256": "5f3eabceb4d6cfac8f30da0f11cc82ef1cb49041f1bb5c48ecb807c838e8b40a"
+    },
+    {
+      "candidate_id": "w2-9d9ff52f0eeb66963dace846",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d9ff52f0eeb66963dace846/text_witness",
+      "excerpt_sha256": "2c0895e7e91f2c9221989e4bc7392e635a6dc5db4c32a1d1ae5f6e2db329c3d6"
+    },
+    {
+      "candidate_id": "w2-03f0736d1f58d33e2f2a9372",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03f0736d1f58d33e2f2a9372/text_witness",
+      "excerpt_sha256": "1dedb1e6f128606934e8e6358a8c0cb934f596c3f99858e72630c13ff4231825"
+    }
+  ]
+}

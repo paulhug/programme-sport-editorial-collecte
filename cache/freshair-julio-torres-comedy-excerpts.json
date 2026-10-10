@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "freshair-julio-torres-comedy-excerpts",
+    "url": "https://freshairarchive.org/segments/comicfilmmaker-and-star-julio-torres-spins-immigration-stress-satire",
+    "title": "Julio Torres — interview and performance excerpts",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:17:02.332665Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn321view0",
+    "note": "Source radio primaire pour l’entretien ; ces candidats proviennent des extraits de spectacles et film transcrits, donc preuve secondaire pour eux."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5a5e9cfc392a0d5528a9fde7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a5e9cfc392a0d5528a9fde7/text_witness",
+      "excerpt_sha256": "81c0ae806bd4e21e9de8d69e8f41d5e1718963ac238f3e57f12833c1450d1dae"
+    },
+    {
+      "candidate_id": "w2-162b9deac59915b1dba4b2dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-162b9deac59915b1dba4b2dc/text_witness",
+      "excerpt_sha256": "53163cc1d79f3aca05d470c3f7c7fd5153397acf9c4478e81fb726375dd54306"
+    },
+    {
+      "candidate_id": "w2-836070a8d1c7e7eb4b0a3b29",
+      "excerpt_pointer": "data/candidates.jsonl#w2-836070a8d1c7e7eb4b0a3b29/text_witness",
+      "excerpt_sha256": "2e0bcad35f5fbe7a35c0c8755638a215ef5632c69e49d395488d8438f3d040f7"
+    }
+  ]
+}
