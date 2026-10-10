@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "cnc-sissako-blacktea-2024",
+    "url": "https://www.cnc.fr/cinema/actualites/abderrahmane-sissako--le-cinema-nous-oblige-a-nous-adapter-a-penser-autrement_2140849",
+    "title": "Abderrahmane Sissako : Le cinéma nous oblige à nous adapter",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:40:17.774753Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn399view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2d060c4a6ce0df3c91387cb0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d060c4a6ce0df3c91387cb0/text_witness",
+      "excerpt_sha256": "1ace315134f167cc71e5045c43a0cbaf1306ae920e39f82a3403fa4a82756c86"
+    },
+    {
+      "candidate_id": "w2-27ce8f4497719a4c0be8644f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-27ce8f4497719a4c0be8644f/text_witness",
+      "excerpt_sha256": "e50673de4e27639c8cd719746726ed91a6d96a9a24995b74094805073a42c6d0"
+    }
+  ]
+}

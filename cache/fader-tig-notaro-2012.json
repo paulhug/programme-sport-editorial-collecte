@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "fader-tig-notaro-2012",
+    "url": "https://www.thefader.com/2012/10/30/interview-tig-notaro",
+    "title": "Interview: Tig Notaro",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:42:50.183484Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn410view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-de9161eff9f78f66ca57cfdf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de9161eff9f78f66ca57cfdf/text_witness",
+      "excerpt_sha256": "d4caca135431e0bed9b45cbee78d4cf0fb9b53c9a6e36675ddc8b809ca290cf9"
+    },
+    {
+      "candidate_id": "w2-6cea276f73bf4514a3170502",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6cea276f73bf4514a3170502/text_witness",
+      "excerpt_sha256": "c05d3c20ebeb30841952789264952fa9b5a4440923dd08077eec52c3f91159e5"
+    },
+    {
+      "candidate_id": "w2-43f30da4478b36b0a9894b20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-43f30da4478b36b0a9894b20/text_witness",
+      "excerpt_sha256": "6faf69f75d3b62ffde277ac77923e0c4fb3bcf9bac2bbda9dd3988ca3c018c75"
+    }
+  ]
+}

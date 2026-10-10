@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "yle-kaurismaki-archives",
+    "url": "https://yle.fi/a/20-79313",
+    "title": "Aki Kaurismäen haastatteluja kolmelta vuosikymmeneltä",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:45:53.572474Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn414view1",
+    "note": "Yle documente ses archives d’entretiens ; seuls les courts extraits écrits sont contrôlés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e75833aa6cb1af6096f1f9ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e75833aa6cb1af6096f1f9ea/text_witness",
+      "excerpt_sha256": "f871ee347ba8acef926e223acc2d655480795e7cd0b86fc8aa74f6b555babc36"
+    },
+    {
+      "candidate_id": "w2-b20495af58f485d850744c50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b20495af58f485d850744c50/text_witness",
+      "excerpt_sha256": "f2de5beb27257ef7d226174645d0622f6760e0fc5215e31cb92e7ccadf2c1ef7"
+    },
+    {
+      "candidate_id": "w2-937d63f4a626dceb5cb99868",
+      "excerpt_pointer": "data/candidates.jsonl#w2-937d63f4a626dceb5cb99868/text_witness",
+      "excerpt_sha256": "31fac4a8eb4d114aba06d848c9c48b8495c30dae00f959e5aa23956484b2355e"
+    }
+  ]
+}

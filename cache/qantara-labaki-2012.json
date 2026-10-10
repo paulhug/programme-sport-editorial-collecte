@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "qantara-labaki-2012",
+    "url": "https://qantara.de/en/article/interview-nadine-labaki-thinking-outside-box",
+    "title": "Thinking Outside the Box — Interview with Nadine Labaki",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:38:56.170897Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn392view0",
+    "note": "Version anglaise explicitement traduite de l’allemand par Jennifer Taylor ; langue de parole non établie."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d81c72445c707099fdb55543",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d81c72445c707099fdb55543/text_witness",
+      "excerpt_sha256": "71d183b88863a66605167510a91c126c21484b37c5b4d2b9bf6820d612966c9f"
+    },
+    {
+      "candidate_id": "w2-d2834a431cbbab3a81b92b42",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2834a431cbbab3a81b92b42/text_witness",
+      "excerpt_sha256": "f457a9f4535b202774a30a16ee1930fcbb9e267beb947b00ccdc114fd5e6c9e4"
+    }
+  ]
+}

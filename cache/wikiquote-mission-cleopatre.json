@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-mission-cleopatre",
+    "url": "https://fr.wikiquote.org/wiki/Ast%C3%A9rix_&_Ob%C3%A9lix_:_Mission_Cl%C3%A9op%C3%A2tre",
+    "title": "Astérix & Obélix : Mission Cléopâtre — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:37:42.336170Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn385view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ffa6bca07f1c1322e8672ade",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffa6bca07f1c1322e8672ade/text_witness",
+      "excerpt_sha256": "b4aeb309db945f85abad4de01424270550df00b5de632f0a623af921b059e027"
+    },
+    {
+      "candidate_id": "w2-c16f0fe52ba70a5574785cda",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c16f0fe52ba70a5574785cda/text_witness",
+      "excerpt_sha256": "d5d7e4d7723292f268bf5f27680ddaee416f375f024db409e2b0c1b1ed55f5c6"
+    }
+  ]
+}

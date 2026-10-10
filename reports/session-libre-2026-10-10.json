@@ -5,18 +5,18 @@
   "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
   "baseline_candidates": 319,
   "baseline_rejected_duplicates": 26,
-  "elapsed_minutes_at_checkpoint": 35.2291,
-  "candidates": 593,
-  "new_candidates": 274,
-  "opened_text_proofs": 591,
-  "new_opened_text_proofs": 274,
-  "primary": 260,
-  "secondary": 331,
+  "elapsed_minutes_at_checkpoint": 44.7507,
+  "candidates": 653,
+  "new_candidates": 334,
+  "opened_text_proofs": 651,
+  "new_opened_text_proofs": 334,
+  "primary": 281,
+  "secondary": 370,
   "rejected_duplicates": 28,
   "new_rejected_duplicates": 2,
-  "distinct_source_urls": 289,
-  "source_manifest_entries": 305,
-  "next_lot": "099",
+  "distinct_source_urls": 315,
+  "source_manifest_entries": 331,
+  "next_lot": "110",
   "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
   "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
   "limits": [
@@ -91,6 +91,18 @@
       "status": "internal_error",
       "retrieval_ref": "turn379view1",
       "reason": "Ouverture non aboutie ; source reportée, aucune preuve acquise et aucune nouvelle tentative."
+    },
+    {
+      "url": "https://www1.rfi.fr/actufr/articles/038/article_20304.asp",
+      "status": "internal_error",
+      "retrieval_ref": "turn398view2",
+      "reason": "Ouverture non aboutie ; aucune citation du résultat de recherche ingérée, source reportée sans nouvelle tentative."
+    },
+    {
+      "url": "https://www.radiofrance.fr/franceinter/podcasts/les-p-tits-bateaux/les-p-tits-bateaux-4933700",
+      "status": "restricted_url",
+      "retrieval_ref": "turn403view0",
+      "reason": "Première ouverture partielle exploitable seulement pour méthode de travail ; phrase recherchée absente du texte retourné. Ouverture suivante refusée, aucune citation ingérée, aucune nouvelle tentative."
     }
   ],
   "budget_skips_this_session": [

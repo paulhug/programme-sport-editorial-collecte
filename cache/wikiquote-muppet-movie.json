@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-muppet-movie",
+    "url": "https://en.wikiquote.org/wiki/The_Muppet_Movie",
+    "title": "The Muppet Movie — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:41:12.261202Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn402view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ffd742df1ce17c6ffb892f33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffd742df1ce17c6ffb892f33/text_witness",
+      "excerpt_sha256": "33622c25839f6e4152b8cc2cc46eb9b49057d00e628de8c3410c9134a7a5ab04"
+    },
+    {
+      "candidate_id": "w2-a593261a822b8dfcfc1250b9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a593261a822b8dfcfc1250b9/text_witness",
+      "excerpt_sha256": "1fdc33899065e346462a0d1be7900c6e59e182378c115c7c54667a7a5ea98c86"
+    },
+    {
+      "candidate_id": "w2-474581beef2cbfedfd4dd1a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-474581beef2cbfedfd4dd1a1/text_witness",
+      "excerpt_sha256": "3c4b573ef688811b1f1730f275d32f23cebebf9e77565053c4accdfd2691acb1"
+    }
+  ]
+}

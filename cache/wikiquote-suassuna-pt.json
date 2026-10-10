@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-suassuna-pt",
+    "url": "https://pt.wikiquote.org/wiki/Ariano_Suassuna",
+    "title": "Ariano Suassuna — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:38:22.406831Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn388view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d1469147c7624d0353be6dea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1469147c7624d0353be6dea/text_witness",
+      "excerpt_sha256": "ff3c5b5c0d1c8cce2e4b18744e738e53067c86df126a3dfeea0c664aa1a33d2f"
+    },
+    {
+      "candidate_id": "w2-5570ad0fc1f6e156645c3b0d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5570ad0fc1f6e156645c3b0d/text_witness",
+      "excerpt_sha256": "9a6bea5094dfec86e7b2c488ea57c1899db0d80b923c1ba636d96af435483634"
+    }
+  ]
+}

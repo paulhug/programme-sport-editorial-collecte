@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "spaced-bcg",
+    "url": "https://www.comedy.co.uk/tv/spaced/quotes/",
+    "title": "Spaced quotes — British Comedy Guide",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:45:53.572451Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn414view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f732463ffab5d93eec156ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f732463ffab5d93eec156ee/text_witness",
+      "excerpt_sha256": "d4f2d3803329f7eed4a848200d67e0c10e57d4e5bd2214252c739a3d3b7a6caf"
+    },
+    {
+      "candidate_id": "w2-6d19ba9c16e5654fd975f82a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6d19ba9c16e5654fd975f82a/text_witness",
+      "excerpt_sha256": "a46bdfc988538767de61e192cb84a17bd6bcb8b86b9ad367877b427f90acc470"
+    }
+  ]
+}

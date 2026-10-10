@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-clue-film",
+    "url": "https://en.wikiquote.org/wiki/Clue",
+    "title": "Clue (film) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:41:12.261175Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn401view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a26a1fafb8430c4fa31a3f81",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a26a1fafb8430c4fa31a3f81/text_witness",
+      "excerpt_sha256": "75d8f9e365669dc598edc953b344638607d121907453eb205eed706d974ef7ef"
+    },
+    {
+      "candidate_id": "w2-69169f4515211f53fccdc3a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69169f4515211f53fccdc3a4/text_witness",
+      "excerpt_sha256": "79e9eba745954643b8bf4488486203c83c002bf03715ff590f03e40558629723"
+    },
+    {
+      "candidate_id": "w2-7db21b693af72da846a34240",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7db21b693af72da846a34240/text_witness",
+      "excerpt_sha256": "970213c4524394c93c2b54e146d5345a20277b1205250111f309347359d473fa"
+    }
+  ]
+}

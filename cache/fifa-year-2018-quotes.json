@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fifa-year-2018-quotes",
+    "url": "https://inside.fifa.com/news/the-year-2018-in-quotes",
+    "title": "The year 2018 in quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:38:22.406864Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn389view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cbba17c9047b141dfdcf1b69",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cbba17c9047b141dfdcf1b69/text_witness",
+      "excerpt_sha256": "c07b6073d570318d373466dc8952aeee84a2d22a5706503920885b080ef1f966"
+    },
+    {
+      "candidate_id": "w2-25ff4717ab9cba409c66bf1f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25ff4717ab9cba409c66bf1f/text_witness",
+      "excerpt_sha256": "7adcb08ffa99346a392462b3d8a6bd6701b2618dc846a7243a2e7a042e86ab06"
+    }
+  ]
+}

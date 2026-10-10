@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "black-books-wq",
+    "url": "https://en.wikiquote.org/wiki/Black_Books",
+    "title": "Black Books — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:44:58.194459Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn412view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4c435f7b52e253c8c1093e3b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c435f7b52e253c8c1093e3b/text_witness",
+      "excerpt_sha256": "6da5aaa40c8f32e6002f76cc1de2159e0efff5568cd114b2afbbe203e88ec521"
+    },
+    {
+      "candidate_id": "w2-13f658151394d6ae9514f3b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13f658151394d6ae9514f3b5/text_witness",
+      "excerpt_sha256": "ca3f084c15de3e1b0b006429d9ca03a9a8b08c9a01bfb45b4ccf3639d3999cf0"
+    }
+  ]
+}

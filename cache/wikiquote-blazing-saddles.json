@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-blazing-saddles",
+    "url": "https://en.wikiquote.org/wiki/Blazing_Saddles",
+    "title": "Blazing Saddles — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:37:15.655894Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn383view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2518bf05ce5425259807d6e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2518bf05ce5425259807d6e0/text_witness",
+      "excerpt_sha256": "6da1bc82b0df74125f6e8580653ee757cb4a673f5c00e3aedb2077d924bf7144"
+    },
+    {
+      "candidate_id": "w2-3ca33d4a5e3a174ad88cbb04",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3ca33d4a5e3a174ad88cbb04/text_witness",
+      "excerpt_sha256": "daeb49bf5580821142eb15d07bb3e5cc730f77c387acc774fdb98e0b6ab1c4fc"
+    },
+    {
+      "candidate_id": "w2-6e0acb28de55b5b7c2ec099b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e0acb28de55b5b7c2ec099b/text_witness",
+      "excerpt_sha256": "bf7da9fef3a1d7b0136dfa65019eb732526a346161d56762fef6511c08989e45"
+    }
+  ]
+}

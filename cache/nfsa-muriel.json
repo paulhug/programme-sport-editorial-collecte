@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "nfsa-muriel",
+    "url": "https://www.nfsa.gov.au/stories/articles/muriels-wedding-best-quotes",
+    "title": "Muriel’s Wedding: Best quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:44:58.194439Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn412view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a052718c8dad68fa9467ec1c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a052718c8dad68fa9467ec1c/text_witness",
+      "excerpt_sha256": "9228d9b0e5a131ea6341c2e529dec33b76016d1a3dc3375b6a2c2f4a660db74e"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wikiquote-mafalda-es",
+    "url": "https://es.wikiquote.org/wiki/Mafalda",
+    "title": "Mafalda — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:38:22.406858Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn388view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f728adf57dad08565f7af7fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f728adf57dad08565f7af7fa/text_witness",
+      "excerpt_sha256": "14921128482f33f9ddd471a8c5aa25e71004aa9d46cb41235d6495d6faf44f49"
+    }
+  ]
+}

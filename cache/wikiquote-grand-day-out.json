@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-grand-day-out",
+    "url": "https://en.wikiquote.org/wiki/A_Grand_Day_Out",
+    "title": "A Grand Day Out — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:37:42.336140Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn386view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2056e1bc72adea9f959a6373",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2056e1bc72adea9f959a6373/text_witness",
+      "excerpt_sha256": "b6cb3e4c05f98814ca8d0fe1969bfb9c1086404745589b9ec952709f302e8a96"
+    },
+    {
+      "candidate_id": "w2-0f357201e9728c89f3847e34",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f357201e9728c89f3847e34/text_witness",
+      "excerpt_sha256": "1fa53bdb4b6dfd055d07d8cd276ad4e633d4d0fa65a516b603afe7195c05c13e"
+    },
+    {
+      "candidate_id": "w2-782a4750b6dd866d52ddd3c8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-782a4750b6dd866d52ddd3c8/text_witness",
+      "excerpt_sha256": "87e6f13571fa20fb10f81d3c5cc708c7919a5229a343e658f31dc10827cb11b0"
+    }
+  ]
+}

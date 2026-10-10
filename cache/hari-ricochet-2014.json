@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "hari-ricochet-2014",
+    "url": "https://ricochet.media/justice/equality/comedy-in-a-world-of-absurdity-an-interview-with-hari-kondabolu/",
+    "title": "Comedy in a world of absurdity: An interview with Hari Kondabolu",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:45:53.572484Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn415view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-17a6400e817142ac63c1aee7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-17a6400e817142ac63c1aee7/text_witness",
+      "excerpt_sha256": "5d7e952799cc85a3ec31fba94f286708ca687ba210aeec5bfa3cf6fc0220acd8"
+    },
+    {
+      "candidate_id": "w2-222d51bce1286a7c78288674",
+      "excerpt_pointer": "data/candidates.jsonl#w2-222d51bce1286a7c78288674/text_witness",
+      "excerpt_sha256": "c82ccff3c8c48a7ef45963228bb211875918fd7664310cef88f25238faa6c37a"
+    },
+    {
+      "candidate_id": "w2-1d4cb7d739453a5f431a432f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d4cb7d739453a5f431a432f/text_witness",
+      "excerpt_sha256": "2adf22a8eef7bca84394d541f82f306d79f8cb87a7cfffe46947a6c217ed2e13"
+    }
+  ]
+}

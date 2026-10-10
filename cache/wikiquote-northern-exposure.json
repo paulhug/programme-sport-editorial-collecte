@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-northern-exposure",
+    "url": "https://en.wikiquote.org/wiki/Northern_Exposure",
+    "title": "Northern Exposure — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:41:51.873647Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn406view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-298711c109bd146c3dfb2b6e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-298711c109bd146c3dfb2b6e/text_witness",
+      "excerpt_sha256": "34f8abd2dad76c04eb57a1a5676a8a65baba6429c15de2fe0efa3cc96fa8cbbc"
+    },
+    {
+      "candidate_id": "w2-a9d01ae0822d891ac77f5edc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a9d01ae0822d891ac77f5edc/text_witness",
+      "excerpt_sha256": "ae9286506c07e3ee851617014138d6649c49d947e9cbfd908fc239897c585ef0"
+    },
+    {
+      "candidate_id": "w2-b188312c6967011aa2b339f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b188312c6967011aa2b339f4/text_witness",
+      "excerpt_sha256": "bd079c56ec7dcf5fe33f17b7299295e80d8e2e3974c4342aa0a8c1b08ef76854"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-stanley-parable",
+    "url": "https://en.wikiquote.org/wiki/The_Stanley_Parable",
+    "title": "The Stanley Parable — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:39:34.771229Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn394view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-202513495cff7cc45b0c54bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-202513495cff7cc45b0c54bd/text_witness",
+      "excerpt_sha256": "2ec2cd25708ef9800a4db304498001581c6635ee23368cdc112643245c2eb323"
+    },
+    {
+      "candidate_id": "w2-2b33d83c9432ee07b196e42d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2b33d83c9432ee07b196e42d/text_witness",
+      "excerpt_sha256": "d845619c9109ada2820c714e7e89754879c37dd1fb045d073f8e5b8c23378f20"
+    }
+  ]
+}

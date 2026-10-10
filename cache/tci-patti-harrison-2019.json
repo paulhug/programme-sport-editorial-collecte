@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "tci-patti-harrison-2019",
+    "url": "https://thecreativeindependent.com/people/comedian-patti-harrison-on-figuring-out-what-success-looks-like/",
+    "title": "Patti Harrison on figuring out what success looks like",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:42:50.183460Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn408view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b090e406b2b580b09161b4be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b090e406b2b580b09161b4be/text_witness",
+      "excerpt_sha256": "ab1e6ffdaca883ce8b175185c03fc7df61b364a7cbc0a958c8a151feee1101ed"
+    },
+    {
+      "candidate_id": "w2-7071da41435b7a1475afc40f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7071da41435b7a1475afc40f/text_witness",
+      "excerpt_sha256": "ed19de3f85d40fd0593d655a95dd963bdacf3992591ae44b847094297b0876cf"
+    }
+  ]
+}

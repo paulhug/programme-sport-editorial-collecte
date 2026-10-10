@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bcg-itcrowd-quotes",
+    "url": "https://www.comedy.co.uk/tv/the_it_crowd/quotes/",
+    "title": "The IT Crowd quotes — British Comedy Guide",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:37:15.655872Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn383view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-31d9f06643586a9afc7e9036",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31d9f06643586a9afc7e9036/text_witness",
+      "excerpt_sha256": "7e1e942fb9d92d8851fd040660d5d19de3045caec58d8ec8ab31a13c5128e611"
+    },
+    {
+      "candidate_id": "w2-d027179e5643b46fc0eb2177",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d027179e5643b46fc0eb2177/text_witness",
+      "excerpt_sha256": "78d3489d1dcb41ab0a58b5c0fe6ee4e6524482ee5517e06c8c3b4a4fd39945d7"
+    }
+  ]
+}

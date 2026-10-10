@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "euronews-labaki-2019",
+    "url": "https://fr.euronews.com/culture/2019/05/09/je-suis-assez-optimiste-pour-le-cinema-arabe-par-nadine-labaki-realisatrice-libanaise",
+    "title": "Entretien avec Nadine Labaki à Beyrouth",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:38:56.170870Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn391view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3d87f2a456cef1c1f665173c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3d87f2a456cef1c1f665173c/text_witness",
+      "excerpt_sha256": "0941dc708e7b11c42f2b3051a9badcfe68df896a2a0fc11321a89661c9b77f0f"
+    },
+    {
+      "candidate_id": "w2-7d2eef2ff0b4c99124650a52",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7d2eef2ff0b4c99124650a52/text_witness",
+      "excerpt_sha256": "7465c361f4e3fa27f1a4846262ae86d26babc77fb3ef7873f218d20acb70392e"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "ziwe-kimberly-drew",
+    "url": "https://ziwe.com/kimberly-drew",
+    "title": "Kimberly Drew — Baited with Ziwe",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:42:50.183492Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn410view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7cc3cc6ce0b15e659db9df14",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7cc3cc6ce0b15e659db9df14/text_witness",
+      "excerpt_sha256": "e3c36fe13c5ddc411d56a3dfcdb2b32664d2c92a5ddb278e9d761326d0726192"
+    },
+    {
+      "candidate_id": "w2-edab82a78ee4f3a03e639f59",
+      "excerpt_pointer": "data/candidates.jsonl#w2-edab82a78ee4f3a03e639f59/text_witness",
+      "excerpt_sha256": "6dba163b2849a6ca7ce0c599ab943e166572bc9e1de08e0594daeb010039db4f"
+    }
+  ]
+}

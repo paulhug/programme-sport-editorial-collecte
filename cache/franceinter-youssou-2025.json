@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "franceinter-youssou-2025",
+    "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-7h50/l-invite-de-7h50-du-mardi-15-avril-2025-1828286",
+    "title": "Youssou N’Dour — L’invité de 7h50, 15 avril 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:40:17.774729Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn398view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e2ad7339824145bb8caa4922",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e2ad7339824145bb8caa4922/text_witness",
+      "excerpt_sha256": "f30a756d0be5bc45198563af3b73415801cfadc154cf2a641815c1a77c835de6"
+    },
+    {
+      "candidate_id": "w2-6c97e40d4a514b8fec734d67",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c97e40d4a514b8fec734d67/text_witness",
+      "excerpt_sha256": "3d49c20e4eae52ef996727331070e7ea3fc8cf96210911fc0b8a26b3ac3f9b6e"
+    }
+  ]
+}
