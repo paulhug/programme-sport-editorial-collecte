@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fatiha-newarab2026",
+    "url": "https://www.newarab.com/features/inside-fatiha-el-ghorris-journey-british-comedy-fame",
+    "title": "Yousra Samir Imran — Fatiha El Ghorri, The New Arab",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:04:16.016372Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn284view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e28a9e0c9ef3c150d34a590",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e28a9e0c9ef3c150d34a590/text_witness",
+      "excerpt_sha256": "809a1334c7c6a31ef388d073f3ed660d8e4cc5b67591fc580e3aa2a8a3643c23"
+    },
+    {
+      "candidate_id": "w2-5d299b1712af9fbc581f4458",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5d299b1712af9fbc581f4458/text_witness",
+      "excerpt_sha256": "8ff1fbe539acb0315af21e4d352f6532ce21b72783e5e0fb36ab690d91b8e1eb"
+    }
+  ]
+}

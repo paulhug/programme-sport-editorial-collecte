@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "ray-isaksson1970",
+    "url": "https://www.bfi.org.uk/sight-and-sound/features/satyajit-ray-conversation-1970-folke-isaksson",
+    "title": "Folke Isaksson — Satyajit Ray, Sight and Sound été 1970",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:03:40.979264Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn281view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f790e7d98dbf53663407ecb7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f790e7d98dbf53663407ecb7/text_witness",
+      "excerpt_sha256": "2aae3bebfd8278f5976ee2154e21fdd2a438af727809958b45acbba2accded22"
+    },
+    {
+      "candidate_id": "w2-4ff9813672a94bc6536bc4a0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ff9813672a94bc6536bc4a0/text_witness",
+      "excerpt_sha256": "9ad557d6276a7e2e6e5242c492c2dfc13473469922f45628b1ef10510dc3d5f9"
+    },
+    {
+      "candidate_id": "w2-50b3a6b4d2f83914ae60e5e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-50b3a6b4d2f83914ae60e5e1/text_witness",
+      "excerpt_sha256": "0abe745680f277361a5b005e82761a02f0c35a1e677493dc9167e06c9d7bbadb"
+    }
+  ]
+}

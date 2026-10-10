@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "whills-excerpt2017",
+    "url": "https://www.starwars.com/news/guardians-of-the-whills-exclusive-excerpt",
+    "title": "Greg Rucka — Guardians of the Whills, extrait officiel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:02:47.771468Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn277view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f54b578c58e9a979eca354b4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f54b578c58e9a979eca354b4/text_witness",
+      "excerpt_sha256": "a440f93529893e99bddf8cd096590394c8a4412f4b30a9e31fb775c0cb678d80"
+    },
+    {
+      "candidate_id": "w2-9779183c3721ee3876aca841",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9779183c3721ee3876aca841/text_witness",
+      "excerpt_sha256": "0fe5f53629b091ae22bb097dce313b4d2743787529525cd80e047d4a96a8af7b"
+    },
+    {
+      "candidate_id": "w2-c461e47bc0165ad50ab190d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c461e47bc0165ad50ab190d3/text_witness",
+      "excerpt_sha256": "d4d288689b86201ad0ef6c0d388c6c3f5be942e7a5030d58df817026ad1d2d00"
+    }
+  ]
+}

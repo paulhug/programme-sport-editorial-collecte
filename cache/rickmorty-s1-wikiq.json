@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "rickmorty-s1-wikiq",
+    "url": "https://en.wikiquote.org/wiki/Rick_and_Morty_(season_1)",
+    "title": "Rick and Morty saison 1 — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:07:39.443504Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn294view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f48cfc2c2f8b814ab1d83ead",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f48cfc2c2f8b814ab1d83ead/text_witness",
+      "excerpt_sha256": "755b093b27d1ac848ed58674c1a5b0f89b07ca140df1683f01ca60734f58f22f"
+    },
+    {
+      "candidate_id": "w2-81592501849eb1745dbcfaaf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-81592501849eb1745dbcfaaf/text_witness",
+      "excerpt_sha256": "9e78c915da7f3d7aa5772d3a33c23cd31baab16d4a56a38b64fe960fc2656ad0"
+    },
+    {
+      "candidate_id": "w2-e2861e4dc066a29afb6cb5e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e2861e4dc066a29afb6cb5e0/text_witness",
+      "excerpt_sha256": "3088fb1de40ee3a474b505a58aec4c8b44eb22f9ce68e9ea2a09bb953e8df516"
+    },
+    {
+      "candidate_id": "w2-8d2c62de24146780223b1db9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d2c62de24146780223b1db9/text_witness",
+      "excerpt_sha256": "0e53d6bfc2b66e97e278c2496a79ed2440e68855a0b2831e7eec37f06c3c4ed7"
+    }
+  ]
+}

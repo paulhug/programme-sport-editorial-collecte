@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "stardew-dwarf-wiki",
+    "url": "https://wiki.stardewvalley.net/Dwarf",
+    "title": "Stardew Valley Wiki — Dwarf, dialogues",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:06:49.297473Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn292view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0555e821d257735667cf297e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0555e821d257735667cf297e/text_witness",
+      "excerpt_sha256": "c1905b78542f34843cf89f777b6e83adb15e4c2363a54b0269d3470592bedc5b"
+    },
+    {
+      "candidate_id": "w2-12f778fd335f574b03757aa2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-12f778fd335f574b03757aa2/text_witness",
+      "excerpt_sha256": "bb78b417a693e18441c88cee61d395da523ece636666f3a8aa1f04794d3d081c"
+    }
+  ]
+}

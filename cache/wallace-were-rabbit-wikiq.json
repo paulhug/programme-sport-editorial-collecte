@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wallace-were-rabbit-wikiq",
+    "url": "https://en.wikiquote.org/wiki/Wallace_&_Gromit:_The_Curse_of_the_Were-Rabbit",
+    "title": "Wallace & Gromit — Curse of the Were-Rabbit, Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:08:27.871089Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn297view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-01cd75905350fb6733c23a62",
+      "excerpt_pointer": "data/candidates.jsonl#w2-01cd75905350fb6733c23a62/text_witness",
+      "excerpt_sha256": "4afe03bee8663a7e97d4751168af76856b75baa33e9b22e0c361dc0c1b7da710"
+    },
+    {
+      "candidate_id": "w2-1d907bfdc1d8414fe6e8809d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d907bfdc1d8414fe6e8809d/text_witness",
+      "excerpt_sha256": "0307b255bb4edde2c3020b87f03a223e4f9cc2ffc53415f048b9091a4d3130b7"
+    },
+    {
+      "candidate_id": "w2-c0013f198d7ed841a9efe849",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c0013f198d7ed841a9efe849/text_witness",
+      "excerpt_sha256": "4bc1d224b9ed12fe1da1b6c68a5673261b685f8afd44c864752a1b46a5728469"
+    },
+    {
+      "candidate_id": "w2-365ff429ca9bb0eb9c5c1933",
+      "excerpt_pointer": "data/candidates.jsonl#w2-365ff429ca9bb0eb9c5c1933/text_witness",
+      "excerpt_sha256": "1f3708dd527d45a164fa23b67f3ec68661835927a760ff9f0a58fea826556ba4"
+    }
+  ]
+}

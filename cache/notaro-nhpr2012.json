@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "notaro-nhpr2012",
+    "url": "https://www.nhpr.org/2013-07-26/tig-notaro-on-going-live-about-her-life",
+    "title": "Fresh Air — Tig Notaro ; première diffusion de l’entretien 8 octobre 2012",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:05:00.069500Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn286view2",
+    "note": "Article présentant des extraits de performance et d’entretien ; aucune écoute du disque."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6db1ffcb5421c0863f80e3d1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6db1ffcb5421c0863f80e3d1/text_witness",
+      "excerpt_sha256": "a48a0a701eef9491631751cbfaec7b0f2bc15bf5caa64e58f00d4c5090c176b9"
+    },
+    {
+      "candidate_id": "w2-2f9a576b17bf0a35da07cab1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f9a576b17bf0a35da07cab1/text_witness",
+      "excerpt_sha256": "342d7ec972f2ffa2f5803d6d449052ec659394265194007f821cf3574c63ec91"
+    }
+  ]
+}

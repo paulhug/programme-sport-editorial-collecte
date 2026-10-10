@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "chespirito-official-phrases",
+    "url": "https://chespirito.com/quien-es-roberto-gomez-bolanos/?lang=es-es",
+    "title": "Chespirito — fiches officielles des personnages",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:02:48.716685Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn279view0",
+    "note": "Documentation officielle des expressions récurrentes ; aucune transcription d’un épisode déterminé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c0046bdf406ef3d605e33858",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c0046bdf406ef3d605e33858/text_witness",
+      "excerpt_sha256": "0cb9b65e812fdac8069ad0e90948e1c4008ea575c3b78776d6f9176ced7c4df7"
+    },
+    {
+      "candidate_id": "w2-c005c8c08c0ece2d476f409c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c005c8c08c0ece2d476f409c/text_witness",
+      "excerpt_sha256": "d580334ca214f5b0f0d950ac2545a9e7397d8ef8e8e2b8d94e8898460a645880"
+    },
+    {
+      "candidate_id": "w2-927aa36f322d7f23091786df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-927aa36f322d7f23091786df/text_witness",
+      "excerpt_sha256": "231e8b07adf2ea6e99c9834636a22ac46638ddd978e2e65cd223638ba9932d35"
+    },
+    {
+      "candidate_id": "w2-c228563cdde9d75f13ed8944",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c228563cdde9d75f13ed8944/text_witness",
+      "excerpt_sha256": "eb7bfbd9adeabf0afa1e3c4173ca210eb3df8234de35f856f76fb775a425ad43"
+    }
+  ]
+}

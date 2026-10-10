@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "brooks-tpr2018",
+    "url": "https://www.tpr.org/2018-04-26/mel-brooks-says-its-his-job-to-make-terrible-things-entertaining",
+    "title": "Susan Stamberg — entretien Mel Brooks, NPR/TPR",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:01:38.199038Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn275view5"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-633d0eac65a25ce8cab756e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-633d0eac65a25ce8cab756e0/text_witness",
+      "excerpt_sha256": "d3633fdc80d4465129bef0cac02c557e06b49a30ce388237f675a539e2adcc5c"
+    },
+    {
+      "candidate_id": "w2-f9f65508965ad3df5f378e15",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f9f65508965ad3df5f378e15/text_witness",
+      "excerpt_sha256": "3a2407aab286c19bad1232bb4703ebfe5b4993a46d50a9d030663933141ceb61"
+    }
+  ]
+}

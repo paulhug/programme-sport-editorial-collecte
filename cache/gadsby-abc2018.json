@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gadsby-abc2018",
+    "url": "https://www.abc.net.au/news/2018-02-28/hannah-gadsby-interview-picasso-and-trump-and-nakedy-nudes/9486436",
+    "title": "Dee Jefferson — Hannah Gadsby sur Nakedy Nudes",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:05:00.069506Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn286view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f2d7eeafe6bc24165d6df712",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2d7eeafe6bc24165d6df712/text_witness",
+      "excerpt_sha256": "ca6cbba9748de20ac57668cac19c7cbc99162b85ff8240c2e03f3d8844caf9af"
+    },
+    {
+      "candidate_id": "w2-5a7961b91c37061beec71027",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a7961b91c37061beec71027/text_witness",
+      "excerpt_sha256": "2f0ea5c6036f48e349ccdd86165c532fc9b4cb3f0fff721e5f5e4bcbd06c57cc"
+    }
+  ]
+}

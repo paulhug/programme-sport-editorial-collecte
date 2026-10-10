@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "schitts-family-tvquotes",
+    "url": "https://tvquot.es/schitts-creek/family-dinner/",
+    "title": "Schitt’s Creek — Family Dinner, S2E2, TV Quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:07:39.443496Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn294view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0bd626dceb8a589a8c3d8027",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0bd626dceb8a589a8c3d8027/text_witness",
+      "excerpt_sha256": "0e32055b2858659863959a72f9c4de6e8e677c5f45d91b40a28c145546ab79d4"
+    },
+    {
+      "candidate_id": "w2-84db7ea47300b8d6c16009a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-84db7ea47300b8d6c16009a7/text_witness",
+      "excerpt_sha256": "05bbcfecd5251e96d737d4bbe8dda9294bc55f704fcf83c35cfce2f4e7933406"
+    },
+    {
+      "candidate_id": "w2-0b21c207b38b69d9020dfe82",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b21c207b38b69d9020dfe82/text_witness",
+      "excerpt_sha256": "e49f6b57307eecc8355b073d0edd5dab1dc1de3a3f0e24602ee5cb697d22173e"
+    }
+  ]
+}

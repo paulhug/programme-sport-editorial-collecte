@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "schafer-reboot2016",
+    "url": "https://www.gamedeveloper.com/design/-there-are-a-lot-of-ways-to-chop-off-a-head---double-fine-s-tim-schafer-on-humor",
+    "title": "Brandon Sheffield — Tim Schafer à Reboot Develop",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:04:16.016333Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn284view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f49e80da6f57261ccab4598d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f49e80da6f57261ccab4598d/text_witness",
+      "excerpt_sha256": "25a0e1c60b999705bacdfe9a02b36341bc658a6c99af44b23d21b2ab6bc5e531"
+    },
+    {
+      "candidate_id": "w2-f17b52657e1eae944d22aecc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f17b52657e1eae944d22aecc/text_witness",
+      "excerpt_sha256": "57b982f212a579a448b9e6843232a3ae776e056b2882703ca4e76dd8dab07cdc"
+    }
+  ]
+}

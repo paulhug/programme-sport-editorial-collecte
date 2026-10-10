@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "edna-bazaar2018",
+    "url": "https://www.harpersbazaar.com/culture/features/a20091516/the-incredibles-edna-mode-fashion-shoot/",
+    "title": "Amy Synnott — entretien fictif avec Edna Mode, mai 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:07:39.443470Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn294view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8302ae4df74c8b91eb0cef3e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8302ae4df74c8b91eb0cef3e/text_witness",
+      "excerpt_sha256": "40eaae7b4cee093156564ce513ecda5d1d085655a25fa721cb880dc277b17694"
+    },
+    {
+      "candidate_id": "w2-f988e85699939cb2e0e98191",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f988e85699939cb2e0e98191/text_witness",
+      "excerpt_sha256": "fe7899a08220dadab341cf7582badcf97d82b69cee5f80cc5f54193947dd3d4e"
+    },
+    {
+      "candidate_id": "w2-b24ad284f4dc441157ddd35f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b24ad284f4dc441157ddd35f/text_witness",
+      "excerpt_sha256": "2d279a0f6dec5ee65b9dec685a248deec4c6cfe89d15aed33c3b1ce7cb94b8b5"
+    }
+  ]
+}

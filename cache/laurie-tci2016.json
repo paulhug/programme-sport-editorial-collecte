@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "laurie-tci2016",
+    "url": "https://thecreativeindependent.com/people/laurie-anderson-on-reality-and-non-reality/",
+    "title": "Laurie Anderson — Brandon Stosuy, 14 novembre 2016",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:01:38.199002Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn275view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d3764441b86232fa45b83f51",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d3764441b86232fa45b83f51/text_witness",
+      "excerpt_sha256": "3c2fd3df38ff47454a552950762a3d672f448894c9e5ab4a6dfc92afdf7d3c40"
+    },
+    {
+      "candidate_id": "w2-b2e227b0cb7542d25c7c9d2c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b2e227b0cb7542d25c7c9d2c/text_witness",
+      "excerpt_sha256": "193caab366ae9d35b75fdbf074e5cd95dc8754b5689d1bef71e14bf3d4c98574"
+    }
+  ]
+}

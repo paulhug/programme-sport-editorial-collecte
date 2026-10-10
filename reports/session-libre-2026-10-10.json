@@ -1,0 +1,56 @@
+{
+  "session": "libre-2026-10-10",
+  "state": "ACTIVE_CHECKPOINT",
+  "duration_limit": null,
+  "baseline_remote_head": "0a4f591cfcbc86c0222a9ca70bf11f21aa14d7eb",
+  "baseline_candidates": 319,
+  "baseline_rejected_duplicates": 26,
+  "elapsed_minutes_at_checkpoint": 7.8596,
+  "candidates": 395,
+  "new_candidates": 76,
+  "opened_text_proofs": 393,
+  "new_opened_text_proofs": 76,
+  "primary": 180,
+  "secondary": 213,
+  "rejected_duplicates": 27,
+  "new_rejected_duplicates": 1,
+  "distinct_source_urls": 203,
+  "source_manifest_entries": 219,
+  "next_lot": "070",
+  "mandate_issue_updated_at": "2026-10-10T20:52:31Z",
+  "editorial_index_milestones": "500 puis chaque tranche de 500, automatiquement ; jamais condition d’arrêt.",
+  "limits": [
+    "Deux candidats historiques non contrôlés textuellement.",
+    "32 pistes de la session précédente restent hors candidats.",
+    "Aucun audio ou vidéo joué, aucune intégration officielle.",
+    "La compilation d’une citation ne prouve pas une première occurrence ni une autorisation de publication."
+  ],
+  "access_failures_this_session": [
+    {
+      "url": "https://www.bafta.org/media-centre/press-releases/winners-acceptance-speech-leading-actress-ee-british-academy-film-awards-in/",
+      "ref": "turn275view1",
+      "state": "timeout"
+    },
+    {
+      "url": "https://iwataasks.nintendo.com/interviews/wii/accf/0/4/",
+      "ref": "turn275view2",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/physics/1965/feynman/lecture/",
+      "ref": "turn279view3",
+      "state": "403"
+    },
+    {
+      "url": "https://hades.fandom.com/wiki/Sisyphus/Quotes",
+      "ref": "turn292view1",
+      "state": "internal_error"
+    },
+    {
+      "url": "https://www.imdb.com/title/tt2693972/quotes/",
+      "ref": "turn288view1",
+      "state": "no_usable_text"
+    }
+  ],
+  "publication_reference": "Commit contenant ce fichier, dans main."
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "reddwarf-wikiq",
+    "url": "https://en.wikiquote.org/wiki/Red_Dwarf",
+    "title": "Red Dwarf — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:06:01.429213Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn288view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7b65ae5d0afe9208e876783a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b65ae5d0afe9208e876783a/text_witness",
+      "excerpt_sha256": "1406f76e33fa2382fac5bc76716ae89a125af4ab5f85e1260f5ea251480a65e0"
+    }
+  ]
+}

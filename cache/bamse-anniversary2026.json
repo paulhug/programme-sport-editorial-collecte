@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bamse-anniversary2026",
+    "url": "https://www.bamse.se/blogg/bamse-fyller-60-ar/",
+    "title": "Bamse fyller 60 år!, éditeur, 4 janvier 2026",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:03:40.979311Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn281view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d954661e2a2b1474027aa7ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d954661e2a2b1474027aa7ef/text_witness",
+      "excerpt_sha256": "83c0cd20d2ab31041cb420c09baeae8609086c8ccc5eeddcc23afce017cb03cc"
+    },
+    {
+      "candidate_id": "w2-9a95bc4ab61dddd5e7421380",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a95bc4ab61dddd5e7421380/text_witness",
+      "excerpt_sha256": "922498b3e29253a408be0de19185c29fec828da92b255c91fb04ef0f677cb231"
+    }
+  ]
+}

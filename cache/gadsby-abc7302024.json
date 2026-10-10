@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gadsby-abc7302024",
+    "url": "https://www.abc.net.au/news/2024-02-29/australia%E2%80%99s-comic-success-story,-hannah-gadsby,/103530734",
+    "title": "Hannah Gadsby — Sarah Ferguson, ABC 7.30, 29 février 2024",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:05:00.069465Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn286view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b8993cd41ba5ad2ab80af278",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b8993cd41ba5ad2ab80af278/text_witness",
+      "excerpt_sha256": "8a7bce01bbfc17c96df4775680d01889c59764a4ec19da86d0780bf6d074897f"
+    },
+    {
+      "candidate_id": "w2-b4527810134f37bbcba92bea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4527810134f37bbcba92bea/text_witness",
+      "excerpt_sha256": "51d7b272742f0b037a55c31ce0f6b9fcffc9f1683a2d46adc07a0558a90a5fac"
+    },
+    {
+      "candidate_id": "w2-26d7655adab9d58f649b425c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-26d7655adab9d58f649b425c/text_witness",
+      "excerpt_sha256": "b47c1105e9d86a53b540c1e907d9e7693087b8c8e69fc0f885d4a21574add8c5"
+    },
+    {
+      "candidate_id": "w2-c50e8a4bf32abceae9534053",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c50e8a4bf32abceae9534053/text_witness",
+      "excerpt_sha256": "1827a92c1131740c402a21560a7705279adb7f6b0a9aa1303a580282c6710c21"
+    }
+  ]
+}

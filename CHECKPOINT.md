@@ -1,22 +1,15 @@
-# Checkpoint final — 10 octobre 2026
+# Collecte libre — checkpoint intermédiaire
 
-Recherches arrêtées à **80,0000 minutes réelles**, mesurées avec `time.monotonic`. Rapport préparé à 80.83 minutes ; publication avant la limite de 90 minutes.
+La limite de 80/90 minutes est annulée par le propriétaire. Session active, sans minuteur d’arrêt.
 
-| Mesure | Total | Nouveau dans cette session |
-|---|---:|---:|
-| Candidats documentaires | 319 | 300 |
-| Témoins textuels ouverts et contrôlés | 317 | 300 |
-| Doublons rejetés | 26 | 17 |
-| URL distinctes portant des candidats | 173 | 158 |
+395 candidats cumulés, **76 nouveaux** depuis `0a4f591`. 393 témoins textuels contrôlés (180 primaires, 213 secondaires), 27 doublons rejetés, 203 URL distinctes portant des candidats.
 
-145 preuves textuelles primaires et 172 secondaires. Deux candidats historiques restent insuffisamment vérifiés. Les rejets comprennent 24 doublons du corpus officiel et 2 doublons de la réserve.
+Prochain lot : **070**. Les lots précédents sont sauvegardés, ne pas les recommencer. Ce checkpoint est une sauvegarde intermédiaire, pas une fin de collecte.
 
-188 entrées au manifeste, dont 178 portent des candidats. Les 58 lots nouveaux sont relisibles séparément dans `batches/` et `reports/`. Les références précises, langues, traductions de travail, incertitudes et empreintes sont conservées dans les données et reçus de cache.
+Claude peut consulter la réserve à tout moment, sans demande de validation de Work 2. Index documentaire généré automatiquement à 500, 1 000, 1 500 puis tous les 500. Catégories et tonalités sont des suggestions, aucune sélection artistique imposée.
 
-La découverte automatisée a exécuté 60 cycles : 88 pages ouvertes, 28 ouvertures non abouties et 32 fragments encore à attribuer. **Aucun de ces fragments n’est admis automatiquement comme candidat.** 26 sources ont aussi été reportées manuellement ; ces deux comptes peuvent se chevaucher.
+Données : `data/candidates.jsonl`, sources : `sources/manifest.json`, lots relisibles : `batches/` et `reports/`, bilan de session : `reports/session-libre-2026-10-10.json`.
 
-Contrôles hors réseau : intégrité des 319 candidats, budgets de citation cumulés par URL, 16 tests du collecteur réussis. Aucune preuve audio/vidéo ou autorisation de publication revendiquée.
+Deux candidats historiques restent insuffisamment vérifiés. Les pistes automatiques ne sont pas des candidats. Témoins écrits uniquement ; pas d’autorisation de republication déduite.
 
-Voir `reports/session-2026-10-10.json`, `reports/cumulative.json`, `sources/manifest.json`, `sources/deferred.json` et les notes de corrections. Le dernier commit est celui qui contient ce checkpoint ; son SHA est communiqué après contrôle du ref GitHub.
-
-**Réserve candidate uniquement : Claude reste libre de tout sélectionner, modifier ou refuser. Aucune intégration dans Programme Sport.**
+Aucune modification du dépôt Programme Sport, aucun contact Claude, aucune intégration automatique.

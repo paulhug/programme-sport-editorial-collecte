@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "kurvitz-kim-pcgamer",
+    "url": "https://www.pcgamer.com/why-kim-kitsuragi-is-disco-elysiums-breakout-star/",
+    "title": "Lauren Morton — entretien avec Robert Kurvitz sur Kim Kitsuragi",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:06:49.297449Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn292view0",
+    "note": "Les copotypes hypothétiques évoqués par le créateur ne sont pas collectés comme répliques du jeu."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-62be652f4ba91febfab234a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-62be652f4ba91febfab234a4/text_witness",
+      "excerpt_sha256": "4d4eabf265fef85eff63d70f5784b53f500cd5ab2400b7df49f6bb813792cacf"
+    },
+    {
+      "candidate_id": "w2-97b0d3a288745dc04f86e879",
+      "excerpt_pointer": "data/candidates.jsonl#w2-97b0d3a288745dc04f86e879/text_witness",
+      "excerpt_sha256": "c15caea353d87ab74547cb5ad115f229efcffd453b5d3b0e4ea89ec0e45c4afa"
+    }
+  ]
+}

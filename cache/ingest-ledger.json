@@ -1264,5 +1264,237 @@
       "7d55b7096a1659f5056621afffc8aca1580e6d615bf49b448ade9967ba50a3e1",
       "7bac50cbd667485f5e227640db7247147d718e4551d02778944435edee695162"
     ]
+  },
+  "laurie-tci2016": {
+    "quoted_words": 20,
+    "processed": [
+      "44045496a2feba59d5576bacb9db8d96f46a96e22a2168f7a6f5c3835ffbbae9",
+      "4bb0b1e0cd41257a5fecebef94898bfe89bc70dd1d76f24809caca74bb4980db"
+    ]
+  },
+  "emma-bafta2013": {
+    "quoted_words": 20,
+    "processed": [
+      "d79c44be8c991aaf4560901685265fde40c75a8b451a9e6a611670499d1ff949",
+      "cc1971e4ec1a356a4fbf0fe124c8bfcb8abf0c7dddeae9d926eaa8c7136234dc"
+    ]
+  },
+  "brooks-npr-archive2026": {
+    "quoted_words": 16,
+    "processed": [
+      "6e8832eb4681cfc469c433c150f5c0e3adaf7ddcdfac6f05373420f36f71b950",
+      "25e147d2d5327c9346f53fcc687f5329348e7dd12aa4a6ddcacbe02d884686e7",
+      "e1aa3396c8619328fcb7aef2c9a25fbb77414ec6cf3b05eccb4324092385e50e"
+    ]
+  },
+  "brooks-tpr2018": {
+    "quoted_words": 19,
+    "processed": [
+      "bd3f65092bfb509f6e44f6c0e0b30b80b4a2f9c3de3e0676105115cc201405dd",
+      "82d98dc276dbbd83b8c9c1ba1078dc1e62bda49612490e91f0e62c7507f575ec"
+    ]
+  },
+  "starwars-droids2017": {
+    "quoted_words": 18,
+    "processed": [
+      "49118bddcd3fc4bb07fcff0f9ce636971ec5376f225de8d96195ac9dc0996765",
+      "0a0867ef3376203094db46b489f430e56bdba93c695ff3cb9f0abbe10c86f5f4",
+      "64e290f80b418c463dfbd7936c8c10ec223f0f752424d80d7e37722030677abc"
+    ]
+  },
+  "whills-excerpt2017": {
+    "quoted_words": 24,
+    "processed": [
+      "d4dbfb6682633da138e753a08280066074d6ff032c7c53ef8c178f7e3f3c7512",
+      "7e31b538c5a3b4d0a4889ae391f8fa4ab4e72203028840e14481f5e04c63867e",
+      "5af8369d74e3c9a3363071b473db60abe52f55e4af338c7fc3161e6185e7d8f2"
+    ]
+  },
+  "blackadder-dish-script": {
+    "quoted_words": 18,
+    "processed": [
+      "897a2a0088531971ce150d264bfb2c85c1fe372bdc33a03b051148d0a8ae9e75"
+    ]
+  },
+  "jemison-scholastic": {
+    "quoted_words": 17,
+    "processed": [
+      "f598acde41fa7d1c6b1d2305e3fc0ba4591551aecdf213930061927cc56adba0",
+      "35977d4210dd88d32a4d53337530d148f17b714e12cbfc89c811bad44ef01089"
+    ]
+  },
+  "chespirito-official-phrases": {
+    "quoted_words": 23,
+    "processed": [
+      "dae6e832e418a77d6a7110b54224f5471197e296110eb5bc1dbfc9f1fb03e21b",
+      "ced7d35e39996f321bb1654e5945fd2dce0f39c8c414bb73b095f6559fba1d52",
+      "765f5685917dfe7d8d43085f680540b6760818e99edb93633e298fc03467303d",
+      "27927f1d36e8098b0860be10f9e1f3c658ed1496e49d56af612f579b5924deb1"
+    ]
+  },
+  "mafalda-elpais2020": {
+    "quoted_words": 24,
+    "processed": [
+      "5f4c59e6199831686fae6180f15b022a09e9759b928ba589785c69a9821a380c",
+      "df29febcdd5fcc8db64c43a17a4c0f0f7aeb54706b1d0a6722e4247577449c78",
+      "5c907d4c6893c8d67fba43480b328e951ff5e947cfe306d8207eb942c754093e"
+    ]
+  },
+  "ray-isaksson1970": {
+    "quoted_words": 24,
+    "processed": [
+      "b410e4b4408981e411ce75b34077672cc03797402a04e2d3fa83557c139cc276",
+      "dc03169c9779ec95967e9a52d922ae8e81707e19a6e765a82b0f8e9675cbde0a",
+      "2a155d9d83aa605008f14cc8394affb4276f5da2c14bc5cb2dad4bb069fc3bb8"
+    ]
+  },
+  "ghibli-suzuki-ged-interview": {
+    "quoted_words": 3,
+    "processed": [
+      "2c81548e77b3b1ce4ca2081a3084175154a76636dfb82ed6d8b5c294df8ccda6",
+      "54926aed163c37958b2373fc1ab9264f0a5d439a02f45c5ea6c6d0727d88caba",
+      "e7f2c86b8ffe860faa9021af802a1cc531f8584d61aed06e6f3e42c06c369cc2"
+    ]
+  },
+  "bamse-anniversary2026": {
+    "quoted_words": 15,
+    "processed": [
+      "55ae700dec5c5c9325a72de40f7b6d4a1b3a23a70cad2af1f7c01a9c6319084a",
+      "e6150a8723a7166e674ee61467cdb0bd22b5c436916c0fd20f14afc27f276648"
+    ]
+  },
+  "schafer-reboot2016": {
+    "quoted_words": 17,
+    "processed": [
+      "2ea9becb414261f8a453c036653e9ef3f64412635e1343089dc0dd23014545e8",
+      "0484deaf9e046f1cbfc65313edaaf9cd4e72bc69553674f8545ef4e840f21259"
+    ]
+  },
+  "kusama-pumpkins-sothebys": {
+    "quoted_words": 20,
+    "processed": [
+      "e84dab33cda419ca6865169db6140274c6306608c669f1bbc2c9253ae86ff82f",
+      "40d481855e5fe61972716163d27ceef510b86bffc25c3dd9f2f8643056bb55a3"
+    ]
+  },
+  "fatiha-guardian2026": {
+    "quoted_words": 18,
+    "processed": [
+      "9c0ce6f3e1e8bd4598eccc41a571c49a768ec53b315cf6e71592626cd773e5d3",
+      "8321f25891f5010d8fe4d9bfba85b3ef43808c79ad33a34854ede2f2fc431a27"
+    ]
+  },
+  "fatiha-newarab2026": {
+    "quoted_words": 16,
+    "processed": [
+      "7c105dd408b4de07f944d043c249170a306220b4c19191398923e7ab65da626a",
+      "65a9813ad77b1aa0da2bc89d7a8d315fb42d767eb7cd2b46661140e15925aaeb"
+    ]
+  },
+  "gadsby-abc7302024": {
+    "quoted_words": 21,
+    "processed": [
+      "49fc9ad1b4303362bf56abce546b76daea46a67b046aa530f4f8a15f25667fe5",
+      "f971d8723aeedf8bfda6162b1b926eb4a6c1c2d2b7de05dcedccdb9f914bb773",
+      "7763d543f41b1a942cb61170feabd259e645b47384c1fee5e158ce192e274225",
+      "86cb05bfabe624a99ac0cebdd6a1d8c048a2b9f3ba95d1249f9377ac863b5a8a"
+    ]
+  },
+  "duchamp-moma1956": {
+    "quoted_words": 11,
+    "processed": [
+      "4a0fc959fb0a8580cd19fa5439d18a3784a883ffbaa5506eb929d75fa9d05b79"
+    ]
+  },
+  "notaro-nhpr2012": {
+    "quoted_words": 16,
+    "processed": [
+      "8f2d1b42af1c8ce98dd8be7dae7f4c66dd6458bae850339a361c6fc1e0127ea9",
+      "26b47fe7706a825920c664979e2025cb4c2985575c461f322867590fbc0ec8bd"
+    ]
+  },
+  "gadsby-abc2018": {
+    "quoted_words": 16,
+    "processed": [
+      "1eeb5f0ddc00835b4373681c809776ec363752e706d4cfaaf251bc2baf751503",
+      "4237058649a030c4cc01755c7b58e7f343d1ba1a7ccbc64e4eefcbe116cdcc69"
+    ]
+  },
+  "father-ted-wikiq": {
+    "quoted_words": 18,
+    "processed": [
+      "286f61dbe82d0082e72bbf628da5aa481e11c7e90ec536929bb83fd8b87e7245",
+      "11072fe3f423149f190b1e67f03cb2e642b8878b4d57117905d8f03443740e63"
+    ]
+  },
+  "reddwarf-wikiq": {
+    "quoted_words": 4,
+    "processed": [
+      "0a1904b393081c5520ac18e5796162ca813c28b14f8c0ba9ce86e12b24da4ed9"
+    ]
+  },
+  "kurvitz-kim-pcgamer": {
+    "quoted_words": 12,
+    "processed": [
+      "2b1761520d716b2a038f968e051a6a444e06a16a67dfbabff1748e4a475caaea",
+      "1934a0a59ed5ac2fb67b62c930d2de23bdf745f194a9322b2d58f006457e1ed4"
+    ]
+  },
+  "stardew-dwarf-wiki": {
+    "quoted_words": 22,
+    "processed": [
+      "dfe59511aff46b289ff80ff1dce257eaa3179106525952f933aa1365020f2bb8",
+      "b2145d267bb403f06f470a06f8e8bfbd8eca79e42a79a181e18ad0a009092f45"
+    ]
+  },
+  "sans-wiki-fr": {
+    "quoted_words": 20,
+    "processed": [
+      "4806d1495e4ee06ef35aea8eed2261c2181d4ba550ac0ef038cac49c4bc94e98",
+      "777193f904f5c00f5c265e2216e66babd29c59d1ea8736e47b6e59ea1e029634"
+    ]
+  },
+  "edna-bazaar2018": {
+    "quoted_words": 21,
+    "processed": [
+      "295afe3646f0eb05e37dec43deeafe26c61e077dcb435710a76df46dcda73c9e",
+      "0353605fa5c79b9260fccb9e9f30aaedeba27d312e2159bab8c767457e40e931",
+      "83e27605b5ebe6d44ba182ffb688e96cdfb532cab28feb439236fe580f476be5"
+    ]
+  },
+  "schitts-family-tvquotes": {
+    "quoted_words": 21,
+    "processed": [
+      "6ed5c667bd69b4f19e4c4bbc9b92b2cc4ab8348b57ad1b5c91c65084b354d885",
+      "8a70eea02fe8ac8c8082c050fb16b00b4c451b72a9588199c36c3aae1efa5088",
+      "33b837c8bcb2a4e7eeffc68252ad21581380f7cc521a53f050d72a95dccde1d7"
+    ]
+  },
+  "rickmorty-s1-wikiq": {
+    "quoted_words": 22,
+    "processed": [
+      "895ab4bd5a689ad0c3316f5b1745871f9f51e74cda96f5984f0e460b928bcc65",
+      "9b5862fcc994eb424eda9a520747c745e83f502abf327c88f3ab61c2fb31ce5a",
+      "6a452d3868a1a8cb2daa4b9508f9b7be92708725f5a555e306fc76fc33861231",
+      "ed9c1f925f01cd83852326013833126856919237100f5952de92ae55b5cdb6db",
+      "a12482b6b3dfa148925e1aa78512f287ac7f720080f60867bd3c77835847bab4"
+    ]
+  },
+  "eeyore-disney-quotes": {
+    "quoted_words": 23,
+    "processed": [
+      "5bbb8b00ef5923fd2ff07ff9453c98b73271c2826ff0547f61aa187458134107",
+      "479a2e0dea3506f78cf68c081bdc60aee3c5e6deefcc03922694693ad55d35e6",
+      "8cb7a50f4d4e0160669237edc2b7a76a8e76a06db0337348785f9c8ef5358910"
+    ]
+  },
+  "wallace-were-rabbit-wikiq": {
+    "quoted_words": 20,
+    "processed": [
+      "e226d209826c047ef13836a5bd8b23aaacf6a34c6b4838642f501a49a54b95df",
+      "c5ebd1e8690dfbf936af22f974807314ad9132d08fbf4197497821fdca5de9b2",
+      "b33284e904807b2e71b6c80e80fb5a15cf5c50fd94437a98e897c2dbcf924cf6",
+      "1890c225ec1f5e82de1cbfa433c0f758736c2a9c5a6134fbf2374baee7f08250"
+    ]
   }
 }

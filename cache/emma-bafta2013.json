@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "emma-bafta2013",
+    "url": "https://www.bafta.org/stories/a-life-in-pictures-emma-thompson/",
+    "title": "Emma Thompson — BAFTA, 24 novembre 2013",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:01:38.199022Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn275view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-658306e65c0b7fbbc15e9134",
+      "excerpt_pointer": "data/candidates.jsonl#w2-658306e65c0b7fbbc15e9134/text_witness",
+      "excerpt_sha256": "138e58b0d67a84cb077e490c7c125c4987ed30a378a9068e6200d4321e3fc6ee"
+    },
+    {
+      "candidate_id": "w2-f412cec1fb4563a211d2955a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f412cec1fb4563a211d2955a/text_witness",
+      "excerpt_sha256": "01a66b5fdc54b5ec4655ffdce79b6898eef9562beafb0ad5ef90c20a09db7dab"
+    }
+  ]
+}

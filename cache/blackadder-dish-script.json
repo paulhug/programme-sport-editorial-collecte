@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "blackadder-dish-script",
+    "url": "https://blackadderquotes.com/blackadder-series-3-episode-1-dish-and-dishonesty-full-script/",
+    "title": "Blackadder — transcription amateur S3E1 Dish and Dishonesty",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:02:47.771477Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn277view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f54eb6e71df47b6407b20598",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f54eb6e71df47b6407b20598/text_witness",
+      "excerpt_sha256": "042c5241a4f1ba3f87d331ab8a218ac4a63c86d0e1a8959b8a669ef48111cfd9"
+    }
+  ]
+}

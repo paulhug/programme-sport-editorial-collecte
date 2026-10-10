@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fatiha-guardian2026",
+    "url": "https://www.theguardian.com/stage/2026/mar/10/fatiha-el-ghorri-comedy",
+    "title": "Liam Pape — Fatiha El-Ghorri, Comedy Q&A",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:04:16.016366Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn284view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-70febfed1318f957202c5edb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-70febfed1318f957202c5edb/text_witness",
+      "excerpt_sha256": "f22a0bf003810ba7488f411a36e048314f74262c7564fd50e017727801dabd8d"
+    },
+    {
+      "candidate_id": "w2-9e56f647900fe0299c6ccdba",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9e56f647900fe0299c6ccdba/text_witness",
+      "excerpt_sha256": "8089829c26d378f8519a1e009341c423191a1c45ac8089363ce1f0ed31c3c7e5"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "eeyore-disney-quotes",
+    "url": "https://news.disney.com/definitive-list-eeyore-quotes",
+    "title": "Disney News — Definitive List of Eeyore Quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:08:27.871066Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn297view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b06c7c7963daac94c3235dc9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b06c7c7963daac94c3235dc9/text_witness",
+      "excerpt_sha256": "a72e2b4fa3770a66ef6a89c51fc78509ebeb822a52d1b1a533d741b79251e09f"
+    },
+    {
+      "candidate_id": "w2-d921fb9d96127a77ba1d2e6e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d921fb9d96127a77ba1d2e6e/text_witness",
+      "excerpt_sha256": "0a42e5c1898750c83cc643bf93c86480bdfe248fb3e07f29819c0f59d2af5433"
+    },
+    {
+      "candidate_id": "w2-6c3d84d75568ff30546a185e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c3d84d75568ff30546a185e/text_witness",
+      "excerpt_sha256": "ae24e045a35f03b204ecde83b9c099c268157907b6fc34bdaf9abd685c201918"
+    }
+  ]
+}

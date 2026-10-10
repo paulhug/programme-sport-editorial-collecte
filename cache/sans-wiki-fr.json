@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "sans-wiki-fr",
+    "url": "https://fr.undertale.wiki/w/Sans",
+    "title": "Undertale Wiki FR — Sans, citations et notes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:06:49.297480Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn292view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9b19ed52126409dc89940bb2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b19ed52126409dc89940bb2/text_witness",
+      "excerpt_sha256": "c166d1b4f3c23785ab58745cec26343a053a9b3d1817a344224e95de3f171551"
+    },
+    {
+      "candidate_id": "w2-cf730c97034760f11d979ac2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf730c97034760f11d979ac2/text_witness",
+      "excerpt_sha256": "165c9b7fa67170bb1af798a7363d48989ba47acd0f398ed0f2f12b760fd34646"
+    }
+  ]
+}

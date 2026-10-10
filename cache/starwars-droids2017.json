@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "starwars-droids2017",
+    "url": "https://www.starwars.com/news/8-memorable-quotes-from-droids",
+    "title": "Amy Ratcliffe — 8 Memorable Quotes from Droids",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:02:47.771441Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn277view0",
+    "note": "Compilation officielle ; date de page 2017 incohérente avec un commentaire sur un film non encore sorti. Années des répliques non déduites."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-23326acc5f72faf76ca4f5bb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23326acc5f72faf76ca4f5bb/text_witness",
+      "excerpt_sha256": "6373bbb17c48f69788096dc490dc220eeb77b995f0585469eae69003a253dbd0"
+    },
+    {
+      "candidate_id": "w2-0d64ad996c1f2acee159add9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d64ad996c1f2acee159add9/text_witness",
+      "excerpt_sha256": "2e8db2259dd419bb13da3ddbb4b8936aef3bb71740d8271269f75003e5d7a86b"
+    },
+    {
+      "candidate_id": "w2-55914905e0fd1a8e63308938",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55914905e0fd1a8e63308938/text_witness",
+      "excerpt_sha256": "7c88bfea1b6ac48bab80d17846681092c330bb6280a95fb1510a739b6c1038fc"
+    }
+  ]
+}

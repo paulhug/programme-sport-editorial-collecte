@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "jemison-scholastic",
+    "url": "https://teacher.scholastic.com/space/mae_jemison/interview.htm",
+    "title": "Scholastic — Interview with Dr. Mae Jemison",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:02:47.771481Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn277view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2659f24e080da6f113ad1360",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2659f24e080da6f113ad1360/text_witness",
+      "excerpt_sha256": "e8aeb668ddda57c2e746b7ca96e810e8b080f8e3b0fafa2184ac95537d6b1469"
+    },
+    {
+      "candidate_id": "w2-5b9aa02665bea5d181aedbb7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b9aa02665bea5d181aedbb7/text_witness",
+      "excerpt_sha256": "eca358f3282009368e9e41b3cfe109c6153e139e6dd0e35ef4cbfeac68f18a85"
+    }
+  ]
+}

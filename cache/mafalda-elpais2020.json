@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "mafalda-elpais2020",
+    "url": "https://elpais.com/cultura/2020-09-30/10-frases-inolvidables-de-mafalda.html?ssm=TW_CM",
+    "title": "Claudia Vila Galán — Mafalda, Felipe et compagnie",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:02:48.716720Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn279view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eff617f3a69a3b0b8ad7d1b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eff617f3a69a3b0b8ad7d1b1/text_witness",
+      "excerpt_sha256": "53aef2e44c10ed82aed1c82db61921c5c25821c4a46c2de9f3ebade834b37141"
+    },
+    {
+      "candidate_id": "w2-bd8bee2f7d00e8fe3d5323e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bd8bee2f7d00e8fe3d5323e4/text_witness",
+      "excerpt_sha256": "97093abc588c6fe9dfa7706cbce72d362fa2badfbf6b4a2495b7461d8a2f51c2"
+    },
+    {
+      "candidate_id": "w2-54919c1fb6f67e6578e4559d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-54919c1fb6f67e6578e4559d/text_witness",
+      "excerpt_sha256": "f08fa83bd22882bc983c2f9efc8467e285b935e4a6bdf9c782e8c3477eaac9f8"
+    }
+  ]
+}
