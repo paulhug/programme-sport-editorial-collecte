@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-taskmaster",
+    "url": "https://en.wikiquote.org/wiki/Taskmaster",
+    "title": "Taskmaster — Wikiquote, oldid 3409420",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:25:53.943799Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn346view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e78a7c66e6a3667ea32dfe4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e78a7c66e6a3667ea32dfe4/text_witness",
+      "excerpt_sha256": "90269949dd64b815875623583be42298f63be8bc9c4fc5dd8dc60f1e5c1b99c3"
+    },
+    {
+      "candidate_id": "w2-345c4da19642405327f0ab23",
+      "excerpt_pointer": "data/candidates.jsonl#w2-345c4da19642405327f0ab23/text_witness",
+      "excerpt_sha256": "31e1632c0280a1ab3e8e6ef6604b5ee5c0bdfaba9adecae476c812f46f6ac05b"
+    },
+    {
+      "candidate_id": "w2-afdad5bd200e1a3f1e825746",
+      "excerpt_pointer": "data/candidates.jsonl#w2-afdad5bd200e1a3f1e825746/text_witness",
+      "excerpt_sha256": "9f101e93f1a4ecb928f3e04456041820433b3607f5c2bac0b266f2bae88d27af"
+    }
+  ]
+}

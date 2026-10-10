@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "speakers-corner-eddie-2016",
+    "url": "https://www.speakerscorner.co.uk/blog/the-eddie-the-eagle-interview-my-feet-didn-t-touch-the-ground-for-three-years",
+    "title": "Jason Smith — Eddie the Eagle Interview (18 avril 2016)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:26:57.150546Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn350view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e4c8e057c233df3973f41542",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e4c8e057c233df3973f41542/text_witness",
+      "excerpt_sha256": "cf59cfa4bdccc5013508b529ff2fcc0b32431b815d785f531e4c6d154e36f5e3"
+    }
+  ]
+}

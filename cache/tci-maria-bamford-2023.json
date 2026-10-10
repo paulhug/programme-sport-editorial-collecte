@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "tci-maria-bamford-2023",
+    "url": "https://thecreativeindependent.com/people/actor-and-comedian-maria-bamford-on-creativity-and-mental-health/",
+    "title": "T. Cole Rachel — Maria Bamford on creativity and mental health (1 mars 2023)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:25:23.894545Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn343view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e410e81f08fb0601b045c11",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e410e81f08fb0601b045c11/text_witness",
+      "excerpt_sha256": "a54401dcf4d75e1514926876f2390a79bf6f42dd8eabbd4aae44a6fa83b67501"
+    },
+    {
+      "candidate_id": "w2-0038d2981eed43de6ada42d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0038d2981eed43de6ada42d2/text_witness",
+      "excerpt_sha256": "9d02e10fc302666a5018ba1625c7d20abc2e75793cf89dc58df64f7694187b2d"
+    }
+  ]
+}

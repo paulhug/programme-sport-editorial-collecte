@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "rg-jabeur-media-day-2024",
+    "url": "https://www.rolandgarros.com/fr-fr/article/media-day-ons-jabeur-interview-edition-2024-blessure-confiance",
+    "title": "Hugo Rondet — Ons Jabeur, Media Day (25 mai 2024)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:26:57.150552Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn350view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8bf967b619aee50033d3195d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8bf967b619aee50033d3195d/text_witness",
+      "excerpt_sha256": "c6d31528f25f6a3129d6a71c7e0a727e1dba2c6d53cf256509b827f7aa99c50c"
+    },
+    {
+      "candidate_id": "w2-3d16d2219aa28120290e0430",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3d16d2219aa28120290e0430/text_witness",
+      "excerpt_sha256": "22778fbe18e40b0b9412491696db3a598dd2e979c43c171767db5de9df37b8b2"
+    },
+    {
+      "candidate_id": "w2-13567a7ee2316bdde24b71d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13567a7ee2316bdde24b71d7/text_witness",
+      "excerpt_sha256": "01fd127285af68effedca88abefc489128d40c17a4c25febae303bee52898e73"
+    }
+  ]
+}

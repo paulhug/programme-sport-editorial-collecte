@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-letterkenny",
+    "url": "https://en.wikiquote.org/wiki/Letterkenny_%28TV_series%29",
+    "title": "Letterkenny — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:29:23.751487Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn358view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3f42daadea9d11536c42ddfc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f42daadea9d11536c42ddfc/text_witness",
+      "excerpt_sha256": "c928ce20e1424123fc853174e9283d818adc6ccb4b03f9743c42c62b5d0d5c1a"
+    },
+    {
+      "candidate_id": "w2-42b100a691a1210f38608027",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42b100a691a1210f38608027/text_witness",
+      "excerpt_sha256": "ee478fe52c237efd1d5695ec531eb4694502e95019ba99d2bf9de5f4414ec4f0"
+    },
+    {
+      "candidate_id": "w2-c257697fc610e00819368103",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c257697fc610e00819368103/text_witness",
+      "excerpt_sha256": "ed26a833841978890a6b176b27fd3e1e9f364175b03e01c0f5159b9a6a2ced8e"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-geluck-chat",
+    "url": "https://fr.wikiquote.org/wiki/Le_Chat",
+    "title": "Le meilleur du Chat — Wikiquote, oldid 340404",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:28:29.531943Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn356view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-447254eed7277da5b3419ffb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-447254eed7277da5b3419ffb/text_witness",
+      "excerpt_sha256": "530a042076fb571e440a1c3ce8f77dfca19aae6f128d69ce904ed9fd65daff63"
+    },
+    {
+      "candidate_id": "w2-d534750c98f27d81142d9a80",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d534750c98f27d81142d9a80/text_witness",
+      "excerpt_sha256": "eac7c1d874c85111bf81a3a39fe9ca9df00f0d21977a8977f3846cb8448eba04"
+    }
+  ]
+}

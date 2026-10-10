@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-kiki-delivery",
+    "url": "https://en.wikiquote.org/wiki/Kiki%27s_Delivery_Service",
+    "title": "Kiki’s Delivery Service — Wikiquote, oldid 3938371",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:28:29.531963Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn356view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d455fa62c531c2d3ec4b95f2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d455fa62c531c2d3ec4b95f2/text_witness",
+      "excerpt_sha256": "4d4ea66bb091d59705d77465c6d88caa9d87e9cfabe4528032f54982386a3970"
+    },
+    {
+      "candidate_id": "w2-325608136dd4a4be9f614b73",
+      "excerpt_pointer": "data/candidates.jsonl#w2-325608136dd4a4be9f614b73/text_witness",
+      "excerpt_sha256": "65a0f12ee77041ac9567dec1f3d7160e6b71dd7e87cc706a52065d7805b38759"
+    }
+  ]
+}

@@ -42,6 +42,12 @@ class CollectTest(unittest.TestCase):
     def test_identity_does_not_depend_on_translation(self):
         self.assertEqual(collect.candidate_id(self.p), collect.candidate_id(dict(self.p, translation_fr="Corrigée")))
 
+    def test_same_batch_identity_collision_is_rejected_before_writes(self):
+        other = dict(self.p, text_witness="Another synthetic sentence.")
+        with self.assertRaisesRegex(ValueError, "Repeated proposal identity"):
+            self.ingest([self.p, other])
+        self.assertFalse((self.root / "data/candidates.jsonl").exists())
+
     def test_existing_candidate_cannot_be_silently_corrected(self):
         self.ingest()
         with self.assertRaisesRegex(ValueError, "explicit correction"):

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wikiquote-diner-cons",
+    "url": "https://fr.wikiquote.org/wiki/Le_D%C3%AEner_de_cons",
+    "title": "Le Dîner de cons — Wikiquote, oldid 405489",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:26:20.096309Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn348view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0ed7287c2a62c2e08119ab31",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ed7287c2a62c2e08119ab31/text_witness",
+      "excerpt_sha256": "e995539e142507d7b6e48cad698adbfc2510f95d99b23cb445cf10c6ad626359"
+    },
+    {
+      "candidate_id": "w2-2d8b77966e8fc3aac63dae8f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d8b77966e8fc3aac63dae8f/text_witness",
+      "excerpt_sha256": "5326759064b561ca8b023e9db67534449eeece9609e5a13ef4be782ddb505285"
+    },
+    {
+      "candidate_id": "w2-ed975549e48b32705ba26ee2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed975549e48b32705ba26ee2/text_witness",
+      "excerpt_sha256": "cc0fc63c960da4cab828e125b0c516d68dc2e60c2950332bfb2356132016675c"
+    },
+    {
+      "candidate_id": "w2-dad2fa84a8f718b0cb2471c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dad2fa84a8f718b0cb2471c6/text_witness",
+      "excerpt_sha256": "1a583720c5c39b2834726e7d3710312ac2d22cef53b034b9cb41541edeedbe92"
+    }
+  ]
+}

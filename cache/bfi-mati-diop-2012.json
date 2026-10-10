@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "bfi-mati-diop-2012",
+    "url": "https://www.bfi.org.uk/interviews/disappearing-act-interview-with-mati-diop",
+    "title": "Georgia Korossi — Disappearing act: interview with Mati Diop (19 octobre 2012)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:25:23.894607Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn344view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4fa618699a3a351befa2113a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4fa618699a3a351befa2113a/text_witness",
+      "excerpt_sha256": "31e5c1b70835b0985d625d427ba7aabb7e5e77362502d2ed640fde4ee67a8cf5"
+    }
+  ]
+}

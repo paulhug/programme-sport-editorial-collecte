@@ -160,6 +160,7 @@ def ingest(payload, root=ROOT):
     batch_path = root / f"batches/lot-{lot}.json"
     batch = read_json(batch_path, {"lot": lot, "candidate_ids": [], "rejected_ids": []})
     prepared = []
+    proposal_ids = set()
     used_by_url = Counter()
     for sid, state in ledger.items():
         used_by_url[sources[sid]["url"]] += state["quoted_words"]
@@ -168,6 +169,9 @@ def ingest(payload, root=ROOT):
         s = sources[sid]
         validate_proposal(p, s)
         cid = candidate_id(p)
+        if cid in proposal_ids:
+            raise ValueError(f"Repeated proposal identity: {cid}; use distinct locators")
+        proposal_ids.add(cid)
         if cid in existing:
             for key in p:
                 if p[key] != existing[cid].get(key):

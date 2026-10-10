@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "pucp-cesar-aira-2013",
+    "url": "https://puntoedu.pucp.edu.pe/entrevista/cesar-aira-y-el-proceso-creativo/",
+    "title": "Miguel Sánchez Flores — Entrevista a César Aira, PuntoEdu PUCP (28 octobre 2013)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:29:23.751453Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn359view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-00b4f5e39b2311faeb8c0c7f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-00b4f5e39b2311faeb8c0c7f/text_witness",
+      "excerpt_sha256": "4bb64ed0a88b952b09bfce20c0f5a2f912facc6b5ebb1b01f8f2790d71549b71"
+    },
+    {
+      "candidate_id": "w2-1e654651831cef31fdd36788",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e654651831cef31fdd36788/text_witness",
+      "excerpt_sha256": "6c4b9fdcc27f7977e704839224f98318befdcddf5bec3b6f7c5f5892698ff712"
+    },
+    {
+      "candidate_id": "w2-a4ba1fe5f5fb6dde7263ec95",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4ba1fe5f5fb6dde7263ec95/text_witness",
+      "excerpt_sha256": "07cb07712dbbfd840b27fdf6c94724ccec8a4cd5bc879644a96d1e53b655700a"
+    }
+  ]
+}

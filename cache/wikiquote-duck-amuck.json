@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-duck-amuck",
+    "url": "https://en.wikiquote.org/wiki/Duck_Amuck",
+    "title": "Duck Amuck — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:29:56.058144Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn362view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4a5ed129cf1fa2ce95a321fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a5ed129cf1fa2ce95a321fa/text_witness",
+      "excerpt_sha256": "13916a6bd39cef3059c2249a005a3c53ac2f22a98dcff1f1999cf18006cd4e18"
+    },
+    {
+      "candidate_id": "w2-0dd1878fc96c3cf8d9fb9a83",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0dd1878fc96c3cf8d9fb9a83/text_witness",
+      "excerpt_sha256": "66ec40137070eee37e798d6af45fe8d82e004a0293f0b8be0e9b46f16697d68e"
+    },
+    {
+      "candidate_id": "w2-4fb4de6e5de05d67709cf1f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4fb4de6e5de05d67709cf1f7/text_witness",
+      "excerpt_sha256": "cdf0fab61db2f72e42ac61fec9f1010e5edfe5aec8fabfc7591238015df3efbd"
+    }
+  ]
+}

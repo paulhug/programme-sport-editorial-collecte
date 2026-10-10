@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-galaxy-quest",
+    "url": "https://en.wikiquote.org/wiki/Galaxy_Quest",
+    "title": "Galaxy Quest — Wikiquote, oldid 3913919",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:26:20.096282Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn348view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a078be3a4f998478e446c8e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a078be3a4f998478e446c8e5/text_witness",
+      "excerpt_sha256": "3f408790ca08ad83d3c37180ccd63e8a66939dca4d41732ed5f5a49cfa5f957f"
+    },
+    {
+      "candidate_id": "w2-e810bc2a9267502d4dc00eed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e810bc2a9267502d4dc00eed/text_witness",
+      "excerpt_sha256": "55d6e200067cbac32f362a7d6ff95bc48e2132f2a42996b43dd6be41fff2c3ad"
+    },
+    {
+      "candidate_id": "w2-65b1ed596cf744e01b971820",
+      "excerpt_pointer": "data/candidates.jsonl#w2-65b1ed596cf744e01b971820/text_witness",
+      "excerpt_sha256": "85c95da3eb5bfe21ccbfe307a5d8442977a32e83985a98f74da5714027bd70c5"
+    }
+  ]
+}

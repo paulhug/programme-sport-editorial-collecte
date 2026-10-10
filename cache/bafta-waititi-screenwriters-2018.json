@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bafta-waititi-screenwriters-2018",
+    "url": "https://www.bafta.org/media-centre/press-releases/bafta-screenwriters-lecture-series-taika-waititi/",
+    "title": "BAFTA Screenwriters’ Lecture Series — Taika Waititi (2018)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:28:06.021345Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn353view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-800a8bc785a8cf4cc3cab267",
+      "excerpt_pointer": "data/candidates.jsonl#w2-800a8bc785a8cf4cc3cab267/text_witness",
+      "excerpt_sha256": "25db0662512c886e98d47ad61f060f89ea9416681ddba35c50e810b112d22b92"
+    },
+    {
+      "candidate_id": "w2-3821e57c1859f1d66219422f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3821e57c1859f1d66219422f/text_witness",
+      "excerpt_sha256": "aecadb7cd56b763e106ed3b6dc09661e6199e59ae176ff7571ecb7b776f9d4d9"
+    }
+  ]
+}

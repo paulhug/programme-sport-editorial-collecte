@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "nasa-eat-like-martian-164",
+    "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/eat-like-a-martian/",
+    "title": "Houston We Have a Podcast — Eat Like a Martian, épisode 164 (2 octobre 2020)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:25:23.894598Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn343view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d589a0e86f327cbf836beeb9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d589a0e86f327cbf836beeb9/text_witness",
+      "excerpt_sha256": "5b45875518d2679ac0b46d86671e6956ecf5061de48538f9cd7d453ed77482c1"
+    },
+    {
+      "candidate_id": "w2-5fd9004242ce96bd6f79d412",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5fd9004242ce96bd6f79d412/text_witness",
+      "excerpt_sha256": "50bc3dd9a2a3b24d6173f1e436dcd54eaac9c340ccf48a5e585e369651683f2e"
+    }
+  ]
+}

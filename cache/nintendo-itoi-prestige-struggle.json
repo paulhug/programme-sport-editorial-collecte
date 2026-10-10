@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "nintendo-itoi-prestige-struggle",
+    "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-The-Legend-of-Zelda-Skyward-Sword/Special-Edition-Creative-Small-Talk-Part-II-/15-Prestige-and-Struggle/15-Prestige-and-Struggle-226265.html",
+    "title": "Iwata Asks — 15. Prestige and Struggle",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:25:53.943851Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn346view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-04c8e0cb397fa46ffc8625ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04c8e0cb397fa46ffc8625ca/text_witness",
+      "excerpt_sha256": "257c276f196cbc95961273edc6e44cde85b26171f960b3e4da7d901c7541bedf"
+    },
+    {
+      "candidate_id": "w2-d0ea50c7f434a859bf05400b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0ea50c7f434a859bf05400b/text_witness",
+      "excerpt_sha256": "6e822a3c5b0ef355e84775cd4f9d7707337b675b2ca421ee5632343d6097ef74"
+    }
+  ]
+}

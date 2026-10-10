@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "itv-victoria-wood-jokes-2016",
+    "url": "https://www.itv.com/news/2016-04-20/victoria-woods-most-famous-comedy-sketches",
+    "title": "ITV News — Victoria Wood’s most famous comedy sketches (20 avril 2016)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:25:53.943831Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn346view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5eb30bf6286c1da699d79b04",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5eb30bf6286c1da699d79b04/text_witness",
+      "excerpt_sha256": "474d9afccd976ae26ac849c3c82a2c4b8c7cc3fe48ac61690c117888530c9bbb"
+    },
+    {
+      "candidate_id": "w2-141ee23a0be8415f4199ae52",
+      "excerpt_pointer": "data/candidates.jsonl#w2-141ee23a0be8415f4199ae52/text_witness",
+      "excerpt_sha256": "863e6b79b510ce82c9cd0cd06601578198bf6cbfb1cdaed73377d2ed438a0df0"
+    }
+  ]
+}

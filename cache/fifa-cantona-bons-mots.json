@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "fifa-cantona-bons-mots",
+    "url": "https://inside.fifa.com/fr/news/les-bons-mots-eric-cantona-1290734?rnd=1496188800160",
+    "title": "FIFA — Les bons mots d’Éric Cantona",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:26:57.150561Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn350view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7f19313e7394fa578942694c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f19313e7394fa578942694c/text_witness",
+      "excerpt_sha256": "d93244491c225ed8e1e297bc5ccd688c4b835e73fcada186b895af7b86e68128"
+    },
+    {
+      "candidate_id": "w2-906a7d83d9f7cd7017930405",
+      "excerpt_pointer": "data/candidates.jsonl#w2-906a7d83d9f7cd7017930405/text_witness",
+      "excerpt_sha256": "c5df0cb1e530005bfb0e7b5247f10d19f4e65d6901e03bf7f55d57c6db339f32"
+    },
+    {
+      "candidate_id": "w2-3eec27a56d8a35a70f0cd212",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3eec27a56d8a35a70f0cd212/text_witness",
+      "excerpt_sha256": "f75b7ab44594810aa95cb01d747cfcf968f4397c03759198f2667580ec0ba94e"
+    }
+  ]
+}

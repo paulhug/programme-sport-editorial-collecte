@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wikiquote-cite-peur",
+    "url": "https://fr.wikiquote.org/wiki/La_Cit%C3%A9_de_la_peur",
+    "title": "La Cité de la peur — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:29:56.058101Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn361view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f5418cfece6ea6ca849d83e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f5418cfece6ea6ca849d83e8/text_witness",
+      "excerpt_sha256": "bb72ee574a9a2aa8cfda9393691b374e1c2780d2b94dda1dec45f6a09fcb5237"
+    },
+    {
+      "candidate_id": "w2-ca9b5a28e66052ead5e8697e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca9b5a28e66052ead5e8697e/text_witness",
+      "excerpt_sha256": "82778398ce6ba8f0160dcdab0f4021751f02b28b127879f11b3436408d16ba4e"
+    },
+    {
+      "candidate_id": "w2-693bbbd9c41efd78b0421860",
+      "excerpt_pointer": "data/candidates.jsonl#w2-693bbbd9c41efd78b0421860/text_witness",
+      "excerpt_sha256": "42d5a8c1565cf6aa33044a33ff90349e1d37ade6898aa2b5a40d5a6214ab4eea"
+    }
+  ]
+}

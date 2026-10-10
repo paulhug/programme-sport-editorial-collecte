@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wikiquote-hot-fuzz",
+    "url": "https://en.wikiquote.org/wiki/Hot_Fuzz",
+    "title": "Hot Fuzz — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:28:06.021317Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn354view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-04f527fbb11e992bdeda3274",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04f527fbb11e992bdeda3274/text_witness",
+      "excerpt_sha256": "43ff0e4d099ff3b46cb64c90e88236c1245c0b0c433c90f4f5c33868f2df877b"
+    },
+    {
+      "candidate_id": "w2-9e7ea0ad124839cc3d49c3ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9e7ea0ad124839cc3d49c3ce/text_witness",
+      "excerpt_sha256": "7c0bc17942827d1923f1030a50d769cb7b0f8475f495827a95ba3b732aad7e4f"
+    }
+  ]
+}

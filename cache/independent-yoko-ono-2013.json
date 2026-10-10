@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "independent-yoko-ono-2013",
+    "url": "https://www.the-independent.com/news/people/profiles/i-was-doing-this-before-you-were-born-yoko-ono-on-john-lennon-infidelity-and-making-music-into-her-eighties-8788694.html",
+    "title": "Fiona Sturges — Entretien avec Yoko Ono (30 août 2013)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:28:06.021354Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn354view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d4afd7cdfd08c67157af8e83",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4afd7cdfd08c67157af8e83/text_witness",
+      "excerpt_sha256": "715a6b880480a4425fdb5791824292ad1b62a49fd10dc4c830e36e1eb5fa4d1e"
+    },
+    {
+      "candidate_id": "w2-b260df0d433ff684d63b6c0b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b260df0d433ff684d63b6c0b/text_witness",
+      "excerpt_sha256": "bc4cb9e851fb793a7e67ded490d293a949d6313c9e9b0a8011d227be4f1799cb"
+    }
+  ]
+}

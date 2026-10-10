@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "philharmonie-kidjo-2025",
+    "url": "https://philharmoniedeparis.fr/fr/magazine/actus/symphonie-africaine-entretien-avec-angelique-kidjo",
+    "title": "Symphonie africaine — Entretien avec Angélique Kidjo (5 février 2025)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:29:23.751481Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn359view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-20c72aa51dd0a80d45ab66be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-20c72aa51dd0a80d45ab66be/text_witness",
+      "excerpt_sha256": "2e08559838a19fbcc9c0672725baede206fcfc7375ff8026f49e1ad0bfb41b87"
+    }
+  ]
+}

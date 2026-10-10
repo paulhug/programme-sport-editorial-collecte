@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "berklee-arooj-aftab-2026",
+    "url": "https://www.berklee.edu/berklee-now/news/arooj-aftab-interview-cover-story",
+    "title": "John Mirisola — Arooj Aftab Makes the Music She Wants to Hear (14 avril 2026)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-10T21:30:37.224715Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn365view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-69a00422b2279ffee01ed55d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69a00422b2279ffee01ed55d/text_witness",
+      "excerpt_sha256": "2833c79137c699f0c7b3e564672d407897862b5081399d102ded7227c51ecc7a"
+    },
+    {
+      "candidate_id": "w2-dff986456943204c3e4780fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dff986456943204c3e4780fa/text_witness",
+      "excerpt_sha256": "1cd205d0ed688f16b8e3908debda859d6b133ae861ef7ba3cc81b1ee41e632e8"
+    }
+  ]
+}
