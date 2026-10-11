@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-e-t-the-extra-terrestr-3978317",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3978317",
+    "title": "E.T. the Extra-Terrestrial",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:35:00Z",
+    "revision": "oldid 3978317",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot771"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b32d77faec8d950592f176ad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b32d77faec8d950592f176ad/text_witness",
+      "excerpt_sha256": "ae80cbadedebe70c6da095e01b699e3c41d58bb430b33cfd38cd3c84736618ee"
+    },
+    {
+      "candidate_id": "w2-8490d882fa09abb406238ddb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8490d882fa09abb406238ddb/text_witness",
+      "excerpt_sha256": "494994e55e1b54024ee4009fb3b8dfae2c7f8d01c46a53c7916e9e37843b8e0a"
+    }
+  ]
+}

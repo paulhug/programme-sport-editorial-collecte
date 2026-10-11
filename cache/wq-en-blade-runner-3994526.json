@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-blade-runner-3994526",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3994526",
+    "title": "Blade Runner",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:35:00Z",
+    "revision": "oldid 3994526",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot771"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6ded8a0f16a84f52e3d5018e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ded8a0f16a84f52e3d5018e/text_witness",
+      "excerpt_sha256": "dbbfafe4c179952265910ef3a808758e44fdfabb6124946d7f9a562b501499ba"
+    }
+  ]
+}

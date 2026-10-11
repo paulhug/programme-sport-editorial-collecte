@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-monty-python-and-the-h-4001452",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4001452",
+    "title": "Monty Python and the Holy Grail",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:35:00Z",
+    "revision": "oldid 4001452",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot771"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-417ecd9c18ee4e928d4002be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-417ecd9c18ee4e928d4002be/text_witness",
+      "excerpt_sha256": "2e8eeea26e8416b573242abc1e3373cd288c6dbc1a445dd0399d402cfb82b657"
+    },
+    {
+      "candidate_id": "w2-aa709c7643a3682553866cb3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa709c7643a3682553866cb3/text_witness",
+      "excerpt_sha256": "913c68795a5f6f8c4f813dd219d97e8fdd33ea5594989cda6e828094f1b26e40"
+    },
+    {
+      "candidate_id": "w2-ed7c97efb1f4a42013f7bf38",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed7c97efb1f4a42013f7bf38/text_witness",
+      "excerpt_sha256": "3a4d381c3a55a5dd975c3abfd070735f64501141d6597020a7ac48f5ac719169"
+    }
+  ]
+}

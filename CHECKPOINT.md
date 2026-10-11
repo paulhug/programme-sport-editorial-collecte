@@ -109,6 +109,9 @@ Lot 769 : 14 citations, 8 sources nouvelles, 0 rejet. *Toy Story* (21), *There W
 
 Lot 770 : 8 citations, 6 sources nouvelles, 0 rejet. *The Incredibles* (3, « NO CAPES! » et « I never look back » déjà à l’index), *Ice Age* (18), *Forrest Gump* (18, la page écrit « was »), *The Nightmare Before Christmas* (11), *South Park* (6), *Avatar* (21). Traductions de travail. `verify` : 3 031. Tests : 18, OK. Prochain lot : 771.
 
+Lot 771 : 12 citations, 7 sources nouvelles, 0 rejet. *Monty Python and the Holy Grail* (13), *Home Alone* (16), *E.T.* (11), *The Terminator* (8, « I'll be back » déjà à l’index), *Terminator 2* (4), *Blade Runner* (15, fin du monologue de Roy), *The Fifth Element* (13). Traductions de travail. `verify` : 3 043. Tests : 18, OK. Prochain lot : 772.
+
+
 
 
 

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-the-terminator-3973062",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3973062",
+    "title": "The Terminator",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:35:00Z",
+    "revision": "oldid 3973062",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot771"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f3573e339e0fa4b8460f7d76",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3573e339e0fa4b8460f7d76/text_witness",
+      "excerpt_sha256": "c9c43e20d490d728280c6b878d0b09899dece61cedaa5251f6d916e8aa29f141"
+    }
+  ]
+}

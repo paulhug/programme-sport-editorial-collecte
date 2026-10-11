@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-the-fifth-element-3973066",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3973066",
+    "title": "The Fifth Element",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:35:00Z",
+    "revision": "oldid 3973066",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot771"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c3e0d993805c360991c16b9e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3e0d993805c360991c16b9e/text_witness",
+      "excerpt_sha256": "e04f355a08cec24b9af937522caaac247e1f387f97752b4c068fd942c505d84e"
+    },
+    {
+      "candidate_id": "w2-6686c099d5cfdf83325ec009",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6686c099d5cfdf83325ec009/text_witness",
+      "excerpt_sha256": "41b99269ad4d81150290dcbec59e76f28cfa8aa02b19f4894a64f3973b19182a"
+    }
+  ]
+}

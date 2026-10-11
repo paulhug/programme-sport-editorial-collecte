@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-terminator-2-judgment--4029248",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4029248",
+    "title": "Terminator 2: Judgment Day",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:35:00Z",
+    "revision": "oldid 4029248",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot771"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c8153bdee13c430b981800d1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c8153bdee13c430b981800d1/text_witness",
+      "excerpt_sha256": "a91d19fcf558bc3f3273573acfb1d47796ce45a057f0ad7ab5c7da84fd1d4877"
+    }
+  ]
+}
