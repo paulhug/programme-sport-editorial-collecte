@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "rejs-pl-wq",
+    "url": "https://pl.wikiquote.org/wiki/Rejs",
+    "title": "Wikicytaty — Rejs",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:53:15.571889Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1044view1",
+    "note": "Liste chronologique de répliques d’un film de 1970 ; les trois fragments choisis n’ont pas de locuteur indiqué."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eca9181ac60c3f293c79fa47",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eca9181ac60c3f293c79fa47/text_witness",
+      "excerpt_sha256": "7c15bd178f6ffb1a2d5f049766ccc587a7cf09942822d8be3d94fb1596a4a86d"
+    },
+    {
+      "candidate_id": "w2-8f73d91662c13eeb644a3689",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8f73d91662c13eeb644a3689/text_witness",
+      "excerpt_sha256": "e0e0a5985c9ec661cc84bcc1115db30df463b7d932714df577485eec8217e52f"
+    },
+    {
+      "candidate_id": "w2-7b77f72931a3743465ff44f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b77f72931a3743465ff44f0/text_witness",
+      "excerpt_sha256": "67373cfa6e628e9ad27fe06b4c4f582ad14bdb841dd5cd4b4cab993ab4975189"
+    }
+  ]
+}

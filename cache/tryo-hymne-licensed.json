@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "tryo-hymne-licensed",
+    "url": "https://paroles2chansons.lemonde.fr/paroles-tryo/paroles-l-hymne-de-nos-campagnes.html",
+    "title": "Paroles2Chansons — Tryo, L’hymne de nos campagnes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:52:11.386724Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 10,
+    "retrieval_ref": "turn1041view0",
+    "note": "Le fournisseur annonce un accord de licence SEAM ; cela ne libère aucun droit de réutilisation pour cette réserve. Extrait limité à neuf mots ; parolier non crédité sur la page."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-86768c8e718503899cd89762",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86768c8e718503899cd89762/text_witness",
+      "excerpt_sha256": "1ae4ea20e7f441dc53b491cbe3d31ab20a3468a78347f2eeb11b0b2e3019cb71"
+    }
+  ]
+}

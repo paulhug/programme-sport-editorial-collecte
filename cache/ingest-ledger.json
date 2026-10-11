@@ -5963,5 +5963,55 @@
       "10c8992eeac4f7897160e3e156a1fc84071b1665d2876ccbbd080bc9694ac06d",
       "3c7deb6f8a5a35409e174443ab0db99fd40c29e86d34ab4a5681f7cd640e51c9"
     ]
+  },
+  "billted-excellent-en": {
+    "quoted_words": 21,
+    "processed": [
+      "15ff3665c18a7023331e817c2aa5e3438ba0995f5268ba01b572b4cd42528a22",
+      "e08746625497d61c2ec0b02c3f69d7791d895cec8b6451c397320541d5e9aa5e",
+      "ebf9752ab7fcfd4c97d79fbfd64ea3a4eac7995cf10e186ff7f0fb9af2449428",
+      "23fa6ad9af70bea52c7a80de67e46234fdb49e5580fa31c1e163204e69feda30"
+    ]
+  },
+  "broadcity-s1-en": {
+    "quoted_words": 23,
+    "processed": [
+      "f6181be9e02640c2ab70961c60aada0f3be734bbf9d42c51062f194236f9f93d",
+      "18e5fa7ecd5bd5642d08307f01d7fc385a96c02d27fdd081bb4e820ddce8140f"
+    ]
+  },
+  "didiersuper-grabuge": {
+    "quoted_words": 18,
+    "processed": [
+      "307f327f7ca5fd4f702debdc445b92b5131782976ef18a6d49827e1122a5fcb0",
+      "13f7f9dffa5ec46aa26a2edfbe348cb06c756d00dce33c4290b2c9132d86c110"
+    ]
+  },
+  "tryo-hymne-licensed": {
+    "quoted_words": 9,
+    "processed": [
+      "d8a72b87dc497b03ee8ef687b67745f68406ceb700fa054ee11f4f60e34ca194"
+    ]
+  },
+  "kolja-cs-wq": {
+    "quoted_words": 9,
+    "processed": [
+      "88671122afe8a1cb6f578050401907224dd6eeca1c7699e5525d641c198b9977"
+    ]
+  },
+  "rejs-pl-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "a78df99a68fa54bf8c4e7a90968640e46a30b9d64dd0bd691580ad43caa36faa",
+      "826b06780232962b95c05964338240f6716d81af82d265cd5b6d665af9eff3ab",
+      "76024ab2c4774e2ed9fa9d7016601ec11834db5356fff2693d52c08a47285d3a"
+    ]
+  },
+  "fesser-malaga2021-pdf": {
+    "quoted_words": 20,
+    "processed": [
+      "e6c19deeb73f26483c97756ef255abb53df619d012f32a1714b2f95dff6c0bd1",
+      "19fdb61ab4c2a4ecb572d0e761898e1c564514ce09d55c0f1ee7f8d6a021406e"
+    ]
   }
 }

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "didiersuper-grabuge",
+    "url": "https://www.grabugemag.com/interview-didier-super/",
+    "title": "Grabuge — Didier Super, Pierre-François Caillaud",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:51:30.123363Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1039view0",
+    "note": "Questions-réponses signées ; date non visible dans la page consultée, année non inférée du résultat de recherche."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9fef6efd151b44d976342e6d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9fef6efd151b44d976342e6d/text_witness",
+      "excerpt_sha256": "f189d5bc3c2c80fb6d847f6a3cbf790cb3571a084d3c0c2f00b4bddf01685260"
+    },
+    {
+      "candidate_id": "w2-c70fc2912e648f534b8594c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c70fc2912e648f534b8594c1/text_witness",
+      "excerpt_sha256": "65161c92d2555a8ebe5d38db243dcd28327d2177fd61866f8453961ab116de29"
+    }
+  ]
+}

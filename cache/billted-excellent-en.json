@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "billted-excellent-en",
+    "url": "https://en.wikiquote.org/wiki/Bill_&_Ted's_Excellent_Adventure",
+    "title": "Wikiquote — Bill & Ted’s Excellent Adventure",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:50:36.287756Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1036view0",
+    "note": "Film 1989 ; scénario Chris Matheson et Ed Solomon explicitement crédité sur la page."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8504353a6b002528654a1adc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8504353a6b002528654a1adc/text_witness",
+      "excerpt_sha256": "29c8da01df810ef8640fce45b18f1ccd4430dcb6339e5a54a0a19a567e0e3363"
+    },
+    {
+      "candidate_id": "w2-db1c3ce0a4518659424a7a27",
+      "excerpt_pointer": "data/candidates.jsonl#w2-db1c3ce0a4518659424a7a27/text_witness",
+      "excerpt_sha256": "004d2986379eb6387dd110b5b4c007c6d1075c45604597dad9ba058856774d0d"
+    },
+    {
+      "candidate_id": "w2-ef186217ef14f6f7d33289ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ef186217ef14f6f7d33289ea/text_witness",
+      "excerpt_sha256": "e642f6b59377b6553dcd0ca53e245d2b8560a6ac4132ce58b436af1c79b899f8"
+    },
+    {
+      "candidate_id": "w2-647e4f464a50a3c32be8fa6e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-647e4f464a50a3c32be8fa6e/text_witness",
+      "excerpt_sha256": "aaaea29223143a8052d776277a57bd2c63894ef8f974fba287513bfe6272811c"
+    }
+  ]
+}

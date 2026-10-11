@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "kolja-cs-wq",
+    "url": "https://cs.wikiquote.org/wiki/D%C3%ADlo:Kolja",
+    "title": "Wikicitáty — Kolja",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:53:15.571870Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1043view0",
+    "note": "Film 1996, scénario Zdeněk Svěrák explicitement crédité ; citation non rattachée à un locuteur sur la page."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-98fb27227ac2458437e1186b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98fb27227ac2458437e1186b/text_witness",
+      "excerpt_sha256": "cb5c666aa53b45ba214e633048ce2e818c4a1d33af692614e6fce043a1358440"
+    }
+  ]
+}

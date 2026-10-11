@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "broadcity-s1-en",
+    "url": "https://en.wikiquote.org/wiki/Broad_City/Season_1",
+    "title": "Wikiquote — Broad City, saison 1",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:51:05.243744Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1037view0",
+    "note": "Liste communautaire par épisode ; créatrices de la série identifiées, mais auteurs précis de ces répliques non établis."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-62ff4d3c74ea342ddc6d62c8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-62ff4d3c74ea342ddc6d62c8/text_witness",
+      "excerpt_sha256": "edc8c330e34793a565214e62b64615287a9c56833514e4d2ce7990004faf78ea"
+    },
+    {
+      "candidate_id": "w2-5822123a0243354321739b0f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5822123a0243354321739b0f/text_witness",
+      "excerpt_sha256": "2705c4ae07553b901dc25db55fc18151e2e8158479de0f0bd9f27bdffa470e26"
+    }
+  ]
+}

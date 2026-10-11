@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "fesser-malaga2021-pdf",
+    "url": "https://festivaldemalaga.com/Content/source/pdf/dfestival/20210614125232_24fmce_dfestival.pdf",
+    "title": "Festival de Málaga — Diario Oficial, Javier Fesser, Jesús Zotano",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:53:15.571901Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1043view2",
+    "note": "Journal officiel du festival, entretien page imprimée 3 (PDF page 3), 2021 ; date précise de la page ambiguë avec les en-têtes de pages voisines, année seule retenue."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-32126a27229c007aca763e90",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32126a27229c007aca763e90/text_witness",
+      "excerpt_sha256": "7beb31a54b9d2b6d95c895c5ae4e34bcafae32e826e40dc52fa0580b3bf1ce18"
+    },
+    {
+      "candidate_id": "w2-813c06f898ae84f26a0c5ff4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-813c06f898ae84f26a0c5ff4/text_witness",
+      "excerpt_sha256": "babc5b4285791e477c1a7a3cb5b1cc2738f76a5818461c71f29c287fc6f25658"
+    }
+  ]
+}
