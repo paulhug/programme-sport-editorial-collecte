@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ro-wikisource-org-w-index-php-title-un-20pedagog-20de-20-c8-99coal-c4-576753",
+    "url": "https://ro.wikisource.org/w/index.php?title=Un%20pedagog%20de%20%C8%99coal%C4%83%20nou%C4%83&oldid=141859",
+    "title": "Ion Luca Caragiale, « Un pedagog de școală nouă » — ro.wikisource (révision 141859)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 141859",
+    "rights": "Caragiale mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ff6fd3809f85b36f8bcca922",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff6fd3809f85b36f8bcca922/text_witness",
+      "excerpt_sha256": "de998c7b07188f8c25b3a456bee86c973310079a9a01368be3deae0c8e0f0d05"
+    }
+  ]
+}

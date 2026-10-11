@@ -1,0 +1,452 @@
+{
+ "lot": "9058",
+ "sources": [
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-98-bfq-e6-ad-a3-e5-82-b3-oldid-42d7f7",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E9%98%BFQ%E6%AD%A3%E5%82%B3&oldid=2633268",
+   "title": "魯迅 (Lu Xun), « 阿Q正傳 » — zh.wikisource (révision 2633268)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:59+02:00",
+   "revision": "oldid 2633268",
+   "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e5-ad-94-e4-b9-99-e5-b7-b1-oldid-2-6be64c",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E5%AD%94%E4%B9%99%E5%B7%B1&oldid=2605389",
+   "title": "魯迅 (Lu Xun), « 孔乙己 » — zh.wikisource (révision 2605389)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:59+02:00",
+   "revision": "oldid 2605389",
+   "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  {
+   "id": "gb2-web-ro-wikisource-org-w-index-php-title-bacalaureat-oldid-132230-6926d6",
+   "url": "https://ro.wikisource.org/w/index.php?title=Bacalaureat&oldid=132230",
+   "title": "Ion Luca Caragiale, « Bacalaureat » — ro.wikisource (révision 132230)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:59+02:00",
+   "revision": "oldid 132230",
+   "rights": "Caragiale mort en 1912 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  {
+   "id": "gb2-web-ro-wikisource-org-w-index-php-title-c-c4-83ldur-c4-83-20mare-oldid-127-05316a",
+   "url": "https://ro.wikisource.org/w/index.php?title=C%C4%83ldur%C4%83%20mare&oldid=127672",
+   "title": "Ion Luca Caragiale, « Căldură mare » — ro.wikisource (révision 127672)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:59+02:00",
+   "revision": "oldid 127672",
+   "rights": "Caragiale mort en 1912 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  {
+   "id": "gb2-web-ro-wikisource-org-w-index-php-title-un-20pedagog-20de-20-c8-99coal-c4-576753",
+   "url": "https://ro.wikisource.org/w/index.php?title=Un%20pedagog%20de%20%C8%99coal%C4%83%20nou%C4%83&oldid=141859",
+   "title": "Ion Luca Caragiale, « Un pedagog de școală nouă » — ro.wikisource (révision 141859)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:59+02:00",
+   "revision": "oldid 141859",
+   "rights": "Caragiale mort en 1912 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-98-bfq-e6-ad-a3-e5-82-b3-oldid-42d7f7",
+   "locator": "魯迅 (Lu Xun), « 阿Q正傳 » — zh.wikisource (révision 2633268) | 就因爲趙太爺是不會錯的",
+   "text_witness": "就因爲趙太爺是不會錯的",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Justement parce que le vénérable Zhao ne peut pas avoir tort.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《阿Q正傳》 (1921), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1921,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "魯迅 (Lu Xun), « 阿Q正傳 » — zh.wikisource (révision 2633268)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "IRONIC",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-98-bfq-e6-ad-a3-e5-82-b3-oldid-42d7f7",
+   "locator": "魯迅 (Lu Xun), « 阿Q正傳 » — zh.wikisource (révision 2633268) | 辮子而至于假，就是沒有了做人的資格",
+   "text_witness": "辮子而至于假，就是沒有了做人的資格",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Une natte qui en arrive à être fausse, c’est n’avoir plus la qualité d’homme",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《阿Q正傳》 (1921), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1921,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Point de vue d’Ah Q sur le « faux diable étranger ».",
+   "reference": "魯迅 (Lu Xun), « 阿Q正傳 » — zh.wikisource (révision 2633268)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-98-bfq-e6-ad-a3-e5-82-b3-oldid-42d7f7",
+   "locator": "魯迅 (Lu Xun), « 阿Q正傳 » — zh.wikisource (révision 2633268) | 我是蟲豸——還不放麽",
+   "text_witness": "我是蟲豸——還不放麽",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Je suis une vermine — tu ne me lâches toujours pas ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《阿Q正傳》 (1921), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1921,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Ah Q, battu, s’humilie pour qu’on le relâche.",
+   "reference": "魯迅 (Lu Xun), « 阿Q正傳 » — zh.wikisource (révision 2633268)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "DARK",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e5-ad-94-e4-b9-99-e5-b7-b1-oldid-2-6be64c",
+   "locator": "魯迅 (Lu Xun), « 孔乙己 » — zh.wikisource (révision 2605389) | 孔乙己是站着喝酒而穿長衫的唯一的人",
+   "text_witness": "孔乙己是站着喝酒而穿長衫的唯一的人",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Kong Yiji était le seul client qui buvait debout en portant la robe longue.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《孔乙己》 (1919), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1919,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "魯迅 (Lu Xun), « 孔乙己 » — zh.wikisource (révision 2605389)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e5-ad-94-e4-b9-99-e5-b7-b1-oldid-2-6be64c",
+   "locator": "魯迅 (Lu Xun), « 孔乙己 » — zh.wikisource (révision 2605389) | 孔乙己是這樣的使人快活，可是沒有他，別人也便這麽過",
+   "text_witness": "孔乙己是這樣的使人快活，可是沒有他，別人也便這麽過",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Kong Yiji rendait ainsi les gens joyeux, mais sans lui, les autres vivaient tout aussi bien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《孔乙己》 (1919), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1919,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "魯迅 (Lu Xun), « 孔乙己 » — zh.wikisource (révision 2605389)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "DARK",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ro-wikisource-org-w-index-php-title-bacalaureat-oldid-132230-6926d6",
+   "locator": "Ion Luca Caragiale, « Bacalaureat » — ro.wikisource (révisio | dacă sunt de familie bună, vom cauta să le dăm la ",
+   "text_witness": "dacă sunt de familie bună, vom cauta să le dăm la toți nota 6.",
+   "witness_language": "ro",
+   "original_language": "ro",
+   "witness_is_original": true,
+   "translation_fr": "s’ils sont de bonne famille, nous tâcherons de leur donner à tous la note 6.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ion Luca Caragiale",
+   "character": null,
+   "work": {
+    "title": "« Bacalaureat », dans Opere, vol. 2, Nuvele și schițe (éd. Paul Zarifopol)",
+    "year": 1900,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Le professeur de philosophie Popescu.",
+   "reference": "Ion Luca Caragiale, « Bacalaureat » — ro.wikisource (révision 132230)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ro.wikisource liée au fac-similé des Opere, vol. 2 ; pages marquées non relues (niveau 1) : passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Pages ro.wikisource au niveau « non relu » (OCR) ; date de première publication de la nouvelle non vérifiée (année indicative).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ROUMANIE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ro-wikisource-org-w-index-php-title-c-c4-83ldur-c4-83-20mare-oldid-127-05316a",
+   "locator": "Ion Luca Caragiale, « Căldură mare » — ro.wikisource (révisi | de unde știi ce să-i spui, dacă nu ți-am spus ce s",
+   "text_witness": "de unde știi ce să-i spui, dacă nu ți-am spus ce să-i spui?",
+   "witness_language": "ro",
+   "original_language": "ro",
+   "witness_is_original": true,
+   "translation_fr": "comment sais-tu ce qu’il faut lui dire, si je ne t’ai pas dit ce qu’il faut lui dire ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ion Luca Caragiale",
+   "character": null,
+   "work": {
+    "title": "« Căldură mare », dans Opere, vol. 2, Nuvele și schițe (éd. Paul Zarifopol)",
+    "year": 1900,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Ion Luca Caragiale, « Căldură mare » — ro.wikisource (révision 127672)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ro.wikisource liée au fac-similé des Opere, vol. 2 ; pages marquées non relues (niveau 1) : passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Pages ro.wikisource au niveau « non relu » (OCR) ; date de première publication de la nouvelle non vérifiée (année indicative).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ROUMANIE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ro-wikisource-org-w-index-php-title-c-c4-83ldur-c4-83-20mare-oldid-127-05316a",
+   "locator": "Ion Luca Caragiale, « Căldură mare » — ro.wikisource (révisi | Atunci feciorul e un stupid!..",
+   "text_witness": "Atunci feciorul e un stupid!..",
+   "witness_language": "ro",
+   "original_language": "ro",
+   "witness_is_original": true,
+   "translation_fr": "Alors le valet est un imbécile !...",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ion Luca Caragiale",
+   "character": null,
+   "work": {
+    "title": "« Căldură mare », dans Opere, vol. 2, Nuvele și schițe (éd. Paul Zarifopol)",
+    "year": 1900,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Ion Luca Caragiale, « Căldură mare » — ro.wikisource (révision 127672)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ro.wikisource liée au fac-similé des Opere, vol. 2 ; pages marquées non relues (niveau 1) : passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Pages ro.wikisource au niveau « non relu » (OCR) ; date de première publication de la nouvelle non vérifiée (année indicative).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ROUMANIE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ro-wikisource-org-w-index-php-title-un-20pedagog-20de-20-c8-99coal-c4-576753",
+   "locator": "Ion Luca Caragiale, « Un pedagog de școală nouă » — ro.wikis | Elevul: Lucrul, dom'le, este care nu mișcă, și fii",
+   "text_witness": "Elevul: Lucrul, dom'le, este care nu mișcă, și ființă pentru că mișcă!",
+   "witness_language": "ro",
+   "original_language": "ro",
+   "witness_is_original": true,
+   "translation_fr": "L’élève : La chose, m’sieur, c’est ce qui ne bouge pas, et l’être, parce qu’il bouge !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ion Luca Caragiale",
+   "character": null,
+   "work": {
+    "title": "« Un pedagog de școală nouă », dans Opere, vol. 2, Nuvele și schițe (éd. Paul Zarifopol)",
+    "year": 1900,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Leçon de choses dans une classe inspectée.",
+   "reference": "Ion Luca Caragiale, « Un pedagog de școală nouă » — ro.wikisource (révision 141859)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ro.wikisource liée au fac-similé des Opere, vol. 2 ; pages marquées non relues (niveau 1) : passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Pages ro.wikisource au niveau « non relu » (OCR) ; date de première publication de la nouvelle non vérifiée (année indicative).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ROUMANIE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ro-wikisource-org-w-index-php-title-bacalaureat-oldid-132230-6926d6",
+    "url": "https://ro.wikisource.org/w/index.php?title=Bacalaureat&oldid=132230",
+    "title": "Ion Luca Caragiale, « Bacalaureat » — ro.wikisource (révision 132230)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 132230",
+    "rights": "Caragiale mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3f24980e3168bad7391b5c71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f24980e3168bad7391b5c71/text_witness",
+      "excerpt_sha256": "77bebc10d4be069cfab6b90af0ff83378a1d87be6d2a036460dd4286e3c5fc9b"
+    }
+  ]
+}

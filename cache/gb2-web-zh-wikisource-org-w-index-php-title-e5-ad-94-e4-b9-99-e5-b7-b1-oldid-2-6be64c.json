@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e5-ad-94-e4-b9-99-e5-b7-b1-oldid-2-6be64c",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E5%AD%94%E4%B9%99%E5%B7%B1&oldid=2605389",
+    "title": "魯迅 (Lu Xun), « 孔乙己 » — zh.wikisource (révision 2605389)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 2605389",
+    "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fcc6cbfaee59383717ca4b6f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fcc6cbfaee59383717ca4b6f/text_witness",
+      "excerpt_sha256": "e947da3357bdf818cde6ea51666504748130e03a675549862a6532bdd3246c1a"
+    },
+    {
+      "candidate_id": "w2-28f999ace6ac17560921701c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28f999ace6ac17560921701c/text_witness",
+      "excerpt_sha256": "e7c578a709de141b7146a2493bc73765ace642523043216297fa0b89753bfd09"
+    }
+  ]
+}

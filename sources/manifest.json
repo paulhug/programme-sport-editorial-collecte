@@ -29488,5 +29488,65 @@
     "rights": "Kafka mort en 1924 : texte du domaine public ; édition posthume 1931.",
     "quote_budget_words": 25,
     "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-98-bfq-e6-ad-a3-e5-82-b3-oldid-42d7f7",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E9%98%BFQ%E6%AD%A3%E5%82%B3&oldid=2633268",
+    "title": "魯迅 (Lu Xun), « 阿Q正傳 » — zh.wikisource (révision 2633268)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 2633268",
+    "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e5-ad-94-e4-b9-99-e5-b7-b1-oldid-2-6be64c",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E5%AD%94%E4%B9%99%E5%B7%B1&oldid=2605389",
+    "title": "魯迅 (Lu Xun), « 孔乙己 » — zh.wikisource (révision 2605389)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 2605389",
+    "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  {
+    "id": "gb2-web-ro-wikisource-org-w-index-php-title-bacalaureat-oldid-132230-6926d6",
+    "url": "https://ro.wikisource.org/w/index.php?title=Bacalaureat&oldid=132230",
+    "title": "Ion Luca Caragiale, « Bacalaureat » — ro.wikisource (révision 132230)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 132230",
+    "rights": "Caragiale mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  {
+    "id": "gb2-web-ro-wikisource-org-w-index-php-title-c-c4-83ldur-c4-83-20mare-oldid-127-05316a",
+    "url": "https://ro.wikisource.org/w/index.php?title=C%C4%83ldur%C4%83%20mare&oldid=127672",
+    "title": "Ion Luca Caragiale, « Căldură mare » — ro.wikisource (révision 127672)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 127672",
+    "rights": "Caragiale mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  {
+    "id": "gb2-web-ro-wikisource-org-w-index-php-title-un-20pedagog-20de-20-c8-99coal-c4-576753",
+    "url": "https://ro.wikisource.org/w/index.php?title=Un%20pedagog%20de%20%C8%99coal%C4%83%20nou%C4%83&oldid=141859",
+    "title": "Ion Luca Caragiale, « Un pedagog de școală nouă » — ro.wikisource (révision 141859)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 141859",
+    "rights": "Caragiale mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
   }
 ]

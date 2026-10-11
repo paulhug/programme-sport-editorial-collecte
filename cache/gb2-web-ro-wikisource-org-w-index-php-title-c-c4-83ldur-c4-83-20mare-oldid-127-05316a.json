@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ro-wikisource-org-w-index-php-title-c-c4-83ldur-c4-83-20mare-oldid-127-05316a",
+    "url": "https://ro.wikisource.org/w/index.php?title=C%C4%83ldur%C4%83%20mare&oldid=127672",
+    "title": "Ion Luca Caragiale, « Căldură mare » — ro.wikisource (révision 127672)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 127672",
+    "rights": "Caragiale mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-94fc73e9fb39171c5c56baa3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-94fc73e9fb39171c5c56baa3/text_witness",
+      "excerpt_sha256": "8313ae42f8edf9a05b799b7297cd513ebccdf37bda21f14ed4a6ca29ba93af94"
+    },
+    {
+      "candidate_id": "w2-b25ab35c0074c8e0b5dd1204",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b25ab35c0074c8e0b5dd1204/text_witness",
+      "excerpt_sha256": "1e294e9a382b95fa60d7b316c643b1d68a62f91038b857b81a71de286c100332"
+    }
+  ]
+}

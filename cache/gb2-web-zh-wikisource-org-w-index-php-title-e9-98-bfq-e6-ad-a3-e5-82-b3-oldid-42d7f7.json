@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-98-bfq-e6-ad-a3-e5-82-b3-oldid-42d7f7",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E9%98%BFQ%E6%AD%A3%E5%82%B3&oldid=2633268",
+    "title": "魯迅 (Lu Xun), « 阿Q正傳 » — zh.wikisource (révision 2633268)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:59+02:00",
+    "revision": "oldid 2633268",
+    "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9058"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-764481fa97a716b6d58249e6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-764481fa97a716b6d58249e6/text_witness",
+      "excerpt_sha256": "135493a0a78b74489debadf6d449f08c11d2321996e4e8fb6009f239f4b5e708"
+    },
+    {
+      "candidate_id": "w2-d0359c1f20cbbfc17292d998",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0359c1f20cbbfc17292d998/text_witness",
+      "excerpt_sha256": "42db8ad2eeddce972b072ac70848945249cdb251189754cd5e072a7f9ab83210"
+    },
+    {
+      "candidate_id": "w2-821a83b360fed018f06170e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-821a83b360fed018f06170e4/text_witness",
+      "excerpt_sha256": "f4deb5160641f61bb6475129fdfd6f149a055107866f59d64e01e44dc75278f2"
+    }
+  ]
+}
