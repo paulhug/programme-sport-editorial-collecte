@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-masseffect-3957704",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3957704",
+    "title": "Mass Effect",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 3957704",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot763"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2110429094f7e97ac326b0bb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2110429094f7e97ac326b0bb/text_witness",
+      "excerpt_sha256": "96da30663c0137e9e99969bc4d9d9409dfa3dc3ba3e4e1053db2d1c1d7261364"
+    },
+    {
+      "candidate_id": "w2-9a7b42488267019fd843c0df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a7b42488267019fd843c0df/text_witness",
+      "excerpt_sha256": "106c41dde02687ae8f4707ef49a22b21ee0c7ac69049b151717666065ba421d4"
+    },
+    {
+      "candidate_id": "w2-312e3e6992295c95ef255c64",
+      "excerpt_pointer": "data/candidates.jsonl#w2-312e3e6992295c95ef255c64/text_witness",
+      "excerpt_sha256": "3a661dbfffc8c3b1fff529d38fe20a5ca45223ccbf06f49d6139c08424c4eb18"
+    }
+  ]
+}

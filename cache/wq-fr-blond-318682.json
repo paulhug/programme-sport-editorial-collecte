@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-fr-blond-318682",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=318682",
+    "title": "Le Grand Blond avec une chaussure noire",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 318682",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot763"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e45a7831225675c97f1cb0df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e45a7831225675c97f1cb0df/text_witness",
+      "excerpt_sha256": "de7652be6dec2d494d74a7b7830b2287858ddcdb6d1ded4285ba364a5b04a193"
+    },
+    {
+      "candidate_id": "w2-bceb091ebfcb3e2b761e0b22",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bceb091ebfcb3e2b761e0b22/text_witness",
+      "excerpt_sha256": "bf5880164a2fa00a151afb6c25ee3b7e10810c377daaf086f85b17383b71b966"
+    },
+    {
+      "candidate_id": "w2-1d55267484b1f00ee3d5aec7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d55267484b1f00ee3d5aec7/text_witness",
+      "excerpt_sha256": "63bf7c551b221412ee8b2d93ecfe17ed4613d945745d8692f6d4a14c1695d9bb"
+    }
+  ]
+}

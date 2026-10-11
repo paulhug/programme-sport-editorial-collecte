@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-elden-3919145",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3919145",
+    "title": "Elden Ring",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 3919145",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot763"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e5624971ac0d786ed843ca44",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5624971ac0d786ed843ca44/text_witness",
+      "excerpt_sha256": "8e6ef03553f5a0e8188e231f7793956e3ca190771c655128b1e18d3fa0aa2e56"
+    },
+    {
+      "candidate_id": "w2-dd17b111564235a379651c5a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd17b111564235a379651c5a/text_witness",
+      "excerpt_sha256": "3b5623cf171d48715f12cf5acd4ad9af96e19a9a18bdd8faa6175cd2b2e9a9ce"
+    },
+    {
+      "candidate_id": "w2-d6d4dc736c1312a377a38e84",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d6d4dc736c1312a377a38e84/text_witness",
+      "excerpt_sha256": "40318c9d92333348e40ff294971a53a5e27ee1c1bbd8237d9633c244e7ea8f56"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-bride-2609591",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=2609591",
+    "title": "The Princess Bride",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 2609591",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot763"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eed7729ee02ce0e5b80a950d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eed7729ee02ce0e5b80a950d/text_witness",
+      "excerpt_sha256": "7173d839047fedcbb3d594a707aa72d85c0a902d63c6b1dc8ddda777efd70bb9"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-fr-brice-318535",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=318535",
+    "title": "Brice de Nice",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 318535",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot763"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9fa74f6a3ace8016e1b29689",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9fa74f6a3ace8016e1b29689/text_witness",
+      "excerpt_sha256": "9f01823febf8cbadbcdf04dd7577b4a8828a84faeddf7e86c9ec6382f1d9360e"
+    },
+    {
+      "candidate_id": "w2-7686f6ae3cc8130ae90b2c46",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7686f6ae3cc8130ae90b2c46/text_witness",
+      "excerpt_sha256": "ee6570c45e15ac48a2695cbfc9a5420f046cfec9925b09422523ed9fb32fc8e1"
+    },
+    {
+      "candidate_id": "w2-158e14baab62a2003a4e8e28",
+      "excerpt_pointer": "data/candidates.jsonl#w2-158e14baab62a2003a4e8e28/text_witness",
+      "excerpt_sha256": "cc567e1792e250ba9ab90c0a4d3eac3c6c323b3718308247d88c5286b959849a"
+    }
+  ]
+}

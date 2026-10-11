@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-fr-vadrouille-458686",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=458686",
+    "title": "La Grande Vadrouille",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 458686",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot763"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-598553f9e6bc8a3de7fbd3b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-598553f9e6bc8a3de7fbd3b1/text_witness",
+      "excerpt_sha256": "04b975f191f548e4a3dbb4b4986602bfce04cbd50ce6b3b280e98ef9e7e4824f"
+    },
+    {
+      "candidate_id": "w2-0e5471866156dc326b7dc0f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e5471866156dc326b7dc0f0/text_witness",
+      "excerpt_sha256": "05aff6b9b9f163ac8abecb55dbc842e6b9aa578fba30115db6863c356f99258a"
+    },
+    {
+      "candidate_id": "w2-5ee7fc0e6f53e1749d39757a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ee7fc0e6f53e1749d39757a/text_witness",
+      "excerpt_sha256": "b02745cb71256d2c26622129f5cde808ecb251c0917244285d98517a7e6a6dcb"
+    }
+  ]
+}

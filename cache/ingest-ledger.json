@@ -9876,5 +9876,75 @@
       "21daad8b4f57e2bb0f629bc728c8d252fb1ed398fbf67971bb64bcf798e0b25f",
       "6bc8e3682932c4367c376969bd315694f8f25a9d28c292ece0c570784030aa1c"
     ]
+  },
+  "wq-en-monsters-4014061": {
+    "quoted_words": 21,
+    "processed": [
+      "46bb4733f42d42b6ca3644488dc126a3c7ec0a038a231bd80eaf7b27339b751e",
+      "546ac53555783d7df42f1d9d9bd14989bd942d31259c11c64d7c2eda1e7963b4",
+      "726b5e76a313d4c0b59cb980737e3460773ec3f813d7ba6f4c26a1a77b5452bf"
+    ]
+  },
+  "wq-en-walle-4031769": {
+    "quoted_words": 24,
+    "processed": [
+      "02b73c146437787d260e56734716f57298927dc01c6f1a39713db7d4506e15f5",
+      "c1db5709cc0c632d4b2ab794900ef88e884e1bcfc390e949bc15248fa1a59bea",
+      "3cf617d1bf89214fcf50a4efab1e56b40291374de833d27e9feca74cd3cddf69"
+    ]
+  },
+  "wq-en-masseffect-3957704": {
+    "quoted_words": 22,
+    "processed": [
+      "c1f98c2532047af7208e9ad7d262c3e0ed580039f3833006efc9cd09c496a0d0",
+      "7c45c537f824a0763f51512a396e77339e1c0f0bcbc403e5abcf10ef5992ae56",
+      "26bc51aefae26ca731330cd5a0b58e724b6f69f1338a21154b17da37020258bd"
+    ]
+  },
+  "wq-en-elden-3919145": {
+    "quoted_words": 19,
+    "processed": [
+      "a10e836f8354292474cd2be73fb5ce444a82c3cc1509087ba9930b034fcdb63a",
+      "d22cfbf7c87d6e069d6651f5e40290cbc56c9a6af0a3f81340721727cca10bc2",
+      "568d38c19d0f130679d975fb3b3d6e5c80ef3bf9c8e093d7622d68dd4ad08bca"
+    ]
+  },
+  "wq-en-bride-2609591": {
+    "quoted_words": 15,
+    "processed": [
+      "bfa8e3c9f9ac7de92c5c141f7cd410c223ec8bd92a243c34963796889e8b69c7"
+    ]
+  },
+  "wq-fr-brice-318535": {
+    "quoted_words": 19,
+    "processed": [
+      "172fe406d3bb038101b5d63555fabd4ffac10df2fa8cca5f87b81d88c947a576",
+      "b9dc8975666c1724d3e7c6607021d38323573f7b6b184e3ad25e73ff9733be6c",
+      "29ef75a0802156b00cab87765c377c7b4ec94a3287307553626c6c0cef33927a"
+    ]
+  },
+  "wq-fr-vadrouille-458686": {
+    "quoted_words": 25,
+    "processed": [
+      "93d36f9bb54d245fdec87fd0e5e1af741fa9847522da676f341e6bae509e810c",
+      "c4a9f21c29cc6d5d64256b530ebcb82aa5c25996aebffb2d1dd8770ac090eecd",
+      "7cb88247b0ca55236c1dab4b4a1471d86956bc230e2939e331aec34738507479"
+    ]
+  },
+  "wq-fr-blond-318682": {
+    "quoted_words": 19,
+    "processed": [
+      "7000e9082ea66eb0bb19a7991d71b992ea1db0d8b7b6b36595f9dda5b3a982ae",
+      "44031d7f8058bb7736076286cd910f78914aa7395535f0bda935275b2e64e9a5",
+      "5807a05333b56bcf8361eea2e3f6b6a9ae5d31a165f4734f7b276e126ea639c8"
+    ]
+  },
+  "wq-fr-rrr-318785": {
+    "quoted_words": 22,
+    "processed": [
+      "78106ee5c5a7317b3e05e289702b3aca915db85a7e30670561233b2e59694363",
+      "4f1d462940c9e9217160f9aa23a4ce9443b83e336655db99334c3574504dc409",
+      "942931dbb7f1191b2d250b1193291de4350887e853f48ff728744ad7955799e2"
+    ]
   }
 }

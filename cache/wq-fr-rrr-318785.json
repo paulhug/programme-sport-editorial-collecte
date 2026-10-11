@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-fr-rrr-318785",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=318785",
+    "title": "RRRrrrr!!!",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 318785",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot763"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c0934b03f8d25238ed8319c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c0934b03f8d25238ed8319c1/text_witness",
+      "excerpt_sha256": "a7ba60d0de57bde4c18045b3e53e09994337458efb4b4693c65f37129f68f2fc"
+    },
+    {
+      "candidate_id": "w2-399196d6955ada0dd5310b17",
+      "excerpt_pointer": "data/candidates.jsonl#w2-399196d6955ada0dd5310b17/text_witness",
+      "excerpt_sha256": "36dd7f6c788a5589cf515d866e194971e09f591d782643f010b8326cf8163c23"
+    },
+    {
+      "candidate_id": "w2-d7c5ce328b17b9fbbc2ca3a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7c5ce328b17b9fbbc2ca3a7/text_witness",
+      "excerpt_sha256": "13b69942c00bb14afbea3532a73a3d50e41470afba98d46cd22601cebedd6f9f"
+    }
+  ]
+}

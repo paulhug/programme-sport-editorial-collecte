@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-monsters-4014061",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4014061",
+    "title": "Monsters, Inc.",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 4014061",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot763"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3ae85662612d126f4bf62049",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3ae85662612d126f4bf62049/text_witness",
+      "excerpt_sha256": "6ce266e3aff1332ab2144a590db080de2dc2ed5853b0ef4095d9bcf426077ee8"
+    },
+    {
+      "candidate_id": "w2-0fc5cf9a8e8a93bd8c1e84dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0fc5cf9a8e8a93bd8c1e84dc/text_witness",
+      "excerpt_sha256": "9cd240ef987f40932069f5ecc7fe27ef080a9683f654876bbb375c0d07a5f75e"
+    },
+    {
+      "candidate_id": "w2-7552713b2cc3f8ef7ad88ca6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7552713b2cc3f8ef7ad88ca6/text_witness",
+      "excerpt_sha256": "4df8015fb22aa3a4460398cbaa4d307690f1cae842e69598e0ee3abe8dbc4a92"
+    }
+  ]
+}
