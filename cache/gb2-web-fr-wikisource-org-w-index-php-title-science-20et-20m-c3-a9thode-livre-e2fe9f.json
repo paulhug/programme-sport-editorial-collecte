@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-science-20et-20m-c3-a9thode-livre-e2fe9f",
+    "url": "https://fr.wikisource.org/w/index.php?title=Science%20et%20m%C3%A9thode/Livre%20premier%2C%20%C2%A7%20III&oldid=13254129",
+    "title": "Henri Poincaré, « Science et méthode/Livre premier, § III » — fr.wikisource (révision 13254129)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:38:49+02:00",
+    "revision": "oldid 13254129",
+    "rights": "Poincaré mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9076"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3653b81616fa8ab647a55140",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3653b81616fa8ab647a55140/text_witness",
+      "excerpt_sha256": "4c8a1f6dc210a2f72aedcc3e6630d88cfa32e5772a68646c290733159bcb6128"
+    }
+  ]
+}

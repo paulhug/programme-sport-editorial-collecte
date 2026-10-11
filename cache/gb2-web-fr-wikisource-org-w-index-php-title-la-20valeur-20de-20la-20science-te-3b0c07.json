@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-la-20valeur-20de-20la-20science-te-3b0c07",
+    "url": "https://fr.wikisource.org/w/index.php?title=La%20Valeur%20de%20la%20Science/Texte%20entier&oldid=5829927",
+    "title": "Henri Poincaré, « La Valeur de la Science/Texte entier » — fr.wikisource (révision 5829927)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:38:49+02:00",
+    "revision": "oldid 5829927",
+    "rights": "Poincaré mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9076"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-da9b5c5b13a1c073c1b854d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-da9b5c5b13a1c073c1b854d5/text_witness",
+      "excerpt_sha256": "53c14712a062c15187dc1ee3bf8c18f6d807534295a6abeaff668647d33c632e"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-science-20et-20m-c3-a9thode-livre-7b6ea7",
+    "url": "https://fr.wikisource.org/w/index.php?title=Science%20et%20m%C3%A9thode/Livre%20premier%2C%20%C2%A7%20IV&oldid=13254206",
+    "title": "Henri Poincaré, « Science et méthode/Livre premier, § IV » — fr.wikisource (révision 13254206)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:38:49+02:00",
+    "revision": "oldid 13254206",
+    "rights": "Poincaré mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9076"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7bbc1da079c29180de094a01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7bbc1da079c29180de094a01/text_witness",
+      "excerpt_sha256": "637b6ff29bf69aef3176d989b09da71c6581e6af2c782b0b144e36602feeceac"
+    }
+  ]
+}

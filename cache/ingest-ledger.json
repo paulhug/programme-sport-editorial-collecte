@@ -16900,9 +16900,10 @@
     ]
   },
   "gb2-web-fr-wikisource-org-w-index-php-title-introduction-20-c3-a0-20l-e2-80-99-db89b0": {
-    "quoted_words": 14,
+    "quoted_words": 25,
     "processed": [
-      "2af02e60a4b752762b7322e0eee3ba5f6652cfcee74ee3a2efb6c4ccb04b112b"
+      "2af02e60a4b752762b7322e0eee3ba5f6652cfcee74ee3a2efb6c4ccb04b112b",
+      "d2f1656177f0affbc43784540d2b89baa0d973075c3c106b0abf38f2f127d441"
     ]
   },
   "gb2-web-fr-wikisource-org-w-index-php-title-trait-c3-a9-20-c3-a9l-c3-a9mentair-780c2f": {
@@ -17200,6 +17201,49 @@
       "c1599ae9d1775206b66bc1ec87ca623fc7e23812739a02fffbfd1ecdd3ab3545",
       "9ca819de888edd6bbe00f091b7cbe2e17de333e8e8cc25eba9dcce76fa12fa29",
       "df3a7b7a941da9657bf8a8e4ae0c95680237ffea4035ffeba427847060188075"
+    ]
+  },
+  "gb2-web-fr-wikisource-org-w-index-php-title-science-20et-20m-c3-a9thode-livre-a6b3e6": {
+    "quoted_words": 11,
+    "processed": [
+      "bdc65d3e3a9086ee3698fc8bcecd8333b609778e20e8d70b51e8b6dd441ea706"
+    ]
+  },
+  "gb2-web-fr-wikisource-org-w-index-php-title-science-20et-20m-c3-a9thode-livre-2cc887": {
+    "quoted_words": 11,
+    "processed": [
+      "c28980e2b6a4ecf520b1659af4aa27a647ef8a0ab39f6ef679d3c3e1f594b3f8"
+    ]
+  },
+  "gb2-web-fr-wikisource-org-w-index-php-title-science-20et-20m-c3-a9thode-livre-e2fe9f": {
+    "quoted_words": 14,
+    "processed": [
+      "d815dfdefc23f4f12118074676a7233debfb29d2470974ec308b68ae0730ae1d"
+    ]
+  },
+  "gb2-web-fr-wikisource-org-w-index-php-title-science-20et-20m-c3-a9thode-livre-7b6ea7": {
+    "quoted_words": 19,
+    "processed": [
+      "e50dfebcbbee286e3da1fcd41391a6260b63595596c288ee3bcc6b74dd84281e"
+    ]
+  },
+  "gb2-web-fr-wikisource-org-w-index-php-title-la-20science-20et-20l-e2-80-99hypo-e68a5d": {
+    "quoted_words": 8,
+    "processed": [
+      "2f19625cb78b2a5c611315cd3ccbe8aa94d07ce31e52f1a907c0160fa1e4dca7"
+    ]
+  },
+  "gb2-web-fr-wikisource-org-w-index-php-title-la-20valeur-20de-20la-20science-te-3b0c07": {
+    "quoted_words": 17,
+    "processed": [
+      "a5ddf93ae31737dee0e5e62269c21ac5563d52a959c6cd6e4f34515f808c01bc"
+    ]
+  },
+  "gb2-web-fr-wikisource-org-w-index-php-title-introduction-20-c3-a0-20l-e2-80-99-7a6678": {
+    "quoted_words": 24,
+    "processed": [
+      "c0c13df9a22c0284a2fd6aaf6b11443f3eacb4a16cc6af06bb3cdde2eeb7023d",
+      "9f21f17cb7c4e57de3671a4273b23be330a19205649d84cbf72a2d37cdc36d38"
     ]
   }
 }

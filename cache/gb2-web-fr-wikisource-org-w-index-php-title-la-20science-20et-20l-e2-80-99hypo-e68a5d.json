@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-la-20science-20et-20l-e2-80-99hypo-e68a5d",
+    "url": "https://fr.wikisource.org/w/index.php?title=La%20Science%20et%20l%E2%80%99Hypoth%C3%A8se/Chapitre%201&oldid=4689554",
+    "title": "Henri Poincaré, « La Science et l’Hypothèse/Chapitre 1 » — fr.wikisource (révision 4689554)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:38:49+02:00",
+    "revision": "oldid 4689554",
+    "rights": "Poincaré mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9076"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9013fe7cfbbbed9cd5d34fae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9013fe7cfbbbed9cd5d34fae/text_witness",
+      "excerpt_sha256": "ac07071b01bc79f8becd6e32a4be50d33299c70221b47db567540e101d34ded1"
+    }
+  ]
+}

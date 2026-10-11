@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-introduction-20-c3-a0-20l-e2-80-99-7a6678",
+    "url": "https://fr.wikisource.org/w/index.php?title=Introduction%20%C3%A0%20l%E2%80%99%C3%A9tude%20de%20la%20m%C3%A9decine%20exp%C3%A9rimentale/Premi%C3%A8re%20partie/Chapitre%20I&oldid=11179553",
+    "title": "Claude Bernard, « Introduction à l’étude de la médecine expérimentale/Première partie/Chapitre I » — fr.wikisource (révision 11179553)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:38:49+02:00",
+    "revision": "oldid 11179553",
+    "rights": "Claude Bernard mort en 1878 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9076"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eb900e27820e616f243de231",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb900e27820e616f243de231/text_witness",
+      "excerpt_sha256": "eeb449848e1f3d4865e359a1d67f16977885e64ac786d3db5a393944a4e83ba4"
+    },
+    {
+      "candidate_id": "w2-c9de25864cc08c184320e9b9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c9de25864cc08c184320e9b9/text_witness",
+      "excerpt_sha256": "2ce7c42e0cbd372364e86787e010c7cb5a8e8a160899f6d5b6bd1c85d20c674a"
+    }
+  ]
+}

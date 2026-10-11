@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-science-20et-20m-c3-a9thode-livre-a6b3e6",
+    "url": "https://fr.wikisource.org/w/index.php?title=Science%20et%20m%C3%A9thode/Livre%20II%2C%20%C2%A7%20II&oldid=13254821",
+    "title": "Henri Poincaré, « Science et méthode/Livre II, § II » — fr.wikisource (révision 13254821)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:38:49+02:00",
+    "revision": "oldid 13254821",
+    "rights": "Poincaré mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9076"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cad531ef15af7fe3343d78d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cad531ef15af7fe3343d78d2/text_witness",
+      "excerpt_sha256": "7157fc6047e9f2df12232249898106018b1a06f7665fa599c569ca27b642ca8b"
+    }
+  ]
+}
