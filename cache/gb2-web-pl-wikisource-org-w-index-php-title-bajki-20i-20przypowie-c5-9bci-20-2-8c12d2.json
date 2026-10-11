@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-8c12d2",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Rybka%20ma%C5%82a%20i%20szczupak&oldid=3247725",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Rybka mała i szczupak » — pl.wikisource (révision 3247725)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:25:42+02:00",
+    "revision": "oldid 3247725",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9063"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-21351c2669205f1168709e53",
+      "excerpt_pointer": "data/candidates.jsonl#w2-21351c2669205f1168709e53/text_witness",
+      "excerpt_sha256": "2c965f4b261a60c214ddd8970a140a09c65c6afd167796b381fcc815c25b0081"
+    }
+  ]
+}

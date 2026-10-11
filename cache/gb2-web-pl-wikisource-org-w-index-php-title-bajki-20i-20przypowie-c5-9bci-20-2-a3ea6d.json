@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-a3ea6d",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Malarze&oldid=3247678",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Malarze » — pl.wikisource (révision 3247678)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:25:42+02:00",
+    "revision": "oldid 3247678",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9063"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-110ede05fa9789df124ab55c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-110ede05fa9789df124ab55c/text_witness",
+      "excerpt_sha256": "8052577425935190a34926d90af5ee50a50f48d98a137ae70225331e258479f4"
+    }
+  ]
+}

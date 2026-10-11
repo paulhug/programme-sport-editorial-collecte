@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-fd500f",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Dewotka&oldid=3247619",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Dewotka » — pl.wikisource (révision 3247619)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:25:42+02:00",
+    "revision": "oldid 3247619",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9063"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3c0a61eb0b63af185838f1be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c0a61eb0b63af185838f1be/text_witness",
+      "excerpt_sha256": "134653375739520bea562adf1009b340f007e91505f613d8ad8989e75a1f838d"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-d77b63",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/S%C5%82owik%20i%20szczygie%C5%82&oldid=3247742",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Słowik i szczygieł » — pl.wikisource (révision 3247742)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:25:42+02:00",
+    "revision": "oldid 3247742",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9063"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4cb14aa97e6387cb762a0660",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cb14aa97e6387cb762a0660/text_witness",
+      "excerpt_sha256": "0ad4d47b719acd31dfcc93428b93818fb8658faf5c2a93af125350bce0928efb"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-36482a",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Wilczki&oldid=3247755",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wilczki » — pl.wikisource (révision 3247755)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:25:42+02:00",
+    "revision": "oldid 3247755",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9063"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c713faafb9fbebf2d24a4b1d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c713faafb9fbebf2d24a4b1d/text_witness",
+      "excerpt_sha256": "f22446e4215682fb0c910b8664e88f63d4faf7f12f4dc94777c16784e911a40e"
+    }
+  ]
+}
