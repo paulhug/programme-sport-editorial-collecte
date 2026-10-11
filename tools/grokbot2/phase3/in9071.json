@@ -1,0 +1,282 @@
+{
+ "lot": "9071",
+ "sources": [
+  {
+   "id": "gb2-web-www-sonyclassics-com-assets-screenplays-thefather-thefather-screenplay-66a03d",
+   "url": "https://www.sonyclassics.com/assets/screenplays/thefather/thefather-screenplay.pdf",
+   "title": "« The Father » — scénario (Sony Pictures Classics)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:34:16+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Œuvre protégée (Florian Zeller et Christopher Hampton (d’après la pièce « Le Père » de Florian Zeller)) ; extrait très court, revue juridique obligatoire.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9071"
+  },
+  {
+   "id": "gb2-web-www-sonyclassics-com-assets-screenplays-theclimb-theclimb-screenplay-p-4062ea",
+   "url": "https://www.sonyclassics.com/assets/screenplays/theclimb/theclimb-screenplay.pdf",
+   "title": "« The Climb » — scénario (Sony Pictures Classics)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:34:16+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Œuvre protégée (Michael Covino et Kyle Marvin) ; extrait très court, revue juridique obligatoire.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9071"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-thefather-thefather-screenplay-66a03d",
+   "locator": "« The Father » — scénario (Sony Pictures Classics) | You live in my flat? That’s the best yet.",
+   "text_witness": "You live in my flat? That’s the best yet.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Vous habitez dans mon appartement ? Ça, c’est la meilleure.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Florian Zeller et Christopher Hampton (d’après la pièce « Le Père » de Florian Zeller)",
+   "character": "Anthony",
+   "work": {
+    "title": "The Father",
+    "year": 2020,
+    "medium": "film"
+   },
+   "context_fr": "Face à un inconnu installé chez lui.",
+   "reference": "« The Father » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "IRONIC",
+    "DARK"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-thefather-thefather-screenplay-66a03d",
+   "locator": "« The Father » — scénario (Sony Pictures Classics) | Paris, they don’t even speak English.",
+   "text_witness": "Paris, they don’t even speak English.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Paris, ils ne parlent même pas anglais.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Florian Zeller et Christopher Hampton (d’après la pièce « Le Père » de Florian Zeller)",
+   "character": "Anthony",
+   "work": {
+    "title": "The Father",
+    "year": 2020,
+    "medium": "film"
+   },
+   "context_fr": "Devant la médecin, à propos du départ de sa fille.",
+   "reference": "« The Father » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "FUNNY",
+    "CYNICAL"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-thefather-thefather-screenplay-66a03d",
+   "locator": "« The Father » — scénario (Sony Pictures Classics) | How could I forget? You never stop talking about i",
+   "text_witness": "How could I forget? You never stop talking about it.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Comment pourrais-je oublier ? Tu n’arrêtes pas d’en parler.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Florian Zeller et Christopher Hampton (d’après la pièce « Le Père » de Florian Zeller)",
+   "character": "Anthony",
+   "work": {
+    "title": "The Father",
+    "year": 2020,
+    "medium": "film"
+   },
+   "context_fr": "",
+   "reference": "« The Father » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "WRY",
+    "DARK"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-theclimb-theclimb-screenplay-p-4062ea",
+   "locator": "« The Climb » — scénario (Sony Pictures Classics) | You’re like a real life Judas.",
+   "text_witness": "You’re like a real life Judas.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Tu es comme un Judas en vrai.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Michael Covino et Kyle Marvin",
+   "character": "Kyle",
+   "work": {
+    "title": "The Climb",
+    "year": 2019,
+    "medium": "film"
+   },
+   "context_fr": "Son meilleur ami vient d’avouer avoir couché avec sa fiancée.",
+   "reference": "« The Climb » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-theclimb-theclimb-screenplay-p-4062ea",
+   "locator": "« The Climb » — scénario (Sony Pictures Classics) | I think it's the french word for fancy water bottl",
+   "text_witness": "I think it's the french word for fancy water bottle.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je crois que c’est le mot français pour « gourde de luxe ».",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Michael Covino et Kyle Marvin",
+   "character": "Mike",
+   "work": {
+    "title": "The Climb",
+    "year": 2019,
+    "medium": "film"
+   },
+   "context_fr": "",
+   "reference": "« The Climb » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-theclimb-theclimb-screenplay-p-4062ea",
+   "locator": "« The Climb » — scénario (Sony Pictures Classics) | I'm repairing a bike Gary. This isn't McDonalds.",
+   "text_witness": "I'm repairing a bike Gary. This isn't McDonalds.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je répare un vélo, Gary. On n’est pas chez McDonald’s.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Michael Covino et Kyle Marvin",
+   "character": "Mike",
+   "work": {
+    "title": "The Climb",
+    "year": 2019,
+    "medium": "film"
+   },
+   "context_fr": "",
+   "reference": "« The Climb » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "FUNNY",
+    "CYNICAL"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  }
+ ]
+}

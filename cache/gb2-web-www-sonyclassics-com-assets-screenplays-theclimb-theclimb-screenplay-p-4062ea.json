@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-theclimb-theclimb-screenplay-p-4062ea",
+    "url": "https://www.sonyclassics.com/assets/screenplays/theclimb/theclimb-screenplay.pdf",
+    "title": "« The Climb » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:34:16+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée (Michael Covino et Kyle Marvin) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9071"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cba1adf95b6d074d49373488",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cba1adf95b6d074d49373488/text_witness",
+      "excerpt_sha256": "e2ee69e3791c601fc460791be6690730253c0bbe4616e337dc6312ff53d0eb69"
+    },
+    {
+      "candidate_id": "w2-759434540f2e56406e743c97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-759434540f2e56406e743c97/text_witness",
+      "excerpt_sha256": "ef976c080cac3d73b91d365c7d46b3d5bdc231275b1a89a17415d050009d7fe6"
+    },
+    {
+      "candidate_id": "w2-ff4dce65de5ae26fda4a7a8b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff4dce65de5ae26fda4a7a8b/text_witness",
+      "excerpt_sha256": "8261e154d6e74e7cb0f151456d32f15e2cf8c288cdc812e868662401ba5a09ae"
+    }
+  ]
+}

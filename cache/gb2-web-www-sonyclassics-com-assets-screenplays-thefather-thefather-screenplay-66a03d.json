@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-thefather-thefather-screenplay-66a03d",
+    "url": "https://www.sonyclassics.com/assets/screenplays/thefather/thefather-screenplay.pdf",
+    "title": "« The Father » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:34:16+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée (Florian Zeller et Christopher Hampton (d’après la pièce « Le Père » de Florian Zeller)) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9071"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-93c3a0089902d89c416966c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-93c3a0089902d89c416966c1/text_witness",
+      "excerpt_sha256": "5c4060fbe4efb3f1dcb00bbcbb23ec632605559ea01b1e85ec912f9812c02b80"
+    },
+    {
+      "candidate_id": "w2-48a52d7006c5b9b1dfb3fbc4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-48a52d7006c5b9b1dfb3fbc4/text_witness",
+      "excerpt_sha256": "3a2a0b9bbf2bbc5d53090f72528dfe97e0c7af039d9907c9d5529c39cc1f5335"
+    },
+    {
+      "candidate_id": "w2-07ef465c65260520d14938a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07ef465c65260520d14938a4/text_witness",
+      "excerpt_sha256": "bc27f2443dcaa56e4e698fdb8c6e9fe7eefd9cd153c42a14449b6b80ea30a1bd"
+    }
+  ]
+}
