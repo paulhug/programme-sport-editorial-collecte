@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "cineol-ptinto-frases",
+    "url": "https://www.cineol.net/pelicula/el-milagro-de-p-tinto/extras/frases",
+    "title": "El Milagro de P. Tinto — Frases Épicas, CINeol",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:20:22.109636Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1220view0",
+    "note": "Trois répliques communautaires, seules deux retenues ; attribution limitée au texte de la page."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2fbf45b240457e328f2c68d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2fbf45b240457e328f2c68d7/text_witness",
+      "excerpt_sha256": "3793e3070b828190c16e657867dbccd3a4c43a08ebe5c35fd66fff97aff2ab41"
+    },
+    {
+      "candidate_id": "w2-3336edf29e0d3031bac5414a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3336edf29e0d3031bac5414a/text_witness",
+      "excerpt_sha256": "0c0db484ecd1a6c983854d46df97e528506aec973f2e06c06a4e3f010bc21178"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "radiozurnal-pelisky-2018",
+    "url": "https://radiozurnal.rozhlas.cz/kde-udelali-soudruzi-z-ndr-chybu-jan-hrebejk-ma-ceskeho-lva-i-za-sakali-leta-7180988",
+    "title": "Kde udělali soudruzi z NDR chybu? — Radiožurnál",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:22:49.450172Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1227view0",
+    "note": "Article du 28 février 2018 : réplique du film et extrait de propos du réalisateur ; audio intégré non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ca35aed48ab1921faae2a446",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca35aed48ab1921faae2a446/text_witness",
+      "excerpt_sha256": "a4b2fb3d95e79a7fd88ea914d319c69e489af0ba112b7c7ef1f241348ddc6067"
+    }
+  ]
+}

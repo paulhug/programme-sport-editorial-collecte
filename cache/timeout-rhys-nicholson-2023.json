@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "timeout-rhys-nicholson-2023",
+    "url": "https://www.timeout.com/melbourne/comedy/rhys-nicholson-interview",
+    "title": "Rhys Nicholson on RuPaul’s Drag Race, cinema prisons and festival first-timers",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:20:59.115312Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1222view1",
+    "note": "Entretien de Saffron Swire, 14 mars 2023."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1d58635a8afe4025adeadf3d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d58635a8afe4025adeadf3d/text_witness",
+      "excerpt_sha256": "e42e52e196de3585dcdeb0239e97dde129643a21a980bacb822fdae454f0050c"
+    },
+    {
+      "candidate_id": "w2-d1e0a9c6be783d8e520ddb9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1e0a9c6be783d8e520ddb9b/text_witness",
+      "excerpt_sha256": "c7280a9d3b71526aaa6dbda0129b7126604422058d7118b69b85f7aa1f2aaf55"
+    }
+  ]
+}

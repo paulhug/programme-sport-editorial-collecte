@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "channel4-campbell-taskmaster-2023",
+    "url": "https://www.channel4.com/press/news/qa-sam-campbell",
+    "title": "Q&A with Sam Campbell — Channel 4",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:19:37.600435Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1217view0",
+    "note": "Entretien promotionnel pour Taskmaster saison 16, 22 septembre 2023. Réponses volontairement absurdes : ne pas les traiter comme affirmations biographiques ou annonces réelles."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-64b5a51fb58eb71a7d23a9a5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-64b5a51fb58eb71a7d23a9a5/text_witness",
+      "excerpt_sha256": "a2548187d5b99ab8ae909f3eeb876b1015ddf76fdc06bf19607d9c6e4c88220d"
+    },
+    {
+      "candidate_id": "w2-500c4bb468809c548d861567",
+      "excerpt_pointer": "data/candidates.jsonl#w2-500c4bb468809c548d861567/text_witness",
+      "excerpt_sha256": "cbcc6b4aa4178d310fe49ab4dc585deda3b3f4c344244bb887808fd783971c39"
+    },
+    {
+      "candidate_id": "w2-5c2dea41e39c5df2e3797551",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c2dea41e39c5df2e3797551/text_witness",
+      "excerpt_sha256": "017a6c6aaabea1d856136ebc85775ca6e59432ce6465ebdb4b51a9a448edc444"
+    }
+  ]
+}

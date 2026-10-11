@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "huwq-macskafogo",
+    "url": "https://hu.wikiquote.org/wiki/Macskafog%C3%B3",
+    "title": "Macskafogó — Wikidézet",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:22:28.022421Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1226view1",
+    "note": "Révision 56428 ; DVD Video és Audio Kft 1998 (DVD VA-001) annoncé en référence, édition non consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f06b49a3224014e5ea6891f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f06b49a3224014e5ea6891f5/text_witness",
+      "excerpt_sha256": "2ecf98ab8fa8ac455692bcace496c8856df56b5294f13c23336c42d035051663"
+    },
+    {
+      "candidate_id": "w2-614e1364d8cbfe62e6c22702",
+      "excerpt_pointer": "data/candidates.jsonl#w2-614e1364d8cbfe62e6c22702/text_witness",
+      "excerpt_sha256": "619c142edefa608a2e9f0789c77432392ac9590abf56e7424160b6c7be5c761a"
+    }
+  ]
+}

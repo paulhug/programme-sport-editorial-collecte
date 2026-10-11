@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T04:17:14.736089+00:00",
+  "checked_at": "2026-10-11T04:22:51.684591+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2093,
-  "new_candidates": 1125,
+  "candidates": 2120,
+  "new_candidates": 1152,
   "lots_added": [
     "160",
     "161",
@@ -327,17 +327,28 @@
     "479",
     "480",
     "481",
-    "482"
+    "482",
+    "483",
+    "484",
+    "485",
+    "486",
+    "487",
+    "488",
+    "489",
+    "490",
+    "491",
+    "492",
+    "493"
   ],
-  "next_lot": "483",
-  "opened_text_proofs": 2091,
-  "opened_primary_text_proofs": 1046,
-  "opened_secondary_text_proofs": 1045,
-  "distinct_source_urls": 950,
-  "rejected_duplicates": 46,
-  "new_rejected_duplicates": 10,
+  "next_lot": "494",
+  "opened_text_proofs": 2118,
+  "opened_primary_text_proofs": 1057,
+  "opened_secondary_text_proofs": 1061,
+  "distinct_source_urls": 961,
+  "rejected_duplicates": 47,
+  "new_rejected_duplicates": 11,
   "verification_levels": {
-    "opened_text_match": 2091,
+    "opened_text_match": 2118,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -817,6 +828,18 @@
       "source_url": "https://villains.fandom.com/wiki/Lobster_Cop",
       "retrieval_ref": "turn1215view1",
       "result": "402 Payment Required ; zéro candidat, pas de contournement.",
+      "candidates": 0
+    },
+    {
+      "source_url": "https://letterkunde.africa/en/issue/download/886/398",
+      "retrieval_ref": "turn1222view2",
+      "result": "Internal Error, aucune page lisible ; preuve non acquise.",
+      "candidates": 0
+    },
+    {
+      "source_url": "https://gagasmedia.net/koala-kumal-komedi-pakai-hati-ala-raditya-dika/",
+      "retrieval_ref": "turn1224view2",
+      "result": "Internal Error ; aucun extrait ingéré.",
       "candidates": 0
     }
   ],

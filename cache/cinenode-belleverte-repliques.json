@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "cinenode-belleverte-repliques",
+    "url": "https://cinenode.com/film/4746/la-belle-verte/repliques",
+    "title": "La belle verte — répliques CineNode",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:20:03.096944Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1219view1",
+    "note": "Contributions communautaires : Ben-21, 13 mai 2026, pour les deux fragments retenus ; aucun visionnage."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4cc44741a3f2520b42f968d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cc44741a3f2520b42f968d5/text_witness",
+      "excerpt_sha256": "4eb3b660fdb3ad4ca0eafc04952f1761ce40eb54d59afb048209f7eec12e7c92"
+    },
+    {
+      "candidate_id": "w2-7f59983eb228952e6b371843",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f59983eb228952e6b371843/text_witness",
+      "excerpt_sha256": "9d535330b6115253aacf066c7131f325f46eee722888b35916b7f8287030ee11"
+    }
+  ]
+}
