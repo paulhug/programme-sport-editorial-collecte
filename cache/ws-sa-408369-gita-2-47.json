@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-sa-408369-gita-2-47",
+    "url": "https://sa.wikisource.org/w/index.php?oldid=408369",
+    "title": "भगवद्गीता/साङ्ख्ययोगः",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:53:57Z",
+    "revision": "oldid 408369, 2025-04-24T23:57:44Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 9,
+    "retrieval_ref": "grok-classic-2026-10-11-lot744-grec-sanskrit-ourdou-bulgare"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8c755aa40b2a2c1d2ec94a9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8c755aa40b2a2c1d2ec94a9b/text_witness",
+      "excerpt_sha256": "0c1ec673745bb1fb122362aa650e169ef4e3bfa11f96d562b94772fcb21b72b7"
+    }
+  ]
+}

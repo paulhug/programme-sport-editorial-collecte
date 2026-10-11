@@ -9148,5 +9148,35 @@
     "processed": [
       "a637d7bdef3a5e09332aceeb74357369758f5e7e8029107ba9acb33a850f51c6"
     ]
+  },
+  "perseus-iliad-grc2": {
+    "quoted_words": 11,
+    "processed": [
+      "81934c2a1c0407b38ba6a4debfd933622d22d3001a78c00e319f73087029ce12"
+    ]
+  },
+  "ws-el-164732-lucillius-xi-132": {
+    "quoted_words": 13,
+    "processed": [
+      "79e73f5c50546ac0de50682d2678a2eb9d202ff466802f87c6a38205b4e64928"
+    ]
+  },
+  "ws-sa-408369-gita-2-47": {
+    "quoted_words": 9,
+    "processed": [
+      "d346770b69b50c99c70ee572aa837dc254d97f0aab710cdd245787c87b425d33"
+    ]
+  },
+  "ws-ur-10301-ghalib-naqsh": {
+    "quoted_words": 15,
+    "processed": [
+      "3c077f317f3733c6e815137eb86c9995409d207c92763a7b0482cb868157307d"
+    ]
+  },
+  "ws-bg-18501-vazov-bulgarche": {
+    "quoted_words": 17,
+    "processed": [
+      "219733438a689fd09b61301f906108d7efb030c8a218856f645829c0daad495d"
+    ]
   }
 }

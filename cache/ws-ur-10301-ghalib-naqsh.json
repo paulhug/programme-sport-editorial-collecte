@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-ur-10301-ghalib-naqsh",
+    "url": "https://ur.wikisource.org/w/index.php?oldid=10301",
+    "title": "نقش فریادی ہے کس کی شوخی تحریر کا",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:53:57Z",
+    "revision": "oldid 10301, 2026-03-20T00:05:00Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 15,
+    "retrieval_ref": "grok-classic-2026-10-11-lot744-grec-sanskrit-ourdou-bulgare"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-661666385024326b9e0b374c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-661666385024326b9e0b374c/text_witness",
+      "excerpt_sha256": "b0ef31b2c66772740282e4af88342676b16d444115d71f360b3b0862fdc29519"
+    }
+  ]
+}

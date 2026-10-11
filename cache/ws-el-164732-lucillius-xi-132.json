@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-el-164732-lucillius-xi-132",
+    "url": "https://el.wikisource.org/w/index.php?oldid=164732",
+    "title": "Παλατινή Ανθολογία/XI/132 Λουκιλλίου",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:53:57Z",
+    "revision": "oldid 164732, 2026-02-08T08:57:34Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 13,
+    "retrieval_ref": "grok-classic-2026-10-11-lot744-grec-sanskrit-ourdou-bulgare"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7547192f38a8e52f52802957",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7547192f38a8e52f52802957/text_witness",
+      "excerpt_sha256": "27645b8b342a25dc90548a161a2d04331894da6a2f7abe3fd53c99d9834d764d"
+    }
+  ]
+}

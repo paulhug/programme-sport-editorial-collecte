@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "perseus-iliad-grc2",
+    "url": "https://raw.githubusercontent.com/PerseusDL/canonical-greekLit/master/data/tlg0012/tlg001/tlg0012.tlg001.perseus-grc2.xml",
+    "title": "Ἰλιάς",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:53:57Z",
+    "revision": "teiHeader lu le 2026-10-11 ; URL master non épinglée à un commit",
+    "rights": "Fichier TEI Perseus ouvert (édition grecque grc2). En-tête : auteur Homer, éditeurs David B. Monro et Thomas W. Allen, éditeur numérique Trustees of Tufts University. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 11,
+    "retrieval_ref": "grok-classic-2026-10-11-lot744-grec-sanskrit-ourdou-bulgare"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-64d35fb03589cbb115010bb0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-64d35fb03589cbb115010bb0/text_witness",
+      "excerpt_sha256": "e4fada5e3a3f094e8ba980ca9486fdb5c4d8e4257e8fc0f3885789a5912c797f"
+    }
+  ]
+}

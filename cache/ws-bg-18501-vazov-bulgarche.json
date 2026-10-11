@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-bg-18501-vazov-bulgarche",
+    "url": "https://bg.wikisource.org/w/index.php?oldid=18501",
+    "title": "Аз съм Българче",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:53:57Z",
+    "revision": "oldid 18501, 2025-09-14T12:14:51Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 17,
+    "retrieval_ref": "grok-classic-2026-10-11-lot744-grec-sanskrit-ourdou-bulgare"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4c1407ca392226e4b3c9ac5d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c1407ca392226e4b3c9ac5d/text_witness",
+      "excerpt_sha256": "36dc47d9bbfc6478e7449ed71f1c79b400d4f89cabe63cea0fea6ddc3f610300"
+    }
+  ]
+}
