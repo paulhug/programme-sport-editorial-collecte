@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-ea3a55",
+    "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXXIII&oldid=296708",
+    "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXXIII » — pt.wikisource (révision 296708)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:20:23+02:00",
+    "revision": "oldid 296708",
+    "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9056"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ed501ae1391fceda6d2c7d19",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed501ae1391fceda6d2c7d19/text_witness",
+      "excerpt_sha256": "694dd1db1a44f0c2d74ad039357f4ef1deebad7ec0d539c15613ad056aca30be"
+    }
+  ]
+}
