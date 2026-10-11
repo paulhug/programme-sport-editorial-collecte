@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-goodfellas-3947559",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3947559",
+    "title": "Goodfellas",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:10:00Z",
+    "revision": "oldid 3947559",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot792"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-89f2ff7a5c1b8168f5812b4b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-89f2ff7a5c1b8168f5812b4b/text_witness",
+      "excerpt_sha256": "1307fd2488e6e0c3467c738ed1d0c44b6fe3f093d807bd0a13735e2dd761c6f0"
+    },
+    {
+      "candidate_id": "w2-1ab4d5f14ae721e46ac497c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ab4d5f14ae721e46ac497c6/text_witness",
+      "excerpt_sha256": "ce8b2b862182b88bf86dad91942827ae32749bebc0209b1e2fddb0546d7e97c0"
+    }
+  ]
+}

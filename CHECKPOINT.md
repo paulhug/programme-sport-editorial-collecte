@@ -153,6 +153,9 @@ Lot 790 : *John Wick: Chapter 2*, 2 citations, 24 mots, 0 rejet. Derek Kolstad. 
 
 Lot 791 : *When Harry Met Sally...*, 2 citations, 20 mots, 0 rejet. Nora Ephron. Harry : « You realize, of course, that we can never be friends. » Sally : « Most women at one time or another have faked it. » Déjà à l’index officiel, donc non reprise : « I'll have what she's having. » (`harry-sally-ce-qu-elle-a-pris`). La page *Fight Club* est un résumé trop court, non utilisée. Traductions de travail. `verify` : 3 174. Tests : 18, OK. Prochain lot : 792.
 
+Lot 792 : *Goodfellas*, 2 citations, 24 mots, 0 rejet. Nicholas Pileggi et Martin Scorsese. Henry Hill : « As far back as I can remember, I always wanted to be a gangster. » Tommy : « I'm funny how? I mean funny like I'm a clown? » La suite « I amuse you » est coupée par des italiques. Non repris, faute de place : Jimmy, « Never rat on your friends, and ALWAYS keep your mouth shut. » Traductions de travail. `verify` : 3 176. Tests : 18, OK. Prochain lot : 793.
+
+
 
 
 
