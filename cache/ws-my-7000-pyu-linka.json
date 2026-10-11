@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-my-7000-pyu-linka",
+    "url": "https://my.wikisource.org/w/index.php?oldid=7000",
+    "title": "ပျူဘွဲ့လင်္ကာ",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:17:55Z",
+    "revision": "oldid 7000, 2024-10-13T13:15:25Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 8,
+    "retrieval_ref": "grok-classic-2026-10-11-lot749-birman"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c5a536874563ba192c4f79eb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5a536874563ba192c4f79eb/text_witness",
+      "excerpt_sha256": "72ca5bad97a6ee3ac7987a807bd274d9040ea84e5bbca91efac0dae1383ddc23"
+    }
+  ]
+}
