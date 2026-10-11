@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-medicine-2006-fire-speech-95f27e",
+    "url": "https://www.nobelprize.org/prizes/medicine/2006/fire/speech/",
+    "title": "Andrew Z. Fire — Banquet speech, Nobel Prize in Physiology or Medicine 2006 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cc7f17f1d9859c695b5b041a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc7f17f1d9859c695b5b041a/text_witness",
+      "excerpt_sha256": "bb9d3fdb13593fd45a254c14fc9e249e63574cb5ddbbfc9a0d910710e7e9e960"
+    }
+  ]
+}

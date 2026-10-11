@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-physics-2016-haldane-speech-998886",
+    "url": "https://www.nobelprize.org/prizes/physics/2016/haldane/speech/",
+    "title": "F. Duncan M. Haldane — Banquet speech, Nobel Prize in Physics 2016 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9a135548895fdaac906b017a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a135548895fdaac906b017a/text_witness",
+      "excerpt_sha256": "02b42b9686e9d1d6d0eacc82dda04c5666d11c2e5be9ed54d510cc6b321c6d0f"
+    }
+  ]
+}

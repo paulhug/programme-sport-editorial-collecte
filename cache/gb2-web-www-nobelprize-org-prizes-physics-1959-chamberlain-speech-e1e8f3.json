@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-physics-1959-chamberlain-speech-e1e8f3",
+    "url": "https://www.nobelprize.org/prizes/physics/1959/chamberlain/speech/",
+    "title": "Owen Chamberlain — Banquet speech, Nobel Prize in Physics 1959 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b6f7fbc5994f2a26a4750296",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6f7fbc5994f2a26a4750296/text_witness",
+      "excerpt_sha256": "5ac3857864b2d2e87cc888d00c2f81aaa7ffe3217d6628536cbaa5e26c3251b3"
+    }
+  ]
+}

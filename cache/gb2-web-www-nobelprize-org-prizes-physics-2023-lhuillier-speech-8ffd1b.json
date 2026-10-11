@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-physics-2023-lhuillier-speech-8ffd1b",
+    "url": "https://www.nobelprize.org/prizes/physics/2023/lhuillier/speech/",
+    "title": "Anne L’Huillier — Banquet speech, Nobel Prize in Physics 2023 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c36fb91599f079e545f07c51",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c36fb91599f079e545f07c51/text_witness",
+      "excerpt_sha256": "18fbac615c0a0cc582e730a9088f916d90f53ba20c8e6f89815237ba6ff91b65"
+    }
+  ]
+}

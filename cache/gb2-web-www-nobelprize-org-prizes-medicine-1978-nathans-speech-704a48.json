@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-medicine-1978-nathans-speech-704a48",
+    "url": "https://www.nobelprize.org/prizes/medicine/1978/nathans/speech/",
+    "title": "Daniel Nathans — Banquet speech, Nobel Prize in Physiology or Medicine 1978 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5f08057bbf8309c2048db7d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f08057bbf8309c2048db7d6/text_witness",
+      "excerpt_sha256": "5538fc161b89dd061133450a6400829ad16ee637400bf7bf6dfe690f8989775a"
+    }
+  ]
+}

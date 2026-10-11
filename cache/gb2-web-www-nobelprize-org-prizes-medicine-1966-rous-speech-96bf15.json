@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-medicine-1966-rous-speech-96bf15",
+    "url": "https://www.nobelprize.org/prizes/medicine/1966/rous/speech/",
+    "title": "Peyton Rous — Banquet speech, Nobel Prize in Physiology or Medicine 1966 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-39d8afe28c27c07f63d1cde6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-39d8afe28c27c07f63d1cde6/text_witness",
+      "excerpt_sha256": "cf674770fb02140fecf5ba02bb0ad31e407ad3bb013193808c66ecafd9c58d75"
+    }
+  ]
+}

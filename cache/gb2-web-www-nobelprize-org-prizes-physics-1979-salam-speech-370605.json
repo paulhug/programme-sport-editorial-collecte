@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-physics-1979-salam-speech-370605",
+    "url": "https://www.nobelprize.org/prizes/physics/1979/salam/speech/",
+    "title": "Abdus Salam — Banquet speech, Nobel Prize in Physics 1979 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e2f6a1e97f64e567d8e081a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e2f6a1e97f64e567d8e081a8/text_witness",
+      "excerpt_sha256": "7262d703629ecbe6885cffd8b2c5b0887d836586d649b7ec75b5358dabfb036c"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-medicine-1982-samuelsson-speech-cbbd9a",
+    "url": "https://www.nobelprize.org/prizes/medicine/1982/samuelsson/speech/",
+    "title": "Bengt Samuelsson — Banquet speech, Nobel Prize in Physiology or Medicine 1982 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d85f408ae8ec1ac3e76e9f1c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d85f408ae8ec1ac3e76e9f1c/text_witness",
+      "excerpt_sha256": "6fed346231f525ca298c5103b5327a04afc71c2fd35b8a3015fa351dbc353821"
+    }
+  ]
+}

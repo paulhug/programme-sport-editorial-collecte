@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-physics-2006-mather-speech-41b412",
+    "url": "https://www.nobelprize.org/prizes/physics/2006/mather/speech/",
+    "title": "John C. Mather — Banquet speech, Nobel Prize in Physics 2006 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-847fc0ca21e373f77811fa85",
+      "excerpt_pointer": "data/candidates.jsonl#w2-847fc0ca21e373f77811fa85/text_witness",
+      "excerpt_sha256": "cfffd2d2c65ea8594169acdf8b55bfe0206f31a94bbe8d986ba7c3646d748a2b"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-medicine-1963-eccles-speech-481921",
+    "url": "https://www.nobelprize.org/prizes/medicine/1963/eccles/speech/",
+    "title": "John Eccles — Banquet speech, Nobel Prize in Physiology or Medicine 1963 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-afbdb718760b76e0e1d4bc20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-afbdb718760b76e0e1d4bc20/text_witness",
+      "excerpt_sha256": "d4dab5bef1b2de8312cb9597b0d66cb3e04541c245a146b3111480a973759b80"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-medicine-1962-watson-speech-fdcbe4",
+    "url": "https://www.nobelprize.org/prizes/medicine/1962/watson/speech/",
+    "title": "James D. Watson — Banquet speech, Nobel Prize in Physiology or Medicine 1962 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-393bdcb2188364b92b3c9bce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-393bdcb2188364b92b3c9bce/text_witness",
+      "excerpt_sha256": "c3aeb46919d29544295be629d2bd71f8fdd27aef64bfc680213cd9c27d50b465"
+    }
+  ]
+}

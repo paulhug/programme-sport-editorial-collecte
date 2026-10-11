@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-physics-1998-laughlin-speech-14da7f",
+    "url": "https://www.nobelprize.org/prizes/physics/1998/laughlin/speech/",
+    "title": "Robert B. Laughlin — Banquet speech, Nobel Prize in Physics 1998 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9760bde03be124be0b75b3a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9760bde03be124be0b75b3a1/text_witness",
+      "excerpt_sha256": "585fbdbb5112f7e084eb8c8c17ff5e47154338fadde02569de334cae44bbf657"
+    }
+  ]
+}

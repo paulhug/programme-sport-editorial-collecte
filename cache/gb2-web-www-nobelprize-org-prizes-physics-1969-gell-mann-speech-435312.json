@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-physics-1969-gell-mann-speech-435312",
+    "url": "https://www.nobelprize.org/prizes/physics/1969/gell-mann/speech/",
+    "title": "Murray Gell-Mann — Banquet speech, Nobel Prize in Physics 1969 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f4ca10414e17f737137f86b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f4ca10414e17f737137f86b2/text_witness",
+      "excerpt_sha256": "e5de316aa23710ec4bf65b014dd6b8fdcf3bab43cffa0a6d0ced97ed93432cd4"
+    }
+  ]
+}

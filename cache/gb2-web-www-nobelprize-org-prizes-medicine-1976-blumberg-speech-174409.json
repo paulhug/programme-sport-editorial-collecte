@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-medicine-1976-blumberg-speech-174409",
+    "url": "https://www.nobelprize.org/prizes/medicine/1976/blumberg/speech/",
+    "title": "Baruch S. Blumberg — Banquet speech, Nobel Prize in Physiology or Medicine 1976 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-673e8f5af1d73a8de56daf66",
+      "excerpt_pointer": "data/candidates.jsonl#w2-673e8f5af1d73a8de56daf66/text_witness",
+      "excerpt_sha256": "09a8d6620034d6e6c7b558421e85d89c29fa233ef381595caa72f094211b6d29"
+    }
+  ]
+}

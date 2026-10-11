@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-medicine-1997-prusiner-speech-9e870b",
+    "url": "https://www.nobelprize.org/prizes/medicine/1997/prusiner/speech/",
+    "title": "Stanley B. Prusiner — Banquet speech, Nobel Prize in Physiology or Medicine 1997 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bb65604e37d398e68b2fe298",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb65604e37d398e68b2fe298/text_witness",
+      "excerpt_sha256": "0c7111dbb6b278f7a0b7a74b2caaefa68025e9fdf9dc5490adf3835531e2fcc3"
+    }
+  ]
+}

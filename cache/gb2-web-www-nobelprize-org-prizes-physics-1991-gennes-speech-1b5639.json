@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-physics-1991-gennes-speech-1b5639",
+    "url": "https://www.nobelprize.org/prizes/physics/1991/gennes/speech/",
+    "title": "Pierre-Gilles de Gennes — Banquet speech, Nobel Prize in Physics 1991 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-946bd33fc4703012e7422179",
+      "excerpt_pointer": "data/candidates.jsonl#w2-946bd33fc4703012e7422179/text_witness",
+      "excerpt_sha256": "d711b733a1d76c1409139a8a9780c475635afe5e0932ab8e19ab73456157e988"
+    }
+  ]
+}

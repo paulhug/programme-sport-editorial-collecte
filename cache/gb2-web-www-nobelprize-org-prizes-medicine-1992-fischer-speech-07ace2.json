@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-medicine-1992-fischer-speech-07ace2",
+    "url": "https://www.nobelprize.org/prizes/medicine/1992/fischer/speech/",
+    "title": "Edmond H. Fischer — Banquet speech, Nobel Prize in Physiology or Medicine 1992 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:04:22Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9013"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-36cfceb3b09d555d4fe212bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36cfceb3b09d555d4fe212bf/text_witness",
+      "excerpt_sha256": "ed6fb90dc1e2b1cf7b96a7af6b425975fc043266bbe36036748168750a43468e"
+    }
+  ]
+}
