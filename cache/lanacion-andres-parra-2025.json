@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "lanacion-andres-parra-2025",
+    "url": "https://www.lanacion.com.ar/espectaculos/personajes/andres-parra-sobre-su-salto-a-la-fama-como-pablo-escobar-la-depresion-y-el-lado-b-del-exito-entre-nid03022025/",
+    "title": "Andrés Parra, sobre su salto a la fama como Pablo Escobar, la depresión y el lado B del éxito",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:37:50.472Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn24view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7685f95339c41a02e83136c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7685f95339c41a02e83136c9/text_witness",
+      "excerpt_sha256": "98331e992b27c46bc27a125f6b3d9929238c3a25d4834a980201ead8342ed716"
+    }
+  ]
+}

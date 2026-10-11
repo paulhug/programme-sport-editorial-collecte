@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "scroll-vir-das-2025",
+    "url": "https://scroll.in/article/1088247/i-was-called-a-traitor-comedian-vir-das-on-cancel-culture-and-a-monologue-that-divided-a-billion",
+    "title": "‘I was called a traitor’: Comedian Vir Das on cancel culture and a monologue that divided a billion",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:37:50.472Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn23view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7971c99f6e45ec6445226ab0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7971c99f6e45ec6445226ab0/text_witness",
+      "excerpt_sha256": "1a4fccdba9600ca537fa273ca8714c21e30b260b4fcabdc9d9cc00aa2840fc5a"
+    }
+  ]
+}
