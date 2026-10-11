@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-bottom-3994707",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3994707",
+    "title": "Bottom (TV series)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:40:00Z",
+    "revision": "oldid 3994707",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot759"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a869bc91d2980f73c7383e8e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a869bc91d2980f73c7383e8e/text_witness",
+      "excerpt_sha256": "84fecaf120d1afdfbc9d424d84f8e0c4423ed0e5305519af02606ca799936532"
+    },
+    {
+      "candidate_id": "w2-f6c84baeec04b63de354c641",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f6c84baeec04b63de354c641/text_witness",
+      "excerpt_sha256": "cca2cfbd710a5f5f40321872d460c7216523920129dcd88d40bc6cefc251e522"
+    },
+    {
+      "candidate_id": "w2-81f0b9bbf0cd9684bc857217",
+      "excerpt_pointer": "data/candidates.jsonl#w2-81f0b9bbf0cd9684bc857217/text_witness",
+      "excerpt_sha256": "8b53c5272ec29bc147c9aa9ce82e3225359235eab4ebcf58fbd0b7ac6f7f591b"
+    },
+    {
+      "candidate_id": "w2-904cb6048dd0d8ba3d380269",
+      "excerpt_pointer": "data/candidates.jsonl#w2-904cb6048dd0d8ba3d380269/text_witness",
+      "excerpt_sha256": "d935390b92af25a0b7ebb1e3c013b98734fe6e834c51302b58447d3c5791793f"
+    }
+  ]
+}

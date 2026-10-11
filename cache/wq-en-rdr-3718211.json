@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-rdr-3718211",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3718211",
+    "title": "Red Dead Redemption",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:40:00Z",
+    "revision": "oldid 3718211",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot759"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d4b7ecc65c68b7cbcb535fc3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4b7ecc65c68b7cbcb535fc3/text_witness",
+      "excerpt_sha256": "c5872da6fb3d4f32552e0d624d246799ce36b983266e15af9049f1cfd37671f0"
+    },
+    {
+      "candidate_id": "w2-5912d59b2548036d5bb05fe6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5912d59b2548036d5bb05fe6/text_witness",
+      "excerpt_sha256": "0f05177612eb33d2a192defb3175750f489e00f7848186c9908b2c3c6789cb91"
+    },
+    {
+      "candidate_id": "w2-31efc2f4288a43554d999b97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31efc2f4288a43554d999b97/text_witness",
+      "excerpt_sha256": "0033f43b0a641a0e83d0b18e20aa752e4c7bbe50ed5d434c9aac34734c7c8c71"
+    },
+    {
+      "candidate_id": "w2-7f6e3cd14dcbefd927ba001a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f6e3cd14dcbefd927ba001a/text_witness",
+      "excerpt_sha256": "ce5ca1a8cd039953fb1954665787fa65ddd50c6dd6220094d733b3b3d80cfed1"
+    }
+  ]
+}

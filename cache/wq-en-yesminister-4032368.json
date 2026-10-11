@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-yesminister-4032368",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4032368",
+    "title": "Yes, Minister",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:40:00Z",
+    "revision": "oldid 4032368",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot759"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a06acb06129176d813e9007c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a06acb06129176d813e9007c/text_witness",
+      "excerpt_sha256": "60f8acb75f8eebfe2ae0de31455a0e4be11832bd0dc5f40a93b7aa52b904d2fc"
+    },
+    {
+      "candidate_id": "w2-263fd56812819bb657f2ebf5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-263fd56812819bb657f2ebf5/text_witness",
+      "excerpt_sha256": "a4b591e6ab071c36a9a590df0f7d1b88f52edd41dc4007e94e7677fac79db2eb"
+    },
+    {
+      "candidate_id": "w2-ec9cf382377552799d43b1b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec9cf382377552799d43b1b2/text_witness",
+      "excerpt_sha256": "4981ef2330b1484416ec1a3b116bcfb23edf76ff4b77eaff27ac668c13dc2648"
+    }
+  ]
+}

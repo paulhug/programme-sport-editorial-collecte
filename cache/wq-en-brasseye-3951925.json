@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-brasseye-3951925",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3951925",
+    "title": "Brass Eye",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:40:00Z",
+    "revision": "oldid 3951925",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot759"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-27e09d43ae3c5213ce410bbb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-27e09d43ae3c5213ce410bbb/text_witness",
+      "excerpt_sha256": "a51d88a4b106b15982fd19769d5941b47b8090f7bcc74d8135eb507c4389c228"
+    },
+    {
+      "candidate_id": "w2-652748900e9c9eac6b449183",
+      "excerpt_pointer": "data/candidates.jsonl#w2-652748900e9c9eac6b449183/text_witness",
+      "excerpt_sha256": "b17a2f31384b1546f2adf087c1b40f24c0a11e9634fc66ec12a42cf1e3aa8dea"
+    },
+    {
+      "candidate_id": "w2-09c644274cc1762973adf396",
+      "excerpt_pointer": "data/candidates.jsonl#w2-09c644274cc1762973adf396/text_witness",
+      "excerpt_sha256": "390acfedcaff963c7772ee55b3d14793b7f6dc2f7c79e14c850a3e2438ec950b"
+    }
+  ]
+}

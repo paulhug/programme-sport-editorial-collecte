@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-dadsarmy-4003144",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4003144",
+    "title": "Dad's Army",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:40:00Z",
+    "revision": "oldid 4003144",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot759"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5b1f9bb8bfef5e3f545954b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b1f9bb8bfef5e3f545954b7/text_witness",
+      "excerpt_sha256": "8af569cb12680a8006faa290a25533b90877564c9d288bf2f33c13325049bda8"
+    },
+    {
+      "candidate_id": "w2-11cbfc943bacf2394e7d4aad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-11cbfc943bacf2394e7d4aad/text_witness",
+      "excerpt_sha256": "b94922322498bb427d12a1e17dbe4bd8729d445eabfc0710b9d3cbdfc7851915"
+    },
+    {
+      "candidate_id": "w2-dd48f4c269d309bd9660bc2e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd48f4c269d309bd9660bc2e/text_witness",
+      "excerpt_sha256": "437952c543210cb3e56ca303a9f001f47c06c1c2dd9a93d31d8e9d8d1b63ca08"
+    },
+    {
+      "candidate_id": "w2-262478982ac97846ccd30c9e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-262478982ac97846ccd30c9e/text_witness",
+      "excerpt_sha256": "b09c61be9ed5ce94197392280e3c564e6223d0e72467c98d74e4de2e1f42183e"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-fr-nicolas-378900",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=378900",
+    "title": "Le Petit Nicolas (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:40:00Z",
+    "revision": "oldid 378900",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot759"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b43c3fbb3b8f0445e08c574c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b43c3fbb3b8f0445e08c574c/text_witness",
+      "excerpt_sha256": "3c337753d0f3f26d87cdb6c09e13371bedf79e409938fe8604ac4a16534ae0b8"
+    }
+  ]
+}

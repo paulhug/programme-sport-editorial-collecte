@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-partridge-3522369",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3522369",
+    "title": "Alan Partridge",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:40:00Z",
+    "revision": "oldid 3522369",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot759"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b3aea6d6b9bad356d3bddf78",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3aea6d6b9bad356d3bddf78/text_witness",
+      "excerpt_sha256": "a868e88441c66fd3709d3c0911c60f76e093a9ba188551c020b3fbf8a78a663a"
+    },
+    {
+      "candidate_id": "w2-66473d0744acf2db9ea213d8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66473d0744acf2db9ea213d8/text_witness",
+      "excerpt_sha256": "cf3a7912aa39c257db9c6c97ae1e29c5d03110eb712cb46327d6472744d30947"
+    },
+    {
+      "candidate_id": "w2-e693a34f2955508152243d92",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e693a34f2955508152243d92/text_witness",
+      "excerpt_sha256": "6dfa8c5ea21882dd629b44321f78c8d5a26f398c021fb59f7b30b41dfab6774f"
+    },
+    {
+      "candidate_id": "w2-5095be9d5f74853d011bf94e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5095be9d5f74853d011bf94e/text_witness",
+      "excerpt_sha256": "6b519dd83bd57745ab77739ecbf1158e951b76ff2a2cd079cbd3b1bbb0e6719c"
+    }
+  ]
+}

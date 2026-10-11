@@ -9566,5 +9566,86 @@
       "94b63d7c2c79528739ff8b48addcc59b69c61d935ba64b0aed2ef56e17a9638a",
       "3c90ef88d85714bb11abec28dc25aef9dfa6c25d0a6a890f47e1a4e9d5b6f0a2"
     ]
+  },
+  "wq-en-fawlty-3925882": {
+    "quoted_words": 22,
+    "processed": [
+      "39005763c8c9f8ce34b2c26aa998a266cb0c2a9762c8d52ec3cdbf23e7c0b437",
+      "daf7e78598d7a8c4c013fa4d09c1215b99499225c2bc9c42db34ad8742b8afd2"
+    ]
+  },
+  "wq-en-yesminister-4032368": {
+    "quoted_words": 24,
+    "processed": [
+      "f0bf6d8d6c06936b0bd08a58077d5f48ca3945d0c092c5313e62a822823df121",
+      "05c5faa92a5e82c5569e5280888d12b4f2af453b9f327ce61c46af74c6080adb",
+      "3dc0f0595a0d80ae78ec97eab7d6acec56a712b92c8744ebd0a7dcb9ea0737b1"
+    ]
+  },
+  "wq-en-dadsarmy-4003144": {
+    "quoted_words": 24,
+    "processed": [
+      "89822d99e7a032b5ea08ebc177b4e6237e8c303fb51c94ebd6aa880e75b25c69",
+      "7fd54e1de7e3b4e75c1a287997a3ef16396bcdc7bc5f51fa9f33e7f5c8a13fc2",
+      "9fa83aa77606c53068a46760e5d5f475de8ae1525d3ae6bd33d6bc682fb84a1f",
+      "1c91ac301ffeac65555420a779c55f24fb507144117d9ce3506ef2e5bbc8d890"
+    ]
+  },
+  "wq-en-partridge-3522369": {
+    "quoted_words": 25,
+    "processed": [
+      "6731d41f707137f03b1b17c099ece83c7666b30733b9c4290552e33dc0540013",
+      "cb0b061fb905bc244303c2add260a19acd423f0fe8dbb9016b73124727e80691",
+      "8b454ad0968e0f18b3938ecf481a7022a2c73e2f99394681147eeb0534c20690",
+      "55100e5fc45be0c5e90d6826d733a669bcc72d70e432502b3a40f4f710b84f86"
+    ]
+  },
+  "wq-en-barley-3335239": {
+    "quoted_words": 25,
+    "processed": [
+      "d2a8a5f3c797ed6377fd3a665835896e49f610598eba75fa019f03265e9424bd",
+      "21a32ef16c7802f3010426976fa74711b2045f03a9f913b997dad5d058cc7eb8",
+      "0a8d9aaabb616e5cc060b504441412a43e69633f4c56d5e5ee0809e0fc5e762e",
+      "2c9f98460878859171269350b84b1b1c27798a2a597245207c05b735731ad576"
+    ]
+  },
+  "wq-en-brasseye-3951925": {
+    "quoted_words": 24,
+    "processed": [
+      "7979514e9de5b73b34bf261588da130e5f0ee23d131c2984d9cafd74dc071a38",
+      "e1dac3cec90a6d427fa4d522a1004c2953a969fe256ebce16dd277f7b47e3c43",
+      "dcdc1ae4a7d97fbac57a6e24f2ed596b66bad8a81b7120dc90a605a538f4bea7"
+    ]
+  },
+  "wq-en-bottom-3994707": {
+    "quoted_words": 25,
+    "processed": [
+      "be7ebbcc63b2ecdaaeb041fb73d7280711b1b147e18cb221ba35ced579e858fd",
+      "6b3255db8beda15e416def7ad66dc1f30e88a09fdb19cee866e92597778b2ccf",
+      "a3b19520479a00552390963c9d759529b194abd2103e0ab4df665400e836985e",
+      "e777a83475c1cb2337260b6f4ee761be738680d831e8982d274109fc7c7f9810"
+    ]
+  },
+  "wq-en-curb-3783500": {
+    "quoted_words": 24,
+    "processed": [
+      "a382923ef6871a1bda8422f836bb440c08979c1aa882a099a1c59a70b74615d4",
+      "ff0512a68a3bad96bf053e1f8757656ed3939888a1179148c0130bfcec071966"
+    ]
+  },
+  "wq-en-rdr-3718211": {
+    "quoted_words": 25,
+    "processed": [
+      "e31941d5b4b9992ee146db07601fdf3112a9e0ccbc770db8a54341a4d86b72be",
+      "115156e3a09eff3bcd9e223c7f02f14341ed4557c68f1da0dff13f46779e389d",
+      "74c9a46ff1b1c32f6298bf602dceba1ee938f82778c3aa79f47cf998300cd86a",
+      "86f676436c5210f302c98feb5447e9dc6db99eb14a1cce6823fc490714ea9c7b"
+    ]
+  },
+  "wq-fr-nicolas-378900": {
+    "quoted_words": 11,
+    "processed": [
+      "4e333bfa85552e5a76f49310a6ee59bdc477923bfb7cc0af1b57962925e49754"
+    ]
   }
 }

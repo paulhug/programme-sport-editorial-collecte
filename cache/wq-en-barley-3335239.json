@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-barley-3335239",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3335239",
+    "title": "Nathan Barley",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:40:00Z",
+    "revision": "oldid 3335239",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot759"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a1d77c1dca748fd4d2fd5275",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a1d77c1dca748fd4d2fd5275/text_witness",
+      "excerpt_sha256": "60f88cd5239d9fbdffb1b2fcb855681bccf00cf603fa5d940e747460eaae1074"
+    },
+    {
+      "candidate_id": "w2-2eeb1a94e76ac15d8dfb4f6d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2eeb1a94e76ac15d8dfb4f6d/text_witness",
+      "excerpt_sha256": "504b3e5f62aeb97b3d5fc79f1c438dbbc9cdd606250d3551f05010adfebd3c49"
+    },
+    {
+      "candidate_id": "w2-051a53d4fc2c88693505a83b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-051a53d4fc2c88693505a83b/text_witness",
+      "excerpt_sha256": "b39bf6f74fe5300545379b1430819eca9a81fbab244626ad24c285323593cfd6"
+    },
+    {
+      "candidate_id": "w2-f220698ee2e35bd87e6ed487",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f220698ee2e35bd87e6ed487/text_witness",
+      "excerpt_sha256": "6a85ef896ca0041bd046eeae1fc50c0b0cfa7d3112c6945663760983998cc50f"
+    }
+  ]
+}
