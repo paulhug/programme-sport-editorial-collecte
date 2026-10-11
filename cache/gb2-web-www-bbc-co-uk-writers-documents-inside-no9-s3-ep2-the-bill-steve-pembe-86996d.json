@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-inside-no9-s3-ep2-the-bill-steve-pembe-86996d",
+    "url": "https://www.bbc.co.uk/writers/documents/inside-no9-s3-ep2-the-bill-steve-pemberton-reece-shearsmith.pdf",
+    "title": "Inside No. 9 (série 3, épisode 2, « The Bill ») — scénario publié par BBC Writersroom (inside-no9-s3-ep2-the-bill-steve-pemberton-reece-shearsmith)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:22:48+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9059"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1c308ba8ff6a0cc48d865855",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c308ba8ff6a0cc48d865855/text_witness",
+      "excerpt_sha256": "004c27a7b676d68ac9d4063819d575d660378d8bfe45c4efdb1baae94eba5605"
+    },
+    {
+      "candidate_id": "w2-33372e7618bf487bcc2ac0bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33372e7618bf487bcc2ac0bd/text_witness",
+      "excerpt_sha256": "37c0e312f3a512c9b253ccbb11f5d949eab53f565acba60933aa1a084d4a3ac2"
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+ "lot": "9059",
+ "sources": [
+  {
+   "id": "gb2-web-www-bbc-co-uk-writers-documents-men-behaving-badly-s6-ep1-stag-night-s-cac869",
+   "url": "https://www.bbc.co.uk/writers/documents/men-behaving-badly-s6-ep1-stag-night-simon-nye.pdf",
+   "title": "Men Behaving Badly (série 6, épisode 1, « Stag Night ») — scénario publié par BBC Writersroom (men-behaving-badly-s6-ep1-stag-night-simon-nye)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:22:48+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9059"
+  },
+  {
+   "id": "gb2-web-www-bbc-co-uk-writers-documents-inside-no9-s3-ep2-the-bill-steve-pembe-86996d",
+   "url": "https://www.bbc.co.uk/writers/documents/inside-no9-s3-ep2-the-bill-steve-pemberton-reece-shearsmith.pdf",
+   "title": "Inside No. 9 (série 3, épisode 2, « The Bill ») — scénario publié par BBC Writersroom (inside-no9-s3-ep2-the-bill-steve-pemberton-reece-shearsmith)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:22:48+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9059"
+  },
+  {
+   "id": "gb2-web-www-bbc-co-uk-writers-documents-still-game-s7-ep1-gadgets-shooting-scr-685a50",
+   "url": "https://www.bbc.co.uk/writers/documents/still-game-s7-ep1-gadgets-shooting-script-ford-kiernan-greg-hemphill.pdf",
+   "title": "Still Game (série 7, épisode 1, « Gadgets ») — scénario publié par BBC Writersroom (still-game-s7-ep1-gadgets-shooting-script-ford-kiernan-greg-hemphill)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:22:48+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9059"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-bbc-co-uk-writers-documents-men-behaving-badly-s6-ep1-stag-night-s-cac869",
+   "locator": "Men Behaving Badly (série 6, épisode 1, « Stag Night ») — sc | Or would buying a dog make the same point in a sli",
+   "text_witness": "Or would buying a dog make the same point in a slightly more fun way?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Ou est-ce qu’acheter un chien ne marquerait pas le coup d’une façon un peu plus amusante ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Simon Nye",
+   "character": "Gary",
+   "work": {
+    "title": "Men Behaving Badly (série 6, épisode 1, « Stag Night »)",
+    "year": 1997,
+    "medium": "série télévisée"
+   },
+   "context_fr": "Dorothy vient de proposer le mariage.",
+   "reference": "https://www.bbc.co.uk/writers/documents/men-behaving-badly-s6-ep1-stag-night-simon-nye.pdf",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié (BBC Writersroom) ; version diffusée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte du scénario de tournage/diffusion publié ; la réplique peut différer légèrement à l’écran.",
+    "Traduction française de travail, non issue du doublage ou du sous-titrage officiel.",
+    "Document publié : 2e version de travail du scénario (7 mai 1997) ; le texte diffusé peut différer.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SERIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "CYNICAL"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-bbc-co-uk-writers-documents-men-behaving-badly-s6-ep1-stag-night-s-cac869",
+   "locator": "Men Behaving Badly (série 6, épisode 1, « Stag Night ») — sc | Well, that’s my life in ruins.",
+   "text_witness": "Well, that’s my life in ruins.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Eh bien, voilà ma vie en ruine.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Simon Nye",
+   "character": "Sally-Anne",
+   "work": {
+    "title": "Men Behaving Badly (série 6, épisode 1, « Stag Night »)",
+    "year": 1997,
+    "medium": "série télévisée"
+   },
+   "context_fr": "Gary annonce qu’il se marie dans quelques jours.",
+   "reference": "https://www.bbc.co.uk/writers/documents/men-behaving-badly-s6-ep1-stag-night-simon-nye.pdf",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié (BBC Writersroom) ; version diffusée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte du scénario de tournage/diffusion publié ; la réplique peut différer légèrement à l’écran.",
+    "Traduction française de travail, non issue du doublage ou du sous-titrage officiel.",
+    "Document publié : 2e version de travail du scénario (7 mai 1997) ; le texte diffusé peut différer.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SERIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-bbc-co-uk-writers-documents-inside-no9-s3-ep2-the-bill-steve-pembe-86996d",
+   "locator": "Inside No. 9 (série 3, épisode 2, « The Bill ») — scénario p | Divorced. Best three quarters of a million pounds ",
+   "text_witness": "Divorced. Best three quarters of a million pounds I ever spent.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Divorcé. Les trois quarts de million de livres les mieux dépensés de ma vie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Steve Pemberton et Reece Shearsmith",
+   "character": "Craig",
+   "work": {
+    "title": "Inside No. 9 (série 3, épisode 2, « The Bill »)",
+    "year": 2017,
+    "medium": "série télévisée"
+   },
+   "context_fr": "",
+   "reference": "https://www.bbc.co.uk/writers/documents/inside-no9-s3-ep2-the-bill-steve-pemberton-reece-shearsmith.pdf",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié (BBC Writersroom) ; version diffusée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte du scénario de tournage/diffusion publié ; la réplique peut différer légèrement à l’écran.",
+    "Traduction française de travail, non issue du doublage ou du sous-titrage officiel.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SERIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-bbc-co-uk-writers-documents-inside-no9-s3-ep2-the-bill-steve-pembe-86996d",
+   "locator": "Inside No. 9 (série 3, épisode 2, « The Bill ») — scénario p | There are, like fine wines.",
+   "text_witness": "There are, like fine wines.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Si, il y en a, comme les grands vins.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Steve Pemberton et Reece Shearsmith",
+   "character": "Malcolm",
+   "work": {
+    "title": "Inside No. 9 (série 3, épisode 2, « The Bill »)",
+    "year": 2017,
+    "medium": "série télévisée"
+   },
+   "context_fr": "À propos des « différentes sortes de pisse » sur les bonbons à la menthe des restaurants.",
+   "reference": "https://www.bbc.co.uk/writers/documents/inside-no9-s3-ep2-the-bill-steve-pemberton-reece-shearsmith.pdf",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié (BBC Writersroom) ; version diffusée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte du scénario de tournage/diffusion publié ; la réplique peut différer légèrement à l’écran.",
+    "Traduction française de travail, non issue du doublage ou du sous-titrage officiel.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SERIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-bbc-co-uk-writers-documents-still-game-s7-ep1-gadgets-shooting-scr-685a50",
+   "locator": "Still Game (série 7, épisode 1, « Gadgets ») — scénario publ | I’m roasting! I’m sweatin’ like Pavarotti’s pallbe",
+   "text_witness": "I’m roasting! I’m sweatin’ like Pavarotti’s pallbearers.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je cuis ! Je transpire comme les porteurs du cercueil de Pavarotti.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ford Kiernan et Greg Hemphill",
+   "character": "Eric",
+   "work": {
+    "title": "Still Game (série 7, épisode 1, « Gadgets »)",
+    "year": 2016,
+    "medium": "série télévisée"
+   },
+   "context_fr": "",
+   "reference": "https://www.bbc.co.uk/writers/documents/still-game-s7-ep1-gadgets-shooting-script-ford-kiernan-greg-hemphill.pdf",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié (BBC Writersroom) ; version diffusée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte du scénario de tournage/diffusion publié ; la réplique peut différer légèrement à l’écran.",
+    "Traduction française de travail, non issue du doublage ou du sous-titrage officiel.",
+    "Scénario de tournage daté du 27/06/2016 ; dialecte écossais reproduit tel quel ; épisode diffusé en 2017.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SERIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "DARK",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-bbc-co-uk-writers-documents-still-game-s7-ep1-gadgets-shooting-scr-685a50",
+   "locator": "Still Game (série 7, épisode 1, « Gadgets ») — scénario publ | Like yer starting a rockery. A one rock rockery. A",
+   "text_witness": "Like yer starting a rockery. A one rock rockery. A shitey rockery.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Comme si tu commençais une rocaille. Une rocaille à un caillou. Une rocaille de merde.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ford Kiernan et Greg Hemphill",
+   "character": "Jack",
+   "work": {
+    "title": "Still Game (série 7, épisode 1, « Gadgets »)",
+    "year": 2016,
+    "medium": "série télévisée"
+   },
+   "context_fr": "",
+   "reference": "https://www.bbc.co.uk/writers/documents/still-game-s7-ep1-gadgets-shooting-script-ford-kiernan-greg-hemphill.pdf",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié (BBC Writersroom) ; version diffusée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte du scénario de tournage/diffusion publié ; la réplique peut différer légèrement à l’écran.",
+    "Traduction française de travail, non issue du doublage ou du sous-titrage officiel.",
+    "Scénario de tournage daté du 27/06/2016 ; dialecte écossais reproduit tel quel ; épisode diffusé en 2017.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SERIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  }
+ ]
+}

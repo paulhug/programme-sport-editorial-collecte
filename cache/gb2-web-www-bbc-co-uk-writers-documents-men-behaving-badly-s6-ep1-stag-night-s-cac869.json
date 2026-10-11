@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-men-behaving-badly-s6-ep1-stag-night-s-cac869",
+    "url": "https://www.bbc.co.uk/writers/documents/men-behaving-badly-s6-ep1-stag-night-simon-nye.pdf",
+    "title": "Men Behaving Badly (série 6, épisode 1, « Stag Night ») — scénario publié par BBC Writersroom (men-behaving-badly-s6-ep1-stag-night-simon-nye)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:22:48+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9059"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c466b57396e27d304dea4cb6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c466b57396e27d304dea4cb6/text_witness",
+      "excerpt_sha256": "e08a773597100bbd1f8bbb6c12b936e244fd471ac858bac86c93e970a2026006"
+    },
+    {
+      "candidate_id": "w2-1e3de97ba4bb797fd2500570",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e3de97ba4bb797fd2500570/text_witness",
+      "excerpt_sha256": "72131a165ecf56cf2c2d4a80b3017625ad326f2789f849f5e1c3f8844dcb54bf"
+    }
+  ]
+}
