@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-285cbb",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2011&oldid=3720661",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 11 » — it.wikisource (révision 3720661)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720661",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d456d4c4315bfce0e04669dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d456d4c4315bfce0e04669dc/text_witness",
+      "excerpt_sha256": "5750403dee0c2cb4421a8f4343edb8bf2769b95fcf4438f652b5aa00577ee161"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-f7c5f0",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2012&oldid=3720662",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 12 » — it.wikisource (révision 3720662)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720662",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b3e6c03d362e1f8dab143d73",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3e6c03d362e1f8dab143d73/text_witness",
+      "excerpt_sha256": "3c17ba0d3bf8caca5453b14952943184a9b5708fd793cddfe38b0f6d56087370"
+    }
+  ]
+}

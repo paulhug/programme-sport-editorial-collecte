@@ -1,0 +1,22 @@
+exec(open("l9051.py").read().split("def CH")[0])
+ITEMS=[
+PI(2,"— Sta’ un po’ a vedere che sarò stato io!","Tu vas voir que ce sera moi le coupable !",["IRONIC","FUNNY"]),
+PI(3,"ma più lo ritagliava e lo scorciva, e più quel naso impertinente diventava lungo.","mais plus il le taillait et le raccourcissait, plus ce nez impertinent s’allongeait.",["ABSURD","FUNNY"]),
+PI(7,"Caro mio, non si sa mai quel che ci può capitare in questo mondo.","Mon cher, on ne sait jamais ce qui peut nous arriver en ce monde.",["WRY"],ctx="Geppetto à Pinocchio, qui refuse les pelures de poire."),
+PI(9,"— Lo leggerei volentieri, ma per l’appunto oggi non so leggere.","Je le lirais volontiers, mais justement aujourd’hui je ne sais pas lire.",["ABSURD","FUNNY"]),
+PI(10,"Si sarebbe sentito volare una mosca.","On aurait entendu voler une mouche.",["PLAYFUL"]),
+PI(11,"Ma oramai mi sono impietosito e ci vuol pazienza.","Mais maintenant je suis attendri, et il faut prendre patience.",["IRONIC","FUNNY"],ctx="Mangiafoco, qui renonce à brûler Pinocchio."),
+PI(12,"— Per la passione sciocca di studiare ho perduto una gamba.","C’est par la sotte passion de l’étude que j’ai perdu une patte.",["CYNICAL","FUNNY"],ctx="Le Renard, qui feint d’être boiteux."),
+PI(13,"Quest’affronto mi avrebbe fatto tanto piacere!","Cet affront m’aurait fait tant de plaisir !",["IRONIC","FUNNY"],ctx="Pinocchio, quand l’aubergiste lui explique que ses compagnons ne lui ont pas fait l’« affront » de payer à sa place."),
+PI(15,"— Aspetto la bara che venga a portarmi via.","J’attends le cercueil qui doit venir m’emporter.",["DARK","ABSURD"],ctx="La Fillette aux cheveux bleus, à la fenêtre."),
+PI(19,"Anch’io l’ho creduto una volta, e oggi ne porto le pene.","Moi aussi je l’ai cru une fois, et aujourd’hui j’en porte la peine.",["WRY","CYNICAL"],ctx="Le Perroquet, sur les sots qui croient qu’on sème l’argent."),
+PI(22,"— Domando scusa, io non sono un cane!…","Je vous demande pardon, je ne suis pas un chien !…",["ABSURD","FUNNY"]),
+PI(25,"Nascono burattini, vivono burattini e muoiono burattini.","Ils naissent marionnettes, vivent marionnettes et meurent marionnettes.",["DARK","WRY"],ctx="La Fée à Pinocchio."),
+PI(26,"È pagato apposta per brontolare tutti i giorni.","Il est payé exprès pour ronchonner tous les jours.",["CYNICAL","FUNNY"],ctx="Les camarades de Pinocchio, à propos du maître d’école."),
+PI(26,"— Le mamme non sanno mai nulla, — risposero quei malanni.","Les mamans ne savent jamais rien, répondirent ces garnements.",["IRONIC","FUNNY"]),
+PI(29,"Si sa: in questo mondo bisogna tutti aiutarsi l’uno con l’altro.","On sait bien : en ce monde, il faut tous s’entraider les uns les autres.",["TENDER"]),
+PI(32,"— È la febbre del somaro.","C’est la fièvre de l’âne.",["ABSURD","DARK"]),
+PI(34,"Il mare ne fa di questi scherzi.","La mer fait de ces farces-là.",["ABSURD","WRY"]),
+PI(35,"mi prese pari pari, e m’inghiottì come un tortellino di Bologna.","il me prit tout entier et m’avala comme un tortellino de Bologne.",["ABSURD","FUNNY"],ctx="Geppetto racontant comment le Requin l’a avalé."),
+PI(36,"Ti prego, per l’amore che porti ai tonnini tuoi figliuoli;","Je t’en prie, par l’amour que tu portes à tes petits thons ;",["FUNNY","TENDER"]),
+]

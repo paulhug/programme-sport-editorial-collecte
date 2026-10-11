@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-b2a139",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2035&oldid=3720687",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 35 » — it.wikisource (révision 3720687)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720687",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-55572aaf4f44bbf5aedf605c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55572aaf4f44bbf5aedf605c/text_witness",
+      "excerpt_sha256": "8728288f1c15ef5e900f16e9bd2868fed157817f8ac0cde54648ae5417219125"
+    }
+  ]
+}

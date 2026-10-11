@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-142c97",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%202&oldid=3720670",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 2 » — it.wikisource (révision 3720670)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720670",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-80823b182a2c954fa3b5faca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80823b182a2c954fa3b5faca/text_witness",
+      "excerpt_sha256": "99e6fd22acd750ccc4a416b39dc00c2bbff2b9f98565f76cf34b4e049de1b5c5"
+    }
+  ]
+}

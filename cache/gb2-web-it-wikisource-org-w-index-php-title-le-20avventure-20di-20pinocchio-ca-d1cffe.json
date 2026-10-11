@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-d1cffe",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%207&oldid=3720692",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 7 » — it.wikisource (révision 3720692)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720692",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f8c950a57ef08a0f657394a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f8c950a57ef08a0f657394a/text_witness",
+      "excerpt_sha256": "d611f99d1cf37ad3a56b38dd216cdab94af469310badc6c705d11ada998463cd"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-0c6ae2",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2036&oldid=3720688",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 36 » — it.wikisource (révision 3720688)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720688",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c644d896a650c9a2919d748a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c644d896a650c9a2919d748a/text_witness",
+      "excerpt_sha256": "4150c4348ff41e764e22ccda5efb3776c42c3fe361dd86281132679eaa84f86b"
+    }
+  ]
+}

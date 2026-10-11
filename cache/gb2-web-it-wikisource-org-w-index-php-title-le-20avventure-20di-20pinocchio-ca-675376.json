@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-675376",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2026&oldid=3720677",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 26 » — it.wikisource (révision 3720677)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720677",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f57c7730a9ef79da9727e248",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f57c7730a9ef79da9727e248/text_witness",
+      "excerpt_sha256": "0044cb60a4bb14f41755dc6016a727c0d70eadcf594c6eb09e3cd38c9f634229"
+    },
+    {
+      "candidate_id": "w2-d9349e143ff950a81031be76",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d9349e143ff950a81031be76/text_witness",
+      "excerpt_sha256": "8d460aafc2b387cad19e270410192841c60878baa4eddd595a48e4dd7a6c2d65"
+    }
+  ]
+}

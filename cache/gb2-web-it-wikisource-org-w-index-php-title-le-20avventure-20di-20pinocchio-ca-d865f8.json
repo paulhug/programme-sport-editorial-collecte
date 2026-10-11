@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-d865f8",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2022&oldid=3720673",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 22 » — it.wikisource (révision 3720673)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720673",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-21b79ffedeb754032216a3e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-21b79ffedeb754032216a3e3/text_witness",
+      "excerpt_sha256": "e4167b1f8007759b7594b426498084320a7a306ac0a8b7b097b584575a17f85c"
+    }
+  ]
+}

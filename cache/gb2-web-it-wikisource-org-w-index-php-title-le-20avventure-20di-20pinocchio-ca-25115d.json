@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-25115d",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2013&oldid=3720663",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 13 » — it.wikisource (révision 3720663)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720663",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ef0168462c60f16bb693b397",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ef0168462c60f16bb693b397/text_witness",
+      "excerpt_sha256": "dfdbf2b25731c599e2824cfe90bf8fbc5fb84c8cb27e2351176daf118257c97b"
+    }
+  ]
+}

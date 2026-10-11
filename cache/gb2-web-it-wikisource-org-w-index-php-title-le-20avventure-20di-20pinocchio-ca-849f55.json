@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-849f55",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2015&oldid=3720665",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 15 » — it.wikisource (révision 3720665)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720665",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5332f066db98d5048e1b171d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5332f066db98d5048e1b171d/text_witness",
+      "excerpt_sha256": "643199e7569a6c230a4180adbaa861cfc83ddb9088fbb4949d1c134ee8ac82d4"
+    }
+  ]
+}

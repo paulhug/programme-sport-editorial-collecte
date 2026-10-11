@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-d85442",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2032&oldid=3720684",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 32 » — it.wikisource (révision 3720684)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:19:01+02:00",
+    "revision": "oldid 3720684",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9054"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b069aa2651eeccbe72f27585",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b069aa2651eeccbe72f27585/text_witness",
+      "excerpt_sha256": "0304f0a86e9b49809136bb67550421144f3b70bff8072ef45f3530604454305c"
+    }
+  ]
+}
