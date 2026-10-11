@@ -143,6 +143,9 @@ Lot 785 : 6 citations, 4 sources nouvelles, 0 rejet. *10 Things I Hate About You
 
 Lot 786 : 1 citation ajoutée, source déjà ouverte, 0 rejet. *The Social Network*, Eduardo Saverin : « You better lawyer up, asshole! » (5). Plafond atteint : 25/25. Deux autres propositions exactes, non ingérées : Erica, « The internet isn't written in pencil, Mark. It's written in ink. » (11) ; Marylin Delpy, « You're not an asshole, Mark. You're just trying so hard to be. » (12). Traduction de travail. `verify` : 3 164. Tests : 18, OK. Prochain lot : 787.
 
+Lot 787 : plafond de *The Social Network* (`oldid` 3931641) porté de 25 à 48 mots, sur instruction, pour cette page seule. Défaut inchangé ailleurs. 2 citations, 0 rejet. Erica Albright, « The internet isn't written in pencil, Mark. It's written in ink. » Marylin Delpy, graphie de la page, « You're not an asshole, Mark. You're just trying so hard to be. » Page pleine : 48/48. Traductions de travail. `verify` : 3 166. Tests : 18, OK. Prochain lot : 788.
+
+
 
 
 

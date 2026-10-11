@@ -14,6 +14,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 STATUSES = {"opened_text_match", "opened_metadata_only", "search_snippet_only"}
 KINDS = {"real_quote", "fiction_quote", "documented_dialogue", "proverb", "lyric"}
+# Plafonds levés sur instruction explicite. Le défaut reste 25.
+RAISED_URL_BUDGETS = {
+    "https://en.wikiquote.org/w/index.php?oldid=3931641": 48,
+}
 
 
 def digest(text):
@@ -149,7 +153,8 @@ def ingest(payload, root=ROOT):
     for s in payload.get("sources", []):
         if s["nature"] not in {"primary", "secondary"} or s["access"] not in {"opened", "search_only"}:
             raise ValueError("Invalid source nature/access")
-        if not s["url"].startswith("https://") or not 0 < s["quote_budget_words"] <= 25:
+        page_cap = RAISED_URL_BUDGETS.get(s["url"], 25)
+        if not s["url"].startswith("https://") or not 0 < s["quote_budget_words"] <= page_cap:
             raise ValueError("Invalid source URL/budget")
         if s["id"] in sources and sources[s["id"]] != s:
             raise ValueError("Source changed: review explicitly, do not overwrite silently")
@@ -183,7 +188,8 @@ def ingest(payload, root=ROOT):
         n = words(p["text_witness"])
         # Apply to all proposals, including subsequently rejected duplicates.
         used_by_url[s["url"]] += n
-        cap = min(s["quote_budget_words"], 10 if p["kind"] == "lyric" else 25)
+        page_cap = RAISED_URL_BUDGETS.get(s["url"], 25)
+        cap = min(s["quote_budget_words"], 10 if p["kind"] == "lyric" else page_cap)
         if used_by_url[s["url"]] > cap:
             raise ValueError(f"Source quotation budget exceeded: {sid}")
         state["quoted_words"] += n

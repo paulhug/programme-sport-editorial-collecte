@@ -7,8 +7,8 @@
     "access": "opened",
     "checked_at": "2026-10-11T19:40:00Z",
     "revision": "oldid 3931641",
-    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
-    "quote_budget_words": 25,
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication. Plafond porté à 48 mots le 2026-10-11, sur instruction, pour deux répliques supplémentaires.",
+    "quote_budget_words": 48,
     "retrieval_ref": "grok-classic-2026-10-11-lot762"
   },
   "receipts": [
@@ -26,6 +26,16 @@
       "candidate_id": "w2-61c347dcc0d1523feb9d3510",
       "excerpt_pointer": "data/candidates.jsonl#w2-61c347dcc0d1523feb9d3510/text_witness",
       "excerpt_sha256": "c0c5b93f522a5668bd23abc240d3c9f44753ba480b04fb71d863e6bf2674b5d2"
+    },
+    {
+      "candidate_id": "w2-013e5453cae6eeddb243c192",
+      "excerpt_pointer": "data/candidates.jsonl#w2-013e5453cae6eeddb243c192/text_witness",
+      "excerpt_sha256": "c6bb026bf1db8eff9c1d5a349b1a194836be80617bc430ad3fda524c3ffea12f"
+    },
+    {
+      "candidate_id": "w2-62d0fd125dd298250e6f88c2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-62d0fd125dd298250e6f88c2/text_witness",
+      "excerpt_sha256": "8fcf2e13f9dfe46123771bef54c1933aa719a16b339b2ddb64c5c51bb19a3a64"
     }
   ]
 }
