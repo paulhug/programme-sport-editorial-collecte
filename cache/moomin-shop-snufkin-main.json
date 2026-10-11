@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "moomin-shop-snufkin-main",
+    "url": "https://shop.moomin.com/products/snufkin-the-main-thing-vinyl-sticker",
+    "title": "Snufkin The Main Thing Vinyl Sticker — Official Moomin Shop",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:54:10.932308Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn912view1",
+    "note": "Boutique officielle des ayants droit : citation anglaise attribuée à Snufkin et Moominsummer Madness. Livre et original suédois non consultés ; pas une preuve primaire du passage du roman."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c3e03163c932e2c1bea2d1ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3e03163c932e2c1bea2d1ee/text_witness",
+      "excerpt_sha256": "f54964a7a9b77897b43b8447178b58cfd70b5db7a5d4c67c3a4c885a45a5c70f"
+    }
+  ]
+}

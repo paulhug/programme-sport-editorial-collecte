@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ipc-kunieda-retirement-2023",
+    "url": "https://www.paralympic.org/feature/wheelchair-tennis-great-kunieda-talks-about-past-present-and-future-after-retirement",
+    "title": "Wheelchair tennis great Kunieda talks about past, present and future after retirement — Ayano Shimizu",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:55:01.788270Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn915view0",
+    "note": "Entretien publié par le Comité international paralympique le 23 mars 2023. Langue de l’entretien original non précisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-901efc5aa42d1a72890910cd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-901efc5aa42d1a72890910cd/text_witness",
+      "excerpt_sha256": "a442b9242cf8535c695f3ba015e011ee8ab2db40a836ac835fe3078cc677c4f4"
+    },
+    {
+      "candidate_id": "w2-b346ca774d1da5b2bbe5694a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b346ca774d1da5b2bbe5694a/text_witness",
+      "excerpt_sha256": "b0dca051157d5592fa4b0d4f6261f430e4f0e8aecd6839ba5ea734657bcce385"
+    }
+  ]
+}

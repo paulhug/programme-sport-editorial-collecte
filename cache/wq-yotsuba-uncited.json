@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wq-yotsuba-uncited",
+    "url": "https://en.wikiquote.org/wiki/Yotsuba&",
+    "title": "Yotsuba& — Wikiquote, Manga Uncited",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:54:12.512285Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn912view2",
+    "note": "Page révision 2809293, 13 juin 2020. Avertissements explicites absence de sources et nettoyage ; propositions conservées comme pistes à corroborer, pas comme attributions confirmées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e26da9e4a3f302e96f705ea2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e26da9e4a3f302e96f705ea2/text_witness",
+      "excerpt_sha256": "496fea60b16e73f4d41b43fe02a77247f93771a9779eda66e20dfcada92d0508"
+    },
+    {
+      "candidate_id": "w2-b1b3948e63e0f33c6afbbd1a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b1b3948e63e0f33c6afbbd1a/text_witness",
+      "excerpt_sha256": "f0414145d5d0db778986c129c7ccd26584d919316b98d762ff253b801aa86022"
+    }
+  ]
+}

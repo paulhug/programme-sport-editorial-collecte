@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "astrid-pippi-las-sv",
+    "url": "https://www.astridlindgren.com/se/karaktarerna/pippi-langstrump/las",
+    "title": "Läs — Pippi Långstrump, Astrid Lindgren Company",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:54:09.256535Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn912view0",
+    "note": "Extraits suédois publiés par le site des ayants droit, avec noms de chapitres ; édition et pagination non indiquées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-78068a4ac51840d004360819",
+      "excerpt_pointer": "data/candidates.jsonl#w2-78068a4ac51840d004360819/text_witness",
+      "excerpt_sha256": "d36d489d91b2c22ba581e69b921b16c272ce33956388ad0b0dcd6088f2bc0dfd"
+    },
+    {
+      "candidate_id": "w2-2dbf8d69f34e51b11fd6868e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2dbf8d69f34e51b11fd6868e/text_witness",
+      "excerpt_sha256": "7ec12e979e7c7f9cb5070296886b175845eaa6be9019e1eb782eb968e956fd61"
+    }
+  ]
+}

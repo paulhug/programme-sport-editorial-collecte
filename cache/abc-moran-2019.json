@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "abc-moran-2019",
+    "url": "https://www.abc.net.au/news/2019-10-15/dylan-moran-on-donald-trump-tv-show-and-political-correctness/11598792",
+    "title": "Dylan Moran on Donald Trump, PC culture and his new TV show — ABC News Breakfast",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:55:03.312668Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn915view1",
+    "note": "Propos recueillis par ABC ; article publié le 15 octobre 2019. Aucun enregistrement consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6f5e643f63a5f544f1c5f13a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6f5e643f63a5f544f1c5f13a/text_witness",
+      "excerpt_sha256": "12556a60d3ee417d4189cc61c1c30ddf2f6d59461a4f114573499a4e0b0cb4b6"
+    },
+    {
+      "candidate_id": "w2-407332f1915f08dc0a916da1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-407332f1915f08dc0a916da1/text_witness",
+      "excerpt_sha256": "22b66a302f99bb3e7b9a1da151564e821acb991e0ee9e0a15d0e9205944492e4"
+    }
+  ]
+}

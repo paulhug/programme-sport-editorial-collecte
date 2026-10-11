@@ -5278,5 +5278,46 @@
       "3108e0e49837c2ebd4cc6b7302085d73174908fe9f921ee215b67dac23b3352e",
       "7fb99c48dcf5535d0a7ea953c8c10a5be087dd0154744c16ddcf2a7e7fe54514"
     ]
+  },
+  "astrid-pippi-las-sv": {
+    "quoted_words": 16,
+    "processed": [
+      "8102b24ee988efd08a12e964e96aae97677fcc27d24d0a5876dee4df3cb19cce",
+      "651321e6023f628b83e6dea0fbe852bdfedc8571bd416c52da16cfad8ace3acb"
+    ]
+  },
+  "moomin-shop-snufkin-main": {
+    "quoted_words": 11,
+    "processed": [
+      "5c50c1df0e523b8e389bc6f12ae9e4ece8a8e84ab5b26bfdeb3151f8f88e460f"
+    ]
+  },
+  "wq-yotsuba-uncited": {
+    "quoted_words": 11,
+    "processed": [
+      "9fed697a885f27f3840a5e62df070c84603170e96c4f0ceb78f78d7742c48096",
+      "ab6e0592b0acf3da592e790fcc9f29cec2519b387daa358a32962fdbad66bd76"
+    ]
+  },
+  "maxfun-bamford-122": {
+    "quoted_words": 18,
+    "processed": [
+      "908211e5346adcf9f657d050fbc4c46227466b57ce183348e6b6065bb0c27578",
+      "97d0cde61f420b19c9d64a7388a84788bef9900d5a05de88cedc79d64f285c6e"
+    ]
+  },
+  "ipc-kunieda-retirement-2023": {
+    "quoted_words": 21,
+    "processed": [
+      "b40858368aa05830aecf91f597ac41cfb7dd20c47abf055152d0a3c253362017",
+      "b1a27fc02b221fa0f7005d31700acf9aaa80eeebd029b126567220ff268eb35f"
+    ]
+  },
+  "abc-moran-2019": {
+    "quoted_words": 24,
+    "processed": [
+      "7b86ec710881b50db5111232aee7397ee6ecc8e0d73801d31f9c2bca158f3568",
+      "e8cd66ca19f010cc8be9d2ed13704918168e194e30bfc6899aceab09a120d54f"
+    ]
   }
 }

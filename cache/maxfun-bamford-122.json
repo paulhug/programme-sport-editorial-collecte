@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "maxfun-bamford-122",
+    "url": "https://maximumfun.org/transcripts/depresh-mode/transcript-depresh-mode-ep-122-sure-maria-bamford-will-join-your-cult/",
+    "title": "Depresh Mode épisode 122 — Maria Bamford, transcript officiel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:55:00.212660Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn914view1",
+    "note": "Transcription publiée par le producteur du podcast ; repères horaires écrits contrôlés, pas d’écoute. Date de diffusion non indiquée dans le témoin consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33a47508e397dc9a7ae643af",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33a47508e397dc9a7ae643af/text_witness",
+      "excerpt_sha256": "7eba31d53afbb93b0f6b8c6332344a60e3fa6ac05b55094e82d47fecc088375a"
+    },
+    {
+      "candidate_id": "w2-ac9f2b4b96bb692517d84e66",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac9f2b4b96bb692517d84e66/text_witness",
+      "excerpt_sha256": "17e9ef69b16649860494689cabe608a4a3d4a329f55ce9630187d9b87ba8e3e4"
+    }
+  ]
+}
