@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "horschel-fun",
+    "url": "https://www.theplayerstribune.com/billy-horschel-pga-tgl-golf",
+    "title": "It’s Supposed to Be Fun — Billy Horschel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:59:23.016270Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn756view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-189569be2f241da16f0f60c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-189569be2f241da16f0f60c7/text_witness",
+      "excerpt_sha256": "991b1c41de4aa5b3fffbe19f177a86a16d66035e2062b1de4ce3e125934f75fe"
+    },
+    {
+      "candidate_id": "w2-97999573b559cddd87a4b2bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-97999573b559cddd87a4b2bf/text_witness",
+      "excerpt_sha256": "8b35d6b525a38aaa87728fa075901a1cc947b2ce1ea4365145fb0f8dd56552f6"
+    }
+  ]
+}

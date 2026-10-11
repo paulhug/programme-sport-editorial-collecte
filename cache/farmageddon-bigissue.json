@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "farmageddon-bigissue",
+    "url": "https://www.bigissue.com/culture/film/space-lamb-how-shaun-the-sheep-went-interstellar-for-farmageddon/",
+    "title": "Space lamb — entretien de Steven MacKenzie",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:00:05.244656Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn762view1",
+    "note": "Extraits retenus uniquement dans les paragraphes visibles avant l’invitation à s’inscrire."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4f0806e514d89622ccf6ef2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f0806e514d89622ccf6ef2d/text_witness",
+      "excerpt_sha256": "a15a67a91b12f2d3b0b2207554c2683e91bcdfabebf4c85917dbd01cd3a97c4a"
+    },
+    {
+      "candidate_id": "w2-1034031c09d8e34b61d528dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1034031c09d8e34b61d528dd/text_witness",
+      "excerpt_sha256": "69f8a8e69ba7903dbc6c0410c6bb7fbe6013618d6ddb351eaf82a84e316b8b0a"
+    }
+  ]
+}

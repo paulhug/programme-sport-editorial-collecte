@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "kidjo-pitchfork",
+    "url": "https://pitchfork.com/thepitch/angelique-kidjo-interview-myth-of-cultural-appropriation-covering-remain-in-light/",
+    "title": "Angélique Kidjo — entretien compilé par Pitchfork",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:58:45.762930Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn755view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-260b391973e303c8c606f259",
+      "excerpt_pointer": "data/candidates.jsonl#w2-260b391973e303c8c606f259/text_witness",
+      "excerpt_sha256": "9ce1780bc051fb50e57ff5c20f379bf96a0d6dc33ffb37f21ea5dcbc39783d69"
+    },
+    {
+      "candidate_id": "w2-824b1885b9001d6b0899e98e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-824b1885b9001d6b0899e98e/text_witness",
+      "excerpt_sha256": "c7361fb47000da0bc74769da592199be79f83873f9153382c411662113c00804"
+    },
+    {
+      "candidate_id": "w2-86e8b06b6b51ba8bb750e53f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86e8b06b6b51ba8bb750e53f/text_witness",
+      "excerpt_sha256": "d65262118b88afec028a7673edc4acf82d521739229f3c917e5af7e1ffdbe27d"
+    }
+  ]
+}

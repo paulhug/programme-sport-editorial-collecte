@@ -4493,5 +4493,109 @@
       "5f0d661ba93c467f803b1757241ca6d051ce3ac30d2ea3b4e76b9016816d57f1",
       "19a142b677b19299618e92b1f1a4e13daedeb05e82481d4c7980fc44dc03fa41"
     ]
+  },
+  "bjork-experiment": {
+    "quoted_words": 19,
+    "processed": [
+      "7e8bd86dd552a9f9f6652a6677f43782b40b6623247dc0c472e7d1b2aa8aaf1b",
+      "4a32dfe4631db9cc06e690e5e018e6083afd67cd2f415aa18a310db31ab13dc2",
+      "de74dce0cdf5c2daf984e7318e8157fc17b26148ad6862383fc9a4f1efa42112"
+    ]
+  },
+  "kidjo-pitchfork": {
+    "quoted_words": 17,
+    "processed": [
+      "daeea12f10298f9a888e85a3ebd0b86b0a05e7b84ae38abece7cab34371c6b21",
+      "e5cd064ccaa7867d8d4f9d13aa20ea700e56e3546ded5bd727c00131712bc9da",
+      "38020f6b7bf255d813dca6b31c4a3fe9141b5cdfdaa03d029a04cf15f2d07b16"
+    ]
+  },
+  "kidjo-darling": {
+    "quoted_words": 22,
+    "processed": [
+      "71a0111e5ca8682e44ee0bdb8d1eb9586ddba55a47877c54748786f6d0fe2ba0",
+      "971002324cb5bceb51c822cd4bb188ba02a93dce298607fc2c5a48b436a1e7d2",
+      "f3fba615dc7f6b3d5c6469a47ef213e40e722a9bf66040ce0ac5bf4bfe5e5898"
+    ]
+  },
+  "horschel-fun": {
+    "quoted_words": 16,
+    "processed": [
+      "7ab83ed232604118a035e7f804c0eb98333a8e74b0bd41cb15afb79bc40cf2ad",
+      "312760b1c09cf6b6ece35a354e8aee9aaebf5ea0734efc36330d663afade0765"
+    ]
+  },
+  "hanyu-english-journal": {
+    "quoted_words": 4,
+    "processed": [
+      "5e2a3ab7ec4637b32c73e6ffaab3a8d3f95cb1ad52feabe097b042221cfa1543"
+    ]
+  },
+  "kirby-escalators": {
+    "quoted_words": 16,
+    "processed": [
+      "54e15b507ff0c7b7a59d67a5a1a2d4ffe48ada53091658b291a888a1e99b9b96"
+    ]
+  },
+  "farmageddon-cineuropa": {
+    "quoted_words": 22,
+    "processed": [
+      "ed11548833eada33e29036a3d50788f3f452a79adec9ad0eb0a80b22f3712497",
+      "a20ce8b73d5f30b155f5534ed67452498203dcc196707ef63e145ab47369bc15",
+      "7b66acb116fc0a3f756a31c1b381ded34aa5ce832675cebd49949b3139c21f1b"
+    ]
+  },
+  "farmageddon-bigissue": {
+    "quoted_words": 15,
+    "processed": [
+      "f4bda48c32fc98de0e8d0ff84868d2ac97df795e14a5d217bf753837a12f7cba",
+      "78570068338f08d87a8f89ccac309ddec2b9ab938af671c45957317b4e8167c7"
+    ]
+  },
+  "lilo-pudge-clip": {
+    "quoted_words": 16,
+    "processed": [
+      "34e9f06c2464de1573a23cfde0cbd204786ad98e7e9a0245c9c92dc7c2b66fc0",
+      "04d83a03f7f1e194ab83a805b73a6d270a53379d9f2540506569e3bd9e966f17",
+      "dbca1ea2aa9b9b222635e650a1d5132c3e294150f43d58689ce84ea46849525e"
+    ]
+  },
+  "fern-brady-guardian": {
+    "quoted_words": 25,
+    "processed": [
+      "167fe66540824bf367161df628686c91299a49f631d46e9b74d1ab0730023768",
+      "6a9d8fa6c4dd4c708f4a40b8cca1e5f9579e22a700471a4a7bfaf9e39c4c722c",
+      "7ca125bad573a35b6d5c3c90a54c9da9098826fdef40f1967df68a1d7a8443bb"
+    ]
+  },
+  "toksvig-guardian": {
+    "quoted_words": 22,
+    "processed": [
+      "721495b67313486c67b8a503abc9d9e2a266122b1958f6cec1e2c2f1ec4147d6",
+      "30da83f1386e1b0c26f1c76c28af5e94b79eebe1d3c341a1d60876980638d431",
+      "63229a446405927c6071348d6d233015f2f50ee384c1e56721d80b4542f3053a"
+    ]
+  },
+  "cape-crocs": {
+    "quoted_words": 18,
+    "processed": [
+      "869bf7b8f9a96a24d4248aa421994cab1281aa436547f58f4e17b9c505d2a3a0",
+      "a1bff35d28b38f019217cc93ff2bf000372b5fa111b211bbb3e54681776c8e2f",
+      "dfaece54bf4797ce873cdd8e13f582b45b6717c965ac4c84b923bafb90c99659"
+    ]
+  },
+  "corto-it": {
+    "quoted_words": 21,
+    "processed": [
+      "34308548887976950f7b0d3e9c10f2d0ec5763638583cac6889a69cfa2af7039",
+      "3d2a5139ce3b0aefb98585fa6f8289303b811f79bf2469f969525567a5e88277"
+    ]
+  },
+  "donjon-wq": {
+    "quoted_words": 18,
+    "processed": [
+      "2a6251201776280996cc9ba1267c2e2f8ef1be3cffe51c361ddcf40c7299ff99",
+      "8ca0a3ca9251eca26b5ba943e0ff3c68271b16406f6fd20fc594dbf552d6b46c"
+    ]
   }
 }

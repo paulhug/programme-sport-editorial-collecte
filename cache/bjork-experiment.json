@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "bjork-experiment",
+    "url": "https://thecreativeindependent.com/people/bjork-on-creativity-as-an-ongoing-experiment/",
+    "title": "Björk on creativity as an ongoing experiment — Brandon Stosuy",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:58:45.762900Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn756view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-42e055fbda323d1ea9945e81",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42e055fbda323d1ea9945e81/text_witness",
+      "excerpt_sha256": "63bcdc3c7547a47e2343930c6dd8f342dbaec5e4e3b6ceca91d19d53a3cade35"
+    },
+    {
+      "candidate_id": "w2-ab4831476407e2ad36d477ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab4831476407e2ad36d477ce/text_witness",
+      "excerpt_sha256": "273431090a9ba7074553cfc6687aed8e89b3be5e5f95ca426b94419ebcd00b82"
+    },
+    {
+      "candidate_id": "w2-a29853c97f4be97185332254",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a29853c97f4be97185332254/text_witness",
+      "excerpt_sha256": "dc375d1561485b7bec4a7cb6887d3a74c7ac20780b5a17350c92f23951542045"
+    }
+  ]
+}

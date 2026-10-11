@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "farmageddon-cineuropa",
+    "url": "https://cineuropa.org/en/interview/378827/",
+    "title": "Richard Phelan et Will Becher — entretien Cineuropa",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:00:05.244626Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn762view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-637eadcd435b351f20bc9092",
+      "excerpt_pointer": "data/candidates.jsonl#w2-637eadcd435b351f20bc9092/text_witness",
+      "excerpt_sha256": "f3949c41982bab6adc4648cc3e4306188da4e5a94ce76cd20432d9dfe16b1073"
+    },
+    {
+      "candidate_id": "w2-fb8cb933f105662264d9652a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb8cb933f105662264d9652a/text_witness",
+      "excerpt_sha256": "5cb3b57fa48775fa15fe9ff7ec7a4c442197c4a04add429604703e668f5ab8aa"
+    },
+    {
+      "candidate_id": "w2-d2b204dee273a2d43e0422a2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2b204dee273a2d43e0422a2/text_witness",
+      "excerpt_sha256": "d2bb499c3587cabd3cff7d4ca44f030b70b8616f08bd5ab0607f49c7d226a789"
+    }
+  ]
+}

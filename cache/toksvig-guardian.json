@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "toksvig-guardian",
+    "url": "https://www.theguardian.com/stage/2022/may/24/sandi-toksvig-comedy-q-and-a",
+    "title": "Sandi Toksvig — Comedy Q&A, Liam Pape",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:00:33.235205Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn765view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-32867f7a182d8edf46994a97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32867f7a182d8edf46994a97/text_witness",
+      "excerpt_sha256": "1e762f0319f21d157e00c3344a91aa750de30185e874790596d7e3d0807b9812"
+    },
+    {
+      "candidate_id": "w2-08906ae083c42fa3c1183866",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08906ae083c42fa3c1183866/text_witness",
+      "excerpt_sha256": "aba7e8abba36d5836d96c2afd83c113844e9d76b3dd683685363bf215c21875d"
+    },
+    {
+      "candidate_id": "w2-476caaf95d310b83f095e141",
+      "excerpt_pointer": "data/candidates.jsonl#w2-476caaf95d310b83f095e141/text_witness",
+      "excerpt_sha256": "fa873029c40f7379311ff9f1011cd6a2494f5d361a6793a7ccd1d26f4c2e4d6d"
+    }
+  ]
+}

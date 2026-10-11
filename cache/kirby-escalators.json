@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "kirby-escalators",
+    "url": "https://www.nintendo.com/us/whatsnew/ask-the-developer-vol-4-kirby-and-the-forgotten-land-part-3/",
+    "title": "Ask the Developer Vol.4 — Kirby and the Forgotten Land, Part 3",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:59:23.016305Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn759view0",
+    "note": "Traduction anglaise du japonais, explicitement signalée par Nintendo."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5e143f66bd89f25d0e0a589b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5e143f66bd89f25d0e0a589b/text_witness",
+      "excerpt_sha256": "6b6b160ec93992eefe0589c5a4c8704f50090358fcc57454e6a723c417cd7475"
+    }
+  ]
+}

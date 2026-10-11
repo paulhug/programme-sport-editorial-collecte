@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "donjon-wq",
+    "url": "https://fr.wikiquote.org/wiki/Donjon",
+    "title": "Donjon — Wikiquote français",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:01:28.510461Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn768view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cfa5b33a8130a95e172b1fba",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfa5b33a8130a95e172b1fba/text_witness",
+      "excerpt_sha256": "4aea079a589c60ca8ba2a25b0eeb5445b0ede4f4ad080cac26ab0fa5c4d3ff5b"
+    },
+    {
+      "candidate_id": "w2-53d960cd2398d9b74d892535",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53d960cd2398d9b74d892535/text_witness",
+      "excerpt_sha256": "deb1be954aff8c25fb3b11ee03f27c8b4a20314110de95d257a19fac7d366f42"
+    }
+  ]
+}

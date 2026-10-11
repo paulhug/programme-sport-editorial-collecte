@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "kidjo-darling",
+    "url": "https://themusic.com.au/features/angelique-kidjo-darling-diva/G6AHDw4xMDM/31-03-12",
+    "title": "Darling Diva — entretien avec Angélique Kidjo",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:58:45.762940Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn755view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0155efabd6db7ad00ce03037",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0155efabd6db7ad00ce03037/text_witness",
+      "excerpt_sha256": "2b2c8670f6cfd9d3123b1d01e084ffc33c72f9a743901c792e9a6b31fc909951"
+    },
+    {
+      "candidate_id": "w2-eb9b9e715b5ec5e359f6ff71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb9b9e715b5ec5e359f6ff71/text_witness",
+      "excerpt_sha256": "07e36005e007e8e1dc2d16093f6cd7a00512ad80641e0a39011ce049407385b8"
+    },
+    {
+      "candidate_id": "w2-0bc83d3c06e8304f80129d5b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0bc83d3c06e8304f80129d5b/text_witness",
+      "excerpt_sha256": "57395d1d9383ac74712cc63343c6df4503b3d0f64249e8d22a54c6313da93587"
+    }
+  ]
+}

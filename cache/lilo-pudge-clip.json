@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "lilo-pudge-clip",
+    "url": "https://clip.cafe/lilo-andamp-stitch-2002/why-are-all-wet-s1/",
+    "title": "Lilo & Stitch — scène du sandwich, témoin Clip.Cafe",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:00:33.235164Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn764view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-977e4185236fc126f2cf52e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-977e4185236fc126f2cf52e2/text_witness",
+      "excerpt_sha256": "ff22914507122adf25d62645d145572f74e279793386aba62839146dd85b7898"
+    },
+    {
+      "candidate_id": "w2-0ad0f43bc323a5107ccbbda5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ad0f43bc323a5107ccbbda5/text_witness",
+      "excerpt_sha256": "bc396aa970013e7ddb9d8b8f83df034556515f050e0fc2795c9c6facd3d10c69"
+    },
+    {
+      "candidate_id": "w2-5aa1aeb99723e110303a3153",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5aa1aeb99723e110303a3153/text_witness",
+      "excerpt_sha256": "b156bac1da1fe8d55807095e9c516fbbdb019e6d0133e2f818f0737a514c1bfe"
+    }
+  ]
+}

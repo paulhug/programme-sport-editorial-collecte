@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "hanyu-english-journal",
+    "url": "https://ej.alc.co.jp/tag/CULTURE/20180301-pyeongchang-hanyu",
+    "title": "ENGLISH JOURNAL — transcription de la conférence de presse de Yuzuru Hanyu",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:59:23.016299Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn758view0",
+    "note": "ALC indique avoir transcrit une vidéo KyodoNews ; auteur de l’article Natsue Tanaka."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0a18ab00c9fe03cfc8e8dee6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0a18ab00c9fe03cfc8e8dee6/text_witness",
+      "excerpt_sha256": "66d1b47cb0cfd87080110ab5410dfa6cf09f201df832cda873ffb6303f4fc16d"
+    }
+  ]
+}

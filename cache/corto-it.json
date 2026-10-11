@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "corto-it",
+    "url": "https://it.wikiquote.org/wiki/Corto_Maltese",
+    "title": "Corto Maltese — Wikiquote italien",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:01:28.510452Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn768view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-965e93cd80f222284771e0e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-965e93cd80f222284771e0e5/text_witness",
+      "excerpt_sha256": "33d5b48ea714e00e330c37d0aaa6768126ba74a562e34b08a3a092bf85891051"
+    },
+    {
+      "candidate_id": "w2-6ccafc2b3352d573f07a53b8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ccafc2b3352d573f07a53b8/text_witness",
+      "excerpt_sha256": "ca647930e7107e9def342652c374313e0d507e86bd783c2fd9dd4e3c3cdf0f37"
+    }
+  ]
+}

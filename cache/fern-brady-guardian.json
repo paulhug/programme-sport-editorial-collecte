@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "fern-brady-guardian",
+    "url": "https://www.theguardian.com/stage/2022/jan/24/everything-ends-up-about-death-and-shagging-fern-brady-on-comedy-autism-and-intrusive-thoughts",
+    "title": "Fern Brady — entretien de Rachael Healy",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:00:33.235195Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn765view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4183a7767e17687f9bfe4f71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4183a7767e17687f9bfe4f71/text_witness",
+      "excerpt_sha256": "62f63546e14f67ae3b7307f0bddadbf326ed4c22c19d41933ba61f5c6831c598"
+    },
+    {
+      "candidate_id": "w2-802dd01ee130295583bdf0ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-802dd01ee130295583bdf0ca/text_witness",
+      "excerpt_sha256": "909f6f5397a5e8939d69da26c2cfc5010fba9b883d6c1a36dfac26e1d7a17109"
+    },
+    {
+      "candidate_id": "w2-d3effd2ff7321db5eb9a765d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d3effd2ff7321db5eb9a765d/text_witness",
+      "excerpt_sha256": "007654230abd765db32cb5d20c7e0e6c81ef3ebb667d2033b6dd321d09a22568"
+    }
+  ]
+}
