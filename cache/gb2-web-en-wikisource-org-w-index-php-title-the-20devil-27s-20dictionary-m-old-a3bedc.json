@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-m-old-a3bedc",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/M&oldid=10712639",
+    "title": "Ambrose Bierce, « The Devil's Dictionary/M » — en.wikisource (révision 10712639)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 10712639",
+    "rights": "Ambrose Bierce mort vers 1914, publié en 1911 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-abe12a7bfbea011de72d27a5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abe12a7bfbea011de72d27a5/text_witness",
+      "excerpt_sha256": "16a3d27c08a9e6fecac726323ec923286e7a5a2edb291da2d6a29c9be3b3ae1f"
+    }
+  ]
+}

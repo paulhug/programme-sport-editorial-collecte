@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-7cd195",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/Des%20Biens%20de%20fortune&oldid=6939862",
+    "title": "Jean de La Bruyère, « Les Caractères/Édition Flammarion 1880/Des Biens de fortune » (éd. Flammarion 1880) — fr.wikisource (révision 6939862)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 6939862",
+    "rights": "La Bruyère mort en 1696, édition 1880 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-73eabfe5ec681098a873da27",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73eabfe5ec681098a873da27/text_witness",
+      "excerpt_sha256": "242246fc5baf1eae4bcb1644e79a02a33f1274209c333f0df75cfe80901b3634"
+    },
+    {
+      "candidate_id": "w2-1d10d03921f33f98151802f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d10d03921f33f98151802f0/text_witness",
+      "excerpt_sha256": "dd542d61bec698443b38bcac9d45d66c8b40f1165d47c145a0ebff7643685b4f"
+    }
+  ]
+}

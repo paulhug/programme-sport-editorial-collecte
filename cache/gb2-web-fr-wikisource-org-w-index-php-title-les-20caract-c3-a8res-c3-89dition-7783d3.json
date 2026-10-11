@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-7783d3",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/Des%20Grands&oldid=6939865",
+    "title": "Jean de La Bruyère, « Les Caractères/Édition Flammarion 1880/Des Grands » (éd. Flammarion 1880) — fr.wikisource (révision 6939865)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 6939865",
+    "rights": "La Bruyère mort en 1696, édition 1880 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4d8967618ae16e60612b7c1c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d8967618ae16e60612b7c1c/text_witness",
+      "excerpt_sha256": "cdf45aac722c49f556ebfcb23e9cc2142e96b146289d3dc1c82671f426d8a87e"
+    },
+    {
+      "candidate_id": "w2-60a69f33595743ffa8c83982",
+      "excerpt_pointer": "data/candidates.jsonl#w2-60a69f33595743ffa8c83982/text_witness",
+      "excerpt_sha256": "1ec200ee87ed72e7426a6e5d566caf44f5138290c27803166262ecee73ceae24"
+    }
+  ]
+}

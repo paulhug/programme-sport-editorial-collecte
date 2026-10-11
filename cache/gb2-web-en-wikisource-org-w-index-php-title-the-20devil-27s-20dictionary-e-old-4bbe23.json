@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-e-old-4bbe23",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/E&oldid=13557041",
+    "title": "Ambrose Bierce, « The Devil's Dictionary/E » — en.wikisource (révision 13557041)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 13557041",
+    "rights": "Ambrose Bierce mort vers 1914, publié en 1911 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7cfe4fa19c8816dabf4d569a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7cfe4fa19c8816dabf4d569a/text_witness",
+      "excerpt_sha256": "dd5bd6d840a84ac654b30bbf270ce4a57d0f274c9e304b284bef6ccc95ee4a85"
+    }
+  ]
+}

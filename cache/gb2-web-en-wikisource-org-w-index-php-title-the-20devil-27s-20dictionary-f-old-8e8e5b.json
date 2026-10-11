@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-f-old-8e8e5b",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/F&oldid=3742376",
+    "title": "Ambrose Bierce, « The Devil's Dictionary/F » — en.wikisource (révision 3742376)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 3742376",
+    "rights": "Ambrose Bierce mort vers 1914, publié en 1911 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-610bbf5c712b3bd2c121e5a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-610bbf5c712b3bd2c121e5a7/text_witness",
+      "excerpt_sha256": "53c21532d681347c46095ac635e882867414116e9c9c5084eb7c0beb78edec65"
+    }
+  ]
+}

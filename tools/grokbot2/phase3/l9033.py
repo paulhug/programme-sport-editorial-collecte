@@ -1,0 +1,43 @@
+exec(open("wsh.py").read())
+def BI(L,q,fr,t):
+    return WS("en",f"The Devil's Dictionary/{L}",q,fr,t,"Ambrose Bierce","The Devil’s Dictionary",1911,"livre",["LITTERATURE","HUMOUR"],
+      "Ambrose Bierce mort vers 1914, publié en 1911 : domaine public.","transcription en.wikisource du Devil’s Dictionary (texte de 1911), fac-similé non contrôlé",edition="")
+LB=lambda ch,q,t,ctx="":WS("fr",f"Les Caractères/Édition Flammarion 1880/{ch}",q,None,t,"Jean de La Bruyère",f"Les Caractères, « {ch} » (éd. Flammarion, 1880)",1688,"livre",["LITTERATURE","HUMOUR","PHILOSOPHIE"],
+  "La Bruyère mort en 1696, édition 1880 : domaine public.","transcription Wikisource de l’édition Flammarion (1880), fac-similé non contrôlé",ctx=ctx,edition=" (éd. Flammarion 1880)")
+TZ=lambda q,fr,t,ctx="":WS("ja","徒然草 (校註日本文學大系)",q,fr,t,"吉田兼好 (Yoshida Kenkō)","徒然草 (Tsurezuregusa, Les Heures oisives), éd. 校註日本文學大系",1330,"livre",["LITTERATURE","JAPON","PHILOSOPHIE"],
+  "Œuvre du XIVe siècle, édition annotée de 1920-1930 (domaine public au Japon) ; texte ancien : domaine public.","transcription ja.wikisource de l’édition annotée 校註日本文學大系 (les lectures furigana entre parenthèses font partie du témoin)",ctx=ctx,
+  unc=["Édition annotée : lectures entre parenthèses ajoutées par l’éditeur moderne, pas par Kenkō."])
+ITEMS=[
+BI("A","ADAGE, n. Boned wisdom for weak teeth.","ADAGE, n. Sagesse désossée pour dents faibles.",["FUNNY","IRONIC"]),
+BI("A","ALONE, adj. In bad company.","SEUL, adj. En mauvaise compagnie.",["FUNNY","CYNICAL"]),
+BI("A","APPLAUSE, n. The echo of a platitude.","APPLAUDISSEMENTS, n. L’écho d’une platitude.",["CYNICAL"]),
+BI("B","BRIDE, n. A woman with a fine prospect of happiness behind her.","MARIÉE, n. Femme qui a une belle perspective de bonheur derrière elle.",["CYNICAL","FUNNY"]),
+BI("C","CONNOISSEUR, n. A specialist who knows everything about something and nothing about anything else.","CONNAISSEUR, n. Spécialiste qui sait tout sur quelque chose et rien sur tout le reste.",["WRY"]),
+BI("C","CONGRATULATION, n. The civility of envy.","FÉLICITATIONS, n. La civilité de l’envie.",["CYNICAL"]),
+BI("D","DISCUSSION, n. A method of confirming others in their errors.","DISCUSSION, n. Méthode pour confirmer les autres dans leurs erreurs.",["CYNICAL"]),
+BI("E","ERUDITION, n. Dust shaken out of a book into an empty skull.","ÉRUDITION, n. Poussière secouée d’un livre dans un crâne vide.",["FUNNY","CYNICAL"]),
+BI("E","ENVY, n. Emulation adapted to the meanest capacity.","ENVIE, n. Émulation adaptée aux plus médiocres capacités.",["CYNICAL"]),
+BI("F","FAMOUS, adj. Conspicuously miserable.","CÉLÈBRE, adj. Misérable de façon voyante.",["DARK","IRONIC"]),
+BI("F","FIDELITY, n. A virtue peculiar to those who are about to be betrayed.","FIDÉLITÉ, n. Vertu propre à ceux qui sont sur le point d’être trahis.",["CYNICAL"]),
+BI("H","HEARSE, n. Death's baby-carriage.","CORBILLARD, n. Le landau de la Mort.",["DARK","FUNNY"]),
+BI("H","HISTORIAN, n. A broad-gauge gossip.","HISTORIEN, n. Commère à voie large.",["FUNNY"]),
+BI("H","HURRY, n. The dispatch of bunglers.","HÂTE, n. La diligence des maladroits.",["WRY"]),
+BI("M","MAUSOLEUM, n. The final and funniest folly of the rich.","MAUSOLÉE, n. La dernière et la plus drôle des folies des riches.",["DARK","FUNNY"]),
+BI("M","METROPOLIS, n. A stronghold of provincialism.","MÉTROPOLE, n. Bastion du provincialisme.",["IRONIC"]),
+BI("P","PATIENCE, n. A minor form of despair, disguised as a virtue.","PATIENCE, n. Forme mineure du désespoir, déguisée en vertu.",["CYNICAL"]),
+BI("P","PHILOSOPHY, n. A route of many roads leading from nowhere to nothing.","PHILOSOPHIE, n. Itinéraire aux nombreuses routes menant de nulle part à rien.",["ABSURD","CYNICAL"]),
+BI("R","RASH, adj. Insensible to the value of our advice.","IMPRUDENT, adj. Insensible à la valeur de nos conseils.",["FUNNY"]),
+BI("R","RASCAL, n. A fool considered under another aspect.","CANAILLE, n. Un sot considéré sous un autre aspect.",["WRY"]),
+LB("De la Cour","Les hommes veulent être esclaves quelque part, et puiser là de quoi dominer ailleurs.",["CYNICAL"]),
+LB("Des Grands","S’il n’y a pas assez de bons écrivains, où sont ceux qui savent lire ?",["IRONIC"]),
+LB("Des Grands","Faut-il opter, je ne balance pas, je veux être peuple.",["SOLEMN"]),
+LB("Des Jugements","Chez plusieurs, savant et pédant sont synonymes.",["CYNICAL"]),
+LB("Des Jugements","Que de choses depuis Varron que Varron a ignorées !",["WRY"]),
+LB("De l’Homme","Il se promène sur l’eau, et il demande quelle heure il est.",["ABSURD","FUNNY"],ctx="Portrait de Ménalque, le distrait."),
+LB("De l’Homme","Celui qui aime le travail a assez de soi-même.",["REFLECTIVE"]),
+LB("Des Biens de fortune","Est-ce donc un prodige qu’un sot, riche et accrédité ?",["CYNICAL"]),
+LB("Des Biens de fortune","L’héritier prodigue paie de superbes funérailles et dévore le reste.",["DARK","IRONIC"]),
+LB("De la Société et de la Conversation","Une belle-mère aime son gendre, n’aime point sa bru.",["FUNNY","WRY"]),
+LB("De la Société et de la Conversation","Toute révélation d’un secret est la faute de celui qui l’a confié.",["CYNICAL"]),
+TZ("命長ければ恥おほし","Qui vit longtemps accumule les hontes.",["DARK"],ctx="Section 7 ; l’éditeur rapproche la formule du Zhuangzi (« 壽則多辱 »)."),
+]

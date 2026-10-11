@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-142947",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/De%20la%20Soci%C3%A9t%C3%A9%20et%20de%20la%20Conversation&oldid=6939861",
+    "title": "Jean de La Bruyère, « Les Caractères/Édition Flammarion 1880/De la Société et de la Conversation » (éd. Flammarion 1880) — fr.wikisource (révision 6939861)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 6939861",
+    "rights": "La Bruyère mort en 1696, édition 1880 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0233b4444361253a6064a834",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0233b4444361253a6064a834/text_witness",
+      "excerpt_sha256": "1c66733e65b64c8d812618dc56f6c03f3914779cb48df4366ebb9c6dbc11e3a5"
+    },
+    {
+      "candidate_id": "w2-70301d73ccf647f28d9cdc0f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-70301d73ccf647f28d9cdc0f/text_witness",
+      "excerpt_sha256": "0f00a44b03db15616168a6e9c5e7ad7a4d1b32fd00da244f30d4be543d4185e1"
+    }
+  ]
+}

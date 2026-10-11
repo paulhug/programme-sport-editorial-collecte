@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ja-wikisource-org-w-index-php-title-e5-be-92-e7-84-b6-e8-8d-89-20-28-e-a26874",
+    "url": "https://ja.wikisource.org/w/index.php?title=%E5%BE%92%E7%84%B6%E8%8D%89%20%28%E6%A0%A1%E8%A8%BB%E6%97%A5%E6%9C%AC%E6%96%87%E5%AD%B8%E5%A4%A7%E7%B3%BB%29&oldid=240240",
+    "title": "吉田兼好 (Yoshida Kenkō), « 徒然草 (校註日本文學大系) » — ja.wikisource (révision 240240)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 240240",
+    "rights": "Œuvre du XIVe siècle, édition annotée de 1920-1930 (domaine public au Japon) ; texte ancien : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0d0206353a074361cc42be6d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d0206353a074361cc42be6d/text_witness",
+      "excerpt_sha256": "e7e4b4731fd61baf12d756153de7fcc78fa2617bbedd9b51d0e08473aaf38dfe"
+    }
+  ]
+}

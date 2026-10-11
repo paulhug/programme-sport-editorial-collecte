@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-bb86f3",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/De%20l%E2%80%99Homme&oldid=6997921",
+    "title": "Jean de La Bruyère, « Les Caractères/Édition Flammarion 1880/De l’Homme » (éd. Flammarion 1880) — fr.wikisource (révision 6997921)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 6997921",
+    "rights": "La Bruyère mort en 1696, édition 1880 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e4cbe0d048b468f05eb41344",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e4cbe0d048b468f05eb41344/text_witness",
+      "excerpt_sha256": "1ab33bbb8eb7edb2c01e7faa7356df9cb9f3a998163abf0c3dd4ca0b028257d7"
+    }
+  ]
+}

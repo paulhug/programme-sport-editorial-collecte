@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-fe2730",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/Des%20Jugements&oldid=6939871",
+    "title": "Jean de La Bruyère, « Les Caractères/Édition Flammarion 1880/Des Jugements » (éd. Flammarion 1880) — fr.wikisource (révision 6939871)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 6939871",
+    "rights": "La Bruyère mort en 1696, édition 1880 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3c8fcdc3ec7c3e7ed88e37a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c8fcdc3ec7c3e7ed88e37a7/text_witness",
+      "excerpt_sha256": "c4beeae1195c361997b25be81331d00b78aabbc941478c4926172aca185efa48"
+    },
+    {
+      "candidate_id": "w2-5885d2aad4068d61522f1321",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5885d2aad4068d61522f1321/text_witness",
+      "excerpt_sha256": "a93ecc74fe96d1107989ce1219cf48a65141ab749384e5ef3616071fc273d15a"
+    }
+  ]
+}

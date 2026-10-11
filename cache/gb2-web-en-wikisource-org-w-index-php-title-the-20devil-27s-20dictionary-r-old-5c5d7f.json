@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-r-old-5c5d7f",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/R&oldid=3770770",
+    "title": "Ambrose Bierce, « The Devil's Dictionary/R » — en.wikisource (révision 3770770)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:56:40+02:00",
+    "revision": "oldid 3770770",
+    "rights": "Ambrose Bierce mort vers 1914, publié en 1911 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9033"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bb2eb771e19763c3c9cd39dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb2eb771e19763c3c9cd39dd/text_witness",
+      "excerpt_sha256": "2cc960eb40c436f1625020cb0a6291c267c822bcde77cd03b9b1bc4b23a8af01"
+    }
+  ]
+}
