@@ -181,6 +181,9 @@ Lot 804 : *Kick-Ass*, 3 citations, 25 mots, 0 rejet. Matthew Vaughn et Jane Gold
 
 Lot 805 : *Inside*, Bo Burnham, 3 citations, 23 mots, 0 rejet. Légende : « Could I interest you in everything, all of the time? » La page ne nomme pas la chanson. « Fuck you, and goodbye, and let's keep going. » et « I'm just talking to myself. » *The Twilight Zone* n'a pas répondu. Traductions de travail. `verify` : 3 212. Tests : 18, OK. Prochain lot : 806.
 
+Lot 806 : *Good Omens*, roman, 2 citations, 23 mots, 0 rejet. Neil Gaiman et Terry Pratchett, 1990. Crowley, en parenthèse : « An Angel who did not so much Fall as Saunter Vaguely Downwards ». Dit à l'ange : « A demon can get into real trouble, doing the right thing. » La prophétie d'Agnes (14 mots) ne tenait plus. *The Sopranos* est un résumé vide. *Twin Peaks* n'a pas répondu. Traductions de travail. `verify` : 3 214. Tests : 18, OK. Prochain lot : 807.
+
+
 
 
 

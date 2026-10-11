@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-good-omens-3887523",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3887523",
+    "title": "Good Omens",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T01:40:00Z",
+    "revision": "oldid 3887523",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le livre n'a pas été relu. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot806"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4069dadfe84f978b07314d89",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4069dadfe84f978b07314d89/text_witness",
+      "excerpt_sha256": "a6ea1b22059aedd025c25ea3ece3449278d151ead2c0013f712e9470166c3fea"
+    },
+    {
+      "candidate_id": "w2-c288154f19d980e61b8c8234",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c288154f19d980e61b8c8234/text_witness",
+      "excerpt_sha256": "fe63469515f7213cf7bc4967e63b1ac86ff6dca6f82094550b0f71c8944acd03"
+    }
+  ]
+}
