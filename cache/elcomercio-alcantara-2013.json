@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "elcomercio-alcantara-2013",
+    "url": "https://elcomercio.pe/luces/cine/carlos-alcantara-se-confiesa-humor-me-ha-salvado-noticia-1553944/",
+    "title": "Carlos Alcántara se confiesa: El humor me ha salvado",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:14:32.158963Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1204view0",
+    "note": "Entretien écrit de Carmen Escobar, Somos, publié le 23 mars 2013 ; aucun enregistrement consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33634bc61496d394ec93fa05",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33634bc61496d394ec93fa05/text_witness",
+      "excerpt_sha256": "ad2a52edf6fb289b03334db31eb65b84118d024f1570806ad8467b440cf9725e"
+    },
+    {
+      "candidate_id": "w2-bbecc3218fb80cad345f228f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bbecc3218fb80cad345f228f/text_witness",
+      "excerpt_sha256": "5b450427ed82b848c339ab97b8d74f46c04f503884f18161ee66c1e7bc0acca1"
+    }
+  ]
+}

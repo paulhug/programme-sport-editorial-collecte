@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "ruwq-leopold-446220",
+    "url": "https://ru.wikiquote.org/wiki/%D0%9A%D0%BE%D1%82_%D0%9B%D0%B5%D0%BE%D0%BF%D0%BE%D0%BB%D1%8C%D0%B4",
+    "title": "Кот Леопольд — Викицитатник",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:11:26.555277Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1202view0",
+    "note": "Révision 446220 ; page transcrit plusieurs épisodes, sans attribution individuelle systématique des voix."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7cd534f3878e1a255e45258e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7cd534f3878e1a255e45258e/text_witness",
+      "excerpt_sha256": "79d3163d753963d8fc9695fae22267c914950a2bfc5413403f66a969a60a1a15"
+    },
+    {
+      "candidate_id": "w2-e1df9e13dcadb489ff9d5b45",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e1df9e13dcadb489ff9d5b45/text_witness",
+      "excerpt_sha256": "ac70e077428b10e3e74458c59aa2204652330866d8600beeae8560fdbd11cf4f"
+    },
+    {
+      "candidate_id": "w2-a4ce82b29fdce4b8aa969d05",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4ce82b29fdce4b8aa969d05/text_witness",
+      "excerpt_sha256": "e126d63290545054e22f61516318e2341987797df7c324fd0dbbb8bd60fb53dc"
+    }
+  ]
+}

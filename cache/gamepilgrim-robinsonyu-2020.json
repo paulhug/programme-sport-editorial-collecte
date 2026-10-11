@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "gamepilgrim-robinsonyu-2020",
+    "url": "https://gamepilgrim.com/2020/02/26/developer-interview-adam-robinson-yu/",
+    "title": "Developer Interview: Adam Robinson-Yu — Game Pilgrim",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:16:36.416029Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1213view1",
+    "note": "Entretien de Taryn Ziegler, publié le 26 février 2020, page aussi datée du 8 mai 2021."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ce221ec603ff0c2367376a6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce221ec603ff0c2367376a6b/text_witness",
+      "excerpt_sha256": "3a54032018ef014325adc36c1f267a0662a31ef4902bf24700710748ba3972df"
+    },
+    {
+      "candidate_id": "w2-8980ba442bf8ab66e2ecdcd8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8980ba442bf8ab66e2ecdcd8/text_witness",
+      "excerpt_sha256": "5566b58f143b3a9ad09b40d247b0118ac6a23f79bb671a2292d59c7c564b4590"
+    }
+  ]
+}

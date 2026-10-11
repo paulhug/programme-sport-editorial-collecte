@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T04:07:44.413641+00:00",
+  "checked_at": "2026-10-11T04:17:14.736089+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2066,
-  "new_candidates": 1098,
+  "candidates": 2093,
+  "new_candidates": 1125,
   "lots_added": [
     "160",
     "161",
@@ -316,17 +316,28 @@
     "468",
     "469",
     "470",
-    "471"
+    "471",
+    "472",
+    "473",
+    "474",
+    "475",
+    "476",
+    "477",
+    "478",
+    "479",
+    "480",
+    "481",
+    "482"
   ],
-  "next_lot": "472",
-  "opened_text_proofs": 2064,
-  "opened_primary_text_proofs": 1034,
-  "opened_secondary_text_proofs": 1030,
-  "distinct_source_urls": 939,
+  "next_lot": "483",
+  "opened_text_proofs": 2091,
+  "opened_primary_text_proofs": 1046,
+  "opened_secondary_text_proofs": 1045,
+  "distinct_source_urls": 950,
   "rejected_duplicates": 46,
   "new_rejected_duplicates": 10,
   "verification_levels": {
-    "opened_text_match": 2064,
+    "opened_text_match": 2091,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -783,6 +794,30 @@
       "retrieval_ref": "turn1187view1",
       "status": "403 Forbidden",
       "action": "Aucun candidat ; entretien reporté sans nouvelle tentative."
+    },
+    {
+      "url": "https://www.britishmuseum.org/collection/object/P_1873-1213-14-65",
+      "retrieval_ref": "turn1197view0",
+      "status": "403 Forbidden",
+      "action": "Aucun candidat ; notice de cartes à proverbes reportée sans nouvelle tentative."
+    },
+    {
+      "source_url": "https://www.quotes.net/movies/detectorists_101707",
+      "retrieval_ref": "turn1210view1",
+      "result": "Seulement trois lignes retournées, aucun texte témoin exploitable.",
+      "candidates": 0
+    },
+    {
+      "source_url": "https://obradinn.fandom.com/wiki/Boatman",
+      "retrieval_ref": "turn1213view0",
+      "result": "402 Payment Required ; zéro candidat, pas de contournement.",
+      "candidates": 0
+    },
+    {
+      "source_url": "https://villains.fandom.com/wiki/Lobster_Cop",
+      "retrieval_ref": "turn1215view1",
+      "result": "402 Payment Required ; zéro candidat, pas de contournement.",
+      "candidates": 0
     }
   ],
   "source_decisions": [
@@ -902,6 +937,30 @@
         "https://blog.playstation.com/?p=218498"
       ],
       "decision": "La première URL déduite du titre était incorrecte et inaccessible (turn1171view1). URL exacte retrouvée par recherche puis page consultée (turn1173view0), sans contournement du Q&A de septembre reporté."
+    },
+    {
+      "source_url": "https://www.semana.com/nacion/articulo/entrevista-a-alejandro-riano-en-su-papel-de-juanpis-gonzalez/633731/",
+      "retrieval_ref": "turn1204view1",
+      "decision": "Aucun extrait ingéré : interdiction explicite de reproduction et traduction sans autorisation écrite, L241.",
+      "candidates": 0
+    },
+    {
+      "source_url": "https://www.elpais.com.uy/tvshow/teatro/jorge-maronna-nuestros-textos-son-muy-buenos-mas-alla-del-actor-que-los-diga",
+      "retrieval_ref": "turn1206view0",
+      "decision": "Notice explicite Contenido Exclusivo / réservé aux abonnés. Aucun extrait ingéré malgré du texte exposé par l’outil ; aucun contournement.",
+      "candidates": 0
+    },
+    {
+      "source_url": "https://downloads.bbc.co.uk/writersroom/scripts/Detectorists-S2-Ep2-Shooting-Script.pdf",
+      "retrieval_ref": "turn1211view0",
+      "decision": "Page de garde PRIVATE AND CONFIDENTIAL / not to be copied and redistributed. Aucun extrait ingéré.",
+      "candidates": 0
+    },
+    {
+      "source_url": "https://shapes.inc/fandom/spiritfarer/quotes",
+      "retrieval_ref": "turn1214search0",
+      "decision": "Piste non retenue : page de personnages IA présentant une formule thématique comme parole d’une protagoniste muette ; aucune preuve de dialogue original.",
+      "candidates": 0
     }
   ]
 }

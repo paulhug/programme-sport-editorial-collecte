@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "shmuplations-chibirobo-2005",
+    "url": "https://shmuplations.com/chibirobo/",
+    "title": "Chibi-Robo! — 2005 Developer Interview, traduction shmuplations",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:17:12.087876Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1215view0",
+    "note": "Traduction anglaise publiée le 20 janvier 2026 d’un entretien du Happy Book, supplément Nintendo Dream de septembre 2005 ; original japonais non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ffa53ac3ed6614a79cfd355a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffa53ac3ed6614a79cfd355a/text_witness",
+      "excerpt_sha256": "23c496144816c8f72b29ed97fc90d527df1acab5de204b822e02b03078ca108a"
+    },
+    {
+      "candidate_id": "w2-e237bfe48a0d5d3d09a14aa7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e237bfe48a0d5d3d09a14aa7/text_witness",
+      "excerpt_sha256": "30a6dea0597543a3eba21e3cfb071c857a91e09a5155bc5be6ce0601c7396cd8"
+    },
+    {
+      "candidate_id": "w2-f2b08d3676c16adbf49727dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2b08d3676c16adbf49727dc/text_witness",
+      "excerpt_sha256": "e33b6ce39772bc84be5efc71137ed3b567c305bef4fbe3f8216fe44429ec3f66"
+    }
+  ]
+}

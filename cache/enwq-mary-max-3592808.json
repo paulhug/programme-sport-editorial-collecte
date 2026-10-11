@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "enwq-mary-max-3592808",
+    "url": "https://en.wikiquote.org/wiki/Mary_and_Max",
+    "title": "Mary and Max — Wikiquote EN",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:09:59.617991Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1198view1",
+    "note": "Révision 3592808 ; graphie du personnage Horovitz en titre, Horowitz dans la distribution : variation conservée en note."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-21ec9d5ff434ad1fe754d5b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-21ec9d5ff434ad1fe754d5b2/text_witness",
+      "excerpt_sha256": "f25cb406017caadae9082081ff82bdd9f4fe913f3744348442cbd940bf83e289"
+    },
+    {
+      "candidate_id": "w2-4a3dcac3395669173afbb7e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a3dcac3395669173afbb7e9/text_witness",
+      "excerpt_sha256": "1644dc5e10c6a6428930dd712553b27edabed405263cf55b0a89189422f30de6"
+    }
+  ]
+}

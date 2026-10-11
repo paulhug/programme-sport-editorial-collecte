@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "ruwq-smeshariki",
+    "url": "https://ru.wikiquote.org/wiki/%D0%A1%D0%BC%D0%B5%D1%88%D0%B0%D1%80%D0%B8%D0%BA%D0%B8",
+    "title": "Смешарики — Викицитатник",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:11:03.562691Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1201view0",
+    "note": "Dates des épisodes non établies ; lancement de la série en 2004 indiqué, sans datation automatique des citations."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3cec19acd45dd6b7ea4c85a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3cec19acd45dd6b7ea4c85a1/text_witness",
+      "excerpt_sha256": "c612b5038d2659f0426e4b564c4b47644093823cda5254e3ea8a3ca008c3e502"
+    },
+    {
+      "candidate_id": "w2-2eb41a0e8db9af4bc92f21ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2eb41a0e8db9af4bc92f21ff/text_witness",
+      "excerpt_sha256": "4e5e43be0d345b5256cd213570787ffbf06cb01c8db2e99e95fac87562e4bbfc"
+    },
+    {
+      "candidate_id": "w2-1e8f9a93be0644d57c3b21ab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e8f9a93be0644d57c3b21ab/text_witness",
+      "excerpt_sha256": "f9478710c189de725f2e602c0ca963999563955e900bdc0deff3bbb7ed11f3a9"
+    }
+  ]
+}

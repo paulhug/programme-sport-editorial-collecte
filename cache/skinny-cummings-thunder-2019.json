@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "skinny-cummings-thunder-2019",
+    "url": "https://www.theskinny.co.uk/film/interviews/jim-cummings-on-thunder-road-jesus-christ-im-crying-the-whole-time",
+    "title": "Jim Cummings on Thunder Road — The Skinny",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:15:06.045107Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1206view1",
+    "note": "Entretien écrit de Jamie Dunn, 31 mai 2019. La réplique de fiction est citée par son auteur dans cet entretien, sans contrôle du film."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-421190211ea1a4aa8886a699",
+      "excerpt_pointer": "data/candidates.jsonl#w2-421190211ea1a4aa8886a699/text_witness",
+      "excerpt_sha256": "bec21c250c7ae56fea57510136f2f0cc8fb05640c4a19dbe3869cbbb9780944f"
+    },
+    {
+      "candidate_id": "w2-37e599b51833bfef6489f721",
+      "excerpt_pointer": "data/candidates.jsonl#w2-37e599b51833bfef6489f721/text_witness",
+      "excerpt_sha256": "2b333caca36d58cafef060db1a1993e65a89dc87df646090846e367bc5d42976"
+    }
+  ]
+}
