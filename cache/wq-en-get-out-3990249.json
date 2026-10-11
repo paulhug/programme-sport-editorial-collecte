@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-get-out-3990249",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3990249",
+    "title": "Get Out",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:35:00Z",
+    "revision": "oldid 3990249",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot783"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-96451e67a0a183f9bf495e9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-96451e67a0a183f9bf495e9b/text_witness",
+      "excerpt_sha256": "92dfee6d70f693adf4ac458b853e1a049cb754e5b762915473871cb8c75d4e88"
+    },
+    {
+      "candidate_id": "w2-d0c696eb575e8c5376235080",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0c696eb575e8c5376235080/text_witness",
+      "excerpt_sha256": "b6fb5fadcd0e2f4b42fac58533ecb90596ec570564337397d91b93a03c8854c9"
+    }
+  ]
+}

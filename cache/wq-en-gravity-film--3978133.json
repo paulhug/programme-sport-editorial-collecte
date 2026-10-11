@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-gravity-film--3978133",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3978133",
+    "title": "Gravity (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:35:00Z",
+    "revision": "oldid 3978133",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot783"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4446edd431d66eacd78bfd00",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4446edd431d66eacd78bfd00/text_witness",
+      "excerpt_sha256": "e02af40198c30911ee350ff01ccd2ddd642dfd6df4a3891a303b48aecd0b1873"
+    }
+  ]
+}

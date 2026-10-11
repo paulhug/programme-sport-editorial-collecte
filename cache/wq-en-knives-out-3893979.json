@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-knives-out-3893979",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3893979",
+    "title": "Knives Out",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:35:00Z",
+    "revision": "oldid 3893979",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot783"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-640123229a6856e94570732a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-640123229a6856e94570732a/text_witness",
+      "excerpt_sha256": "e683594420de459f5873ac50bb41844547d685fa9d9ea863b8ac85be9f87af7f"
+    }
+  ]
+}

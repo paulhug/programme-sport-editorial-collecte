@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-lady-bird-film--4002590",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4002590",
+    "title": "Lady Bird (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:35:00Z",
+    "revision": "oldid 4002590",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot783"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8bf4be1f4b437e02093c5f04",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8bf4be1f4b437e02093c5f04/text_witness",
+      "excerpt_sha256": "fca3607c3ebf95eb15788b6eff0f82e0e6653d3d42fa8b50a95159f71c4c35d1"
+    }
+  ]
+}

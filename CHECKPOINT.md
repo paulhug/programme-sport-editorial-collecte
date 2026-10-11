@@ -135,6 +135,9 @@ Comparaison hors Wikiquote, lot 781, fiches non réécrites. *Whiplash* : la cha
 
 Lot 782 : 7 citations, 3 sources nouvelles, 0 rejet. *Moneyball* (19), *Amélie* (21, français, pas de traduction), *The Martian* (25). Comparaison : « Adapt or die » et « I asked you to do three » concordent (Forbes, IMDb). « 51 » est en toutes lettres chez IMDb et Clip.cafe. « Les temps sont durs pour les rêveurs » : un relevé audio enchaîne avec « Bon alors, Eva », attribution non tranchée. « ne seraient » : Le Parisien écrit « ne sont ». « Let's make NASA proud » : IMDb, même phrase, Melissa Lewis. « why we fly » : seulement quotes.net, source faible. Témoins Wikiquote inchangés. `verify` : 3 142. Tests : 18, OK. Prochain lot : 783.
 
+Lot 783 : 9 citations, 6 sources nouvelles, 0 rejet. *Blade Runner 2049* (24), *Get Out* (14), *Lady Bird* (15), *Juno* (3), *Knives Out* (7), *Gravity* (3). Comparaison, témoins inchangés. « got to be a stranger » et « Don't lie, it's rude » : IMDb. « You must be special » : Clip.cafe omet parfois « You ». Sunken Place : Looper et SparkNotes disent Missy ; SparkNotes ajoute une virgule ; la page ouverte en fait une légende. *Lady Bird* : le trailer EW ajoute « at least » et « where writers live in the woods ». *Juno* : le script dit « Thundercats are go! », sans O étirés. *Knives Out* : Clip.cafe « mistruthin' », Slate « mistruthing ». « I hate space » : wiki du film, Ryan Stone. « Do they know I'm black » : pas de seconde source ouverte. Traductions de travail. `verify` : 3 151. Tests : 18, OK. Prochain lot : 784.
+
+
 
 
 

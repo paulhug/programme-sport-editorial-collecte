@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-juno-film--3938216",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3938216",
+    "title": "Juno (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:35:00Z",
+    "revision": "oldid 3938216",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot783"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4131cdbb6a062512d07ca098",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4131cdbb6a062512d07ca098/text_witness",
+      "excerpt_sha256": "d21daa4d55b25f7570717e203876c55923de33d9d7d91931f39e2828afb1c5ca"
+    }
+  ]
+}
