@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-it-canti-leopardi-donati-xii-l-infinito-3796281",
+    "url": "https://it.wikisource.org/w/index.php?oldid=3796281",
+    "title": "Canti (Leopardi - Donati)/XII. L'infinito — Wikisource (it), oldid 3796281",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 3796281",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6bd78a4b37033a9cb8f244ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6bd78a4b37033a9cb8f244ff/text_witness",
+      "excerpt_sha256": "d91f0f59f2885b3e6e8bbd2ebcbeaffeb459c602f8d166dc0a9bee0c991bc2ce"
+    }
+  ]
+}

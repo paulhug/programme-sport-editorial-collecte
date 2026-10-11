@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-excursions-1863-thoreau-natural-history-of-massachusetts-8883527",
+    "url": "https://en.wikisource.org/w/index.php?oldid=8883527",
+    "title": "Excursions (1863) Thoreau/Natural History of Massachusetts — Wikisource (en), oldid 8883527",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 8883527",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bd1fb0690fc82ae4981b2dc6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bd1fb0690fc82ae4981b2dc6/text_witness",
+      "excerpt_sha256": "15e96715c508127683dc1aa3ae93bc13c9f0bd025f88e2cd90b31840f3d2de03"
+    }
+  ]
+}

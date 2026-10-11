@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-es-oraculo-manual-y-arte-de-prudencia-aforismos-151-175-1285978",
+    "url": "https://es.wikisource.org/w/index.php?oldid=1285978",
+    "title": "Oráculo manual y arte de prudencia/Aforismos (151-175) — Wikisource (es), oldid 1285978",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 1285978",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b4377d27551e251dae1959f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4377d27551e251dae1959f3/text_witness",
+      "excerpt_sha256": "2737b81a5aa68dc95fa8c60e69d509281222b98cfc0cad094d546b7bcfa9b0a6"
+    }
+  ]
+}

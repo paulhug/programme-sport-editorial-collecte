@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-idle-thoughts-of-an-idle-fellow-on-being-in-the-blues-14247387",
+    "url": "https://en.wikisource.org/w/index.php?oldid=14247387",
+    "title": "Idle Thoughts of an Idle Fellow/On being in the blues — Wikisource (en), oldid 14247387",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 14247387",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1699c644809f611865b15065",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1699c644809f611865b15065/text_witness",
+      "excerpt_sha256": "4c21dea90d67d68608a406b5a427100c3f989d79717ce1c76c264c3aedadd1d4"
+    }
+  ]
+}

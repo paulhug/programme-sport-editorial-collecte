@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-de-ich-wei-nicht-was-soll-es-bedeuten-4635906",
+    "url": "https://de.wikisource.org/w/index.php?oldid=4635906",
+    "title": "Ich weiß nicht, was soll es bedeuten — Wikisource (de), oldid 4635906",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 4635906",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0a734fb391cf88f84235d3af",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0a734fb391cf88f84235d3af/text_witness",
+      "excerpt_sha256": "53d0e59115eaee4c16cd9bc38500811d62eae5130b98006c20dadd732c653b88"
+    }
+  ]
+}

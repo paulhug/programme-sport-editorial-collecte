@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-lingenu-chapitre-xiii-12771011",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=12771011",
+    "title": "L’Ingénu/Chapitre XIII — Wikisource (fr), oldid 12771011",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 12771011",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b3cba0091bb7cc582122c87b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3cba0091bb7cc582122c87b/text_witness",
+      "excerpt_sha256": "9c9130f9e27b020f97a537d48aa6e7835bd0165828de949d8cc47732337dd6b8"
+    }
+  ]
+}

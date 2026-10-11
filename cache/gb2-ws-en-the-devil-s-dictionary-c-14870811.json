@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-devil-s-dictionary-c-14870811",
+    "url": "https://en.wikisource.org/w/index.php?oldid=14870811",
+    "title": "The Devil's Dictionary/C — Wikisource (en), oldid 14870811",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 14870811",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a6960684b2863b97877ef27d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6960684b2863b97877ef27d/text_witness",
+      "excerpt_sha256": "54279009f2a2a62e80134a209b01398db3b881179a57d755e0f5cde0d2cbc2d0"
+    }
+  ]
+}

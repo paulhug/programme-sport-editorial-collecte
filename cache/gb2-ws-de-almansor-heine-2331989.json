@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-de-almansor-heine-2331989",
+    "url": "https://de.wikisource.org/w/index.php?oldid=2331989",
+    "title": "Almansor (Heine) — Wikisource (de), oldid 2331989",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 2331989",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3adbef111557343a33037efc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3adbef111557343a33037efc/text_witness",
+      "excerpt_sha256": "a4aadb4efa625a069e3f7673c22a92832589991b4043f33f88e1b23d9abb028d"
+    }
+  ]
+}

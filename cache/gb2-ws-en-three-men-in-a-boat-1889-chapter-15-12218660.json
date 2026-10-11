@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-three-men-in-a-boat-1889-chapter-15-12218660",
+    "url": "https://en.wikisource.org/w/index.php?oldid=12218660",
+    "title": "Three Men in a Boat (1889)/Chapter 15 — Wikisource (en), oldid 12218660",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 12218660",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3a17c57c947b305174fce325",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3a17c57c947b305174fce325/text_witness",
+      "excerpt_sha256": "da25b4315268add15c8febb0862180a26617c04f176abe4cdce25cafc219b3b9"
+    }
+  ]
+}

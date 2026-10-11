@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-es-el-criticon-tercera-parte-crisi-ix-1400105",
+    "url": "https://es.wikisource.org/w/index.php?oldid=1400105",
+    "title": "El Criticón (Tercera parte)/Crisi IX — Wikisource (es), oldid 1400105",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 1400105",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9a1f1a54373f638633bfc569",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a1f1a54373f638633bfc569/text_witness",
+      "excerpt_sha256": "864e81f225f5e5d3a2e4491d84ef7d88ec3909e63bc25a59c1b7dcf54bd6f819"
+    }
+  ]
+}

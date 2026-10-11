@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-it-dell-arte-della-guerra-libro-settimo-3683473",
+    "url": "https://it.wikisource.org/w/index.php?oldid=3683473",
+    "title": "Dell'arte della guerra/Libro settimo — Wikisource (it), oldid 3683473",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 3683473",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3f5f7fa4dacd8d79414724f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f5f7fa4dacd8d79414724f7/text_witness",
+      "excerpt_sha256": "bf6bcd5a7dd4f175a68c1426d32219604fcb5d316be8f7c226bd7369db63f392"
+    }
+  ]
+}

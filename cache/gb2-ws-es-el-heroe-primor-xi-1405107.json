@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-es-el-heroe-primor-xi-1405107",
+    "url": "https://es.wikisource.org/w/index.php?oldid=1405107",
+    "title": "El héroe/Primor XI — Wikisource (es), oldid 1405107",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 1405107",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9fcf2aa4cfc4af192d1ac85f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9fcf2aa4cfc4af192d1ac85f/text_witness",
+      "excerpt_sha256": "cb2f02155677988eb383de73c0a18ffd6977eb9ee8c1d2ece5e7146efae7aa69"
+    }
+  ]
+}

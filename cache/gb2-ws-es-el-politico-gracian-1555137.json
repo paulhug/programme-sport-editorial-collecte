@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-es-el-politico-gracian-1555137",
+    "url": "https://es.wikisource.org/w/index.php?oldid=1555137",
+    "title": "El político (Gracián) — Wikisource (es), oldid 1555137",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 1555137",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-061caed3fee56f5abf7d734e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-061caed3fee56f5abf7d734e/text_witness",
+      "excerpt_sha256": "05eb2eaf47a4ba9b62a1cc2cd8d54c14ffa494f7fa89d54efcae4c7b48fcec0b"
+    }
+  ]
+}

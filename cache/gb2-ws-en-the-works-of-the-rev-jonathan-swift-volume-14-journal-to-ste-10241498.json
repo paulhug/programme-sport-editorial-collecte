@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-works-of-the-rev-jonathan-swift-volume-14-journal-to-ste-10241498",
+    "url": "https://en.wikisource.org/w/index.php?oldid=10241498",
+    "title": "The Works of the Rev. Jonathan Swift/Volume 14/Journal to Stella – Letter 15 — Wikisource (en), oldid 10241498",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 10241498",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f1c0e455596adc513a82d484",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f1c0e455596adc513a82d484/text_witness",
+      "excerpt_sha256": "7fe62a4224b847ea432f329112c9995492d458fc4cd2e41d56522f538b698cab"
+    }
+  ]
+}

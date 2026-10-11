@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-works-of-the-rev-jonathan-swift-volume-9-the-drapiers-le-10241449",
+    "url": "https://en.wikisource.org/w/index.php?oldid=10241449",
+    "title": "The Works of the Rev. Jonathan Swift/Volume 9/The Drapier’s Letters 4 — Wikisource (en), oldid 10241449",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 10241449",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-07ac2fc5f756ddf49f5791c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07ac2fc5f756ddf49f5791c9/text_witness",
+      "excerpt_sha256": "12cce0f44cc48337b2f2be4a3cd5fc4f528a59fdb195f6c0cabfeb3878dc6ca0"
+    }
+  ]
+}

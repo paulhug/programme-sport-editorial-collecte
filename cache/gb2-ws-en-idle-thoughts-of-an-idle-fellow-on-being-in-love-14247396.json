@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-idle-thoughts-of-an-idle-fellow-on-being-in-love-14247396",
+    "url": "https://en.wikisource.org/w/index.php?oldid=14247396",
+    "title": "Idle Thoughts of an Idle Fellow/On being in love — Wikisource (en), oldid 14247396",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 14247396",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-823bec83848c9e03b343da00",
+      "excerpt_pointer": "data/candidates.jsonl#w2-823bec83848c9e03b343da00/text_witness",
+      "excerpt_sha256": "2ac76413919d11644c463c700a84f155214a5f59261e184be902cfa629f901cc"
+    }
+  ]
+}

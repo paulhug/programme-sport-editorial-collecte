@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-rambler-2-13904568",
+    "url": "https://en.wikisource.org/w/index.php?oldid=13904568",
+    "title": "The Rambler/2 — Wikisource (en), oldid 13904568",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 13904568",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9cc07c865b29d2937b76c7d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cc07c865b29d2937b76c7d3/text_witness",
+      "excerpt_sha256": "3330adef2174dc5c7db210b867308af0104e25b55700f760c6c2328366ccc915"
+    }
+  ]
+}

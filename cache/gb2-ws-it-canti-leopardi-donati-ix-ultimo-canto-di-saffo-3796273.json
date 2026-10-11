@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-it-canti-leopardi-donati-ix-ultimo-canto-di-saffo-3796273",
+    "url": "https://it.wikisource.org/w/index.php?oldid=3796273",
+    "title": "Canti (Leopardi - Donati)/IX. Ultimo canto di Saffo — Wikisource (it), oldid 3796273",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:41:59Z",
+    "revision": "oldid 3796273",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9008"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cd602762587cc9825d7be295",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cd602762587cc9825d7be295/text_witness",
+      "excerpt_sha256": "e552708bd590bc051eb9d4fcf29ec927de4cccfe35fd8be8d10d8e9253737954"
+    }
+  ]
+}
