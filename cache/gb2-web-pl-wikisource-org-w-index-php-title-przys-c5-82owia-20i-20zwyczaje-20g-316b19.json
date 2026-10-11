@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-316b19",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Grudzie%C5%84&oldid=3007046",
+    "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Grudzień » — pl.wikisource (révision 3007046)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "oldid 3007046",
+    "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-154128ca081d1178d9c07116",
+      "excerpt_pointer": "data/candidates.jsonl#w2-154128ca081d1178d9c07116/text_witness",
+      "excerpt_sha256": "5d5d5221937f8bc057551bb9b96b00d18d047ba1b5636e7f83a4dc2fcbbdb1a3"
+    },
+    {
+      "candidate_id": "w2-bb9dd56ce79866341135f5d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb9dd56ce79866341135f5d2/text_witness",
+      "excerpt_sha256": "8d7d39d36639b8d4007f0b2973ecd38dcdcc546f742eeb03be7c25b524295cca"
+    }
+  ]
+}

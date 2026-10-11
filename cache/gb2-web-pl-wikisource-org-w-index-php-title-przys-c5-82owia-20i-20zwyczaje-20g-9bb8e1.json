@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-9bb8e1",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Czerwiec&oldid=2857012",
+    "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Czerwiec » — pl.wikisource (révision 2857012)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "oldid 2857012",
+    "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-34d42a67f39ec6a7559300aa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-34d42a67f39ec6a7559300aa/text_witness",
+      "excerpt_sha256": "61801d00042e84c388437d4de9ff819eaa34242f435cef483e3117e2fca2bd4a"
+    },
+    {
+      "candidate_id": "w2-75bb0182e8e34ddea3a4b31d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-75bb0182e8e34ddea3a4b31d/text_witness",
+      "excerpt_sha256": "59169f6d45538d108075e3043f87462429c4fc10b379d8d71e358c77bf9ebf0b"
+    }
+  ]
+}

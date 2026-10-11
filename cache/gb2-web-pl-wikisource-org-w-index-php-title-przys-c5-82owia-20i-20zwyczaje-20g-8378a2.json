@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-8378a2",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Sierpie%C5%84&oldid=2857016",
+    "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Sierpień » — pl.wikisource (révision 2857016)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "oldid 2857016",
+    "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f964444fb3ca6ca74b8c596d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f964444fb3ca6ca74b8c596d/text_witness",
+      "excerpt_sha256": "d8aec8c80545ee5aae94765e6b248c7a53768ffde023a6cafebfdf212dad1aaa"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-11265-xml-5c6773",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-11265.xml",
+    "title": "Charles Darwin, lettre « To G. J. Romanes [1 and 2 December 1877] » (DCP-LETT-11265) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-de0699a3e0db90a03e1d9b01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de0699a3e0db90a03e1d9b01/text_witness",
+      "excerpt_sha256": "dec6cf7143f9a939c2c6f0826c642ded835039c8bc7e029bec2989b763a9d6d9"
+    }
+  ]
+}

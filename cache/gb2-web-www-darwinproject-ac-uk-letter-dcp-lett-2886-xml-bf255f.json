@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2886-xml-bf255f",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-2886.xml",
+    "title": "Charles Darwin, lettre « To J. D. Hooker 31 [August 1860] » (DCP-LETT-2886) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-95d0d82c03cbda00d535a740",
+      "excerpt_pointer": "data/candidates.jsonl#w2-95d0d82c03cbda00d535a740/text_witness",
+      "excerpt_sha256": "2a5c088220f1c7bba9b04c53c1ae8e77e5c830feeb1b169864e62a40cde6cac6"
+    }
+  ]
+}

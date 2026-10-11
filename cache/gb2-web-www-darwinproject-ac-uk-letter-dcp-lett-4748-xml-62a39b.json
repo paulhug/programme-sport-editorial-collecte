@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4748-xml-62a39b",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-4748.xml",
+    "title": "Charles Darwin, lettre « To J. D. Hooker 19 January [1865] » (DCP-LETT-4748) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7d5295f1fdb3515034151377",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7d5295f1fdb3515034151377/text_witness",
+      "excerpt_sha256": "04b8fbab2977f602cc6df7895b7bf220d4252a459a694d068af37448e2066ea9"
+    }
+  ]
+}

@@ -1,0 +1,1385 @@
+{
+ "lot": "9027",
+ "sources": [
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-1174-xml-b5e938",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-1174.xml",
+   "title": "Charles Darwin, lettre « To J. D. Hooker 10 May 1848 » (DCP-LETT-1174) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-1215-xml-661110",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-1215.xml",
+   "title": "Charles Darwin, lettre « To Hugh Edwin Strickland 29 January [1849] » (DCP-LETT-1215) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-1678-xml-050392",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-1678.xml",
+   "title": "Charles Darwin, lettre « To W. D. Fox 7 May [1855] » (DCP-LETT-1678) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2466-xml-dfa6d7",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-2466.xml",
+   "title": "Charles Darwin, lettre « To T. H. Huxley 2 June [1859] » (DCP-LETT-2466) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2704-xml-61ce65",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-2704.xml",
+   "title": "Charles Darwin, lettre « To Asa Gray 18 February [1860] » (DCP-LETT-2704) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2886-xml-bf255f",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-2886.xml",
+   "title": "Charles Darwin, lettre « To J. D. Hooker 31 [August 1860] » (DCP-LETT-2886) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-3541-xml-5ce964",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-3541.xml",
+   "title": "Charles Darwin, lettre « To J. D. Hooker 9 May [1862] » (DCP-LETT-3541) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-3805-xml-9d3787",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-3805.xml",
+   "title": "Charles Darwin, lettre « To John Scott 12 November [1862] » (DCP-LETT-3805) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4065-xml-91968b",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-4065.xml",
+   "title": "Charles Darwin, lettre « To J. D. Hooker [29 March 1863] » (DCP-LETT-4065) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4148-xml-5460d3",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-4148.xml",
+   "title": "Charles Darwin, lettre « To J. D. Hooker [9 May 1863] » (DCP-LETT-4148) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4517-xml-5cbebe",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-4517.xml",
+   "title": "Charles Darwin, lettre « To J. D. Hooker 2 June [1864] » (DCP-LETT-4517) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4748-xml-62a39b",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-4748.xml",
+   "title": "Charles Darwin, lettre « To J. D. Hooker 19 January [1865] » (DCP-LETT-4748) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-5384-xml-858850",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-5384.xml",
+   "title": "Charles Darwin, lettre « To John Murray 31 January [1867] » (DCP-LETT-5384) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-6985-xml-272202",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-6985.xml",
+   "title": "Charles Darwin, lettre « To J. D. Hooker 13 November [1869] » (DCP-LETT-6985) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-6706-xml-bc5eab",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-6706.xml",
+   "title": "Charles Darwin, lettre « To A. R. Wallace 14 April 1869 » (DCP-LETT-6706) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-9613-xml-ebdb7c",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-9613.xml",
+   "title": "Charles Darwin, lettre « To J. D. Hooker 30 August [1874] » (DCP-LETT-9613) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-10561-xml-3c9686",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-10561.xml",
+   "title": "Charles Darwin, lettre « To G. H. Darwin 13 July [1876] » (DCP-LETT-10561) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-11265-xml-5c6773",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-11265.xml",
+   "title": "Charles Darwin, lettre « To G. J. Romanes [1 and 2 December 1877] » (DCP-LETT-11265) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-12602-xml-2369d4",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-12602.xml",
+   "title": "Charles Darwin, lettre « To James Torbitt 9 May 1880 » (DCP-LETT-12602) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-13251-xml-786b8d",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-13251.xml",
+   "title": "Charles Darwin, lettre « To C. G. Semper 19 July 1881 » (DCP-LETT-13251) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-13682-xml-40e429",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-13682.xml",
+   "title": "Charles Darwin, lettre « To Lawson Tait 13 February 1882 » (DCP-LETT-13682) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-13754-xml-36db15",
+   "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-13754.xml",
+   "title": "Charles Darwin, lettre « To Henry Groves 3 April 1882 » (DCP-LETT-13754) — Darwin Correspondence Project, université de Cambridge",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-9bb8e1",
+   "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Czerwiec&oldid=2857012",
+   "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Czerwiec » — pl.wikisource (révision 2857012)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "oldid 2857012",
+   "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-8378a2",
+   "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Sierpie%C5%84&oldid=2857016",
+   "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Sierpień » — pl.wikisource (révision 2857016)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "oldid 2857016",
+   "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-316b19",
+   "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Grudzie%C5%84&oldid=3007046",
+   "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Grudzień » — pl.wikisource (révision 3007046)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:46:20Z",
+   "revision": "oldid 3007046",
+   "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-1174-xml-b5e938",
+   "locator": "Charles Darwin, lettre « To J. D. Hooker 10 May 1848 » (DCP- | But I don’t care what you say, my species theory i",
+   "text_witness": "But I don’t care what you say, my species theory is all gospel.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Mais je me moque de ce que vous dites : ma théorie des espèces est parole d’évangile.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To J. D. Hooker 10 May 1848",
+    "year": 1848,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-1174",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-1215-xml-661110",
+   "locator": "Charles Darwin, lettre « To Hugh Edwin Strickland 29 January | the greatest curse to natural History",
+   "text_witness": "the greatest curse to natural History",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "la pire malédiction de l’histoire naturelle",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To Hugh Edwin Strickland 29 January [1849]",
+    "year": 1849,
+    "medium": "lettre"
+   },
+   "context_fr": "À propos de la nomenclature zoologique et des priorités de noms.",
+   "reference": "Darwin Correspondence Project, DCP-LETT-1215",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-1678-xml-050392",
+   "locator": "Charles Darwin, lettre « To W. D. Fox 7 May [1855] » (DCP-LE | all nature is perverse & will not do as I wish it",
+   "text_witness": "all nature is perverse & will not do as I wish it",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "toute la nature est perverse et ne veut pas faire ce que je souhaite",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To W. D. Fox 7 May [1855]",
+    "year": 1855,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-1678",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2466-xml-dfa6d7",
+   "locator": "Charles Darwin, lettre « To T. H. Huxley 2 June [1859] » (DC | a mere rag of an hypothesis with as many flaws & h",
+   "text_witness": "a mere rag of an hypothesis with as many flaws & holes as sound parts.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "un simple chiffon d’hypothèse, avec autant de défauts et de trous que de parties saines.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To T. H. Huxley 2 June [1859]",
+    "year": 1859,
+    "medium": "lettre"
+   },
+   "context_fr": "Il parle de sa propre théorie, avant la parution de l’Origine.",
+   "reference": "Darwin Correspondence Project, DCP-LETT-2466",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2704-xml-61ce65",
+   "locator": "Charles Darwin, lettre « To Asa Gray 18 February [1860] » (D | It seems to me that an hypothesis is developed int",
+   "text_witness": "It seems to me that an hypothesis is developed into a theory solely by explaining an ample lot of facts.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Il me semble qu’une hypothèse ne devient théorie qu’en expliquant une ample quantité de faits.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To Asa Gray 18 February [1860]",
+    "year": 1860,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-2704",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2886-xml-bf255f",
+   "locator": "Charles Darwin, lettre « To J. D. Hooker 31 [August 1860] »  | The leaves are first rate chemists",
+   "text_witness": "The leaves are first rate chemists",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Les feuilles sont des chimistes de premier ordre",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To J. D. Hooker 31 [August 1860]",
+    "year": 1860,
+    "medium": "lettre"
+   },
+   "context_fr": "À propos de la drosera (plante carnivore).",
+   "reference": "Darwin Correspondence Project, DCP-LETT-2886",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-3541-xml-5ce964",
+   "locator": "Charles Darwin, lettre « To J. D. Hooker 9 May [1862] » (DCP | I will swear that the mundane glacial period is as",
+   "text_witness": "I will swear that the mundane glacial period is as true as gospel",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je jurerais que la période glaciaire mondiale est aussi vraie que l’Évangile",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To J. D. Hooker 9 May [1862]",
+    "year": 1862,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-3541",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-3805-xml-9d3787",
+   "locator": "Charles Darwin, lettre « To John Scott 12 November [1862] »  | Botany is a new subject to me",
+   "text_witness": "Botany is a new subject to me",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "La botanique est un sujet nouveau pour moi",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To John Scott 12 November [1862]",
+    "year": 1862,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-3805",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4065-xml-91968b",
+   "locator": "Charles Darwin, lettre « To J. D. Hooker [29 March 1863] » ( | It is mere rubbish thinking, at present, of origin",
+   "text_witness": "It is mere rubbish thinking, at present, of origin of life; one might as well think of origin of matter.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Il est absurde, pour l’instant, de réfléchir à l’origine de la vie ; autant réfléchir à l’origine de la matière.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To J. D. Hooker [29 March 1863]",
+    "year": 1863,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-4065",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4148-xml-5460d3",
+   "locator": "Charles Darwin, lettre « To J. D. Hooker [9 May 1863] » (DCP | a scientific man had better be trampled in dirt th",
+   "text_witness": "a scientific man had better be trampled in dirt than squabble",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "un homme de science ferait mieux de se laisser piétiner dans la boue que de se chamailler",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To J. D. Hooker [9 May 1863]",
+    "year": 1863,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-4148",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4517-xml-5cbebe",
+   "locator": "Charles Darwin, lettre « To J. D. Hooker 2 June [1864] » (DC | I want it fearfully for it is a leaf climber & the",
+   "text_witness": "I want it fearfully for it is a leaf climber & therefore sacred",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "J’en ai terriblement besoin, car c’est une plante grimpante à feuilles, donc sacrée",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To J. D. Hooker 2 June [1864]",
+    "year": 1864,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-4517",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4748-xml-62a39b",
+   "locator": "Charles Darwin, lettre « To J. D. Hooker 19 January [1865] » | I loathe the whole subject like tartar-emetic",
+   "text_witness": "I loathe the whole subject like tartar-emetic",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "j’ai tout le sujet en horreur, comme l’émétique",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To J. D. Hooker 19 January [1865]",
+    "year": 1865,
+    "medium": "lettre"
+   },
+   "context_fr": "En corrigeant ses épreuves.",
+   "reference": "Darwin Correspondence Project, DCP-LETT-4748",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-5384-xml-858850",
+   "locator": "Charles Darwin, lettre « To John Murray 31 January [1867] »  | I suppose abuse is as good as praise for selling a",
+   "text_witness": "I suppose abuse is as good as praise for selling a Book",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "je suppose que l’injure vaut l’éloge pour faire vendre un livre",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To John Murray 31 January [1867]",
+    "year": 1867,
+    "medium": "lettre"
+   },
+   "context_fr": "À son éditeur John Murray, à propos du chapitre sur l’homme.",
+   "reference": "Darwin Correspondence Project, DCP-LETT-5384",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-6985-xml-272202",
+   "locator": "Charles Darwin, lettre « To J. D. Hooker 13 November [1869]  | I am weary of everlasting males & females, cocks &",
+   "text_witness": "I am weary of everlasting males & females, cocks & hens.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je suis las des éternels mâles et femelles, coqs et poules.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To J. D. Hooker 13 November [1869]",
+    "year": 1869,
+    "medium": "lettre"
+   },
+   "context_fr": "Pendant la rédaction de « La Filiation de l’homme ».",
+   "reference": "Darwin Correspondence Project, DCP-LETT-6985",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-6706-xml-bc5eab",
+   "locator": "Charles Darwin, lettre « To A. R. Wallace 14 April 1869 » (D | you are the only man I ever heard of who persisten",
+   "text_witness": "you are the only man I ever heard of who persistently does himself an injustice & never demands justice",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "vous êtes le seul homme dont j’aie entendu parler qui se fasse constamment injustice sans jamais réclamer justice",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To A. R. Wallace 14 April 1869",
+    "year": 1869,
+    "medium": "lettre"
+   },
+   "context_fr": "À Alfred Russel Wallace.",
+   "reference": "Darwin Correspondence Project, DCP-LETT-6706",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-9613-xml-ebdb7c",
+   "locator": "Charles Darwin, lettre « To J. D. Hooker 30 August [1874] »  | The negative work takes five times more time than ",
+   "text_witness": "The negative work takes five times more time than the positive",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Le travail négatif prend cinq fois plus de temps que le positif",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To J. D. Hooker 30 August [1874]",
+    "year": 1874,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-9613",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-10561-xml-3c9686",
+   "locator": "Charles Darwin, lettre « To G. H. Darwin 13 July [1876] » (D | Oh Lord what a set of sons I have, all doing wonde",
+   "text_witness": "Oh Lord what a set of sons I have, all doing wonders.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Seigneur, quelle bande de fils j’ai, qui font tous merveille.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To G. H. Darwin 13 July [1876]",
+    "year": 1876,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-10561",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "TENDER",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-11265-xml-5c6773",
+   "locator": "Charles Darwin, lettre « To G. J. Romanes [1 and 2 December  | it is dogged as does it",
+   "text_witness": "it is dogged as does it",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "c’est l’obstination qui paie",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To G. J. Romanes [1 and 2 December 1877]",
+    "year": 1877,
+    "medium": "lettre"
+   },
+   "context_fr": "Darwin reprend une formule d’un roman d’Anthony Trollope et en fait la devise du travail scientifique.",
+   "reference": "Darwin Correspondence Project, DCP-LETT-11265",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-12602-xml-2369d4",
+   "locator": "Charles Darwin, lettre « To James Torbitt 9 May 1880 » (DCP- | as far as I can see political men care only about ",
+   "text_witness": "as far as I can see political men care only about their party quarrels",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Autant que je puisse voir, les hommes politiques ne se soucient que de leurs querelles de parti",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To James Torbitt 9 May 1880",
+    "year": 1880,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-12602",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-13251-xml-786b8d",
+   "locator": "Charles Darwin, lettre « To C. G. Semper 19 July 1881 » (DCP | controversy does no good at all.",
+   "text_witness": "controversy does no good at all.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "la controverse ne fait aucun bien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To C. G. Semper 19 July 1881",
+    "year": 1881,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-13251",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-13682-xml-40e429",
+   "locator": "Charles Darwin, lettre « To Lawson Tait 13 February 1882 » ( | I feel a very old man, & my course is nearly run",
+   "text_witness": "I feel a very old man, & my course is nearly run",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je me sens très vieux, et ma course est presque achevée",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To Lawson Tait 13 February 1882",
+    "year": 1882,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-13682",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "DARK",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-13754-xml-36db15",
+   "locator": "Charles Darwin, lettre « To Henry Groves 3 April 1882 » (DCP | I find stooping over the microscope affects my hea",
+   "text_witness": "I find stooping over the microscope affects my heart",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je trouve que me pencher sur le microscope affecte mon cœur",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "Lettre de Darwin, To Henry Groves 3 April 1882",
+    "year": 1882,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Darwin Correspondence Project, DCP-LETT-13754",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : édition critique en ligne du Darwin Correspondence Project (transcription d’après manuscrit) ; manuscrit non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCE",
+    "CORRESPONDANCE"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-9bb8e1",
+   "locator": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarski | Od świętego Medarda, Czterdzieści dni szarga.",
+   "text_witness": "Od świętego Medarda, Czterdzieści dni szarga.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Depuis la Saint-Médard, quarante jours de gâchis.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe météorologique polonais (juin), recueilli par J. I. Kraszewski",
+    "year": 1870,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Czerwiec » — pl.wikisource (révision 2857012)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource (scans sur Commons), fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Équivalent du dicton français de la Saint-Médard.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "POLOGNE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-9bb8e1",
+   "locator": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarski | Deszcz na Wita, Złe jęczmiona i złe żyta.",
+   "text_witness": "Deszcz na Wita, Złe jęczmiona i złe żyta.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Pluie à la Saint-Guy, mauvaises orges et mauvais seigles.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe agricole polonais (juin), recueilli par J. I. Kraszewski",
+    "year": 1870,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Czerwiec » — pl.wikisource (révision 2857012)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource (scans sur Commons), fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "POLOGNE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-8378a2",
+   "locator": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarski | Do świętego Palikopy, Nie twoje są w polu snopy.",
+   "text_witness": "Do świętego Palikopy, Nie twoje są w polu snopy.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Jusqu’à la Saint-Palikopa, les gerbes aux champs ne sont pas à toi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe agricole polonais (août), recueilli par J. I. Kraszewski",
+    "year": 1870,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Sierpień » — pl.wikisource (révision 2857016)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource (scans sur Commons), fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "POLOGNE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-316b19",
+   "locator": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarski | W święto Barbarki, Zdejm sanie z górki.",
+   "text_witness": "W święto Barbarki, Zdejm sanie z górki.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "À la Sainte-Barbe, descends le traîneau du grenier.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe polonais (décembre), recueilli par J. I. Kraszewski",
+    "year": 1870,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Grudzień » — pl.wikisource (révision 3007046)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource (scans sur Commons), fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "POLOGNE"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-316b19",
+   "locator": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarski | Po trawie w gody, Na Wielkanoc lody.",
+   "text_witness": "Po trawie w gody, Na Wielkanoc lody.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Herbe à Noël, glace à Pâques.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe météorologique polonais (décembre), recueilli par J. I. Kraszewski",
+    "year": 1870,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Grudzień » — pl.wikisource (révision 3007046)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource (scans sur Commons), fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "POLOGNE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2466-xml-dfa6d7",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-2466.xml",
+    "title": "Charles Darwin, lettre « To T. H. Huxley 2 June [1859] » (DCP-LETT-2466) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1efc058f42f0790f0e691312",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1efc058f42f0790f0e691312/text_witness",
+      "excerpt_sha256": "ead6f985a22fd30c0682a97f36030bdf9dc67e13377147ff565be801c81fe0f5"
+    }
+  ]
+}

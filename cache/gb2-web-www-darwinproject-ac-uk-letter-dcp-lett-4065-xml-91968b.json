@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4065-xml-91968b",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-4065.xml",
+    "title": "Charles Darwin, lettre « To J. D. Hooker [29 March 1863] » (DCP-LETT-4065) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d5e2dfebc4cb1323e65fd1f1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d5e2dfebc4cb1323e65fd1f1/text_witness",
+      "excerpt_sha256": "1649139b42400957a2447a2c2adb1f0e8229405a93e3accd686086409152d552"
+    }
+  ]
+}

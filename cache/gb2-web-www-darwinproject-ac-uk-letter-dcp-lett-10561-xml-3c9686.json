@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-10561-xml-3c9686",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-10561.xml",
+    "title": "Charles Darwin, lettre « To G. H. Darwin 13 July [1876] » (DCP-LETT-10561) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eea65622d39daa91ba983093",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eea65622d39daa91ba983093/text_witness",
+      "excerpt_sha256": "4f9f17fa3fc02bdac84d571a0d9894627723e7eca2d5749afe2d3afcf97430e7"
+    }
+  ]
+}

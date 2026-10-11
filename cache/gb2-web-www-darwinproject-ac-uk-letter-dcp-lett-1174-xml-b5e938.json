@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-1174-xml-b5e938",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-1174.xml",
+    "title": "Charles Darwin, lettre « To J. D. Hooker 10 May 1848 » (DCP-LETT-1174) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-71477476685b8fa1da76817d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71477476685b8fa1da76817d/text_witness",
+      "excerpt_sha256": "a90b41e452228553c902fb4505adbfa946d5706fc29348bebec996a416e19578"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-4517-xml-5cbebe",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-4517.xml",
+    "title": "Charles Darwin, lettre « To J. D. Hooker 2 June [1864] » (DCP-LETT-4517) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5802fa367c981bd600232336",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5802fa367c981bd600232336/text_witness",
+      "excerpt_sha256": "b4fa155b12f50deac75eddb2225000547f3b346e72b91f197277701eab843e4c"
+    }
+  ]
+}

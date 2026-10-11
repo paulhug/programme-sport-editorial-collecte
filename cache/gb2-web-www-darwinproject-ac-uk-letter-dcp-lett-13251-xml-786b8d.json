@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-13251-xml-786b8d",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-13251.xml",
+    "title": "Charles Darwin, lettre « To C. G. Semper 19 July 1881 » (DCP-LETT-13251) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-92ab1b07cfa0cadcf803bd65",
+      "excerpt_pointer": "data/candidates.jsonl#w2-92ab1b07cfa0cadcf803bd65/text_witness",
+      "excerpt_sha256": "3a5fa25ba232659098a872a30cc5846911f25da47d97f757408755a112a9ee8a"
+    }
+  ]
+}

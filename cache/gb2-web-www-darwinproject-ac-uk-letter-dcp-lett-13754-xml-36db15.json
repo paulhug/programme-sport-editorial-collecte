@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-13754-xml-36db15",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-13754.xml",
+    "title": "Charles Darwin, lettre « To Henry Groves 3 April 1882 » (DCP-LETT-13754) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7525a98f7fe942d8d39a6388",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7525a98f7fe942d8d39a6388/text_witness",
+      "excerpt_sha256": "571dfa26ca403ef4fbc30b671606953c5d9544ed1fdc74f3922f8464eb0d6d36"
+    }
+  ]
+}

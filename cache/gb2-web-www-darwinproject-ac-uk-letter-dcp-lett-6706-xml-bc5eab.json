@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-6706-xml-bc5eab",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-6706.xml",
+    "title": "Charles Darwin, lettre « To A. R. Wallace 14 April 1869 » (DCP-LETT-6706) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-004627dd88f17130b3342f5c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-004627dd88f17130b3342f5c/text_witness",
+      "excerpt_sha256": "4c9d610201eac0baf248ce725d19deb82a1ed0c4a3d82bea7b575cc3564ebdef"
+    }
+  ]
+}

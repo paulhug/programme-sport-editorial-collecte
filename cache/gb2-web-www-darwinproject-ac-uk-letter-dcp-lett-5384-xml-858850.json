@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-5384-xml-858850",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-5384.xml",
+    "title": "Charles Darwin, lettre « To John Murray 31 January [1867] » (DCP-LETT-5384) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-02c46211f2989d95c32d7f86",
+      "excerpt_pointer": "data/candidates.jsonl#w2-02c46211f2989d95c32d7f86/text_witness",
+      "excerpt_sha256": "426cde32cb29d1fded1b7e2d19abf7e883187a3d7edea8cdeae131d02eb124be"
+    }
+  ]
+}

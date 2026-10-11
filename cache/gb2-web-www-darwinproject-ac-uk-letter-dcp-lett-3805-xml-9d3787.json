@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-3805-xml-9d3787",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-3805.xml",
+    "title": "Charles Darwin, lettre « To John Scott 12 November [1862] » (DCP-LETT-3805) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-53ae40b259cd5159a507d119",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53ae40b259cd5159a507d119/text_witness",
+      "excerpt_sha256": "a77f8ea4f233668d8b06c8b5709cac82f1bbb2167471845f4b1439d1e0b201ea"
+    }
+  ]
+}

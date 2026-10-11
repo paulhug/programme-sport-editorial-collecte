@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-12602-xml-2369d4",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-12602.xml",
+    "title": "Charles Darwin, lettre « To James Torbitt 9 May 1880 » (DCP-LETT-12602) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b449e1ba228d8c44b9dccf2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b449e1ba228d8c44b9dccf2a/text_witness",
+      "excerpt_sha256": "44eb4a77a3650894b8a125ecfeb8a2b0fd24d8451857bc658b7a43757a68e1c8"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-1215-xml-661110",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-1215.xml",
+    "title": "Charles Darwin, lettre « To Hugh Edwin Strickland 29 January [1849] » (DCP-LETT-1215) — Darwin Correspondence Project, université de Cambridge",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:46:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Lettre de Charles Darwin (mort en 1882) : texte dans le domaine public ; transcription éditoriale du Darwin Correspondence Project.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9027"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e0ebccc362f2861ebbfd721",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e0ebccc362f2861ebbfd721/text_witness",
+      "excerpt_sha256": "2e93c23927e73e095fd53878459daf23eab7c4698ea133c12b2c031f9bfea6d9"
+    }
+  ]
+}
