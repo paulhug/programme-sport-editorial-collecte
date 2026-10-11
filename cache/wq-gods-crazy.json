@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "wq-gods-crazy",
+    "url": "https://en.wikiquote.org/wiki/The_Gods_Must_Be_Crazy",
+    "title": "The Gods Must Be Crazy — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:34:11.424127Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1000view0",
+    "note": "Compilation collaborative ; révision 3484382 ; texte audiovisuel non comparé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7a7feaca655c4ff66de6b4c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a7feaca655c4ff66de6b4c7/text_witness",
+      "excerpt_sha256": "ae993e7085079fcdf7c2ee9e722b409dc269393ee72b2732f513e4ba3e2a6272"
+    },
+    {
+      "candidate_id": "w2-dc4fddaf50b45061c7937b4b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dc4fddaf50b45061c7937b4b/text_witness",
+      "excerpt_sha256": "bb1f8dc1d567dad0f5d2d5400f4f2a2d895c3f87686959c2fae760599ee90548"
+    },
+    {
+      "candidate_id": "w2-d1ba8376f4c310beaa28c4c4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1ba8376f4c310beaa28c4c4/text_witness",
+      "excerpt_sha256": "bea2db231524bd5117849c50cf8ee3eba1d99352131c02e94073f882bd82254e"
+    }
+  ]
+}

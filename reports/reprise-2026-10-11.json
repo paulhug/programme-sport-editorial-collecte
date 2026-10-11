@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T02:31:55.567277+00:00",
+  "checked_at": "2026-10-11T02:36:32.893010+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1699,
-  "new_candidates": 731,
+  "candidates": 1722,
+  "new_candidates": 754,
   "lots_added": [
     "160",
     "161",
@@ -180,17 +180,23 @@
     "331",
     "332",
     "333",
-    "334"
+    "334",
+    "335",
+    "336",
+    "337",
+    "338",
+    "339",
+    "340"
   ],
-  "next_lot": "335",
-  "opened_text_proofs": 1697,
-  "opened_primary_text_proofs": 843,
-  "opened_secondary_text_proofs": 854,
-  "distinct_source_urls": 780,
+  "next_lot": "341",
+  "opened_text_proofs": 1720,
+  "opened_primary_text_proofs": 855,
+  "opened_secondary_text_proofs": 865,
+  "distinct_source_urls": 791,
   "rejected_duplicates": 42,
   "new_rejected_duplicates": 6,
   "verification_levels": {
-    "opened_text_match": 1697,
+    "opened_text_match": 1720,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -501,6 +507,12 @@
       "status": "429",
       "reason": "Relecture de la page non aboutie ; pas de témoin textuel contrôlé. Aucun délai Retry-After fourni ; aucune nouvelle tentative.",
       "retry_after": null
+    },
+    {
+      "url": "https://www.arc.unsw.edu.au/blitz/interviews/kitty-flanagan",
+      "retrieval_ref": "turn997view0",
+      "status": "403",
+      "action": "no_retry_no_extract"
     }
   ],
   "source_decisions": [
@@ -567,6 +579,18 @@
       "lot": "324",
       "action": "author_removed_before_publication",
       "reason": "Retrait de la paternité de la réplique d’Akiko : le témoin établit le réalisateur, mais pas explicitement le scénariste. Texte et locuteur préservés."
+    },
+    {
+      "url": "https://aflit.arts.uwa.edu.au/AMINAmdiallo2016.html",
+      "retrieval_ref": "turn997view2",
+      "decision": "no_extract",
+      "reason": "Mention explicite Toute reproduction interdite sans autorisation ; aucun extrait conservé."
+    },
+    {
+      "url": "https://aso.gov.au/titles/features/kenny/clip1/",
+      "retrieval_ref": "turn1009view0",
+      "decision": "no_extract",
+      "reason": "Conditions de consultation personnelle ou éducative non commerciale et interdiction de republier les matériaux ; pas de transcription conservée ni vidéo téléchargée."
     }
   ]
 }

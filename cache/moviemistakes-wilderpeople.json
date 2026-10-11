@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "moviemistakes-wilderpeople",
+    "url": "https://www.moviemistakes.com/film11770/quotes",
+    "title": "Hunt for the Wilderpeople — Movie Mistakes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:35:20.230857Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1006view0",
+    "note": "Contributions de lecteurs ; film non visionné. Aucun haïku reproduit intégralement."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-38fc42e4b46e6b2f91fd8077",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38fc42e4b46e6b2f91fd8077/text_witness",
+      "excerpt_sha256": "473ccbd333c023ec3970bd0cd8e756755523948173cb274b7425d45633829243"
+    },
+    {
+      "candidate_id": "w2-91588f22654cf9b29c14af23",
+      "excerpt_pointer": "data/candidates.jsonl#w2-91588f22654cf9b29c14af23/text_witness",
+      "excerpt_sha256": "bc61dc0fc324e2bb4c69a628d606660894b41df7b3b459f9f7ed491e44973ac9"
+    },
+    {
+      "candidate_id": "w2-122a81aeb387438249e6c750",
+      "excerpt_pointer": "data/candidates.jsonl#w2-122a81aeb387438249e6c750/text_witness",
+      "excerpt_sha256": "6bb1a27c2b110b464a17c9dbb020cb68496c1d60862bfcf78ae560d26c5782ec"
+    }
+  ]
+}

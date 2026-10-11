@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-the-dish",
+    "url": "https://en.wikiquote.org/wiki/The_Dish",
+    "title": "The Dish — Wikiquote, révision 2815688",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:35:41.396407Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1008view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5bc0ac0b1248bd22f9d24ae4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5bc0ac0b1248bd22f9d24ae4/text_witness",
+      "excerpt_sha256": "ac3706e5e14f3eeb0df9e311bc981a9c76167ffcec95f5319d7e5608b023b9a1"
+    },
+    {
+      "candidate_id": "w2-e72bbb1fb5c550e7150ea6b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e72bbb1fb5c550e7150ea6b6/text_witness",
+      "excerpt_sha256": "a44fe73e80b012dea1dee4aede862c0d6c969eada7de7320110700e044779f51"
+    }
+  ]
+}

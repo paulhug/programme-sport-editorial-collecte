@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "seneplus-kouthia-2017",
+    "url": "https://www.seneplus.com/article/je-ne-suis-pas-un-comedien-comme-les-autresje-suis-un-journaliste-humoriste",
+    "title": "Kouthia — Sud Détente, Aminata Sarr et Fatima Fall, 14 octobre 2017",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:33:44.456348Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn997view1",
+    "note": "Entretien Sud Détente reproduit par SenePlus ; édition originelle non comparée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3e194e780ea7cfde3e5c6aad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3e194e780ea7cfde3e5c6aad/text_witness",
+      "excerpt_sha256": "72a8e8d9d5611bf22c84ff5a17e8e45cbc6d49671fa1d4c1aebdc46a7c99db46"
+    },
+    {
+      "candidate_id": "w2-1d810fa02e9f7cf4a949c9ad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d810fa02e9f7cf4a949c9ad/text_witness",
+      "excerpt_sha256": "bc1d93d68ceaa9b23f1a4a10e843c8d41092c286fb1da454889832e10da50b3b"
+    }
+  ]
+}

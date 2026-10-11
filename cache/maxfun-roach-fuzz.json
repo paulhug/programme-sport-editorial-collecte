@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "maxfun-roach-fuzz",
+    "url": "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-author-mary-roach-on-fuzz-when-nature-breaks-the-law/",
+    "title": "Mary Roach — Bullseye with Jesse Thorn, transcription Fuzz",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:36:30.988369Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1011view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e93f960a22a6adc36221d31f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e93f960a22a6adc36221d31f/text_witness",
+      "excerpt_sha256": "647c7d6177ca2b3ce9262da508883b0d0f33b2caba2237d7c3f964d2dd5d4bb3"
+    },
+    {
+      "candidate_id": "w2-6cea97406ed17f63cd0a527f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6cea97406ed17f63cd0a527f/text_witness",
+      "excerpt_sha256": "3c5fc75e38a34f3e624f2e61cf896992911cb00c2a44ebd8f6d2dc661946686b"
+    },
+    {
+      "candidate_id": "w2-749dcd2902f5f994d6523822",
+      "excerpt_pointer": "data/candidates.jsonl#w2-749dcd2902f5f994d6523822/text_witness",
+      "excerpt_sha256": "65eb4325add57898409b55891b41b450e51183b4daad4b9c0fc3fb00af977c4f"
+    }
+  ]
+}

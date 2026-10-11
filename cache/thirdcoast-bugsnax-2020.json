@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "thirdcoast-bugsnax-2020",
+    "url": "https://thirdcoastreview.com/games-tech/2020/08/27/interview-bugsnax-young-horses-games",
+    "title": "Young Horses — Marielle Bokor, Third Coast Review, 27 août 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:34:54.663970Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1004view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cf4907cbbf9edc728199f494",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf4907cbbf9edc728199f494/text_witness",
+      "excerpt_sha256": "5076b1cffb20551b7eb3e0053ead5559e1992eb4c2deacda976376dc4a7d678e"
+    },
+    {
+      "candidate_id": "w2-41f350ad701e3dc317237617",
+      "excerpt_pointer": "data/candidates.jsonl#w2-41f350ad701e3dc317237617/text_witness",
+      "excerpt_sha256": "0933dc80b25085d0342fcaebee93b326da75c65bcb2129f253a815a1e57439cd"
+    },
+    {
+      "candidate_id": "w2-b5a56a846622f25eebab238a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b5a56a846622f25eebab238a/text_witness",
+      "excerpt_sha256": "cae1991b3cbfeba584077f0ef5e4913db3115d5658743c9879c653e0a5d5e133"
+    }
+  ]
+}

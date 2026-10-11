@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "wq-cool-runnings",
+    "url": "https://en.wikiquote.org/wiki/Cool_Runnings",
+    "title": "Cool Runnings — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:34:11.424156Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1000view1",
+    "note": "Compilation collaborative ; propos de personnages de fiction, pas témoignages des athlètes réels."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ac20192d1cec5f7371eba6c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac20192d1cec5f7371eba6c1/text_witness",
+      "excerpt_sha256": "18b886732418ed4480954938ef0bba2ece6e9f8620d9f6095dcb72df9332b4ad"
+    }
+  ]
+}

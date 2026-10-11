@@ -5720,5 +5720,83 @@
       "d55bfa8476df9de3117bb84d8c6b3ee86e0cf70a4542fb8672a4ccec103a0870",
       "3b11ee9f5773b9a5604d753f71bf8ebda3c7b3884376eeab0153a4fdcec1dfd1"
     ]
+  },
+  "seneplus-kouthia-2017": {
+    "quoted_words": 18,
+    "processed": [
+      "9006461d1a2258826a541c061acbc49a8a9b31429fd3a02e75334c32017616a7",
+      "20ac8479996a0c4653caf6cba73b060ebe7dcfdca646f465798f1e4cad69faca"
+    ]
+  },
+  "abc-kitty-fisk-2024": {
+    "quoted_words": 21,
+    "processed": [
+      "4ad23ed8d5f1c53941c923012557d073eaddfaab65d5e206a41c61844882c173"
+    ]
+  },
+  "wq-gods-crazy": {
+    "quoted_words": 18,
+    "processed": [
+      "0bb543231844901e528fc231395755b6483129a65e5176da844add1790660805",
+      "f6a6f302f5296a2f30dacbd2b69a04e4c07d5d9cd538640d9b4a2c99e2dcd6f2",
+      "6abe76aacaccd2e358c0bf8c814fa3d493d21587d9824ceec3bb90f9a4b1581e"
+    ]
+  },
+  "wq-cool-runnings": {
+    "quoted_words": 16,
+    "processed": [
+      "e0cddc9963748675772e3a6da9b740fece05cbfb08e97e62d3424ae821f1f33f"
+    ]
+  },
+  "thirdcoast-bugsnax-2020": {
+    "quoted_words": 17,
+    "processed": [
+      "92837582a88ff1e8940efea9d3f4702b629075ed5e81df098ad90dcb39376ffa",
+      "8f766f34c55b4752224243c1decdb33bae75ec92c2a56b32edd27ee5f61e3fd7",
+      "36bc0f34dea6b2a8abc3bfe81d773823ca588e3f67a4e6b5d4ac5d57c8c545dc"
+    ]
+  },
+  "originstory-chicory-2021": {
+    "quoted_words": 16,
+    "processed": [
+      "4fdfde871a3ee773ff5e65c1f9c4ad2900e478d0f52321c188f98117f7a0926b"
+    ]
+  },
+  "moviemistakes-wilderpeople": {
+    "quoted_words": 19,
+    "processed": [
+      "babc05dfa4a6fccf25851fcaf4a1a46954de6851b5a3549d867111a37670c9e0",
+      "88744284957ecd1fa537b8e930eaaa225abea1356831d24b24fcecbfcc251548",
+      "0729a31437c47d04e38080546683926aac639234fd15e523459421f9c858f0ea"
+    ]
+  },
+  "wq-the-dish": {
+    "quoted_words": 24,
+    "processed": [
+      "0171b2748cf66befa2eba413a1045bf506eeeb72fd1f28ebc55501beb9faaf24",
+      "2b3a8a40e8b723c8eb972c24bcb0cce54212f58b517ad6c2f2f9f50fe52fc863"
+    ]
+  },
+  "maxfun-roach-fuzz": {
+    "quoted_words": 14,
+    "processed": [
+      "7ef4ad1a9450c37666bec0ef1727bfff1be12d21149f3f2c4b3f7cbaf2b0a610",
+      "16eadc2991a75bfd49be885deaff8bd7748b9b8387be8a1460867eaad7f9dbd8",
+      "ba93e8a85c1e62b9a1ff2f86055cdfa3cfe774b99b94426fe9f090efbc121b59"
+    ]
+  },
+  "rtve-liniers-2013": {
+    "quoted_words": 17,
+    "processed": [
+      "c191855a34469a368b7158012f63c2db654578bb96d792ec11c2c0afc3aec872",
+      "0e313a485f2ec599c61fa62b00d9f954bcf487985cf85dd806d32fadc6a77cfa"
+    ]
+  },
+  "mascultura-peirano": {
+    "quoted_words": 21,
+    "processed": [
+      "51e2206fede397e6880b666c73994fafeaff76de3cff8f5d8d55a111a2faa3dd",
+      "55c5c29b8ff0461560ec8050f6c77c790eeb080c90f957a4e79370e1530ee102"
+    ]
   }
 }

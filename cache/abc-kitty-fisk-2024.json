@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "abc-kitty-fisk-2024",
+    "url": "https://www.abc.net.au/news/2024-10-20/fisk-season-three-kitty-flanagan-interview-abc-tv-comedy/104489254",
+    "title": "Kitty Flanagan — Hannah Story, ABC, 20 octobre 2024",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:33:44.456379Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn998view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-36424c7ea7d82e18dc0ad78d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36424c7ea7d82e18dc0ad78d/text_witness",
+      "excerpt_sha256": "778186b066f606d8ef48392323005f2ccdaff3d9d14ca42fefe9ef505424d918"
+    }
+  ]
+}

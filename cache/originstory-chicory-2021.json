@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "originstory-chicory-2021",
+    "url": "https://www.originstory.show/episodes/greg-lobanov-and-alexis-dean-jones",
+    "title": "Greg Lobanov et Alexis Dean-Jones — Origin Story, entretien sur Chicory",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:34:54.663998Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1004view3",
+    "note": "Transcription mise en ligne par le podcast ; nombreuses erreurs de reconnaissance manifestes dans le reste de la page ; audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-26468e36dde2451373d7a3f8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-26468e36dde2451373d7a3f8/text_witness",
+      "excerpt_sha256": "34b0b213a69cd6d67aea0c49960db7afef78456682bf72d91dc834703d01e4e2"
+    }
+  ]
+}

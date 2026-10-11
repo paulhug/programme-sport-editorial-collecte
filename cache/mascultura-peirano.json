@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "mascultura-peirano",
+    "url": "https://mascultura.mx/31_minutos_agosto_25/",
+    "title": "Pedro Peirano — entretien Lluvia Soto, Más Cultura",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:36:30.988406Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1012view2",
+    "note": "Texte d’entretien seulement ; aucune parole de chanson de cette page extraite."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-537c966a3832fa9a817c2fde",
+      "excerpt_pointer": "data/candidates.jsonl#w2-537c966a3832fa9a817c2fde/text_witness",
+      "excerpt_sha256": "f659370045dc8c95abb40a4f88dfe5c81d2329a6721789f8a2bf30179dcf94eb"
+    },
+    {
+      "candidate_id": "w2-9d42870d15aba86eafb89c73",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d42870d15aba86eafb89c73/text_witness",
+      "excerpt_sha256": "b15880355b47a1821c79d4ec66c5c05320e2ea8b402d877cbb871638fc65ff76"
+    }
+  ]
+}

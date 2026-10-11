@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "rtve-liniers-2013",
+    "url": "https://www.rtve.es/noticias/20130413/liniers-humor/636480.shtml",
+    "title": "Liniers — entretien RTVE, 13 avril 2013",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:36:30.988397Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1012view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-62b570c00fd89dd714145c74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-62b570c00fd89dd714145c74/text_witness",
+      "excerpt_sha256": "7434a79340fc1626c23158b1411d10bae4178fe21b2485280f229110e059db62"
+    },
+    {
+      "candidate_id": "w2-ab1f19fa884e8af2de0cc075",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab1f19fa884e8af2de0cc075/text_witness",
+      "excerpt_sha256": "0666eb1cadeec53cd7f45fcd69062081bc0d78bb25d282417cc7209f6e1bc7e2"
+    }
+  ]
+}
