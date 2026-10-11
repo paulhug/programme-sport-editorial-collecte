@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1987-arias-lecture-79f71a",
+    "url": "https://www.nobelprize.org/prizes/peace/1987/arias/lecture/",
+    "title": "Óscar Arias Sánchez — Nobel Lecture, Nobel Peace Prize 1987 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-07c298d955365b79823635d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07c298d955365b79823635d7/text_witness",
+      "excerpt_sha256": "0b2bd318afc4ba4af7221f58be908279e1f8d818d0cdaab20377b32b2807d7a1"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2000-dae-jung-lecture-d75da7",
+    "url": "https://www.nobelprize.org/prizes/peace/2000/dae-jung/lecture/",
+    "title": "Kim Dae-jung — Nobel Lecture, Nobel Peace Prize 2000 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6d8222a0de5c1769f3ae2d8b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6d8222a0de5c1769f3ae2d8b/text_witness",
+      "excerpt_sha256": "936865d422f500d664f49343ab4e6d03c4eb4e918885c123aaa0e36f9dfc013e"
+    }
+  ]
+}

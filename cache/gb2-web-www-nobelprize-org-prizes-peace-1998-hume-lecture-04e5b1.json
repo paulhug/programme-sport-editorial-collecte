@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1998-hume-lecture-04e5b1",
+    "url": "https://www.nobelprize.org/prizes/peace/1998/hume/lecture/",
+    "title": "John Hume — Nobel Lecture, Nobel Peace Prize 1998 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a9781fe04e19eb7b98944e26",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a9781fe04e19eb7b98944e26/text_witness",
+      "excerpt_sha256": "c7a5e3a2c65e6dab428d78867510977e852053968b35abd834dfa066e104c6a0"
+    }
+  ]
+}

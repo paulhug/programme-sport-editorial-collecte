@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1964-king-lecture-6d4811",
+    "url": "https://www.nobelprize.org/prizes/peace/1964/king/lecture/",
+    "title": "Martin Luther King Jr. — Nobel Lecture, Nobel Peace Prize 1964 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-df4337cf205a92a3d4af3b74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df4337cf205a92a3d4af3b74/text_witness",
+      "excerpt_sha256": "bc593babd046b57c96dacaf7eecd4bc13f0961beec72e79e1d0eee1ab9e58ea0"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2004-maathai-lecture-b55f70",
+    "url": "https://www.nobelprize.org/prizes/peace/2004/maathai/lecture/",
+    "title": "Wangari Maathai — Nobel Lecture, Nobel Peace Prize 2004 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cdc6ddc1a0eec1dccd8ce18f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cdc6ddc1a0eec1dccd8ce18f/text_witness",
+      "excerpt_sha256": "eb140ef2f41e82631c40a5ea494c12ebb0c731e8b5958a601b6a0766dd0c57ce"
+    }
+  ]
+}

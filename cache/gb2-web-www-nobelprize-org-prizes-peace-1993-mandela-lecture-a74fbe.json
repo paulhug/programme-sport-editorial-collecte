@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1993-mandela-lecture-a74fbe",
+    "url": "https://www.nobelprize.org/prizes/peace/1993/mandela/lecture/",
+    "title": "Nelson Mandela — Nobel Lecture, Nobel Peace Prize 1993 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a8ef4557eb315de08f3d061a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8ef4557eb315de08f3d061a/text_witness",
+      "excerpt_sha256": "0bdcc68ae293a8f1c176203bb72423bd951809e2d9e72b7f608551fb1102e62c"
+    }
+  ]
+}

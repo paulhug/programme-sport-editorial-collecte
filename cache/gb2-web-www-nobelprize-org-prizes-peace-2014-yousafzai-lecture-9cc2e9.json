@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2014-yousafzai-lecture-9cc2e9",
+    "url": "https://www.nobelprize.org/prizes/peace/2014/yousafzai/lecture/",
+    "title": "Malala Yousafzai — Nobel Lecture, Nobel Peace Prize 2014 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8db1a6c1b83e3e5698646897",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8db1a6c1b83e3e5698646897/text_witness",
+      "excerpt_sha256": "90ed547d86f3a03a16ef705c0c4428b1e6d08b5aead3c7a7102922aa9add2cab"
+    }
+  ]
+}

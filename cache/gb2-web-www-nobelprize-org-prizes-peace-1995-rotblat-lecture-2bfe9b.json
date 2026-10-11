@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1995-rotblat-lecture-2bfe9b",
+    "url": "https://www.nobelprize.org/prizes/peace/1995/rotblat/lecture/",
+    "title": "Joseph Rotblat — Nobel Lecture, Nobel Peace Prize 1995 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7721c16909a6d5455831cdb8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7721c16909a6d5455831cdb8/text_witness",
+      "excerpt_sha256": "37ffd4427087758fb331fb82785b4a8ca3f738c1d97ad0c82037ea6c80d24b8a"
+    }
+  ]
+}

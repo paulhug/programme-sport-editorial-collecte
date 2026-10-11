@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1950-bunche-lecture-289635",
+    "url": "https://www.nobelprize.org/prizes/peace/1950/bunche/lecture/",
+    "title": "Ralph Bunche — Nobel Lecture, Nobel Peace Prize 1950 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7798a958a5045f95b1e613de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7798a958a5045f95b1e613de/text_witness",
+      "excerpt_sha256": "2ddaa989d702addc111af0cf4c75f87ca66cafd33057c9d86bc4c3e0ef765374"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1974-macbride-lecture-e6f6cc",
+    "url": "https://www.nobelprize.org/prizes/peace/1974/macbride/lecture/",
+    "title": "Seán MacBride — Nobel Lecture, Nobel Peace Prize 1974 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-12d3850125b8a5e168b744b8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-12d3850125b8a5e168b744b8/text_witness",
+      "excerpt_sha256": "c585e0de51908a4a78809abc02a06790010a0e05ed060a9ef59c88ee52b27d3a"
+    }
+  ]
+}

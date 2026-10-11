@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2016-santos-lecture-43c697",
+    "url": "https://www.nobelprize.org/prizes/peace/2016/santos/lecture/",
+    "title": "Juan Manuel Santos — Nobel Lecture, Nobel Peace Prize 2016 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-13bec3221fceac60e354fa59",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13bec3221fceac60e354fa59/text_witness",
+      "excerpt_sha256": "75a87c24737731bd8e81154e650e58e526decb10cb831aa062d11a170c422927"
+    }
+  ]
+}

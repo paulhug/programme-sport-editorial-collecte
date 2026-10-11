@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1994-arafat-lecture-ec8eea",
+    "url": "https://www.nobelprize.org/prizes/peace/1994/arafat/lecture/",
+    "title": "Yasser Arafat — Nobel Lecture, Nobel Peace Prize 1994 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-98e4b40ec36ff2ec7c446894",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98e4b40ec36ff2ec7c446894/text_witness",
+      "excerpt_sha256": "f81fd9cd0ffef1b1987960dd4dcd87899cb392d09a0c8c42d67d93f19b81ce71"
+    }
+  ]
+}

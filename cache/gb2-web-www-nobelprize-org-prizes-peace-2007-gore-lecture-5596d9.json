@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2007-gore-lecture-5596d9",
+    "url": "https://www.nobelprize.org/prizes/peace/2007/gore/lecture/",
+    "title": "Al Gore — Nobel Lecture, Nobel Peace Prize 2007 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-16b9b8cc74c47cb6fe37815e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16b9b8cc74c47cb6fe37815e/text_witness",
+      "excerpt_sha256": "6a04b905b296cf684bef3c29da82bb109ce74a709adfc6da3de029abf0a1d909"
+    }
+  ]
+}

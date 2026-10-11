@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2009-obama-lecture-e01974",
+    "url": "https://www.nobelprize.org/prizes/peace/2009/obama/lecture/",
+    "title": "Barack Obama — Nobel Lecture, Nobel Peace Prize 2009 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5899baa5bd472817495040e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5899baa5bd472817495040e4/text_witness",
+      "excerpt_sha256": "d1d2a32451418ffcef27aff077fd9b43bc504852c8f3a632af4f1afaec99b873"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2006-yunus-lecture-cda15b",
+    "url": "https://www.nobelprize.org/prizes/peace/2006/yunus/lecture/",
+    "title": "Muhammad Yunus — Nobel Lecture, Nobel Peace Prize 2006 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-211b4684a21a9d7554ddff07",
+      "excerpt_pointer": "data/candidates.jsonl#w2-211b4684a21a9d7554ddff07/text_witness",
+      "excerpt_sha256": "a46a5a0e14c70ca7cd6c24b54c4cdf0c1feae277793616097286fa3e236bb822"
+    }
+  ]
+}

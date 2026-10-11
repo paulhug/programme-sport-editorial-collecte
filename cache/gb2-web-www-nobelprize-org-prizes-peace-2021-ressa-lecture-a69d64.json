@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2021-ressa-lecture-a69d64",
+    "url": "https://www.nobelprize.org/prizes/peace/2021/ressa/lecture/",
+    "title": "Maria Ressa — Nobel Lecture, Nobel Peace Prize 2021 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d9bdac4ebc1135ffcad95731",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d9bdac4ebc1135ffcad95731/text_witness",
+      "excerpt_sha256": "282163790843277ac9247199e84ed9d47ea941d578eea27c4ae43e86fea6ec1c"
+    }
+  ]
+}

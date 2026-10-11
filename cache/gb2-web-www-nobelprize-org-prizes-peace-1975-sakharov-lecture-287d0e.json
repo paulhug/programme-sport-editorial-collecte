@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1975-sakharov-lecture-287d0e",
+    "url": "https://www.nobelprize.org/prizes/peace/1975/sakharov/lecture/",
+    "title": "Andreï Sakharov — Nobel Lecture, Nobel Peace Prize 1975 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d7ddc69894ae798b38b03aa5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7ddc69894ae798b38b03aa5/text_witness",
+      "excerpt_sha256": "77d69cc5cc247572de4e81bbf1e16bdef910f55c9f0c179f50586e52d371f507"
+    }
+  ]
+}

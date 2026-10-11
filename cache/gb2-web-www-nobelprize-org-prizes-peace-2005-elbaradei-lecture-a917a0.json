@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2005-elbaradei-lecture-a917a0",
+    "url": "https://www.nobelprize.org/prizes/peace/2005/elbaradei/lecture/",
+    "title": "Mohamed ElBaradei — Nobel Lecture, Nobel Peace Prize 2005 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2b6b521fa392792418ffb53f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2b6b521fa392792418ffb53f/text_witness",
+      "excerpt_sha256": "33b98b009f7eaae5c560c154aead8cdaecfdf16aef26e1a6a2deb780b14eb887"
+    }
+  ]
+}

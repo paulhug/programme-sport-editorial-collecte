@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1986-wiesel-lecture-97dccd",
+    "url": "https://www.nobelprize.org/prizes/peace/1986/wiesel/lecture/",
+    "title": "Elie Wiesel — Nobel Lecture, Nobel Peace Prize 1986 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-631eefab2bcfae3a0b0c7bd6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-631eefab2bcfae3a0b0c7bd6/text_witness",
+      "excerpt_sha256": "b9fdace943e3407cc0338c61f4a9429d7fed165b05761d4dad9cff666d4cedd4"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-2002-carter-lecture-044b06",
+    "url": "https://www.nobelprize.org/prizes/peace/2002/carter/lecture/",
+    "title": "Jimmy Carter — Nobel Lecture, Nobel Peace Prize 2002 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-73b1e91cb37edfd8231614bb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73b1e91cb37edfd8231614bb/text_witness",
+      "excerpt_sha256": "363f57b0a9d48798dfb6bc652485a69a075f3db8e10b9319e5b660a2dc6eb709"
+    }
+  ]
+}

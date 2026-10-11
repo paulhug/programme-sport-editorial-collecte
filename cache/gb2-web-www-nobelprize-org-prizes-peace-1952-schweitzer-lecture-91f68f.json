@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1952-schweitzer-lecture-91f68f",
+    "url": "https://www.nobelprize.org/prizes/peace/1952/schweitzer/lecture/",
+    "title": "Albert Schweitzer — Nobel Lecture, Nobel Peace Prize 1952 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-15a5db8abd7b8148057ec3f2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-15a5db8abd7b8148057ec3f2/text_witness",
+      "excerpt_sha256": "a275db239b7766af11cd2b6352d62f4826684de9a07d45c0492012c779400602"
+    }
+  ]
+}

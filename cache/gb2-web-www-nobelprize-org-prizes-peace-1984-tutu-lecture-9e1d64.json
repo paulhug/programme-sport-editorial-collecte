@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-peace-1984-tutu-lecture-9e1d64",
+    "url": "https://www.nobelprize.org/prizes/peace/1984/tutu/lecture/",
+    "title": "Desmond Tutu — Nobel Lecture, Nobel Peace Prize 1984 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:07:41Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence Nobel du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9014"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1b1a6c69de69734b7874868f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1b1a6c69de69734b7874868f/text_witness",
+      "excerpt_sha256": "137a575b60f4cdfa0a4cee64c7add923aba0bcfb3d3e02bac9e53dbdb0915ca7"
+    }
+  ]
+}
