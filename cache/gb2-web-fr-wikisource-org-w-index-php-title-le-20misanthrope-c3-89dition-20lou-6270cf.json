@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20misanthrope-c3-89dition-20lou-6270cf",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Misanthrope/%C3%89dition%20Louandre%2C%201910/Acte%20I&oldid=12339620",
+    "title": "Molière, « Le Misanthrope/Édition Louandre, 1910/Acte I » (éd. Louandre 1910) — fr.wikisource (révision 12339620)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:04:10+02:00",
+    "revision": "oldid 12339620",
+    "rights": "Molière mort en 1673, édition 1910 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9039"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e8c7bcc475ac370dfa69eca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e8c7bcc475ac370dfa69eca/text_witness",
+      "excerpt_sha256": "e1867d4e21696c04f039208a18dd41f1dfa9115db28cddafc575f1cf21f53580"
+    }
+  ]
+}

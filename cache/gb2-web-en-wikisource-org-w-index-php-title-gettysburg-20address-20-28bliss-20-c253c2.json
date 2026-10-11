@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-gettysburg-20address-20-28bliss-20-c253c2",
+    "url": "https://en.wikisource.org/w/index.php?title=Gettysburg%20Address%20%28Bliss%20copy%29&oldid=11920247",
+    "title": "Abraham Lincoln, « Gettysburg Address (Bliss copy) » — en.wikisource (révision 11920247)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:04:10+02:00",
+    "revision": "oldid 11920247",
+    "rights": "Texte de 1863 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9039"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7494ad204fb6e78878e9ab4c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7494ad204fb6e78878e9ab4c/text_witness",
+      "excerpt_sha256": "77ed51b57ed08666a0dfd1d2f16f321af6132443d94dce1de9f8e94a5751a365"
+    }
+  ]
+}

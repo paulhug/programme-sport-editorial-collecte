@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b5-d0-b2-d0-b8-d0-b7-d0-b-1dcb28",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%A0%D0%B5%D0%B2%D0%B8%D0%B7%D0%BE%D1%80%20%28%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C%29/%D0%94%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5%20III&oldid=5634156",
+    "title": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие III » (ПСС АН СССР, t. 4, 1951) — ru.wikisource (révision 5634156)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:04:10+02:00",
+    "revision": "oldid 5634156",
+    "rights": "Gogol mort en 1852 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9039"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a64b5131e2e792e78381b9bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a64b5131e2e792e78381b9bd/text_witness",
+      "excerpt_sha256": "577f9827714f3006990c7e587f2cee8a1114b40862cb9b26396f2e1ddfe2da3b"
+    },
+    {
+      "candidate_id": "w2-7dab29920de9317ebce69957",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7dab29920de9317ebce69957/text_witness",
+      "excerpt_sha256": "c8b2c292e09d811e1e69f131464a41a45e4c62cd33ac1013000037ed558655e0"
+    }
+  ]
+}

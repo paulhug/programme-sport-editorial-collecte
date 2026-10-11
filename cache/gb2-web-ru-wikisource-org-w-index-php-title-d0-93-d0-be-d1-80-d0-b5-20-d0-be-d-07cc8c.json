@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-93-d0-be-d1-80-d0-b5-20-d0-be-d-07cc8c",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%93%D0%BE%D1%80%D0%B5%20%D0%BE%D1%82%20%D1%83%D0%BC%D0%B0%20%28%D0%93%D1%80%D0%B8%D0%B1%D0%BE%D0%B5%D0%B4%D0%BE%D0%B2%29/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F%202&oldid=5657836",
+    "title": "Александр Грибоедов (Alexandre Griboïedov), « Горе от ума (Грибоедов)/Версия 2 » — ru.wikisource (révision 5657836)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:04:10+02:00",
+    "revision": "oldid 5657836",
+    "rights": "Griboïedov mort en 1829 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9039"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b3871f6b1e26ec3f39a594a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3871f6b1e26ec3f39a594a7/text_witness",
+      "excerpt_sha256": "abaa86f7595bfcab7e7ca67f58bb29cc0b60045fbab376fd98c3c59f483e0719"
+    },
+    {
+      "candidate_id": "w2-999420c13001219f8d45fb5b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-999420c13001219f8d45fb5b/text_witness",
+      "excerpt_sha256": "f3467488b8c77a42fe0182e42a221aee423b3b59f015e26c23d91c8121acb5fa"
+    }
+  ]
+}

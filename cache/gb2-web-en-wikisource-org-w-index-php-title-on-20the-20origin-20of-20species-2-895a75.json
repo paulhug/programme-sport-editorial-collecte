@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-on-20the-20origin-20of-20species-2-895a75",
+    "url": "https://en.wikisource.org/w/index.php?title=On%20the%20Origin%20of%20Species%20%281859%29/Chapter%20III&oldid=9427109",
+    "title": "Charles Darwin, « On the Origin of Species (1859)/Chapter III » — en.wikisource (révision 9427109)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:04:10+02:00",
+    "revision": "oldid 9427109",
+    "rights": "Darwin mort en 1882, édition 1859 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9039"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d5e84261e0004381592cfd77",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d5e84261e0004381592cfd77/text_witness",
+      "excerpt_sha256": "57a5cbed3c71d00ea5d2974e3dd8337e9f600583a1697bb13e471157e1f5432f"
+    }
+  ]
+}
