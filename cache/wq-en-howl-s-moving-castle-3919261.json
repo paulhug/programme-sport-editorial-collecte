@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-howl-s-moving-castle-3919261",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3919261",
+    "title": "Howl's Moving Castle",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:20:00Z",
+    "revision": "oldid 3919261",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot769"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-28eac2057fe6ef1f90e449b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28eac2057fe6ef1f90e449b6/text_witness",
+      "excerpt_sha256": "25bdc114d022e7e16e6ade26f55b64e1d002eae204dbeed4ca44f8dbcaafef4a"
+    }
+  ]
+}

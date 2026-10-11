@@ -10178,5 +10178,59 @@
       "a3997e08b8f45c96d9dc29cb6501c5719cae823aac54500b1fa04d0f8127bf75",
       "a7609ff31273fef186ca6aefdbb94062de2ca96611a3b9952e5024f464d060f7"
     ]
+  },
+  "wq-en-toy-story-4001746": {
+    "quoted_words": 21,
+    "processed": [
+      "5b47a3dc79e610f53605c9068980273392a7a01dfd2ca5ab2d429ad62c53c388",
+      "4e9d35aae7a9fb3ba85da0a40e9f462e00a65149a2e9b3fffe21f2d57188f2a5",
+      "1ab230baa42348cceaafbd7238f21e8d8f7aaa141f1d1c5ca07ccc0ec498369a",
+      "33a9afed8607a2c0546cd0726c8593a8253a722bedd5cc6517688c869b68f531"
+    ]
+  },
+  "wq-en-there-will-be-blood-3893878": {
+    "quoted_words": 15,
+    "processed": [
+      "a8e876b5cbe7b34be2f2cc548abc92d4d4dbae9f8268d0dfb8d6d641a31e4ca7",
+      "480cf9ff96e50cd23b1690563d671abd1e16df0a8816bd243c0cd7fb89362752"
+    ]
+  },
+  "wq-en-the-truman-show-4013768": {
+    "quoted_words": 16,
+    "processed": [
+      "d9c763d60b498ed4ad10c8c217e8c30da46e1e8f1dc3372f1361cce69869bdda"
+    ]
+  },
+  "wq-en-eternal-sunshine-of-the--3955805": {
+    "quoted_words": 17,
+    "processed": [
+      "44371911e2240ba5cfb5d03b241da9a28226a3a2962ec79a8a3cef5f4823a46b",
+      "291bf66cf38ea90fcb9a1c9e5ddd31e4980b82499b08fe31879b57e754fa12c5"
+    ]
+  },
+  "wq-en-despicable-me-film--4007326": {
+    "quoted_words": 13,
+    "processed": [
+      "9b6ac9873e0754053e17a72eb02132c0bb98a11640e8af8169a73e9b9afcb2c4",
+      "435415d67193a548f39c4c67078f5af3f8961bdfac055498945bef41fcf800b1"
+    ]
+  },
+  "wq-en-ratatouille-4019568": {
+    "quoted_words": 10,
+    "processed": [
+      "71898fb4938b0ac719e59f8ed5f9f9d3309c5bee5ffb1452c5e8b32c99f8a649"
+    ]
+  },
+  "wq-en-coco-2017-film--4007418": {
+    "quoted_words": 10,
+    "processed": [
+      "acdbe5728dede9306c54895bff9196f5ac4a710aa8ad1a81362469a37d03d768"
+    ]
+  },
+  "wq-en-howl-s-moving-castle-3919261": {
+    "quoted_words": 10,
+    "processed": [
+      "a8206e15c8e2ecede033f725750966ba2265912ef7f9c8babc6e666a594ea4e1"
+    ]
   }
 }

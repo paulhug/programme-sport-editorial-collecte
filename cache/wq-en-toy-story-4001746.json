@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-toy-story-4001746",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4001746",
+    "title": "Toy Story",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:20:00Z",
+    "revision": "oldid 4001746",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot769"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-96a1db55ca0736cb857755b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-96a1db55ca0736cb857755b3/text_witness",
+      "excerpt_sha256": "03741c39cf99bded1f9023938768bc7cb21b28f862b427f3e82631a80b7858f1"
+    },
+    {
+      "candidate_id": "w2-b11c5bdcd16d04fe5f2e6c65",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b11c5bdcd16d04fe5f2e6c65/text_witness",
+      "excerpt_sha256": "f99ec55b5db12a8f4ab8ebabae5dd61b8353693cd44e3b465ab0678350562688"
+    },
+    {
+      "candidate_id": "w2-a6262ffa55f2fcb346134ff5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6262ffa55f2fcb346134ff5/text_witness",
+      "excerpt_sha256": "4d2f3177dc67c83e19aa8a48e3b5fdafe902a24ba85b5187df883d1cc78bb4b5"
+    },
+    {
+      "candidate_id": "w2-7ff5da503caf3117b162c65b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ff5da503caf3117b162c65b/text_witness",
+      "excerpt_sha256": "ccefafa334764dc8bca0f7e59e3cd6c7de66b258acff0fbd3dab73fafc02c108"
+    }
+  ]
+}

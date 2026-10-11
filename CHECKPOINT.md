@@ -105,5 +105,8 @@ Lot 767 : 13 citations, 5 sources nouvelles, 0 rejet. *Fargo* (22), *The Grand B
 
 Lot 768 : 10 citations, 4 sources nouvelles, 1 rejet officiel. *Le Gendarme de Saint-Tropez* (23, originaux français), *Les Choristes* (22, originaux français), *Finding Nemo* (22, Squishy et les mouettes ; « Just keep swimming » et « Fish are friends » déjà à l’index), *Half-Life 2* et *Episode Two* (9 retenus). « The right man in the wrong place… » rejeté : sous-texte de l’index officiel. Traductions de travail pour l’anglais. `verify` : 3 009. Tests : 18, OK. Prochain lot : 769.
 
+Lot 769 : 14 citations, 8 sources nouvelles, 0 rejet. *Toy Story* (21), *There Will Be Blood* (15), *The Truman Show* (16), *Eternal Sunshine* (17), *Despicable Me* (13), *Ratatouille* (10), *Coco* (10), *Le Château ambulant* (10, anglais de la section film 2004, pas le roman). « I have a competition in me » déjà à l’index. Traductions de travail. `verify` : 3 023. Tests : 18, OK. Prochain lot : 770.
+
+
 
 

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-despicable-me-film--4007326",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4007326",
+    "title": "Despicable Me (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:20:00Z",
+    "revision": "oldid 4007326",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot769"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-17867fb1dc5177fdc235c6e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-17867fb1dc5177fdc235c6e3/text_witness",
+      "excerpt_sha256": "7842249916cb8bebecb613a6e2eeb6a5a98b8e97b414b0442ee8ab591b84a722"
+    },
+    {
+      "candidate_id": "w2-1e670e4640a25c3308e762ec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e670e4640a25c3308e762ec/text_witness",
+      "excerpt_sha256": "a73b4be3e3330872f0d3a223ecc83fffae87bcdab02e4982dadc62aa20fcb640"
+    }
+  ]
+}

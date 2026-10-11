@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-ratatouille-4019568",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4019568",
+    "title": "Ratatouille",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:20:00Z",
+    "revision": "oldid 4019568",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot769"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c874c57794c3dc9cdb74a807",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c874c57794c3dc9cdb74a807/text_witness",
+      "excerpt_sha256": "c4b75096063dfb2956e3a6e3295e319b5a607f4c36344e52ee3eff4949f45eec"
+    }
+  ]
+}

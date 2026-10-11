@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-coco-2017-film--4007418",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4007418",
+    "title": "Coco (2017 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:20:00Z",
+    "revision": "oldid 4007418",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot769"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-58e7f22b726d19e6c3ccac0a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58e7f22b726d19e6c3ccac0a/text_witness",
+      "excerpt_sha256": "88f320b8f2fea4ec4262f56e85139ff15a01ba7dc961c4971acf6c63297fd19c"
+    }
+  ]
+}

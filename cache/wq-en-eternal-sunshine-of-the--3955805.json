@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-eternal-sunshine-of-the--3955805",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3955805",
+    "title": "Eternal Sunshine of the Spotless Mind",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:20:00Z",
+    "revision": "oldid 3955805",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot769"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3a0fa82a6319002b95fa5c80",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3a0fa82a6319002b95fa5c80/text_witness",
+      "excerpt_sha256": "cffa2df3c272e64cd5c14e9b7547f6cea36c3c563e8667e66316fce53cf15515"
+    },
+    {
+      "candidate_id": "w2-94ee76f37ec4f611b55d5b88",
+      "excerpt_pointer": "data/candidates.jsonl#w2-94ee76f37ec4f611b55d5b88/text_witness",
+      "excerpt_sha256": "cea9cea70300174b4fa5b8d792f11303814f27484e42c8bf481025102af0a24e"
+    }
+  ]
+}

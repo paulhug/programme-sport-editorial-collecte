@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-there-will-be-blood-3893878",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3893878",
+    "title": "There Will Be Blood",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:20:00Z",
+    "revision": "oldid 3893878",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot769"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-145150e2ad8657af7838f46b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-145150e2ad8657af7838f46b/text_witness",
+      "excerpt_sha256": "2556405a56d4d6d85560df138960e5653533ef5a33f25b936f209b46aaa340ee"
+    },
+    {
+      "candidate_id": "w2-b99fe3e08ace812510adb765",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b99fe3e08ace812510adb765/text_witness",
+      "excerpt_sha256": "d3f2df82b1eed18ecf3e17038ab0a760236858f60c3a8dc0914a4e0f45e49a3f"
+    }
+  ]
+}

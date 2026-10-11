@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-the-truman-show-4013768",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4013768",
+    "title": "The Truman Show",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:20:00Z",
+    "revision": "oldid 4013768",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot769"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e74a1b6fd385155009ad158e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e74a1b6fd385155009ad158e/text_witness",
+      "excerpt_sha256": "3ac0c163b5c74b1f51ecfd79ca2b97aefdb8ff97d98bacf8c59f38965f8e04f4"
+    }
+  ]
+}
