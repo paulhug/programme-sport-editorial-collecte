@@ -145,6 +145,9 @@ Lot 786 : 1 citation ajoutée, source déjà ouverte, 0 rejet. *The Social Netwo
 
 Lot 787 : plafond de *The Social Network* (`oldid` 3931641) porté de 25 à 48 mots, sur instruction, pour cette page seule. Défaut inchangé ailleurs. 2 citations, 0 rejet. Erica Albright, « The internet isn't written in pencil, Mark. It's written in ink. » Marylin Delpy, graphie de la page, « You're not an asshole, Mark. You're just trying so hard to be. » Page pleine : 48/48. Traductions de travail. `verify` : 3 166. Tests : 18, OK. Prochain lot : 788.
 
+Lot 788 : *Easy A*, 2 citations, 24 mots, 0 rejet. Nina : « Perhaps you should embroider a red "A" on your wardrobe, you abominable tramp. » Marianne : « There's a higher power that will judge you for your indecency. » Bert V. Royal. Non reprises : la réplique d'Olive sur la garde-robe est coupée par des italiques ; « You've made your bed… » fait 13 mots et ne tient plus avec le « A » rouge. Traductions de travail. `verify` : 3 168. Tests : 18, OK. Prochain lot : 789.
+
+
 
 
 
