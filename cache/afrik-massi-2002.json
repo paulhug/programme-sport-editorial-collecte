@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "afrik-massi-2002",
+    "url": "https://www.afrik.com/quand-souad-sourit",
+    "title": "Quand Souad sourit",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:38:25.866610Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1511view0",
+    "note": "Entretien publié le 10 juillet 2002, signature collective Rédaction."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ce862f051897d92c6a9316df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce862f051897d92c6a9316df/text_witness",
+      "excerpt_sha256": "95406c3030ff80186997c51172a63da6ae8b40f9a1915afa669091779d0172d5"
+    },
+    {
+      "candidate_id": "w2-7aba2a6391582a08dd671b34",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7aba2a6391582a08dd671b34/text_witness",
+      "excerpt_sha256": "71dbc33a122f10fcc1d93e6b07dcdda293e3f56a4e8ad3f68a04126b725e72b4"
+    }
+  ]
+}

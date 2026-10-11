@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "afropop-kidjo-spirit-2012",
+    "url": "https://old.afropop.org/articles/angelique-kidjo",
+    "title": "Angélique Kidjo: Spirit Rising",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:38:27.873109Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1511view1",
+    "note": "Entretien Sean Barlow ; transcription Sam Backer, 22 mars 2012 ; audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-220be7a3b3ce8ba36113f7dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-220be7a3b3ce8ba36113f7dc/text_witness",
+      "excerpt_sha256": "da745f35ff160c73ea111b3e54f2b104cbf962abc4e8201ceb201de8b4629031"
+    },
+    {
+      "candidate_id": "w2-16c533f6cabc35954df209a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16c533f6cabc35954df209a7/text_witness",
+      "excerpt_sha256": "c4649c8831d50f948f79ece7643aa40c4804d9ceb948e0ab3054bc874da927c6"
+    }
+  ]
+}

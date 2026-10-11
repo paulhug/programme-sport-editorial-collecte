@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "channel4-stath-jamie-2018",
+    "url": "https://www.channel4.com/press/news/stath-lets-flats-interview-jamie-demetriou-who-plays-stath",
+    "title": "Stath Lets Flats: Interview with Jamie Demetriou who plays Stath",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:37:56.769764Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1509view0",
+    "note": "Entretien promotionnel Channel 4 du 19 juin 2018 ; aucune vidéo extraite."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e54170650b12ed47995e08fe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e54170650b12ed47995e08fe/text_witness",
+      "excerpt_sha256": "5496969118f72e2337b6f379e79bbdbe2c04d73fec8a3c5cff4e6b9180992d00"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "scholastic-pilkey-greenwich-2017",
+    "url": "https://kpcnotebook.scholastic.com/post/captain-underpants-hits-big-screen",
+    "title": "Captain Underpants Hits the Big Screen",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:36:55.784775Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1503view0",
+    "note": "Questions de Maxwell Surprenant et des jeunes spectateurs ; publication 27 juin 2017. Vidéo non visionnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c19d7b5d1759bb35302e0e7d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c19d7b5d1759bb35302e0e7d/text_witness",
+      "excerpt_sha256": "ef6c4f7de5500c88f20f33702796a5458a0994ade7da8216cf542fd81c8ee258"
+    },
+    {
+      "candidate_id": "w2-75ad8152363e8df5838ace72",
+      "excerpt_pointer": "data/candidates.jsonl#w2-75ad8152363e8df5838ace72/text_witness",
+      "excerpt_sha256": "a178afe8c61a22bc5e049fbe154c869052dea014c454911a5050b0f2ac1aa56c"
+    }
+  ]
+}

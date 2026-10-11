@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "unl-yoruba-prudence-a",
+    "url": "https://yoruba.unl.edu/yoruba.php-text=1c&view=0&uni=1&l=1.htm",
+    "title": "Yoruba Proverbs: The Good Person — Part 3, A",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:37:39.328733Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1505view1",
+    "note": "Édition universitaire : attestation textuelle de traductions, pas preuve de l’origine historique ; texte yoruba partiellement remplacé par des images."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-241408d9734137d9d1c5965e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-241408d9734137d9d1c5965e/text_witness",
+      "excerpt_sha256": "9c029738190c32b0fb58cb7ea83bfd3fd88623a2f267ed062c9f1f56313523c6"
+    },
+    {
+      "candidate_id": "w2-d93aa14d78ce1b3ea7b943fe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d93aa14d78ce1b3ea7b943fe/text_witness",
+      "excerpt_sha256": "656a04fb7c7db6a9695224d9e5cf6f102bd5bf9929b74da95ed3bda915bba867"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "quentin-blake-radio-2018",
+    "url": "https://quentinblake.com/news/quentin-interviewed-about-his-latest-work-bbc-radio-london",
+    "title": "Quentin interviewed about his latest work - BBC Radio London",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:36:27.640213Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1501view1",
+    "note": "Site de l’artiste relayant des fragments d’entretien radiophonique ; audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9d24f86b6f48d2c6f577ea63",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d24f86b6f48d2c6f577ea63/text_witness",
+      "excerpt_sha256": "c9be364518e34fe85c1666c98311e1681e91ad8327114c434e4f1c8d3882cf76"
+    }
+  ]
+}

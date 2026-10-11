@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "duke-percival-everett-2025",
+    "url": "https://today.duke.edu/2025/10/evening-percival-everett",
+    "title": "An Evening With Percival Everett",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:35:54.279363Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1499view1",
+    "note": "Compte rendu institutionnel de Thomasi McDonald ; citations rapportées, enregistrement non visionné."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-316a57e5847398302205f999",
+      "excerpt_pointer": "data/candidates.jsonl#w2-316a57e5847398302205f999/text_witness",
+      "excerpt_sha256": "2220d8232ee60d1f4077638931470c0716a13c7ace46ec495f26fbef2acf49eb"
+    },
+    {
+      "candidate_id": "w2-58c7924e7d5147cd9c930fb5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58c7924e7d5147cd9c930fb5/text_witness",
+      "excerpt_sha256": "23dc530e5e110627a0388c9170494050479ed9356f6d536310eb50517aac387f"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "puma-duplantis-2022",
+    "url": "https://www.puma-catchup.com/sports/puma-athlete-and-pole-vault-star-armand-mondo-duplantis-named-athlete-of-the-year-2022-by-world-athletics/",
+    "title": "2022 Athlete of the Year!",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:36:57.686684Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1503view1",
+    "note": "Entretien publié par le sponsor PUMA le 6 décembre 2022 ; cadrage commercial explicite."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e5430a1b0deba20dffefc62b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5430a1b0deba20dffefc62b/text_witness",
+      "excerpt_sha256": "eb6b51040c9409b63fa9070c78e5c213288c2b94165ee3e2a6268d98b12419e6"
+    }
+  ]
+}

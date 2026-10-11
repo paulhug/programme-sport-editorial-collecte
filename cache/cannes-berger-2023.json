@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "cannes-berger-2023",
+    "url": "https://www.festival-cannes.com/2023/robot-dreams-entretien-avec-le-realisateur-pablo-berger/",
+    "title": "Robot Dreams : entretien avec le réalisateur Pablo Berger",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:36:25.833068Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1501view0",
+    "note": "Entretien de Tarik Khaldi publié le 20 mai 2023 ; langue orale non précisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a51f780f0e0d35dae9e7eccf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a51f780f0e0d35dae9e7eccf/text_witness",
+      "excerpt_sha256": "fb34eff553f98aa0fa1970addeb7aa4bb37444339d83f681a4ac44d0091c67fc"
+    },
+    {
+      "candidate_id": "w2-21b58fd7dd82e121e6628521",
+      "excerpt_pointer": "data/candidates.jsonl#w2-21b58fd7dd82e121e6628521/text_witness",
+      "excerpt_sha256": "448cc0780fa2e26116caccc411243f81fbafa8acbb8c3e8f8880d8fe9233bca6"
+    }
+  ]
+}
