@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nintendo-pikmin4-chapter1",
+    "url": "https://www.nintendo.com/en-gb/News/2023/July/Ask-the-Developer-Vol-10-Pikmin-4-Chapter-1-2416028.html",
+    "title": "Ask the Developer Vol. 10, Pikmin 4 — Chapter 1",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:07:31.055822Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn938view0",
+    "note": "Entretien officiel traduit du japonais, publication du 18 juillet 2023."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-326202e53c91cb76f56ab633",
+      "excerpt_pointer": "data/candidates.jsonl#w2-326202e53c91cb76f56ab633/text_witness",
+      "excerpt_sha256": "3c4a4d3b2b15d96c398c1cc18163080d77395a425cf90d8f41750e3565279ece"
+    },
+    {
+      "candidate_id": "w2-1f4e23537a6dd55e7c4ffa5b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f4e23537a6dd55e7c4ffa5b/text_witness",
+      "excerpt_sha256": "612ba0e0d5a71ed916eff205956e42352b0952c27bc7cb2a385140422662496e"
+    }
+  ]
+}

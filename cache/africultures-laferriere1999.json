@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "africultures-laferriere1999",
+    "url": "https://africultures.com/biographie-des-territoires-1146/",
+    "title": "Biographie des territoires — entretien Taina Tervonen avec Dany Laferrière",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:08:37.378471Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn944view0",
+    "note": "Entretien Paris octobre 1999 ; publication 30 novembre 1999."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-868829eeb64149fdb600fdeb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-868829eeb64149fdb600fdeb/text_witness",
+      "excerpt_sha256": "e07e4cbf87e6e32119334b72ba9a7258f6ac602a753bc0de7e2d89a283fd229e"
+    },
+    {
+      "candidate_id": "w2-66f1a039a709ee3c1714620b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66f1a039a709ee3c1714620b/text_witness",
+      "excerpt_sha256": "61f12ac52682636aa5e50f74c1f8bbb107e87d31755178cd00b6031a033f7a9f"
+    }
+  ]
+}

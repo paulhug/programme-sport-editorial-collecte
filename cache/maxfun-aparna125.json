@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "maxfun-aparna125",
+    "url": "https://maximumfun.org/transcripts/depresh-mode/transcript-depresh-mode-ep-125-comedian-aparna-nancherla-is-neither-perfect-nor-an-impostor/",
+    "title": "Depresh Mode episode 125 — Aparna Nancherla",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:08:38.628346Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn944view1",
+    "note": "Transcription officielle du producteur ; écoute non effectuée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c7e931d07ddb7224cde5c2c0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c7e931d07ddb7224cde5c2c0/text_witness",
+      "excerpt_sha256": "ecc3c143825c4e26109cbcfb7e2371dc70f9503609cd4ed9a17a1886f385418a"
+    },
+    {
+      "candidate_id": "w2-24f59adc9c8f6e402d42902d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-24f59adc9c8f6e402d42902d/text_witness",
+      "excerpt_sha256": "eb143c21260da923779349209ddf7ad579c14f21d6abb154b8553501b7e05fdd"
+    }
+  ]
+}

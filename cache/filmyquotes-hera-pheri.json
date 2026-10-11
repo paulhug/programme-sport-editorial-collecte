@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "filmyquotes-hera-pheri",
+    "url": "https://www.filmyquotes.com/movies/84",
+    "title": "Hera Pheri (2000) — Filmy Quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:07:10.479683Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn936view0",
+    "note": "Transcriptions romanisées secondaires ; interprètes indiqués, personnages et scénaristes non établis par cette page."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6802808afcff6d883e6e3532",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6802808afcff6d883e6e3532/text_witness",
+      "excerpt_sha256": "461b24712d549da1769fff0a55024c9958393c312188d968c4902523e46be49c"
+    },
+    {
+      "candidate_id": "w2-bb3c38f4c25520349ed4bcb7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb3c38f4c25520349ed4bcb7/text_witness",
+      "excerpt_sha256": "976956efc7fadc4eed9705c052b15bd43b148700f61ef948cbcb2bbba9f6e5de"
+    }
+  ]
+}

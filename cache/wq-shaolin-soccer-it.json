@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wq-shaolin-soccer-it",
+    "url": "https://it.wikiquote.org/wiki/Shaolin_Soccer",
+    "title": "Shaolin Soccer — Wikiquote italien",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:04:27.697589Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn934view0",
+    "note": "Révision 1314983 du 18 janvier 2024. Témoin italien de répliques ; original cantonais et adaptation italienne non contrôlés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e630052e15b8353edd8781e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e630052e15b8353edd8781e3/text_witness",
+      "excerpt_sha256": "00a3459c873a59280df0a8199897accc9edb7096fb4027349c8ff4cbac8119d9"
+    },
+    {
+      "candidate_id": "w2-c928933394811f1315673e0a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c928933394811f1315673e0a/text_witness",
+      "excerpt_sha256": "51dfae3576cad64153fef649f4dce30957eaf647ea998c0c1c5ff25a9c74d600"
+    }
+  ]
+}
