@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-harry-3946773",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3946773",
+    "title": "When Harry Met Sally...",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:00Z",
+    "revision": "oldid 3946773",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot791"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f60feb49716e0945df8c5c81",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f60feb49716e0945df8c5c81/text_witness",
+      "excerpt_sha256": "022d818cc35862dd474442e20311da589eca99e8d97ee20b1b2ab10706687494"
+    },
+    {
+      "candidate_id": "w2-9377380592f3debf655923a0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9377380592f3debf655923a0/text_witness",
+      "excerpt_sha256": "fb5efa4ede2c81f9803afd8097cb66d91e8270f414367033b836c95d9c3cdadc"
+    }
+  ]
+}
