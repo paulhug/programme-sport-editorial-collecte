@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-518532",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Fortuna&oldid=3749516",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Fortuna » — it.wikisource (révision 3749516)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 3749516",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3bff1aa570e74a88db1d1861",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3bff1aa570e74a88db1d1861/text_witness",
+      "excerpt_sha256": "5394cec3c43a58e4ee8f99f14532bfbaa662da964f2cad831515b3e041bdca2e"
+    },
+    {
+      "candidate_id": "w2-6f63dffb4690cb1fa829b1c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6f63dffb4690cb1fa829b1c6/text_witness",
+      "excerpt_sha256": "ffa8b23a160b191e866ce9542a43cd0b95e4b3a8f44f9f813c9437127c1f7633"
+    }
+  ]
+}

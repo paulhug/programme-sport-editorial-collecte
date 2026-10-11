@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-8ec1de",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20flamands&oldid=10819206",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes flamands » — fr.wikisource (révision 10819206)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 10819206",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-081e73e0816ff06c99c55e37",
+      "excerpt_pointer": "data/candidates.jsonl#w2-081e73e0816ff06c99c55e37/text_witness",
+      "excerpt_sha256": "bb416643376be3e80b4159926a759f062a690dc6773b798d6af60476443e83fe"
+    }
+  ]
+}

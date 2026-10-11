@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-b318c1",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20indiens&oldid=10819193",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes indiens » — fr.wikisource (révision 10819193)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 10819193",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-18756feab41573fb7fc6d0ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-18756feab41573fb7fc6d0ff/text_witness",
+      "excerpt_sha256": "f1432c66c25eb681109e6eb1e34d97e400e6822995c0b30dc47eb021bf343174"
+    },
+    {
+      "candidate_id": "w2-897865fac10005d0b5bab9ab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-897865fac10005d0b5bab9ab/text_witness",
+      "excerpt_sha256": "2953fa275db6f0a80772f803f0a183f585eb224d70e6cf3f192e15efcecc31e3"
+    }
+  ]
+}

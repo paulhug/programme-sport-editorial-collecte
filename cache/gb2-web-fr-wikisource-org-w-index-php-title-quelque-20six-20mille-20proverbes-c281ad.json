@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-c281ad",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20juifs&oldid=10819197",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes juifs » — fr.wikisource (révision 10819197)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 10819197",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3076dd0ff3c624623cd30f18",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3076dd0ff3c624623cd30f18/text_witness",
+      "excerpt_sha256": "5c71fa9db53b054ce8b82396a8a3d522e42879f3f5f8d0a1bb88da026e57e327"
+    },
+    {
+      "candidate_id": "w2-20cbdd191225ef230f68d872",
+      "excerpt_pointer": "data/candidates.jsonl#w2-20cbdd191225ef230f68d872/text_witness",
+      "excerpt_sha256": "1150b81c3cc69424d0dec1203efc275e5f572c1446eec449664b08be225cfe96"
+    }
+  ]
+}

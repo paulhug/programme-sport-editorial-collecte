@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-294cbe",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20chinois&oldid=10819191",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes chinois » — fr.wikisource (révision 10819191)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 10819191",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-55eaab4fc3c091973298837a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55eaab4fc3c091973298837a/text_witness",
+      "excerpt_sha256": "c4d5d1ec5cd7dd19b267ecb02e8a10567e991b1883bb3f76d59d5fde9a9e358c"
+    },
+    {
+      "candidate_id": "w2-5638d1c4a737ad871a63645c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5638d1c4a737ad871a63645c/text_witness",
+      "excerpt_sha256": "3b6484b68344b9cb8ad041bc46848519792a95fd805df0ce2af9fba1187f0057"
+    },
+    {
+      "candidate_id": "w2-d3a35f77c51f8900cedb7469",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d3a35f77c51f8900cedb7469/text_witness",
+      "excerpt_sha256": "5742610e5f1a2bf1f94e341e2580d189d5b142027d705ade955ab9f699f19b8e"
+    }
+  ]
+}

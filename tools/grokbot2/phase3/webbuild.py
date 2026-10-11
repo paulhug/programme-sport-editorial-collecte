@@ -13,6 +13,7 @@ def fetch(url):
     if url.endswith(".txt"):
         t=" ".join(raw.replace("\u00a0"," ").replace("_"," ").split()); CACHE[url]=t; return t
     raw=re.sub(r"<(script|style)[^>]*>.*?</\1>"," ",raw,flags=re.S|re.I)
+    raw=re.sub(r"</?(a|span|i|b|em|strong|small|abbr)(\s[^>]*)?>","",raw)
     t=html.unescape(re.sub(r"<[^>]+>"," ",raw)); t=" ".join(t.replace("\u00a0"," ").split()); CACHE[url]=t; return t
 def find(text,q):
     ws=re.findall(r"\w+",q); pat=r"(?<!\w)"+r"\W+".join(map(re.escape,ws))+r"(?!\w)"

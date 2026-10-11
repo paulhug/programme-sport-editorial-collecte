@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-6b91ca",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Debiti%2C%20imprestiti%2C%20mallevadorie&oldid=3749504",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Debiti, imprestiti, mallevadorie » — it.wikisource (révision 3749504)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 3749504",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1ddbad242cc00fe7aacba424",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ddbad242cc00fe7aacba424/text_witness",
+      "excerpt_sha256": "2ce02dfcdbec3c00d4623690ef12cb38aa4b97fb4b641c034419e6606f0dca6e"
+    },
+    {
+      "candidate_id": "w2-4592d9ea5fdd3d759dc92526",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4592d9ea5fdd3d759dc92526/text_witness",
+      "excerpt_sha256": "b311fd655365516050372af20689f4981ffc4e3b363fcd0d662aa0c28a4b5c03"
+    }
+  ]
+}

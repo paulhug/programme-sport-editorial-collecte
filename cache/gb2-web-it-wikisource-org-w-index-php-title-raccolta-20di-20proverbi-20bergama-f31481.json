@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-f31481",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Amicizia&oldid=3823958",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Amicizia » — it.wikisource (révision 3823958)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 3823958",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-752aa95b9f3fb48f571d8cda",
+      "excerpt_pointer": "data/candidates.jsonl#w2-752aa95b9f3fb48f571d8cda/text_witness",
+      "excerpt_sha256": "e0a0664c11e77321d975c71b62d9c9fb1a278420018a8ec61a4447c46cee6dc3"
+    },
+    {
+      "candidate_id": "w2-03e21b442ccfc938e3894894",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03e21b442ccfc938e3894894/text_witness",
+      "excerpt_sha256": "6e526d993d0999be030a57ad3beb49cb3095efe2e168d229e09d064f23c56236"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-d04e1d",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Bisogno%2C%20necessit%C3%A0&oldid=3749491",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Bisogno, necessità » — it.wikisource (révision 3749491)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 3749491",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-beecaa6ce0ce934522457797",
+      "excerpt_pointer": "data/candidates.jsonl#w2-beecaa6ce0ce934522457797/text_witness",
+      "excerpt_sha256": "ce31ffa03141080862facfce53c71f24eb0fbd39fe5e1214dc7bb6291dbe8268"
+    },
+    {
+      "candidate_id": "w2-84a3863a4ebc73cfd45d7c42",
+      "excerpt_pointer": "data/candidates.jsonl#w2-84a3863a4ebc73cfd45d7c42/text_witness",
+      "excerpt_sha256": "fc06485b1b56ba7f58d5703bbc8011fed2afc4c6febf7453604c836d953f3af4"
+    },
+    {
+      "candidate_id": "w2-a86ad89ee9e1c18fc2e43a0a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a86ad89ee9e1c18fc2e43a0a/text_witness",
+      "excerpt_sha256": "3795d4d2323612cb1a3dc514a8acb8e600ac9217acc5318417676d679a82be4d"
+    }
+  ]
+}

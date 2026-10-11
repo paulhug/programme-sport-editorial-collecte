@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-e57dba",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Fatti%20e%20parole&oldid=3749513",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Fatti e parole » — it.wikisource (révision 3749513)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 3749513",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-29cdad865f55a2cee0eb7d72",
+      "excerpt_pointer": "data/candidates.jsonl#w2-29cdad865f55a2cee0eb7d72/text_witness",
+      "excerpt_sha256": "0adaea8754a94952e257be1931d223cc8991ddd25b5154b15e690c6ee73a844b"
+    },
+    {
+      "candidate_id": "w2-b325ef69d70d1a6c691bac20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b325ef69d70d1a6c691bac20/text_witness",
+      "excerpt_sha256": "4894a67f27bb631e3572c90311bc2c924aad611a782eb54546145f32d3eff519"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-4c100e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20espagnols&oldid=10819205",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes espagnols » — fr.wikisource (révision 10819205)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 10819205",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e236577ca8032fe09245e232",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e236577ca8032fe09245e232/text_witness",
+      "excerpt_sha256": "97e908522766e234aa448559e152950ea97a6c312a4e12dc52c5b3bb502bdb9b"
+    },
+    {
+      "candidate_id": "w2-3e6e2b1cf2dcaf1b544ac63f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3e6e2b1cf2dcaf1b544ac63f/text_witness",
+      "excerpt_sha256": "0bb545949e6ed3235aeda106c613d49fbae66d2ac27b8790a967721b9a2f6385"
+    },
+    {
+      "candidate_id": "w2-8047be8f047eced89bdc6fe8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8047be8f047eced89bdc6fe8/text_witness",
+      "excerpt_sha256": "896f151ba1c2dbe3ea30d2193426a2fbfa0acd6e805a7d6552848542a658ddbc"
+    },
+    {
+      "candidate_id": "w2-9c8d2057435a7853a13af2b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9c8d2057435a7853a13af2b1/text_witness",
+      "excerpt_sha256": "1245c969e5cd0afb4965edebeca049458a6a0f1798aa1e7473dc40909cbb2a22"
+    }
+  ]
+}

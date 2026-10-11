@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-f7c5d9",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Giuoco&oldid=3749520",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Giuoco » — it.wikisource (révision 3749520)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 3749520",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4749110e50aa4a6f0b301a8f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4749110e50aa4a6f0b301a8f/text_witness",
+      "excerpt_sha256": "d7deab5de77cb359e43568a18339c9b870edba5b8e6092989b637b8af3e1e2d4"
+    },
+    {
+      "candidate_id": "w2-d3cf4d76c286ad5b5a224d99",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d3cf4d76c286ad5b5a224d99/text_witness",
+      "excerpt_sha256": "abf94464d5e53b82ee6cbe0fa5e80364495c9acce486fca55ea873c47667cc7c"
+    },
+    {
+      "candidate_id": "w2-5033a95feffaa2236a6c3d88",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5033a95feffaa2236a6c3d88/text_witness",
+      "excerpt_sha256": "a0dbf3638948cdc7a951b672b68e2cf21dfc799f22e64188907133a710c70e17"
+    }
+  ]
+}

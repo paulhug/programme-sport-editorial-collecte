@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-5fc745",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20allemands&oldid=10819209",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes allemands » — fr.wikisource (révision 10819209)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 10819209",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4a0d0fb54f7612b3e5ef2cbd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a0d0fb54f7612b3e5ef2cbd/text_witness",
+      "excerpt_sha256": "0841df45923bb604d315a21a596c3a8c01e52cd771d1e3bdb42c7ebb657d5a2e"
+    },
+    {
+      "candidate_id": "w2-f2d120bf30dbf7741a22378d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2d120bf30dbf7741a22378d/text_witness",
+      "excerpt_sha256": "1f3444421de45e80c045c2a864d02d0df378bbe319f1cf371827d19f2d042f4c"
+    },
+    {
+      "candidate_id": "w2-90553569ab41cbd8cfdfa904",
+      "excerpt_pointer": "data/candidates.jsonl#w2-90553569ab41cbd8cfdfa904/text_witness",
+      "excerpt_sha256": "887dfeb0e4807dcf5c0740c88ecf4525a9381e9a56d59ac7388724e89872095e"
+    }
+  ]
+}

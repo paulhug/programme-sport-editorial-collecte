@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-093c9e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20turcs&oldid=10819199",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes turcs » — fr.wikisource (révision 10819199)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 10819199",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-684235fdbd3c01ffb8bd2f2f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-684235fdbd3c01ffb8bd2f2f/text_witness",
+      "excerpt_sha256": "79bdc4a36eaf691c04abefdbfb80222df7e195b8cc2abef21dbedbded47d7da8"
+    },
+    {
+      "candidate_id": "w2-91d58cddb73e75c29a450a18",
+      "excerpt_pointer": "data/candidates.jsonl#w2-91d58cddb73e75c29a450a18/text_witness",
+      "excerpt_sha256": "8ba98f209744631cca9e0f5c424396d38e432ecfb4f3aadbbe11805a592774c9"
+    }
+  ]
+}

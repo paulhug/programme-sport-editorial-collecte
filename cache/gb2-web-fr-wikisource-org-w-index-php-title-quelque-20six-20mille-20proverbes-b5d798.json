@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-b5d798",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20arabes&oldid=10819195",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes arabes » — fr.wikisource (révision 10819195)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:37:41Z",
+    "revision": "oldid 10819195",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9022"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fb630b0589f7b931018bb1c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb630b0589f7b931018bb1c5/text_witness",
+      "excerpt_sha256": "feff236b0bfbb2a629cdec6aea40b3921794d9b82245171fe4704aa3e238439f"
+    },
+    {
+      "candidate_id": "w2-15a8816622591a329a637e1f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-15a8816622591a329a637e1f/text_witness",
+      "excerpt_sha256": "e1e1b8e259bd448f46246ab4397fc2405609bb57facc59445efe955f7787fd83"
+    },
+    {
+      "candidate_id": "w2-e336c71c3fd107c07cb4f926",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e336c71c3fd107c07cb4f926/text_witness",
+      "excerpt_sha256": "792e375493efa07c2791669eb9f15a4a76d1a5a7c16a9d036929746a0414f5a0"
+    }
+  ]
+}
