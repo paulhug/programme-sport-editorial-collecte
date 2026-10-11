@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-ab-96-e8-aa-9e-e9-99-bd-e8-b2-a-8c5b3e",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E9%99%BD%E8%B2%A8%E7%AC%AC%E5%8D%81%E4%B8%83&oldid=1075085",
+    "title": "孔子 (Confucius), « 論語/陽貨第十七 » — zh.wikisource (révision 1075085)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:07+02:00",
+    "revision": "oldid 1075085",
+    "rights": "Texte chinois antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9032"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aa79354f069352cacc907a9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa79354f069352cacc907a9b/text_witness",
+      "excerpt_sha256": "a5d0845edcd1550d5f7f55bc628544f92a9aecf8cc85a474f2874e1c9c4b0ac9"
+    },
+    {
+      "candidate_id": "w2-b41519d23640d49b1b212167",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b41519d23640d49b1b212167/text_witness",
+      "excerpt_sha256": "6414992d66f37c981f67920066ce969d578a8b94061cc86f97d2153fc7262fd6"
+    }
+  ]
+}

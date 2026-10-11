@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-0b8b21",
+    "url": "https://la.wikisource.org/w/index.php?title=Epistulae%20morales%20ad%20Lucilium/Liber%20III&oldid=85366",
+    "title": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber III » — la.wikisource (révision 85366)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:07+02:00",
+    "revision": "oldid 85366",
+    "rights": "Texte latin antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9032"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b0e7740cdbe7d35cfed9daf2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b0e7740cdbe7d35cfed9daf2/text_witness",
+      "excerpt_sha256": "4b01ec93f6345a9045f8cc2c7de21e65ffccb635aa5a1201f416b3ced1780e3c"
+    }
+  ]
+}

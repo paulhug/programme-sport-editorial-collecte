@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2099-old-5337e8",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2099&oldid=6155151",
+    "title": "Montesquieu, « Lettres persanes/Lettre 99 » (éd. Lefèvre 1873) — fr.wikisource (révision 6155151)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:07+02:00",
+    "revision": "oldid 6155151",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9032"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-87a43062fcc9f58f9e9098cd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-87a43062fcc9f58f9e9098cd/text_witness",
+      "excerpt_sha256": "1cb1441e4ad9682710d4cfe28b78c314c104d4733b6daac6f2430723dfbb2f39"
+    }
+  ]
+}

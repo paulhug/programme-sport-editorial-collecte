@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-ab-96-e8-aa-9e-e7-88-b2-e6-94-b-94df84",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E7%88%B2%E6%94%BF%E7%AC%AC%E4%BA%8C&oldid=11118094",
+    "title": "孔子 (Confucius), « 論語/爲政第二 » — zh.wikisource (révision 11118094)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:07+02:00",
+    "revision": "oldid 11118094",
+    "rights": "Texte chinois antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9032"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-81335cc7f2716af05eaccc25",
+      "excerpt_pointer": "data/candidates.jsonl#w2-81335cc7f2716af05eaccc25/text_witness",
+      "excerpt_sha256": "9f3a90e79739bedee64d1c09077e509952ea0a6bef8970f53eeb40a3e1650753"
+    },
+    {
+      "candidate_id": "w2-639ce599d66f2688fd2f7bd5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-639ce599d66f2688fd2f7bd5/text_witness",
+      "excerpt_sha256": "e0770d459d568da1e1e95c51896d016cdd355f8088c343a5ee905f166cfed994"
+    }
+  ]
+}

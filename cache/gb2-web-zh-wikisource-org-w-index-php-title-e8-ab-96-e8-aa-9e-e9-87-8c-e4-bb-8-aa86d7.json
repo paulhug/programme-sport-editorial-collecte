@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-ab-96-e8-aa-9e-e9-87-8c-e4-bb-8-aa86d7",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B&oldid=2177314",
+    "title": "孔子 (Confucius), « 論語/里仁第四 » — zh.wikisource (révision 2177314)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:07+02:00",
+    "revision": "oldid 2177314",
+    "rights": "Texte chinois antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9032"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3c25da5e50f7e93fefc9bff1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c25da5e50f7e93fefc9bff1/text_witness",
+      "excerpt_sha256": "dfc5ca9fa0a9e7a5a2a3d85df6165bcb646fdd01cfb4539d7f769108604a8f58"
+    },
+    {
+      "candidate_id": "w2-523e9a332e63a8245fe709ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-523e9a332e63a8245fe709ea/text_witness",
+      "excerpt_sha256": "78d5088f40e1e4b6b783f63960b0de649bc9b579ab7df9446c680f285971ef83"
+    }
+  ]
+}

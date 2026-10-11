@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-ab-96-e8-aa-9e-e5-ad-90-e7-bd-9-02cacb",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E5%AD%90%E7%BD%95%E7%AC%AC%E4%B9%9D&oldid=2018157",
+    "title": "孔子 (Confucius), « 論語/子罕第九 » — zh.wikisource (révision 2018157)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:07+02:00",
+    "revision": "oldid 2018157",
+    "rights": "Texte chinois antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9032"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-00c618d2cdf2f9af8f72847a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-00c618d2cdf2f9af8f72847a/text_witness",
+      "excerpt_sha256": "7d0a4ee51f500febf6323300accabaf94a5e210267440d0282ab093282f7cb80"
+    },
+    {
+      "candidate_id": "w2-c42fcaf01c9dae13d94f29b9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c42fcaf01c9dae13d94f29b9/text_witness",
+      "excerpt_sha256": "e77cdc4344480f12e03a34fb0a6878f4dbe909aeab70ba87cede7fd5b0489628"
+    }
+  ]
+}

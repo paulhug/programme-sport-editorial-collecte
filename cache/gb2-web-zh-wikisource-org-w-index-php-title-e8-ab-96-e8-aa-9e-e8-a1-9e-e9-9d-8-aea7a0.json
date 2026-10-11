@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-ab-96-e8-aa-9e-e8-a1-9e-e9-9d-8-aea7a0",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E8%A1%9E%E9%9D%88%E5%85%AC%E7%AC%AC%E5%8D%81%E4%BA%94&oldid=2058122",
+    "title": "孔子 (Confucius), « 論語/衞靈公第十五 » — zh.wikisource (révision 2058122)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:07+02:00",
+    "revision": "oldid 2058122",
+    "rights": "Texte chinois antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9032"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f1b3bc9837cf12a99f7ffcfa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f1b3bc9837cf12a99f7ffcfa/text_witness",
+      "excerpt_sha256": "7e937a25d9ae2976d235ff19ee217d3e14a00e56a223a82f3c24c007a9c878f9"
+    }
+  ]
+}

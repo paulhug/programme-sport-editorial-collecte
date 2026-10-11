@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-maximes-20et-20pens-c3-a9es-20-28c-245ae9",
+    "url": "https://fr.wikisource.org/w/index.php?title=Maximes%20et%20Pens%C3%A9es%20%28Chamfort%29/%C3%89dition%20Auguis/8&oldid=4809321",
+    "title": "Nicolas de Chamfort, « Maximes et Pensées (Chamfort)/Édition Auguis/8 » (éd. Auguis 1824) — fr.wikisource (révision 4809321)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:07+02:00",
+    "revision": "oldid 4809321",
+    "rights": "Chamfort mort en 1794, édition 1824 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9032"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8ede25d7cbcc2aeed10d9049",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ede25d7cbcc2aeed10d9049/text_witness",
+      "excerpt_sha256": "a223478563aa6d1c152ea77e617de510b07ebb096511bca8469365163150464b"
+    },
+    {
+      "candidate_id": "w2-06b89e7f7d860d97216a4693",
+      "excerpt_pointer": "data/candidates.jsonl#w2-06b89e7f7d860d97216a4693/text_witness",
+      "excerpt_sha256": "88fa78ce91e5025ed458a1fc3e5df2fb0a18180c0699ff92d8590336ce0fe5eb"
+    }
+  ]
+}

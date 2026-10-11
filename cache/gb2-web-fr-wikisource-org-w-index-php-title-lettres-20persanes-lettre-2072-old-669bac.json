@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2072-old-669bac",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2072&oldid=9329949",
+    "title": "Montesquieu, « Lettres persanes/Lettre 72 » (éd. Lefèvre 1873) — fr.wikisource (révision 9329949)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:55:07+02:00",
+    "revision": "oldid 9329949",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9032"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f9458cae00c8c9ac2817c27f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f9458cae00c8c9ac2817c27f/text_witness",
+      "excerpt_sha256": "279504e7b1d4b20b67cf59c00f8d4b1c4a56aec7437c59795c8f53e84d9dfc50"
+    }
+  ]
+}
