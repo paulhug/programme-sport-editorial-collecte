@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9a-d1-80-d1-8b-d0-b6-d0-be-d0-b-8660ba",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9A%D1%80%D1%8B%D0%B6%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5680511",
+    "title": "Антон Чехов (Anton Tchekhov), « Крыжовник (Чехов) » — ru.wikisource (révision 5680511)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:35:30+02:00",
+    "revision": "oldid 5680511",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9073"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7575ab6fe8d16383638734ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7575ab6fe8d16383638734ea/text_witness",
+      "excerpt_sha256": "ae3d04fbccefc9b1512f234bcecd66769b3188234497bc04cb061cd9a98a941d"
+    }
+  ]
+}

@@ -1,0 +1,303 @@
+{
+ "lot": "9073",
+ "sources": [
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a7-d0-b5-d0-bb-d0-be-d0-b2-d0-b-24f57f",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%A7%D0%B5%D0%BB%D0%BE%D0%B2%D0%B5%D0%BA%20%D0%B2%20%D1%84%D1%83%D1%82%D0%BB%D1%8F%D1%80%D0%B5%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5680571",
+   "title": "Антон Чехов (Anton Tchekhov), « Человек в футляре (Чехов) » — ru.wikisource (révision 5680571)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:35:30+02:00",
+   "revision": "oldid 5680571",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9073"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9a-d1-80-d1-8b-d0-b6-d0-be-d0-b-8660ba",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9A%D1%80%D1%8B%D0%B6%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5680511",
+   "title": "Антон Чехов (Anton Tchekhov), « Крыжовник (Чехов) » — ru.wikisource (révision 5680511)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:35:30+02:00",
+   "revision": "oldid 5680511",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9073"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-94-d1-83-d1-88-d0-b5-d1-87-d0-b-b352c3",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%94%D1%83%D1%88%D0%B5%D1%87%D0%BA%D0%B0%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5618790",
+   "title": "Антон Чехов (Anton Tchekhov), « Душечка (Чехов) » — ru.wikisource (révision 5618790)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:35:30+02:00",
+   "revision": "oldid 5618790",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9073"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-93-d0-bb-d1-83-d0-bf-d1-8b-d0-b-f1b755",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%93%D0%BB%D1%83%D0%BF%D1%8B%D0%B9%20%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5321041",
+   "title": "Антон Чехов (Anton Tchekhov), « Глупый француз (Чехов) » — ru.wikisource (révision 5321041)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:35:30+02:00",
+   "revision": "oldid 5321041",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9073"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a7-d0-b5-d0-bb-d0-be-d0-b2-d0-b-24f57f",
+   "locator": "Антон Чехов (Anton Tchekhov), « Человек в футляре (Чехов) »  | Оно, конечно, так-то так, всё это прекрасно, да ка",
+   "text_witness": "Оно, конечно, так-то так, всё это прекрасно, да как бы чего не вышло.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "— Bien sûr, c’est ainsi, tout cela est très bien, mais pourvu qu’il n’en sorte rien de fâcheux.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Человек в футляре » (1898), texte de la première publication, Русская мысль, 1898, livre VII",
+    "year": 1898,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Человек в футляре (Чехов) » — ru.wikisource (révision 5680571)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource d’après Русская мысль (1898) selon la page ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (Belikov), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a7-d0-b5-d0-bb-d0-be-d0-b2-d0-b-24f57f",
+   "locator": "Антон Чехов (Anton Tchekhov), « Человек в футляре (Чехов) »  | И мысль свою Беликов также старался запрятать в фу",
+   "text_witness": "И мысль свою Беликов также старался запрятать в футляр.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Et sa pensée aussi, Belikov s’efforçait de la cacher dans un étui.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Человек в футляре » (1898), texte de la première publication, Русская мысль, 1898, livre VII",
+    "year": 1898,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Человек в футляре (Чехов) » — ru.wikisource (révision 5680571)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource d’après Русская мысль (1898) selon la page ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9a-d1-80-d1-8b-d0-b6-d0-be-d0-b-8660ba",
+   "locator": "Антон Чехов (Anton Tchekhov), « Крыжовник (Чехов) » — ru.wik | Человеку нужно не три аршина земли, не усадьба, а ",
+   "text_witness": "Человеку нужно не три аршина земли, не усадьба, а весь земной шар, вся природа",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ce qu’il faut à l’homme, ce ne sont pas trois archines de terre, ni un domaine, mais le globe terrestre tout entier, toute la nature",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Крыжовник » (1898), texte de l’édition académique (Nauka)",
+    "year": 1898,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Крыжовник (Чехов) » — ru.wikisource (révision 5680511)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (Ivan Ivanytch, narrateur du récit enchâssé), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-94-d1-83-d1-88-d0-b5-d1-87-d0-b-b352c3",
+   "locator": "Антон Чехов (Anton Tchekhov), « Душечка (Чехов) » — ru.wikis | А как это ужасно не иметь никакого мнения!",
+   "text_witness": "А как это ужасно не иметь никакого мнения!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Et comme c’est terrible de n’avoir aucune opinion !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Душечка » (1899), texte de l’édition académique (Nauka)",
+    "year": 1899,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Olenka, « la Chérie », seule, sans plus personne dont reprendre les idées.",
+   "reference": "Антон Чехов (Anton Tchekhov), « Душечка (Чехов) » — ru.wikisource (révision 5618790)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-93-d0-bb-d1-83-d0-bf-d1-8b-d0-b-f1b755",
+   "locator": "Антон Чехов (Anton Tchekhov), « Глупый француз (Чехов) » — r | Разве один человек может съесть так много теста?»",
+   "text_witness": "Разве один человек может съесть так много теста?»",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Est-ce qu’un seul homme peut manger autant de pâte ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Глупый француз » (1886), texte de l’édition académique (Nauka)",
+    "year": 1886,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Pensée du clown français Pourquoi devant un mangeur de blinis.",
+   "reference": "Антон Чехов (Anton Tchekhov), « Глупый француз (Чехов) » — ru.wikisource (révision 5321041)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le clown Henry Pourquoi), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-93-d0-bb-d1-83-d0-bf-d1-8b-d0-b-f1b755",
+   "locator": "Антон Чехов (Anton Tchekhov), « Глупый француз (Чехов) » — r | Подай сразу штук десять или пятнадцать!",
+   "text_witness": "Подай сразу штук десять или пятнадцать!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Apporte-m’en tout de suite dix ou quinze !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Глупый француз » (1886), texte de l’édition académique (Nauka)",
+    "year": 1886,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Глупый француз (Чехов) » — ru.wikisource (révision 5321041)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le voisin de table, mangeur de blinis), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
