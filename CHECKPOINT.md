@@ -131,6 +131,9 @@ Lot 780 : 7 citations, 3 sources nouvelles, 0 rejet. *Severance* (21), *House of
 
 Lot 781 : 9 citations, 5 sources nouvelles, 0 rejet. *Whiplash* (25), *Hidden Figures* (21), *Everything Everywhere All at Once* (18), *Margin Call* (17, J. C. Chandor), *Interstellar* (17, locuteur non isolé). « Science the shit out of this » déjà à l’index. Traductions de travail. `verify` : 3 135. Tests : 18, OK. Prochain lot : 782.
 
+Comparaison hors Wikiquote, lot 781, fiches non réécrites. *Whiplash* : la chaise et « In four, damn it » concordent (TV Tropes, Clip.cafe, Foxtel). « I’m here for a reason » est bien d’Andrew, après que Fletcher le lui fait répéter (IMDb). *Interstellar* : IMDb, GradeSaver et le scénario cité sur Goodreads attribuent la phrase à Brand, mais sans le « that » de Wikiquote (« the one thing we're capable », pas « the one thing that we're »). *Hidden Figures* : IMDb confirme Harrison ; un shooting draft ajoute « all » (« We all get to the peak »). *Margin Call* : la première phrase concorde (Movieclips, Tuld). *EEAAO* : Waymond confirmé (Know Your Meme, Ranker) ; le témoin est la fin de phrase, d’où la minuscule.
+
+
 
 
 
