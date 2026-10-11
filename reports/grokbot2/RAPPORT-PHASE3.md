@@ -71,3 +71,8 @@ Aucune nouvelle erreur de Grok classique documentée pendant cette phase. Les de
 - Les scénarios BBC peuvent différer de la version diffusée.
 - La langue originale de 27 fiches n’est pas déterminée.
 - Le premier jalon de 1000 nouvelles fiches acceptées n’est pas atteint (223 en phase 3, 494 au total pour Grok Bot 2).
+
+## Checkpoint 3 — lots 9024 à 9028
+
+145 citations acceptées (A 132, B 13), 0 doublon. Cinéma contemporain via scénarios publiés par le distributeur (Sony Pictures Classics, note A, témoin anglais pour des films allemand, portugais et espagnol) et par Deadline (note B) ; toutes ces citations sont protégées et marquées pour revue juridique. Discours présidentiels elysee.fr (dont deux phrases controversées de N. Sarkozy, avec leur contexte). Conférences Nobel de littérature en langue originale (Saramago, Vargas Llosa, Modiano, Ernaux, García Márquez, Pamuk, Handke, Jelinek, Grass, Le Clézio, Alexievitch, Fosse, Han Kang). 22 lettres de Darwin vérifiées dans l’édition du Darwin Correspondence Project. Proverbes : Dal, Cahier, Tiraboschi, Kraszewski.
+Les 109 notes C ne sont pas relevées : aucune source indépendante trouvée. Les durées ne sont pas mesurables (horloge de la machine incohérente).

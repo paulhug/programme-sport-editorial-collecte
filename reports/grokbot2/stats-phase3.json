@@ -92,5 +92,60 @@
  "rejected_phase3_ingest": {
   "9013": 1,
   "9016": 1
+ },
+ "checkpoint3": {
+  "lots": {
+   "9024": 30,
+   "9025": 32,
+   "9026": 27,
+   "9027": 27,
+   "9028": 29
+  },
+  "accepted": 145,
+  "duplicates_rejected": 0,
+  "phase3_cumulative": {
+   "accepted": 549,
+   "grades": {
+    "A": 533,
+    "B": 16
+   },
+   "status": {
+    "prête_pour_usage_éventuel": 240,
+    "à_revoir (droits)": 309
+   }
+  },
+  "grokbot2_total": {
+   "accepted": 820,
+   "grades": {
+    "A": 679,
+    "B": 29,
+    "C": 109,
+    "D": 1,
+    "E": 2
+   },
+   "status": {
+    "prête_pour_usage_éventuel": 387,
+    "à_revoir (droits)": 321,
+    "à_revoir (vérification)": 109,
+    "exclue": 3
+   }
+  },
+  "segment_languages": {
+   "ru": 39,
+   "en": 29,
+   "fr": 19,
+   "lmo": 15,
+   "de": 11,
+   "ko": 6,
+   "es": 6,
+   "pl": 6,
+   "pt": 5,
+   "it": 2,
+   "sco": 2,
+   "tr": 2,
+   "nn": 2,
+   "ar": 1
+  },
+  "timing_note": "Horodatages de la machine (23:41-23:49 pour 5 lots) incompatibles avec la durée réelle du travail ; durées non mesurables de façon fiable."
  }
 }

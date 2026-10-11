@@ -91,3 +91,18 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
   - lettres du Darwin Correspondence Project ;
   - textes de vie-publique.fr et elysee.fr (discours présidentiels).
 - Qualité restant à faire : contrôle sur fac-similé ou édition imprimée (aucun fait à ce jour) ; langue originale des 27 fiches `und`.
+
+## Phase 3 — checkpoint 3 (lots 9024-9028, 11/10/2026)
+
+- Branche : `grokbot/editorial-citations-2027` ; HEAD avant ce commit : `0bebd8e09ddb25d781303723ad93f70cd563a8b9`.
+- Lots ajoutés : 9024 (30), 9025 (32), 9026 (27), 9027 (27), 9028 (29) = 145 acceptées, 0 doublon rejeté par l’outil, 0 doublon flou (dedup.py contre notre corpus et celui de Grok classique).
+- Phase 3 cumulée (lots 9012-9028) : 549 acceptées (A 533, B 16). Corpus Grok Bot 2 total (9001-9028) : 820 (A 679, B 29, C 109, D 1, E 2).
+- Nouvelles sources :
+  - Scénarios publiés par le distributeur Sony Pictures Classics (`sonyclassics.com/assets/screenplays/<slug>/<slug>-screenplay.pdf`) : The Teachers' Lounge, I'm Still Here, Parallel Mothers, The Room Next Door (versions anglaises, langue du film notée dans original_language). Deadline « Read the Screenplay » : Anatomie d'une chute (VF), Zone of Interest, Past Lives, Parasite, Triangle of Sadness (B).
+  - Conférences Nobel de littérature en langue originale (`nlit/crawl.py`, `nlit/lect.json` non versionné) : pt, es, fr, tr, de, ru, nn, ko.
+  - Darwin Correspondence Project : `dcp/yr.py` extrait les citations des pages « Darwin in letters » et les vérifie dans le texte de chaque lettre (`DCP-LETT-n.xml`).
+  - elysee.fr (de Gaulle 1967, Sarkozy 2007 x2, Macron 2017/2024, Hollande 2015), Cahier (italiens, français, russes, écossais), Tiraboschi (bergamasque), Kraszewski, Dal.
+- Audit C : les 109 notes C restantes ont déjà été tentées en phase 3 (notes d’audit dans les incertitudes). Nouvelle recherche Wikisource plein texte (21 requêtes) : aucune source indépendante trouvée. Pas de relèvement de note.
+- Reprise exacte : lot suivant = 9029. Scripts dans `tools/grokbot2/phase3/` ; lancer depuis `/workspace/wq/p2` (ou une copie) : `python3 webbuild.py lXXXX.py LOT REF NOW inLOT.json`, puis `dedup.py` (corpus + `R=<candidates Grok classique>`), puis `tools/collect.py ingest`, `verify`, tests, `registry.py`.
+- Attention : le budget de 25 mots par source est cumulatif (Hearn Gombo Zhèbes, Cahier pages déjà utilisées, conférences Nobel déjà citées sont presque épuisés) ; utiliser de nouvelles sections ou URL.
+- Pistes non exploitées : autres scénarios Sony Pictures Classics (tester d’autres slugs), versions originales Nobel (Tokarczuk, Kertész, Müller : URL à trouver), Dal (≈150 sections restantes), discours vie-publique.fr.
