@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-jaws-film--4029917",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4029917",
+    "title": "Jaws (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:40:00Z",
+    "revision": "oldid 4029917",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot772"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-92afa97bd675ff1dc44e9597",
+      "excerpt_pointer": "data/candidates.jsonl#w2-92afa97bd675ff1dc44e9597/text_witness",
+      "excerpt_sha256": "b4e266779402441d87b12ea42d377ae43167958fc99beb7e3a3a85836adae195"
+    }
+  ]
+}

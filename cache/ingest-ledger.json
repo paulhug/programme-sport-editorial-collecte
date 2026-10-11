@@ -10317,5 +10317,44 @@
       "09ead4f801a1f9d5225756094efb7b83a267bb5ac77cdae78f15e1ce1b26849c",
       "a14c63a596200ad654bc818b5e052cb6647cccee07ecb269da3c0efa55bb63d6"
     ]
+  },
+  "wq-en-fleabag-4033099": {
+    "quoted_words": 19,
+    "processed": [
+      "233bdebaa006c0a799680afcdcebfa78c19e014ef71d28f30947f0b3cb241634"
+    ]
+  },
+  "wq-en-indiana-jones-and-th-4022329": {
+    "quoted_words": 21,
+    "processed": [
+      "4434eba4f5a1eb5194315992006a52724cfe0d74ff5d3446f866aece05653fd0",
+      "5e4a74b9ea87911d51b6e2d6a4187def6926f6b089f0ce911f7d896678c762fd",
+      "51da2d5c6187fcdd254b865da6a387a1e8cbd1eea1af1af9a4804fb085b1729f"
+    ]
+  },
+  "wq-en-the-shawshank-redemp-3976042": {
+    "quoted_words": 7,
+    "processed": [
+      "5c6a085419b2c285460466f98365eeb8e2e5ed3227ea78ac081da33b69182bdf"
+    ]
+  },
+  "wq-en-harry-potter-and-the-4011107": {
+    "quoted_words": 4,
+    "processed": [
+      "20569bfcb0bc4ed21ce80cb6a0f2511e2c5dee169a3e82907ab325a00f53bb96"
+    ]
+  },
+  "wq-en-jaws-film--4029917": {
+    "quoted_words": 3,
+    "processed": [
+      "264dbdb1b5d57e8dd5a8259237b8ce60e72aa5c4af4f8947e67394f6f7f7d2e4"
+    ]
+  },
+  "wq-fr-kaamelott-451326": {
+    "quoted_words": 19,
+    "processed": [
+      "2b25745b8ae06b76885e1822bfd62cbb219fc01af179146e99b88110c9694772",
+      "d28a16e0e1553fcfb83347683d4ddfe197f6bad373da10d90f871f154cc639e1"
+    ]
   }
 }

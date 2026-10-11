@@ -111,6 +111,9 @@ Lot 770 : 8 citations, 6 sources nouvelles, 0 rejet. *The Incredibles* (3, « NO
 
 Lot 771 : 12 citations, 7 sources nouvelles, 0 rejet. *Monty Python and the Holy Grail* (13), *Home Alone* (16), *E.T.* (11), *The Terminator* (8, « I'll be back » déjà à l’index), *Terminator 2* (4), *Blade Runner* (15, fin du monologue de Roy), *The Fifth Element* (13). Traductions de travail. `verify` : 3 043. Tests : 18, OK. Prochain lot : 772.
 
+Lot 772 : 9 citations, 6 sources nouvelles, 0 rejet. *Fleabag* (19), *Indiana Jones and the Last Crusade* (21), *The Shawshank Redemption* (7), *Harry Potter* (4), *Jaws* (3), *Kaamelott* (19, originaux français, Attila et Horsa). « bigger boat », « It's not your fault » et « hope is a good thing » déjà à l’index. Traductions de travail pour l’anglais. `verify` : 3 052. Tests : 18, OK. Prochain lot : 773.
+
+
 
 
 

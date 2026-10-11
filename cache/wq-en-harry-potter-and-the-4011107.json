@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-harry-potter-and-the-4011107",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4011107",
+    "title": "Harry Potter and the Philosopher's Stone (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:40:00Z",
+    "revision": "oldid 4011107",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot772"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b159cc9e64b8470538c37500",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b159cc9e64b8470538c37500/text_witness",
+      "excerpt_sha256": "1f3e6dea9b0e830b826c1cc3be42d5810308cfb0acb7ccbbc6cb3f2f53f22d5d"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-indiana-jones-and-th-4022329",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4022329",
+    "title": "Indiana Jones and the Last Crusade",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:40:00Z",
+    "revision": "oldid 4022329",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot772"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0eec936aa4bfbce4b40995e6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0eec936aa4bfbce4b40995e6/text_witness",
+      "excerpt_sha256": "c7607ba629dce36e29e72f46fcc7fe647949a75e52e7a06f7bd59a1263f9bc8b"
+    },
+    {
+      "candidate_id": "w2-95753a9281cb84199825e9c8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-95753a9281cb84199825e9c8/text_witness",
+      "excerpt_sha256": "1a3605877d91c0d1bb371fbdf8085a30fc95900b8b0e43af73d3e5301081a3fc"
+    },
+    {
+      "candidate_id": "w2-590676f8795c400072b9ca8f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-590676f8795c400072b9ca8f/text_witness",
+      "excerpt_sha256": "ebf622dae79f4211db58fd38ba1764fe1482e5170cbd5b72e70685cd004c193b"
+    }
+  ]
+}

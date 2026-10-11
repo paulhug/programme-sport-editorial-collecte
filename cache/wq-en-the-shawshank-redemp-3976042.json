@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-the-shawshank-redemp-3976042",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3976042",
+    "title": "The Shawshank Redemption",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:40:00Z",
+    "revision": "oldid 3976042",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot772"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9ee73e1b88d0b60c3c09c943",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ee73e1b88d0b60c3c09c943/text_witness",
+      "excerpt_sha256": "36ef7dda937af5225ad93f6ff29b547de578d5049ffef47e3fd308acdc50a49a"
+    }
+  ]
+}

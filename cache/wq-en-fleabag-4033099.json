@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-fleabag-4033099",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4033099",
+    "title": "Fleabag",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:40:00Z",
+    "revision": "oldid 4033099",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot772"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-25eac645c4dd0122c2fbec59",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25eac645c4dd0122c2fbec59/text_witness",
+      "excerpt_sha256": "52180d01682d5b176dccbcd99e6ff9b4343c3f52a04c948fae9588bd7c89f3c2"
+    }
+  ]
+}

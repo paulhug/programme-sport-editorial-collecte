@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-kaamelott-451326",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=451326",
+    "title": "Kaamelott",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:40:00Z",
+    "revision": "oldid 451326",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot772"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4c52461dbe40337218163c46",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c52461dbe40337218163c46/text_witness",
+      "excerpt_sha256": "47205b8f7a8527f5b9147db019497ac3cba364f012173fdc7cb5e81212727988"
+    },
+    {
+      "candidate_id": "w2-dcb5784bc817b97d43af9921",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dcb5784bc817b97d43af9921/text_witness",
+      "excerpt_sha256": "f8197eb7a7dfaeff0c8a016c45c05e5a18fa3b03fac7b0b329a4d0b2d54c1be2"
+    }
+  ]
+}
