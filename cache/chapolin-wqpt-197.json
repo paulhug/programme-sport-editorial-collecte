@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "chapolin-wqpt-197",
+    "url": "https://pt.wikiquote.org/wiki/Chapolin",
+    "title": "El Chapulín Colorado / Chapolin — Wikiquote portugais",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:37:16.660481Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn702view1",
+    "note": "Page redirigée vers El Chapulín Colorado ; avertissement sur liaison Wikidata, pas preuve d’absence réelle de la série."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c097818cc57b702a8220742c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c097818cc57b702a8220742c/text_witness",
+      "excerpt_sha256": "31798738856a1a40200008bd6936476b1a93cc39a730e772a8ad5cd1119c79ad"
+    },
+    {
+      "candidate_id": "w2-4ff04c2f6771ebc56ffbf715",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ff04c2f6771ebc56ffbf715/text_witness",
+      "excerpt_sha256": "00862f74f1e5f44f0b2a4a171e281f12b78ea18719a0d6090645a9cd6409f476"
+    },
+    {
+      "candidate_id": "w2-c69850b629c075b5f4b4cae0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c69850b629c075b5f4b4cae0/text_witness",
+      "excerpt_sha256": "d7a046b98f584a7f7fcef9a982b7aebf7dbbabfaed4aa5796d3c70e97733c29f"
+    }
+  ]
+}

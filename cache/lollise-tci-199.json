@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "lollise-tci-199",
+    "url": "https://thecreativeindependent.com/people/musician-lollise-on-growing-comfortable-with-exploring-difficult-subjects/",
+    "title": "Lollise — entretien Lior Phillips, 7 mars 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:40:40.715678Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn710view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-42dd91030f03fd2c1fdd24c2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42dd91030f03fd2c1fdd24c2/text_witness",
+      "excerpt_sha256": "267ca274578fc78218ddd8d76f6c0437e337c7096013f2d3c25fb01991687ac7"
+    },
+    {
+      "candidate_id": "w2-9f2300a189a50d07ac7d8be2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f2300a189a50d07ac7d8be2/text_witness",
+      "excerpt_sha256": "eda0311e43c19b70201fc7a6d541aeb83f4e730513667be114056f9288540a86"
+    }
+  ]
+}

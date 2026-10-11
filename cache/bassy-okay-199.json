@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bassy-okay-199",
+    "url": "https://www.okayafrica.com/blick-bassy-the-modern-cameroonian-griot-singing-about-exodus-migration/131850",
+    "title": "Blick Bassy — propos recueillis par DY Ngoy, OkayAfrica, 23 mars 2016",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:40:40.715688Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn710view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6ca281edf888ad8f6a89aa09",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ca281edf888ad8f6a89aa09/text_witness",
+      "excerpt_sha256": "caa3bdae120ff68c64ec4d2a16f96bc6744cea17a68d754706a911490a141631"
+    },
+    {
+      "candidate_id": "w2-d5541acc5fb306c38b01c6a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d5541acc5fb306c38b01c6a7/text_witness",
+      "excerpt_sha256": "3970747301e9199d6b7c43b9129e4ada88194cf5492873269b0a69591e0d8482"
+    }
+  ]
+}

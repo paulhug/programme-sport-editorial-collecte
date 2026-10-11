@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "bea-c4-200",
+    "url": "https://www.channel4.com/press/news/way-interview-writer-and-star-aisling-bea-aine",
+    "title": "Aisling Bea — This Way Up, Channel 4, 24 juillet 2019",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:41:20.107872Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn712view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2af2e9d16aaaca84eef99e36",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2af2e9d16aaaca84eef99e36/text_witness",
+      "excerpt_sha256": "bafee158f64a0c713077fd8da3184f3440826820066f54f609057e39adc2219b"
+    },
+    {
+      "candidate_id": "w2-36c84d2ad298c2773707c6ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36c84d2ad298c2773707c6ac/text_witness",
+      "excerpt_sha256": "d1528c82a5c9916b220e2469a3381c9901a9d60720faae6aec65d51aac305508"
+    },
+    {
+      "candidate_id": "w2-4c5d95ed42612aa5887e66b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c5d95ed42612aa5887e66b6/text_witness",
+      "excerpt_sha256": "7a7132ec5e6c092ccb346cde33613d948850970d931952ba6ffd27d264d67a97"
+    }
+  ]
+}

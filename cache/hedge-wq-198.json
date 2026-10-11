@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "hedge-wq-198",
+    "url": "https://en.wikiquote.org/wiki/Over_the_Hedge_(film)",
+    "title": "Over the Hedge — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:37:51.847479Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn704view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9b59e61f3ef5c664cdc50bbf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b59e61f3ef5c664cdc50bbf/text_witness",
+      "excerpt_sha256": "497d99423a93cdd416f3e9457edb9997c6dc80243b7cc5b04085842e6749d06f"
+    },
+    {
+      "candidate_id": "w2-ff3cc1a8f1a8488d5c5b1312",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff3cc1a8f1a8488d5c5b1312/text_witness",
+      "excerpt_sha256": "a5ac7f05dd2efec7d46ed7d0d82b58cd83f0bbba2a4c7153b1469e01c457770d"
+    },
+    {
+      "candidate_id": "w2-1f96d54a84fe25a39af9607b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f96d54a84fe25a39af9607b/text_witness",
+      "excerpt_sha256": "4dbc2c3e34e5e325fa8e0adf5023f657297dacdad0b241e3392b16d2814c4eaa"
+    }
+  ]
+}

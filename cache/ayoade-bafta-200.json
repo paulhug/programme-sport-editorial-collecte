@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "ayoade-bafta-200",
+    "url": "https://www.bafta.org/stories/richard-ayoade-interview/",
+    "title": "Richard Ayoade — BAFTA, 7 février 2012",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:41:20.107845Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn711view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-176a14c5ed114ccfdfab06cc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-176a14c5ed114ccfdfab06cc/text_witness",
+      "excerpt_sha256": "969567e7d92b29ab0a02a9e41ddd7836ad245caf306f2fbaf73aaf97610fbe74"
+    },
+    {
+      "candidate_id": "w2-cbd580ece2b8b582ca5448f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cbd580ece2b8b582ca5448f5/text_witness",
+      "excerpt_sha256": "d3a18b0a75dc9fb1d83e48a394d36044c1093f41584f0bff956acc6d640b11a3"
+    },
+    {
+      "candidate_id": "w2-057bc561d5629922183cb54d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-057bc561d5629922183cb54d/text_witness",
+      "excerpt_sha256": "06f28d7fb55a919857242e5d773f8f2d313cc810feda961f79bede2e2d580233"
+    }
+  ]
+}

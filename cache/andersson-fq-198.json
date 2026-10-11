@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "andersson-fq-198",
+    "url": "https://filmquarterly.org/2015/09/24/the-trivialist-cinema-of-roy-andersson-an-interview/",
+    "title": "Roy Andersson — entretien Megan Ratner, Film Quarterly, 24 septembre 2015",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:37:51.847490Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn704view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3571858729a09168ca5a4799",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3571858729a09168ca5a4799/text_witness",
+      "excerpt_sha256": "5f2115fe4444040023d80acfdf328f37df3e22bdce44f61e89dd07ccf13246c0"
+    },
+    {
+      "candidate_id": "w2-a498de428211204d558123f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a498de428211204d558123f4/text_witness",
+      "excerpt_sha256": "a671507344eb606eb8ff5d0318f6ee50dbfc4670ebe6c932368584716ae294b0"
+    }
+  ]
+}

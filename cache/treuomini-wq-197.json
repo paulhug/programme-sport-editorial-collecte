@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "treuomini-wq-197",
+    "url": "https://it.wikiquote.org/wiki/Tre_uomini_e_una_gamba",
+    "title": "Tre uomini e una gamba (1997) — Wikiquote italien",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:37:16.660453Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn702view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8d9e2cb2908e6b4d7e0a9a9e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d9e2cb2908e6b4d7e0a9a9e/text_witness",
+      "excerpt_sha256": "b36cdaa81dbb2bf04e3acf95a6b9704e996d0bc9005ee00db4ca6d92e28436f0"
+    },
+    {
+      "candidate_id": "w2-7ec516cce16eab293916b889",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ec516cce16eab293916b889/text_witness",
+      "excerpt_sha256": "098224d8bd7ebaef1c47182df19dbb1b014b2b76d8a64e2b8d9055ec9b0d2800"
+    },
+    {
+      "candidate_id": "w2-7abffb3a7535af0f94a39c4a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7abffb3a7535af0f94a39c4a/text_witness",
+      "excerpt_sha256": "ad356b28bb5b4d1faca1774cff07a725a61ec4e7865b4bfa179fa8d15c0bcb9b"
+    },
+    {
+      "candidate_id": "w2-c5c91eb2f740d98ab0ed4b30",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5c91eb2f740d98ab0ed4b30/text_witness",
+      "excerpt_sha256": "9b75e8876e9d5d5a25d55da2e0f816ce5ba7f0711c8575a3f70f68fdca76761f"
+    }
+  ]
+}

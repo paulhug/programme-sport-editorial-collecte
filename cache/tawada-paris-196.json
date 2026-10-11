@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "tawada-paris-196",
+    "url": "https://www.theparisreview.org/blog/2018/11/16/between-two-languages-an-interview-with-yoko-tawada/",
+    "title": "Yoko Tawada — entretien Alexandra Pereira, The Paris Review, 16 novembre 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:36:41.092816Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn699view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-49950e292114646abaff5120",
+      "excerpt_pointer": "data/candidates.jsonl#w2-49950e292114646abaff5120/text_witness",
+      "excerpt_sha256": "089b9c51cecea92e6ebae059e04455f32be3e73a1239eedbe064786f2f53ede4"
+    },
+    {
+      "candidate_id": "w2-e0fa0a0f3eb8a7e334c44783",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e0fa0a0f3eb8a7e334c44783/text_witness",
+      "excerpt_sha256": "f523e3451a110c71b520e1bf0e30f128e946e6ba81a646539a31d4cf500d06f0"
+    },
+    {
+      "candidate_id": "w2-23e05179345fc8ad9448b2ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23e05179345fc8ad9448b2ef/text_witness",
+      "excerpt_sha256": "bac4b6c9c864a059f98ecf5df82359156e9ba604f1386f25164faf4fe959b95c"
+    },
+    {
+      "candidate_id": "w2-d8ba706037fd5c0842cd7ca8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d8ba706037fd5c0842cd7ca8/text_witness",
+      "excerpt_sha256": "09e91ccec2ab86a661b960fbd8ce320b0e00f51351f00cd986881b5fe1b8f68e"
+    }
+  ]
+}

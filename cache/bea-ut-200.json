@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bea-ut-200",
+    "url": "https://universitytimes.ie/2018/09/aisling-bea/",
+    "title": "Aisling Bea — Dear Fresher Me, Donal MacNamee, 6 septembre 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:41:20.107880Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn712view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f911492521d4a8f0c63b7208",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f911492521d4a8f0c63b7208/text_witness",
+      "excerpt_sha256": "9dacce0c318ee85304e47c58a51d9ef4100818905fdcbd156b63ee8b5dddc8a4"
+    },
+    {
+      "candidate_id": "w2-0f0aef704c16351c0cc47ee6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f0aef704c16351c0cc47ee6/text_witness",
+      "excerpt_sha256": "da801d4f69414e2bca99e0823524d34e910e3be1f7f9525e7edd0a4f4c521a91"
+    }
+  ]
+}

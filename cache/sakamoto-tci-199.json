@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "sakamoto-tci-199",
+    "url": "https://thecreativeindependent.com/people/ryuichi-sakamoto-on-how-your-work-changes-as-you-get-older/",
+    "title": "Ryuichi Sakamoto — entretien Brandon Stosuy, 13 octobre 2017 ; republication 15 janvier 2021",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:40:40.715642Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn709view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2d4ce1c83385d075e4af1751",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d4ce1c83385d075e4af1751/text_witness",
+      "excerpt_sha256": "6add2c8da91646b9df1da009d88ca066d51758a190aafb62b08796e537507122"
+    },
+    {
+      "candidate_id": "w2-f905fa3c30e6e3f545fc5e83",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f905fa3c30e6e3f545fc5e83/text_witness",
+      "excerpt_sha256": "5f200fbc98a50bec41e6a06a6db1d423ee90da1b349495e685c25193634bc5f2"
+    },
+    {
+      "candidate_id": "w2-c3230cfa51d1136982d31b03",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3230cfa51d1136982d31b03/text_witness",
+      "excerpt_sha256": "578690ecf08f2ed8d58082bd9952aa7b10169c0497fc080a5e26acd75a188781"
+    }
+  ]
+}

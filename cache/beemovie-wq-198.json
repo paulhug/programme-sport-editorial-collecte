@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "beemovie-wq-198",
+    "url": "https://en.wikiquote.org/wiki/Bee_Movie",
+    "title": "Bee Movie (2007) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:37:51.847447Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn704view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-db43f5057a21bac564d73351",
+      "excerpt_pointer": "data/candidates.jsonl#w2-db43f5057a21bac564d73351/text_witness",
+      "excerpt_sha256": "65011eda1e395b0fc8eca48621c4911fa61ab831e454679a7a19e8478a3832fa"
+    },
+    {
+      "candidate_id": "w2-9602a7eda3cff07103333148",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9602a7eda3cff07103333148/text_witness",
+      "excerpt_sha256": "0eb6e53935de8abfd536e3d5a6710d5ba7a6d981198526a8299c068f1ea2ae18"
+    },
+    {
+      "candidate_id": "w2-0707923b72d687964cf2fd28",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0707923b72d687964cf2fd28/text_witness",
+      "excerpt_sha256": "8cca487be0f88047c328d4cc4e0d95a59da7c95577a95b02d314337c85dcdec6"
+    }
+  ]
+}

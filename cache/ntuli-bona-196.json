@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ntuli-bona-196",
+    "url": "https://www.bona.co.za/celebrity/catch-celeste-ntuli/",
+    "title": "Celeste Ntuli — entretien Bona Magazine, texte attribué à Fundiswa Nkwanyana",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:36:41.092827Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn700view0",
+    "note": "En-tête Bongiwe Tshiqi, crédit du texte Fundiswa Nkwanyana ; date absente du rendu. Reprise NoJokesComedy non utilisée comme source indépendante."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a80620a0879e433c877f2053",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a80620a0879e433c877f2053/text_witness",
+      "excerpt_sha256": "34a287a71d702f23cb869ff43da554d22e697927cb5104c11b2292a9d18ab7bd"
+    },
+    {
+      "candidate_id": "w2-924f9fa058aa49b8fed1f6ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-924f9fa058aa49b8fed1f6ca/text_witness",
+      "excerpt_sha256": "012391c83207d3c10ea8e8983f86bc46a88bc7e4676aa9fbb6d9e90d26a4c4ef"
+    }
+  ]
+}
