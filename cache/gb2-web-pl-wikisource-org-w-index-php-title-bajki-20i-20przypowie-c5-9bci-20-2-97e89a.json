@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-97e89a",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Osie%C5%82%20i%20w%C3%B3%C5%82&oldid=3247697",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Osieł i wół » — pl.wikisource (révision 3247697)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247697",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2a42fc612b72629a567b4230",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a42fc612b72629a567b4230/text_witness",
+      "excerpt_sha256": "03cec030df953fef840c1b3c40defbcbcfcbabca9249a042a1af7f8127b979e4"
+    }
+  ]
+}

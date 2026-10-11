@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-da0f5f",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Wino%20szampa%C5%84skie&oldid=3247760",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wino szampańskie » — pl.wikisource (révision 3247760)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247760",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9c8e69a59c737d3760aece84",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9c8e69a59c737d3760aece84/text_witness",
+      "excerpt_sha256": "e8ec305e7c7f8ee213ac1243ef6f22408b7b7eba0ae864d04b10458346da932e"
+    }
+  ]
+}

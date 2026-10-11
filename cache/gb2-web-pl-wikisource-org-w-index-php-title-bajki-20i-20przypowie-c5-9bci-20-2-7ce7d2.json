@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-7ce7d2",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/S%C5%82o%C5%84%20i%20pszczo%C5%82a&oldid=3247744",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Słoń i pszczoła » — pl.wikisource (révision 3247744)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247744",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a3a7cb3d46d3822467cb33b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3a7cb3d46d3822467cb33b1/text_witness",
+      "excerpt_sha256": "9771bf77dddadc2dc4ac030ef1fa27048e9ed192900cf25cab6b752661e78894"
+    }
+  ]
+}

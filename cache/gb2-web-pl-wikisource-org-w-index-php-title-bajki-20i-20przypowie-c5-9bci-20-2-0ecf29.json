@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-0ecf29",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Jowisz%20i%20owce&oldid=3247651",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Jowisz i owce » — pl.wikisource (révision 3247651)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247651",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4b8f90566658f79bd4354498",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b8f90566658f79bd4354498/text_witness",
+      "excerpt_sha256": "d51a7274e7eb56471fbffee95ee95c7b45771293f6c772d7ff8151abb457882c"
+    }
+  ]
+}

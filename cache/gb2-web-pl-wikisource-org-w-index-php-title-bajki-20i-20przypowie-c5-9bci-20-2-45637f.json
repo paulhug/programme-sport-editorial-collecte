@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-45637f",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Lew%20pokorny&oldid=3247673",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lew pokorny » — pl.wikisource (révision 3247673)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247673",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fb61198bdfe22561fdb6b6f1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb61198bdfe22561fdb6b6f1/text_witness",
+      "excerpt_sha256": "7f0a24737ed21e5a042726f9fd73e6e3c456d79961b4226b5a37e56543217fac"
+    },
+    {
+      "candidate_id": "w2-b262b258f78932303d06d523",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b262b258f78932303d06d523/text_witness",
+      "excerpt_sha256": "afe7ca1f955f4a0d8c78b26b8090ab3e653e2c0d7a0f315f0e83e6c66e273df3"
+    }
+  ]
+}

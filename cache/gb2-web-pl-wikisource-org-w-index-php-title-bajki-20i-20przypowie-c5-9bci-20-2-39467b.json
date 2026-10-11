@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-39467b",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Mysz%20i%20kot&oldid=3247682",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Mysz i kot » — pl.wikisource (révision 3247682)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247682",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-352d6eefc805404bb0c8c75e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-352d6eefc805404bb0c8c75e/text_witness",
+      "excerpt_sha256": "2093aa48a2052191493b726e7a3ba198937050f2a8e21fe74cd904c7a02b3aa1"
+    }
+  ]
+}

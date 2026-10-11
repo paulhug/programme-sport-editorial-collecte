@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-14e53a",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Doktor%20i%20zdrowie&oldid=3247623",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Doktor i zdrowie » — pl.wikisource (révision 3247623)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247623",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e55b3cc017ff458ae350a0e6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e55b3cc017ff458ae350a0e6/text_witness",
+      "excerpt_sha256": "deb5bc9776e4e6ff8423cde2b58eec4528023063c102e5721ce8bbd93bfd2db3"
+    }
+  ]
+}

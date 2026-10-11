@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-988354",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Bogacz%20i%20%C5%BCebrak&oldid=3247603",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Bogacz i żebrak » — pl.wikisource (révision 3247603)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247603",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0ced22b8a9d2562bcd8e00b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ced22b8a9d2562bcd8e00b7/text_witness",
+      "excerpt_sha256": "c230fca76f34a0e2c6d6da462cc65251b3e4275ec83a24b0631842d6650c41f3"
+    }
+  ]
+}

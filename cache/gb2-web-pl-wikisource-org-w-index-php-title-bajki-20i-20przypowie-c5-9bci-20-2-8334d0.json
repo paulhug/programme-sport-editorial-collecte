@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-8334d0",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Wyb%C3%B3r&oldid=3247765",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wybór » — pl.wikisource (révision 3247765)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247765",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a6f65e3e3489fa54a80014fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6f65e3e3489fa54a80014fa/text_witness",
+      "excerpt_sha256": "1bb7cd979f11bdce53f9a9ffae127aa9e0e8fde0670b1924aecfa6d8e6c2e9a8"
+    }
+  ]
+}

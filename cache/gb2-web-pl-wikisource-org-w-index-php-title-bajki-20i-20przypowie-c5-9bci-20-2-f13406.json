@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-f13406",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Lis%20i%20osie%C5%82&oldid=3247674",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lis i osieł » — pl.wikisource (révision 3247674)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247674",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-035a164b979e2a17a2d83d2f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-035a164b979e2a17a2d83d2f/text_witness",
+      "excerpt_sha256": "4ecf5ed9af960e4cc78ad86f4a66590943657d1872e1487be74c0c2128afc3ca"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-946a00",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Zwierciad%C5%82o%20pochlebne&oldid=3247776",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Zwierciadło pochlebne » — pl.wikisource (révision 3247776)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:41+02:00",
+    "revision": "oldid 3247776",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9081"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f76dfbdbea18aefa4fc0273e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f76dfbdbea18aefa4fc0273e/text_witness",
+      "excerpt_sha256": "6c41066c9dba1ed15fd1590dadf3e72f80f5f485be3289f93e6e7912a59c8494"
+    }
+  ]
+}
