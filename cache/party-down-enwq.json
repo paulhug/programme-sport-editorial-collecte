@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "party-down-enwq",
+    "url": "https://en.wikiquote.org/wiki/Party_Down",
+    "title": "Wikiquote — Party Down, saisons 1 et 2",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:31:08.001145Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1373view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ecbdfc519fd5fb81192a161c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ecbdfc519fd5fb81192a161c/text_witness",
+      "excerpt_sha256": "198fe93d97db6398d397ca61495c5d56bdc4f7fff0712834181043336939d4c2"
+    },
+    {
+      "candidate_id": "w2-049566758357eb6955df9900",
+      "excerpt_pointer": "data/candidates.jsonl#w2-049566758357eb6955df9900/text_witness",
+      "excerpt_sha256": "7577c357e96bfa9f365706fc05c4a2f96bd39caecabe01d2fae6155030811121"
+    },
+    {
+      "candidate_id": "w2-98306f6963feefe8e10da214",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98306f6963feefe8e10da214/text_witness",
+      "excerpt_sha256": "ce94f2678b3d5b517beb73b939d89516dfdf4177a5e9f60572dfadfbed35823a"
+    }
+  ]
+}

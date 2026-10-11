@@ -7821,5 +7821,111 @@
       "2fea35a6aea80002f08e005e85a9c4df3c8e12f8162d0c624f127c2fb903dad1",
       "ebe8dd446e308104fba5c4a423741a78360a652be39eaf0d53aac6eb77f4aa60"
     ]
+  },
+  "gauld-alto-2020": {
+    "quoted_words": 17,
+    "processed": [
+      "d3a47c55ad1885d3f0d0e8bbc653da3194668d0e1bf0f4767aba6beb524395b2",
+      "ac10ee39b3789c9c2dd0e1322856c2f6f762a509fcc854be0202ebfe97c2619f"
+    ]
+  },
+  "sacheri-radio-2018": {
+    "quoted_words": 18,
+    "processed": [
+      "f548c033849c6f50782241ef80196d928ffdda34d053fdb990ef8844545e58ee",
+      "8e745344386cdbe210cc0d6a7f4e4537053efcfbe41c9c14f0f34e6529d3f213"
+    ]
+  },
+  "panahi-slant-2025": {
+    "quoted_words": 16,
+    "processed": [
+      "b2cd8ff1aeb3e34d97be53aa9729eab44fd4d2a7ff941b9ed56c7d1265aee855",
+      "927edaf78ee4bfc1ee81d2f7674ff675a99222a5ff99b74624acaddd776b7fb0"
+    ]
+  },
+  "wonderfalls-enwq": {
+    "quoted_words": 21,
+    "processed": [
+      "d321692149ccf7080847fa767b69144d94b8caeb091a4856ca7ff4ef70b7d59d",
+      "956297e5815d1bd0ea709de086cf2814a23446c4c8c2dca502dfa3aa65f4e6c2",
+      "0aa0dcdf3303d62e1168e22834c7c74e7337b7f78779868f548c2bca7af65e34"
+    ]
+  },
+  "omar-openart-2014": {
+    "quoted_words": 19,
+    "processed": [
+      "d9ebba14cbee3634199efe5ffec303d75361f6ba4c55e597929f31b2b17af8a7",
+      "d0885248ef0248905b4ae2aa240556a3b56d1ff0e494723d8e13ed305344a349"
+    ]
+  },
+  "adriana-latina": {
+    "quoted_words": 24,
+    "processed": [
+      "1bc24ff11a270a4c2f3b9229154b6865a7d94a34dd41de38a94c5341c9026bcb",
+      "57a06823c7324167f76c63a912a1255c7c5550e9684227d22513c05f5b323919"
+    ]
+  },
+  "welsh-omniglot": {
+    "quoted_words": 22,
+    "processed": [
+      "6437c35b4fb1195584a04521ae99ff2cf3b4d9b2f877af58a15c182e60aa47dc",
+      "95cec1b862ca95584370c7669879dcdbe5b841b126e5f17758988b1d1ad24def",
+      "c5f30c484c4f197dd2635de9c63e0fe949fc7dcd76ad575aeaa900d1d97aa26a",
+      "f92b812f147eb162c5975813dd8f8ff8ac559541d11a6972258aea0c8aeec5d6"
+    ]
+  },
+  "ruha-aratoi-2015": {
+    "quoted_words": 16,
+    "processed": [
+      "497c7376a28fa3840239d54b8ddd07d6b5eee0c5b58c19de2645b11a05d51763",
+      "839492b360414cd715e3d4bc3401f9ff2bb0ed5724a69b66eab7958bdfff2e80"
+    ]
+  },
+  "tonga-auckland-archive": {
+    "quoted_words": 7,
+    "processed": [
+      "bd9a13873e8663f45e2e873a1d1dee90fde65fe8f5e28332d6de88561b2c132b"
+    ]
+  },
+  "tonga-tepapa-2017": {
+    "quoted_words": 5,
+    "processed": [
+      "6fde0261d9bc4173cb80b4b9c89d420034204d88c08333564a2c39589ac86e4b"
+    ]
+  },
+  "kumar-timeout-2018": {
+    "quoted_words": 17,
+    "processed": [
+      "608eb3e811e33042e7a77a9167a18e7b77b77100fe60b9290dad60d55bd6e804",
+      "aacde8f91a4eef22ecff1dee689bcb6f7f19fdfc559e6e6516ced3492daa51c5"
+    ]
+  },
+  "party-down-enwq": {
+    "quoted_words": 21,
+    "processed": [
+      "91170de273f8b1929e16bc7c21602714e9540746e70436cf0d09e58657e9bd9c",
+      "0418e0c28eabdb550acd8470ea5f5890e1a24dab6eb790099e66db3a73523ada",
+      "d92bdbd725c90f10b40025a058885b6a5e1d98a5c110acc9224a42d8887f6cf4"
+    ]
+  },
+  "lodge49-catalog": {
+    "quoted_words": 16,
+    "processed": [
+      "782af57940387bc0f91dac9b6b2508beffe4d100b63e5049af23f80076885e2d"
+    ]
+  },
+  "dc-mariko-tamaki-2021": {
+    "quoted_words": 17,
+    "processed": [
+      "06712e4916d22e768ac3aff1c1cffc56887a9764db3272e3768464566c91beb1",
+      "8cf49ef786851fa4f0be4bd00af6bc67d391cbb815141390c0cf57d49bb7fbb8"
+    ]
+  },
+  "cartoonbrew-hosoda-mirai-2018": {
+    "quoted_words": 18,
+    "processed": [
+      "795f34fc24725a2dcce93e1365d60012a53025084abf151ecbffdca2bb82b871",
+      "6849b38b792765586e94b300839bfa3ffe585c72d4f4dfc2904b7800f212a0cc"
+    ]
   }
 }

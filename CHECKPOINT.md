@@ -1,8 +1,8 @@
 # Collecte libre — checkpoint de reprise
 
-2345 candidats cumulés, **1377 nouveaux depuis la reprise** du HEAD `24a7d814`. 2343 témoins textuels contrôlés : 1209 primaires et 1134 secondaires. 1069 URL de preuve distinctes ; 47 doublons rejetés.
+2376 candidats cumulés, **1408 nouveaux depuis la reprise** du HEAD `24a7d814`. 2374 témoins textuels contrôlés : 1229 primaires et 1145 secondaires. 1084 URL de preuve distinctes ; 47 doublons rejetés.
 
-Prochain lot : **602**. Dernier lot acquis : **601**. Les lots 001–159 sont préservés dans GitHub, même si la restauration locale est partielle. Aucun ancien lot réingéré.
+Prochain lot : **617**. Dernier lot acquis : **616**. Les lots 001–159 sont préservés dans GitHub, même si la restauration locale est partielle. Aucun ancien lot réingéré.
 
 La copie scratch précédente a été supprimée par entretien automatique. GitHub n’avait pas reçu les lots 160–165 de cette copie. La cause de l’incident de session reste inconnue ; aucune corruption GitHub constatée. Bilan : `reports/reprise-2026-10-11.json`.
 

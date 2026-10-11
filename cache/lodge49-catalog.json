@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "lodge49-catalog",
+    "url": "https://www.quotecatalog.com/source/lodge-49",
+    "title": "Quote Catalog — Lodge 49, saison 1",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:31:09.722645Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1373view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2580e40e36069916f1168869",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2580e40e36069916f1168869/text_witness",
+      "excerpt_sha256": "7c96502a5c67f25f7086b3e0e54994fc93444318ab83e314528d381e6c71ff23"
+    }
+  ]
+}

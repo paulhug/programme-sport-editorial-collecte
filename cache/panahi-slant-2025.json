@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "panahi-slant-2025",
+    "url": "https://www.slantmagazine.com/film/jafar-panahi-interview-it-was-just-an-accident/",
+    "title": "Marshall Shaffer — Slant, 15 octobre 2025 ; aide à la traduction Sheida Dayani",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:28:16.161631Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1366view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a84a9dbd164a35dcc39e968f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a84a9dbd164a35dcc39e968f/text_witness",
+      "excerpt_sha256": "0e9cbda7fe660011e6eb80acdea912f10300b24567d2571444ad5d5273554586"
+    },
+    {
+      "candidate_id": "w2-a8e349398ab7b618d8b67070",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8e349398ab7b618d8b67070/text_witness",
+      "excerpt_sha256": "6ef170042b7d7f4b715d70f17dfe5641ebcf0f6e72e8fc8fb200e247886012b7"
+    }
+  ]
+}

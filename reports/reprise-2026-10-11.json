@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T05:25:35.472453+00:00",
+  "checked_at": "2026-10-11T05:34:36.678443+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2345,
-  "new_candidates": 1377,
+  "candidates": 2376,
+  "new_candidates": 1408,
   "lots_added": [
     "160",
     "161",
@@ -446,17 +446,32 @@
     "598",
     "599",
     "600",
-    "601"
+    "601",
+    "602",
+    "603",
+    "604",
+    "605",
+    "606",
+    "607",
+    "608",
+    "609",
+    "610",
+    "611",
+    "612",
+    "613",
+    "614",
+    "615",
+    "616"
   ],
-  "next_lot": "602",
-  "opened_text_proofs": 2343,
-  "opened_primary_text_proofs": 1209,
-  "opened_secondary_text_proofs": 1134,
-  "distinct_source_urls": 1069,
+  "next_lot": "617",
+  "opened_text_proofs": 2374,
+  "opened_primary_text_proofs": 1229,
+  "opened_secondary_text_proofs": 1145,
+  "distinct_source_urls": 1084,
   "rejected_duplicates": 47,
   "new_rejected_duplicates": 11,
   "verification_levels": {
-    "opened_text_match": 2343,
+    "opened_text_match": 2374,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -1015,6 +1030,18 @@
       "status": "403 Forbidden",
       "retrieval_ref": "turn1359view2",
       "action": "Source reportée sans contournement ; autre entretien indépendant de 2016 consulté."
+    },
+    {
+      "url": "https://swahiliproverbs.afrst.illinois.edu/reputation.html",
+      "status": "502 Bad Gateway",
+      "retrieval_ref": "turn1370view0",
+      "action": "Source reportée ; aucun extrait de résultat de recherche ingéré."
+    },
+    {
+      "url": "https://natlib.govt.nz/blog/posts/ko-e-kai-ia-a-e-tonga",
+      "status": "Page sans texte exploitable (iframe seul)",
+      "retrieval_ref": "turn1370view2",
+      "action": "Source reportée ; zéro candidat."
     }
   ],
   "source_decisions": [
