@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-austin-4001581",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4001581",
+    "title": "Austin Powers: International Man of Mystery",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 4001581",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8f1e70d5d0621a3d0e2e17b0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8f1e70d5d0621a3d0e2e17b0/text_witness",
+      "excerpt_sha256": "71648eee5746d245268b9cc516a7dac7c00cfb513deb863a088b50dd053c8d70"
+    },
+    {
+      "candidate_id": "w2-2cd4867e3d262becdc839b59",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2cd4867e3d262becdc839b59/text_witness",
+      "excerpt_sha256": "1be4f8e76b8a8b8b99e966d2086acca880b0f6f79f5da6951554c0d5a1b4b6ca"
+    },
+    {
+      "candidate_id": "w2-6cb1ecf022c3e7b1aa89ee3c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6cb1ecf022c3e7b1aa89ee3c/text_witness",
+      "excerpt_sha256": "9124b56156542121abe8a2024aaf14970387dbd800635082d090b1018996edb4"
+    }
+  ]
+}

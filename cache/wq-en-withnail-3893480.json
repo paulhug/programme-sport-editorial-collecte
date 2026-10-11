@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-withnail-3893480",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3893480",
+    "title": "Withnail and I",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 3893480",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-40501239caba564d7262621d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40501239caba564d7262621d/text_witness",
+      "excerpt_sha256": "1eac8b332c0d6b1d9d9314b39afb3617f534d33240eded0880514fcf206e635a"
+    },
+    {
+      "candidate_id": "w2-298c9128a83c24e0eff9f1bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-298c9128a83c24e0eff9f1bd/text_witness",
+      "excerpt_sha256": "3ef82b50b80774f47aaae35117a720ed5955f06b9b53a771cd765daf77f7f846"
+    }
+  ]
+}

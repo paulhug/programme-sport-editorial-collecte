@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-sunshine-3931605",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3931605",
+    "title": "Little Miss Sunshine",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 3931605",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b6bff13576b0f734da382a22",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6bff13576b0f734da382a22/text_witness",
+      "excerpt_sha256": "27f04ebe11c8e1e0b52fe2f2223797f1c4632f0e885c31afd342d3d43935eb37"
+    }
+  ]
+}

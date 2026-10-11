@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-up-3982261",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3982261",
+    "title": "Up (2009 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 3982261",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a6eb94cbe39a4d18a3e6cd52",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6eb94cbe39a4d18a3e6cd52/text_witness",
+      "excerpt_sha256": "39b7e62a37eb681cc2620dcc0d6acd2c03ad8f6ea5176a700e5ffcbdff258d20"
+    }
+  ]
+}

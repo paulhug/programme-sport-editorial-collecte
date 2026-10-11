@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-train-3901736",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3901736",
+    "title": "Trainspotting (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 3901736",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ca0757ec11b28e8b28a2e478",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca0757ec11b28e8b28a2e478/text_witness",
+      "excerpt_sha256": "45a2a39fef636ae80be2c46f02ea8b430accd22e864f510994dd4c59c1c4cf89"
+    },
+    {
+      "candidate_id": "w2-37827aec36b7995243a69736",
+      "excerpt_pointer": "data/candidates.jsonl#w2-37827aec36b7995243a69736/text_witness",
+      "excerpt_sha256": "020e7f23dee3999ea4ab677c9ca08c9803cce86b00c6fbf3315e1f9920c619b8"
+    }
+  ]
+}

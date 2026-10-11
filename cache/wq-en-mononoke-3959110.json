@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-mononoke-3959110",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3959110",
+    "title": "Princess Mononoke",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 3959110",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-85cdbdd33578b193c3fc3456",
+      "excerpt_pointer": "data/candidates.jsonl#w2-85cdbdd33578b193c3fc3456/text_witness",
+      "excerpt_sha256": "128d204449b5d74c50a09ed67e88da03ce5efbd603d2aafa4f343e60f2653a8f"
+    }
+  ]
+}

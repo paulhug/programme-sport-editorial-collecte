@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-airplane-3987485",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3987485",
+    "title": "Airplane!",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 3987485",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea4be1a56b961dd2546b9142",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea4be1a56b961dd2546b9142/text_witness",
+      "excerpt_sha256": "f167c0ef1714d792232fd05b5b97e7f06e2672f35991476804f34e94a7ec4873"
+    },
+    {
+      "candidate_id": "w2-28ef3c9448eece754b59a6ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28ef3c9448eece754b59a6ff/text_witness",
+      "excerpt_sha256": "65d715b29adae07e4cd52e5d7b2547b9d3770855aef92e8959d50f28f1f00e6f"
+    }
+  ]
+}

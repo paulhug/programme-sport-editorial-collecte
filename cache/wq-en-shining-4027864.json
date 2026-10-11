@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-shining-4027864",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4027864",
+    "title": "The Shining (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 4027864",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-605b2e7bae6c23924379ef0f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-605b2e7bae6c23924379ef0f/text_witness",
+      "excerpt_sha256": "1e7499a1d02a4e50e24a78773dba8966ef3ab37c4ea3cac010eb01c362175e85"
+    },
+    {
+      "candidate_id": "w2-5a3689a024a1afa7fd19c7e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a3689a024a1afa7fd19c7e2/text_witness",
+      "excerpt_sha256": "8ee9732fc02f4b52d242199ebccba758e90e62aef4bb3b0e966385ce1b07f99d"
+    },
+    {
+      "candidate_id": "w2-f38a3032e010fdeb69a204c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f38a3032e010fdeb69a204c6/text_witness",
+      "excerpt_sha256": "99e9a0f4693bb9249ea90a51c666c74e1fa117914be3b58cf4dd9591f1348cdd"
+    }
+  ]
+}

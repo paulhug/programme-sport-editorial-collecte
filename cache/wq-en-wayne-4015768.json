@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-wayne-4015768",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4015768",
+    "title": "Wayne's World (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 4015768",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-000242806e1f0aa360f0a854",
+      "excerpt_pointer": "data/candidates.jsonl#w2-000242806e1f0aa360f0a854/text_witness",
+      "excerpt_sha256": "ebdb4ced1a938b05534f7755bc4f6aeb6a3ba42fafe7a5ec9eed96ef85e03979"
+    }
+  ]
+}

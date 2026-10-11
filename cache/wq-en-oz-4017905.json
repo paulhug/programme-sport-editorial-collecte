@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-oz-4017905",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4017905",
+    "title": "The Wizard of Oz (1939 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 4017905",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3b7b724dad55a3c2c40e115c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b7b724dad55a3c2c40e115c/text_witness",
+      "excerpt_sha256": "0bdd69d2fe33b57ea86a1e96efe2afc2c98ea4d56dcdac8354e13a04658aff1a"
+    },
+    {
+      "candidate_id": "w2-e679df0d8b39a823c2744db4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e679df0d8b39a823c2744db4/text_witness",
+      "excerpt_sha256": "43e981f313c0f691f6fa0de5cc1ccf77c32be8dd855395886256e2e2b1b91d8b"
+    },
+    {
+      "candidate_id": "w2-dbb613c1b1d57edc60110689",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dbb613c1b1d57edc60110689/text_witness",
+      "excerpt_sha256": "570cfb0bc91b17e5fbf0220ac2273862f3da0bb720c1f01eb87b674abe6887b0"
+    }
+  ]
+}

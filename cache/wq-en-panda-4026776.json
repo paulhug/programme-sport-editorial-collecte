@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-panda-4026776",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4026776",
+    "title": "Kung Fu Panda",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:50:00Z",
+    "revision": "oldid 4026776",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot766"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea0bd3ad206336e437829c63",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea0bd3ad206336e437829c63/text_witness",
+      "excerpt_sha256": "10753bc08162ef746b912a1920491afc732dd17609db28c3a438d4f348a8d515"
+    },
+    {
+      "candidate_id": "w2-7be08a01158ca04fc34d3fcf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7be08a01158ca04fc34d3fcf/text_witness",
+      "excerpt_sha256": "e8f37b6fc6027581c854f36fe9f67434de0d78945dc0536d82a854fd7371f11e"
+    }
+  ]
+}
