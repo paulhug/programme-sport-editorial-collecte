@@ -1,0 +1,856 @@
+{
+ "lot": "9031",
+ "sources": [
+  {
+   "id": "gb2-web-www-sonyclassics-com-assets-screenplays-living-living-screenplay-pdf-358f03",
+   "url": "https://www.sonyclassics.com/assets/screenplays/living/living-screenplay.pdf",
+   "title": "« Living » — scénario (Sony Pictures Classics)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T23:53:10+02:00",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Œuvre protégée (Kazuo Ishiguro (d’après « Vivre » d’Akira Kurosawa)) ; extrait très court, revue juridique obligatoire.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9031"
+  },
+  {
+   "id": "gb2-web-www-sonyclassics-com-assets-screenplays-jockey-jockey-screenplay-pdf-c5486d",
+   "url": "https://www.sonyclassics.com/assets/screenplays/jockey/jockey-screenplay.pdf",
+   "title": "« Jockey » — scénario (Sony Pictures Classics)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T23:53:10+02:00",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Œuvre protégée (Clint Bentley et Greg Kwedar) ; extrait très court, revue juridique obligatoire.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9031"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-09d8fb",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D0%BE%D1%81%D0%B5%D0%B4%20%E2%80%94%20%D0%A0%D1%83%D0%B1%D0%B5%D0%B6&oldid=2238212",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Сосед — Рубеж » — ru.wikisource (révision 2238212)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T23:53:10+02:00",
+   "revision": "oldid 2238212",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9031"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a859f2",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D0%B2%D0%BE%D0%B5%D0%BE%D0%B1%D1%8B%D1%87%D0%B8%D0%B5&oldid=2239150",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Своеобычие » — ru.wikisource (révision 2239150)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T23:53:10+02:00",
+   "revision": "oldid 2239150",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9031"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-aeafd1",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A2%D0%B0%D0%B9%D0%BD%D0%B0%20%E2%80%94%20%D0%9B%D1%8E%D0%B1%D0%BE%D0%BF%D1%8B%D1%82%D1%81%D1%82%D0%B2%D0%BE&oldid=2239279",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Тайна — Любопытство » — ru.wikisource (révision 2239279)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T23:53:10+02:00",
+   "revision": "oldid 2239279",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9031"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-d90e1b",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%97%D0%B0%D0%BF%D0%B0%D1%81&oldid=2239116",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Запас » — ru.wikisource (révision 2239116)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T23:53:10+02:00",
+   "revision": "oldid 2239116",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9031"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-living-living-screenplay-pdf-358f03",
+   "locator": "« Living » — scénario (Sony Pictures Classics) | A zombie’s rather like an Egyptian mummy.",
+   "text_witness": "A zombie’s rather like an Egyptian mummy.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Un zombie, c’est un peu comme une momie égyptienne.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Kazuo Ishiguro (d’après « Vivre » d’Akira Kurosawa)",
+   "character": "Margaret",
+   "work": {
+    "title": "Living",
+    "year": 2022,
+    "medium": "film"
+   },
+   "context_fr": "Elle révèle le surnom qu’elle donne à M. Williams, « Mr Zombie ».",
+   "reference": "« Living » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "FUNNY",
+    "ABSURD"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-living-living-screenplay-pdf-358f03",
+   "locator": "« Living » — scénario (Sony Pictures Classics) | An Egyptian mummy except... I can walk about!",
+   "text_witness": "An Egyptian mummy except... I can walk about!",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Une momie égyptienne, sauf que… je peux me promener !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Kazuo Ishiguro (d’après « Vivre » d’Akira Kurosawa)",
+   "character": "Williams",
+   "work": {
+    "title": "Living",
+    "year": 2022,
+    "medium": "film"
+   },
+   "context_fr": "",
+   "reference": "« Living » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-living-living-screenplay-pdf-358f03",
+   "locator": "« Living » — scénario (Sony Pictures Classics) | Stomach. A death sentence.",
+   "text_witness": "Stomach. A death sentence.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "L’estomac. Une condamnation à mort.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Kazuo Ishiguro (d’après « Vivre » d’Akira Kurosawa)",
+   "character": "Sutherland",
+   "work": {
+    "title": "Living",
+    "year": 2022,
+    "medium": "film"
+   },
+   "context_fr": "Réponse au barman qui demande de quoi souffre M. Williams.",
+   "reference": "« Living » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-jockey-jockey-screenplay-pdf-c5486d",
+   "locator": "« Jockey » — scénario (Sony Pictures Classics) | Looks like he’s running downhill.",
+   "text_witness": "Looks like he’s running downhill.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "On dirait qu’il court en descente.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Clint Bentley et Greg Kwedar",
+   "character": "Leo",
+   "work": {
+    "title": "Jockey",
+    "year": 2021,
+    "medium": "film"
+   },
+   "context_fr": "Deux vieux jockeys admirent un cheval à l’entraînement.",
+   "reference": "« Jockey » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-jockey-jockey-screenplay-pdf-c5486d",
+   "locator": "« Jockey » — scénario (Sony Pictures Classics) | Work these horses in the dark.",
+   "text_witness": "Work these horses in the dark.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Faire travailler ces chevaux dans le noir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Clint Bentley et Greg Kwedar",
+   "character": "Leo",
+   "work": {
+    "title": "Jockey",
+    "year": 2021,
+    "medium": "film"
+   },
+   "context_fr": "Il soupçonne les entraîneurs de vouloir être malins.",
+   "reference": "« Jockey » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-09d8fb",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Не купи двора, купи соседа.",
+   "text_witness": "Не купи двора, купи соседа.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "N’achète pas la cour, achète le voisin.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Сосед — Рубеж »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Сосед — Рубеж » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Сосед — Рубеж » — ru.wikisource (révision 2238212)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-09d8fb",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Близкий (Ближний) сосед лучше дальней родни.",
+   "text_witness": "Близкий (Ближний) сосед лучше дальней родни.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Un voisin proche vaut mieux qu’une parenté lointaine.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Сосед — Рубеж »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Сосед — Рубеж » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Сосед — Рубеж » — ru.wikisource (révision 2238212)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-09d8fb",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | С соседом дружись, а тын (а забор) городи.",
+   "text_witness": "С соседом дружись, а тын (а забор) городи.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Sois ami avec ton voisin, mais dresse la clôture.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Сосед — Рубеж »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Сосед — Рубеж » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Сосед — Рубеж » — ru.wikisource (révision 2238212)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-09d8fb",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Межа и твоя и моя.",
+   "text_witness": "Межа и твоя и моя.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "La borne est à toi et à moi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Сосед — Рубеж »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Сосед — Рубеж » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Сосед — Рубеж » — ru.wikisource (révision 2238212)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a859f2",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Поп свое, а черт свое.",
+   "text_witness": "Поп свое, а черт свое.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le pope a son idée, le diable la sienne.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Своеобычие »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Своеобычие » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Своеобычие » — ru.wikisource (révision 2239150)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a859f2",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Как умею, так и брею.",
+   "text_witness": "Как умею, так и брею.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Je rase comme je sais.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Своеобычие »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Своеобычие » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Своеобычие » — ru.wikisource (révision 2239150)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a859f2",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Всякий гад на свой лад.",
+   "text_witness": "Всякий гад на свой лад.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Chaque bestiole à sa façon.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Своеобычие »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Своеобычие » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Своеобычие » — ru.wikisource (révision 2239150)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a859f2",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Каждая собака в своей шерсти ходит.",
+   "text_witness": "Каждая собака в своей шерсти ходит.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Chaque chien porte son propre poil.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Своеобычие »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Своеобычие » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Своеобычие » — ru.wikisource (révision 2239150)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-aeafd1",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Что скажешь? — А что спросишь.",
+   "text_witness": "Что скажешь? — А что спросишь.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Que diras-tu ? — Ce que tu demanderas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Тайна — Любопытство »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Тайна — Любопытство » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Тайна — Любопытство » — ru.wikisource (révision 2239279)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-aeafd1",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Что знаешь, того и знать не хочется.",
+   "text_witness": "Что знаешь, того и знать не хочется.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ce que l’on sait, on n’a plus envie de le savoir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Тайна — Любопытство »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Тайна — Любопытство » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Тайна — Любопытство » — ru.wikisource (révision 2239279)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-aeafd1",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Много знать — скоро состареешься.",
+   "text_witness": "Много знать — скоро состареешься.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Trop savoir fait vieillir vite.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Тайна — Любопытство »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Тайна — Любопытство » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Тайна — Любопытство » — ru.wikisource (révision 2239279)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-aeafd1",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Много знать — мало спать.",
+   "text_witness": "Много знать — мало спать.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Beaucoup savoir, peu dormir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Тайна — Любопытство »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Тайна — Любопытство » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Тайна — Любопытство » — ru.wikisource (révision 2239279)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-d90e1b",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Запас мешку не порча.",
+   "text_witness": "Запас мешку не порча.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "La réserve ne gâte pas le sac.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Запас »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Запас » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Запас » — ru.wikisource (révision 2239116)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-d90e1b",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Едешь на день, бери хлеба на неделю.",
+   "text_witness": "Едешь на день, бери хлеба на неделю.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Tu pars pour un jour, prends du pain pour une semaine.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Запас »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Запас » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Запас » — ru.wikisource (révision 2239116)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-d90e1b",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Хлеб-соль да камень за пазухой носи.",
+   "text_witness": "Хлеб-соль да камень за пазухой носи.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Porte le pain et le sel, et une pierre dans ta chemise.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Запас »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Запас » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Запас » — ru.wikisource (révision 2239116)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

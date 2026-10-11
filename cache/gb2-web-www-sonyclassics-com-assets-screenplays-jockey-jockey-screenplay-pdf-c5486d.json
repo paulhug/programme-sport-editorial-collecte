@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-jockey-jockey-screenplay-pdf-c5486d",
+    "url": "https://www.sonyclassics.com/assets/screenplays/jockey/jockey-screenplay.pdf",
+    "title": "« Jockey » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:53:10+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Clint Bentley et Greg Kwedar) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9031"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-71ced30215f7af12a1954763",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71ced30215f7af12a1954763/text_witness",
+      "excerpt_sha256": "e0e063d5eb271677c6721fedd4c0d95f68df6a75efff87d214b3f72a559c76a5"
+    },
+    {
+      "candidate_id": "w2-c66e6375b9913efa663242a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c66e6375b9913efa663242a8/text_witness",
+      "excerpt_sha256": "caf6b82e6dd4f111fb12c052468bc01d9d1400b81f58945c5a96e628a9847659"
+    }
+  ]
+}

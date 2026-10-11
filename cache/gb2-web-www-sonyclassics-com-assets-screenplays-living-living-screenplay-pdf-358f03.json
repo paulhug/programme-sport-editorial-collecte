@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-living-living-screenplay-pdf-358f03",
+    "url": "https://www.sonyclassics.com/assets/screenplays/living/living-screenplay.pdf",
+    "title": "« Living » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:53:10+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Kazuo Ishiguro (d’après « Vivre » d’Akira Kurosawa)) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9031"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1c848b886defecbca195cdf4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c848b886defecbca195cdf4/text_witness",
+      "excerpt_sha256": "1b9be7b32448106c701e9d505a592d6a2e94e5ca29675c374d8519113d14a7b7"
+    },
+    {
+      "candidate_id": "w2-85b598231f0f20976e7bdac6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-85b598231f0f20976e7bdac6/text_witness",
+      "excerpt_sha256": "c404ac49621f887faa6946f96f9684fe95cff4683912f756ee465e1c11d77af0"
+    },
+    {
+      "candidate_id": "w2-f3cb2075f4a93fee30ea5480",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3cb2075f4a93fee30ea5480/text_witness",
+      "excerpt_sha256": "40dacf774008b7814880a91605634b95bd598b07c24cdc9e66ee023707b404ae"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-d90e1b",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%97%D0%B0%D0%BF%D0%B0%D1%81&oldid=2239116",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Запас » — ru.wikisource (révision 2239116)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:53:10+02:00",
+    "revision": "oldid 2239116",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9031"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f0b2ffcb55c074fe630c01c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f0b2ffcb55c074fe630c01c/text_witness",
+      "excerpt_sha256": "5f4bfc7148332174b4d22f45723b62148aaae1e1b63d1ced478f864099f6cf54"
+    },
+    {
+      "candidate_id": "w2-d154600d2e6ff5766c1b94d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d154600d2e6ff5766c1b94d6/text_witness",
+      "excerpt_sha256": "7c94a3f8bcbd8bc69af7d2e60ca320ade727f954f6770d4fccec99e384c33484"
+    },
+    {
+      "candidate_id": "w2-9997490608bcbece29806510",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9997490608bcbece29806510/text_witness",
+      "excerpt_sha256": "ca77b1c6a5f0664e3cb61a11c51f4fbf1c3141913960e6841ff0acf8038621ee"
+    }
+  ]
+}

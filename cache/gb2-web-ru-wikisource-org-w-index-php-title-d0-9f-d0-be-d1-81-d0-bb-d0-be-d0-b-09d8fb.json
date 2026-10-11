@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-09d8fb",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D0%BE%D1%81%D0%B5%D0%B4%20%E2%80%94%20%D0%A0%D1%83%D0%B1%D0%B5%D0%B6&oldid=2238212",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Сосед — Рубеж » — ru.wikisource (révision 2238212)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:53:10+02:00",
+    "revision": "oldid 2238212",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9031"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5774ee84e629daee890909be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5774ee84e629daee890909be/text_witness",
+      "excerpt_sha256": "b048fb2fc6c744ad4ea4e3bcf885e22b17c29d419920c8b5efdbcb55ecec176d"
+    },
+    {
+      "candidate_id": "w2-bec4d2319357b8bff8263b6c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bec4d2319357b8bff8263b6c/text_witness",
+      "excerpt_sha256": "6bf981b1149ca21875e01888df4c0991018e4cfff8a93d041a0f24405bbbf377"
+    },
+    {
+      "candidate_id": "w2-a4439b0f6b08556ab79be258",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4439b0f6b08556ab79be258/text_witness",
+      "excerpt_sha256": "d784676e1569abea1b134953c6715b067cac0b5eb6813f52443d3f01853b8f22"
+    },
+    {
+      "candidate_id": "w2-791f244d6f7c6b8c1b520171",
+      "excerpt_pointer": "data/candidates.jsonl#w2-791f244d6f7c6b8c1b520171/text_witness",
+      "excerpt_sha256": "0673a8ffac06e7abbf6b32d94d9a750bd658d179a6c95472383e49d004bec949"
+    }
+  ]
+}

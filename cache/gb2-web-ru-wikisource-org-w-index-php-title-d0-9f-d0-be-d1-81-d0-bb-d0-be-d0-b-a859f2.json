@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a859f2",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D0%B2%D0%BE%D0%B5%D0%BE%D0%B1%D1%8B%D1%87%D0%B8%D0%B5&oldid=2239150",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Своеобычие » — ru.wikisource (révision 2239150)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:53:10+02:00",
+    "revision": "oldid 2239150",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9031"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6f7923c2b992753986fa5c87",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6f7923c2b992753986fa5c87/text_witness",
+      "excerpt_sha256": "9c356a181e27b9406396fc3aed6d253d0720a9eea05665c7b42f4323cd8e62f0"
+    },
+    {
+      "candidate_id": "w2-2fe30d4a68a2c680bec81183",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2fe30d4a68a2c680bec81183/text_witness",
+      "excerpt_sha256": "224a269e99034e25c129f71d4ae4751b952b454623c1775922af7d1790dd9d4e"
+    },
+    {
+      "candidate_id": "w2-9c4a494676bd5bfacf7806e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9c4a494676bd5bfacf7806e8/text_witness",
+      "excerpt_sha256": "7999cdb12ffdcbb7b6b63f54e03141e1ad634d23cd795db7af8ee8142bf388f3"
+    },
+    {
+      "candidate_id": "w2-9ee45b125b9b1c0e87f84c8e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ee45b125b9b1c0e87f84c8e/text_witness",
+      "excerpt_sha256": "db304cdb2cb988ddc49e26168edd15e1cfef48767e4c69f4cf7dde136055f709"
+    }
+  ]
+}

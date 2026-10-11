@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-aeafd1",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A2%D0%B0%D0%B9%D0%BD%D0%B0%20%E2%80%94%20%D0%9B%D1%8E%D0%B1%D0%BE%D0%BF%D1%8B%D1%82%D1%81%D1%82%D0%B2%D0%BE&oldid=2239279",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Тайна — Любопытство » — ru.wikisource (révision 2239279)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:53:10+02:00",
+    "revision": "oldid 2239279",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9031"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9ad0323288e6ad5dfad4bae2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ad0323288e6ad5dfad4bae2/text_witness",
+      "excerpt_sha256": "3610eaa3f4bda41907f6472683e4d1d4ab4b4eb8c620480947e4cf3204b7a525"
+    },
+    {
+      "candidate_id": "w2-d4d3a2046ce8095e51bad1da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4d3a2046ce8095e51bad1da/text_witness",
+      "excerpt_sha256": "dfd9fea4869f1e00e30e06cecbd970fb2494f16566c3c46c1b6b2082082070a8"
+    },
+    {
+      "candidate_id": "w2-0ea689422b0318a8aac3d6b0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ea689422b0318a8aac3d6b0/text_witness",
+      "excerpt_sha256": "7a47c6a2670bb80df1b13bfda46a06591cf78251567511e7d83a588195987e80"
+    },
+    {
+      "candidate_id": "w2-c69eb743592f0e2eb76432cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c69eb743592f0e2eb76432cb/text_witness",
+      "excerpt_sha256": "aa99a196f5c9448ad2245774c3d28022e6213fbb86e6d3368095587d7ac5d92d"
+    }
+  ]
+}
