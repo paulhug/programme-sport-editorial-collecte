@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-la-recherche-de-labsolu-14593896",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=14593896",
+    "title": "La Recherche de l’Absolu — Wikisource (fr), oldid 14593896",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 14593896",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c5cbc5727705603e801b0353",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5cbc5727705603e801b0353/text_witness",
+      "excerpt_sha256": "d580cc3b33fbc2c259a9e5c460ab4a6ab48fb58484efd81ef6a1bd8bb7224e69"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-pensees-philosophiques-pensees-13472016",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=13472016",
+    "title": "Pensées philosophiques/Pensées — Wikisource (fr), oldid 13472016",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 13472016",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-53bead114f5f68be950094bb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53bead114f5f68be950094bb/text_witness",
+      "excerpt_sha256": "33db0264f6bc025e07733fadb2a970956c1fa9cd0c7cc959fb24f485334c1f43"
+    }
+  ]
+}

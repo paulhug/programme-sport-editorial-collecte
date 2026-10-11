@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-la-peau-de-chagrin-le-talisman-10516481",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=10516481",
+    "title": "La Peau de chagrin/Le Talisman — Wikisource (fr), oldid 10516481",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 10516481",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a6dcbe6e4c1acb08920fe43d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6dcbe6e4c1acb08920fe43d/text_witness",
+      "excerpt_sha256": "99d4b349387eb519cc241c6ec20f48ffc2864c3654cb336d2349d01e4e5abc13"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-les-tribulations-dun-chinois-en-chine-chapitre-1-2161368",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=2161368",
+    "title": "Les Tribulations d’un Chinois en Chine/Chapitre 1 — Wikisource (fr), oldid 2161368",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 2161368",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0d527148417f49364a2096cf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d527148417f49364a2096cf/text_witness",
+      "excerpt_sha256": "a1acaa30eb57750d4d991bf90b295a4bc85f2ec103d4c1319946197bf73c7cd4"
+    }
+  ]
+}

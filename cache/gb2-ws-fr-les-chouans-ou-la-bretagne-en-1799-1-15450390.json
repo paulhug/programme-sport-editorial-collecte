@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-les-chouans-ou-la-bretagne-en-1799-1-15450390",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=15450390",
+    "title": "Les Chouans ou la Bretagne en 1799/1 — Wikisource (fr), oldid 15450390",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 15450390",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bd860694235ad1d82d761638",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bd860694235ad1d82d761638/text_witness",
+      "excerpt_sha256": "7ad808a2172343e355f383a440482a1422e4a2d3ac884e181111df95e500698c"
+    }
+  ]
+}

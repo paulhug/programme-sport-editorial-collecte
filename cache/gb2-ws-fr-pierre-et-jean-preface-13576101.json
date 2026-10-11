@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-pierre-et-jean-preface-13576101",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=13576101",
+    "title": "Pierre et Jean/Préface — Wikisource (fr), oldid 13576101",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 13576101",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3c7fe261c79862a90eb6bb4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3c7fe261c79862a90eb6bb4/text_witness",
+      "excerpt_sha256": "692afdced60a0bf64d41429c0e55173ebe253654c24b21c640ce03271dc87e16"
+    },
+    {
+      "candidate_id": "w2-0b18a93d60ee0e0374591e6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b18a93d60ee0e0374591e6b/text_witness",
+      "excerpt_sha256": "6a037e2755c8c873008ac19b11b48f534e5bb374327ffc82a05a4a48fda3bae9"
+    }
+  ]
+}

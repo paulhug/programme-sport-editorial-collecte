@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-tour-du-monde-en-quatre-vingts-jours-chapitre-3-3362598",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=3362598",
+    "title": "Le Tour du monde en quatre-vingts jours/Chapitre 3 — Wikisource (fr), oldid 3362598",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 3362598",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2fa29b578d95b94924849964",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2fa29b578d95b94924849964/text_witness",
+      "excerpt_sha256": "d9e8accfb1c61067feb39327ad660ddaf89c344e1fab4bd00369205696fad7b4"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-chateau-des-carpathes-7-5256668",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=5256668",
+    "title": "Le Château des Carpathes/7 — Wikisource (fr), oldid 5256668",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 5256668",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d4f76fcb6a157c66af0c2a50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4f76fcb6a157c66af0c2a50/text_witness",
+      "excerpt_sha256": "0f94be72adc38a9943148e26e518138821fd0bf48b18ac6f6b54e2dbe9ae423a"
+    }
+  ]
+}

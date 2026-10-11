@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-la-vieille-fille-balzac-15306994",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=15306994",
+    "title": "La Vieille Fille (Balzac) — Wikisource (fr), oldid 15306994",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 15306994",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e2b5c6929894585028ee5637",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e2b5c6929894585028ee5637/text_witness",
+      "excerpt_sha256": "e84b1ac73e4289813c723ed66377b0db77386ddbe2f111026c73c9073220a2ff"
+    }
+  ]
+}

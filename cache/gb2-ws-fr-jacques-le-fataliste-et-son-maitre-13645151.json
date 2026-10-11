@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-jacques-le-fataliste-et-son-maitre-13645151",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=13645151",
+    "title": "Jacques le Fataliste et son maître — Wikisource (fr), oldid 13645151",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 13645151",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-836cb822cbe3dfb14e09e012",
+      "excerpt_pointer": "data/candidates.jsonl#w2-836cb822cbe3dfb14e09e012/text_witness",
+      "excerpt_sha256": "b8774e4b4c7a86a3875838d5a5f067c77a53ab07526b825323d9172902cd62cc"
+    }
+  ]
+}

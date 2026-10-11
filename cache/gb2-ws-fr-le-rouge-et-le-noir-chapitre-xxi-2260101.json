@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-rouge-et-le-noir-chapitre-xxi-2260101",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=2260101",
+    "title": "Le Rouge et le Noir/Chapitre XXI — Wikisource (fr), oldid 2260101",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 2260101",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6ba3ccc43de3d9eafb974ea1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ba3ccc43de3d9eafb974ea1/text_witness",
+      "excerpt_sha256": "e03823f9f07c472f77904fd47c0f1ef00b4081ee073ef712c1aa1a66110b259d"
+    }
+  ]
+}

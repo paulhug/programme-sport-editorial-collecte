@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-clair-de-lune-recueil-1884-la-legende-du-mont-saint-michel-14812812",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=14812812",
+    "title": "Clair de lune (recueil, 1884)/La Légende du mont Saint-Michel — Wikisource (fr), oldid 14812812",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 14812812",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bdae07db6c4f2f0dc9bd3eca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bdae07db6c4f2f0dc9bd3eca/text_witness",
+      "excerpt_sha256": "fdd960423c0d3dc05f9cfa9df9f5eb01de59210e37384552e7eac71926223bdb"
+    }
+  ]
+}

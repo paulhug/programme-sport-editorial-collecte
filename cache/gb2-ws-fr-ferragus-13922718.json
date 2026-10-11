@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-ferragus-13922718",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=13922718",
+    "title": "Ferragus — Wikisource (fr), oldid 13922718",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 13922718",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6b33b7de1c4bdb07adefd501",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6b33b7de1c4bdb07adefd501/text_witness",
+      "excerpt_sha256": "2c10d946bdce7a3e6c277dffcfc7815db94b7a2980b7e3c7bb83d52f6a4b3f2f"
+    }
+  ]
+}

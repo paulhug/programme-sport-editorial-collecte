@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-rouge-et-le-noir-chapitre-xxxvii-3307607",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=3307607",
+    "title": "Le Rouge et le Noir/Chapitre XXXVII — Wikisource (fr), oldid 3307607",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 3307607",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-38e9428f2a29055a261230e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38e9428f2a29055a261230e2/text_witness",
+      "excerpt_sha256": "968450e055f6872c38161fd629fa2bf47d30353ca07336f3a6fa9e132dae3b11"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-stendhal-de-lamour-ii-1927-ed-martineau-chapitre-41-13243095",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=13243095",
+    "title": "Stendhal - De l’amour, II, 1927, éd. Martineau/Chapitre 41 — Wikisource (fr), oldid 13243095",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 13243095",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f04ae8aec9bbdbda43960a41",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f04ae8aec9bbdbda43960a41/text_witness",
+      "excerpt_sha256": "3e643b72573ffc7dd47f38584e28523ed017aca4e1e47d007115bca17a4bdaee"
+    }
+  ]
+}

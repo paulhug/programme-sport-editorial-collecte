@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-la-peau-de-chagrin-1855-chapitre-1-14944417",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=14944417",
+    "title": "La Peau de chagrin/1855/Chapitre 1 — Wikisource (fr), oldid 14944417",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 14944417",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1b34a223e0997332afac2b87",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1b34a223e0997332afac2b87/text_witness",
+      "excerpt_sha256": "4912f5439b7044f45314c661092deb43974ec72d6e13b3f468a798762f2f15ca"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-medecin-de-campagne-4-5671301",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=5671301",
+    "title": "Le Médecin de campagne/4 — Wikisource (fr), oldid 5671301",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 5671301",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-528f217718903196cc5f249a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-528f217718903196cc5f249a/text_witness",
+      "excerpt_sha256": "612aaaf2d30120f8f8557a30f36513e695e49d99799227244ce8ed774fec197b"
+    }
+  ]
+}

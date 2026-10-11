@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-la-vie-errante-ollendorff-1890-lassitude-7353277",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=7353277",
+    "title": "La Vie errante (Ollendorff, 1890)/Lassitude — Wikisource (fr), oldid 7353277",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 7353277",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7d59ea650301a41486a11da0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7d59ea650301a41486a11da0/text_witness",
+      "excerpt_sha256": "2d8df2a4faa1efc0d7dbb20fa003987ab12b6626198e6ec11bb423af358be910"
+    }
+  ]
+}

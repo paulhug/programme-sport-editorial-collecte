@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-horla-recueil-ollendorff-1895-le-horla-7351458",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=7351458",
+    "title": "Le Horla (recueil, Ollendorff 1895)/Le Horla — Wikisource (fr), oldid 7351458",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 7351458",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bb1c788df5ef73839f9ee31f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb1c788df5ef73839f9ee31f/text_witness",
+      "excerpt_sha256": "054741527c2b5465d76ca72611b13c99d3f6ec980ca17283e07921115fde803b"
+    }
+  ]
+}

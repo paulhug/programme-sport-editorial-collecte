@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-colonel-chabert-15333312",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=15333312",
+    "title": "Le Colonel Chabert — Wikisource (fr), oldid 15333312",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 15333312",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fea87e5d3b8e9070f6b672dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fea87e5d3b8e9070f6b672dd/text_witness",
+      "excerpt_sha256": "871a22ccc8abcd2e05daa143f81f4a438add94029deed8a6a88466f9fa638e60"
+    }
+  ]
+}

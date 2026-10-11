@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-cinq-semaines-en-ballon-chapitre-3-3261893",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=3261893",
+    "title": "Cinq Semaines en ballon/Chapitre 3 — Wikisource (fr), oldid 3261893",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 3261893",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5c5b2f7b47579b6761caed22",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c5b2f7b47579b6761caed22/text_witness",
+      "excerpt_sha256": "50ee823f965fd205ae3a5637ad4e5a3f6633f4e8ac0b832a920027d321ffdc21"
+    }
+  ]
+}

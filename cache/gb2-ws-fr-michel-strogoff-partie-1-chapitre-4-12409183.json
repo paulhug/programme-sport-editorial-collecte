@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-michel-strogoff-partie-1-chapitre-4-12409183",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=12409183",
+    "title": "Michel Strogoff/Partie 1/Chapitre 4 — Wikisource (fr), oldid 12409183",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 12409183",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4f2070dfb9f515744306320f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f2070dfb9f515744306320f/text_witness",
+      "excerpt_sha256": "0a1899ae15017005cb69d242818e08a08104f6826dc5fa7d06fc71528bde134e"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-la-chartreuse-de-parme-edition-conquet-1883-tome-1-8-11369508",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=11369508",
+    "title": "La Chartreuse de Parme (édition Conquet, 1883)/Tome 1/8 — Wikisource (fr), oldid 11369508",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 11369508",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-59658e1ce37b99d09d1afd21",
+      "excerpt_pointer": "data/candidates.jsonl#w2-59658e1ce37b99d09d1afd21/text_witness",
+      "excerpt_sha256": "31bb3962b12f3bec9b83d9bda3d1f8f43a0da03e7d52f9e391b1c141197e3b2d"
+    }
+  ]
+}

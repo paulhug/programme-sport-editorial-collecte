@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-michel-strogoff-partie-1-chapitre-11-12451953",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=12451953",
+    "title": "Michel Strogoff/Partie 1/Chapitre 11 — Wikisource (fr), oldid 12451953",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:53Z",
+    "revision": "oldid 12451953",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6d2689655e8b10846846d32a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6d2689655e8b10846846d32a/text_witness",
+      "excerpt_sha256": "f4f1d0eb24d2b35c212e02f7da65e83c6692a268a4ce446771f9c948f2abd6c8"
+    }
+  ]
+}
