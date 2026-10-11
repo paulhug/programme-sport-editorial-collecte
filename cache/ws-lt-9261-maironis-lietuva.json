@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-lt-9261-maironis-lietuva",
+    "url": "https://lt.wikisource.org/w/index.php?oldid=9261",
+    "title": "Lietuva brangi",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:05:21Z",
+    "revision": "oldid 9261, 2019-12-14T10:37:06Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 20,
+    "retrieval_ref": "grok-classic-2026-10-11-lot746-hy-lt-ka-sk-sl-hr"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-53ba3fa4935d92d5a379bcfe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53ba3fa4935d92d5a379bcfe/text_witness",
+      "excerpt_sha256": "90bd016ccf9a35e0e393ee0a816750cb2bac0e1ac9276582ac37e0d6f4138e2e"
+    }
+  ]
+}

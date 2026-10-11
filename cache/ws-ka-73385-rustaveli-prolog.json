@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-ka-73385-rustaveli-prolog",
+    "url": "https://ka.wikisource.org/w/index.php?oldid=73385",
+    "title": "ვეფხისტყაოსანი, დასაწყისი",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:05:21Z",
+    "revision": "oldid 73385, 2025-02-12T09:41:56Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 12,
+    "retrieval_ref": "grok-classic-2026-10-11-lot746-hy-lt-ka-sk-sl-hr"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8417c7fc6ac25e67055ca45e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8417c7fc6ac25e67055ca45e/text_witness",
+      "excerpt_sha256": "dc8f4300a8dfe5a1b73a59d29c3907a88132f033dd7fd7151f7698fef75f11cd"
+    }
+  ]
+}

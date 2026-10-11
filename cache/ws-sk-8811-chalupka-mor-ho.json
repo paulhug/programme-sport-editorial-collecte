@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-sk-8811-chalupka-mor-ho",
+    "url": "https://sk.wikisource.org/w/index.php?oldid=8811",
+    "title": "Mor ho!",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:05:21Z",
+    "revision": "oldid 8811, 2023-05-30T17:07:34Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 20,
+    "retrieval_ref": "grok-classic-2026-10-11-lot746-hy-lt-ka-sk-sl-hr"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b340b5193760e2a871ef8f3f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b340b5193760e2a871ef8f3f/text_witness",
+      "excerpt_sha256": "240cd6a4ade9c4bd4931a6f3db8097384a20bc0e59e0b885af0a8200e7843744"
+    }
+  ]
+}

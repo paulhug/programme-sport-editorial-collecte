@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-hy-392300-tumanyan-aghotq",
+    "url": "https://hy.wikisource.org/w/index.php?oldid=392300",
+    "title": "Աղոթք",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:05:21Z",
+    "revision": "oldid 392300, 2026-02-07T07:44:24Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 14,
+    "retrieval_ref": "grok-classic-2026-10-11-lot746-hy-lt-ka-sk-sl-hr"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3a2d1b622192b87d863890a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3a2d1b622192b87d863890a/text_witness",
+      "excerpt_sha256": "2b41329d0d633e12ef0f9cf15ab17bad38a3e1a84587a0587f8b2819634ed9f1"
+    }
+  ]
+}
