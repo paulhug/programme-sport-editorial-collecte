@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-obongjayar-2025",
+    "url": "https://www.theguardian.com/music/2025/apr/20/performing-is-not-some-gigantic-thing-its-just-me-breathing-obongjayar-on-the-journey-from-shyness-to-stardom",
+    "title": "‘Performing is not some gigantic thing – it’s just me breathing’: Obongjayar on the journey from shyness to stardom",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:40:15.292Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn26view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-282954c37a8d0f05d8a38f29",
+      "excerpt_pointer": "data/candidates.jsonl#w2-282954c37a8d0f05d8a38f29/text_witness",
+      "excerpt_sha256": "81c5f6f2005e4ed8df5e89cb3f259303088d5e79a6d9c7bb2b6f31068b80165f"
+    }
+  ]
+}

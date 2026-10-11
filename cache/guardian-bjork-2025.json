@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-bjork-2025",
+    "url": "https://www.theguardian.com/music/2025/jan/12/i-like-to-break-the-rules-bjork-on-comedy-darkness-and-the-most-flamboyant-tour-of-her-career",
+    "title": "‘I like to break the rules’: Björk on comedy, darkness and the most flamboyant tour of her career",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:40:15.292Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn26view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2c1e94ec3fdd3dd2efca4d21",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2c1e94ec3fdd3dd2efca4d21/text_witness",
+      "excerpt_sha256": "560e0da3f56a025f1597e1ce8b832d6c6d4cb8ff6fe8014d07e7059e3de07492"
+    }
+  ]
+}
