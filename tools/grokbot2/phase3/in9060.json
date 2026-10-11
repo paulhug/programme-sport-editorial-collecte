@@ -1,0 +1,233 @@
+{
+ "lot": "9060",
+ "sources": [
+  {
+   "id": "gb2-web-www-nobelprize-org-uploads-2018-06-yan-lecture-ki-pdf-7ee066",
+   "url": "https://www.nobelprize.org/uploads/2018/06/yan-lecture_ki.pdf",
+   "title": "莫言 (Mo Yan) — Conférence Nobel de littérature 2012, « 讲故事的人 », PDF en langue originale (NobelPrize.org)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:23:53+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Conférence du lauréat ; © The Nobel Foundation (reproduction de larges extraits soumise à autorisation). Extrait court ; revue juridique requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9060"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-uploads-2024-12-han-lecture-korean-pdf-6cc0aa",
+   "url": "https://www.nobelprize.org/uploads/2024/12/han-lecture-korean.pdf",
+   "title": "한강 (Han Kang) — Conférence Nobel de littérature 2024, « 빛과 실 », PDF en langue originale (NobelPrize.org)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:23:53+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Conférence du lauréat ; © The Nobel Foundation (reproduction de larges extraits soumise à autorisation). Extrait court ; revue juridique requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9060"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-nobelprize-org-uploads-2018-06-yan-lecture-ki-pdf-7ee066",
+   "locator": "莫言 (Mo Yan) — Conférence Nobel de littérature 2012, « 讲故事的人  | 用嘴说出的话随风而散，用笔写出的话永不磨灭",
+   "text_witness": "用嘴说出的话随风而散，用笔写出的话永不磨灭",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Les paroles dites de bouche s’envolent avec le vent ; les paroles écrites à la plume ne s’effacent jamais.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莫言 (Mo Yan)",
+   "character": null,
+   "work": {
+    "title": "Conférence Nobel de littérature 2012 « 讲故事的人 »",
+    "year": 2012,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/uploads/2018/06/yan-lecture_ki.pdf",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : PDF officiel de la Fondation Nobel, version en langue originale (texte extrait par pdftotext). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-uploads-2018-06-yan-lecture-ki-pdf-7ee066",
+   "locator": "莫言 (Mo Yan) — Conférence Nobel de littérature 2012, « 讲故事的人  | 难道我不是人吗",
+   "text_witness": "难道我不是人吗",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "« Est-ce que je ne suis pas quelqu’un, moi ? »",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莫言 (Mo Yan)",
+   "character": null,
+   "work": {
+    "title": "Conférence Nobel de littérature 2012 « 讲故事的人 »",
+    "year": 2012,
+    "medium": "discours"
+   },
+   "context_fr": "Réponse du jeune Mo Yan à un officier qui, entrant dans le bureau, demande : « Personne ? »",
+   "reference": "https://www.nobelprize.org/uploads/2018/06/yan-lecture_ki.pdf",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : PDF officiel de la Fondation Nobel, version en langue originale (texte extrait par pdftotext). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-uploads-2024-12-han-lecture-korean-pdf-6cc0aa",
+   "locator": "한강 (Han Kang) — Conférence Nobel de littérature 2024, « 빛과 실 | 우리는 결국 식물이 될 수 없다.",
+   "text_witness": "우리는 결국 식물이 될 수 없다.",
+   "witness_language": "ko",
+   "original_language": "ko",
+   "witness_is_original": true,
+   "translation_fr": "Nous ne pouvons pas, finalement, devenir des plantes.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "한강 (Han Kang)",
+   "character": null,
+   "work": {
+    "title": "Conférence Nobel de littérature 2024 « 빛과 실 »",
+    "year": 2024,
+    "medium": "discours"
+   },
+   "context_fr": "À propos de « La Végétarienne » et du roman suivant.",
+   "reference": "https://www.nobelprize.org/uploads/2024/12/han-lecture-korean.pdf",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : PDF officiel de la Fondation Nobel, version en langue originale (texte extrait par pdftotext). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "DARK",
+    "REFLECTIVE"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-uploads-2024-12-han-lecture-korean-pdf-6cc0aa",
+   "locator": "한강 (Han Kang) — Conférence Nobel de littérature 2024, « 빛과 실 | 과거가 현재를 도울 수 있는가?",
+   "text_witness": "과거가 현재를 도울 수 있는가?",
+   "witness_language": "ko",
+   "original_language": "ko",
+   "witness_is_original": true,
+   "translation_fr": "Le passé peut-il aider le présent ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "한강 (Han Kang)",
+   "character": null,
+   "work": {
+    "title": "Conférence Nobel de littérature 2024 « 빛과 실 »",
+    "year": 2024,
+    "medium": "discours"
+   },
+   "context_fr": "Question retournée pendant l’écriture de « Celui qui revient » (Gwangju, 1980).",
+   "reference": "https://www.nobelprize.org/uploads/2024/12/han-lecture-korean.pdf",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : PDF officiel de la Fondation Nobel, version en langue originale (texte extrait par pdftotext). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "SOLEMN"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-uploads-2024-12-han-lecture-korean-pdf-6cc0aa",
+   "locator": "한강 (Han Kang) — Conférence Nobel de littérature 2024, « 빛과 실 | 하나의 장편소설을 쓸 때마다 나는 질문들을 견디며 그 안에 산다.",
+   "text_witness": "하나의 장편소설을 쓸 때마다 나는 질문들을 견디며 그 안에 산다.",
+   "witness_language": "ko",
+   "original_language": "ko",
+   "witness_is_original": true,
+   "translation_fr": "Chaque fois que j’écris un roman, j’endure des questions et je vis à l’intérieur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "한강 (Han Kang)",
+   "character": null,
+   "work": {
+    "title": "Conférence Nobel de littérature 2024 « 빛과 실 »",
+    "year": 2024,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/uploads/2024/12/han-lecture-korean.pdf",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : PDF officiel de la Fondation Nobel, version en langue originale (texte extrait par pdftotext). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  }
+ ]
+}

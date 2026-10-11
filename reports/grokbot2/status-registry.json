@@ -16822,5 +16822,53 @@
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "primary"
+},
+{
+"id": "w2-d2e692ab8f882a7e9166b0cd",
+"lot": "9060",
+"grade": "A",
+"grade_basis": "note de collecte",
+"witness_level": "PDF officiel de la Fondation Nobel, version en langue originale (texte extrait par pdftotext)",
+"protected": true,
+"status": "à_revoir (droits)",
+"lang": "zh",
+"kind": "real_quote",
+"source_nature": "primary"
+},
+{
+"id": "w2-ac0c2b99325d14c07aa6a723",
+"lot": "9060",
+"grade": "A",
+"grade_basis": "note de collecte",
+"witness_level": "PDF officiel de la Fondation Nobel, version en langue originale (texte extrait par pdftotext)",
+"protected": true,
+"status": "à_revoir (droits)",
+"lang": "zh",
+"kind": "real_quote",
+"source_nature": "primary"
+},
+{
+"id": "w2-2ccc6f912523b50bb6ae4595",
+"lot": "9060",
+"grade": "A",
+"grade_basis": "note de collecte",
+"witness_level": "PDF officiel de la Fondation Nobel, version en langue originale (texte extrait par pdftotext)",
+"protected": true,
+"status": "à_revoir (droits)",
+"lang": "ko",
+"kind": "real_quote",
+"source_nature": "primary"
+},
+{
+"id": "w2-6789a3fdaea61bff32df2c2e",
+"lot": "9060",
+"grade": "A",
+"grade_basis": "note de collecte",
+"witness_level": "PDF officiel de la Fondation Nobel, version en langue originale (texte extrait par pdftotext)",
+"protected": true,
+"status": "à_revoir (droits)",
+"lang": "ko",
+"kind": "real_quote",
+"source_nature": "primary"
 }
 ]

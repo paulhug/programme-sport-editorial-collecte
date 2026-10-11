@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-uploads-2018-06-yan-lecture-ki-pdf-7ee066",
+    "url": "https://www.nobelprize.org/uploads/2018/06/yan-lecture_ki.pdf",
+    "title": "莫言 (Mo Yan) — Conférence Nobel de littérature 2012, « 讲故事的人 », PDF en langue originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:23:53+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation (reproduction de larges extraits soumise à autorisation). Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9060"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d2e692ab8f882a7e9166b0cd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2e692ab8f882a7e9166b0cd/text_witness",
+      "excerpt_sha256": "febffd519945a3c64d8f8d67b28ae9e1cc8e58148629bbc6df23ad41761188b8"
+    },
+    {
+      "candidate_id": "w2-ac0c2b99325d14c07aa6a723",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac0c2b99325d14c07aa6a723/text_witness",
+      "excerpt_sha256": "fdc2dfb8ea127619a2d2d3d698b0a4ebb448c3423692794832ba7c1b27a8a5e4"
+    }
+  ]
+}
