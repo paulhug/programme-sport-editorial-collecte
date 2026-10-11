@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bergen-gunnhild-interview",
+    "url": "https://bergenbibliotek.no/litteraturen/vestlandsforfattere/intervju/gunnhild-oeyehaug",
+    "title": "Gunnhild Øyehaug — intervju og anbefalinger",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:38:47.813208Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1383view1",
+    "note": "Henning H. Bergsvåg, bibliothèque publique de Bergen ; dernière modification 16 novembre 2022, date initiale non indiquée dans le témoin."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1db41ea946a91b2053880cf2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1db41ea946a91b2053880cf2/text_witness",
+      "excerpt_sha256": "93f6f92215c18b727e40c8bbd7697b69e8e2cf2e8ec63e37b40e50c24f90c1c5"
+    },
+    {
+      "candidate_id": "w2-9a50c6ebd591aa2dc96de17b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a50c6ebd591aa2dc96de17b/text_witness",
+      "excerpt_sha256": "8580a445d1159b52195b9d9d162f650c574c975ac9e01e220ce461cc7d1e9eb2"
+    }
+  ]
+}

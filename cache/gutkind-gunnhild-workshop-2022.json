@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "gutkind-gunnhild-workshop-2022",
+    "url": "https://gutkind.dk/i/skrivevaerkstedet-gunnhild-oyehaug/",
+    "title": "Skriveværkstedet med Gunnhild Øyehaug",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:38:49.446933Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1384view0",
+    "note": "Gutkind, éditeur, 22 juin 2022 ; entretien/réponses publiés en danois ; éventuelle traduction et langue originale non documentées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9784bccb0789c98d92e8b1f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9784bccb0789c98d92e8b1f7/text_witness",
+      "excerpt_sha256": "803fae9c766cbf87e1d34640278f7f7cc29e8fd0db5c4cace034b3d2c6923952"
+    },
+    {
+      "candidate_id": "w2-80583b7d46aa9474b1132871",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80583b7d46aa9474b1132871/text_witness",
+      "excerpt_sha256": "10eb7487b3e25481fc6e0875292943cc41224b4a5b7459321f820af699eedcc5"
+    },
+    {
+      "candidate_id": "w2-fdc3a66082e497e33152256a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fdc3a66082e497e33152256a/text_witness",
+      "excerpt_sha256": "0a3bee46c77eb1b017f540b8a1fe991ebe15aafd572930f711f4134d2a5e0431"
+    }
+  ]
+}

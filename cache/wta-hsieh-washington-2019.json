@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "wta-hsieh-washington-2019",
+    "url": "https://www.wtatennis.com/news/1446434/they-know-every-shot-hsieh-su-wei-takes-on-a-torrent-of-talented-teens-in-washington",
+    "title": "They know every shot — Hsieh Su-wei in Washington",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:41:11.492878Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1392view1",
+    "note": "WTA Staff, 2 août 2019 ; article rapportant les réponses de la conférence de presse, non visionnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ab1dad306bdfd04a4e9785ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab1dad306bdfd04a4e9785ac/text_witness",
+      "excerpt_sha256": "9196e6d01c77da4a8c9be8374cb3fbe5d7ffbc7c0de499e2f807f0bb4bdc9c19"
+    }
+  ]
+}

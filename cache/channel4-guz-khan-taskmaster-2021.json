@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "channel4-guz-khan-taskmaster-2021",
+    "url": "https://www.channel4.com/press/news/interview-guz-khan",
+    "title": "Interview with Guz Khan",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:36:51.091974Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1378view0",
+    "note": "Channel 4, 8 septembre 2021. Entretien écrit, aucun épisode visionné."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-62fe225509bf43e7e9310ac7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-62fe225509bf43e7e9310ac7/text_witness",
+      "excerpt_sha256": "5c2cf77ae6faff1e1d74885d2463e3af0594f298a8ad889244aefa49c1bc995d"
+    },
+    {
+      "candidate_id": "w2-9003e0bda303943d402e0383",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9003e0bda303943d402e0383/text_witness",
+      "excerpt_sha256": "5c920d326373e000d092e42599e898ebe3ed73902a66b6af2fb51cb1da83596d"
+    }
+  ]
+}

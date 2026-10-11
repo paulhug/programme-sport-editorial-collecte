@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "showbizjunkies-menken-slater-2015",
+    "url": "https://www.showbizjunkies.com/tv/galavant-alan-menken-glenn-slater-interview/",
+    "title": "Alan Menken and Glenn Slater Talk Galavant and Bawdy Lyrics",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:40:29.378110Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1390view2",
+    "note": "Fred Topel, 21 janvier 2015, entretien au TCA ; texte uniquement."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a19ef6c7a86206f6ce87d9f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a19ef6c7a86206f6ce87d9f7/text_witness",
+      "excerpt_sha256": "3445c4bfd7b31a1977e56526df81ff80c449670052d5ec8b6e403585a7144f89"
+    },
+    {
+      "candidate_id": "w2-7178780aea099fb28e989588",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7178780aea099fb28e989588/text_witness",
+      "excerpt_sha256": "7d8bc53c9f760726223e8d63a5faceaf4d8000d6ace20b7d635cb37e43372c17"
+    },
+    {
+      "candidate_id": "w2-a39936c24df0d3154d2a5d21",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a39936c24df0d3154d2a5d21/text_witness",
+      "excerpt_sha256": "4cb02976f5be3d1f53e3961950a82b8941a2bfa117bcaa406594752d42a6b387"
+    }
+  ]
+}

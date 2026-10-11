@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "sbs-along-for-ride-2022",
+    "url": "https://www.sbs.com.au/whats-on/article/all-is-joy-in-along-for-the-ride-with-david-odoherty/fu94urspx",
+    "title": "All is joy in Along for the Ride with David O’Doherty",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:41:28.886523Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1393view0",
+    "note": "Desanka Vukelich, SBS, 1 juillet 2022, actualisé 3 octobre ; compte rendu d’émission, non visionnée. Année de diffusion originale non déduite de cet article."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5a5b879d0f108b3d20937f65",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a5b879d0f108b3d20937f65/text_witness",
+      "excerpt_sha256": "db12e4ce03b4d1ec5f8d6c2b9cdb267d5ed88db14a56af08aba293bd948815a6"
+    },
+    {
+      "candidate_id": "w2-0c96f2bf02e4eccf78b94507",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c96f2bf02e4eccf78b94507/text_witness",
+      "excerpt_sha256": "db330e4f70367efa549b29a5e24b2a6900b60c3eac2f2f278a441271e0a86fea"
+    },
+    {
+      "candidate_id": "w2-7a409d5a1e687e810b93be29",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a409d5a1e687e810b93be29/text_witness",
+      "excerpt_sha256": "f60e91cef24ccd5f1f19088d8962633f48287688276d7fdca17b5ba35d4e94f7"
+    }
+  ]
+}

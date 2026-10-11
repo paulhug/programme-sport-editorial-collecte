@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "cherwell-amelia-dimoldenberg-2021",
+    "url": "https://cherwell.org/2021/12/05/in-conversation-with-amelia-dimoldenberg/",
+    "title": "In Conversation with Amelia Dimoldenberg",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:38:46.119918Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1383view0",
+    "note": "Prakrit Prasad, Cherwell, 5 décembre 2021, entretien écrit."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8b1dc731754c8da3aee094c8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8b1dc731754c8da3aee094c8/text_witness",
+      "excerpt_sha256": "10477fb7090fc4cc05384ce0725d82e9605ee4212f00907d76df50306999793a"
+    },
+    {
+      "candidate_id": "w2-ee6f0a5ec69fd1d4db9407a2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ee6f0a5ec69fd1d4db9407a2/text_witness",
+      "excerpt_sha256": "af88cb79037730016f0e3f0ee10aa55b554448bd87591e1523a8cec1d29c452f"
+    }
+  ]
+}
