@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-la-wikisource-org-w-index-php-title-epigrammata-20-28martialis-29-libe-c861ef",
+    "url": "https://la.wikisource.org/w/index.php?title=Epigrammata%20%28Martialis%29/Liber%20III&oldid=270247",
+    "title": "Martial (Marcus Valerius Martialis), « Epigrammata (Martialis)/Liber III » — la.wikisource (révision 270247)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:02:48+02:00",
+    "revision": "oldid 270247",
+    "rights": "Texte latin antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9038"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cb987793b64d8d0bf8d5d00e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb987793b64d8d0bf8d5d00e/text_witness",
+      "excerpt_sha256": "6c15d098a3fd7e3b983b864d3b864d9105125eec90bc0765205a997851945e08"
+    },
+    {
+      "candidate_id": "w2-edfc05eac8aca524701898b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-edfc05eac8aca524701898b2/text_witness",
+      "excerpt_sha256": "f4a2c50b42480f4f19ab779e6311184da50fda847b94214a61e8d703f9edfaed"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20xxiii-old-c084fb",
+    "url": "https://it.wikisource.org/w/index.php?title=Il%20Principe/Capitolo%20XXIII&oldid=3702271",
+    "title": "Niccolò Machiavelli, « Il Principe/Capitolo XXIII » — it.wikisource (révision 3702271)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:02:48+02:00",
+    "revision": "oldid 3702271",
+    "rights": "Machiavel mort en 1527 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9038"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7495fd37dda3755323ff1834",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7495fd37dda3755323ff1834/text_witness",
+      "excerpt_sha256": "780e5703de0fb50bf2d0f47bcd785d8aa84696ffbec60725d7febd540470954c"
+    }
+  ]
+}

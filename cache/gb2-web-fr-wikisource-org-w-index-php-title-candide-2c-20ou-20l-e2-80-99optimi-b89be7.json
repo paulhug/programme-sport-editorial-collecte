@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-b89be7",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Garnier%201877/Chapitre%203&oldid=12770182",
+    "title": "Voltaire, « Candide, ou l’Optimisme/Garnier 1877/Chapitre 3 » — fr.wikisource (révision 12770182)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:02:48+02:00",
+    "revision": "oldid 12770182",
+    "rights": "Voltaire mort en 1778, édition 1877 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9038"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e2eeebc44ac78752c023a538",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e2eeebc44ac78752c023a538/text_witness",
+      "excerpt_sha256": "48b2283749a54eb723f790b27660197ad608473ddd5ebdb05a3978a87672317d"
+    }
+  ]
+}

@@ -1,0 +1,662 @@
+{
+ "lot": "9038",
+ "sources": [
+  {
+   "id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-dad0d6",
+   "url": "https://la.wikisource.org/w/index.php?title=Epistulae%20morales%20ad%20Lucilium/Liber%20VIII&oldid=85370",
+   "title": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber VIII » — la.wikisource (révision 85370)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 85370",
+   "rights": "Texte latin antique : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  },
+  {
+   "id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-b3fd45",
+   "url": "https://la.wikisource.org/w/index.php?title=Epistulae%20morales%20ad%20Lucilium/Liber%20IX&oldid=194687",
+   "title": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber IX » — la.wikisource (révision 194687)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 194687",
+   "rights": "Texte latin antique : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  },
+  {
+   "id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-8140ff",
+   "url": "https://la.wikisource.org/w/index.php?title=Epistulae%20morales%20ad%20Lucilium/Liber%20X&oldid=194688",
+   "title": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber X » — la.wikisource (révision 194688)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 194688",
+   "rights": "Texte latin antique : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  },
+  {
+   "id": "gb2-web-la-wikisource-org-w-index-php-title-epigrammata-20-28martialis-29-libe-c861ef",
+   "url": "https://la.wikisource.org/w/index.php?title=Epigrammata%20%28Martialis%29/Liber%20III&oldid=270247",
+   "title": "Martial (Marcus Valerius Martialis), « Epigrammata (Martialis)/Liber III » — la.wikisource (révision 270247)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 270247",
+   "rights": "Texte latin antique : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  },
+  {
+   "id": "gb2-web-la-wikisource-org-w-index-php-title-epigrammata-20-28martialis-29-libe-69a5a9",
+   "url": "https://la.wikisource.org/w/index.php?title=Epigrammata%20%28Martialis%29/Liber%20IV&oldid=270249",
+   "title": "Martial (Marcus Valerius Martialis), « Epigrammata (Martialis)/Liber IV » — la.wikisource (révision 270249)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 270249",
+   "rights": "Texte latin antique : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20iii-oldid-1c0aa4",
+   "url": "https://it.wikisource.org/w/index.php?title=Il%20Principe/Capitolo%20III&oldid=3702251",
+   "title": "Niccolò Machiavelli, « Il Principe/Capitolo III » — it.wikisource (révision 3702251)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 3702251",
+   "rights": "Machiavel mort en 1527 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20vi-oldid-1de42e",
+   "url": "https://it.wikisource.org/w/index.php?title=Il%20Principe/Capitolo%20VI&oldid=3702255",
+   "title": "Niccolò Machiavelli, « Il Principe/Capitolo VI » — it.wikisource (révision 3702255)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 3702255",
+   "rights": "Machiavel mort en 1527 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20xxiii-old-c084fb",
+   "url": "https://it.wikisource.org/w/index.php?title=Il%20Principe/Capitolo%20XXIII&oldid=3702271",
+   "title": "Niccolò Machiavelli, « Il Principe/Capitolo XXIII » — it.wikisource (révision 3702271)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 3702271",
+   "rights": "Machiavel mort en 1527 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-b89be7",
+   "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Garnier%201877/Chapitre%203&oldid=12770182",
+   "title": "Voltaire, « Candide, ou l’Optimisme/Garnier 1877/Chapitre 3 » — fr.wikisource (révision 12770182)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 12770182",
+   "rights": "Voltaire mort en 1778, édition 1877 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-1b19e4",
+   "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Garnier%201877/Chapitre%2022&oldid=12770290",
+   "title": "Voltaire, « Candide, ou l’Optimisme/Garnier 1877/Chapitre 22 » — fr.wikisource (révision 12770290)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:02:48+02:00",
+   "revision": "oldid 12770290",
+   "rights": "Voltaire mort en 1778, édition 1877 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9038"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-dad0d6",
+   "locator": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Luci | ignoranti quem portum petat nullus suus ventus est",
+   "text_witness": "ignoranti quem portum petat nullus suus ventus est.",
+   "witness_language": "la",
+   "original_language": "la",
+   "witness_is_original": true,
+   "translation_fr": "Pour qui ignore vers quel port il se dirige, aucun vent n’est favorable.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Sénèque (Lucius Annaeus Seneca)",
+   "character": null,
+   "work": {
+    "title": "Epistulae morales ad Lucilium, livre VIII",
+    "year": 64,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber VIII » — la.wikisource (révision 85370)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription la.wikisource (texte latin courant, édition source non indiquée sur la page) ; édition critique non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page la.wikisource ; à confronter avec une édition critique (Reynolds, OCT).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CORRESPONDANCE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-dad0d6",
+   "locator": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Luci | non enim vivere bonum est, sed bene vivere.",
+   "text_witness": "non enim vivere bonum est, sed bene vivere.",
+   "witness_language": "la",
+   "original_language": "la",
+   "witness_is_original": true,
+   "translation_fr": "Car ce n’est pas vivre qui est un bien, mais bien vivre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Sénèque (Lucius Annaeus Seneca)",
+   "character": null,
+   "work": {
+    "title": "Epistulae morales ad Lucilium, livre VIII",
+    "year": 64,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber VIII » — la.wikisource (révision 85370)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription la.wikisource (texte latin courant, édition source non indiquée sur la page) ; édition critique non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page la.wikisource ; à confronter avec une édition critique (Reynolds, OCT).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CORRESPONDANCE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-b3fd45",
+   "locator": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Luci | Tamdiu discendum est quamdiu nescias; si proverbio",
+   "text_witness": "Tamdiu discendum est quamdiu nescias; si proverbio credimus, quamdiu vivas.",
+   "witness_language": "la",
+   "original_language": "la",
+   "witness_is_original": true,
+   "translation_fr": "Il faut apprendre tant qu’on ignore ; à en croire le proverbe, tant qu’on vit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Sénèque (Lucius Annaeus Seneca)",
+   "character": null,
+   "work": {
+    "title": "Epistulae morales ad Lucilium, livre IX",
+    "year": 64,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber IX » — la.wikisource (révision 194687)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription la.wikisource (texte latin courant, édition source non indiquée sur la page) ; édition critique non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page la.wikisource ; à confronter avec une édition critique (Reynolds, OCT).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CORRESPONDANCE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-b3fd45",
+   "locator": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Luci | Quomodo fabula, sic vita: non quam diu, sed quam b",
+   "text_witness": "Quomodo fabula, sic vita: non quam diu, sed quam bene acta sit, refert.",
+   "witness_language": "la",
+   "original_language": "la",
+   "witness_is_original": true,
+   "translation_fr": "Il en est de la vie comme d’une pièce : ce qui compte, ce n’est pas sa durée, mais la qualité du jeu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Sénèque (Lucius Annaeus Seneca)",
+   "character": null,
+   "work": {
+    "title": "Epistulae morales ad Lucilium, livre IX",
+    "year": 64,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber IX » — la.wikisource (révision 194687)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription la.wikisource (texte latin courant, édition source non indiquée sur la page) ; édition critique non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page la.wikisource ; à confronter avec une édition critique (Reynolds, OCT).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CORRESPONDANCE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-8140ff",
+   "locator": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Luci | Ingratus est qui beneficium reddit sine usura",
+   "text_witness": "Ingratus est qui beneficium reddit sine usura",
+   "witness_language": "la",
+   "original_language": "la",
+   "witness_is_original": true,
+   "translation_fr": "Est ingrat celui qui rend un bienfait sans intérêts",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Sénèque (Lucius Annaeus Seneca)",
+   "character": null,
+   "work": {
+    "title": "Epistulae morales ad Lucilium, livre X",
+    "year": 64,
+    "medium": "lettre"
+   },
+   "context_fr": "",
+   "reference": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber X » — la.wikisource (révision 194688)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription la.wikisource (texte latin courant, édition source non indiquée sur la page) ; édition critique non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page la.wikisource ; à confronter avec une édition critique (Reynolds, OCT).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CORRESPONDANCE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "IRONIC",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-la-wikisource-org-w-index-php-title-epigrammata-20-28martialis-29-libe-c861ef",
+   "locator": "Martial (Marcus Valerius Martialis), « Epigrammata (Martiali | Versiculos in me narratur scribere Cinna. Non scri",
+   "text_witness": "Versiculos in me narratur scribere Cinna. Non scribit, cuius carmina nemo legit.",
+   "witness_language": "la",
+   "original_language": "la",
+   "witness_is_original": true,
+   "translation_fr": "On raconte que Cinna écrit des petits vers contre moi. Il n’écrit pas, celui dont personne ne lit les poèmes.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Martial (Marcus Valerius Martialis)",
+   "character": null,
+   "work": {
+    "title": "Epigrammata, livre III",
+    "year": 86,
+    "medium": "poésie"
+   },
+   "context_fr": "",
+   "reference": "Martial (Marcus Valerius Martialis), « Epigrammata (Martialis)/Liber III » — la.wikisource (révision 270247)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription la.wikisource (texte latin, édition imprimée source non indiquée sur la page) ; édition critique non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée ; à confronter avec une édition critique (Shackleton Bailey, Teubner).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-la-wikisource-org-w-index-php-title-epigrammata-20-28martialis-29-libe-c861ef",
+   "locator": "Martial (Marcus Valerius Martialis), « Epigrammata (Martiali | Callidus inposuit nuper mihi copo Ravennae: Cum pe",
+   "text_witness": "Callidus inposuit nuper mihi copo Ravennae: Cum peterem mixtum, vendidit ille merum.",
+   "witness_language": "la",
+   "original_language": "la",
+   "witness_is_original": true,
+   "translation_fr": "Un aubergiste rusé de Ravenne m’a récemment roulé : je demandais du vin coupé, il m’a vendu du vin pur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Martial (Marcus Valerius Martialis)",
+   "character": null,
+   "work": {
+    "title": "Epigrammata, livre III",
+    "year": 86,
+    "medium": "poésie"
+   },
+   "context_fr": "À Ravenne, l’eau était réputée plus rare que le vin.",
+   "reference": "Martial (Marcus Valerius Martialis), « Epigrammata (Martialis)/Liber III » — la.wikisource (révision 270247)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription la.wikisource (texte latin, édition imprimée source non indiquée sur la page) ; édition critique non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée ; à confronter avec une édition critique (Shackleton Bailey, Teubner).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-la-wikisource-org-w-index-php-title-epigrammata-20-28martialis-29-libe-69a5a9",
+   "locator": "Martial (Marcus Valerius Martialis), « Epigrammata (Martiali | Non possunt nostros multae, Faustine, liturae Emen",
+   "text_witness": "Non possunt nostros multae, Faustine, liturae Emendare iocos: una litura potest.",
+   "witness_language": "la",
+   "original_language": "la",
+   "witness_is_original": true,
+   "translation_fr": "Beaucoup de ratures, Faustinus, ne peuvent corriger mes plaisanteries : une seule rature le peut.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Martial (Marcus Valerius Martialis)",
+   "character": null,
+   "work": {
+    "title": "Epigrammata, livre IV",
+    "year": 86,
+    "medium": "poésie"
+   },
+   "context_fr": "",
+   "reference": "Martial (Marcus Valerius Martialis), « Epigrammata (Martialis)/Liber IV » — la.wikisource (révision 270249)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription la.wikisource (texte latin, édition imprimée source non indiquée sur la page) ; édition critique non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée ; à confronter avec une édition critique (Shackleton Bailey, Teubner).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20iii-oldid-1c0aa4",
+   "locator": "Niccolò Machiavelli, « Il Principe/Capitolo III » — it.wikis | gli uomini si debbono o vezzeggiare o spegnere",
+   "text_witness": "gli uomini si debbono o vezzeggiare o spegnere",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "les hommes doivent être ou caressés ou anéantis",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Niccolò Machiavelli",
+   "character": null,
+   "work": {
+    "title": "Il Principe, capitolo III",
+    "year": 1532,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Niccolò Machiavelli, « Il Principe/Capitolo III » — it.wikisource (révision 3702251)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource marquée « riletto e controllato » (relue contre le fac-similé par la communauté Wikisource), non recontrôlée par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "POLITIQUE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20vi-oldid-1de42e",
+   "locator": "Niccolò Machiavelli, « Il Principe/Capitolo VI » — it.wikiso | tutti li Profeti armati vinsono, e li disarmati ro",
+   "text_witness": "tutti li Profeti armati vinsono, e li disarmati rovinarono",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "tous les prophètes armés ont vaincu, et les désarmés ont échoué",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Niccolò Machiavelli",
+   "character": null,
+   "work": {
+    "title": "Il Principe, capitolo VI",
+    "year": 1532,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Niccolò Machiavelli, « Il Principe/Capitolo VI » — it.wikisource (révision 3702255)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource marquée « riletto e controllato » (relue contre le fac-similé par la communauté Wikisource), non recontrôlée par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "POLITIQUE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20xxiii-old-c084fb",
+   "locator": "Niccolò Machiavelli, « Il Principe/Capitolo XXIII » — it.wik | Come si debbino fuggire gli adulatori.",
+   "text_witness": "Come si debbino fuggire gli adulatori.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Comment on doit fuir les flatteurs.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Niccolò Machiavelli",
+   "character": null,
+   "work": {
+    "title": "Il Principe, capitolo XXIII",
+    "year": 1532,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Niccolò Machiavelli, « Il Principe/Capitolo XXIII » — it.wikisource (révision 3702271)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource marquée « riletto e controllato » (relue contre le fac-similé par la communauté Wikisource), non recontrôlée par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "POLITIQUE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-b89be7",
+   "locator": "Voltaire, « Candide, ou l’Optimisme/Garnier 1877/Chapitre 3  | se cacha du mieux qu’il put pendant cette boucheri",
+   "text_witness": "se cacha du mieux qu’il put pendant cette boucherie héroïque.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Candide, ou l’Optimisme, chapitre 3 (Œuvres complètes, Garnier, 1877, t. 21)",
+    "year": 1759,
+    "medium": "livre"
+   },
+   "context_fr": "Candide, « qui tremblait comme un philosophe », pendant la bataille entre Bulgares et Abares.",
+   "reference": "Voltaire, « Candide, ou l’Optimisme/Garnier 1877/Chapitre 3 » — fr.wikisource (révision 12770182)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource de l’édition Garnier (Moland, 1877), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "DARK",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-1b19e4",
+   "locator": "Voltaire, « Candide, ou l’Optimisme/Garnier 1877/Chapitre 22 | j’étais fort pauvre : aussi n’eus-je ni amis, ni d",
+   "text_witness": "j’étais fort pauvre : aussi n’eus-je ni amis, ni dévotes, ni médecins, et je guéris.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": "Martin",
+   "work": {
+    "title": "Candide, ou l’Optimisme, chapitre 22 (Œuvres complètes, Garnier, 1877, t. 21)",
+    "year": 1759,
+    "medium": "livre"
+   },
+   "context_fr": "Martin se souvient de sa maladie à Paris.",
+   "reference": "Voltaire, « Candide, ou l’Optimisme/Garnier 1877/Chapitre 22 » — fr.wikisource (révision 12770290)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource de l’édition Garnier (Moland, 1877), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

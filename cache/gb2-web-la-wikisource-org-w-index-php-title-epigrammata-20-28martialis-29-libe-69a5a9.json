@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-la-wikisource-org-w-index-php-title-epigrammata-20-28martialis-29-libe-69a5a9",
+    "url": "https://la.wikisource.org/w/index.php?title=Epigrammata%20%28Martialis%29/Liber%20IV&oldid=270249",
+    "title": "Martial (Marcus Valerius Martialis), « Epigrammata (Martialis)/Liber IV » — la.wikisource (révision 270249)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:02:48+02:00",
+    "revision": "oldid 270249",
+    "rights": "Texte latin antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9038"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7d4fbf5dff4802da98925100",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7d4fbf5dff4802da98925100/text_witness",
+      "excerpt_sha256": "1ba09b7c6c47a7030f2abd7c15dcf588b22ec0ff418939c4e679b720aa46b8f3"
+    }
+  ]
+}

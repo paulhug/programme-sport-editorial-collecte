@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-1b19e4",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Garnier%201877/Chapitre%2022&oldid=12770290",
+    "title": "Voltaire, « Candide, ou l’Optimisme/Garnier 1877/Chapitre 22 » — fr.wikisource (révision 12770290)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:02:48+02:00",
+    "revision": "oldid 12770290",
+    "rights": "Voltaire mort en 1778, édition 1877 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9038"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6969d8d395603a6fea5583b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6969d8d395603a6fea5583b5/text_witness",
+      "excerpt_sha256": "6ae6806aaa2ce11c9e4841ced5eef96ad35a579dde1672404aa4644ba70a7a4a"
+    }
+  ]
+}

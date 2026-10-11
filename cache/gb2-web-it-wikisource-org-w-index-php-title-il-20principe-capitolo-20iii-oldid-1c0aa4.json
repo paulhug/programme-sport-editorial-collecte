@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20iii-oldid-1c0aa4",
+    "url": "https://it.wikisource.org/w/index.php?title=Il%20Principe/Capitolo%20III&oldid=3702251",
+    "title": "Niccolò Machiavelli, « Il Principe/Capitolo III » — it.wikisource (révision 3702251)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:02:48+02:00",
+    "revision": "oldid 3702251",
+    "rights": "Machiavel mort en 1527 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9038"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f9b7e8e3ecdfb6d105ea3855",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f9b7e8e3ecdfb6d105ea3855/text_witness",
+      "excerpt_sha256": "cb1d67278a88ef5b7c1b11cb1e0226e1dbdabb531c18d05c206035a5f9a74e78"
+    }
+  ]
+}
