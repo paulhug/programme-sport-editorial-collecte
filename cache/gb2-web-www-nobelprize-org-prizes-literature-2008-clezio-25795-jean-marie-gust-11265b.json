@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2008-clezio-25795-jean-marie-gust-11265b",
+    "url": "https://www.nobelprize.org/prizes/literature/2008/clezio/25795-jean-marie-gustave-le-clezio-conference-nobel/",
+    "title": "J. M. G. Le Clézio — Conférence Nobel de littérature 2008, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-326239bf052cfa302436cb99",
+      "excerpt_pointer": "data/candidates.jsonl#w2-326239bf052cfa302436cb99/text_witness",
+      "excerpt_sha256": "c6c32a61f29bde0b94384e51ebf7d14ad6ada270302a7588d921208c8cd62d9d"
+    },
+    {
+      "candidate_id": "w2-d67b4ad4cad656a0a771aba2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d67b4ad4cad656a0a771aba2/text_witness",
+      "excerpt_sha256": "c750e33777751247d9f84c811ee06389ab7ac1b59f565533379b7bdbe4bd4f54"
+    }
+  ]
+}

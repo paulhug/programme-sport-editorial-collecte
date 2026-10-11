@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-b89002",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9C%D1%83%D0%B6%20%E2%80%94%20%D0%96%D0%B5%D0%BD%D0%B0&oldid=2239198",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Муж — Жена » — ru.wikisource (révision 2239198)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "oldid 2239198",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d90183ef247c2503b8b70bb2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d90183ef247c2503b8b70bb2/text_witness",
+      "excerpt_sha256": "1fb78ed9dfffc611192610f03eadb0f027ba0889208414c85ecb1184aa040edd"
+    },
+    {
+      "candidate_id": "w2-caafb1317f0c418d88959bfc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-caafb1317f0c418d88959bfc/text_witness",
+      "excerpt_sha256": "5496d16f3ef1868669c8927807b3e570e6ff0405f9debf780adb69499d804cbc"
+    },
+    {
+      "candidate_id": "w2-50e64a73735fc0d2a7ac6697",
+      "excerpt_pointer": "data/candidates.jsonl#w2-50e64a73735fc0d2a7ac6697/text_witness",
+      "excerpt_sha256": "30ccdb1f210158e852ab7c7d4357e86004c47e167734b355da525045d0f438db"
+    }
+  ]
+}

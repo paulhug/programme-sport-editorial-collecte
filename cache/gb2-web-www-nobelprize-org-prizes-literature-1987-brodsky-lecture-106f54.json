@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1987-brodsky-lecture-106f54",
+    "url": "https://www.nobelprize.org/prizes/literature/1987/brodsky/lecture/",
+    "title": "Joseph Brodsky — Conférence Nobel de littérature 1987, version anglaise publiée (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a0f634ae692f83dc9f7ced89",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a0f634ae692f83dc9f7ced89/text_witness",
+      "excerpt_sha256": "6519b402c2106009f0da01c82a417e56dd2b36121da1b4528e9d3d5ed62086bf"
+    }
+  ]
+}

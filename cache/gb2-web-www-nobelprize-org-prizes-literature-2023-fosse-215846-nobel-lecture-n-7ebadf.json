@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2023-fosse-215846-nobel-lecture-n-7ebadf",
+    "url": "https://www.nobelprize.org/prizes/literature/2023/fosse/215846-nobel-lecture-norwegian/",
+    "title": "Jon Fosse — Conférence Nobel de littérature 2023, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-76ecaee4b8876b8ff05a9fcb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-76ecaee4b8876b8ff05a9fcb/text_witness",
+      "excerpt_sha256": "c5dd0499c695551e024111949b601e37c422ba9570899c1be1a2d6089320329b"
+    },
+    {
+      "candidate_id": "w2-96273d72002b8258642353cc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-96273d72002b8258642353cc/text_witness",
+      "excerpt_sha256": "241101b88baabf579689aa1d382b447709984e240dc8bbfb4a7951bf47c1d476"
+    }
+  ]
+}

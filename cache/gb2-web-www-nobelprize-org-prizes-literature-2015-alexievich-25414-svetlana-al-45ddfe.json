@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2015-alexievich-25414-svetlana-al-45ddfe",
+    "url": "https://www.nobelprize.org/prizes/literature/2015/alexievich/25414-svetlana-aleksievitch-nobel-lecture-in-russian/",
+    "title": "Svetlana Alexievitch — Conférence Nobel de littérature 2015, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-16ed9ca5ccc2be363ebe303c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16ed9ca5ccc2be363ebe303c/text_witness",
+      "excerpt_sha256": "3099037725d5a4bc65c70879d6196e2205ff22bfb31a6b227192acc405e11546"
+    },
+    {
+      "candidate_id": "w2-694ad7eedb47525139caae20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-694ad7eedb47525139caae20/text_witness",
+      "excerpt_sha256": "459e073c62f838f429ca2b58e6a95214b6406e9d44fbe26266134d4af67735ec"
+    },
+    {
+      "candidate_id": "w2-5510a4afae06d524aa320eb6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5510a4afae06d524aa320eb6/text_witness",
+      "excerpt_sha256": "1e441bf5863de9dffd73b899d1cdf0fbf17a0e924265f521893a427b61490c5d"
+    }
+  ]
+}

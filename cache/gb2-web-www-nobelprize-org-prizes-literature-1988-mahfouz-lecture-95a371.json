@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1988-mahfouz-lecture-95a371",
+    "url": "https://www.nobelprize.org/prizes/literature/1988/mahfouz/lecture/",
+    "title": "Naguib Mahfouz — Conférence Nobel de littérature 1988, version anglaise publiée (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-32f3e863d34922b02e5e4229",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32f3e863d34922b02e5e4229/text_witness",
+      "excerpt_sha256": "8f4584b6ed33b360e279419bbcef335dd8684fbaf759af3759bc537d0ea03926"
+    }
+  ]
+}

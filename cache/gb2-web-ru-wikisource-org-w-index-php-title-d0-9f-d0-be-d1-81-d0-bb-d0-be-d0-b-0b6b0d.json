@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-0b6b0d",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%91%D1%8B%D0%BB%D0%BE%D0%B5%20%E2%80%94%20%D0%91%D1%83%D0%B4%D1%83%D1%89%D0%B5%D0%B5&oldid=2239087",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Былое — Будущее » — ru.wikisource (révision 2239087)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "oldid 2239087",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-528f9227ccc783a2eded40af",
+      "excerpt_pointer": "data/candidates.jsonl#w2-528f9227ccc783a2eded40af/text_witness",
+      "excerpt_sha256": "d1c580aefa97fc6b253d89e7f14e693ab29836b1c0fec45dd07e21db0efa9147"
+    },
+    {
+      "candidate_id": "w2-004df5ffa9daf099e15568b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-004df5ffa9daf099e15568b7/text_witness",
+      "excerpt_sha256": "4c56cfc0947e34f8862a2787c47b37e6e7f77d5755fae6fd62e4213bfc76a2bc"
+    },
+    {
+      "candidate_id": "w2-bcc75f9ba0c985dfa51e75e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bcc75f9ba0c985dfa51e75e3/text_witness",
+      "excerpt_sha256": "e315ae630d435817e9b901e1839975c1cd7c8ff189b7ea25ac9158d3802c13ea"
+    }
+  ]
+}

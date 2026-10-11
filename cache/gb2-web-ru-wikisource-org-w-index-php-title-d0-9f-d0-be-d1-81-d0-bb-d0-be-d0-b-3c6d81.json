@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-3c6d81",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%97%D0%B0%D0%BA%D0%BE%D0%BD&oldid=2239181",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Закон » — ru.wikisource (révision 2239181)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "oldid 2239181",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7c4c338df84edc83f35a82c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c4c338df84edc83f35a82c5/text_witness",
+      "excerpt_sha256": "f0d02cf27bdbd34d7d5a6ae0542dcbf816270770ef320e015ef1edfa96a96534"
+    },
+    {
+      "candidate_id": "w2-6cbddfdccf4a5904c24cea41",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6cbddfdccf4a5904c24cea41/text_witness",
+      "excerpt_sha256": "6d088018ff47418b634c452d045b34e183f0d4f73e30729f87ad0f04c8f07937"
+    },
+    {
+      "candidate_id": "w2-178ed2d919aeb06b602d950b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-178ed2d919aeb06b602d950b/text_witness",
+      "excerpt_sha256": "efed96a27f5153fc3cd47eb5f50f83980da2c618c221bda1a15fe8dca072e040"
+    }
+  ]
+}

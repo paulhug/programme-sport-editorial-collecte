@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-09c54a",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9C%D0%BE%D0%BB%D0%B2%D0%B0%20%E2%80%94%20%D0%A1%D0%BB%D0%B0%D0%B2%D0%B0&oldid=2239196",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Молва — Слава » — ru.wikisource (révision 2239196)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "oldid 2239196",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-86a70ef8c862284c7b4e65e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86a70ef8c862284c7b4e65e4/text_witness",
+      "excerpt_sha256": "dbd1b1a9fbcb5cc55b77dd66bb9d73cee13615016668ee0f36cecc21cdc7f460"
+    },
+    {
+      "candidate_id": "w2-ab05996d251ab4f566fadaf3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab05996d251ab4f566fadaf3/text_witness",
+      "excerpt_sha256": "46eab63ba3e0d96314081d27b504ec7402e4833a55cc15a2a1b3acd2f69e4224"
+    },
+    {
+      "candidate_id": "w2-151099336e4f9084f1f34ec7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-151099336e4f9084f1f34ec7/text_witness",
+      "excerpt_sha256": "4ada18e1920561b42742408f653994cd3d402c8e6d554766adfe33127f119bf0"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2024-han-225027-nobel-lecture-kor-fc5f2c",
+    "url": "https://www.nobelprize.org/prizes/literature/2024/han/225027-nobel-lecture-korean/",
+    "title": "Han Kang — Conférence Nobel de littérature 2024, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-58f0665bc3f0d493c3334d67",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58f0665bc3f0d493c3334d67/text_witness",
+      "excerpt_sha256": "a52e16f76d093c4d0516a39111515b7eb80a035dc8b4010f60c0f23ac58c8888"
+    },
+    {
+      "candidate_id": "w2-d8d0a049d1805e9c5f948652",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d8d0a049d1805e9c5f948652/text_witness",
+      "excerpt_sha256": "8998f72aa8895785cde99a793951d0dc4f98601010ea567435dac248c67b0e39"
+    },
+    {
+      "candidate_id": "w2-1bec1af91690672eec0408c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1bec1af91690672eec0408c9/text_witness",
+      "excerpt_sha256": "b43941962a84115b5c4c1edcf82ba2fcfa84eec574ad8b1c99a18fc5fb13e469"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a7d37a",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9A%D0%B0%D0%B1%D1%8B%20%E2%80%94%20%D0%95%D1%81%D0%BB%D0%B8%20%D0%B1&oldid=2239188",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Кабы — Если б » — ru.wikisource (révision 2239188)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "oldid 2239188",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-399743e7df2d12e3fce848aa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-399743e7df2d12e3fce848aa/text_witness",
+      "excerpt_sha256": "e758882b3beeb61e498ead38455c1424be141fb650190895e430f1c4547e61a3"
+    },
+    {
+      "candidate_id": "w2-629f4471605a63b5c855ae14",
+      "excerpt_pointer": "data/candidates.jsonl#w2-629f4471605a63b5c855ae14/text_witness",
+      "excerpt_sha256": "061c38afc8ba8c05e6bfb1b3b8d1586d49e65c495c57defb45b7706fefd6c662"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1996-szymborska-lecture-749b61",
+    "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/lecture/",
+    "title": "Wisława Szymborska — Conférence Nobel de littérature 1996, version anglaise publiée (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:48:59Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9028"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-46954a4c61fd544c150acaa1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-46954a4c61fd544c150acaa1/text_witness",
+      "excerpt_sha256": "4d81c54a6dad1d1642d979bbea78d1662e04906fb0f93ada16694a31e21b6324"
+    }
+  ]
+}
