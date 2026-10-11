@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-61a834",
+    "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/CLIII&oldid=296683",
+    "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CLIII » — pt.wikisource (révision 296683)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:27:41+02:00",
+    "revision": "oldid 296683",
+    "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9065"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e8100ced8f5a64f1030b3f9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e8100ced8f5a64f1030b3f9b/text_witness",
+      "excerpt_sha256": "d3978659f672addb7e6e3b26174803d86869f362f040eb59461c888c208557f1"
+    }
+  ]
+}
