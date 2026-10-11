@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-appearances-3820800",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3820800",
+    "title": "Keeping Up Appearances",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:10:00Z",
+    "revision": "oldid 3820800",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot760"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d5c612b3126af39942de4632",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d5c612b3126af39942de4632/text_witness",
+      "excerpt_sha256": "643472687cd54f74fe7e52c8c1697a94b0ff475a39422278f3c6f55abd479020"
+    },
+    {
+      "candidate_id": "w2-d89c34987eda297bbe0ddc60",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d89c34987eda297bbe0ddc60/text_witness",
+      "excerpt_sha256": "d31eae9c692fa90c72540d0f54030cda46c030ae7e7dbff14b275ad920186c51"
+    },
+    {
+      "candidate_id": "w2-04bc95d8b3f1f2329276b6e7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04bc95d8b3f1f2329276b6e7/text_witness",
+      "excerpt_sha256": "0a56192057c8531aaf7bc5a9de8d22c0bdc91d571a08f9a3f6ed9e50943d92dd"
+    },
+    {
+      "candidate_id": "w2-fb465e8190bd4d4726a93b2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb465e8190bd4d4726a93b2a/text_witness",
+      "excerpt_sha256": "94693ee10f9d684081cb0fb4c3810ee32f3706b692aaa3aa0daa765b53354e6f"
+    }
+  ]
+}

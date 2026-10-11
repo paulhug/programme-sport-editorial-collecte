@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-sunny-s1-3765623",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3765623",
+    "title": "It's Always Sunny in Philadelphia (season 1)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:10:00Z",
+    "revision": "oldid 3765623",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot760"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4267397303801436276b786e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4267397303801436276b786e/text_witness",
+      "excerpt_sha256": "bd20291aa67af60edf2fec946eb40500230032d94187d4c0644473d5925851cf"
+    },
+    {
+      "candidate_id": "w2-88c34637a3e1edb2ae16457b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-88c34637a3e1edb2ae16457b/text_witness",
+      "excerpt_sha256": "084cba7b60338502e8002c8f0ca353fce95bab6af0a3189464416ff014848795"
+    },
+    {
+      "candidate_id": "w2-ac2ba875265b40cbd3826bf1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac2ba875265b40cbd3826bf1/text_witness",
+      "excerpt_sha256": "3f22fdfc1b695db985d2ed425813b1699afe612c2f12a4b5d85df059eddc1066"
+    },
+    {
+      "candidate_id": "w2-254a3a7d3ae7599351975c9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-254a3a7d3ae7599351975c9b/text_witness",
+      "excerpt_sha256": "965bdd15bff31046db82b1df1253223d4b48ba309edfa0a8151288d7eea277e4"
+    }
+  ]
+}

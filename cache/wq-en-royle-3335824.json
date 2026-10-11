@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-royle-3335824",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3335824",
+    "title": "The Royle Family",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:10:00Z",
+    "revision": "oldid 3335824",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot760"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6217fb789ed8675bd74d2b10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6217fb789ed8675bd74d2b10/text_witness",
+      "excerpt_sha256": "493ea286fa1a62ca2b61d2a0f221992005e0444d86a21604c66d71beeacf4472"
+    },
+    {
+      "candidate_id": "w2-b896ce8c01fee5c41c74248a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b896ce8c01fee5c41c74248a/text_witness",
+      "excerpt_sha256": "e20459d36347ea8db33bf02c8df79805b388447fd982d0c090269f11bb438b90"
+    },
+    {
+      "candidate_id": "w2-4e6f959cc869560e5e6647c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e6f959cc869560e5e6647c6/text_witness",
+      "excerpt_sha256": "7044b38ff380231148ee33f8827bca0f7f012a20255eb509a1c93b9b451bb63f"
+    }
+  ]
+}

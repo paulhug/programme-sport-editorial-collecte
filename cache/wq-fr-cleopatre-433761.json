@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-fr-cleopatre-433761",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=433761",
+    "title": "Astérix & Obélix : Mission Cléopâtre",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:10:00Z",
+    "revision": "oldid 433761",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot760"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3c1e17c233f8eab41be9d9a2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c1e17c233f8eab41be9d9a2/text_witness",
+      "excerpt_sha256": "420563a8953b691148cd673c45aaf961379c6c4af59b9febe409992839d860c3"
+    },
+    {
+      "candidate_id": "w2-a080e87302b9f97f1354a15a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a080e87302b9f97f1354a15a/text_witness",
+      "excerpt_sha256": "cea7f7f5eefb10d96a7a4a470b0bc2cf6baf9f23cdb7611d883e4026be3c4d60"
+    },
+    {
+      "candidate_id": "w2-9d4d37cdd47123523ce579f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d4d37cdd47123523ce579f7/text_witness",
+      "excerpt_sha256": "a41e31dd5da8d93f370827f6718718a51f89e9cd7ae0ecc82c573e51819d087a"
+    }
+  ]
+}

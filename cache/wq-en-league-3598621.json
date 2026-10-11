@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-league-3598621",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3598621",
+    "title": "The League of Gentlemen",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:10:00Z",
+    "revision": "oldid 3598621",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot760"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dc535b0f0003c2e933f72c54",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dc535b0f0003c2e933f72c54/text_witness",
+      "excerpt_sha256": "ae23774114f2f314407fda93184ee51f3a21979d2439b1233a4a072c196c5028"
+    },
+    {
+      "candidate_id": "w2-08cc5a5e5c9357daedd1b0fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08cc5a5e5c9357daedd1b0fc/text_witness",
+      "excerpt_sha256": "1ad19d0e73d3e215c2effc8ce2cb02d6e345a401096ec0639fbd24cdaa52270e"
+    },
+    {
+      "candidate_id": "w2-53fc575df2449e578dc9ea7d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53fc575df2449e578dc9ea7d/text_witness",
+      "excerpt_sha256": "f200a1ca8fbf4936681ba246a42803e93e0ea7eff1290b9227a68bb9b79b3894"
+    }
+  ]
+}

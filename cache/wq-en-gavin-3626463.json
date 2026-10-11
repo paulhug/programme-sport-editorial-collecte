@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-gavin-3626463",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3626463",
+    "title": "Gavin & Stacey",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:10:00Z",
+    "revision": "oldid 3626463",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot760"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d273262031240616db7de337",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d273262031240616db7de337/text_witness",
+      "excerpt_sha256": "09d296f307d3e4711a948d24701955649e185b3190a27c39ffe378a1bda8adda"
+    },
+    {
+      "candidate_id": "w2-b5f45c52cccac208e8abe078",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b5f45c52cccac208e8abe078/text_witness",
+      "excerpt_sha256": "4f48a03778bf181904f9a3cc0c38f04d4887b530e59d287b4ffef8bb20fac651"
+    },
+    {
+      "candidate_id": "w2-fc36a18a84a4c889e2e82f21",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc36a18a84a4c889e2e82f21/text_witness",
+      "excerpt_sha256": "3004dac3f37ef16447ca00dd5c825fd3bffd084e8d010ab578ce91bdcd551b74"
+    }
+  ]
+}
