@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-lebowski-4024202",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4024202",
+    "title": "The Big Lebowski",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:59:54Z",
+    "revision": "oldid 4024202",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 16,
+    "retrieval_ref": "grok-classic-2026-10-11-lot753-en-films"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d1a11a6456232fb64a5eb39c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1a11a6456232fb64a5eb39c/text_witness",
+      "excerpt_sha256": "9179dee54e0a0cbbd47d3379602745804bf3c6e3dbf8b0f574c36b527f37c3ef"
+    },
+    {
+      "candidate_id": "w2-f571e8f4bda6390d8c3e0f23",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f571e8f4bda6390d8c3e0f23/text_witness",
+      "excerpt_sha256": "8ded9232c5257a185eecaf61ca40c23549585c244fc38d7ddc749079f7b9cfdc"
+    }
+  ]
+}

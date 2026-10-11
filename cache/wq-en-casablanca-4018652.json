@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-casablanca-4018652",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4018652",
+    "title": "Casablanca (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:59:54Z",
+    "revision": "oldid 4018652",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 24,
+    "retrieval_ref": "grok-classic-2026-10-11-lot753-en-films"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-54b6b8f255f2a5b5f130296e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-54b6b8f255f2a5b5f130296e/text_witness",
+      "excerpt_sha256": "5a5a2db4933a3f5a6d7bc8bf7410b91eaaa66e08e1a9464b6fcdc4d5b570ae98"
+    },
+    {
+      "candidate_id": "w2-e194641dce3e2284d9c7ffd4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e194641dce3e2284d9c7ffd4/text_witness",
+      "excerpt_sha256": "8de2ba6bcdca0f5a038e2ff1b81736579a0786b26e8bfe7c1d5f496654249fb7"
+    },
+    {
+      "candidate_id": "w2-68c767baf334a585102792d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-68c767baf334a585102792d5/text_witness",
+      "excerpt_sha256": "72697c9f308b728c8b8416ace06fb860c1f2b9c2acc41c840738bdf92d61007c"
+    }
+  ]
+}

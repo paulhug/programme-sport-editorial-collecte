@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-matrix-4020403",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4020403",
+    "title": "The Matrix (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:59:54Z",
+    "revision": "oldid 4020403",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 20,
+    "retrieval_ref": "grok-classic-2026-10-11-lot753-en-films"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b411743947e628ac9ee9830f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b411743947e628ac9ee9830f/text_witness",
+      "excerpt_sha256": "2a1544d0f7e77d4218bb9947bdc05181dcea9029a92617334dafb2d66544c6f3"
+    }
+  ]
+}

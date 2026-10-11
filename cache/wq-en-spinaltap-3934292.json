@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-spinaltap-3934292",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3934292",
+    "title": "This Is Spinal Tap",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:59:54Z",
+    "revision": "oldid 3934292",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot753-en-films"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33c3d533212e7a085470f522",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33c3d533212e7a085470f522/text_witness",
+      "excerpt_sha256": "308032b48514cd987c9b14c97b9c7ecfa0f23a11c59ac230a6776e408ffa0dd7"
+    },
+    {
+      "candidate_id": "w2-54a88908a5b66ef437fdcd8b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-54a88908a5b66ef437fdcd8b/text_witness",
+      "excerpt_sha256": "4375033d73b48c8c58200b13095c5fef04c6fb0d3084035c2e4f54b9188b7883"
+    },
+    {
+      "candidate_id": "w2-284c1f7272a4285267f0092a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-284c1f7272a4285267f0092a/text_witness",
+      "excerpt_sha256": "e00214c7e2e1d1a357ca477f7d6bb65ca35450fe7db1a63c522f2f43d6f9258c"
+    }
+  ]
+}
