@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-deadpool-film--3987493",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3987493",
+    "title": "Deadpool (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:10:00Z",
+    "revision": "oldid 3987493",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot776"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bdc0c71a481eef6953c311d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bdc0c71a481eef6953c311d4/text_witness",
+      "excerpt_sha256": "99bd172ad4f23dd08d0e99c6f5959476d496e4e34d2a5aefd3f3e182ddf74280"
+    },
+    {
+      "candidate_id": "w2-2cfa3a481832bebfbdc6047d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2cfa3a481832bebfbdc6047d/text_witness",
+      "excerpt_sha256": "c2613d1ab45b43d05ce1b011fa52178ad8da5afcf073d766069560c28f0bd0d5"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-oss-117-le-caire-nid-394846",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=394846",
+    "title": "OSS 117 : Le Caire, nid d'espions",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:10:00Z",
+    "revision": "oldid 394846",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot776"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b28dba1f9d6cd2464f5ddc18",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b28dba1f9d6cd2464f5ddc18/text_witness",
+      "excerpt_sha256": "935bdd6562e60ed4b2be9a8e6509bfaf3f9f3395000192b5c8c55e53d844a74a"
+    },
+    {
+      "candidate_id": "w2-aeb19e6ead2ce1dcc814c1d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aeb19e6ead2ce1dcc814c1d6/text_witness",
+      "excerpt_sha256": "8c4306373fd4e1652645354bfcc63b8f133e6627ca6a933f0295f2abd37af7c6"
+    }
+  ]
+}

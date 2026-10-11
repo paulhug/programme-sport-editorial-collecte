@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-la-haine-462529",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=462529",
+    "title": "La Haine",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:10:00Z",
+    "revision": "oldid 462529",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot776"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ac28d9199e4c97ce6a279013",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac28d9199e4c97ce6a279013/text_witness",
+      "excerpt_sha256": "739371cf9d22475276dc9dce04ccdc2d211bf4f84fb3a24a36fee05816f207b2"
+    },
+    {
+      "candidate_id": "w2-a12e3a6500356c692979b0d0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a12e3a6500356c692979b0d0/text_witness",
+      "excerpt_sha256": "cb47dfafa0c082889b0347ac1551b172b92d0c5a3f81004697144468f9c2bba3"
+    }
+  ]
+}

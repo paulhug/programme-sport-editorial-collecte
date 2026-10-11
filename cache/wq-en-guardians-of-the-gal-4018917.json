@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-guardians-of-the-gal-4018917",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4018917",
+    "title": "Guardians of the Galaxy (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:10:00Z",
+    "revision": "oldid 4018917",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot776"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-062047ba8f5fb3896ec4fca5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-062047ba8f5fb3896ec4fca5/text_witness",
+      "excerpt_sha256": "417a4af3cdbe12a5e26a229ac4662bdd30f97215fb1d72f622bfe9b94c3a5566"
+    },
+    {
+      "candidate_id": "w2-869dbe4172d87efb6deb8ed3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-869dbe4172d87efb6deb8ed3/text_witness",
+      "excerpt_sha256": "dee09cbfccfb63e1d970f47d44594d8c269d59ab2f8d9f405260d8acef9b3379"
+    }
+  ]
+}

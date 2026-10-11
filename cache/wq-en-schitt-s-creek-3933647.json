@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-schitt-s-creek-3933647",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3933647",
+    "title": "Schitt's Creek",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:10:00Z",
+    "revision": "oldid 3933647",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot776"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e5d1f0f623116579defc3319",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5d1f0f623116579defc3319/text_witness",
+      "excerpt_sha256": "01b069d8c623bd6283a83eae5f826add4ca3b6cb20b7e06fa7318c2eb4787831"
+    },
+    {
+      "candidate_id": "w2-f5a371c6332709efa5c1889f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f5a371c6332709efa5c1889f/text_witness",
+      "excerpt_sha256": "d6bdec603b3a636f5f58812bb5604abe6ac9bc308b30c9c608350f632657903a"
+    }
+  ]
+}

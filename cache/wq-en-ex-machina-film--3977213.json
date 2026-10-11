@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-ex-machina-film--3977213",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3977213",
+    "title": "Ex Machina (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:10:00Z",
+    "revision": "oldid 3977213",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot776"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-75c9fc12132b240d2eb35f1b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-75c9fc12132b240d2eb35f1b/text_witness",
+      "excerpt_sha256": "58cf8b5a7a4a22a4508b573fa85df5045ae5d46c1b4a6be73513a4080f3b75c1"
+    }
+  ]
+}

@@ -119,6 +119,9 @@ Lot 774 : 9 citations, 5 sources nouvelles, 0 rejet. *The Dark Knight* (18), *Th
 
 Lot 775 : 11 citations, 4 sources nouvelles, 0 rejet. *The Devil Wears Prada* (19 mots de plus sur la page déjà ouverte, budget tenu), *Her* (23), *Arrival* (23), *Napoleon Dynamite* (13), *Superbad* (7). « I am McLovin! » déjà dans le corpus. Traductions de travail. `verify` : 3 084. Tests : 18, OK. Prochain lot : 776.
 
+Lot 776 : 11 citations, 6 sources nouvelles, 0 rejet. *La Haine* (15, originaux français), *OSS 117* (6, originaux français), *Deadpool* (8), *Guardians of the Galaxy* (8), *Schitt's Creek* (19), *Ex Machina* (6). « l’atterrissage » et « You fold it in » déjà dans le corpus. « beurrer la biscotte » déjà à l’index. Traductions de travail pour l’anglais. `verify` : 3 095. Tests : 18, OK. Prochain lot : 777.
+
+
 
 
 

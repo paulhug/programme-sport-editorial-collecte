@@ -10474,5 +10474,46 @@
     "processed": [
       "092f944ef7a9da2f1152992f32aa748048ef2be043a4c59af7b25b1eb773eab2"
     ]
+  },
+  "wq-fr-la-haine-462529": {
+    "quoted_words": 15,
+    "processed": [
+      "2f53c5396d305a22fd1eb7863fd15d1bea2af6ddbfb6c9fae009a5d20d1d4129",
+      "2402171a501c1278d1f5635234310d2b615c6b98f9313e03328f6449eaf2ac3d"
+    ]
+  },
+  "wq-fr-oss-117-le-caire-nid-394846": {
+    "quoted_words": 6,
+    "processed": [
+      "04c2c64cb0ec21864f2361b5c8d825c3ca9fd074dbb2429d1e111f28c5872d5d",
+      "eb607a68d81d222f8506f8a9feba9ac9f0a8eb3799aa78839042af16ecb3b47d"
+    ]
+  },
+  "wq-en-deadpool-film--3987493": {
+    "quoted_words": 8,
+    "processed": [
+      "0fe21d13c587d78e07ceb52f004b9ff5ffb3d8139b0ddff23612dd050cfd9015",
+      "39c6871524d2552ff9da6a465435fbfed0661fef33e18bf699d5802324173048"
+    ]
+  },
+  "wq-en-guardians-of-the-gal-4018917": {
+    "quoted_words": 8,
+    "processed": [
+      "2074a278675685453259420c126a44a38768b4bd92f856585cfbb668a74e323c",
+      "f46efc86b4ab0825e79d87c5c67780c59f74adcc745a1ca7f6594ddaf4471c87"
+    ]
+  },
+  "wq-en-schitt-s-creek-3933647": {
+    "quoted_words": 19,
+    "processed": [
+      "e07c719303f68babdf6427fea4bff8863f7fbe5f01b138423993fc77e041954f",
+      "01affd1f557cedd8637b5db98d3489164616a4a6539ed3755d1ae83023701949"
+    ]
+  },
+  "wq-en-ex-machina-film--3977213": {
+    "quoted_words": 6,
+    "processed": [
+      "e59849fb3475b5af33d4adff0638eba232f4f409b4b0d39d33f97d4f1fef1461"
+    ]
   }
 }
