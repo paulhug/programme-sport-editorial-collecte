@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-la-wikisource-org-w-index-php-title-epigrammata-20-28martialis-29-libe-5daed1",
+    "url": "https://la.wikisource.org/w/index.php?title=Epigrammata%20%28Martialis%29/Liber%20V&oldid=270253",
+    "title": "Martial (Marcus Valerius Martialis), « Epigrammata (Martialis)/Liber V » — la.wikisource (révision 270253)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:58:29+02:00",
+    "revision": "oldid 270253",
+    "rights": "Texte latin antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9035"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-958bb59933a722eeb1f6a961",
+      "excerpt_pointer": "data/candidates.jsonl#w2-958bb59933a722eeb1f6a961/text_witness",
+      "excerpt_sha256": "b3c89dc5a5647237c5bbbb49c9f831577e81eb710da649403c3ce9dfc99524d3"
+    },
+    {
+      "candidate_id": "w2-5822e1e2ed4fc3451e3f6985",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5822e1e2ed4fc3451e3f6985/text_witness",
+      "excerpt_sha256": "1772aac078153cdd875372e120b88b1506a4106b4845e8e5c47f1ddd441f5275"
+    },
+    {
+      "candidate_id": "w2-44691ad07d04d92f2defdfcc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-44691ad07d04d92f2defdfcc/text_witness",
+      "excerpt_sha256": "0ac3d74591a11e4c5b5dd6f35bef9a409a38755aadd0df938bad690fb86a227c"
+    }
+  ]
+}

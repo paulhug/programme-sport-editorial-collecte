@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-el-20ingenioso-20hidalgo-20don-20q-41c0dc",
+    "url": "https://es.wikisource.org/w/index.php?title=El%20ingenioso%20hidalgo%20Don%20Quijote%20de%20la%20Mancha%20%281608%29/Capitulo%20VIII&oldid=1270515",
+    "title": "Miguel de Cervantes, « El ingenioso hidalgo Don Quijote de la Mancha (1608)/Capitulo VIII » — es.wikisource (révision 1270515)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:58:29+02:00",
+    "revision": "oldid 1270515",
+    "rights": "Cervantes mort en 1616 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9035"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b338fa0f858d2bff3c5eacd5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b338fa0f858d2bff3c5eacd5/text_witness",
+      "excerpt_sha256": "c052d072c7ac09ad19357a39d02029d83a2690fd6dd1591863d2ed5ff3d21ff7"
+    },
+    {
+      "candidate_id": "w2-5f3a04f32482260b4d08a3d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f3a04f32482260b4d08a3d9/text_witness",
+      "excerpt_sha256": "0a85f89d54cbf2317a438d8d70beda55ee6cd69b8ef02bef7044e77cd824d533"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-serm-c3-a3o-20de-20santo-20ant-c3-484133",
+    "url": "https://pt.wikisource.org/w/index.php?title=Serm%C3%A3o%20de%20Santo%20Ant%C3%B3nio%20%281654%29&oldid=231044",
+    "title": "António Vieira, « Sermão de Santo António (1654) » — pt.wikisource (révision 231044)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:58:29+02:00",
+    "revision": "oldid 231044",
+    "rights": "Vieira mort en 1697 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9035"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7afde998402e444795949ee4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7afde998402e444795949ee4/text_witness",
+      "excerpt_sha256": "281da641c4565c996ffab98812ba13e30f009841130874df8ffc1f6646d0b4d6"
+    },
+    {
+      "candidate_id": "w2-7ceef5c014fdb6f7421f509b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ceef5c014fdb6f7421f509b/text_witness",
+      "excerpt_sha256": "1c14c051ca624de3bfd62c03856360a92f36c84c30c9cb0c7cad0e2465ada228"
+    }
+  ]
+}

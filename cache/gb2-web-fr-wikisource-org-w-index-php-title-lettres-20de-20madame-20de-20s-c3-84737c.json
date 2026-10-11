@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20de-20madame-20de-20s-c3-84737c",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20de%20Madame%20de%20S%C3%A9vign%C3%A9/%C3%89dition%20Monmerqu%C3%A9/Volume%202/Texte%20entier&oldid=15525400",
+    "title": "Madame de Sévigné, « Lettres de Madame de Sévigné/Édition Monmerqué/Volume 2/Texte entier » — fr.wikisource (révision 15525400)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:58:29+02:00",
+    "revision": "oldid 15525400",
+    "rights": "Mme de Sévigné morte en 1696, édition XIXe s. : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9035"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-49db54378e3c47fdaa769496",
+      "excerpt_pointer": "data/candidates.jsonl#w2-49db54378e3c47fdaa769496/text_witness",
+      "excerpt_sha256": "ecc664706d97e40a6e16d084740cb4e5b6ef7b15d126b42a4b10c973b65e1e5e"
+    },
+    {
+      "candidate_id": "w2-3b1253cfd37d4acfd0ee7a3c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b1253cfd37d4acfd0ee7a3c/text_witness",
+      "excerpt_sha256": "e00a700aa795183f6ead209c75e7bb6a68a7dfa1369061aac63466f7394f99c0"
+    }
+  ]
+}

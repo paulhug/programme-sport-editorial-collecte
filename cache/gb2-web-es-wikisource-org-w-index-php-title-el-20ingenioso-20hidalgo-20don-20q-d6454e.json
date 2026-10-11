@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-el-20ingenioso-20hidalgo-20don-20q-d6454e",
+    "url": "https://es.wikisource.org/w/index.php?title=El%20ingenioso%20hidalgo%20Don%20Quijote%20de%20la%20Mancha%20%281608%29/Capitulo%20I&oldid=1534332",
+    "title": "Miguel de Cervantes, « El ingenioso hidalgo Don Quijote de la Mancha (1608)/Capitulo I » — es.wikisource (révision 1534332)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:58:29+02:00",
+    "revision": "oldid 1534332",
+    "rights": "Cervantes mort en 1616 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9035"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-54ea5b471ca4cb83e2b986ba",
+      "excerpt_pointer": "data/candidates.jsonl#w2-54ea5b471ca4cb83e2b986ba/text_witness",
+      "excerpt_sha256": "b2b1b0fd1ffeb8ad4796cdb54a8fcfc6c8818c2f75069a509441673ec9e03c1e"
+    }
+  ]
+}
