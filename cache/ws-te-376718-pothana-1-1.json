@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-te-376718-pothana-1-1",
+    "url": "https://te.wikisource.org/w/index.php?oldid=376718",
+    "title": "పోతన తెలుగు భాగవతము, ఉపోద్ఘాతము",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:16:34Z",
+    "revision": "oldid 376718, 2022-01-07T14:09:24Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 5,
+    "retrieval_ref": "grok-classic-2026-10-11-lot748-te-kn-mk"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-773c19eff22941ef847e2d8d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-773c19eff22941ef847e2d8d/text_witness",
+      "excerpt_sha256": "406efe7e49a589fd6754a343014f52b145799208a218c350958288af7dbf8654"
+    }
+  ]
+}
