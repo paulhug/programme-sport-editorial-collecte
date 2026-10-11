@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-the-hangover-4014788",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4014788",
+    "title": "The Hangover",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:05:00Z",
+    "revision": "oldid 4014788",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot785"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f6458a04b1ecb6a9366fc84",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f6458a04b1ecb6a9366fc84/text_witness",
+      "excerpt_sha256": "b5901b6acbd85e3e9a86727b5eeebbc9644511a6399e351ae4c6837b6d9f38f5"
+    },
+    {
+      "candidate_id": "w2-c5ce1465479814328c941af3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5ce1465479814328c941af3/text_witness",
+      "excerpt_sha256": "7320b8cbe718339d9ef2eef64e5d42bcade23865df901144037fc9d3dc1b294a"
+    }
+  ]
+}

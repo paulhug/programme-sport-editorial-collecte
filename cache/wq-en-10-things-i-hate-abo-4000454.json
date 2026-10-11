@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-10-things-i-hate-abo-4000454",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4000454",
+    "title": "10 Things I Hate About You",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:05:00Z",
+    "revision": "oldid 4000454",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot785"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9ca094bccd4c4e2a524667dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ca094bccd4c4e2a524667dd/text_witness",
+      "excerpt_sha256": "af3eb8543a3bc43e3b93d41bde7e836c5da87fc5bbf89b2beebadc61d3655f78"
+    }
+  ]
+}

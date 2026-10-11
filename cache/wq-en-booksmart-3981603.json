@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-booksmart-3981603",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3981603",
+    "title": "Booksmart",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:05:00Z",
+    "revision": "oldid 3981603",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot785"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8c09edfeabe1112a8b03ebf9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8c09edfeabe1112a8b03ebf9/text_witness",
+      "excerpt_sha256": "188da365cd2d31e0fac1b37c51490c6e1153492855e77bfdfa7909c6348bdf8c"
+    },
+    {
+      "candidate_id": "w2-c96275a7055e604930f07c73",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c96275a7055e604930f07c73/text_witness",
+      "excerpt_sha256": "6259a990829d62866f2bdcbb9ec757ffa9e10bcd4430af31f6b8b35236f5aa4c"
+    }
+  ]
+}

@@ -139,6 +139,9 @@ Lot 783 : 9 citations, 6 sources nouvelles, 0 rejet. *Blade Runner 2049* (24), *
 
 Lot 784 : 6 citations, 3 sources nouvelles, 0 rejet. *The Favourite* (25), *Minari* (23), *The Big Sick* (15). Comparaison, témoins inchangés. « tongue in me » : IMDb et Clip.cafe écrivent « I like it when she puts her tongue inside me ». « fun to be queen » : Reuters omet « Oh » ; MovieQuotesandMore ajoute une virgule. « some fun » : MovieQuotesandMore, Lady Sarah. « grows anywhere » : IMDb, extrait d’un discours plus long. « a little pee » : movie-quotes.com, même phrase. Film bilingue, coréen non ouvert. « girlfriend is in a coma » : pas de seconde source pour ce libellé ; l’auteur raconte autrement le vrai passage. *The Farewell* écarté : chinois d’origine, l’anglais d’IMDb et du script divergent de Wikiquote. Traductions de travail. `verify` : 3 157. Tests : 18, OK. Prochain lot : 785.
 
+Lot 785 : 6 citations, 4 sources nouvelles, 0 rejet. *10 Things I Hate About You* (18), *The Hangover* (21), *Booksmart* (17), *Pitch Perfect* (10). « don't deserve » : QuoteGeek reprend la phrase centrale, sans « Secondly » ni « Go for it ». « satchel » : quotes.net, Alan, même phrase. « fifth choice: Harvard » : Clip.cafe, Gigi, même phrase. Le tigre, Triple A et Aubrey : pas de seconde source ouverte. Traductions de travail. `verify` : 3 163. Tests : 18, OK. Prochain lot : 786.
+
+
 
 
 
