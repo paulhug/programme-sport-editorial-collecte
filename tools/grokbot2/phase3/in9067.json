@@ -1,0 +1,203 @@
+{
+ "lot": "9067",
+ "sources": [
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-c725c6",
+   "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/%C5%A0vejkova%20bud%C4%9Bjovick%C3%A1%20anabaze&oldid=258773",
+   "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejkova budějovická anabaze » — cs.wikisource (révision 258773)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:29:58+02:00",
+   "revision": "oldid 258773",
+   "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9067"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-1b266d",
+   "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/%C5%A0vejk%20simulantem&oldid=191043",
+   "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk simulantem » — cs.wikisource (révision 191043)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:29:58+02:00",
+   "revision": "oldid 191043",
+   "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9067"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-c725c6",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | To přece není možný, abych se do těch Budějovic ne",
+   "text_witness": "To přece není možný, abych se do těch Budějovic nedostal.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Ce n’est quand même pas possible que je n’arrive pas à Budějovice.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejkova budějovická anabaze » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "Švejk tourne en rond dans la campagne de Bohême du Sud.",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejkova budějovická anabaze » — cs.wikisource (révision 258773)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique du personnage (Švejk).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-c725c6",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | A přece jdu do Budějovic.",
+   "text_witness": "A přece jdu do Budějovic.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Et pourtant je vais à Budějovice.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejkova budějovická anabaze » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "Au chef de poste de gendarmerie, qui le voit marcher dans la direction opposée.",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejkova budějovická anabaze » — cs.wikisource (révision 258773)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique du personnage (Švejk).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-c725c6",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | každé zapírání ztěžuje přiznání a navopak.",
+   "text_witness": "každé zapírání ztěžuje přiznání a navopak.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "toute dénégation rend l’aveu plus difficile, et inversement.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejkova budějovická anabaze » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "Réponse au gendarme qui l’exhorte à avouer.",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejkova budějovická anabaze » — cs.wikisource (révision 258773)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique du personnage (Švejk).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-1b266d",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | Byl zde také jeden s padoucnicí, ten nám vždy říka",
+   "text_witness": "Byl zde také jeden s padoucnicí, ten nám vždy říkal, že mu na jednom záchvatu nezáleží, tak jich dělal třebas deset za den.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Il y avait aussi un épileptique, qui nous disait toujours qu’une crise de plus ou de moins, peu lui importait : il en faisait jusqu’à dix par jour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejk simulantem » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk simulantem » — cs.wikisource (révision 191043)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique du personnage (un gros simulateur, codétenu à l’hôpital militaire).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
