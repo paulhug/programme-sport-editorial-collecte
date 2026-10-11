@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-kickass-3796914",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3796914",
+    "title": "Kick-Ass (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T01:40:00Z",
+    "revision": "oldid 3796914",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot804"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5be50ef0058e05506a0407b8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5be50ef0058e05506a0407b8/text_witness",
+      "excerpt_sha256": "9e5f29b6646d3a8c35ced05822b07bb2ddacc6fb77ef89cad0c616a06ac3f7f1"
+    },
+    {
+      "candidate_id": "w2-992561812ba6fbedf014f7b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-992561812ba6fbedf014f7b6/text_witness",
+      "excerpt_sha256": "3827c6ba38fd92a358ebc02ff40a23c1e7f43c8854ba698efb0cff9107f50c4a"
+    },
+    {
+      "candidate_id": "w2-94285c54921c1c6afdfdd016",
+      "excerpt_pointer": "data/candidates.jsonl#w2-94285c54921c1c6afdfdd016/text_witness",
+      "excerpt_sha256": "eabbf807b28afcf9a6dcce204eb843cdffe2b271a33a2e941dda294f7d338505"
+    }
+  ]
+}

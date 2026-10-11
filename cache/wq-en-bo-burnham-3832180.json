@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-bo-burnham-3832180",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3832180",
+    "title": "Bo Burnham",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T01:40:00Z",
+    "revision": "oldid 3832180",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot805"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ae64f0e87ad1ec6f23fa9113",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ae64f0e87ad1ec6f23fa9113/text_witness",
+      "excerpt_sha256": "3b80d48c3718fc341c388fe80d90ce11ee0b7d255aeca02ce25352084df11e50"
+    },
+    {
+      "candidate_id": "w2-28a1d77f288ab405bd296b57",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28a1d77f288ab405bd296b57/text_witness",
+      "excerpt_sha256": "e3188374733b8f464645e1bb17834e4a4122cc9cbf260988f7c4edfef8d7a81f"
+    },
+    {
+      "candidate_id": "w2-33111a98827bc8a50284d08b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33111a98827bc8a50284d08b/text_witness",
+      "excerpt_sha256": "7fc8cd5d34b4dd41343ff75c5a377423ef159ba83724cab5c444c8491e7d5415"
+    }
+  ]
+}

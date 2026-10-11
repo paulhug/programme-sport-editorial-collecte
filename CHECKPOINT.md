@@ -177,6 +177,11 @@ Lot 802 : *Good Will Hunting*, 4 citations, 23 mots, 0 rejet. Ben Affleck et Mat
 
 Lot 803 : *Black Panther*, 3 citations, 25 mots, 0 rejet. Ryan Coogler et Joe Robert Cole. T'Challa : « We let the fear of our discovery stop us from doing what is right. No more! » et « I AM YOUR KING NOW! » Carton : « Long live the king. » « Wakanda Forever » est coupé par des liens. « Just bury me in the ocean » aussi. « ALL OF YOU WERE WRONG! » ne tenait plus. Traductions de travail. `verify` : 3 206. Tests : 18, OK. Prochain lot : 804.
 
+Lot 804 : *Kick-Ass*, 3 citations, 25 mots, 0 rejet. Matthew Vaughn et Jane Goldman. Carton : « With no power comes no responsibility. » Dave : « How come nobody's ever tried to be a superhero? » Hit-Girl : « Okay, you cunts, let's see what you can do now. » Traductions de travail. `verify` : 3 209. Prochain lot : 805.
+
+Lot 805 : *Inside*, Bo Burnham, 3 citations, 23 mots, 0 rejet. Légende : « Could I interest you in everything, all of the time? » La page ne nomme pas la chanson. « Fuck you, and goodbye, and let's keep going. » et « I'm just talking to myself. » *The Twilight Zone* n'a pas répondu. Traductions de travail. `verify` : 3 212. Tests : 18, OK. Prochain lot : 806.
+
+
 
 
 
