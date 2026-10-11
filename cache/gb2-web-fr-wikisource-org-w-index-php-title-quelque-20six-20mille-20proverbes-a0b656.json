@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-a0b656",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20%C3%A9cossais&oldid=10819212",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes écossais » — fr.wikisource (révision 10819212)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:42:24Z",
+    "revision": "oldid 10819212",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9025"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-13cbf9491e865d62061f47ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13cbf9491e865d62061f47ea/text_witness",
+      "excerpt_sha256": "56f312ac5fd1115df0a27868df272cc6f7b668797fabd3fb0a702de4141b304b"
+    },
+    {
+      "candidate_id": "w2-af0f1dc2a3f046715b323423",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af0f1dc2a3f046715b323423/text_witness",
+      "excerpt_sha256": "643a4e48d05cab62d849b415da91dc6333285bee588b0093c56eeba0ec9ca312"
+    }
+  ]
+}

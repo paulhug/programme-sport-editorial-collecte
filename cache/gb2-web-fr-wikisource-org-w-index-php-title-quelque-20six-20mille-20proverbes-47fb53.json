@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-47fb53",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20italiens&oldid=10819202",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes italiens » — fr.wikisource (révision 10819202)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:42:24Z",
+    "revision": "oldid 10819202",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9025"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-77aef55c5ab52ce7b2391d4b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-77aef55c5ab52ce7b2391d4b/text_witness",
+      "excerpt_sha256": "f37d099d6345a0e11bd6b1d2392b47f32d9ed190a4aa77eeb8ece8a6951c7f74"
+    },
+    {
+      "candidate_id": "w2-4d7f6b0b2f428da5b7ed41cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d7f6b0b2f428da5b7ed41cb/text_witness",
+      "excerpt_sha256": "6e68561d1016fb80f5f7e7f174546333f5e654c9cfe9489b11d1b1dda36316ac"
+    }
+  ]
+}

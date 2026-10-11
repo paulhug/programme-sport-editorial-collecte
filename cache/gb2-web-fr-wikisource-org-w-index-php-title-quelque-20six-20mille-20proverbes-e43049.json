@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-e43049",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20russes&oldid=10819187",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes russes » — fr.wikisource (révision 10819187)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:42:24Z",
+    "revision": "oldid 10819187",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9025"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-68f7643df35353db745d9145",
+      "excerpt_pointer": "data/candidates.jsonl#w2-68f7643df35353db745d9145/text_witness",
+      "excerpt_sha256": "6d7958642f21ddc442ddef4d922c6c1b389ed394cb35bc203171dfb19efc1527"
+    },
+    {
+      "candidate_id": "w2-3efeabac31185dde1540f49f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3efeabac31185dde1540f49f/text_witness",
+      "excerpt_sha256": "73cfe97d58d47924d6792d808a2d4dda45b872bb15c7b1aeea1f4418a0441f33"
+    },
+    {
+      "candidate_id": "w2-99876550e5610da5becb4054",
+      "excerpt_pointer": "data/candidates.jsonl#w2-99876550e5610da5becb4054/text_witness",
+      "excerpt_sha256": "1c85a5a0da5be13b23121cd3a15c51ec88be523ab39075b38c81ae1c585a6056"
+    },
+    {
+      "candidate_id": "w2-db5d5f01e634c8f4d6200e46",
+      "excerpt_pointer": "data/candidates.jsonl#w2-db5d5f01e634c8f4d6200e46/text_witness",
+      "excerpt_sha256": "c83549a4772ee1627a12942d3084344bbaa32d6bd4b2833a2f8eec3452205da2"
+    }
+  ]
+}

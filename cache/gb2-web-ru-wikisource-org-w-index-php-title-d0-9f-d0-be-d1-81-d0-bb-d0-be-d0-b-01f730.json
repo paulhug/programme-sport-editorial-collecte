@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-01f730",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A0%D0%B5%D0%BC%D0%B5%D1%81%D0%BB%D0%BE%20%E2%80%94%20%D0%9C%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%BE%D0%B2%D0%BE%D0%B9&oldid=2239139",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ремесло — Мастеровой » — ru.wikisource (révision 2239139)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:42:24Z",
+    "revision": "oldid 2239139",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9025"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f2cc4cf2284a03afdc1c9bc4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2cc4cf2284a03afdc1c9bc4/text_witness",
+      "excerpt_sha256": "cceb9c4cd1ded4a82620d738f275288cf9edb23987bfae6aa82c2b79df4a517f"
+    },
+    {
+      "candidate_id": "w2-1ee861636c6f2b7014c40ef9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ee861636c6f2b7014c40ef9/text_witness",
+      "excerpt_sha256": "dbbe06d15ddec1fa4482091a5e55fd1a10f4b612fcb979db25a70ea6c0344cf0"
+    },
+    {
+      "candidate_id": "w2-d44e069ee7abee09e62b2201",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d44e069ee7abee09e62b2201/text_witness",
+      "excerpt_sha256": "59d57368b415d55d55a4a3756a10f114849bb8553f8063a37ad42dbb1a411865"
+    }
+  ]
+}

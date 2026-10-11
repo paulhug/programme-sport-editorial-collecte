@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-quelque-20six-20mille-20proverbes-d691c0",
+    "url": "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20fran%C3%A7ais&oldid=10819182",
+    "title": "Charles Cahier, « Quelque six mille proverbes » (Paris, Julien, Lanier et Cie, 1856), « Proverbes français » — fr.wikisource (révision 10819182)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:42:24Z",
+    "revision": "oldid 10819182",
+    "rights": "Ouvrage de 1856, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9025"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d5b7711317f0023957be935c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d5b7711317f0023957be935c/text_witness",
+      "excerpt_sha256": "2a4c7ed186af0045596b1a3034e4064c4661260597eaecd48d41b97a99288c67"
+    },
+    {
+      "candidate_id": "w2-e6a2e6155b0f884bc45c486b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e6a2e6155b0f884bc45c486b/text_witness",
+      "excerpt_sha256": "2267139e34096a7df50ae8ce14d635d19823400bc050a2badcec45e0a6e27ea0"
+    }
+  ]
+}

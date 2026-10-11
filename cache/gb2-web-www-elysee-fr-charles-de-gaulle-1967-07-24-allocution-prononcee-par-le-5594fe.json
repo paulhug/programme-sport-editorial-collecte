@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-charles-de-gaulle-1967-07-24-allocution-prononcee-par-le-5594fe",
+    "url": "https://www.elysee.fr/charles-de-gaulle/1967/07/24/allocution-prononcee-par-le-general-de-gaulle-president-de-la-republique-sur-le-balcon-de-lhotel-de-ville-de-montreal-quebec-24-juillet-1967",
+    "title": "Allocution du balcon de l’hôtel de ville de Montréal, 24 juillet 1967 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:42:24Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9025"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5795f969e21ee83f89d45960",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5795f969e21ee83f89d45960/text_witness",
+      "excerpt_sha256": "c0e8785caa618130b25c07a23efdc1e3a69a1ea8260ad3eafe377b046bc9da5a"
+    },
+    {
+      "candidate_id": "w2-377957e367ec9afc8eedae0c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-377957e367ec9afc8eedae0c/text_witness",
+      "excerpt_sha256": "4be22474567e4ddc7b6c908e2b7519c0923439ee29f66e213e2c1943605f302b"
+    }
+  ]
+}

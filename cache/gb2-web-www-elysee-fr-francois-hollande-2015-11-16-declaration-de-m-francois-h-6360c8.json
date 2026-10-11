@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-francois-hollande-2015-11-16-declaration-de-m-francois-h-6360c8",
+    "url": "https://www.elysee.fr/francois-hollande/2015/11/16/declaration-de-m-francois-hollande-president-de-la-republique-devant-le-parlement-reuni-en-congres-a-la-suite-des-attaques-terroristes-perpetrees-a-paris-et-en-seine-saint-denis-versailles-le-16-novembre-2015",
+    "title": "Discours devant le Parlement réuni en Congrès, Versailles, 16 novembre 2015 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:42:24Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9025"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c036d0743c6912ac805c07f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c036d0743c6912ac805c07f4/text_witness",
+      "excerpt_sha256": "720df513abc8bcc01bb556f6aa451f895548486c3b60ac3d3f2bc14f6fe99a2d"
+    }
+  ]
+}

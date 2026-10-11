@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-nicolas-sarkozy-2007-12-20-declaration-de-m-nicolas-sark-b1bd8d",
+    "url": "https://www.elysee.fr/nicolas-sarkozy/2007/12/20/declaration-de-m-nicolas-sarkozy-president-de-la-republique-sur-les-racines-chretiennes-de-la-france-et-sur-sa-conception-de-la-laicite-rome-palais-du-latran-le-20-decembre-2007",
+    "title": "Discours au palais du Latran, Rome, 20 décembre 2007 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:42:24Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9025"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b62bf15363844d5d0a40ed9d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b62bf15363844d5d0a40ed9d/text_witness",
+      "excerpt_sha256": "1f2ba13f6f270faf130b817821cae22be2ceded0efe2411ff4c3303bc95b30a2"
+    }
+  ]
+}
