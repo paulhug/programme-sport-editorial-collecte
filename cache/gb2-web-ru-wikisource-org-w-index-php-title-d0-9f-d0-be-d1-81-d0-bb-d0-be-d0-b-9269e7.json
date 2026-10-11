@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-9269e7",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A5%D0%BE%D1%80%D0%BE%D1%88%D0%BE%20%E2%80%94%20%D0%A5%D1%83%D0%B4%D0%BE&oldid=2239160",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Хорошо — Худо » — ru.wikisource (révision 2239160)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:50:40+02:00",
+    "revision": "oldid 2239160",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9029"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a6a184adb570ee4fc44996ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6a184adb570ee4fc44996ea/text_witness",
+      "excerpt_sha256": "1b5e3c0985af22cbfa79fd02468836877d5f6da7beec33b080c3d689a74fa8c9"
+    },
+    {
+      "candidate_id": "w2-f5a76af3e040aa605d1e9385",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f5a76af3e040aa605d1e9385/text_witness",
+      "excerpt_sha256": "3c4c310baf87556e91bed5b2923d4a6ec530f87840602e2d4fbcda5d6fd7d1af"
+    },
+    {
+      "candidate_id": "w2-af85af1107d8e12c009258e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af85af1107d8e12c009258e4/text_witness",
+      "excerpt_sha256": "5e771f8fd70b5a1e65f0ac92fdcf09a798ad14dcad5efbc8c5bd293ba2140675"
+    }
+  ]
+}

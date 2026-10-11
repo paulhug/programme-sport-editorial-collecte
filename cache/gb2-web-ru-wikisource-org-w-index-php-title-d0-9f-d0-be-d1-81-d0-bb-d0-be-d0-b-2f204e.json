@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-2f204e",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D1%83%D0%B4%20%E2%80%94%20%D0%9B%D0%B8%D1%85%D0%BE%D0%B8%D0%BC%D1%81%D1%82%D0%B2%D0%BE&oldid=2239152",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Суд — Лихоимство » — ru.wikisource (révision 2239152)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:50:40+02:00",
+    "revision": "oldid 2239152",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9029"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-93460b6a7fcd88aa41fb911b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-93460b6a7fcd88aa41fb911b/text_witness",
+      "excerpt_sha256": "a6b2097f7d92418009200cb29375c643e93cca964530442c45e8acf8dfbe3f6d"
+    },
+    {
+      "candidate_id": "w2-78e033745c809c81deb0eeab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-78e033745c809c81deb0eeab/text_witness",
+      "excerpt_sha256": "63ea84aee6e8c7aa48d834e9ab0fcaf8b42666402c3870f0c1e68e7f3950914b"
+    },
+    {
+      "candidate_id": "w2-4d292825b18c76b68f0645e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d292825b18c76b68f0645e4/text_witness",
+      "excerpt_sha256": "029b3a1081c3e968b444ff181cfbdbb6ce0c51801a0bcb078e00ea5b3632afae"
+    },
+    {
+      "candidate_id": "w2-d69dfbd388a1cb11c2a51972",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d69dfbd388a1cb11c2a51972/text_witness",
+      "excerpt_sha256": "0e95dc82692f39b41d9072bbf5d75a2f78f5e41686f0d0dac061b59a9b622416"
+    }
+  ]
+}

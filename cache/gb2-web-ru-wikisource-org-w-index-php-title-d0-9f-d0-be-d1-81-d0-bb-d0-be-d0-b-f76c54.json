@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-f76c54",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9D%D0%B5%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D0%B0%20%E2%80%94%20%D0%9B%D0%BE%D0%B6%D1%8C&oldid=2239202",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Неправда — Ложь » — ru.wikisource (révision 2239202)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:50:40+02:00",
+    "revision": "oldid 2239202",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9029"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5b1a28b915614e0d8826c4ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b1a28b915614e0d8826c4ac/text_witness",
+      "excerpt_sha256": "b97515afbcd260b1d733c131f68def7488aa3f7e264a2cb4246d22a605038687"
+    },
+    {
+      "candidate_id": "w2-380c0cfb6b1a6dfb667879bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-380c0cfb6b1a6dfb667879bf/text_witness",
+      "excerpt_sha256": "ff2f72d101aecc20e7fecf03d9b710808a57a3adeeac7d0cb6f4cd5ab1d76eea"
+    },
+    {
+      "candidate_id": "w2-1e0c08d6028ef0363971e55d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e0c08d6028ef0363971e55d/text_witness",
+      "excerpt_sha256": "785a34e040d2f889e852ef266483d42a567b6c7ef499c89519f27e78323529aa"
+    },
+    {
+      "candidate_id": "w2-4af764d3907a4d7feffcfbc5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4af764d3907a4d7feffcfbc5/text_witness",
+      "excerpt_sha256": "7b62b3ac750c112517eb5a33eb74c42c1a4f4bdaa299d8a03ca43f064965b9c9"
+    }
+  ]
+}

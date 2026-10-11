@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-041340",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D0%BC%D0%B5%D0%BB%D0%BE%D1%81%D1%82%D1%8C%20%E2%80%94%20%D0%9E%D1%82%D0%B2%D0%B0%D0%B3%D0%B0%20%E2%80%94%20%D0%A2%D1%80%D1%83%D1%81%D0%BE%D1%81%D1%82%D1%8C&oldid=2239264",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Смелость — Отвага — Трусость » — ru.wikisource (révision 2239264)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:50:40+02:00",
+    "revision": "oldid 2239264",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9029"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-418ae78f35d11d4d359c1383",
+      "excerpt_pointer": "data/candidates.jsonl#w2-418ae78f35d11d4d359c1383/text_witness",
+      "excerpt_sha256": "b6915f254e415dcac48c494db3b39e3a0865c1250c14985b9b01333e4f763478"
+    },
+    {
+      "candidate_id": "w2-a5fc1b91c31a7f036af45f07",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a5fc1b91c31a7f036af45f07/text_witness",
+      "excerpt_sha256": "f5d73292b03ce25f0040bd57b993e6e33864004da0bfeddd6e67b9685eb008ef"
+    },
+    {
+      "candidate_id": "w2-2fa928c354a84c7186594bf8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2fa928c354a84c7186594bf8/text_witness",
+      "excerpt_sha256": "7a7822044709e0fee0aa25fc90bccc5a0628c0a3f614e6ff0a05eec59583b4ca"
+    },
+    {
+      "candidate_id": "w2-72d45dd6570068c6d5f53e85",
+      "excerpt_pointer": "data/candidates.jsonl#w2-72d45dd6570068c6d5f53e85/text_witness",
+      "excerpt_sha256": "6d2dadcf807af16e1b91c1072a0315817e99d083bb5c0bf30bf53867402a9152"
+    }
+  ]
+}

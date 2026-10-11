@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-52f8d1",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9D%D0%B0%D1%87%D0%B0%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE%20%E2%80%94%20%D0%9F%D1%80%D0%B8%D0%BA%D0%B0%D0%B7%20%E2%80%94%20%D0%9F%D0%BE%D1%81%D0%BB%D1%83%D1%88%D0%B0%D0%BD%D0%B8%D0%B5&oldid=2239199",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Начальство — Приказ — Послушание » — ru.wikisource (révision 2239199)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:50:40+02:00",
+    "revision": "oldid 2239199",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9029"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-788d4c50af51d5105428cbf4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-788d4c50af51d5105428cbf4/text_witness",
+      "excerpt_sha256": "feac2a1d2b9dd283952b8b143d0006c86b31d83547a30eae53dfb4351be989b0"
+    },
+    {
+      "candidate_id": "w2-c284553db72e5793b65bda53",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c284553db72e5793b65bda53/text_witness",
+      "excerpt_sha256": "edf6476dbf7d2c9d1dc43e421d9989efe83c8dff2ce9dbc94d42ddf0e3370693"
+    },
+    {
+      "candidate_id": "w2-d82d75cd6862b267b8119c2c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d82d75cd6862b267b8119c2c/text_witness",
+      "excerpt_sha256": "70e3bc88c7efd0c89399c602138e748498c4cf56f7c45ec512fbaab680861f8a"
+    },
+    {
+      "candidate_id": "w2-84ffefd8aecfcb1bc43fd128",
+      "excerpt_pointer": "data/candidates.jsonl#w2-84ffefd8aecfcb1bc43fd128/text_witness",
+      "excerpt_sha256": "87a97bfc9007c9ec1b4d484e86df124ca67594e20be59557c774b2b1044f23a0"
+    }
+  ]
+}

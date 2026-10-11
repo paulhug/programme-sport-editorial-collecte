@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-e88e4a",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D0%B2%D0%BE%D0%B5%20%E2%80%94%20%D0%A7%D1%83%D0%B6%D0%BE%D0%B5&oldid=2239149",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Свое — Чужое » — ru.wikisource (révision 2239149)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:50:40+02:00",
+    "revision": "oldid 2239149",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9029"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c6e8c60b3068a1bd77dcf72a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c6e8c60b3068a1bd77dcf72a/text_witness",
+      "excerpt_sha256": "25a6e6229e27b3f14c66ac1fb6662f8882dc26aef204db0b06e7f1f2c5edd1c7"
+    },
+    {
+      "candidate_id": "w2-e6c4d71b17bdb5bf57ea82f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e6c4d71b17bdb5bf57ea82f3/text_witness",
+      "excerpt_sha256": "21efd5a06776ccc3df1466d714f2f4c3794b4593d49dde69943ca71ce03c09b5"
+    },
+    {
+      "candidate_id": "w2-79f6e44d5726ebc2a43c9965",
+      "excerpt_pointer": "data/candidates.jsonl#w2-79f6e44d5726ebc2a43c9965/text_witness",
+      "excerpt_sha256": "ace35649b08256a461671f2b1c396b98f0be939888265bf14b2a9708fe95894d"
+    },
+    {
+      "candidate_id": "w2-41262e96b6d26009301bee4a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-41262e96b6d26009301bee4a/text_witness",
+      "excerpt_sha256": "583143eb412fc92e1cc3ee013d83b9a201821a2e02efa3f2674b83e9bca8924c"
+    }
+  ]
+}

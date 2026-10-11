@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-4ca125",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A2%D0%BE%D0%BB%D0%BA%20%E2%80%94%20%D0%91%D0%B5%D1%81%D1%82%D0%BE%D0%BB%D0%BE%D1%87%D1%8C&oldid=2239291",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Толк — Бестолочь » — ru.wikisource (révision 2239291)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:50:40+02:00",
+    "revision": "oldid 2239291",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9029"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4a48a187c4bf9642aac70265",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a48a187c4bf9642aac70265/text_witness",
+      "excerpt_sha256": "ee4acc2ae6ac4a769d5c8162688f1f02218b5c6f73ee5afcbd746008f6596dc5"
+    },
+    {
+      "candidate_id": "w2-5fec9b895c8e39ecbdfbaef3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5fec9b895c8e39ecbdfbaef3/text_witness",
+      "excerpt_sha256": "83ee086339a03f65670a6402beebad7627c7dae1c24bba60ac96c66d8aa7fa68"
+    },
+    {
+      "candidate_id": "w2-8dac0666053c156f6b57eab6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8dac0666053c156f6b57eab6/text_witness",
+      "excerpt_sha256": "7955502a87af6af3ddd4d25c8e2b2e293472a7c0f251f171d681e25948aaabba"
+    },
+    {
+      "candidate_id": "w2-bb3e7eddb154205ab4ff81f6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb3e7eddb154205ab4ff81f6/text_witness",
+      "excerpt_sha256": "3f7889fbc6a35689fe907eb2685dcc578c81030aee1d67fbff77c4df226814a3"
+    }
+  ]
+}
