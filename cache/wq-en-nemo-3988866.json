@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-nemo-3988866",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3988866",
+    "title": "Finding Nemo",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:10:00Z",
+    "revision": "oldid 3988866",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot768"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bd742cb1bdd879e433d9209c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bd742cb1bdd879e433d9209c/text_witness",
+      "excerpt_sha256": "02ccae5c8cba6731d729d0e4389b3bc26000979a63529e6f56b6efef1798cbed"
+    },
+    {
+      "candidate_id": "w2-9509be23c4ea6316c937fd75",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9509be23c4ea6316c937fd75/text_witness",
+      "excerpt_sha256": "c8aacbb4f12b4466dcdd8c9ef43cdd20f39dcf2d5d3d55923956af8e2e945bdc"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-gendarme-404856",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=404856",
+    "title": "Le Gendarme de Saint-Tropez",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:10:00Z",
+    "revision": "oldid 404856",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot768"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ab691776fdcbe3c566821fb1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab691776fdcbe3c566821fb1/text_witness",
+      "excerpt_sha256": "6797ccb6d8d76ae61b6af885946e6e7cc7c2a6c330ccc8f28ba640745bf3e6cf"
+    },
+    {
+      "candidate_id": "w2-1a5ce74361055f925b46241f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a5ce74361055f925b46241f/text_witness",
+      "excerpt_sha256": "4d89a5faf8774ea34a597831f66d5cec257ecbb8601c249209444bcaf54747cf"
+    }
+  ]
+}

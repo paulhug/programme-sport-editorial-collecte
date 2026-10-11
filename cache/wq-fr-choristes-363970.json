@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-fr-choristes-363970",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=363970",
+    "title": "Les Choristes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:10:00Z",
+    "revision": "oldid 363970",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot768"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2fad3c5f2b70bd184feaf9e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2fad3c5f2b70bd184feaf9e5/text_witness",
+      "excerpt_sha256": "d264f6e0efed7b9b46913b3b5370db9e6a1c4fbeb2f72d49f14618d3589fefc0"
+    },
+    {
+      "candidate_id": "w2-36b96077d0606a526ff744e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36b96077d0606a526ff744e2/text_witness",
+      "excerpt_sha256": "facc65840cf4f651d22e70f849ec1d4dc6e2d5c03d45bdec81274afa4d2d0e1d"
+    },
+    {
+      "candidate_id": "w2-c40d7175e4992d1f90b8c22f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c40d7175e4992d1f90b8c22f/text_witness",
+      "excerpt_sha256": "ffdfa2fbce6508645c33f6984e49e0df8929979c683c8a4fa4fea254ea8ca80a"
+    },
+    {
+      "candidate_id": "w2-05d3d20f0dd0cb3c40ca87c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-05d3d20f0dd0cb3c40ca87c7/text_witness",
+      "excerpt_sha256": "0f5d005710e645f687880ad82c4f08b70d1ec9667a84c656ad93a5cc6427ffd5"
+    }
+  ]
+}

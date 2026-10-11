@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-halflife-3976601",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3976601",
+    "title": "Half-Life",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:10:00Z",
+    "revision": "oldid 3976601",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot768"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e7d52b48ee0dc2665ffb4ed8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e7d52b48ee0dc2665ffb4ed8/text_witness",
+      "excerpt_sha256": "ecf5f0c46cf7c0a3016c5305d8ddaa59666abe9345dbdb4eee1997fa67ae8bbb"
+    },
+    {
+      "candidate_id": "w2-69e1bca835bb6faff4fcb3ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69e1bca835bb6faff4fcb3ea/text_witness",
+      "excerpt_sha256": "22868b933163e4079649b8e4d367f155041c3e20292f413f5c6a1307671e6e33"
+    }
+  ]
+}

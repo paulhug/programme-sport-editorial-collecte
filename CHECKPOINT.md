@@ -103,4 +103,7 @@ Lot 766 : 26 citations, 13 sources nouvelles, 0 rejet. *Airplane!* (10), *Austin
 
 Lot 767 : 13 citations, 5 sources nouvelles, 0 rejet. *Fargo* (22), *The Grand Budapest Hotel* (25), *Zootopia* (24), *Coraline* (21), *Monty Python's Life of Brian* (16). « what have the Romans ever done for us? » déjà à l’index, non repris. Traductions de travail. `verify` : 2 999. Tests : 18, OK. Prochain lot : 768.
 
+Lot 768 : 10 citations, 4 sources nouvelles, 1 rejet officiel. *Le Gendarme de Saint-Tropez* (23, originaux français), *Les Choristes* (22, originaux français), *Finding Nemo* (22, Squishy et les mouettes ; « Just keep swimming » et « Fish are friends » déjà à l’index), *Half-Life 2* et *Episode Two* (9 retenus). « The right man in the wrong place… » rejeté : sous-texte de l’index officiel. Traductions de travail pour l’anglais. `verify` : 3 009. Tests : 18, OK. Prochain lot : 769.
+
+
 

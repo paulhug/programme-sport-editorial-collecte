@@ -10147,5 +10147,36 @@
       "53062d03692b348ebb71ea02d4976217bba8eec9a569a855acdcb649d13e6b9d",
       "13a6640ee7fcb0aa5866cbd9fdf027501cf4ce87a0faa1dc947dcd4afc4de45b"
     ]
+  },
+  "wq-fr-gendarme-404856": {
+    "quoted_words": 23,
+    "processed": [
+      "5060cbd481e98bc4adbfad2c316c1a1e7fb11b594a3886a69c3b220a9df9e373",
+      "9999aec45519a99df1769e0f050ea0eb3d3785b81c490575587263de8afba0b8"
+    ]
+  },
+  "wq-fr-choristes-363970": {
+    "quoted_words": 22,
+    "processed": [
+      "8f6abf85e813eb5ce5ab9d7b5a3cd7c8d68b59c9872ae272d8c522bfe6e0d018",
+      "19bc4bc6248e78238f3ac3a0bb9522ff6ff92d26995c8177251790dd019a2736",
+      "cd8935cf1766e477e0e3c7ad0175b103e1aa98c76671d244749494f7094a4a95",
+      "10e254aecf02db30670fe72031a01911c59c242c4bc77396cd467bca84e8fc8f"
+    ]
+  },
+  "wq-en-nemo-3988866": {
+    "quoted_words": 22,
+    "processed": [
+      "2e8026ae86db3c74bd5151ac680dc8e3106ef717df87a8f16e60056e410ec8b4",
+      "d9ded71408ec3dac956cd18b0c1595fe221ae5a2d8bd5d8f80d77ea13ccb805e"
+    ]
+  },
+  "wq-en-halflife-3976601": {
+    "quoted_words": 21,
+    "processed": [
+      "b8bf9358324d1ad8fa3bb1cc536a64fc93867b801aaa96ee3a745641f5e5f469",
+      "a3997e08b8f45c96d9dc29cb6501c5719cae823aac54500b1fa04d0f8127bf75",
+      "a7609ff31273fef186ca6aefdbb94062de2ca96611a3b9952e5024f464d060f7"
+    ]
   }
 }
