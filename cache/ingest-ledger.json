@@ -6076,5 +6076,73 @@
       "c5bcb428bc96d5dc53a13b1fcc3aec945d500c1193854643add5bd07632720f3",
       "3c837a51c2b393381e59857c8c747c8e770c84ecc256feef1654b978e98b4faa"
     ]
+  },
+  "howard2016-standup": {
+    "quoted_words": 22,
+    "processed": [
+      "70eeb4db2369cac8ded7fc672c438536f9c67ad44160cf6dc7e74c896ef269ef",
+      "558aa5b5df62c0198d91cc18b3e04436baa38ff0f981e05d4745003991748d03"
+    ]
+  },
+  "saramago-bomb2001": {
+    "quoted_words": 24,
+    "processed": [
+      "9e6eca1acde287c4c42d3b573182dbd3070a1257462af04813ebe833c2b48a9b"
+    ]
+  },
+  "ito-dentsu2014-en": {
+    "quoted_words": 21,
+    "processed": [
+      "b91d1c7a197b404efa1471f595814cd7c50df934c2ba38b6cec352df3b2b29b2"
+    ]
+  },
+  "gharbi-lapresse2025": {
+    "quoted_words": 21,
+    "processed": [
+      "66c8e03599cef3cf8f6513b9a85bc98dd0d81ea3b5c469a8ebf7a2e9ca759c90"
+    ]
+  },
+  "farahani-premiere-comedie": {
+    "quoted_words": 18,
+    "processed": [
+      "f4802b8ceda87e19ca6777152d5ab92f910ab2b2a52dd02e6e6951aa74fc0dd7",
+      "3ccb34fd22475500e2a9002dca390acce7d9b485e3f4972bc55c68fdb3cd8bde"
+    ]
+  },
+  "tapasa-proverbs": {
+    "quoted_words": 19,
+    "processed": [
+      "8b2a554082a02bf68dbdba178948a6e5f3a99162389b692a158082688056f083",
+      "6e7e4c3d159cefa69151107c382e9c69c3d29eb6fcf4b27f45f6aa21e8ca6312"
+    ]
+  },
+  "brazil-wq": {
+    "quoted_words": 18,
+    "processed": [
+      "c07e55185153d48af14f290a27f108ec01768a25c71ac98aba860773ad7a398e",
+      "903e65d1b367108836d33bfb2ab739f796f99df9ce38fae876504f643dc287ad",
+      "f12855ee7415040fd28c9c34e17d99871766afbc13611eb2888459b35fd69fed"
+    ]
+  },
+  "sattouf-motpourmots2026": {
+    "quoted_words": 16,
+    "processed": [
+      "3ed21547c920e364da299eea28a8693994d43e0ff5f8bc96edfc22428825c723",
+      "b6c6d2dfba69dd9df0c9f2a87bc71de5ad3543f1b4d26894965ce91834598581"
+    ]
+  },
+  "stacking-nutt2011": {
+    "quoted_words": 22,
+    "processed": [
+      "f9c77af8639b0c91dc8d537a106f34878aeaf01a3bf39dfd63ee4579bcf716ad",
+      "98b1b9bc1791d80ca0a6bd6dfcb4cf4120479344999bd1df87afafdbb223f87d"
+    ]
+  },
+  "schafer-cheese2014": {
+    "quoted_words": 19,
+    "processed": [
+      "9fbae4fe0c30759679aec9fb001dbc977397b813bd2019122cbf214020ddc1be",
+      "a097a5cc5bd62e5cf3ffea78a2010b327a1c051cd35d015cb99011a95a197758"
+    ]
   }
 }

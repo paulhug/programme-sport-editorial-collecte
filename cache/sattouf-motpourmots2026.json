@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "sattouf-motpourmots2026",
+    "url": "https://www.mot-pour-mots.fr/content/68-interview-riad-sattouf",
+    "title": "Mot pour Mots — Entretien Riad Sattouf, édition 2026",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:05:15.943152Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1065view0",
+    "note": "Entretien exclusif du festival avec Grégoire Leménager ; texte consulté, vidéo non visionnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2b18ba099b023b4f92485c0d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2b18ba099b023b4f92485c0d/text_witness",
+      "excerpt_sha256": "441e8057058063ec8291dc967261ee278f3d7f9582fa54e1542144a0faeacfcb"
+    },
+    {
+      "candidate_id": "w2-56f8ac3f631a4f0dc2d8b83c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-56f8ac3f631a4f0dc2d8b83c/text_witness",
+      "excerpt_sha256": "dd55bce39e4558ad74bade76867a966bd677f357020f62db9bef1b41a8bfa37f"
+    }
+  ]
+}

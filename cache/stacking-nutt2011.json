@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "stacking-nutt2011",
+    "url": "https://www.gamedeveloper.com/business/schafer-admits-fantasy-of-flatulence-on-youth",
+    "title": "Game Developer — Tim Schafer et Lee Petty, entretien Christian Nutt",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:06:07.751814Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1067view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0bef16110335e86f473f822c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0bef16110335e86f473f822c/text_witness",
+      "excerpt_sha256": "c5ff0133fd8cb129a29f78f82f81127f938380e375e6d928138877a4c0802df1"
+    },
+    {
+      "candidate_id": "w2-765cdaf0203d44a33887065d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-765cdaf0203d44a33887065d/text_witness",
+      "excerpt_sha256": "e092ded864804ea762c811115bcbb462e309418e7456bc64c788bac192fbdeb2"
+    }
+  ]
+}

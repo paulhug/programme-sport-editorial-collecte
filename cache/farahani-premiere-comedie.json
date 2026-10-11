@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "farahani-premiere-comedie",
+    "url": "https://www.premiere.fr/Cinema/News-Cinema/Golshifteh-Farahani-La-comedie-et-moi--interview",
+    "title": "Première — Golshifteh Farahani, La comédie et moi",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:03:57.803485Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1061view1",
+    "note": "Entretien Thierry Cheze republié le 12 octobre 2022 ; date du premier entretien non établie."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-59871fe01edfbfcf43eee1d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-59871fe01edfbfcf43eee1d4/text_witness",
+      "excerpt_sha256": "ae8f0975b46616276b5c171842800253d7e1782e4fd9aba32cd49d6b1390302a"
+    },
+    {
+      "candidate_id": "w2-fff21e0da7b16d97e3e99641",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fff21e0da7b16d97e3e99641/text_witness",
+      "excerpt_sha256": "9d08a09ac916937336d74f9ce8111dc4cffab2344ad4753397fc758ee086b975"
+    }
+  ]
+}

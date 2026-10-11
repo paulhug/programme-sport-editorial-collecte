@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "howard2016-standup",
+    "url": "https://www.comedy.co.uk/tv/stand_up_central/interviews/russell_howard_2016/",
+    "title": "British Comedy Guide — Russell Howard, entretien 2016",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:02:52.107864Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1057view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6df94b0264403cb38dc3a6f8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6df94b0264403cb38dc3a6f8/text_witness",
+      "excerpt_sha256": "b762c300305066e987f20c7f49cb4d2b9293320375f9ce6ba71d3c34c637a500"
+    },
+    {
+      "candidate_id": "w2-a62499c8d3b06e1aa4250787",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a62499c8d3b06e1aa4250787/text_witness",
+      "excerpt_sha256": "dc003f14164992d899a70a1b5f3f80f82ddc249b1d8261bf7a6a99f5556c85c7"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gharbi-lapresse2025",
+    "url": "https://magazine.lapresse.tn/2025/01/04/entretien-avec-karim-gharbi-letiquette-film-commercial-na-rien-de-devalorisant/",
+    "title": "La Presse Magazine — Karim Gharbi, entretien Amal Bou Ouni",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:03:56.230698Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1061view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-26816ddc6c39408ac49c0a48",
+      "excerpt_pointer": "data/candidates.jsonl#w2-26816ddc6c39408ac49c0a48/text_witness",
+      "excerpt_sha256": "52d106ab01623ede7294ac9cb150b6a163efa3299f8a4c3d958369e1226fbc37"
+    }
+  ]
+}

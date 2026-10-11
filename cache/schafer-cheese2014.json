@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "schafer-cheese2014",
+    "url": "https://cheesetalks.net/dfgc_timschafer.php",
+    "title": "Cheese talks to Tim Schafer — Double Fine Game Club",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:06:23.330735Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1067view2",
+    "note": "Transcription du réalisateur de l’entretien ; date explicitée en fin de page : 22 mars 2014. Audio lié non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6082f97f2c13fb4cc1bea3c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6082f97f2c13fb4cc1bea3c9/text_witness",
+      "excerpt_sha256": "f0f47a461c0fa9baf4137142df3913eefc9f12bc9f92608c6b96d42761208245"
+    },
+    {
+      "candidate_id": "w2-ed8604f6ca6203b94fd2c499",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed8604f6ca6203b94fd2c499/text_witness",
+      "excerpt_sha256": "3b321a22ec7b83909b759f346d2c9feb29bc4eb3f38550b84ced425b37b3bfb4"
+    }
+  ]
+}

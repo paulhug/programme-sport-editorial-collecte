@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "ito-dentsu2014-en",
+    "url": "https://dentsu-ho.com/en/articles/1437",
+    "title": "Dentsu-ho — Yoshiaki Ito, message de Doraemon",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:03:28.089158Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1058view0",
+    "note": "La page déclare explicitement sa traduction automatique en anglais. Original japonais non récupéré ; candidat à revérifier avant usage."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e76e1edd1585cf59f44e342f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e76e1edd1585cf59f44e342f/text_witness",
+      "excerpt_sha256": "e66a5b46a15ad11357708cb1ad6b96ead421a49d3c5e6cf29a2bf29dcf408102"
+    }
+  ]
+}

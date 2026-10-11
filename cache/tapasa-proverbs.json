@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tapasa-proverbs",
+    "url": "https://tahurangi.education.govt.nz/tapas-proverbs/5637193359.p?domain=newzealandcurriculum.tahurangi.education.govt.nz",
+    "title": "Ministère de l’Éducation de Nouvelle-Zélande — Tapasā proverbs",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:04:36.302302Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1063view0",
+    "note": "Attestation pédagogique institutionnelle de proverbes ; pas source de première occurrence ni auteur individuel."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1cdd4b5fc316778ecd1d9a09",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1cdd4b5fc316778ecd1d9a09/text_witness",
+      "excerpt_sha256": "10a5092d403d5bdd9c4c9f2e0b720e9930ec51e03daf1eeb09ac08e01497e068"
+    },
+    {
+      "candidate_id": "w2-f5241d0223c2b584bcdd76ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f5241d0223c2b584bcdd76ce/text_witness",
+      "excerpt_sha256": "6bae5b43f5a5f8e517837a236702a03d0a06f80e6da9a9f1fd1e405a642c4f15"
+    }
+  ]
+}
