@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "efe-penelope-cruz-bunker-2026",
+    "url": "https://efe.com/cultura/2026-10-10/penelope-cruz-javier-bardem-bunker/",
+    "title": "Penélope Cruz vuelve a rodar con Bardem en ‘Búnker’: «Pesaban más las ganas que el miedo»",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:42:45.499Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn28view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e72460015c78230f00b85313",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e72460015c78230f00b85313/text_witness",
+      "excerpt_sha256": "1e5cc5155890705ec5ff76ef29e460a2c81d592b03130806bb91dcc766fd733c"
+    }
+  ]
+}
