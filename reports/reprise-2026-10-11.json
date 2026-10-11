@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:32:37.795339+00:00",
+  "checked_at": "2026-10-11T01:38:16.976020+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1503,
-  "new_candidates": 535,
+  "candidates": 1517,
+  "new_candidates": 549,
   "lots_added": [
     "160",
     "161",
@@ -101,17 +101,22 @@
     "252",
     "253",
     "254",
-    "255"
+    "255",
+    "256",
+    "257",
+    "258",
+    "259",
+    "260"
   ],
-  "next_lot": "256",
-  "opened_text_proofs": 1501,
-  "opened_primary_text_proofs": 745,
-  "opened_secondary_text_proofs": 756,
-  "distinct_source_urls": 690,
-  "rejected_duplicates": 39,
-  "new_rejected_duplicates": 3,
+  "next_lot": "261",
+  "opened_text_proofs": 1515,
+  "opened_primary_text_proofs": 752,
+  "opened_secondary_text_proofs": 763,
+  "distinct_source_urls": 698,
+  "rejected_duplicates": 40,
+  "new_rejected_duplicates": 4,
   "verification_levels": {
-    "opened_text_match": 1501,
+    "opened_text_match": 1515,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -262,6 +267,22 @@
       "status": "404",
       "retrieval_ref": "turn857view0",
       "reason": "Page issue du résultat non disponible ; aucun fragment ingéré, autre famille de sources poursuivie."
+    },
+    {
+      "url": "https://www.cifraclub.com.br/gilberto-gil/andar-com-fe/letra/",
+      "status": "403",
+      "observed": "2026-10-11",
+      "retrieval_ref": "turn869view0",
+      "reason": "Source reportée sans nouvelle tentative ; aucun fragment acquis.",
+      "retry_after": null
+    },
+    {
+      "url": "https://gilbertogil.com.br/musicas/andar-com-fe/",
+      "status": "metadata_only",
+      "observed": "2026-10-11",
+      "retrieval_ref": "turn868view0",
+      "reason": "Pas de paroles exposées dans le texte consulté ; aucun candidat.",
+      "retry_after": null
     }
   ],
   "source_decisions": [

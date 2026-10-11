@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "tomin-sankyo",
+    "url": "https://tomin-fes.com/en/archive/2025/interview/interview01.html",
+    "title": "Interview with Rakugo performer Yanagiya Sankyo",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:37:48.959829Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn872view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7b5a3c9711fc6b85b9bb4eda",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b5a3c9711fc6b85b9bb4eda/text_witness",
+      "excerpt_sha256": "29ac5e0cae3b26e019ac875b423a9daa59bff40ce11b8929c9334cacf28ed509"
+    },
+    {
+      "candidate_id": "w2-7281343c0d09caead11cca56",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7281343c0d09caead11cca56/text_witness",
+      "excerpt_sha256": "699262cfafc3e2da9077ccf9af31054701053f648248836ea73318984564943f"
+    }
+  ]
+}

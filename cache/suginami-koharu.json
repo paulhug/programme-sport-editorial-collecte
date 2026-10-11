@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "suginami-koharu",
+    "url": "https://experience-suginami.tokyo/2020/02/interview-with-koharu/",
+    "title": "Interview with Koharu (rakugo performer)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:37:48.959807Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn871view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aa82b1c7584abb4009db2580",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa82b1c7584abb4009db2580/text_witness",
+      "excerpt_sha256": "c639b121a51c938ac09279781ef30c96a815b19c6840baf397f9bf90a515814d"
+    }
+  ]
+}

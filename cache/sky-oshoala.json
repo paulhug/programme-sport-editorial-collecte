@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "sky-oshoala",
+    "url": "https://www.skysports.com/football/news/13330391/asisat-oshoala-interview-bay-fc-and-nigeria-star-on-breaking-the-usage-gap-living-with-tech-bros-and-her-parents-being-her-biggest-obstacle-in-football",
+    "title": "Asisat Oshoala interview — Adam Bate, Sky Sports",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:38:08.826350Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn874view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4b61a62a45019156d2f2d239",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b61a62a45019156d2f2d239/text_witness",
+      "excerpt_sha256": "911e57f327a96ef1ace0af3bb57891a4ad3cdc74346f7a368549d141dd64b948"
+    },
+    {
+      "candidate_id": "w2-a2dd6a29a0f385fb3827410d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a2dd6a29a0f385fb3827410d/text_witness",
+      "excerpt_sha256": "4dd228c6c979c30366cee9e17b50677c16aa833f0a28807175f76d5188dd8d59"
+    }
+  ]
+}

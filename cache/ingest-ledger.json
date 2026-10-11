@@ -5061,5 +5061,60 @@
       "000487fa1deb695004f0fa426aed50a957d6b5c0ee55b4e0b9c3986d60e86b50",
       "ce577c258247f281b00e84b76119bdbcb8cc202120ab1ad2b565ba29b9127ca1"
     ]
+  },
+  "bcg-ann-droid-morgan-2026": {
+    "quoted_words": 23,
+    "processed": [
+      "5561e0c8c8a36a6943cd768589e5c52d2c6fb2f9b3774c84457f2ff4ae46c73a",
+      "e838338d63506002b27b16c75fa63f9278ee221502f54923187f35c1f22bcae7"
+    ]
+  },
+  "wq-corniaud": {
+    "quoted_words": 16,
+    "processed": [
+      "fd888a53ca9bf4e984a83bb0521c426399d6bf04e1c90fe27e2e2fe8aa70423e",
+      "cfac5cec43427350651b129663f3e51c77361172e08347751cdf7a1fa111c886"
+    ]
+  },
+  "wq-buffet-froid": {
+    "quoted_words": 22,
+    "processed": [
+      "ffaa7faafd9ba880708dd618e0e1974631b82aa5a765d56a9fccce592957e183",
+      "4877f707e0e5f6a80b14b55c7faf27ca7862a8069f5bf9a185090be7777ca136",
+      "7fea894703cc79d30b2b2dd28154ffedf6ed47d84c39bef190febb090bf218f2"
+    ]
+  },
+  "wq-bronzes": {
+    "quoted_words": 25,
+    "processed": [
+      "8e915fffb47f294140708de581d7993c32689470b3b667175be83037dc85ad30",
+      "e13bdc9db8dc7992f6a5b6839afeb39986f106d6040760ee28fca1df07dabc19"
+    ]
+  },
+  "cifra-gente": {
+    "quoted_words": 9,
+    "processed": [
+      "2893c272b57d53fff00b511f844c83d782d154c6739483d0b28916b2c9feb43f"
+    ]
+  },
+  "suginami-koharu": {
+    "quoted_words": 17,
+    "processed": [
+      "7ca5b1695bad1d2a5f2e1353d34849de38cc57e1c7d88d5f8a1c5cb9f82af7d4"
+    ]
+  },
+  "tomin-sankyo": {
+    "quoted_words": 22,
+    "processed": [
+      "74765afe9895414c6fe33fb37bc2a6bfa24c7f2b8cd74780b77a42e85186ebd6",
+      "5af6c210aa9e5385314593082acc3cdda38bf47d6db629a95ecfceebe376bffe"
+    ]
+  },
+  "sky-oshoala": {
+    "quoted_words": 24,
+    "processed": [
+      "b5e6388d0db465159c4f7416faf8c1cccc6a3bf68367b51a304bbc2fffbd8f06",
+      "1b8d4af158f888f58e914d7489f7898d64bcccc6eec7e6a4089d33c753bb8b13"
+    ]
   }
 }

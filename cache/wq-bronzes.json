@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-bronzes",
+    "url": "https://fr.wikiquote.org/wiki/Les_Bronz%C3%A9s",
+    "title": "Les Bronzés — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:34:49.735669Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn866view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9951942ac1b2187d8ea41ead",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9951942ac1b2187d8ea41ead/text_witness",
+      "excerpt_sha256": "460eb00c277af7b7d7a4f21c49a822b5df76bb2d15c487b1d1ce47dac7e72d45"
+    },
+    {
+      "candidate_id": "w2-17b2d7b31fc8c482b89e9cd8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-17b2d7b31fc8c482b89e9cd8/text_witness",
+      "excerpt_sha256": "0f79631a5840eca5317bf7322564479bd4a70f4d6578a000bad08091182052b5"
+    }
+  ]
+}

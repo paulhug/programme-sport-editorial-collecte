@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-corniaud",
+    "url": "https://fr.wikiquote.org/wiki/Le_Corniaud",
+    "title": "Le Corniaud — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:34:49.735633Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn866view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fa5c6f9e013d30f2f522b7ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fa5c6f9e013d30f2f522b7ea/text_witness",
+      "excerpt_sha256": "97ac076956fa2d689cc6e77f315a42432a7002a221eb963377cc04fecddaafc0"
+    }
+  ]
+}

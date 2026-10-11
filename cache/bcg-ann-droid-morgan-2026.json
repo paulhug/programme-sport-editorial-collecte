@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bcg-ann-droid-morgan-2026",
+    "url": "https://www.comedy.co.uk/tv/ann-droid/interviews/diane-morgan-introduces-ann-droid/",
+    "title": "Diane Morgan introduces Ann Droid interview",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:34:22.383532Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn864view0",
+    "note": "Entretien publié par British Comedy Guide le 13 juillet 2026 ; provenance de questions promotionnelles non détaillée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-275bd0a0d58bc71eeed743ae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-275bd0a0d58bc71eeed743ae/text_witness",
+      "excerpt_sha256": "db5da16287c4e5facfe755df50b0266c07f656494fe7b61b97d0665fc4c62175"
+    },
+    {
+      "candidate_id": "w2-028b436df3655f3804d1a9df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-028b436df3655f3804d1a9df/text_witness",
+      "excerpt_sha256": "4e79b3a48b73882da8c4cc46f30e1f394f0e1421af7b26ff5fd1e082617652df"
+    }
+  ]
+}

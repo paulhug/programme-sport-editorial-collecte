@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-buffet-froid",
+    "url": "https://fr.wikiquote.org/wiki/Buffet_froid",
+    "title": "Buffet froid — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:34:49.735660Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn866view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f2713e73d1a9b9868f7f8d36",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2713e73d1a9b9868f7f8d36/text_witness",
+      "excerpt_sha256": "1834594118e9eb8c1f25b4b89a6dc02f4b63311102cd867bb9b5ebf05f221f1d"
+    },
+    {
+      "candidate_id": "w2-67e4b0b61cebba16f0fa528a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67e4b0b61cebba16f0fa528a/text_witness",
+      "excerpt_sha256": "d9d9741667476f6111853804df2850a9d342807e6f8ce53786274e488b66a222"
+    },
+    {
+      "candidate_id": "w2-a765ec325b7e6a224887c082",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a765ec325b7e6a224887c082/text_witness",
+      "excerpt_sha256": "36b7a4c5e9abdcd8a2ad5e31bc97e3a118dc287a8175bda62bed7855701534ed"
+    }
+  ]
+}
