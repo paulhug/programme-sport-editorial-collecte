@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "chavo-wq",
+    "url": "https://es.wikiquote.org/wiki/El_Chavo_del_8",
+    "title": "El Chavo del 8 — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:02:14.181131Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn609view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3296ea107fb3f670acb787a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3296ea107fb3f670acb787a4/text_witness",
+      "excerpt_sha256": "38383464eff1d70aef89b1373c72e14f15871a57cfe068539b57231bae1f39a9"
+    },
+    {
+      "candidate_id": "w2-c8557b4f862cc1c0053520ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c8557b4f862cc1c0053520ff/text_witness",
+      "excerpt_sha256": "a6a5e78b99abc45583a840cacdfc1f0a1cfea5216d2a21b6cab586f3b5ac2308"
+    },
+    {
+      "candidate_id": "w2-4cdf02685af494b1770e3f3b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cdf02685af494b1770e3f3b/text_witness",
+      "excerpt_sha256": "08a1ebf61a3813dd616a00285ef8cbcde201a0aab15c2c4ae2f6240aa7f6f505"
+    }
+  ]
+}

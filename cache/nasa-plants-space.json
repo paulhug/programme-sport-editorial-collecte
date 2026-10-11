@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "nasa-plants-space",
+    "url": "https://www.nasa.gov/podcasts/curious-universe/how-to-grow-plants-in-space/",
+    "title": "How to Grow Plants in Space — NASA Curious Universe, transcription officielle",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:03:14.244025Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn614view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f087b44760736a174f7b10e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f087b44760736a174f7b10e9/text_witness",
+      "excerpt_sha256": "a44daa7aade0439d3f287ee817f0a643691672c9b2597dc8711dc6143db90fcc"
+    },
+    {
+      "candidate_id": "w2-fb2786adbff06a7072fd409b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb2786adbff06a7072fd409b/text_witness",
+      "excerpt_sha256": "d470922c810829b5b9f3b14812ed5c6449c2e62def0d18f1a533cd54aa5b67a5"
+    }
+  ]
+}

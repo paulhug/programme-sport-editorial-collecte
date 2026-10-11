@@ -3473,5 +3473,62 @@
       "935479f053b31e50f4b7c39622b778a095d29529a4e766ac61cd377edd674787",
       "f451054b37feba1eb40d2077f4cf2a2e8979c7a72835f1942ef7fc368454f1d6"
     ]
+  },
+  "chavo-wq": {
+    "quoted_words": 21,
+    "processed": [
+      "dc6b74138e12d38eaa29b24f7301b07fbeca646f05d926e987f1ec786e49de6d",
+      "1617ed101e2cc5d92baab89034034a2170d687be719d0343d821e919a35a387b",
+      "8be65d5783d4d974e65873869c4ac6163127f0be662bae196b268859c6ace413"
+    ]
+  },
+  "zim-wq": {
+    "quoted_words": 21,
+    "processed": [
+      "9a59cf1ef6da23c4c2dbd9aed16b766da723088277e94b64e1bd72041dfc964c",
+      "aace59844ddbe81e3ef7f85588368b7b000e121ec326e4caa1edb80a8b7011a1",
+      "5b8f5fe55ccae2fe719791ab870205657f0d64f441eff1c2dc11769f61575f6a"
+    ]
+  },
+  "ivan-wq": {
+    "quoted_words": 18,
+    "processed": [
+      "3562b5cb843c60324687606f96cb8d57fa30e018d53f84e01679325d8020caf6",
+      "8922a349093a0432dafc00a9dbea5d3c4b4fa5c5027c208944265b45150774b0"
+    ]
+  },
+  "quino-elpais-2013": {
+    "quoted_words": 19,
+    "processed": [
+      "a319912758cb2fcb71c38c338cd48491d9bdb8ffa78061b560d24ca08948f854"
+    ]
+  },
+  "acnl-maire-nintendo-fr": {
+    "quoted_words": 22,
+    "processed": [
+      "d81ceefa6d8e63b48f0fc832d963e7e62bd28518b0849d61ead118897fff1502",
+      "f873bff3466eaa36e13f79739bbd0a074564dfa5309eaeb8ea68462f6f027c05"
+    ]
+  },
+  "funmbi-bcg-2015": {
+    "quoted_words": 22,
+    "processed": [
+      "413a19299c8a5d447e1b3638bf166df9994afa8ec3e346d090e082ae2b3b413e",
+      "4cc6ccef27c1b3bb85ab236f44a3eb739804270dde5aba2cd5d021ba29aa4e41"
+    ]
+  },
+  "fellag-depeche-2015": {
+    "quoted_words": 24,
+    "processed": [
+      "c94a81572f899da88a43a0bcca37c7a278c7761c7835c81f84071913e43e12a3",
+      "4183e8eb98f42f5202332faba9957463e45d6e0761422bfcddf39de140c09315"
+    ]
+  },
+  "nasa-plants-space": {
+    "quoted_words": 19,
+    "processed": [
+      "dac9e3e415e50b4741989fcdbb6c8ee7ec36430adf59129ea6510675d235fe7c",
+      "39118bf237d6ef2852a4f8620082d95197ac295276dee63f4cc6a93e70de6c2f"
+    ]
   }
 }

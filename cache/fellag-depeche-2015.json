@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fellag-depeche-2015",
+    "url": "https://www.ladepeche.fr/article/2015/01/20/2032112-fellag-faut-avoir-peur-ceux-savent-rire.html",
+    "title": "Fellag : Il faut avoir peur de ceux qui ne savent pas rire — La Dépêche",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:03:14.244018Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn614view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0afad600cf6895302fb9c5f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0afad600cf6895302fb9c5f7/text_witness",
+      "excerpt_sha256": "e8c436b658976f63850d23a010b38ecefe4f386af9662b2b719f2d6437fc110e"
+    },
+    {
+      "candidate_id": "w2-2c1291c948fb13fdd1fee513",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2c1291c948fb13fdd1fee513/text_witness",
+      "excerpt_sha256": "787280cac285c9f64ce61031dd7e62b5f5c0f107a746be6100ff7be73b85ca47"
+    }
+  ]
+}

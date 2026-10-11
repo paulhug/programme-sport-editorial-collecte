@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "funmbi-bcg-2015",
+    "url": "https://www.comedy.co.uk/fringe/2015/features/funmbi_omotayo_interview/",
+    "title": "Funmbi Omotayo answers 10 Edinburgh Fringe Questions — British Comedy Guide",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:03:14.243986Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn614view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-80d9775730b1dccf578b8d2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80d9775730b1dccf578b8d2a/text_witness",
+      "excerpt_sha256": "7568c759b4c756732c8831942870c3bd0429a641e030eae8aff02ba54818a44c"
+    },
+    {
+      "candidate_id": "w2-efb7d5985d46ff6d124b6f6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-efb7d5985d46ff6d124b6f6b/text_witness",
+      "excerpt_sha256": "207f0e8618c897765371c7defa41167a94feb0279ef078d2e67f278208f3b2bc"
+    }
+  ]
+}

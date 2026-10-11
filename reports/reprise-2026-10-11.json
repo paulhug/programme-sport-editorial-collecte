@@ -1,27 +1,30 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-10T23:58:48.266644+00:00",
+  "checked_at": "2026-10-11T00:03:35.168786+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1003,
-  "new_candidates": 35,
+  "candidates": 1020,
+  "new_candidates": 52,
   "lots_added": [
     "160",
     "161",
     "162",
     "163",
     "164",
-    "165"
+    "165",
+    "166",
+    "167",
+    "168"
   ],
-  "next_lot": "166",
-  "opened_text_proofs": 1001,
-  "opened_primary_text_proofs": 458,
-  "opened_secondary_text_proofs": 543,
-  "distinct_source_urls": 475,
+  "next_lot": "169",
+  "opened_text_proofs": 1018,
+  "opened_primary_text_proofs": 467,
+  "opened_secondary_text_proofs": 551,
+  "distinct_source_urls": 483,
   "rejected_duplicates": 36,
   "new_rejected_duplicates": 0,
   "verification_levels": {
-    "opened_text_match": 1001,
+    "opened_text_match": 1018,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -49,6 +52,12 @@
       "ref": "turn599view0",
       "reason": "403 Forbidden",
       "action": "différée ; aucune autre URL IMDb pour contourner ce blocage"
+    },
+    {
+      "url": "https://guardian.ng/saturday-magazine/victor-ebiye-my-facial-expressions-tell-jokes/",
+      "ref": "turn612view2",
+      "reason": "DisabledError",
+      "action": "source différée sans contournement ; aucun extrait ajouté"
     }
   ],
   "source_decisions": [

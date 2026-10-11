@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "acnl-maire-nintendo-fr",
+    "url": "https://www.nintendo.com/fr-fr/Iwata-demande/Iwata-demande-Animal-Crossing-New-Leaf/Animal-Crossing-New-Leaf/2-Dans-la-peau-du-maire/2-Dans-la-peau-du-maire-738645.html",
+    "title": "Iwata demande : Animal Crossing: New Leaf — 2. Dans la peau du maire",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:02:42.772783Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn612view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-776e7403e9adb0c9ea1992ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-776e7403e9adb0c9ea1992ea/text_witness",
+      "excerpt_sha256": "12603e5af9ab67f4689c8fc8ddd058916d630adcb1ff7872f65d8b4ea681eefc"
+    },
+    {
+      "candidate_id": "w2-c1d7d1171ea92fc151cd0a01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c1d7d1171ea92fc151cd0a01/text_witness",
+      "excerpt_sha256": "78289ca68e6b8ae17db9a8f32f56940b7cb8dc2c3277ce0e4a0775b2c708e49c"
+    }
+  ]
+}

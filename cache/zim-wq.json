@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "zim-wq",
+    "url": "https://en.wikiquote.org/wiki/Invader_Zim",
+    "title": "Invader Zim — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:02:14.181165Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn609view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3acc07b669b384f96f2f3965",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3acc07b669b384f96f2f3965/text_witness",
+      "excerpt_sha256": "6afb61acdea8d6010a05b119723e7d4a9a0814d9a6b54acbbff3a3bee300b5de"
+    },
+    {
+      "candidate_id": "w2-90268ac757634b82491cf6d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-90268ac757634b82491cf6d6/text_witness",
+      "excerpt_sha256": "a70ff75e737428cfb5e7e62facf6f2d086c06ef30fef0db6e8d797a3a6946368"
+    },
+    {
+      "candidate_id": "w2-8874fe518fc85ea9626e50e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8874fe518fc85ea9626e50e1/text_witness",
+      "excerpt_sha256": "a83e16a10bc6e90b23975b0776b382456138438307065963e785899b2dc1160b"
+    }
+  ]
+}
