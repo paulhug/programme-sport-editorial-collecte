@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-20100-ol-194df9",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20100&oldid=9546626",
+    "title": "Montesquieu, « Lettres persanes/Lettre 100 » (éd. Lefèvre 1873) — fr.wikisource (révision 9546626)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 9546626",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ed6e6e12e4d93cd236589bca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed6e6e12e4d93cd236589bca/text_witness",
+      "excerpt_sha256": "6ecce898c8a0cc30d4e38f0abbbf3ff6b15d2e1a137e2ddc68efda605c93fc89"
+    }
+  ]
+}

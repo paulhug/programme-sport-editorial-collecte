@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-20142-ol-59e7e6",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20142&oldid=6155264",
+    "title": "Montesquieu, « Lettres persanes/Lettre 142 » (éd. Lefèvre 1873) — fr.wikisource (révision 6155264)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 6155264",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cc42fc2c2942afb87372959b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc42fc2c2942afb87372959b/text_witness",
+      "excerpt_sha256": "88a6675b1bef1aa34c3a8b1fcbbd67fb2225ad1e4892463831ab907730fa3a08"
+    }
+  ]
+}

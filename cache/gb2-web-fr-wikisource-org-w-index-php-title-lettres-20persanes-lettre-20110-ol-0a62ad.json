@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-20110-ol-0a62ad",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20110&oldid=7180181",
+    "title": "Montesquieu, « Lettres persanes/Lettre 110 » (éd. Lefèvre 1873) — fr.wikisource (révision 7180181)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 7180181",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3283715664d54f583afc49bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3283715664d54f583afc49bc/text_witness",
+      "excerpt_sha256": "f490e780930c4ac6e6579d3f995bd4c2c4668f1f92b647b5b4a71c6921c8d04f"
+    }
+  ]
+}

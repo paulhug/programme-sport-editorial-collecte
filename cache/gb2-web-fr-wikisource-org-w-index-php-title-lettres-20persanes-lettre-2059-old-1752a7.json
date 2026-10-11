@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2059-old-1752a7",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2059&oldid=9312458",
+    "title": "Montesquieu, « Lettres persanes/Lettre 59 » (éd. Lefèvre 1873) — fr.wikisource (révision 9312458)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 9312458",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-482aca6163a6fa0af99fbbd3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-482aca6163a6fa0af99fbbd3/text_witness",
+      "excerpt_sha256": "d46745fbc6df0b8ef090cb3de4ff73364e84982de23d8f1acfd534cbf45c7f00"
+    }
+  ]
+}

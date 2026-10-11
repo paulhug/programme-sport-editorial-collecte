@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2028-old-94eb44",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2028&oldid=6236113",
+    "title": "Montesquieu, « Lettres persanes/Lettre 28 » (éd. Lefèvre 1873) — fr.wikisource (révision 6236113)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 6236113",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c647b4e269aa7a3816e691e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c647b4e269aa7a3816e691e4/text_witness",
+      "excerpt_sha256": "76dc2f48867da04a2b5ae6776e411e1b88ca7b7ecad20a891999e5f95dff0978"
+    }
+  ]
+}

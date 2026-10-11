@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2048-old-1e340c",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2048&oldid=9299131",
+    "title": "Montesquieu, « Lettres persanes/Lettre 48 » (éd. Lefèvre 1873) — fr.wikisource (révision 9299131)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 9299131",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3f5b219b7ca51bc25bec0382",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f5b219b7ca51bc25bec0382/text_witness",
+      "excerpt_sha256": "45e328a9f2af51aeaec3e7a4be1753fa869e0691b297b348e51efddb80856214"
+    }
+  ]
+}

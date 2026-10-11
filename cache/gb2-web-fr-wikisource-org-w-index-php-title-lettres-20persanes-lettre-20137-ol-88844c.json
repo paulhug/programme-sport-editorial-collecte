@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-20137-ol-88844c",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20137&oldid=6155230",
+    "title": "Montesquieu, « Lettres persanes/Lettre 137 » (éd. Lefèvre 1873) — fr.wikisource (révision 6155230)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 6155230",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-12bae1bfca32274507ed642e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-12bae1bfca32274507ed642e/text_witness",
+      "excerpt_sha256": "a560499178c5dbb41af4b9b6dc1499d474e3a5ec6d698bf5b0bb640d6516ddf9"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-20144-ol-88d623",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20144&oldid=6155266",
+    "title": "Montesquieu, « Lettres persanes/Lettre 144 » (éd. Lefèvre 1873) — fr.wikisource (révision 6155266)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 6155266",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a51b2764c1890def4be6fa6a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a51b2764c1890def4be6fa6a/text_witness",
+      "excerpt_sha256": "e9fcaba967fe442f8f6f20abfbcfe9669dc7c5fb91b5a3d28c3fcfcc1e4f4f0d"
+    },
+    {
+      "candidate_id": "w2-d9cc34850c25f2408856420f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d9cc34850c25f2408856420f/text_witness",
+      "excerpt_sha256": "d6dbaf6c9d6de306700583b35ac0a3ed69292f58e08f5406b91b1927c8a17d17"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2088-old-af9b8e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2088&oldid=9395256",
+    "title": "Montesquieu, « Lettres persanes/Lettre 88 » (éd. Lefèvre 1873) — fr.wikisource (révision 9395256)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 9395256",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-99e29131a9b5dbb356a16ed8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-99e29131a9b5dbb356a16ed8/text_witness",
+      "excerpt_sha256": "bfac686ff4ff62a84be87ab6394f0f36c7fa65551b3bc089210b7a879319047c"
+    },
+    {
+      "candidate_id": "w2-301a4ed4b2c15e2d2cd837a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-301a4ed4b2c15e2d2cd837a7/text_witness",
+      "excerpt_sha256": "937cad353ba357015567869ad022eb99817cd9578c22b791f4ac19a7035af67c"
+    }
+  ]
+}

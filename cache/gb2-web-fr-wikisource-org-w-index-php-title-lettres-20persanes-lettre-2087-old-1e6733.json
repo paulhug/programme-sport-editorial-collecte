@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2087-old-1e6733",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2087&oldid=9395254",
+    "title": "Montesquieu, « Lettres persanes/Lettre 87 » (éd. Lefèvre 1873) — fr.wikisource (révision 9395254)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 9395254",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-48b33db9d8a408511cbd211b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-48b33db9d8a408511cbd211b/text_witness",
+      "excerpt_sha256": "d53107eea27b42dc9a1e526582801886da1659b944cdbea3ff3c0b80d6acb80e"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2050-old-c20949",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2050&oldid=9299162",
+    "title": "Montesquieu, « Lettres persanes/Lettre 50 » (éd. Lefèvre 1873) — fr.wikisource (révision 9299162)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 9299162",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-19670188e52e916aa6f0c713",
+      "excerpt_pointer": "data/candidates.jsonl#w2-19670188e52e916aa6f0c713/text_witness",
+      "excerpt_sha256": "8acfa71f2067fb5adf9fcf01e5c13f096189e5e6b9079602fca4855e70fc17c7"
+    }
+  ]
+}

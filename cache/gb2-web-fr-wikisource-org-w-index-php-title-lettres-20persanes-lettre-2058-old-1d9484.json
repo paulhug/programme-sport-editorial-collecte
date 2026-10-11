@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2058-old-1d9484",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2058&oldid=9312450",
+    "title": "Montesquieu, « Lettres persanes/Lettre 58 » (éd. Lefèvre 1873) — fr.wikisource (révision 9312450)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:06:59+02:00",
+    "revision": "oldid 9312450",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9041"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f35c4ba41bb68ad147f823ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f35c4ba41bb68ad147f823ed/text_witness",
+      "excerpt_sha256": "d9f81f5b47d9f1f2bfa1c8db72d8b9873d9b4f6cbeff066599225a5ae38a34df"
+    }
+  ]
+}
