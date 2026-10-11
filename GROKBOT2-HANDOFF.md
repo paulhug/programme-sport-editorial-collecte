@@ -106,3 +106,14 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 - Reprise exacte : lot suivant = 9029. Scripts dans `tools/grokbot2/phase3/` ; lancer depuis `/workspace/wq/p2` (ou une copie) : `python3 webbuild.py lXXXX.py LOT REF NOW inLOT.json`, puis `dedup.py` (corpus + `R=<candidates Grok classique>`), puis `tools/collect.py ingest`, `verify`, tests, `registry.py`.
 - Attention : le budget de 25 mots par source est cumulatif (Hearn Gombo Zhèbes, Cahier pages déjà utilisées, conférences Nobel déjà citées sont presque épuisés) ; utiliser de nouvelles sections ou URL.
 - Pistes non exploitées : autres scénarios Sony Pictures Classics (tester d’autres slugs), versions originales Nobel (Tokarczuk, Kertész, Müller : URL à trouver), Dal (≈150 sections restantes), discours vie-publique.fr.
+
+## Phase 3 — checkpoint 4 (lots 9029-9031, 11/10/2026)
+
+- HEAD de départ vérifié : `ffbd049ae583093584879307938a236b3694eb63`.
+- Lots ajoutés : 9029 (38, Dal : 10 nouvelles sections), 9030 (26 : conférences Nobel — Tokarczuk en polonais original, Pinter, Morrison, Lessing, Gurnah en anglais original — et 5 sections de Dal), 9031 (20 : scénarios Sony Pictures Classics « Living » et « Jockey », 4 sections de Dal) = 84 acceptées, toutes A (témoin en ligne consulté, correspondance automatique du texte), 0 doublon outil, 0 doublon flou (corpus + `origin/grok/editorial-citations-2027:data/candidates.jsonl`).
+- Après dépassement du budget de 25 mots par URL, 12 lignes candidates ont été retirées avant ingestion (9029 : 7 ; 9031 : 3 + 2 Living).
+- Phase 3 cumulée (9012-9031) : 633 acceptées. Corpus Grok Bot 2 (9001-9031) : 904 (A 763, B 29, C 109, D 1, E 2) ; statuts : prête 456, revue droits 336, revue vérification 109, exclue 3.
+- Horodatages (horloge du box) : début 23:50:01, ingestions 9029 23:50:48, 9030 23:52:04, 9031 23:53:15 (UTC+2). Durées par étape non séparables.
+- Limites : vie-publique.fr renvoie un défi JavaScript/cookies anti-robot ; non contourné, piste abandonnée. Versions originales Kertész (hongrois) et Müller (allemand) introuvables sur NobelPrize.org (seules les allocutions de banquet en allemand). Sony Pictures Classics : 39 slugs testés, seuls `living` et `jockey` nouveaux répondent 200.
+- Outils : `dahlfetch.py SECTION…` (ajoute révision + texte à `dahl/dahl.json`), `nlit/get1.py URL`. Sections de Dal utilisées : voir clés de `dahl/dahl.json` (45) ; ≈120 sections restantes.
+- Reprise exacte : lot suivant = 9032. Même procédure que checkpoint 3 ; dédoublonnage Grok classique : `git show origin/grok/editorial-citations-2027:data/candidates.jsonl > /tmp/gc.jsonl` puis `dedup.py` avec `R="/tmp/gc.jsonl"`.

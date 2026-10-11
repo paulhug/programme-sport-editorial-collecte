@@ -76,3 +76,13 @@ Aucune nouvelle erreur de Grok classique documentée pendant cette phase. Les de
 
 145 citations acceptées (A 132, B 13), 0 doublon. Cinéma contemporain via scénarios publiés par le distributeur (Sony Pictures Classics, note A, témoin anglais pour des films allemand, portugais et espagnol) et par Deadline (note B) ; toutes ces citations sont protégées et marquées pour revue juridique. Discours présidentiels elysee.fr (dont deux phrases controversées de N. Sarkozy, avec leur contexte). Conférences Nobel de littérature en langue originale (Saramago, Vargas Llosa, Modiano, Ernaux, García Márquez, Pamuk, Handke, Jelinek, Grass, Le Clézio, Alexievitch, Fosse, Han Kang). 22 lettres de Darwin vérifiées dans l’édition du Darwin Correspondence Project. Proverbes : Dal, Cahier, Tiraboschi, Kraszewski.
 Les 109 notes C ne sont pas relevées : aucune source indépendante trouvée. Les durées ne sont pas mesurables (horloge de la machine incohérente).
+
+## Complément — lots 9029-9031 (checkpoint 4)
+
+| Lot | Contenu | Acceptées | Note |
+|---|---|---|---|
+| 9029 | Proverbes russes de Dal (10 sections) | 38 | A |
+| 9030 | Conférences Nobel (pl original ; en original) + Dal (5 sections) | 26 | A |
+| 9031 | Scénarios Sony Pictures Classics (Living, Jockey) + Dal (4 sections) | 20 | A |
+
+Total 84 (A 84), 0 doublon, 12 lignes retirées pour budget de citation. Œuvres protégées (revue juridique) : 15 (Nobel 10, scénarios 5). Langues : ru 58, en 24, pl 2. Corpus Grok Bot 2 : 904 fiches. Limites : vie-publique.fr protégé par défi anti-robot (non contourné) ; originaux Kertész/Müller introuvables. Aucun contrôle sur fac-similé.
