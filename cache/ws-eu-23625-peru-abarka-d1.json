@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "ws-eu-23625-peru-abarka-d1",
+    "url": "https://eu.wikisource.org/w/index.php?oldid=23625",
+    "title": "Peru Abarka, Diálogo Primero",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:56:06Z",
+    "revision": "oldid 23625, 2021-05-20T10:11:08Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 9,
+    "retrieval_ref": "grok-classic-2026-10-11-lot745-basque-vieil-irlandais"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c597f0c66ba37d913b18b078",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c597f0c66ba37d913b18b078/text_witness",
+      "excerpt_sha256": "732e95577356a1724cbccd274d283970a5469c5037bd758ad289980cb20ec72f"
+    },
+    {
+      "candidate_id": "w2-fcd25a908f59388897afef8a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fcd25a908f59388897afef8a/text_witness",
+      "excerpt_sha256": "963850a6bc714a56b0824e3c6c15481495a96607fe18e1c58304474a82b1b9db"
+    }
+  ]
+}

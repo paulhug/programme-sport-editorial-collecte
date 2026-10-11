@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-mul-754586-pangur",
+    "url": "https://wikisource.org/w/index.php?oldid=754586",
+    "title": "Pangur Bán",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:56:06Z",
+    "revision": "oldid 754586, 2019-09-24T15:31:38Z ; texte lu sur le rendu HTML, le wikitext n’a que l’appel au fac-similé",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 9,
+    "retrieval_ref": "grok-classic-2026-10-11-lot745-basque-vieil-irlandais"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e1ac1ce824ef68b31f33898",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e1ac1ce824ef68b31f33898/text_witness",
+      "excerpt_sha256": "8982a9c2ddf17f3b2ceb05d55387c2a2c1bd170244fe715a7f14b95380016f12"
+    }
+  ]
+}
