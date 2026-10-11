@@ -7713,5 +7713,113 @@
       "6d2d02fd403fc5e9c064d0ac0b0c4d3dd02095d6cfd988deae34a9ed3122547e",
       "10b3fbbd4b8c9260c78656c04cb2614f36cd0eabd4c897c5d52e70833103824c"
     ]
+  },
+  "tgy-pub-2025": {
+    "quoted_words": 22,
+    "processed": [
+      "4b3b3e30a06bb3a40f71060bca117bcaebe023e997aa99d153c204b14ba1bff7",
+      "80ed55a14a352c154c41c8d438aabdaa009c2d9410b861bbff5f7587194e4cf9",
+      "9ba41e9b97d4e2fb258b7f0b8c8b7de6a1c50a994d10409a9fec657250a7f416"
+    ]
+  },
+  "tgy-absurd-2024": {
+    "quoted_words": 23,
+    "processed": [
+      "b20286e4d011d9365cd362bf51afeca1814a0ea7f1846ba29a9dcc55c30289d3",
+      "e2bb8b85e7260e35a786340daab31d1aeaa53f15f78e8361458ae8807d6b02dc"
+    ]
+  },
+  "kojo-square-2020": {
+    "quoted_words": 21,
+    "processed": [
+      "07ce885ecc6019756f736fe51611819581daa29a06582eba7ea0b8af399b423e",
+      "2f6040e614c9ff415d591efce89c957b973448287b7b99dc93dade0b7248d541"
+    ]
+  },
+  "silvennoinen-wq": {
+    "quoted_words": 19,
+    "processed": [
+      "485d1b512db4c102a524a55321ad9aa464ce922581b7d30b94161220e8e06b0b",
+      "e39e4523b1e2e4085e0b6d84db9b8523765218bd132b3ea366e206b281f79cb2"
+    ]
+  },
+  "silvennoinen-1998": {
+    "quoted_words": 20,
+    "processed": [
+      "0f244882d6e96a13477299f196404792d351fb509be05fdb4b58b06982f8d8bd",
+      "693cdf050785b587dc9116caf62a203a21bf56e94a19c1cac4e5b95a6d8e79a0",
+      "f8f2e1bdded3fdf2702216c494680f3b771ff03ed89a0d357d2dde6be21a8d87"
+    ]
+  },
+  "simuladores-spoiler": {
+    "quoted_words": 21,
+    "processed": [
+      "b774a47d916887b07c270a5d8d73fd3a2902f3aa4186f4509708bc88d9d38bd5",
+      "ef9c731af5ae6a9876d46ebfd90a3e6c138a5e0bcce2cb123cc76e0e8f7712be",
+      "48728bb438f994bf25f7559e54958c0a42b506f19f0a8a60022d606e040c5a9b"
+    ]
+  },
+  "vuk-kepmas": {
+    "quoted_words": 20,
+    "processed": [
+      "927ebc2407b024affc4678d93b12962f56842032e0d5d6e6c311ca5cce4f3445",
+      "5ad645937869528ed5046b2ea797a57a867bf3fcc24040f7043ce65b953fc235"
+    ]
+  },
+  "joanne-trp-2023": {
+    "quoted_words": 22,
+    "processed": [
+      "b9d82a39dd2584a9f543582291a45cfb9b951eaff05f8a74255f47e8899ee830",
+      "cee3f00a4dc9feb60c81809d987697aff91d27c7ab4bff9c8a11e4374d4255d3"
+    ]
+  },
+  "bassey-cassie-2016": {
+    "quoted_words": 23,
+    "processed": [
+      "9cfe8a633342962615b274d33b127c2b0b460d247fce5355e586a93b5da7581e",
+      "6e7445734440da847076f524d095a0d9872970655fe4714a3badcc73b4300af7",
+      "af4172bc1db790bca5105463c398d48833b48dd9b13a44c9803e1e416a1fab32"
+    ]
+  },
+  "shamaine-theatre-2026": {
+    "quoted_words": 18,
+    "processed": [
+      "7bbd7d15c2fa9918d4476de3ce74b8e0d8d99fe2df50acea4f0081986a7c7f04"
+    ]
+  },
+  "sharul-sbs-2016": {
+    "quoted_words": 23,
+    "processed": [
+      "29044c39c414280fec9e3849095fbc061937ce72e0e17214ef4655ff560081cb"
+    ]
+  },
+  "baye-tpa-2013": {
+    "quoted_words": 19,
+    "processed": [
+      "f07651b02ae37932c9212e986a52d0571e1a371baf3544c28d0744510209963e",
+      "7d62d2e571f194cd5f001a3a82c578fd92da052ebba6a52377e7ca15b60b3aef"
+    ]
+  },
+  "piangere-luckyred": {
+    "quoted_words": 13,
+    "processed": [
+      "9512c1a742416fd419c2e6b6aea52c3abf0fb37d09d6727c83db454699131ebb",
+      "2649c81a6ee8ef8300f6653c7c868fa2169a858f860e73ba7c8ccd29f9cdfb0b"
+    ]
+  },
+  "piangere-itwq": {
+    "quoted_words": 19,
+    "processed": [
+      "6b35ffd5d7706d20e65804369314d0abaa40584d6dbb721a4f3cc71b89eff1bb",
+      "4adc9fdc65244091be9ed16780e4d5f1d83f7d37112f82788db1bb74db712807",
+      "ee910984e9532a950d67934f2816e021bd790dce2040a359c6fd5d46d33e6907"
+    ]
+  },
+  "catweazle-quotesnet": {
+    "quoted_words": 21,
+    "processed": [
+      "2fea35a6aea80002f08e005e85a9c4df3c8e12f8162d0c624f127c2fb903dad1",
+      "ebe8dd446e308104fba5c4a423741a78360a652be39eaf0d53aac6eb77f4aa60"
+    ]
   }
 }

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "kojo-square-2020",
+    "url": "https://squaremile.com/culture/kojo-anim-comedian-interview/",
+    "title": "Max Williams — Kojo Anim, Square Mile, 11 mai 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:21:29.030179Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1353view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-247e63175810bf74d8a71ddc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-247e63175810bf74d8a71ddc/text_witness",
+      "excerpt_sha256": "488ff8c5f52e7fa57bee5bb524af19d3e5e1653b37dc65c5d2ab817ab0e37061"
+    },
+    {
+      "candidate_id": "w2-f453f828d3aa6dcedf06b900",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f453f828d3aa6dcedf06b900/text_witness",
+      "excerpt_sha256": "cfce69fcebd77b7a3bac65007c17d913103de6360cb2caf301fac798cda586e1"
+    }
+  ]
+}

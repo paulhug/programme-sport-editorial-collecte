@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "baye-tpa-2013",
+    "url": "https://tpa.fr/actualite-theatre-paris/interview-de-nathalie-baye-263.html",
+    "title": "David Roux — Théâtres et Producteurs Associés, 1 janvier 2013",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:24:37.311424Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1362view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-85b1f710baac9082d569f969",
+      "excerpt_pointer": "data/candidates.jsonl#w2-85b1f710baac9082d569f969/text_witness",
+      "excerpt_sha256": "65968b5643105d96224f8d9c6f959a18f9722fb8c93ae0229fdb0533dcf54e01"
+    },
+    {
+      "candidate_id": "w2-3ccfa0ba5fcb0ad5770e6cdb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3ccfa0ba5fcb0ad5770e6cdb/text_witness",
+      "excerpt_sha256": "22f894dfd364a152560f8283ddbdc64a1a74e250a2430c3aa97633dae69d5732"
+    }
+  ]
+}

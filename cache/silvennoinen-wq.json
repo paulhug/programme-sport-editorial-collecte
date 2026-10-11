@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "silvennoinen-wq",
+    "url": "https://fi.wikiquote.org/wiki/Heikki_Silvennoinen",
+    "title": "Wikisitaatit — Heikki Silvennoinen, révision 99573",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:22:07.248158Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1355view0",
+    "note": "Renvoi à Turun Sanomat, supplément Treffi, 10 septembre 2008, p. 9 ; journal non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f252d1080334349c3e768188",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f252d1080334349c3e768188/text_witness",
+      "excerpt_sha256": "ef3fe62ef370845539cb8826dfaef634cc19b05335a83d2e0bfd80e5570d8a04"
+    },
+    {
+      "candidate_id": "w2-5dbb0c344ad6eed47f833df4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5dbb0c344ad6eed47f833df4/text_witness",
+      "excerpt_sha256": "49475d35b6b77f805214cd5a507f2b1b11bca7a51f6439aaf6851a3394afd846"
+    }
+  ]
+}

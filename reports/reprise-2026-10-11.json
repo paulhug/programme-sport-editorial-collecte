@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T05:15:51.792731+00:00",
+  "checked_at": "2026-10-11T05:25:35.472453+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2312,
-  "new_candidates": 1344,
+  "candidates": 2345,
+  "new_candidates": 1377,
   "lots_added": [
     "160",
     "161",
@@ -431,17 +431,32 @@
     "583",
     "584",
     "585",
-    "586"
+    "586",
+    "587",
+    "588",
+    "589",
+    "590",
+    "591",
+    "592",
+    "593",
+    "594",
+    "595",
+    "596",
+    "597",
+    "598",
+    "599",
+    "600",
+    "601"
   ],
-  "next_lot": "587",
-  "opened_text_proofs": 2310,
-  "opened_primary_text_proofs": 1188,
-  "opened_secondary_text_proofs": 1122,
-  "distinct_source_urls": 1054,
+  "next_lot": "602",
+  "opened_text_proofs": 2343,
+  "opened_primary_text_proofs": 1209,
+  "opened_secondary_text_proofs": 1134,
+  "distinct_source_urls": 1069,
   "rejected_duplicates": 47,
   "new_rejected_duplicates": 11,
   "verification_levels": {
-    "opened_text_match": 2310,
+    "opened_text_match": 2343,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -988,6 +1003,18 @@
       "status": "406 Not Acceptable",
       "retrieval_ref": "turn1341view1",
       "action": "Source reportée sans reprise ni contournement ; aucun extrait ingéré."
+    },
+    {
+      "url": "https://u.osu.edu/shakespearepostcolonies/interviews-and-transcripts/john-kani/",
+      "status": "502 Bad Gateway",
+      "retrieval_ref": "turn1353view1",
+      "action": "Source reportée ; aucun candidat tiré du résultat de recherche."
+    },
+    {
+      "url": "https://readingmiddlegrade.com/bassey-ikpi-author-interview/",
+      "status": "403 Forbidden",
+      "retrieval_ref": "turn1359view2",
+      "action": "Source reportée sans contournement ; autre entretien indépendant de 2016 consulté."
     }
   ],
   "source_decisions": [
@@ -1166,6 +1193,11 @@
       "retrieval_ref": "turn1312view0",
       "reason": "Opposition explicite aux reproductions et usages mécaniques et à toute utilisation par l’IA, L144–145.",
       "action": "Aucun extrait ingéré ; famille PRISA reportée pour cette collecte."
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Kung_Fu_Hustle",
+      "retrieval_ref": "turn1359view0",
+      "decision": "URL déjà présente sous identifiant wikiquote-kung-fu-hustle ; garde de budget a rejeté atomiquement l’ingestion ; zéro candidat ni source ajoutés."
     }
   ]
 }

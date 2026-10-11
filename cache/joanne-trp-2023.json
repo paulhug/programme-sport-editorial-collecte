@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "joanne-trp-2023",
+    "url": "https://www.therakyatpost.com/living/2023/09/01/i-wanted-to-be-a-stewardess-joanne-kam-talks-about-her-30-years-in-comedy/",
+    "title": "TRP — Joanne Kam, entretien, URL datée 1 septembre 2023",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:23:56.251457Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1359view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b23fbb0279108dc837c7cdcc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b23fbb0279108dc837c7cdcc/text_witness",
+      "excerpt_sha256": "b2d9862782a7b8e6c2b746900de71c5cf74d8290a59158e7046ec6189e1a54ba"
+    },
+    {
+      "candidate_id": "w2-db6b84ce79b96f1f1f33bd30",
+      "excerpt_pointer": "data/candidates.jsonl#w2-db6b84ce79b96f1f1f33bd30/text_witness",
+      "excerpt_sha256": "c973d36dc0789124fbe2e4a632c1d7f5ebb52fd7d9c0e874c378ee15700d75fd"
+    }
+  ]
+}

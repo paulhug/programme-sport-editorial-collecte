@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "shamaine-theatre-2026",
+    "url": "https://theatrematters.com.au/features/shamaine-othman-whos-that-girl/",
+    "title": "Kris Weber — Theatre Matters, 13 mars 2026",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:24:34.023507Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1362view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9ef2b047638df7277c4ed897",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ef2b047638df7277c4ed897/text_witness",
+      "excerpt_sha256": "b96ebe38d9cb4fa57c84cba202aae474b798343bc096db6c7205cc8144818224"
+    }
+  ]
+}

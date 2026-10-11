@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "piangere-luckyred",
+    "url": "https://www.luckyred.it/movie/non-ci-resta-che-piangere/",
+    "title": "Lucky Red — page de distribution Non ci resta che piangere",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:25:29.677061Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1364view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b5c55ae62f6942f3d16bc58f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b5c55ae62f6942f3d16bc58f/text_witness",
+      "excerpt_sha256": "3b0640e8bc0be50b0c455ec293d78cb0904875728fa120f13e1dc99e88250841"
+    },
+    {
+      "candidate_id": "w2-1bdaec11ad258aff8586496c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1bdaec11ad258aff8586496c/text_witness",
+      "excerpt_sha256": "d27c24e3b9ba9ccb48f841863057eff60521545ba1217dd32f7ede6ca1eab861"
+    }
+  ]
+}

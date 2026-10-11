@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "catweazle-quotesnet",
+    "url": "https://www.quotes.net/movies/catweazle_101109",
+    "title": "Quotes.net — Catweazle",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:25:33.087324Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1364view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-04e50ee03a05edd8bcda0b85",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04e50ee03a05edd8bcda0b85/text_witness",
+      "excerpt_sha256": "a93b86aab055c2b05eb22adc291f2864194f606c2d34060208e4b5da454f66b5"
+    },
+    {
+      "candidate_id": "w2-c5a07549bc1e33f27e90f963",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5a07549bc1e33f27e90f963/text_witness",
+      "excerpt_sha256": "d574d79402720de1e9057ba75b20145f37c172d9d2bb4c69857c94a2867d08aa"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "bassey-cassie-2016",
+    "url": "https://cassiedaves.com/candid-talk-bassey-ikpi/",
+    "title": "Cassie Daves — Candid Talk, 27 avril 2016, mise à jour 25 mai 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:23:57.911371Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1360view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f25ee22af2d54ace859e74b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f25ee22af2d54ace859e74b2/text_witness",
+      "excerpt_sha256": "d2d933154398c5032de384ced62d6191b2b87a572b388d00fbf0771f67c5d5cf"
+    },
+    {
+      "candidate_id": "w2-3dfeeacae80e3ef3202620b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3dfeeacae80e3ef3202620b1/text_witness",
+      "excerpt_sha256": "acf55e9f5711dab600916029234748e9303aa272e7cc0ae228e6ac4002ea6b19"
+    },
+    {
+      "candidate_id": "w2-1531781d42411b9954a8182b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1531781d42411b9954a8182b/text_witness",
+      "excerpt_sha256": "060b03645b4138620645a0f336b815dd20e5efbfd2aebb9c13b436686a6aeaf5"
+    }
+  ]
+}
