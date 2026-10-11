@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tekken-nippon-fr-2017",
+    "url": "https://www.nippon.com/fr/views/b00129/",
+    "title": "L’humour à la japonaise : Tekken peut-il faire rire les Français ?",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:30:19.471686Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1108view2",
+    "note": "Reportage sur place à Japan Expo 2017, publié le 31 août 2017 ; gags rapportés en français, scène en japonais avec interprète."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fbfc985f6bd48cab1faadbde",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fbfc985f6bd48cab1faadbde/text_witness",
+      "excerpt_sha256": "4cb813477ecf2e6ce287e32837c0a54a83c55d812f4db8f72b7fe2ba999bef7d"
+    },
+    {
+      "candidate_id": "w2-4f4f51f040497a83a3e03b06",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f4f51f040497a83a3e03b06/text_witness",
+      "excerpt_sha256": "030c558a4a0612c0ef0722dd6fd8ac6c182b29e0796f1f5de2fe250df23610f6"
+    }
+  ]
+}

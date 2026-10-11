@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T03:23:19.873404+00:00",
+  "checked_at": "2026-10-11T03:30:32.600685+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1882,
-  "new_candidates": 914,
+  "candidates": 1900,
+  "new_candidates": 932,
   "lots_added": [
     "160",
     "161",
@@ -243,17 +243,24 @@
     "394",
     "395",
     "396",
-    "397"
+    "397",
+    "398",
+    "399",
+    "400",
+    "401",
+    "402",
+    "403",
+    "404"
   ],
-  "next_lot": "398",
-  "opened_text_proofs": 1880,
-  "opened_primary_text_proofs": 942,
-  "opened_secondary_text_proofs": 938,
-  "distinct_source_urls": 864,
+  "next_lot": "405",
+  "opened_text_proofs": 1898,
+  "opened_primary_text_proofs": 952,
+  "opened_secondary_text_proofs": 946,
+  "distinct_source_urls": 871,
   "rejected_duplicates": 42,
   "new_rejected_duplicates": 6,
   "verification_levels": {
-    "opened_text_match": 1880,
+    "opened_text_match": 1898,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -749,6 +756,18 @@
       "url": "https://en.wikiquote.org/wiki/Megamind",
       "retrieval_ref": "turn1072view2 / turn1073view1",
       "decision": "Aucun extrait ingéré : mélange manifeste de texte de film et répliques suspectes (empire, traitor, lightning) dans le dialogue ; fiabilité insuffisante sans corroboration indépendante."
+    },
+    {
+      "candidate_ids": [
+        "w2-e14937329092501061181439"
+      ],
+      "decision": "Avant publication du lot 400 : langue originale du médecin de The Host laissée indéterminée (und), car la langue principale coréenne du film ne confirme pas celle de cette réplique ; témoin italien inchangé.",
+      "evidence": "turn1103view0, L111 et L144 ; réserve conservée."
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/The_Lego_Movie_2:_The_Second_Part",
+      "retrieval_ref": "turn1105search0",
+      "decision": "Piste non ingérée : distribution suspecte (Brendan Fraser donné pour Rex Dangervest), nécessitant corroboration indépendante avant toute exploitation ; résultat de recherche non traité comme preuve."
     }
   ]
 }

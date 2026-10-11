@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "sallskapsresan-sv-wq",
+    "url": "https://sv.wikiquote.org/wiki/S%C3%A4llskapsresan",
+    "title": "Sällskapsresan — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:25:30.339023Z",
+    "revision": "37057",
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1102view0",
+    "note": "Transcription communautaire suédoise, révision 37057 ; aucune chanson collectée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a9e7e411ecbd8433a8a5b851",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a9e7e411ecbd8433a8a5b851/text_witness",
+      "excerpt_sha256": "6e4918824b71f0337c33b1724c784d2cf7646a2a5a74199ce6a3831b29f3bb3f"
+    },
+    {
+      "candidate_id": "w2-de9990be58b989fa3558fbd0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de9990be58b989fa3558fbd0/text_witness",
+      "excerpt_sha256": "cb512c4d8aed1d67174d83cc5d8eee78d537579906a2e5438be52f6963d62859"
+    }
+  ]
+}

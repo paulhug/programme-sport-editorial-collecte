@@ -6323,5 +6323,58 @@
       "2412c3f97878adaee73f96c29492afc99342be34385cad50eb04953237908bf7",
       "926040bfb7241e4554e7650773fd8a88d7845da0f052638f5f1ad3c080f1c149"
     ]
+  },
+  "sallskapsresan-sv-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "0df58fdbddc9df600870b8f4fc182676920c9497d81d12e57510f515ef551188",
+      "c78dd70e5aafe4b6705f3c7b8c94cb99affb32224fafb9483f2c7feffe25bdb1"
+    ]
+  },
+  "boris-s2-it-wq": {
+    "quoted_words": 19,
+    "processed": [
+      "e07ea5f4429d8d0700628a82e5ee03bb36a235a597a71025b8b4f9ee6195601d",
+      "62c92801fc57bc39eb50be64fcc3666c8d209175187ad3dd11e8bffcfac1aedd",
+      "0a34cd1326e04407f6786c17a13b9093a78c94f4f7bc6ec668e0bbadfa2b985e"
+    ]
+  },
+  "host2006-it-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "6c3155872bd9f9cdc709a4327483069f20a0bf5b771e3ff385c3810052f576b3",
+      "cbe169e9e4a5df94ecc24a1df6dc253cabe1a6b487ae2b6b7ce1eadd4283c2e7",
+      "1a30828364d639fe59ce81bc1d1010bf468803143b53160043415198a81a647a"
+    ]
+  },
+  "am-i-ok-npr-2024": {
+    "quoted_words": 23,
+    "processed": [
+      "894ca6ebb2ce9d0a12fdc173380e7f273d5c45adb2ac663a923487699d11191a",
+      "9d3485ad96c8b67370a93cde9775b7172d263d31f41e15ad65832a6fa126df0a",
+      "c5f1733b28388320c83733636de11a7d2e4695f7345ea243416571b7c0e90d5f"
+    ]
+  },
+  "souad-massi-courrier-2026": {
+    "quoted_words": 24,
+    "processed": [
+      "daefe6d60ce0cbfe7fe3dd465916135b4b52b3eb4d29481c9eeeb4c12521bd4e",
+      "5932bd022cb52252ff6bf9dc103346f0fc207efa7eaa03a7ad04ce0797d4dfe7",
+      "53fc89ee8b838bcbea09ff1bc2cb9ca641175c4485b3f63464a216f13967c29e"
+    ]
+  },
+  "nishino-nippon-2020": {
+    "quoted_words": 21,
+    "processed": [
+      "dfb47cbf5755398dc3333797836e229b03e2c668f42f70c7dd5c0223ed96e837",
+      "36606d972f9b7b20395f7336057c3f547cf916dab4dec325bae20f1711f03177"
+    ]
+  },
+  "tekken-nippon-fr-2017": {
+    "quoted_words": 25,
+    "processed": [
+      "9c1667caceed72dc6e998a5a9774066b93f34b3dd61188d988df11fc60af115c",
+      "7a19d964128a1a1e2628e02d23bf499954951e4dc5231bbfdc532ed0f3d4cca5"
+    ]
   }
 }

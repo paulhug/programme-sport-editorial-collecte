@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "host2006-it-wq",
+    "url": "https://it.wikiquote.org/wiki/The_Host_(film_2006)",
+    "title": "The Host (film 2006) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:25:57.452413Z",
+    "revision": "1211727",
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1103view0",
+    "note": "Témoin italien communautaire du film coréen ; révision 1211727. Aucun doublage italien ni original coréen visionné."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9080a3cbf5c646b2c3fc9ad7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9080a3cbf5c646b2c3fc9ad7/text_witness",
+      "excerpt_sha256": "7dc943191908be3f2f3bb0fc8b86a4288f9831b42f541b9f712fa3e964fdebbe"
+    },
+    {
+      "candidate_id": "w2-e14937329092501061181439",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e14937329092501061181439/text_witness",
+      "excerpt_sha256": "d66c0f757b8732a1d214716daf7f4c787211fab3a00df8980caef40905779099"
+    },
+    {
+      "candidate_id": "w2-eb30c5fe0c7018fc11dc1e1f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb30c5fe0c7018fc11dc1e1f/text_witness",
+      "excerpt_sha256": "62403e0cb9ade4a2a060c1622ecfc1259d1c1231cda57aa170508d64911e6cb6"
+    }
+  ]
+}

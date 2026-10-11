@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "souad-massi-courrier-2026",
+    "url": "https://www.lecourrierdelatlas.com/je-ne-pouvais-plus-chanter-la-colere-avec-une-musique-douce-entretien-avec-souad-massi/",
+    "title": "Entretien avec Souad Massi — Le Courrier de l’Atlas",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:30:15.802755Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1108view0",
+    "note": "Entretien signé Nadir Dendoune, 4 juin 2026 ; texte publié consulté, pas d’enregistrement contrôlé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d2e28ed5226968fdff27cae5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2e28ed5226968fdff27cae5/text_witness",
+      "excerpt_sha256": "9a1827a9f418d89871bb8db5834f834c8882e33a80dcb611e24869182526136f"
+    },
+    {
+      "candidate_id": "w2-4b23592f944ca2b4d0e7e41c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b23592f944ca2b4d0e7e41c/text_witness",
+      "excerpt_sha256": "68e729b39b751a43f7280a3ef1d05955338f69dbddcc0e271d56c2b71d30fa67"
+    },
+    {
+      "candidate_id": "w2-59c1dc7ae9101ac9cc242332",
+      "excerpt_pointer": "data/candidates.jsonl#w2-59c1dc7ae9101ac9cc242332/text_witness",
+      "excerpt_sha256": "53447a4139c3222bad89f1d7c373cc35a6cc1fe676006f6e8c525632555b2384"
+    }
+  ]
+}
