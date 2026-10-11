@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1997-fo-25808-dario-fo-discorso-d-f3cb7e",
+    "url": "https://www.nobelprize.org/prizes/literature/1997/fo/25808-dario-fo-discorso-del-nobel/",
+    "title": "Dario Fo — Conférence Nobel de littérature 1997, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:59:46+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9036"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7217dcec08e3817ac31c0a7f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7217dcec08e3817ac31c0a7f/text_witness",
+      "excerpt_sha256": "88cc9d5d6af8336a15edbe0093511d7add9651eb7c1219c251a958359298546b"
+    }
+  ]
+}

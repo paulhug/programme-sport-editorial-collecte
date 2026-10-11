@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1989-cela-25546-camilo-jose-cela-50191b",
+    "url": "https://www.nobelprize.org/prizes/literature/1989/cela/25546-camilo-jose-cela-nobel-lecture-1989/",
+    "title": "Camilo José Cela — Conférence Nobel de littérature 1989, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:59:46+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9036"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f326af194fc345c7c8b8f575",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f326af194fc345c7c8b8f575/text_witness",
+      "excerpt_sha256": "e3beb21e5c87c74e0eff9ab89ff6e045618273bc33f7c88f4d5d290862b0ddcc"
+    },
+    {
+      "candidate_id": "w2-bbe1b00368a8bc192e87581d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bbe1b00368a8bc192e87581d/text_witness",
+      "excerpt_sha256": "3cb45a47fd1061269769f541936ec517d5962f15e248645dcb9b74dc6109d042"
+    }
+  ]
+}

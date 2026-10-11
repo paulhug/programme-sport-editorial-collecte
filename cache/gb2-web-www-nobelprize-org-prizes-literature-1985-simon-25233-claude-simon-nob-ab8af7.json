@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1985-simon-25233-claude-simon-nob-ab8af7",
+    "url": "https://www.nobelprize.org/prizes/literature/1985/simon/25233-claude-simon-nobel-lecture-1985/",
+    "title": "Claude Simon — Conférence Nobel de littérature 1985, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:59:46+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9036"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-28f66d9dd9b65b10305e4052",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28f66d9dd9b65b10305e4052/text_witness",
+      "excerpt_sha256": "964896594939b0e0884622fc5bc958aa3dca8056367f3061585e062515216a1f"
+    },
+    {
+      "candidate_id": "w2-7070d37a8db59f81159ab46d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7070d37a8db59f81159ab46d/text_witness",
+      "excerpt_sha256": "b5f9cf2a47447f2f8d210cf6eeccdc9c4f7bcc66ed838a74f1a649406a0d50fb"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1990-paz-25350-octavio-paz-nobel-420ada",
+    "url": "https://www.nobelprize.org/prizes/literature/1990/paz/25350-octavio-paz-nobel-lecture-1990/",
+    "title": "Octavio Paz — Conférence Nobel de littérature 1990, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:59:46+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9036"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9bab22a5f89bcd50a48c9927",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9bab22a5f89bcd50a48c9927/text_witness",
+      "excerpt_sha256": "3914308e07c3e0cae6c17dc435edbd2026b62973b132ff4774b11295a38e722a"
+    },
+    {
+      "candidate_id": "w2-4b91f847d0ff3e06edbcdb4e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b91f847d0ff3e06edbcdb4e/text_witness",
+      "excerpt_sha256": "6c1ea86c5c8915c02be5d956de7fe33e47bca566a6e2b3ca03da6243bfc311b5"
+    },
+    {
+      "candidate_id": "w2-6ec5ed599b446876ff291fac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ec5ed599b446876ff291fac/text_witness",
+      "excerpt_sha256": "4275effe2de2bc9c01a0c7aae36b988b92218303d51aa080242c05f0856a573d"
+    },
+    {
+      "candidate_id": "w2-87e0892ae172e956458aa173",
+      "excerpt_pointer": "data/candidates.jsonl#w2-87e0892ae172e956458aa173/text_witness",
+      "excerpt_sha256": "8581573736888954d5b260ed6cba17fbd9f25293332776b0725bb17fb0162978"
+    }
+  ]
+}

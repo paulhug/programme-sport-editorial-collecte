@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1971-neruda-25206-pablo-neruda-no-15ac4b",
+    "url": "https://www.nobelprize.org/prizes/literature/1971/neruda/25206-pablo-neruda-nobel-lecture-1971/",
+    "title": "Pablo Neruda — Conférence Nobel de littérature 1971, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:59:46+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9036"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f1c3a97cc1cd448dc352dc9a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f1c3a97cc1cd448dc352dc9a/text_witness",
+      "excerpt_sha256": "243380b140e600522d6ab2d7105ba245ff5df5140327c8655260ffe52c5457f5"
+    },
+    {
+      "candidate_id": "w2-638e05fa74e8bc6637c3b9c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-638e05fa74e8bc6637c3b9c6/text_witness",
+      "excerpt_sha256": "7c496131d5c8352006f1fe8bb4a1ae41c1b3bf3454b1121d922f1a08b7bcd464"
+    },
+    {
+      "candidate_id": "w2-c3123a8595c6b91ee64736cf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3123a8595c6b91ee64736cf/text_witness",
+      "excerpt_sha256": "6d1970f263e78ae54028212b047f9768193ec17d91e0ddaadb10f4bf91ed0342"
+    }
+  ]
+}

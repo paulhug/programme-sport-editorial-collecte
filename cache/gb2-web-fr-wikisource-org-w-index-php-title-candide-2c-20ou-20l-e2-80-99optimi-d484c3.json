@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-d484c3",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Garnier%201877/Chapitre%2025&oldid=14947010",
+    "title": "Voltaire, « Candide, ou l’Optimisme/Garnier 1877/Chapitre 25 » — fr.wikisource (révision 14947010)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:59:46+02:00",
+    "revision": "oldid 14947010",
+    "rights": "Voltaire mort en 1778, édition 1877 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9036"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dbfce1f1b88733c747aa790c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dbfce1f1b88733c747aa790c/text_witness",
+      "excerpt_sha256": "feb160040122f666b1b9f8611cc1858d09fb222e90b984841726d4f5950d19ca"
+    },
+    {
+      "candidate_id": "w2-b6c96cb772d4f19440dc57dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6c96cb772d4f19440dc57dc/text_witness",
+      "excerpt_sha256": "9f0de956aeec67930d01dd8632a8600ade8ae00ad82a547742934426a0db68d8"
+    }
+  ]
+}
