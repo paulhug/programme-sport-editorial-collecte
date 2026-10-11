@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-fr-jean-de-la-fontaine-403414",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=403414",
+    "title": "Jean de La Fontaine — Wikiquote (fr), oldid 403414",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 403414",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-94eec881a7f38762c7fc6336",
+      "excerpt_pointer": "data/candidates.jsonl#w2-94eec881a7f38762c7fc6336/text_witness",
+      "excerpt_sha256": "7461a5af61db7e6b9eb3754ed09b8251890c67a0c54317b49d17069173211eda"
+    }
+  ]
+}

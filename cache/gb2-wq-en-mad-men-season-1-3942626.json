@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-mad-men-season-1-3942626",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3942626",
+    "title": "Mad Men (season 1) — Wikiquote (en), oldid 3942626",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3942626",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ebd7233c76ea3b8d84d37930",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ebd7233c76ea3b8d84d37930/text_witness",
+      "excerpt_sha256": "304b6706b761841879ce9dc0c37e414d6e8aadbbccbcddecde71fec29058a338"
+    },
+    {
+      "candidate_id": "w2-fd77f797353ba0f41cc1ce70",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fd77f797353ba0f41cc1ce70/text_witness",
+      "excerpt_sha256": "8723e03f0221f009c69c668139637698ffd7a0d2339656a3bfafe5e42067bde0"
+    }
+  ]
+}

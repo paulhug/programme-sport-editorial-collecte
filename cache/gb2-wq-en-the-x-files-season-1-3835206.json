@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-the-x-files-season-1-3835206",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3835206",
+    "title": "The X-Files (season 1) — Wikiquote (en), oldid 3835206",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3835206",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0b3d9ab48f45167f1d701f16",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b3d9ab48f45167f1d701f16/text_witness",
+      "excerpt_sha256": "a8188a383e84a231097cb0a2564aa7a0eed23bfb25a46c9ac7edaf24dfecab43"
+    },
+    {
+      "candidate_id": "w2-20498001923423076a624d98",
+      "excerpt_pointer": "data/candidates.jsonl#w2-20498001923423076a624d98/text_witness",
+      "excerpt_sha256": "1308276c455e02ab8d9c62f1501700d9ecc8143fc4244e0344e18164455f23d1"
+    }
+  ]
+}

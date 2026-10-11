@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-macbeth-4024265",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4024265",
+    "title": "Macbeth — Wikiquote (en), oldid 4024265",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 4024265",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5c44aae3edc17e60be488511",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c44aae3edc17e60be488511/text_witness",
+      "excerpt_sha256": "922bd0d54866bd65aa72b717893422813360b624c8ed58554b886dbc2ea28888"
+    },
+    {
+      "candidate_id": "w2-f97ceb87809d54146afd2e53",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f97ceb87809d54146afd2e53/text_witness",
+      "excerpt_sha256": "cac48322263e8fa543b8905160ad8220c42939890f5f6b4ce2de81991ca661d6"
+    }
+  ]
+}

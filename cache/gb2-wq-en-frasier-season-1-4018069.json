@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-frasier-season-1-4018069",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4018069",
+    "title": "Frasier (season 1) — Wikiquote (en), oldid 4018069",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 4018069",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-de4dff2c89560acf281c910a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de4dff2c89560acf281c910a/text_witness",
+      "excerpt_sha256": "918b25e354ce877189bb3f0e5f33568d1f06b104f28de13a9dac04a4f9995ca1"
+    },
+    {
+      "candidate_id": "w2-42213f06dd4ef8a0585a7eef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42213f06dd4ef8a0585a7eef/text_witness",
+      "excerpt_sha256": "e41bcc073fafe1e3fddb69dee7f93db09227123adfb00d6e1a8a1e84e617b68d"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-ernest-shackleton-3903436",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3903436",
+    "title": "Ernest Shackleton — Wikiquote (en), oldid 3903436",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3903436",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bb9f3a111f2087e205ac33de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb9f3a111f2087e205ac33de/text_witness",
+      "excerpt_sha256": "60966df12072967be8f8e71bd8f6fe6c1962c174d9427b6d1a9dc5cedbb6c492"
+    },
+    {
+      "candidate_id": "w2-6e4b739d51ff4d82bc24f1aa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e4b739d51ff4d82bc24f1aa/text_witness",
+      "excerpt_sha256": "02cec2e0b1090e24527493e2d3f4d4b247be647033d1d3b5542c5007abf9705c"
+    }
+  ]
+}

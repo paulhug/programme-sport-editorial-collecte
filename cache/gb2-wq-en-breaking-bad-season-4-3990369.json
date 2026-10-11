@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-breaking-bad-season-4-3990369",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3990369",
+    "title": "Breaking Bad (season 4) — Wikiquote (en), oldid 3990369",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3990369",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-343fe352abf799aa14f98b31",
+      "excerpt_pointer": "data/candidates.jsonl#w2-343fe352abf799aa14f98b31/text_witness",
+      "excerpt_sha256": "0f4b9b0b4dfe1061bb2c1b2aa03b34919be8c5a698c75903c77e05efa637b9ed"
+    },
+    {
+      "candidate_id": "w2-7089413187c009154fe63b17",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7089413187c009154fe63b17/text_witness",
+      "excerpt_sha256": "3cf3db76a53d503dd2646f8d3cbccf2fab1acc4da57d9827ef54749d271f54eb"
+    }
+  ]
+}

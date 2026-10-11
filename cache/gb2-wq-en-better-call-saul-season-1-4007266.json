@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-better-call-saul-season-1-4007266",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4007266",
+    "title": "Better Call Saul (season 1) — Wikiquote (en), oldid 4007266",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 4007266",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9ecc6e2a2ebbb51ec0a35020",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ecc6e2a2ebbb51ec0a35020/text_witness",
+      "excerpt_sha256": "6f0b8cbef6018c5af992bad252d4dad6853896926af3d0809947c56b62262fa2"
+    },
+    {
+      "candidate_id": "w2-2f2a5b47fc23ae345a7efc72",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f2a5b47fc23ae345a7efc72/text_witness",
+      "excerpt_sha256": "4776d0bf0b5a4c41f5961b690791b74ee454be5b494b58a941c63aa3dfbe59c9"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-catch-22-3791053",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3791053",
+    "title": "Catch-22 — Wikiquote (en), oldid 3791053",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3791053",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cb9096dbcfd7af6159198a15",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb9096dbcfd7af6159198a15/text_witness",
+      "excerpt_sha256": "791350a0d54fe5d738d0b3ceb72daf44aaf29b25442b672fc65651dd28f263fe"
+    },
+    {
+      "candidate_id": "w2-508c9c8f5d123f08f9bcdb1b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-508c9c8f5d123f08f9bcdb1b/text_witness",
+      "excerpt_sha256": "e80aa851c093f5ec14c8ea63e9c168e980994bc1ee2468aa29fb1155eef87697"
+    }
+  ]
+}

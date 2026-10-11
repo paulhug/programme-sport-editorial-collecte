@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-nineteen-eighty-four-3949875",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3949875",
+    "title": "Nineteen Eighty-Four — Wikiquote (en), oldid 3949875",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3949875",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3336130f4a22b651268d3848",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3336130f4a22b651268d3848/text_witness",
+      "excerpt_sha256": "84441087e2720b6dab897006cb86e6012af137fcdc33d5945171e348b3433b9d"
+    }
+  ]
+}

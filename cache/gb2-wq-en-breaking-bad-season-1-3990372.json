@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-breaking-bad-season-1-3990372",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3990372",
+    "title": "Breaking Bad (season 1) — Wikiquote (en), oldid 3990372",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3990372",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33e7081ba99986f5d205239b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33e7081ba99986f5d205239b/text_witness",
+      "excerpt_sha256": "29015d439b0545ce3caa5c05f4d002fa56fece9af84d243ca43c470d1d3f8ba3"
+    },
+    {
+      "candidate_id": "w2-ec2a4a9bdaa6a08199c79580",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec2a4a9bdaa6a08199c79580/text_witness",
+      "excerpt_sha256": "dee2434cd97200f3ff983af846a0e4a3b07346a684565295b592624d822f6dc0"
+    }
+  ]
+}

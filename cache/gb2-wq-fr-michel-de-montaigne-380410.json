@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-fr-michel-de-montaigne-380410",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=380410",
+    "title": "Michel de Montaigne — Wikiquote (fr), oldid 380410",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 380410",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a9e0ded7df66543f38a46f36",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a9e0ded7df66543f38a46f36/text_witness",
+      "excerpt_sha256": "25c1440bce11da3aaa3ecf73d6d1bbdd6b6564748201b4dc3988629a9cb72eae"
+    },
+    {
+      "candidate_id": "w2-dd7d84e7dd98fbd8368e80da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd7d84e7dd98fbd8368e80da/text_witness",
+      "excerpt_sha256": "df593e62219d12ee15eeef8b1bf22376e1f4544c63d0ea140dc0524550cc39f2"
+    }
+  ]
+}

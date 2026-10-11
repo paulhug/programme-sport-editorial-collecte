@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-twin-peaks-3844107",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3844107",
+    "title": "Twin Peaks — Wikiquote (en), oldid 3844107",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3844107",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7cd565ee2f91974456d0dd98",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7cd565ee2f91974456d0dd98/text_witness",
+      "excerpt_sha256": "d27e9c0ac18a536cdf60ed4c217d2f1e88535497a3edacacf7188ef5e4504146"
+    },
+    {
+      "candidate_id": "w2-07679d7f6562dd8d8f02df83",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07679d7f6562dd8d8f02df83/text_witness",
+      "excerpt_sha256": "8bdc0bb5696eee6f68d2cbb97d2091c56519eb4936de37260312834f4e32e242"
+    }
+  ]
+}

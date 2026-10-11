@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-avatar-the-last-airbender-season-1-3876615",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3876615",
+    "title": "Avatar: The Last Airbender (season 1) — Wikiquote (en), oldid 3876615",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3876615",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-03e7efc3b29f3443e0306d86",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03e7efc3b29f3443e0306d86/text_witness",
+      "excerpt_sha256": "88fb0cc747adb0fa478b7455c41ba784b49ba2a9361fa83fdd0f76291348c1a9"
+    },
+    {
+      "candidate_id": "w2-e63b92f7807098c900aa15c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e63b92f7807098c900aa15c9/text_witness",
+      "excerpt_sha256": "a7f7f3a98013a42b0cf088cb5f3a00a6d81c3892a504fb3c7ce3ddae631d9b8d"
+    }
+  ]
+}

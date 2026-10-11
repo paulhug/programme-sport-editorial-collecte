@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-m-a-s-h-season-1-3951786",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3951786",
+    "title": "M*A*S*H (season 1) — Wikiquote (en), oldid 3951786",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3951786",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1f427da49ec01e96b38039fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f427da49ec01e96b38039fa/text_witness",
+      "excerpt_sha256": "9461cf6cb931c4e81fe985e13b9b73b96d479bf600cf28e443d95364facb64b8"
+    },
+    {
+      "candidate_id": "w2-376d9b426558e4f8b09f2336",
+      "excerpt_pointer": "data/candidates.jsonl#w2-376d9b426558e4f8b09f2336/text_witness",
+      "excerpt_sha256": "48ccd08121d9194c74cb15388359323fef48dbcb403349ad62f27b7cba50b985"
+    }
+  ]
+}

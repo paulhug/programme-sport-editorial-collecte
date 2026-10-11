@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-fr-gustave-flaubert-376059",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=376059",
+    "title": "Gustave Flaubert — Wikiquote (fr), oldid 376059",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 376059",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ffd0c10d43184e1d31e1ee44",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffd0c10d43184e1d31e1ee44/text_witness",
+      "excerpt_sha256": "8fe91d2c5f089a6514ea1f94d3d807d96b9a814680b73113ea8ce2ca3a83c828"
+    },
+    {
+      "candidate_id": "w2-06296e111c83f0bad50e5257",
+      "excerpt_pointer": "data/candidates.jsonl#w2-06296e111c83f0bad50e5257/text_witness",
+      "excerpt_sha256": "c42f2feeb8f04b3a755ea10b9eaf2a360d4283dd96fc5ed14f96b3b74bff209c"
+    }
+  ]
+}

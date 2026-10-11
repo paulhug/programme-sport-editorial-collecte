@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-marcus-aurelius-3978952",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3978952",
+    "title": "Marcus Aurelius — Wikiquote (en), oldid 3978952",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3978952",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-53d9d2f845f1d8ce8c6ed551",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53d9d2f845f1d8ce8c6ed551/text_witness",
+      "excerpt_sha256": "99be421bb4a402716aacbc644118e1fc253fbd97cb35a8d5e34a5682b2c3c027"
+    },
+    {
+      "candidate_id": "w2-4b351c54666ca3b07c7d48b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b351c54666ca3b07c7d48b7/text_witness",
+      "excerpt_sha256": "35af8d5e4fd49a555f5093d6d73e00306e1667363df0b2ef224369a77d9dfc62"
+    }
+  ]
+}

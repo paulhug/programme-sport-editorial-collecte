@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-epictetus-3942092",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3942092",
+    "title": "Epictetus — Wikiquote (en), oldid 3942092",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3942092",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-704d06b5a5273d8ee6d056d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-704d06b5a5273d8ee6d056d7/text_witness",
+      "excerpt_sha256": "37088a93ece1ecd819a5a3485cc4ac72e3c0866bd5f7fa67c905f4945208915d"
+    },
+    {
+      "candidate_id": "w2-990d0a76f377a8a7dc9bafe1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-990d0a76f377a8a7dc9bafe1/text_witness",
+      "excerpt_sha256": "d08bdaad15d3e4cab55d1ee37f43a17068702b1f9f6de35a19c98dbeb9468a8b"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-the-prisoner-3816970",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3816970",
+    "title": "The Prisoner — Wikiquote (en), oldid 3816970",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3816970",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7d16848f76639c5849794288",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7d16848f76639c5849794288/text_witness",
+      "excerpt_sha256": "961c2dfcd59763040194fc4aacc535d00eac02dd8f83d89534033e15d3b34cd7"
+    },
+    {
+      "candidate_id": "w2-91e72694d9773cb6f3b865dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-91e72694d9773cb6f3b865dc/text_witness",
+      "excerpt_sha256": "be6a1a3bf689ab42643f2fbeea3f5f1ca3b26ba447bc57319459805a1b070661"
+    }
+  ]
+}

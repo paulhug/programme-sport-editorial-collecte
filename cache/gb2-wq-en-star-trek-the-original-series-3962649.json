@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-star-trek-the-original-series-3962649",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3962649",
+    "title": "Star Trek: The Original Series — Wikiquote (en), oldid 3962649",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3962649",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7b304394db5f80b9e00a4eec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b304394db5f80b9e00a4eec/text_witness",
+      "excerpt_sha256": "ba13aa37f8304541e4cbefe0f733483ba6d197da16b1ebffbd0860b905dbc49f"
+    },
+    {
+      "candidate_id": "w2-0e1c55a034cc6dfab0336a0b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e1c55a034cc6dfab0336a0b/text_witness",
+      "excerpt_sha256": "e50a5bd38020fa55867b77c3a179b0daf6359135ab2500c8ab05e189ce2dfc0e"
+    }
+  ]
+}

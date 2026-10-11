@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-slaughterhouse-five-3732011",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3732011",
+    "title": "Slaughterhouse-Five — Wikiquote (en), oldid 3732011",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3732011",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5ff74832c9b16a9c3d8a30eb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ff74832c9b16a9c3d8a30eb/text_witness",
+      "excerpt_sha256": "3aef44c8745a9109f4344fdf2d8ac1b6bedd3b32d318a70f4aa652ce5e09ba27"
+    },
+    {
+      "candidate_id": "w2-3b65dee067a4a48bc06a156a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b65dee067a4a48bc06a156a/text_witness",
+      "excerpt_sha256": "53a0159e9522e907a1d430edff448ee01063f56d1595d505bea62114b5de3653"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-the-twilight-zone-1959-tv-series-3977064",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3977064",
+    "title": "The Twilight Zone (1959 TV series) — Wikiquote (en), oldid 3977064",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3977064",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-784883f8fc4ae12b6ed961a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-784883f8fc4ae12b6ed961a3/text_witness",
+      "excerpt_sha256": "e883048571049bb8ca512c8038b4655b6e33e80ba83ebf90b2fe5330404f1f49"
+    },
+    {
+      "candidate_id": "w2-ee38a5ab2732bd4e3bdfc946",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ee38a5ab2732bd4e3bdfc946/text_witness",
+      "excerpt_sha256": "cbeb7c37b40aacc132bd4aadd324c95578717d015c132d262c3f289599017c3d"
+    }
+  ]
+}

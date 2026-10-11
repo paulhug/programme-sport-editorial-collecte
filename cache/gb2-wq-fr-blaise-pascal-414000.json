@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-fr-blaise-pascal-414000",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=414000",
+    "title": "Blaise Pascal — Wikiquote (fr), oldid 414000",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 414000",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5cbd54a5262cf54876733083",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5cbd54a5262cf54876733083/text_witness",
+      "excerpt_sha256": "62fd1f33ddcea31cf47cf5c4382473bcef180ca5a7376ec75d81b31aa1019558"
+    }
+  ]
+}

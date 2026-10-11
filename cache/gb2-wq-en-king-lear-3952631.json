@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-king-lear-3952631",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3952631",
+    "title": "King Lear — Wikiquote (en), oldid 3952631",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3952631",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-92f6e3d6e561b57c250e0bc5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-92f6e3d6e561b57c250e0bc5/text_witness",
+      "excerpt_sha256": "1193c516d4124b8717dfdf1ce84dcc0f7a41c5e118fcf7f485979233f41c074e"
+    },
+    {
+      "candidate_id": "w2-4f8138921324ea168f79bdcd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f8138921324ea168f79bdcd/text_witness",
+      "excerpt_sha256": "6c62179f92341e3d8c62129e510562f694f727c85ea5d5b7c0f3d969a3b18dc4"
+    }
+  ]
+}

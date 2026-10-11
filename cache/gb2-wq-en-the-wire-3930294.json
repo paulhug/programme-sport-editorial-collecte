@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-the-wire-3930294",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3930294",
+    "title": "The Wire — Wikiquote (en), oldid 3930294",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3930294",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a41ee64a7b0beed6314ad9a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a41ee64a7b0beed6314ad9a7/text_witness",
+      "excerpt_sha256": "04069439867fb31492bfdf6db0afe09be51d04388a42de12319ebfde2613c9c9"
+    },
+    {
+      "candidate_id": "w2-b0db5e8c5b579f93b8174e5d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b0db5e8c5b579f93b8174e5d/text_witness",
+      "excerpt_sha256": "71ae217de5df861b5173e3618369fc54e952822ce49125c2647c98b4f6c98754"
+    }
+  ]
+}

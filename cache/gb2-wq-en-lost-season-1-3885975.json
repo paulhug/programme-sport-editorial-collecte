@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-lost-season-1-3885975",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3885975",
+    "title": "Lost (season 1) — Wikiquote (en), oldid 3885975",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3885975",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-38ee989cf9b81d0c74d8b6d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38ee989cf9b81d0c74d8b6d9/text_witness",
+      "excerpt_sha256": "2d72c929592d14715283980119a3439b47e6e8b94a12edce86522f8f9b78a873"
+    },
+    {
+      "candidate_id": "w2-9d86ff0f92ef61a4ff6cb225",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d86ff0f92ef61a4ff6cb225/text_witness",
+      "excerpt_sha256": "c479305470253954b46295f626c3a4eff892c356e5b8aab939ef54fc18c579a7"
+    }
+  ]
+}

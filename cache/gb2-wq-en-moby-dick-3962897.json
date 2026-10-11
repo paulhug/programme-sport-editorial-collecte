@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-moby-dick-3962897",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3962897",
+    "title": "Moby-Dick — Wikiquote (en), oldid 3962897",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3962897",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d15a5ca1188f33be2e8057c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d15a5ca1188f33be2e8057c1/text_witness",
+      "excerpt_sha256": "e58b6c439d838b8bfa2eeb76ca694f0196613646514a921cec7f77de39eff039"
+    },
+    {
+      "candidate_id": "w2-e9b125d5554748a2543d4bce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e9b125d5554748a2543d4bce/text_witness",
+      "excerpt_sha256": "ed26b64f24e36664c1fa8a1fe6ee14d848fd654eb75d6421fb663ec89c71bd99"
+    }
+  ]
+}

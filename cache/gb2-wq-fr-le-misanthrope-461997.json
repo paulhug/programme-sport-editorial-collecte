@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-fr-le-misanthrope-461997",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=461997",
+    "title": "Le Misanthrope — Wikiquote (fr), oldid 461997",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 461997",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9003"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c10ba1c649e75fe640b1e9f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c10ba1c649e75fe640b1e9f4/text_witness",
+      "excerpt_sha256": "16bc9d0c869c00bf9eb89c6345f462a6fc9328bc8192c4a2da5e82baa42bce9b"
+    }
+  ]
+}

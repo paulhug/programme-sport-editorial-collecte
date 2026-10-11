@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-columbo-3915009",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3915009",
+    "title": "Columbo — Wikiquote (en), oldid 3915009",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3915009",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9002"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-375a997059eee24018e9d186",
+      "excerpt_pointer": "data/candidates.jsonl#w2-375a997059eee24018e9d186/text_witness",
+      "excerpt_sha256": "24eec05f417a43c488deb8dfffde57e587f9160edce27855b90f258b2d2855fd"
+    },
+    {
+      "candidate_id": "w2-6ad3a2342bc3ea6adff8e8bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ad3a2342bc3ea6adff8e8bc/text_witness",
+      "excerpt_sha256": "838926ccca43d9c9dd1cc04738e82e08e8c2cfa126d737a505acd89f53d83ec4"
+    }
+  ]
+}
