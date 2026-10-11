@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "naked-abrahams-2024",
+    "url": "https://www.thenakedscientists.com/articles/interviews/marc-abrahams-how-ig-nobel-prize-was-founded",
+    "title": "Marc Abrahams: How the Ig Nobel Prize was founded",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:38:56.508683Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1265view1",
+    "note": "Chris Smith, Titans of Science, 31 décembre 2024 ; transcription officielle."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-07193b83d5bc9c7b8844ec2e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07193b83d5bc9c7b8844ec2e/text_witness",
+      "excerpt_sha256": "c93d2bca804252a9c48eff3d65a923533d3307e48086d5395fe116bffc04db1a"
+    },
+    {
+      "candidate_id": "w2-2d0a85e11dfd240ce5bb3b36",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d0a85e11dfd240ce5bb3b36/text_witness",
+      "excerpt_sha256": "e94f93e07a3e73aa40308a98da85ca06e0cfe51c6f3c185517ffa6351ca04532"
+    }
+  ]
+}

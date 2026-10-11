@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "katsura-sunshine-tdf-2020",
+    "url": "https://www.tdf.org/on-stage/tdf-stages/An-Unlikely-Master-of-an-Ancient-Japanese-Art-Form/",
+    "title": "Janice C. Simpson — Katsura Sunshine, TDF, 9 janvier 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:44:12.803907Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1276view1",
+    "note": "Propos recueillis dans un portrait-entretien ; aucune représentation visionnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e4479cdd71ae8c76a012d82",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e4479cdd71ae8c76a012d82/text_witness",
+      "excerpt_sha256": "8316041ed6d11a364f22e9fd53db3610cefa3dffa42a35fa38bed00aeb084b73"
+    },
+    {
+      "candidate_id": "w2-ca0d131a5708233ec7c04625",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca0d131a5708233ec7c04625/text_witness",
+      "excerpt_sha256": "f4d2d607795369e689ba0e514f1b7dc6113e8cece8367b9712242c9c1af7a2e6"
+    }
+  ]
+}

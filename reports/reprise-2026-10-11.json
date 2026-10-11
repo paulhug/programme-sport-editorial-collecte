@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T04:32:31.573289+00:00",
+  "checked_at": "2026-10-11T04:44:15.196305+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2156,
-  "new_candidates": 1188,
+  "candidates": 2195,
+  "new_candidates": 1227,
   "lots_added": [
     "160",
     "161",
@@ -353,17 +353,35 @@
     "505",
     "506",
     "507",
-    "508"
+    "508",
+    "509",
+    "510",
+    "511",
+    "512",
+    "513",
+    "514",
+    "515",
+    "516",
+    "517",
+    "518",
+    "519",
+    "520",
+    "521",
+    "522",
+    "523",
+    "524",
+    "525",
+    "526"
   ],
-  "next_lot": "509",
-  "opened_text_proofs": 2154,
-  "opened_primary_text_proofs": 1071,
-  "opened_secondary_text_proofs": 1083,
-  "distinct_source_urls": 976,
+  "next_lot": "527",
+  "opened_text_proofs": 2193,
+  "opened_primary_text_proofs": 1107,
+  "opened_secondary_text_proofs": 1086,
+  "distinct_source_urls": 994,
   "rejected_duplicates": 47,
   "new_rejected_duplicates": 11,
   "verification_levels": {
-    "opened_text_match": 2154,
+    "opened_text_match": 2193,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -862,6 +880,30 @@
       "retrieval_ref": "turn1236view1",
       "result": "502 Bad Gateway",
       "action": "Source différée, aucune citation ingérée ; pas de tentative de contournement."
+    },
+    {
+      "url": "https://outerwilds.fandom.com/wiki/Riebeck",
+      "retrieval_ref": "turn1250view0",
+      "result": "402 Payment Required",
+      "action": "Source différée sans ingestion de résultat de recherche ni recours à un miroir."
+    },
+    {
+      "url": "https://bugsnax.fandom.com/wiki/Snorpy_Fizzlebean",
+      "retrieval_ref": "turn1250view1",
+      "result": "402 Payment Required",
+      "action": "Source différée sans ingestion de résultat de recherche ni recours à un miroir."
+    },
+    {
+      "url": "https://cinelog.fr/fiche.php?alias=la_tour_montparnasse_infernale",
+      "retrieval_ref": "turn1262view0",
+      "result": "400 Timeout fetching",
+      "action": "Piste différée sans citation ingérée."
+    },
+    {
+      "url": "https://cinenode.com/film/3648/la-tour-montparnasse-infernale/repliques",
+      "retrieval_ref": "turn1263view0",
+      "result": "403 Forbidden",
+      "action": "Piste différée sans citation ingérée."
     }
   ],
   "source_decisions": [

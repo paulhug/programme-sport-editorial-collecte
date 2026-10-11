@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "ziwe-wgaeast-onwriting-86",
+    "url": "https://www.wgaeast.org/onwriting/episode-86-ziwe-ziwe/",
+    "title": "OnWriting — épisode 86, Ziwe, transcription Writers Guild of America East",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:44:09.573527Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1275view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-660f66f3a3a4830f36e44d96",
+      "excerpt_pointer": "data/candidates.jsonl#w2-660f66f3a3a4830f36e44d96/text_witness",
+      "excerpt_sha256": "659b2ea1042fc1216937fb56dccf7b90e008b7664105c50cd87542ce89d273eb"
+    },
+    {
+      "candidate_id": "w2-2051901272b2a4711dba6716",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2051901272b2a4711dba6716/text_witness",
+      "excerpt_sha256": "2307d1893d2e8928441c05bd4109db3779457b43116be7e00022db494a1497f9"
+    },
+    {
+      "candidate_id": "w2-8769cc0afac3d57f79db0511",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8769cc0afac3d57f79db0511/text_witness",
+      "excerpt_sha256": "940931fe33c073afb7624f3de548538d01a0f942a39f9533080b0130e884d0dc"
+    }
+  ]
+}

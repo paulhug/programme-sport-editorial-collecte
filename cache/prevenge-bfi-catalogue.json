@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "prevenge-bfi-catalogue",
+    "url": "https://www.bfi.org.uk/film/13b3a1c4-44aa-5803-bd81-5b38a921e2e5/prevenge",
+    "title": "Prevenge (2016) — notice de programmation BFI",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:42:38.537694Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1269view2",
+    "note": "Citation publiée dans une notice de programmation ; attribution du locuteur non indiquée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c495e0601aee9728ef937ada",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c495e0601aee9728ef937ada/text_witness",
+      "excerpt_sha256": "4192161c7435bf0038154d15e60599f7a180db521ad8e4d97da8c0ba6dc98d0a"
+    }
+  ]
+}

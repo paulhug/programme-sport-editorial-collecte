@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "michaela-coel-bcg-2015",
+    "url": "https://www.comedy.co.uk/tv/chewing_gum/interviews/michaela_coel/",
+    "title": "Michaela Coel — entretien British Comedy Guide, 5 octobre 2015",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:44:11.161914Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1276view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7637ab87152230cd5be8ed3a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7637ab87152230cd5be8ed3a/text_witness",
+      "excerpt_sha256": "141e1cdb021f515f80c4f4703cea7a224429af82a38f7eda83008b611c39b3c6"
+    },
+    {
+      "candidate_id": "w2-f57a98ace84c9132441c93ad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f57a98ace84c9132441c93ad/text_witness",
+      "excerpt_sha256": "24a5835b519fec0b509aa75bbf0b9a2712ff9f2112995f89f976969a76f534ae"
+    }
+  ]
+}

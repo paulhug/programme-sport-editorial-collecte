@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "freshair-conchords-2007",
+    "url": "https://freshairarchive.org/segments/conchords-music-comedy-clueless-kiwis",
+    "title": "'Conchords': Music, Comedy, Clueless Kiwis",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:36:38.359530Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1251view0",
+    "note": "Transcription de Fresh Air ; première diffusion 14 juin 2007, rediffusion 9 novembre 2007. Texte non garanti comme identique au son."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a4c35f2693b9725f47011329",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4c35f2693b9725f47011329/text_witness",
+      "excerpt_sha256": "4403428f07c35b04e2d8cc74067ec5eb18ea20f579bd6ee6097387c6b3d5c145"
+    },
+    {
+      "candidate_id": "w2-2ada3705b8ae9f021b3d3fda",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ada3705b8ae9f021b3d3fda/text_witness",
+      "excerpt_sha256": "b4a5690b90dd2d44be5e17ff78b2a6155801db378b23553f9b3997fe3e20e099"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "tomm-moore-skwigly-2015",
+    "url": "https://www.skwigly.co.uk/tomm-moore/",
+    "title": "Julia Young — entretien Tomm Moore, Skwigly, 8 juillet 2015",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:42:35.251733Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1269view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-118e3e1c6d9f1ef3a8a4de92",
+      "excerpt_pointer": "data/candidates.jsonl#w2-118e3e1c6d9f1ef3a8a4de92/text_witness",
+      "excerpt_sha256": "07cf4884aaf5083c48f07a64a0e1d9d156d91e1f7da7510ce4917b340b1ceb9c"
+    },
+    {
+      "candidate_id": "w2-9e75c96957e5ac2b7d8311da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9e75c96957e5ac2b7d8311da/text_witness",
+      "excerpt_sha256": "2e96442f9bdd15208a00c897fc24450bb9e99881bc1513f76a8596f7a940143e"
+    }
+  ]
+}

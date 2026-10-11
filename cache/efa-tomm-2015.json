@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "efa-tomm-2015",
+    "url": "https://www.europeanfilmawards.eu/song-of-the-sea/",
+    "title": "Interview with Tomm Moore, nominated for Song of the Sea",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:37:21.985676Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1259view0",
+    "note": "European Film Academy, 2 décembre 2015."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6e0d0bb87ed9732cef350d82",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e0d0bb87ed9732cef350d82/text_witness",
+      "excerpt_sha256": "88b46c26dfcbd1f1ebc79936da6731474c54b0cdeb0e27379839ce45cd6af368"
+    },
+    {
+      "candidate_id": "w2-0a6257154245a2ab57c4ebf5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0a6257154245a2ab57c4ebf5/text_witness",
+      "excerpt_sha256": "9d9e2475240b6b2237406a90c482d9dff7e3dc85cbb842c30d443abc1682afd6"
+    }
+  ]
+}

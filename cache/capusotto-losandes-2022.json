@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "capusotto-losandes-2022",
+    "url": "https://www.losandes.com.ar/estilo/diego-capusotto-la-risa-colectiva-es-mas-interesante-que-estar-con-el-telefono-viendo-noticias",
+    "title": "Diego Capusotto — entretien Los Andes, 21 juillet 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:42:03.546662Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1267view0",
+    "note": "Entretien écrit consulté ; aucune prestation audiovisuelle visionnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-938975935e72e296ce16bfac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-938975935e72e296ce16bfac/text_witness",
+      "excerpt_sha256": "fef0b5c952c450b13df8aee99426b7c95d48ddfcb3867633fd28bc45febd8c19"
+    },
+    {
+      "candidate_id": "w2-572985b967a60936ac56066f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-572985b967a60936ac56066f/text_witness",
+      "excerpt_sha256": "36d55403f42a61526afa829cb00c36fb8fbc3168d93566937d49777378e7e05f"
+    }
+  ]
+}

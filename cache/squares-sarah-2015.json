@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "squares-sarah-2015",
+    "url": "https://www.thingsinsquares.com/blog/sarahs-scribbles-interviews-with-webcomic-artists/",
+    "title": "Sarah’s Scribbles: Interview with Sarah Andersen",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:34:35.702338Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1247view0",
+    "note": "Entretien écrit, 22 octobre 2015 ; réponses à des scénarios fantaisistes."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5796be1504cd1929b8afc57c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5796be1504cd1929b8afc57c/text_witness",
+      "excerpt_sha256": "f3264a47b1ba2dbbec6a86a210f117e97d556a5f472d0cb7475a2df8deb200f0"
+    },
+    {
+      "candidate_id": "w2-3a30fa35b9b762b568f7ba75",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3a30fa35b9b762b568f7ba75/text_witness",
+      "excerpt_sha256": "ed281710359ae56af6392c89253de08d165ac7d6ffcc8a2a60a17d89bcf4216f"
+    }
+  ]
+}

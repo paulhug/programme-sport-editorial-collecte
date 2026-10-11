@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "alice-lowe-bfi-prevenge-2017",
+    "url": "https://www.bfi.org.uk/interviews/kubrick-kate-bush-alice-lowe-influences-prevenge",
+    "title": "Nikki Baughan — Alice Lowe et les influences de Prevenge, BFI, 2 février 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:42:36.832200Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1269view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-abdd6e12256e7806d2e9ebaa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abdd6e12256e7806d2e9ebaa/text_witness",
+      "excerpt_sha256": "3a8398bf4d49749fe0acbacdc95dc10ba2f6b442c74809481a248bb825dd1efe"
+    },
+    {
+      "candidate_id": "w2-a95f932757c830a9adba81ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a95f932757c830a9adba81ce/text_witness",
+      "excerpt_sha256": "bacb20fc520825fbbb699d61b8f66a8dfb263ef3d053cd804724f4a8bfaa3771"
+    }
+  ]
+}

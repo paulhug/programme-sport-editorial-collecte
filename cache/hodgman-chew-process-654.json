@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "hodgman-chew-process-654",
+    "url": "https://maximumfun.org/transcripts/judge-john-hodgman/transcript-judge-john-hodgman-ep-654-chew-process/",
+    "title": "Judge John Hodgman — épisode 654, Chew Process, transcription officielle",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:43:28.570585Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1273view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9667724ad7511eec83c5eeb0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9667724ad7511eec83c5eeb0/text_witness",
+      "excerpt_sha256": "68eeac35d9c0a5f940c137c80ec636ae1c2d3f7ccf1a9ae7b5db5c0795f69e62"
+    },
+    {
+      "candidate_id": "w2-799326af7ffa64509ad70f58",
+      "excerpt_pointer": "data/candidates.jsonl#w2-799326af7ffa64509ad70f58/text_witness",
+      "excerpt_sha256": "1c6f49e91f57821078c5e99cce5d0804c2ed271024b0a94e58d29cd8bf237866"
+    }
+  ]
+}

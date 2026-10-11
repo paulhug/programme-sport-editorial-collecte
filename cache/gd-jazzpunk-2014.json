@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "gd-jazzpunk-2014",
+    "url": "https://www.gamedeveloper.com/audio/road-to-the-igf-necrophone-games-i-jazzpunk-i-",
+    "title": "Road to the IGF: Necrophone Games’ Jazzpunk",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:38:03.499836Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1262view1",
+    "note": "Entretien avec Luis Hernandez par Kris Graft, 28 février 2014."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b06e23bfe85a36c6cc9f9647",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b06e23bfe85a36c6cc9f9647/text_witness",
+      "excerpt_sha256": "5c9305e263ba264ef5091e69f0da60f169b44ec599cc73cd152abb932cfc0253"
+    },
+    {
+      "candidate_id": "w2-71537fe3c92eee52ba12cea6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71537fe3c92eee52ba12cea6/text_witness",
+      "excerpt_sha256": "c9fef7c2301d0c1a62a6390bb1eb932a77119637672988e0c807a35d4fcb8b17"
+    }
+  ]
+}

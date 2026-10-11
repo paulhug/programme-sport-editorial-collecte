@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "ifc-fraserpryce-transcript",
+    "url": "https://www.ifc.org/en/podcasts/creative-development/2025/shelly-ann-fraser-pryce-on-inspiring-the-next-generation",
+    "title": "Passing the Baton — Creative Development with IFC",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:34:55.906134Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1248view0",
+    "note": "Transcription officielle, saison 6 épisode 2 ; l’année 2025 figure dans l’URL, sans date explicite de l’enregistrement sur la page."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-91cd1c868f84d9592293ca1f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-91cd1c868f84d9592293ca1f/text_witness",
+      "excerpt_sha256": "332e1f3251c28307d9eb24d4b5a63e65fbe4ef31e31383dfefb975a3c2b7d4c1"
+    },
+    {
+      "candidate_id": "w2-927fc1bab08191f250041648",
+      "excerpt_pointer": "data/candidates.jsonl#w2-927fc1bab08191f250041648/text_witness",
+      "excerpt_sha256": "7cef4fe4680d31225cab21ba0d203be8d3046b31ff43a864c1c7f361365a35de"
+    },
+    {
+      "candidate_id": "w2-1babda0acfd4309879c2c8db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1babda0acfd4309879c2c8db/text_witness",
+      "excerpt_sha256": "49b7ea11aa3692baf51839b3df023cfc4b93fb0dd5d69c2686398550f721e35d"
+    }
+  ]
+}
