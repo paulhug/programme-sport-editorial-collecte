@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-ice-age-2002-film--4032660",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4032660",
+    "title": "Ice Age (2002 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:25:00Z",
+    "revision": "oldid 4032660",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot770"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-81f389e0ee6ed6510e1597fb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-81f389e0ee6ed6510e1597fb/text_witness",
+      "excerpt_sha256": "20c6dd07973b1dc57127a27bfaf51ac80742158f2b5d34f1b2127fa5f8dd4d14"
+    },
+    {
+      "candidate_id": "w2-69bbbbfad8e16e352de1f757",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69bbbbfad8e16e352de1f757/text_witness",
+      "excerpt_sha256": "cb2e26c343ce59bfe0c7ec05ff4f3f7ea0671078892547fc5fc5869f1457baa1"
+    }
+  ]
+}

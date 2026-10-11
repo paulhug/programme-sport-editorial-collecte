@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-south-park-3990357",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3990357",
+    "title": "South Park",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:25:00Z",
+    "revision": "oldid 3990357",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot770"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ded2a8fdb42901735754ef1b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ded2a8fdb42901735754ef1b/text_witness",
+      "excerpt_sha256": "4090cb6bbf36973728b547f68b91e826cd3aab760fa587ca1b4ec91f14fbd9f1"
+    }
+  ]
+}

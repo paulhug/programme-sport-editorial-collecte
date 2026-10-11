@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-the-incredibles-4031042",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4031042",
+    "title": "The Incredibles",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:25:00Z",
+    "revision": "oldid 4031042",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot770"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3e90c9479615aaa9a2f10042",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3e90c9479615aaa9a2f10042/text_witness",
+      "excerpt_sha256": "f68db538003f54520ede636edf589ed03e9d0bebe838b44f9316d5a4a4d7c007"
+    }
+  ]
+}

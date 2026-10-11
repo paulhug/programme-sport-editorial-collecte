@@ -107,6 +107,9 @@ Lot 768 : 10 citations, 4 sources nouvelles, 1 rejet officiel. *Le Gendarme de S
 
 Lot 769 : 14 citations, 8 sources nouvelles, 0 rejet. *Toy Story* (21), *There Will Be Blood* (15), *The Truman Show* (16), *Eternal Sunshine* (17), *Despicable Me* (13), *Ratatouille* (10), *Coco* (10), *Le Château ambulant* (10, anglais de la section film 2004, pas le roman). « I have a competition in me » déjà à l’index. Traductions de travail. `verify` : 3 023. Tests : 18, OK. Prochain lot : 770.
 
+Lot 770 : 8 citations, 6 sources nouvelles, 0 rejet. *The Incredibles* (3, « NO CAPES! » et « I never look back » déjà à l’index), *Ice Age* (18), *Forrest Gump* (18, la page écrit « was »), *The Nightmare Before Christmas* (11), *South Park* (6), *Avatar* (21). Traductions de travail. `verify` : 3 031. Tests : 18, OK. Prochain lot : 771.
+
+
 
 
 

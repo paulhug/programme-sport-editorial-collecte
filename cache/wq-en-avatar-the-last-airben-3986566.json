@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-avatar-the-last-airben-3986566",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3986566",
+    "title": "Avatar: The Last Airbender",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:25:00Z",
+    "revision": "oldid 3986566",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot770"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3a0e777e14ecb3096eb8c024",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3a0e777e14ecb3096eb8c024/text_witness",
+      "excerpt_sha256": "5700806df1f8986ef4ec7bbcff13247e84f7fe1dfc7acc5a8e269dfcda053d8d"
+    }
+  ]
+}
