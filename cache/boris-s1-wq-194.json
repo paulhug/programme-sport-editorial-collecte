@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "boris-s1-wq-194",
+    "url": "https://it.wikiquote.org/wiki/Boris_(prima_stagione)",
+    "title": "Boris, saison 1 — Wikiquote italien",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:34:01.083624Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn692view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-237e22a620d5bb30aa18d213",
+      "excerpt_pointer": "data/candidates.jsonl#w2-237e22a620d5bb30aa18d213/text_witness",
+      "excerpt_sha256": "0e99813a41c53f880bad61d6bf16aa132c970c91e44645b48308547c5734d829"
+    },
+    {
+      "candidate_id": "w2-028c5062de8bd3a69d0d8ca7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-028c5062de8bd3a69d0d8ca7/text_witness",
+      "excerpt_sha256": "9663a975df82d4ff2e65f03c1fb4fd2b36ff57aff889731847230958aab2db64"
+    },
+    {
+      "candidate_id": "w2-e90fa2e3cc6feac9354b7d82",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e90fa2e3cc6feac9354b7d82/text_witness",
+      "excerpt_sha256": "d3fdebab01f3c04b4f40d6e1da9c9ae17eb27a253c020c7bf3d5417ab24ad97a"
+    }
+  ]
+}

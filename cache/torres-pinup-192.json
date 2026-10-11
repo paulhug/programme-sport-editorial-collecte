@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "torres-pinup-192",
+    "url": "https://www.pinupmagazine.org/articles/julio-torres-interview",
+    "title": "Julio Torres — Space Prince, entretien Ryan Treat Miller, PIN–UP",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:32:52.525895Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn685view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f278c139ce7c34dbd9ca24c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f278c139ce7c34dbd9ca24c9/text_witness",
+      "excerpt_sha256": "3fe01ad405a9e657a86c5322e328de520149f622863f48181629c64e42f77f43"
+    },
+    {
+      "candidate_id": "w2-22a6b12755a438fac8ae1e2e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22a6b12755a438fac8ae1e2e/text_witness",
+      "excerpt_sha256": "1892dd3ecc8136e10a8136269cc44266cacbd48f18d44977a2f5f79b7ae19ec2"
+    },
+    {
+      "candidate_id": "w2-498d6b6f599cc18dc245a222",
+      "excerpt_pointer": "data/candidates.jsonl#w2-498d6b6f599cc18dc245a222/text_witness",
+      "excerpt_sha256": "49c999ff2060ae49e62481c492ac95fadf91a4c6d9362711210a667bad42ceb7"
+    }
+  ]
+}

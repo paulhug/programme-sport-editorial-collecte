@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "aghdashloo-beat-195",
+    "url": "https://www.comicsbeat.com/interview-the-expanses-shohreh-aghdashloo/",
+    "title": "Shohreh Aghdashloo — entretien Carolyn Hinds, The Beat, 15 janvier 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:34:36.532234Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn695view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7535f0bcd18d3d70f8288c70",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7535f0bcd18d3d70f8288c70/text_witness",
+      "excerpt_sha256": "e0ec83296582fd8fc8b703fb37287f1035e637336e18e32f68a3bf58b0a9c4ce"
+    },
+    {
+      "candidate_id": "w2-d8f21f176424fd99eefe7a14",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d8f21f176424fd99eefe7a14/text_witness",
+      "excerpt_sha256": "3dc9e1f1ee2fa9853eef98fc52e38e2f06994c5fce4f0baea9a56e06038dc174"
+    }
+  ]
+}

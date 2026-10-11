@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "bublik-ubitennis-191",
+    "url": "https://www.ubitennis.net/2018/02/ubitennis-exclusive-alexander-bublik/",
+    "title": "Alexander Bublik — entretien Jakub Bobro, Ubitennis, 22 février 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:32:18.024407Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn683view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f6995895c1e55656f567effa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f6995895c1e55656f567effa/text_witness",
+      "excerpt_sha256": "97c0b3beda26956941fb34911b4ef77ccfa215cfa2bb017eb0bdd06595253820"
+    },
+    {
+      "candidate_id": "w2-146185519327a8442e1694db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-146185519327a8442e1694db/text_witness",
+      "excerpt_sha256": "03ef34fa3ff47404745a6f689c10c6f2ede54d40e600e7192f50aca1584ee0c6"
+    },
+    {
+      "candidate_id": "w2-c296741ed3c3228cfe9495e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c296741ed3c3228cfe9495e5/text_witness",
+      "excerpt_sha256": "d5879c0978977358b50cbdbbe93cb3eb09541585d48c22874ea0ad9a747344aa"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "nastou-afrik-192",
+    "url": "https://www.afrik.com/etoiles-africaines-du-rire",
+    "title": "Nastou et Gohou — Étoiles africaines du rire, Afrik, 3 juin 2003",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:32:52.525887Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn685view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8d9bba0ed04da99b85457183",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d9bba0ed04da99b85457183/text_witness",
+      "excerpt_sha256": "c67c149ab11f7a14780787f3b94b0eca9ec35d908001f9811920503cea4d78e6"
+    },
+    {
+      "candidate_id": "w2-ef6c798e33e169bf612f4684",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ef6c798e33e169bf612f4684/text_witness",
+      "excerpt_sha256": "c0598fdd2f2234578ba8c6c1b1d297aa9b2ae1e90663238bd1a8333ad3eb9b21"
+    }
+  ]
+}

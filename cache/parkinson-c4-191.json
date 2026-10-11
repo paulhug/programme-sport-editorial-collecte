@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "parkinson-c4-191",
+    "url": "https://www.channel4.com/press/news/taskmaster-interview-katherine-parkinson",
+    "title": "Katherine Parkinson — entretien Taskmaster, Channel 4, 14 octobre 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:32:18.024367Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn682view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6a5c39f2d7889ae7d0caf236",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a5c39f2d7889ae7d0caf236/text_witness",
+      "excerpt_sha256": "b2f7fa5f60d1a1ead6664f7abb6e2f743c95f2686c2cf012ea2aca6174531200"
+    },
+    {
+      "candidate_id": "w2-cfe489b5f405cac663461d9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfe489b5f405cac663461d9b/text_witness",
+      "excerpt_sha256": "e5b7c91b2b3bc576b7f1d6741d85fb65dfc015e8ddd953f569625cfcb9d992b4"
+    },
+    {
+      "candidate_id": "w2-7d0e86d72692b4da3984366f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7d0e86d72692b4da3984366f/text_witness",
+      "excerpt_sha256": "3ea54245902a29d3ebc6f9d82bb806475ac49300313dfd5e4802028e96d3b637"
+    }
+  ]
+}

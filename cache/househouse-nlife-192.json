@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "househouse-nlife-192",
+    "url": "https://www.nintendolife.com/news/2019/09/feature_how_a_joke_hatched_gamings_most_horrible_goose",
+    "title": "Michael McMaster / House House — entretien Gavin Lane, Nintendo Life, 18 septembre 2019",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:32:52.525858Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn685view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3df11954ebf75aea9ec403a9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3df11954ebf75aea9ec403a9/text_witness",
+      "excerpt_sha256": "a4622dc5e660434768ce509bc24aaf84179fb83e0d96a10507294db496d1988e"
+    },
+    {
+      "candidate_id": "w2-e45793226209bd9b1464fe2e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e45793226209bd9b1464fe2e/text_witness",
+      "excerpt_sha256": "bbfe5fa443e9bbcc65e90af1603d0fc264640052dddc857d936d6f150b958f3d"
+    },
+    {
+      "candidate_id": "w2-8b426a3defa05b1036a9f34c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8b426a3defa05b1036a9f34c/text_witness",
+      "excerpt_sha256": "3c3003130d1805b2aa4e592b4d83d0b60f61c1b6bb3bdb99c7bd1a3954cec01f"
+    }
+  ]
+}

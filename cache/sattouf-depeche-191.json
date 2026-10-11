@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "sattouf-depeche-191",
+    "url": "https://www.ladepeche.fr/2024/10/24/riad-sattouf-jecris-des-bd-pour-les-gens-qui-nen-lisent-pas-12277440.php",
+    "title": "Riad Sattouf — entretien Yves Gabay, La Dépêche, 24 octobre 2024",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:32:18.024398Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn682view1",
+    "note": "Texte accessible dans la page consultée ; aucune procédure de contournement d’abonnement employée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dddaefad5e3631eb17aebfa6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dddaefad5e3631eb17aebfa6/text_witness",
+      "excerpt_sha256": "cc84ebbaa1799f19298eb243c400e36f47a471210476969cb813e60fc6e58559"
+    },
+    {
+      "candidate_id": "w2-74cfb27b550ffef986ee0e28",
+      "excerpt_pointer": "data/candidates.jsonl#w2-74cfb27b550ffef986ee0e28/text_witness",
+      "excerpt_sha256": "214a325992994abafe5e99542a382ed85d69f4d2396674034d8785270f72c435"
+    }
+  ]
+}

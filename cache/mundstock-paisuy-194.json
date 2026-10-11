@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "mundstock-paisuy-194",
+    "url": "https://www.elpais.com.uy/informacion/podriamos-ser-mas-populares-no-queremos",
+    "title": "Marcos Mundstock — entretien El País Uruguay, 17 janvier 2013",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:34:01.083662Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn692view1",
+    "note": "Article marqué abonnés mais texte rendu par consultation normale ; pas de contournement utilisé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cb0cf87a971054c51cf5a3cc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb0cf87a971054c51cf5a3cc/text_witness",
+      "excerpt_sha256": "50994ebd86d0e08592d8fcafb08fd139e097ade250528f92a9c9302f1c73eb41"
+    },
+    {
+      "candidate_id": "w2-7ee922833c9050ac8f68370c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ee922833c9050ac8f68370c/text_witness",
+      "excerpt_sha256": "34b578d2ea0a5f8390628c006ac79fcb0ac2d4c3a74b86be1898a63e3d9e034e"
+    }
+  ]
+}

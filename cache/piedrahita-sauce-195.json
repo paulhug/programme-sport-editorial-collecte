@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "piedrahita-sauce-195",
+    "url": "https://www.hotelsauce.com/zaragoza/entrevista-luis-piedrahita/",
+    "title": "Luis Piedrahita — entretien pour le blog Hotel Sauce",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:34:36.532223Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn694view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2279f083fb1172272f570985",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2279f083fb1172272f570985/text_witness",
+      "excerpt_sha256": "1ff064d2f57d7b605d1b01f74434f36373648e945d9243b1601bee1f4c84baf8"
+    },
+    {
+      "candidate_id": "w2-39449604f4ca281131841b87",
+      "excerpt_pointer": "data/candidates.jsonl#w2-39449604f4ca281131841b87/text_witness",
+      "excerpt_sha256": "f36435fda9709bce4832d37f653830ed582517af7866b32661f966dab01467a9"
+    },
+    {
+      "candidate_id": "w2-184aea938c3403ecf3de4948",
+      "excerpt_pointer": "data/candidates.jsonl#w2-184aea938c3403ecf3de4948/text_witness",
+      "excerpt_sha256": "fbc00df9ca8d21c7f83c65cc9b0cdc2a6d91d74e95383a7022fb6e78b9cad704"
+    }
+  ]
+}

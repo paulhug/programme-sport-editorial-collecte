@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "hotrod-wq-193",
+    "url": "https://en.wikiquote.org/wiki/Hot_Rod_(film)",
+    "title": "Hot Rod (2007) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:33:26.759040Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn689view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8aa7ba4f3be708922f9c6ef4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8aa7ba4f3be708922f9c6ef4/text_witness",
+      "excerpt_sha256": "383280498f9a5bea3f69e530f5e4e79675ca1676cf10b3a6f09a566f6402c91b"
+    },
+    {
+      "candidate_id": "w2-0adb81e02b46661e15095393",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0adb81e02b46661e15095393/text_witness",
+      "excerpt_sha256": "136e09589ae0166a32035cfc1feaa9a8f2f5fbac743fec45ec0c161a1bc25e4e"
+    },
+    {
+      "candidate_id": "w2-5bcd97e5cbdae4e6cc07b463",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5bcd97e5cbdae4e6cc07b463/text_witness",
+      "excerpt_sha256": "2733bd2daaa302cd16c798365f11a704c5ed416e48add7731330255adf09530a"
+    }
+  ]
+}
