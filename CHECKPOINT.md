@@ -127,6 +127,9 @@ Lot 778 : 8 citations, 4 sources nouvelles, 0 rejet. *The Wire* (24), *BoJack Ho
 
 Lot 779 : 9 citations, 4 sources nouvelles, 0 rejet. *Black Mirror* (22), *The Office* (4, légende, auteur non nommé), *The Mandalorian* (22, auteur non nommé), *The Last of Us* (16). « This is the Way » déjà à l’index. Traductions de travail. `verify` : 3 119. Tests : 18, OK. Prochain lot : 780.
 
+Lot 780 : 7 citations, 3 sources nouvelles, 0 rejet. *Severance* (21), *House of the Dragon* (23, auteur non nommé), *Arcane* (25, auteur non nommé). *Game of Thrones* et *No Country* ouverts : pas de répliques exploitables. Traductions de travail. `verify` : 3 126. Tests : 18, OK. Prochain lot : 781.
+
+
 
 
 

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-severance-tv-series--4015800",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4015800",
+    "title": "Severance (TV series)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:00:00Z",
+    "revision": "oldid 4015800",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot780"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-66a28e4a13bbc1d105bb631f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66a28e4a13bbc1d105bb631f/text_witness",
+      "excerpt_sha256": "046e30bb2103e206777051fe8b7e2224e325eb17650ab44524a411f522bc208b"
+    },
+    {
+      "candidate_id": "w2-ddbd5747cb753c6e3ff5021d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ddbd5747cb753c6e3ff5021d/text_witness",
+      "excerpt_sha256": "62e81d5ab9248462883f0dd6d9d5f897b19e117b0369c041f860e32f8928499e"
+    }
+  ]
+}

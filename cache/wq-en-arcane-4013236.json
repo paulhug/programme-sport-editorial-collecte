@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-arcane-4013236",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4013236",
+    "title": "Arcane",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:00:00Z",
+    "revision": "oldid 4013236",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot780"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f3790cdfa997f2dc292e90e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3790cdfa997f2dc292e90e2/text_witness",
+      "excerpt_sha256": "5941ea1b9d42f3339976cd51be075cd4a921dbf8c0e9105279fa5eac7c4820cd"
+    },
+    {
+      "candidate_id": "w2-b3a28d84c9d82023d4d93617",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3a28d84c9d82023d4d93617/text_witness",
+      "excerpt_sha256": "683109cb6372815636799e029e013ecd3b14419e17769ae1a7e92dbd1088a71b"
+    },
+    {
+      "candidate_id": "w2-1b6d65091b99088b36fad5e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1b6d65091b99088b36fad5e2/text_witness",
+      "excerpt_sha256": "dc896a2faedac6f97839198c925e951ff5ef56354b65005dccde1dee86aa7bce"
+    }
+  ]
+}

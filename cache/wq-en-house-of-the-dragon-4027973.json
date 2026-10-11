@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-house-of-the-dragon-4027973",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4027973",
+    "title": "House of the Dragon",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:00:00Z",
+    "revision": "oldid 4027973",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot780"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b20259d65560659a6eafe553",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b20259d65560659a6eafe553/text_witness",
+      "excerpt_sha256": "691d4b1db6c7d0ad8a5f339f6b88e1f4762509cd4b3dfbba99491f7c3b59f8f6"
+    },
+    {
+      "candidate_id": "w2-cc62a5d61d2ca72086280ef3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc62a5d61d2ca72086280ef3/text_witness",
+      "excerpt_sha256": "255278374ae6125e8562bf75e69bd1e147d2f07b01263743ecb8e009fb074e6e"
+    }
+  ]
+}
