@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-emmanuel-macron-2020-03-16-adresse-aux-francais-covid19-5f8f5a",
+    "url": "https://www.elysee.fr/emmanuel-macron/2020/03/16/adresse-aux-francais-covid19",
+    "title": "Adresse aux Français, 16 mars 2020 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7f60a204803b0f813583e762",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f60a204803b0f813583e762/text_witness",
+      "excerpt_sha256": "1fb74469dbc4c2ea8865dbcd70dda9ce1f06266249077d7d65e292f274102a6f"
+    }
+  ]
+}

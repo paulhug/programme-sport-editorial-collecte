@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-gutenberg-org-cache-epub-44866-pg44866-txt-c28cd2",
+    "url": "https://www.gutenberg.org/cache/epub/44866/pg44866.txt",
+    "title": "Lafcadio Hearn, « Gombo Zhèbes ». Little Dictionary of Creole Proverbs (New York, Coleman, 1885) — Project Gutenberg n° 44866",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Ouvrage de 1885, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-93e0cf87c88449eb99752a6a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-93e0cf87c88449eb99752a6a/text_witness",
+      "excerpt_sha256": "16c5a0d7a594fb3e05d0a8af86d26a2a2e41cd0b1d3ff9514bcb6726bfb17f24"
+    },
+    {
+      "candidate_id": "w2-3d6e6f6a330a82bcd6e2eb2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3d6e6f6a330a82bcd6e2eb2a/text_witness",
+      "excerpt_sha256": "89c6ff2600fa1c1ff7a65ad2f3e7c8f2b3ba1422388d5cb0f26ba50069f859d2"
+    },
+    {
+      "candidate_id": "w2-7ca42b17af2474320f800827",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ca42b17af2474320f800827/text_witness",
+      "excerpt_sha256": "60765023b4ea4d3b2e3575b97df8b74b64ff48d72386fce1a2cba2235869bb7b"
+    }
+  ]
+}

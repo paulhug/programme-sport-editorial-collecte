@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-2017-thaler-speech-b92334",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/speech/",
+    "title": "Richard H. Thaler — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 2017 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-816e9be8341979cade68933a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-816e9be8341979cade68933a/text_witness",
+      "excerpt_sha256": "e58f1cd0b3079114678fb854156517849321fdd2c26b567f2b8d31f217a4c405"
+    }
+  ]
+}

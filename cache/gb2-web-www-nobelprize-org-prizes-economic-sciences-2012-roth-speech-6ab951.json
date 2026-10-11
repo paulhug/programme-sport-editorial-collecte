@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-2012-roth-speech-6ab951",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/2012/roth/speech/",
+    "title": "Alvin E. Roth — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 2012 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-db7ea50053b82e9e057251ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-db7ea50053b82e9e057251ca/text_witness",
+      "excerpt_sha256": "2768904c365e850df0ae5b48376c3d91f13c583e657c599be5d6bb9e400f050a"
+    }
+  ]
+}

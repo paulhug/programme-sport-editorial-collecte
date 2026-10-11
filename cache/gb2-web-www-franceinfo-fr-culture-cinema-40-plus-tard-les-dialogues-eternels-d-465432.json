@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-franceinfo-fr-culture-cinema-40-plus-tard-les-dialogues-eternels-d-465432",
+    "url": "https://www.franceinfo.fr/culture/cinema/40-plus-tard-les-dialogues-eternels-de-michel-audiard_7404184.html",
+    "title": "franceinfo, « 40 ans plus tard, les dialogues éternels de Michel Audiard » (franceinfo.fr)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Dialogue de film protégé (Michel Audiard, mort en 1985) cité par la presse ; extrait très court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bfcdb3a0b01f75a63bb78905",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bfcdb3a0b01f75a63bb78905/text_witness",
+      "excerpt_sha256": "e447f1026f5f1fd459f7d00ee32e5ba7deb01ed9f8d1d1661d30a87f7c6b7293"
+    }
+  ]
+}

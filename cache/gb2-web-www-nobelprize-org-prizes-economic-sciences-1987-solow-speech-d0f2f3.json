@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-1987-solow-speech-d0f2f3",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/1987/solow/speech/",
+    "title": "Robert M. Solow — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 1987 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a1b4bf3b5e3aadc2d2dbaa3e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a1b4bf3b5e3aadc2d2dbaa3e/text_witness",
+      "excerpt_sha256": "854ae05015b609e9e0a52647edab2c4a6f4a3649704a5ce5209ed282ecdb3ee1"
+    }
+  ]
+}

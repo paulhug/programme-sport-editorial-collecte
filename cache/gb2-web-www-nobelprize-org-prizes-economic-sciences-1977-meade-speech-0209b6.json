@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-1977-meade-speech-0209b6",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/1977/meade/speech/",
+    "title": "James E. Meade — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 1977 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-08b629ae665ab92f05d696d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08b629ae665ab92f05d696d6/text_witness",
+      "excerpt_sha256": "39c1a554bb8b8fc7389de4fbeadfbcee8cc89f6b95b80a54b3585597e8be2ce7"
+    }
+  ]
+}

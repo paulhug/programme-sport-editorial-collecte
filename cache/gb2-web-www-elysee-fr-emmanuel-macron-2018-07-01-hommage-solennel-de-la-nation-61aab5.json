@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-emmanuel-macron-2018-07-01-hommage-solennel-de-la-nation-61aab5",
+    "url": "https://www.elysee.fr/emmanuel-macron/2018/07/01/hommage-solennel-de-la-nation-simone-veil-pantheon",
+    "title": "Hommage solennel de la Nation à Simone Veil au Panthéon, 1er juillet 2018 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fcbb429081fd64315bec828b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fcbb429081fd64315bec828b/text_witness",
+      "excerpt_sha256": "d09ef65431b7663aa27d21b4b466d061c6f8975c759e7f3bf9ea5cdb63e883d5"
+    },
+    {
+      "candidate_id": "w2-1a4f24b3ec77b033f6f155e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a4f24b3ec77b033f6f155e8/text_witness",
+      "excerpt_sha256": "29112837190663df9b1fa972e8d3084d4ca5eeb5de91cc93523217ca6eaa9917"
+    }
+  ]
+}

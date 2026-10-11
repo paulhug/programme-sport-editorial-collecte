@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-jacques-chirac-2007-03-11-declaration-televisee-de-m-jac-6681ae",
+    "url": "https://www.elysee.fr/jacques-chirac/2007/03/11/declaration-televisee-de-m-jacques-chirac-president-de-la-republique-sur-la-politique-gouvernementale-menee-sous-sa-presidence-et-les-perspectives-davenir-pour-la-france-et-lunion-europeenne-le-11-mars-2007",
+    "title": "Déclaration télévisée du 11 mars 2007 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b7fa736347f74311d406760d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b7fa736347f74311d406760d/text_witness",
+      "excerpt_sha256": "4aefc721be52f0ed7048a65b97992ac6847affec7cd9159c126a007eca365cf5"
+    },
+    {
+      "candidate_id": "w2-5088dbe4956bb3bc5942a9de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5088dbe4956bb3bc5942a9de/text_witness",
+      "excerpt_sha256": "17261103559bb20897778c8e620a40b7bd169ea81624777e6426c6cde1b54673"
+    }
+  ]
+}

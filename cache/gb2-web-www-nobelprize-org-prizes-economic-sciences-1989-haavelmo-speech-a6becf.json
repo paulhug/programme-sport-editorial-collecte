@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-1989-haavelmo-speech-a6becf",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/1989/haavelmo/speech/",
+    "title": "Trygve Haavelmo — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 1989 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6ebb714aef7bf788029fe803",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ebb714aef7bf788029fe803/text_witness",
+      "excerpt_sha256": "e1fe8eb18257fb748b2fd1309853bb485a094c329da1a27c1a9da2a1f7843d9b"
+    }
+  ]
+}

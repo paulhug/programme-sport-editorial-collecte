@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-1970-samuelson-speech-7b1481",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/1970/samuelson/speech/",
+    "title": "Paul A. Samuelson — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 1970 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-20b16a7a7dbc0e8fe666d12b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-20b16a7a7dbc0e8fe666d12b/text_witness",
+      "excerpt_sha256": "f0dbf165a7c4b4f0ea7161152cf422675ccac41619f8abd405baf6f85a8093ee"
+    }
+  ]
+}

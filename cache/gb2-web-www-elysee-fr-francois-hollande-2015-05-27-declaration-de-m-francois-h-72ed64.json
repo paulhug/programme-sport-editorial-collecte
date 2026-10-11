@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-francois-hollande-2015-05-27-declaration-de-m-francois-h-72ed64",
+    "url": "https://www.elysee.fr/francois-hollande/2015/05/27/declaration-de-m-francois-hollande-president-de-la-republique-en-hommage-aux-quatre-anciens-resistants-pierre-brossolette-genevieve-de-gaulle-anthonioz-germaine-tillion-et-jean-zay-a-paris-le-27-mai-2015",
+    "title": "Hommage à Brossolette, Geneviève de Gaulle-Anthonioz, Tillion et Zay au Panthéon, 27 mai 2015 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-12c03c61db5e03aa1cc9b188",
+      "excerpt_pointer": "data/candidates.jsonl#w2-12c03c61db5e03aa1cc9b188/text_witness",
+      "excerpt_sha256": "e6ad8830095cf26f9822c5195aa592f0130723c0aeb7e314d2b41649a8e96d70"
+    },
+    {
+      "candidate_id": "w2-299573571bb23519c641fbcb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-299573571bb23519c641fbcb/text_witness",
+      "excerpt_sha256": "75bbff22ddc36acbd235a00a75ffc1258c077d4459e9c7a85e5b15c13e30ad3a"
+    }
+  ]
+}

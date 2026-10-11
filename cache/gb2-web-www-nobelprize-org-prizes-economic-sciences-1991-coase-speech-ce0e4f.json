@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-1991-coase-speech-ce0e4f",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/1991/coase/speech/",
+    "title": "Ronald H. Coase — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 1991 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e52cf49e9351d1bddc3cc55",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e52cf49e9351d1bddc3cc55/text_witness",
+      "excerpt_sha256": "5ef41c8629d1cb7abaf4a1ebcf6d26cd9385c8a4f76fe8a4e130c923c134d3e3"
+    }
+  ]
+}

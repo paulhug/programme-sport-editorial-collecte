@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-1992-becker-speech-7780f8",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/1992/becker/speech/",
+    "title": "Gary S. Becker — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 1992 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-26b3600a161fbc2ece9212a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-26b3600a161fbc2ece9212a4/text_witness",
+      "excerpt_sha256": "d1759747799916fa5ab67a6b68a9346a6b0918d25f74bac51f3cb3e43547e439"
+    }
+  ]
+}

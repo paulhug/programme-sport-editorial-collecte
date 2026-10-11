@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-2011-sargent-speech-7e58fc",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/2011/sargent/speech/",
+    "title": "Thomas J. Sargent — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 2011 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8a4d72e600b9567247785dcf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8a4d72e600b9567247785dcf/text_witness",
+      "excerpt_sha256": "160e3f7d0d645e2a29da3a52d4ba0e20800ad745ebab49171b3be25b4c85d67c"
+    }
+  ]
+}

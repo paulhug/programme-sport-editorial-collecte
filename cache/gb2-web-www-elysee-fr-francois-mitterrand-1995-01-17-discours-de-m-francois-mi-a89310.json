@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-francois-mitterrand-1995-01-17-discours-de-m-francois-mi-a89310",
+    "url": "https://www.elysee.fr/francois-mitterrand/1995/01/17/discours-de-m-francois-mitterrand-president-de-la-republique-sur-le-programme-de-la-presidence-francaise-de-lunion-europeenne-notamment-en-matiere-delargissement-dunion-economique-et-monetaire-dorganisation-de-leurope-sociale-didentite-cultu",
+    "title": "Discours devant le Parlement européen, Strasbourg, 17 janvier 1995 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-40f49bedf04250f5d10ac4b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40f49bedf04250f5d10ac4b7/text_witness",
+      "excerpt_sha256": "62a8e3dda7bdd12cf044f51cdfc7fb2e89cb99b20c7255ab8c698977c784371f"
+    },
+    {
+      "candidate_id": "w2-cfb76c80ad4aabe86133d3ae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfb76c80ad4aabe86133d3ae/text_witness",
+      "excerpt_sha256": "ec3d44e983561cfb24e177a054b111a39f32a4622aa2626ad08c10349b5e092e"
+    }
+  ]
+}

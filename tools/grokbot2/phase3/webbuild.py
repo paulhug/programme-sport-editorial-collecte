@@ -2,10 +2,14 @@ import json,re,sys,html,subprocess,unicodedata,collections,hashlib
 CACHE={}
 def fetch(url):
     if url in CACHE: return CACHE[url]
-    raw=subprocess.run(["curl","-sL","-A","Mozilla/5.0 GrokBot-research","--max-time","40",url],capture_output=True).stdout.decode("utf-8","ignore")
+    raw=subprocess.run(["curl","-sL","-A","Mozilla/5.0 (X11; Linux x86_64) GrokBot-research","--max-time","40",url],capture_output=True).stdout.decode("utf-8","ignore")
     if url.endswith(".pdf"):
         import os
-        t=" ".join(open("bbc/"+os.path.basename(url)[:-4]+".txt",errors="ignore").read().replace("\u00a0"," ").split()); CACHE[url]=t; return t
+        f="bbc/"+os.path.basename(url)[:-4]+".txt"
+        if not os.path.exists(f):
+            os.makedirs("pdfcache",exist_ok=True); p="pdfcache/"+os.path.basename(url)
+            subprocess.run(["curl","-sL","-A","Mozilla/5.0 (X11; Linux x86_64)","-o",p,url]); f=p[:-4]+".txt"; subprocess.run(["pdftotext",p,f])
+        t=" ".join(open(f,errors="ignore").read().replace("\u00a0"," ").split()); CACHE[url]=t; return t
     if url.endswith(".txt"):
         t=" ".join(raw.replace("\u00a0"," ").split()); CACHE[url]=t; return t
     raw=re.sub(r"<(script|style)[^>]*>.*?</\1>"," ",raw,flags=re.S|re.I)

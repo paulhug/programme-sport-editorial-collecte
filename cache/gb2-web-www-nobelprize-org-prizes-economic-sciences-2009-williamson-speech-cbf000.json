@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-2009-williamson-speech-cbf000",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/2009/williamson/speech/",
+    "title": "Oliver E. Williamson — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 2009 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-36aa20b10b3c95f1f6043777",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36aa20b10b3c95f1f6043777/text_witness",
+      "excerpt_sha256": "862075db7824144ca4f20552648bbda03971540d752a9ef7edc080a704e2f0a0"
+    }
+  ]
+}

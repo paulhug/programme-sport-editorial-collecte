@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-1976-friedman-speech-35cf9c",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/1976/friedman/speech/",
+    "title": "Milton Friedman — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 1976 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9d7c8bd8c24e7801488cf991",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d7c8bd8c24e7801488cf991/text_witness",
+      "excerpt_sha256": "4850715939717b0198a60fc6759d3d4376d776f9b6a89cc3b97446b29b44bd01"
+    }
+  ]
+}

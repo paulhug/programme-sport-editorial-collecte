@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-economic-sciences-1972-hicks-speech-81ac82",
+    "url": "https://www.nobelprize.org/prizes/economic-sciences/1972/hicks/speech/",
+    "title": "John R. Hicks — Banquet speech, Sveriges Riksbank Prize in Economic Sciences 1972 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:23:15Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9019"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e6a44b6c06e16b9a25fb4f4e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e6a44b6c06e16b9a25fb4f4e/text_witness",
+      "excerpt_sha256": "0cfc671377cc15764984510e93f9d15f12a39a2eb234b326fcaa8e4870fa7c62"
+    }
+  ]
+}
