@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "earthbound-shmuplations-1994",
+    "url": "https://shmuplations.com/earthbound/",
+    "title": "Earthbound — 1994 Developer Interview — shmuplations",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:08:41.307406Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1327view1",
+    "note": "Traduction anglaise d’un entretien Itoi/Kimura paru dans Family Computer Magazine, septembre 1994. Magazine japonais original non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9430f0cc549366b40cfd89be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9430f0cc549366b40cfd89be/text_witness",
+      "excerpt_sha256": "7a719f642c4f0736360a76541fc33c62200c4a0c594774feec53e4dd6b638434"
+    }
+  ]
+}

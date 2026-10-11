@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "maja-lunde-nbu-2014",
+    "url": "https://www.nbuforfattere.no/2014/12/01/ny-nbu-medlem-maja-lunde/",
+    "title": "Ny NBU-medlem: Maja Lunde — NBU",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:09:48.981838Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1332view0",
+    "note": "Entretien de Magnhild Bruheim publié le 1 décembre 2014 ; réponses norvégiennes, questions en nynorsk."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4847e68e62bb7fe64bbef148",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4847e68e62bb7fe64bbef148/text_witness",
+      "excerpt_sha256": "c7d53089f22cc84f0b3a79331d2d681d39ca18a64fc546cfd1a1ebad653d96fe"
+    },
+    {
+      "candidate_id": "w2-42ce37e0116d99d14316e92b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42ce37e0116d99d14316e92b/text_witness",
+      "excerpt_sha256": "7c1295e7a70a97ea6c77f480e5d10869a284e0fc0b10563ce6a82cb699330a07"
+    }
+  ]
+}

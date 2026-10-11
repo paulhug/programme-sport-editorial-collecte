@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "he-xiaofeng-acas-2020",
+    "url": "https://acas.world/2020/07/17/an-interview-with-scissor-seven-director-he-xiaofeng/",
+    "title": "An Interview with Scissor Seven Director He Xiaofeng — ACAS",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:08:06.371380Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1325view1",
+    "note": "Entretien Ma Xiaogua/Bi Fang publié initialement en chinois le 20 novembre 2019 ; traduction anglaise de Nick Stember, adaptation republiée avec permission le 17 juillet 2020. Original chinois non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dd448ec6cbb0fa8747716bc6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd448ec6cbb0fa8747716bc6/text_witness",
+      "excerpt_sha256": "75b24032cb6dbb2f7b49df4edbfa769cfbfc35a6108625e35d3e6e6173ae9460"
+    },
+    {
+      "candidate_id": "w2-287a145e969547efd6150862",
+      "excerpt_pointer": "data/candidates.jsonl#w2-287a145e969547efd6150862/text_witness",
+      "excerpt_sha256": "97481a8150bcba4a85207d00631146dee4138784c917401f277aa40d76df6ea6"
+    }
+  ]
+}

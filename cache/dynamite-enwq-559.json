@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "dynamite-enwq-559",
+    "url": "https://en.wikiquote.org/w/index.php?title=Black_Dynamite&oldid=3720963",
+    "title": "Black Dynamite — Wikiquote anglais",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:03:00.498805Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1316view2; turn1317view1; turn1317view2",
+    "note": "Compilation communautaire ; Michael Jai White est nommé à l’écriture, crédit complet des coauteurs non contrôlé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3cf2c265c45bfb5b3b4e96d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3cf2c265c45bfb5b3b4e96d/text_witness",
+      "excerpt_sha256": "c1c6cf8737c65aa229c43a7e7ae112891bc2bb5637c4fde8891478ef001b2dcb"
+    },
+    {
+      "candidate_id": "w2-1dbff1f1b3a4580f4d2073b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1dbff1f1b3a4580f4d2073b2/text_witness",
+      "excerpt_sha256": "abf1d78dd0120e4ba34897c9dd95dd2882bc3b21ea70cfdb534dc533ebdf0c2d"
+    },
+    {
+      "candidate_id": "w2-64c1578504bb5f2f694c73d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-64c1578504bb5f2f694c73d5/text_witness",
+      "excerpt_sha256": "3bc3dd94b2004e43e342c47647ef1f373067a9246ddadc2390e2204f9a933949"
+    }
+  ]
+}
