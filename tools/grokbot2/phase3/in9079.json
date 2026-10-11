@@ -1,0 +1,287 @@
+{
+ "lot": "9079",
+ "sources": [
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-752-14964-html-c747a8",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+   "title": "夏目漱石 (Natsume Sōseki), 坊っちゃん (Botchan, 1906) — Aozora Bunko, 底本 : ちくま日本文学全集　夏目漱石（筑摩書房, 1992）",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:43:42+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Natsume Sōseki mort en 1916 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9079"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-789-14547-html-2546bd",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/789_14547.html",
+   "title": "夏目漱石 (Natsume Sōseki), 吾輩は猫である (Je suis un chat, 1905-1906) — Aozora Bunko, 底本 : 夏目漱石全集1（ちくま文庫, 筑摩書房, 1987）",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:43:42+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Natsume Sōseki mort en 1916 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9079"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-752-14964-html-c747a8",
+   "locator": "夏目漱石 (Natsume Sōseki), 坊っちゃん (Botchan, 1906) — Aozora Bunko, | 野だの云う事は言語はあるが意味がない、漢語をのべつに陳列するぎりで訳が分らない",
+   "text_witness": "野だの云う事は言語はあるが意味がない、漢語をのべつに陳列するぎりで訳が分らない",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Ce que dit Noda, ce sont des mots sans aucun sens : il étale des termes savants à la file, on n’y comprend rien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石 (Natsume Sōseki)",
+   "character": "le narrateur, « Botchan »",
+   "work": {
+    "title": "坊っちゃん (Botchan, 1906)",
+    "year": 1906,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "夏目漱石 (Natsume Sōseki), 坊っちゃん (Botchan, 1906) — Aozora Bunko, 底本 : ちくま日本文学全集　夏目漱石（筑摩書房, 1992）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : ちくま日本文学全集　夏目漱石（筑摩書房, 1992）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Narrateur fictif, pas une déclaration de Sōseki.",
+    "Texte japonais : le budget de 25 « mots » de l’outil (séparés par des espaces) est inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-752-14964-html-c747a8",
+   "locator": "夏目漱石 (Natsume Sōseki), 坊っちゃん (Botchan, 1906) — Aozora Bunko, | 正直に白状してしまうが、おれは勇気のある割合に智慧が足りない",
+   "text_witness": "正直に白状してしまうが、おれは勇気のある割合に智慧が足りない",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Je l’avoue franchement : pour le courage que j’ai, je manque d’intelligence.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石 (Natsume Sōseki)",
+   "character": "le narrateur, « Botchan »",
+   "work": {
+    "title": "坊っちゃん (Botchan, 1906)",
+    "year": 1906,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "夏目漱石 (Natsume Sōseki), 坊っちゃん (Botchan, 1906) — Aozora Bunko, 底本 : ちくま日本文学全集　夏目漱石（筑摩書房, 1992）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : ちくま日本文学全集　夏目漱石（筑摩書房, 1992）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Narrateur fictif, pas une déclaration de Sōseki.",
+    "Texte japonais : le budget de 25 « mots » de l’outil (séparés par des espaces) est inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-752-14964-html-c747a8",
+   "locator": "夏目漱石 (Natsume Sōseki), 坊っちゃん (Botchan, 1906) — Aozora Bunko, | 校長は狸、教頭は赤シャツ、英語の教師はうらなり、数学は山嵐、画学はのだいこ",
+   "text_witness": "校長は狸、教頭は赤シャツ、英語の教師はうらなり、数学は山嵐、画学はのだいこ",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Le directeur, c’est le Blaireau ; le sous-directeur, Chemise rouge ; le prof d’anglais, la Courge pâle ; celui de maths, la Tempête ; celui de dessin, le Bouffon.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石 (Natsume Sōseki)",
+   "character": "le narrateur, « Botchan »",
+   "work": {
+    "title": "坊っちゃん (Botchan, 1906)",
+    "year": 1906,
+    "medium": "roman"
+   },
+   "context_fr": "Les surnoms qu’il donne à ses collègues dès son arrivée.",
+   "reference": "夏目漱石 (Natsume Sōseki), 坊っちゃん (Botchan, 1906) — Aozora Bunko, 底本 : ちくま日本文学全集　夏目漱石（筑摩書房, 1992）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : ちくま日本文学全集　夏目漱石（筑摩書房, 1992）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Narrateur fictif, pas une déclaration de Sōseki.",
+    "Texte japonais : le budget de 25 « mots » de l’outil (séparés par des espaces) est inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-789-14547-html-2546bd",
+   "locator": "夏目漱石 (Natsume Sōseki), 吾輩は猫である (Je suis un chat, 1905-1906)  | 人間は自分よりほかに笑えるものが無いように思っているのは間違いである",
+   "text_witness": "人間は自分よりほかに笑えるものが無いように思っているのは間違いである",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Les humains ont tort de croire qu’il n’y a qu’eux qui sachent rire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石 (Natsume Sōseki)",
+   "character": "le chat narrateur",
+   "work": {
+    "title": "吾輩は猫である (Je suis un chat, 1905-1906)",
+    "year": 1905,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "夏目漱石 (Natsume Sōseki), 吾輩は猫である (Je suis un chat, 1905-1906) — Aozora Bunko, 底本 : 夏目漱石全集1（ちくま文庫, 筑摩書房, 1987）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 夏目漱石全集1（ちくま文庫, 筑摩書房, 1987）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Narrateur fictif, pas une déclaration de Sōseki.",
+    "Texte japonais : le budget de 25 « mots » de l’outil (séparés par des espaces) est inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-789-14547-html-2546bd",
+   "locator": "夏目漱石 (Natsume Sōseki), 吾輩は猫である (Je suis un chat, 1905-1906)  | 真似をする点において蝉は人間に劣らぬくらい馬鹿である",
+   "text_witness": "真似をする点において蝉は人間に劣らぬくらい馬鹿である",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Pour ce qui est d’imiter, la cigale est aussi bête que l’humain.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石 (Natsume Sōseki)",
+   "character": "le chat narrateur",
+   "work": {
+    "title": "吾輩は猫である (Je suis un chat, 1905-1906)",
+    "year": 1905,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "夏目漱石 (Natsume Sōseki), 吾輩は猫である (Je suis un chat, 1905-1906) — Aozora Bunko, 底本 : 夏目漱石全集1（ちくま文庫, 筑摩書房, 1987）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 夏目漱石全集1（ちくま文庫, 筑摩書房, 1987）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Narrateur fictif, pas une déclaration de Sōseki.",
+    "Texte japonais : le budget de 25 « mots » de l’outil (séparés par des espaces) est inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-789-14547-html-2546bd",
+   "locator": "夏目漱石 (Natsume Sōseki), 吾輩は猫である (Je suis un chat, 1905-1906)  | だから人から珍重される人間ほど怪しいものはない",
+   "text_witness": "だから人から珍重される人間ほど怪しいものはない",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "C’est pourquoi rien n’est plus suspect qu’un humain que les autres tiennent en haute estime.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石 (Natsume Sōseki)",
+   "character": "le chat narrateur",
+   "work": {
+    "title": "吾輩は猫である (Je suis un chat, 1905-1906)",
+    "year": 1905,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "夏目漱石 (Natsume Sōseki), 吾輩は猫である (Je suis un chat, 1905-1906) — Aozora Bunko, 底本 : 夏目漱石全集1（ちくま文庫, 筑摩書房, 1987）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 夏目漱石全集1（ちくま文庫, 筑摩書房, 1987）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Narrateur fictif, pas une déclaration de Sōseki.",
+    "Texte japonais : le budget de 25 « mots » de l’outil (séparés par des espaces) est inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

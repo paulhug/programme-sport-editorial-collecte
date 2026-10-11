@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-752-14964-html-c747a8",
+    "url": "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+    "title": "夏目漱石 (Natsume Sōseki), 坊っちゃん (Botchan, 1906) — Aozora Bunko, 底本 : ちくま日本文学全集　夏目漱石（筑摩書房, 1992）",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:43:42+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Natsume Sōseki mort en 1916 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9079"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-40205b74a59c48c0940765c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40205b74a59c48c0940765c5/text_witness",
+      "excerpt_sha256": "8a6be3137560d82bf53a5539e20771062767a1323f1c9ed857426ccc004a35cb"
+    },
+    {
+      "candidate_id": "w2-f0d701799f13c31679a53851",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f0d701799f13c31679a53851/text_witness",
+      "excerpt_sha256": "0854d41a6027ed13ae0f60bc4d74cc34364b8fc4b242362b84dfbcf9c1ccadf8"
+    },
+    {
+      "candidate_id": "w2-33b8f6bb02983f021a9980a2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33b8f6bb02983f021a9980a2/text_witness",
+      "excerpt_sha256": "418fa56cec9d84b3dde6056c8937d2bdfc1fd264a044f746e28c6fae9009a3a5"
+    }
+  ]
+}

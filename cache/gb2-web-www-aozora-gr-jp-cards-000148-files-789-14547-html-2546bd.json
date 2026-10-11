@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-789-14547-html-2546bd",
+    "url": "https://www.aozora.gr.jp/cards/000148/files/789_14547.html",
+    "title": "夏目漱石 (Natsume Sōseki), 吾輩は猫である (Je suis un chat, 1905-1906) — Aozora Bunko, 底本 : 夏目漱石全集1（ちくま文庫, 筑摩書房, 1987）",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:43:42+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Natsume Sōseki mort en 1916 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9079"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6a298802dbd07256499a23dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a298802dbd07256499a23dd/text_witness",
+      "excerpt_sha256": "2828187962ded8f67e3eedd4c9972c64e1fd568a5e46e49efb26a4443fd27833"
+    },
+    {
+      "candidate_id": "w2-4ec45d285bba90311f2ceb35",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ec45d285bba90311f2ceb35/text_witness",
+      "excerpt_sha256": "f91301b5280dfefc94b2b061fc918f17914c0ec04d00aeb09dcdcf9034741a42"
+    },
+    {
+      "candidate_id": "w2-5b3c379cc32bce950aa04158",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b3c379cc32bce950aa04158/text_witness",
+      "excerpt_sha256": "663eda4d794512d363aab9634060946f5509230a03e7e62d6a728c7781fcdf34"
+    }
+  ]
+}
