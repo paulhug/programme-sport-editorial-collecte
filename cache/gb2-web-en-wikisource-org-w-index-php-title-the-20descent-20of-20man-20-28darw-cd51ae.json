@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20descent-20of-20man-20-28darw-cd51ae",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Descent%20of%20Man%20%28Darwin%29/Chapter%20XXI&oldid=12780239",
+    "title": "Charles Darwin, « The Descent of Man (Darwin)/Chapter XXI » — en.wikisource (révision 12780239)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:32:27+02:00",
+    "revision": "oldid 12780239",
+    "rights": "Darwin mort en 1882 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9069"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1301f7d5ac3f1508f1bbeed4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1301f7d5ac3f1508f1bbeed4/text_witness",
+      "excerpt_sha256": "f253e0fbf15952f3fffbd2b2d39fb10e0e7708b23f5bd8517eabab712cba452b"
+    }
+  ]
+}

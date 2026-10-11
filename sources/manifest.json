@@ -30244,5 +30244,41 @@
     "rights": "Galilée mort en 1642 : domaine public.",
     "quote_budget_words": 25,
     "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20descent-20of-20man-20-28darw-cd51ae",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Descent%20of%20Man%20%28Darwin%29/Chapter%20XXI&oldid=12780239",
+    "title": "Charles Darwin, « The Descent of Man (Darwin)/Chapter XXI » — en.wikisource (révision 12780239)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:32:27+02:00",
+    "revision": "oldid 12780239",
+    "rights": "Darwin mort en 1882 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9069"
+  },
+  {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-discurso-20de-20sim-c3-b3n-20bol-c-f14a9d",
+    "url": "https://es.wikisource.org/w/index.php?title=Discurso%20de%20Sim%C3%B3n%20Bol%C3%ADvar%20ante%20el%20Congreso%20de%20Angostura&oldid=1042965",
+    "title": "Simón Bolívar, « Discurso de Simón Bolívar ante el Congreso de Angostura » — es.wikisource (révision 1042965)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:32:27+02:00",
+    "revision": "oldid 1042965",
+    "rights": "Bolívar mort en 1830 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9069"
+  },
+  {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-nuestra-20am-c3-a9rica-oldid-14633-83eff0",
+    "url": "https://es.wikisource.org/w/index.php?title=Nuestra%20Am%C3%A9rica&oldid=1463347",
+    "title": "José Martí, « Nuestra América » — es.wikisource (révision 1463347)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:32:27+02:00",
+    "revision": "oldid 1463347",
+    "rights": "Martí mort en 1895 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9069"
   }
 ]

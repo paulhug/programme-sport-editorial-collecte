@@ -1,0 +1,216 @@
+{
+ "lot": "9069",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20descent-20of-20man-20-28darw-cd51ae",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Descent%20of%20Man%20%28Darwin%29/Chapter%20XXI&oldid=12780239",
+   "title": "Charles Darwin, « The Descent of Man (Darwin)/Chapter XXI » — en.wikisource (révision 12780239)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:32:27+02:00",
+   "revision": "oldid 12780239",
+   "rights": "Darwin mort en 1882 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9069"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-discurso-20de-20sim-c3-b3n-20bol-c-f14a9d",
+   "url": "https://es.wikisource.org/w/index.php?title=Discurso%20de%20Sim%C3%B3n%20Bol%C3%ADvar%20ante%20el%20Congreso%20de%20Angostura&oldid=1042965",
+   "title": "Simón Bolívar, « Discurso de Simón Bolívar ante el Congreso de Angostura » — es.wikisource (révision 1042965)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:32:27+02:00",
+   "revision": "oldid 1042965",
+   "rights": "Bolívar mort en 1830 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9069"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-nuestra-20am-c3-a9rica-oldid-14633-83eff0",
+   "url": "https://es.wikisource.org/w/index.php?title=Nuestra%20Am%C3%A9rica&oldid=1463347",
+   "title": "José Martí, « Nuestra América » — es.wikisource (révision 1463347)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:32:27+02:00",
+   "revision": "oldid 1463347",
+   "rights": "Martí mort en 1895 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9069"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20descent-20of-20man-20-28darw-cd51ae",
+   "locator": "Charles Darwin, « The Descent of Man (Darwin)/Chapter XXI »  | Man may be excused for feeling some pride at havin",
+   "text_witness": "Man may be excused for feeling some pride at having risen, though not through his own exertions, to the very summit of the organic scale",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "On peut excuser l’homme d’éprouver quelque fierté à s’être élevé, quoique non par ses propres efforts, au sommet même de l’échelle organique",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Darwin",
+   "character": null,
+   "work": {
+    "title": "The Descent of Man, and Selection in Relation to Sex, 2e éd. (John Murray, Londres, 1875), chap. XXI, p. 619",
+    "year": 1871,
+    "medium": "traité"
+   },
+   "context_fr": "",
+   "reference": "Charles Darwin, « The Descent of Man (Darwin)/Chapter XXI » — en.wikisource (révision 12780239)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription en.wikisource (page validée) ET contrôle direct par Grok Bot 2 sur le fac-similé de la p. 619 de l’édition 1875 (Descent of Man 1875.djvu, page 635) : formulation identique. Note Grok Bot 2 : A.",
+    "Première édition 1871 ; formulation contrôlée sur la 2e édition (1875) seulement.",
+    "Constat lors du contrôle : la phrase voisine porte « indedible » dans la transcription validée, alors que le fac-similé imprime « indelible » — coquille signalée, phrase non retenue.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCES",
+    "BIOLOGIE",
+    "ROYAUME_UNI"
+   ],
+   "tones": [
+    "WRY",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-discurso-20de-20sim-c3-b3n-20bol-c-f14a9d",
+   "locator": "Simón Bolívar, « Discurso de Simón Bolívar ante el Congreso  | La continuación de la autoridad en un mismo indivi",
+   "text_witness": "La continuación de la autoridad en un mismo individuo frecuentemente ha sido el término de los gobiernos democráticos.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "La prolongation de l’autorité dans un même individu a souvent été la fin des gouvernements démocratiques.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Simón Bolívar",
+   "character": null,
+   "work": {
+    "title": "Discours devant le Congrès d’Angostura, 15 février 1819",
+    "year": 1819,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "Simón Bolívar, « Discurso de Simón Bolívar ante el Congreso de Angostura » — es.wikisource (révision 1042965)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource sans édition source identifiée sur la page. Note Grok Bot 2 : B.",
+    "Aucune édition imprimée identifiée sur la page Wikisource ; le discours a circulé en plusieurs versions (Correo del Orinoco, 1819) — formulation non contrôlée sur un original : classée B.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "DISCOURS",
+    "AMERIQUE_LATINE",
+    "VENEZUELA",
+    "POLITIQUE"
+   ],
+   "tones": [
+    "POLITICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-nuestra-20am-c3-a9rica-oldid-14633-83eff0",
+   "locator": "José Martí, « Nuestra América » — es.wikisource (révision 14 | Trincheras de ideas valen más que trincheras de pi",
+   "text_witness": "Trincheras de ideas valen más que trincheras de piedra.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Des tranchées d’idées valent mieux que des tranchées de pierre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "José Martí",
+   "character": null,
+   "work": {
+    "title": "« Nuestra América », La Revista Ilustrada de Nueva York, 10 janvier 1891",
+    "year": 1891,
+    "medium": "essai"
+   },
+   "context_fr": "",
+   "reference": "José Martí, « Nuestra América » — es.wikisource (révision 1463347)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource SANS source d’édition indiquée (bandeau « fuente no especificada ») : texte non traçable à une édition identifiée. Note Grok Bot 2 : B.",
+    "La page Wikisource ne précise pas l’édition copiée ; formulation non contrôlée sur une édition imprimée ou un fac-similé — classée B, à confirmer.",
+    "Date et périodique de première publication : donnée bibliographique usuelle, non vérifiée sur le périodique.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "POLITIQUE",
+    "AMERIQUE_LATINE",
+    "CUBA"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "POLITICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-nuestra-20am-c3-a9rica-oldid-14633-83eff0",
+   "locator": "José Martí, « Nuestra América » — es.wikisource (révision 14 | Los que no tienen fe en su tierra son hombres de s",
+   "text_witness": "Los que no tienen fe en su tierra son hombres de siete meses.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Ceux qui n’ont pas foi en leur terre sont des hommes nés à sept mois.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "José Martí",
+   "character": null,
+   "work": {
+    "title": "« Nuestra América », La Revista Ilustrada de Nueva York, 10 janvier 1891",
+    "year": 1891,
+    "medium": "essai"
+   },
+   "context_fr": "",
+   "reference": "José Martí, « Nuestra América » — es.wikisource (révision 1463347)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource SANS source d’édition indiquée (bandeau « fuente no especificada ») : texte non traçable à une édition identifiée. Note Grok Bot 2 : B.",
+    "La page Wikisource ne précise pas l’édition copiée ; formulation non contrôlée sur une édition imprimée ou un fac-similé — classée B, à confirmer.",
+    "Date et périodique de première publication : donnée bibliographique usuelle, non vérifiée sur le périodique.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "POLITIQUE",
+    "AMERIQUE_LATINE",
+    "CUBA"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

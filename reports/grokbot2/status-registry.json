@@ -17722,5 +17722,53 @@
 "lang": "it",
 "kind": "real_quote",
 "source_nature": "primary"
+},
+{
+"id": "w2-1301f7d5ac3f1508f1bbeed4",
+"lot": "9069",
+"grade": "A",
+"grade_basis": "note de collecte",
+"witness_level": "transcription Wikisource consultée (fac-similé non contrôlé)",
+"protected": false,
+"status": "prête_pour_usage_éventuel",
+"lang": "en",
+"kind": "real_quote",
+"source_nature": "primary"
+},
+{
+"id": "w2-3163fb108ccb333396631347",
+"lot": "9069",
+"grade": "B",
+"grade_basis": "note de collecte",
+"witness_level": "transcription Wikisource consultée (fac-similé non contrôlé)",
+"protected": false,
+"status": "prête_pour_usage_éventuel",
+"lang": "es",
+"kind": "real_quote",
+"source_nature": "primary"
+},
+{
+"id": "w2-089049275ba8bd5532ad7183",
+"lot": "9069",
+"grade": "B",
+"grade_basis": "note de collecte",
+"witness_level": "transcription Wikisource consultée (fac-similé non contrôlé)",
+"protected": false,
+"status": "prête_pour_usage_éventuel",
+"lang": "es",
+"kind": "real_quote",
+"source_nature": "primary"
+},
+{
+"id": "w2-882f63fb05a77b692d22de70",
+"lot": "9069",
+"grade": "B",
+"grade_basis": "note de collecte",
+"witness_level": "transcription Wikisource consultée (fac-similé non contrôlé)",
+"protected": false,
+"status": "prête_pour_usage_éventuel",
+"lang": "es",
+"kind": "real_quote",
+"source_nature": "primary"
 }
 ]

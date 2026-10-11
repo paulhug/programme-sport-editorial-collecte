@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-nuestra-20am-c3-a9rica-oldid-14633-83eff0",
+    "url": "https://es.wikisource.org/w/index.php?title=Nuestra%20Am%C3%A9rica&oldid=1463347",
+    "title": "José Martí, « Nuestra América » — es.wikisource (révision 1463347)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:32:27+02:00",
+    "revision": "oldid 1463347",
+    "rights": "Martí mort en 1895 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9069"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-089049275ba8bd5532ad7183",
+      "excerpt_pointer": "data/candidates.jsonl#w2-089049275ba8bd5532ad7183/text_witness",
+      "excerpt_sha256": "47512ec2bdabc5a213bdc0f2e79fe04d6b7f2576bd2c23adc13e3aedd4d53700"
+    },
+    {
+      "candidate_id": "w2-882f63fb05a77b692d22de70",
+      "excerpt_pointer": "data/candidates.jsonl#w2-882f63fb05a77b692d22de70/text_witness",
+      "excerpt_sha256": "85e0841438931d8286aeec9d297783b4941540749eb17d959de23417423603e7"
+    }
+  ]
+}

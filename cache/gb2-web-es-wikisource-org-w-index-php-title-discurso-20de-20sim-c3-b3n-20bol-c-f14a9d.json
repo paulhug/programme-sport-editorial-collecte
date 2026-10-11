@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-discurso-20de-20sim-c3-b3n-20bol-c-f14a9d",
+    "url": "https://es.wikisource.org/w/index.php?title=Discurso%20de%20Sim%C3%B3n%20Bol%C3%ADvar%20ante%20el%20Congreso%20de%20Angostura&oldid=1042965",
+    "title": "Simón Bolívar, « Discurso de Simón Bolívar ante el Congreso de Angostura » — es.wikisource (révision 1042965)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:32:27+02:00",
+    "revision": "oldid 1042965",
+    "rights": "Bolívar mort en 1830 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9069"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3163fb108ccb333396631347",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3163fb108ccb333396631347/text_witness",
+      "excerpt_sha256": "0006b9ca547ffde539167fecfaf278a9b667fb870fb14df9c75202303415dd83"
+    }
+  ]
+}
