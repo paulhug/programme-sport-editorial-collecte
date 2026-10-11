@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "moviequotes-localhero",
+    "url": "https://www.moviequotes.com/s-movie/local-hero/",
+    "title": "Local Hero quotes — MovieQuotes.com",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:30:42.157671Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1497view0",
+    "note": "Compilation secondaire ; réalisateur indiqué mais non attribué automatiquement comme scénariste."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-06fb5caf863daaba667d2630",
+      "excerpt_pointer": "data/candidates.jsonl#w2-06fb5caf863daaba667d2630/text_witness",
+      "excerpt_sha256": "8da74c83e87e8a9e56f677bb57cc0da88a84201e65cf70ebe6ea979e054179ea"
+    },
+    {
+      "candidate_id": "w2-11a5025ca19322fe539b67ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-11a5025ca19322fe539b67ee/text_witness",
+      "excerpt_sha256": "23657aa6628e37e61253f4114113ebdf22351716049fc38cdc2f2d072bf9292f"
+    }
+  ]
+}

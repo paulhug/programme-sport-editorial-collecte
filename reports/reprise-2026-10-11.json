@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T06:24:59.146418+00:00",
+  "checked_at": "2026-10-11T06:30:46.903677+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2545,
-  "new_candidates": 1577,
+  "candidates": 2555,
+  "new_candidates": 1587,
   "lots_added": [
     "160",
     "161",
@@ -538,17 +538,23 @@
     "690",
     "691",
     "692",
-    "694"
+    "694",
+    "695",
+    "696",
+    "697",
+    "698",
+    "699",
+    "700"
   ],
-  "next_lot": "695",
-  "opened_text_proofs": 2543,
+  "next_lot": "701",
+  "opened_text_proofs": 2553,
   "opened_primary_text_proofs": 1353,
-  "opened_secondary_text_proofs": 1190,
-  "distinct_source_urls": 1161,
+  "opened_secondary_text_proofs": 1200,
+  "distinct_source_urls": 1167,
   "rejected_duplicates": 52,
   "new_rejected_duplicates": 16,
   "verification_levels": {
-    "opened_text_match": 2543,
+    "opened_text_match": 2553,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -1185,6 +1191,22 @@
       "retrieval_ref": "turn1484view1",
       "reason": "Page inaccessible ; aucune citation ingérée à partir du résultat de recherche, pas de nouvelle tentative.",
       "retry_after": null
+    },
+    {
+      "url": "https://www.imdb.com/title/tt8951410/quotes/",
+      "retrieval_ref": "turn1489view1",
+      "status": "internal_error",
+      "observed": "2026-10-11",
+      "reason": "Ouverture sans texte exploitable ; aucune ingestion, pas de nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.imdb.com/title/tt4729430/quotes/?item=qt4759538",
+      "retrieval_ref": "turn1489view2",
+      "status": "internal_error",
+      "observed": "2026-10-11",
+      "reason": "Ouverture sans texte exploitable ; aucune ingestion, pas de nouvelle tentative.",
+      "retry_after": null
     }
   ],
   "source_decisions": [
@@ -1389,6 +1411,12 @@
       "url": "https://www.vulture.com/article/julio-torres-color-theories-notebooks.html",
       "retrieval_ref": "turn1453view0",
       "decision": "Piste non ingérée : page affichant un statut abonné et une limite documentaire très restrictive ; aucun extrait conservé."
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Azumanga_Daioh",
+      "retrieval_ref": "turn1489view0",
+      "decision": "No extraction",
+      "reason": "Annotation manifestement aberrante/vandalisée observée dans la section Onwards, Entrance Exams! ; témoin communautaire trop incertain, aucune citation ingérée."
     }
   ]
 }

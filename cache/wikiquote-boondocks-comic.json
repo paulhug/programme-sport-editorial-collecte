@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wikiquote-boondocks-comic",
+    "url": "https://en.wikiquote.org/wiki/The_Boondocks_(comic_strip)",
+    "title": "The Boondocks (comic strip) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:28:27.399713Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1491view1",
+    "note": "Compilation secondaire de la bande dessinée d’Aaron McGruder ; dates des strips rapportées par la page, dessins originaux non consultés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d910e8e39c33c0c5b2d2180c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d910e8e39c33c0c5b2d2180c/text_witness",
+      "excerpt_sha256": "10f598f771bf66e35e4adfa3bab18a23e07bf0cc209f4b99cc645fb5f0cc5fbd"
+    },
+    {
+      "candidate_id": "w2-721b7a997af7ab7ada666732",
+      "excerpt_pointer": "data/candidates.jsonl#w2-721b7a997af7ab7ada666732/text_witness",
+      "excerpt_sha256": "203ae3b5247e6d45da6907c9e49161919da20105deeb3eae8a40587dbdad7c81"
+    }
+  ]
+}

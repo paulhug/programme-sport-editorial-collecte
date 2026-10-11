@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "halifax-swissarmyman-quotations",
+    "url": "https://halifax.bibliocommons.com/v2/record/S135C1915113/quotations",
+    "title": "Quotations from Swiss Army Man — Halifax Public Libraries / BiblioCommons",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:30:44.008926Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1497view1",
+    "note": "Citation ajoutée par le compte utilisateur djil ; hébergement dans un catalogue de bibliothèque ne vaut pas validation du dialogue par la bibliothèque."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3ad176e60face3a8eef3ffa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3ad176e60face3a8eef3ffa/text_witness",
+      "excerpt_sha256": "fc340f2581addf51d02d6c969beee07969eb476ace43624bc18ff671ce4718ac"
+    }
+  ]
+}

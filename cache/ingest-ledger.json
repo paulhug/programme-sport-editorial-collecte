@@ -8501,5 +8501,45 @@
       "79fd2c6cbdb5c328000459bd1b71aef3fb93712896889e9bc23cac2be3b51ec3",
       "b480f3bed866877ae7ca57b7ddfd7248b85749f4d64b3ec5d96355b38a5bd4f6"
     ]
+  },
+  "wikiquote-kinghill-season9": {
+    "quoted_words": 20,
+    "processed": [
+      "6040e8664ff1fb48f2b0125be36c516133c7e71b8c0ab064c9abc03aa42d4ce2",
+      "75156eebd869cc43185787817ab12fd193d53b56fc7a6eb6ca3747e446b008bd"
+    ]
+  },
+  "wikiquote-boondocks-comic": {
+    "quoted_words": 24,
+    "processed": [
+      "d775eb99d1cc6a5f0275565231f499c493cb77c46f626095f6dfb0318cea1da6",
+      "b9c9d3ec7308abee1b9ef3ccbf57a7623f776b7e00aace764b04d273dd21eeb9"
+    ]
+  },
+  "wikiquote-ratatouille": {
+    "quoted_words": 20,
+    "processed": [
+      "5b702b40528870add1eed8c180fa1c1902563d03935ace99f7d2e6b3455d90c4"
+    ]
+  },
+  "wikiquote-coraline-film": {
+    "quoted_words": 22,
+    "processed": [
+      "1a5365bb2ac968ce79188ed6307a5527bd9cfc4521654df0e01a2a2c4a31b495",
+      "4765703a71054e9e93ace6f671204a56a848a0cf5e06c90ab8707cc7b840dd77"
+    ]
+  },
+  "moviequotes-localhero": {
+    "quoted_words": 25,
+    "processed": [
+      "164f0a0c8975fd6771011d32f0a041fc5c02b6046f96c1ed05e7a5b49e648b5f",
+      "2457f99729841d1669b26da87f71ff7a9f73a5b8237e0bde3e3d837ca165a706"
+    ]
+  },
+  "halifax-swissarmyman-quotations": {
+    "quoted_words": 22,
+    "processed": [
+      "020cb93abfc414dfeff625ff1ad33a911162c2eaec86aabbe606b00825279f44"
+    ]
   }
 }

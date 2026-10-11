@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wikiquote-kinghill-season9",
+    "url": "https://en.wikiquote.org/wiki/King_of_the_Hill_(season_9)",
+    "title": "King of the Hill (season 9) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:28:25.512508Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1491view0",
+    "note": "Compilation secondaire, oldid=3567444. Le texte ouvert et les indications du résultat de recherche diffèrent ; seule la page ouverte est utilisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e8942f016b0946cd473185f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e8942f016b0946cd473185f/text_witness",
+      "excerpt_sha256": "cc10a270342c158e1433a06749d2e80243b3a2a06d678500d4f4488110e7c413"
+    },
+    {
+      "candidate_id": "w2-637718a1bb8713492106bfd4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-637718a1bb8713492106bfd4/text_witness",
+      "excerpt_sha256": "457e12b548dee83c6e6757bc461458ac2efe00d26feaef5a523e9bd2b0c23a62"
+    }
+  ]
+}
