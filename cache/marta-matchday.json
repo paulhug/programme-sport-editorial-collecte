@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "marta-matchday",
+    "url": "https://inside.fifa.com/tournaments/womens/womensworldcup/france2019/news/marta-i-still-get-very-nervous-before-matches",
+    "title": "Marta: I still get very nervous before matches — FIFA",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:19:04.036144Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn820view1",
+    "note": "Entretien de Giancarlo Giampietro publié le 17 juin 2019 ; langue parlée non établie."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7f50540424365c7731205d1e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f50540424365c7731205d1e/text_witness",
+      "excerpt_sha256": "30efd631968f03093421576d055329ed23c6d09fa9cfd64be4d79dc3100e0c7d"
+    },
+    {
+      "candidate_id": "w2-38197628169fee3c8bba7596",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38197628169fee3c8bba7596/text_witness",
+      "excerpt_sha256": "1039d472d67808f6674a8f6a503d21083ebb0c503e8dab6bcbf4d7f9a309f29d"
+    }
+  ]
+}

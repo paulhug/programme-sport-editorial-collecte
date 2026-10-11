@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "neesham-cricketer",
+    "url": "https://www.thecricketer.com/Topics/the-cricketer-magazine/jimmy_neesham_interview_the_cricketer_magazine_i_just_turn_up_smile_try_hit_some_sixes.html",
+    "title": "Jimmy Neesham — entretien de James Coyne, The Cricketer",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:19:29.036855Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn822view0",
+    "note": "Version abrégée publiquement accessible, 1 septembre 2022 ; aucune tentative d’accès à la version payante."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1d528c8e504f8fed3eda922d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d528c8e504f8fed3eda922d/text_witness",
+      "excerpt_sha256": "a2c4486127c7ac7b2486d9051defa550531863d605c0647c3e2b166e3c314ce6"
+    }
+  ]
+}

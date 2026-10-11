@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "archie-manitoba",
+    "url": "https://www.badminton.mb.ca/news_item.aspx?id=105987",
+    "title": "An Interview With Archie Chawla — Manitoba Badminton Association",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:19:29.036875Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn822view1",
+    "note": "Entretien publié par l’association provinciale le 9 septembre 2016, après la retraite de Chawla."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-63b6ce950a8d31937050483a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-63b6ce950a8d31937050483a/text_witness",
+      "excerpt_sha256": "f1f495a4d3a6b3c565d64e6cedc12292a989dc14c0b711f433a89e18c71483c0"
+    },
+    {
+      "candidate_id": "w2-4161eeeecbba7df12555ee33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4161eeeecbba7df12555ee33/text_witness",
+      "excerpt_sha256": "db8cb4dd623acaf64cc3ea5397c6adb043c05511eb1fe8c1f031f01198d5d0e5"
+    },
+    {
+      "candidate_id": "w2-8d58734aff004670c44c1770",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d58734aff004670c44c1770/text_witness",
+      "excerpt_sha256": "18325cb738dcbec71f425b88b01279c159fb79c74f79eeb0e7e0ae1c23793cb8"
+    }
+  ]
+}

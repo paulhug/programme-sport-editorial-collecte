@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gaston-wq",
+    "url": "https://fr.wikiquote.org/wiki/Gaston_(bande_dessin%C3%A9e)",
+    "title": "Gaston (bande dessinée) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:18:39.934694Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn818view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7322cbdda3f0e1d649ad4ad4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7322cbdda3f0e1d649ad4ad4/text_witness",
+      "excerpt_sha256": "af1e15eb41380a56d65c365af95dc32828725f4983b9125717a5e5aa331535cd"
+    },
+    {
+      "candidate_id": "w2-298efd91b6cdaa4f6b23a9e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-298efd91b6cdaa4f6b23a9e0/text_witness",
+      "excerpt_sha256": "28d64cd2d899149c481eabf551436b359103aab8d75f9cd209b9441047ad801a"
+    }
+  ]
+}

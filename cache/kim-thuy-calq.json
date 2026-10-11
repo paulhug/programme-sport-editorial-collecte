@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "kim-thuy-calq",
+    "url": "https://www.calq.gouv.qc.ca/en/actualites-et-publications/balados/episodes/kim-thuy",
+    "title": "Dialogues — Kim Thúy, transcription CALQ",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:17:56.604826Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn814view1",
+    "note": "Organisateur publiant la transcription française d’une rencontre à la Grande Bibliothèque en 2019 ; balado non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c11af1f1fccf4a194d4bafe1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c11af1f1fccf4a194d4bafe1/text_witness",
+      "excerpt_sha256": "cf16b6126f24418e9e0e75fdf58e5b62cc7bf8c0bd46889f6748b8dcd12c4f56"
+    },
+    {
+      "candidate_id": "w2-08a5d8818e6cd61b427730d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08a5d8818e6cd61b427730d3/text_witness",
+      "excerpt_sha256": "f4720864b8a2957bf2c3746c95e379809382c6757ab59654a525fb5b08b9ba69"
+    }
+  ]
+}

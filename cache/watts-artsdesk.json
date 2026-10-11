@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "watts-artsdesk",
+    "url": "https://theartsdesk.com/new-music/10-questions-musician-comedian-reggie-watts",
+    "title": "10 Questions for Musician & Comedian Reggie Watts — The Arts Desk",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:17:25.840776Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn811view1",
+    "note": "Entretien de James Williams publié le 17 juin 2013."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9364aafb41e3890baa00ce17",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9364aafb41e3890baa00ce17/text_witness",
+      "excerpt_sha256": "6715dc03e218f5be9067db01e793af704dfc16c087fcf499af5cfbc9e7207832"
+    },
+    {
+      "candidate_id": "w2-c28e19ee54e19fe27551e84c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c28e19ee54e19fe27551e84c/text_witness",
+      "excerpt_sha256": "a72e5fad4d9250cfe32055d4ffd4cdb36e83bfc694b164156c9e0bccfe8b6e71"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "kubo-mqam",
+    "url": "https://www.moviequotesandmore.com/kubo-and-the-two-strings-best-quotes/",
+    "title": "Kubo and the Two Strings Best Quotes — MovieQuotesandMore",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:18:39.934664Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn818view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c33249ae556c09683344e117",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c33249ae556c09683344e117/text_witness",
+      "excerpt_sha256": "18e1562e807bca963a667d8ebd543a0edfb1269c205b9b390c77f43115e055b7"
+    },
+    {
+      "candidate_id": "w2-37fd349aacf0461d16ea37de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-37fd349aacf0461d16ea37de/text_witness",
+      "excerpt_sha256": "79f56020468e478f18424c127adaecb8866a656cc2a1d8a51879b66b92f6c58e"
+    }
+  ]
+}

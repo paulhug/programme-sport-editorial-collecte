@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ghosts-interview5",
+    "url": "https://www.comedy.co.uk/tv/ghosts/interviews/series-5/",
+    "title": "Ghosts — Series 5 interview, British Comedy Guide",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:17:56.604854Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn814view0",
+    "note": "Entretien promotionnel publié avec rubriques par interprète ; possible reprise de matériel de presse, provenance initiale non contrôlée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dfdd230671b16614d4dc0156",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dfdd230671b16614d4dc0156/text_witness",
+      "excerpt_sha256": "e509c13c58d90c8cc3b73b53f489c05453816f70486df509dea8d08c934863ed"
+    },
+    {
+      "candidate_id": "w2-c8be1371b1d4d0eb49c0fd70",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c8be1371b1d4d0eb49c0fd70/text_witness",
+      "excerpt_sha256": "3d13f5f87c812fa5a6e7a02b8c97d8f5d210f5ec5fd18dfc2c7cb0bf93ae8362"
+    }
+  ]
+}

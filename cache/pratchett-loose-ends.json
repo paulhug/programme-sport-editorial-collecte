@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pratchett-loose-ends",
+    "url": "https://www.lspace.org/about-terry/interviews/loose-ends.html",
+    "title": "Loose Ends — L-Space, transcription d’entretien",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:17:25.840752Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn810view1",
+    "note": "Transcription par un site de lecteurs d’une émission BBC Radio 4 du 27 novembre 1993 ; audio non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a3b1402b9586ba917893d56a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3b1402b9586ba917893d56a/text_witness",
+      "excerpt_sha256": "db8a87f198ef11197a68130701ed5c377cb9a6efcf6812bbfd9b671d7268b422"
+    },
+    {
+      "candidate_id": "w2-958a36f97c6c1109a5f535a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-958a36f97c6c1109a5f535a6/text_witness",
+      "excerpt_sha256": "feeccc2345e76093b800bab76d0e23ed8e786d02fc574d98b6f714d91508f0f0"
+    }
+  ]
+}
