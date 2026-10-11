@@ -141,6 +141,9 @@ Lot 784 : 6 citations, 3 sources nouvelles, 0 rejet. *The Favourite* (25), *Mina
 
 Lot 785 : 6 citations, 4 sources nouvelles, 0 rejet. *10 Things I Hate About You* (18), *The Hangover* (21), *Booksmart* (17), *Pitch Perfect* (10). « don't deserve » : QuoteGeek reprend la phrase centrale, sans « Secondly » ni « Go for it ». « satchel » : quotes.net, Alan, même phrase. « fifth choice: Harvard » : Clip.cafe, Gigi, même phrase. Le tigre, Triple A et Aubrey : pas de seconde source ouverte. Traductions de travail. `verify` : 3 163. Tests : 18, OK. Prochain lot : 786.
 
+Lot 786 : 1 citation ajoutée, source déjà ouverte, 0 rejet. *The Social Network*, Eduardo Saverin : « You better lawyer up, asshole! » (5). Plafond atteint : 25/25. Deux autres propositions exactes, non ingérées : Erica, « The internet isn't written in pencil, Mark. It's written in ink. » (11) ; Marylin Delpy, « You're not an asshole, Mark. You're just trying so hard to be. » (12). Traduction de travail. `verify` : 3 164. Tests : 18, OK. Prochain lot : 787.
+
+
 
 
 
