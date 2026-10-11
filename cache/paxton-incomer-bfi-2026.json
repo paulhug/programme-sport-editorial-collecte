@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "paxton-incomer-bfi-2026",
+    "url": "https://www.bfi.org.uk/interviews/incomer-director-louis-paxton",
+    "title": "The Incomer — entretien Louis Paxton, BFI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:36:06.723984Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1124view0",
+    "note": "Entretien de Lou Thomas ; publié le 27 janvier 2026, actualisé le 10 août 2026. Propos du réalisateur, pas dialogue du film."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-92d9f5b6359af0fae084a207",
+      "excerpt_pointer": "data/candidates.jsonl#w2-92d9f5b6359af0fae084a207/text_witness",
+      "excerpt_sha256": "18e558beb2af788ba9026e429a2493f03d52a3343ef265ee34d87d9c58221dbb"
+    },
+    {
+      "candidate_id": "w2-b0b21e909f658d35120c156d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b0b21e909f658d35120c156d/text_witness",
+      "excerpt_sha256": "183dadedbf441312862b2d7d2807bda24b8b6bcddacb8b805f584e3bf148c68c"
+    }
+  ]
+}

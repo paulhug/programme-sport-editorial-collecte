@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "zack-johnson-gdc-pcgamer-2018",
+    "url": "https://www.pcgamer.com/west-of-loathing-wasnt-a-just-game-with-jokes-in-it-it-was-a-game-made-out-of-jokes/",
+    "title": "West of Loathing: a game made out of jokes — PC Gamer",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:32:16.042473Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1111view0",
+    "note": "Christopher Livingston, 23 mars 2018 ; propos rapportés de conférences GDC, pas transcription officielle."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-142f5700cf0b6e7806037824",
+      "excerpt_pointer": "data/candidates.jsonl#w2-142f5700cf0b6e7806037824/text_witness",
+      "excerpt_sha256": "e47b8f8e61ed28622ecaf4780729bb67fa1778752f2364a80298f05bfa7bc108"
+    },
+    {
+      "candidate_id": "w2-5a083967fb7d27a38ad7b12c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a083967fb7d27a38ad7b12c/text_witness",
+      "excerpt_sha256": "37ad977c59495e774b3b1ad25836d3a269b57567839e7acd088556de15cee19d"
+    }
+  ]
+}

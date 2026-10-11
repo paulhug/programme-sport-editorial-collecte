@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T03:30:32.600685+00:00",
+  "checked_at": "2026-10-11T03:36:09.237149+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1900,
-  "new_candidates": 932,
+  "candidates": 1937,
+  "new_candidates": 969,
   "lots_added": [
     "160",
     "161",
@@ -250,17 +250,30 @@
     "401",
     "402",
     "403",
-    "404"
+    "404",
+    "405",
+    "406",
+    "407",
+    "408",
+    "409",
+    "410",
+    "411",
+    "412",
+    "413",
+    "414",
+    "415",
+    "416",
+    "417"
   ],
-  "next_lot": "405",
-  "opened_text_proofs": 1898,
-  "opened_primary_text_proofs": 952,
-  "opened_secondary_text_proofs": 946,
-  "distinct_source_urls": 871,
-  "rejected_duplicates": 42,
-  "new_rejected_duplicates": 6,
+  "next_lot": "418",
+  "opened_text_proofs": 1935,
+  "opened_primary_text_proofs": 965,
+  "opened_secondary_text_proofs": 970,
+  "distinct_source_urls": 885,
+  "rejected_duplicates": 44,
+  "new_rejected_duplicates": 8,
   "verification_levels": {
-    "opened_text_match": 1898,
+    "opened_text_match": 1935,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -662,6 +675,12 @@
       "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/usa-rapinoe-ertz-morgan-reaction-sweden-loss-womens-world-cup-2023",
       "retrieval_ref": "turn1100view1",
       "reason": "Page ouverte sans texte ; aucune réplique ingérée depuis le résultat de recherche.",
+      "retry": false
+    },
+    {
+      "url": "https://eresources.nlb.gov.sg/newspapers/digitised/article/beritaharian19680623-1.2.71",
+      "retrieval_ref": "turn1121view0",
+      "reason": "Écran Terms and Conditions of Use seul ; article non consulté, pas de contournement ni preuve primaire comptabilisée.",
       "retry": false
     }
   ],

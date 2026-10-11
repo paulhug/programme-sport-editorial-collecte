@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "kummeli-kotus-2017",
+    "url": "https://kotus.fi/kylla-lahtee/",
+    "title": "Kyllä lähtee — Kotus-blogi, Riikka Tervonen",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:32:48.508019Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1114view1",
+    "note": "Centre des langues nationales de Finlande, 28 septembre 2017 ; chronique sur les expressions de Kummeli, pas script original."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b9f131ff4623d22e487ffdee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9f131ff4623d22e487ffdee/text_witness",
+      "excerpt_sha256": "76ed26686908615910c656147aa5ef728c165029001d366cc6ebcf820368667d"
+    },
+    {
+      "candidate_id": "w2-f65b34ef5f4b4a82c850f2a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f65b34ef5f4b4a82c850f2a8/text_witness",
+      "excerpt_sha256": "0c16354f619d0d99aeee79e35a9dfa2c7faf9c812b01d8638d228c0e0ceb24b7"
+    }
+  ]
+}

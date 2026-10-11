@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "kansiime-eastafrican-2026",
+    "url": "https://www.theeastafrican.co.ke/tea/magazine/anne-kansiime-fame-fortune-and-wisdom-at-40-5373974",
+    "title": "Anne Kansiime: Fame, fortune and wisdom at 40",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:33:47.966751Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1117view0",
+    "note": "Portrait avec entretien signé Sinda Matiko, The EastAfrican, 27 février 2026 ; propos directs publiés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8aee1315655ef823f212c69b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8aee1315655ef823f212c69b/text_witness",
+      "excerpt_sha256": "7fa51863797d18319d566f753d0393e6829c7d59365280c326bb08b47116d6d5"
+    },
+    {
+      "candidate_id": "w2-0e1e98c4b8082ba68ae9ce25",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e1e98c4b8082ba68ae9ce25/text_witness",
+      "excerpt_sha256": "fbc2348a06e3a062706e285d9a873cb379554e561c90b1d522d664636438f9e9"
+    }
+  ]
+}

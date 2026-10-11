@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "kummeli-yle-2021",
+    "url": "https://yle.fi/aihe/a/20-311485",
+    "title": "Kyllä lähtee! — les trente ans de Kummeli, Yle Puhe",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:32:48.507994Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1114view0",
+    "note": "Diffuseur Yle, article du 17 juin 2021 reprenant des formules de sa série ; page rétrospective, pas script ni visionnage."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-71801a4c56a7d05bc777fe15",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71801a4c56a7d05bc777fe15/text_witness",
+      "excerpt_sha256": "69a57f807ce9edcea94d3cb8ef9097deb4bab72a1c93ccb81762d98a9786855d"
+    },
+    {
+      "candidate_id": "w2-c871223035ad7b8f324e61c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c871223035ad7b8f324e61c5/text_witness",
+      "excerpt_sha256": "cca9a44279110ae72c798fa3abf6ea210afeaa3ed544d42a3879eccf47718526"
+    }
+  ]
+}

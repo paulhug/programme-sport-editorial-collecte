@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "la-haine-frwikiquote",
+    "url": "https://fr.wikiquote.org/wiki/La_Haine",
+    "title": "La Haine — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:35:49.187007Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1123view0",
+    "note": "Révision 462529 ; scénario explicitement attribué à Mathieu Kassovitz, personnages distincts des interprètes."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cf71f1e5a1e45ff1f987dd9a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf71f1e5a1e45ff1f987dd9a/text_witness",
+      "excerpt_sha256": "726c8c55c57545515a57d961ace9de3b5e96d757a3a35da83ee2a7abc8069211"
+    },
+    {
+      "candidate_id": "w2-1ccfc3367d9fac4e0ed682bb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ccfc3367d9fac4e0ed682bb/text_witness",
+      "excerpt_sha256": "b3f2b6c7e934056b96b795cf512f050af80437bd8d71d1fe2818d4fc478bbcfd"
+    }
+  ]
+}

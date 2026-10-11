@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "flodder-plwikiquote",
+    "url": "https://pl.wikiquote.org/wiki/Rodzina_Flodder%C3%B3w",
+    "title": "Rodzina Flodderów — Wikicytaty",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:33:10.635261Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1115view0",
+    "note": "Révision 535720 ; fiche polonaise présentant aussi plusieurs formulations néerlandaises ; script attribué explicitement à Dick Maas."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-93fe18f23c703eb8f6896707",
+      "excerpt_pointer": "data/candidates.jsonl#w2-93fe18f23c703eb8f6896707/text_witness",
+      "excerpt_sha256": "73a0895af17615e5eda8fd1a3b832cc5abd220bd4a9d90439dfb84b145644225"
+    },
+    {
+      "candidate_id": "w2-f569bd71f435a14258f49ff4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f569bd71f435a14258f49ff4/text_witness",
+      "excerpt_sha256": "9e0c19e177bedbde540627d68918cd8733dc2e8677c2b94d5b6a5a3e5cbee280"
+    },
+    {
+      "candidate_id": "w2-58eca913c28f1593d8cca62b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58eca913c28f1593d8cca62b/text_witness",
+      "excerpt_sha256": "c348efb83dbb42c08be77f7c6aa546f2c6fe38ddab2c1036e8c76561781c12cf"
+    },
+    {
+      "candidate_id": "w2-6019625d1ace1ea0516e198a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6019625d1ace1ea0516e198a/text_witness",
+      "excerpt_sha256": "0f792e3d25c953f85499d8bc3c5691f4bbf41f93e5e311b36a23dc9d933063de"
+    }
+  ]
+}

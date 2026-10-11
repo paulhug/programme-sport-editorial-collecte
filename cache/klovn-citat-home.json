@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "klovn-citat-home",
+    "url": "https://klovncitat.dk/",
+    "title": "Klovn Citater — répliques et épisodes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:34:52.451887Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1120view2",
+    "note": "Site de citations et de vente de posters, affichant une collaboration commerciale ; source dérivée, pas script ou vidéo. Dates de diffusion non établies."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b9ac1319d6854ef4e833d4d1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9ac1319d6854ef4e833d4d1/text_witness",
+      "excerpt_sha256": "1d8d0858c96497d1fcb99c7bb6dcaeaffc72b41c515248177bdc336703124993"
+    },
+    {
+      "candidate_id": "w2-78e192356916842f17881b1f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-78e192356916842f17881b1f/text_witness",
+      "excerpt_sha256": "ede979099e174f20b3203b8c4db9b1062483147f1335201876fd8cf9524023df"
+    },
+    {
+      "candidate_id": "w2-a004240cc2ea3565d7e2a3c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a004240cc2ea3565d7e2a3c9/text_witness",
+      "excerpt_sha256": "593da7a16d765368db079f9c514b6959fc0e4cbda34d269f100ca29dcb448a32"
+    },
+    {
+      "candidate_id": "w2-c1145bab4dc37a0c46915e4d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c1145bab4dc37a0c46915e4d/text_witness",
+      "excerpt_sha256": "a1908f8d169e9020206ca4218c06651cc2be2e52fe61cb86cf02facac4b45a1e"
+    }
+  ]
+}
