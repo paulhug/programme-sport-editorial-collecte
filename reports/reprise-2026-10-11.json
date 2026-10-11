@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T06:43:03.973925+00:00",
+  "checked_at": "2026-10-11T06:46:09.444179+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2586,
-  "new_candidates": 1618,
+  "candidates": 2592,
+  "new_candidates": 1624,
   "lots_added": [
     "160",
     "161",
@@ -562,17 +562,21 @@
     "715",
     "716",
     "717",
-    "718"
+    "718",
+    "719",
+    "720",
+    "721",
+    "722"
   ],
-  "next_lot": "719",
-  "opened_text_proofs": 2584,
-  "opened_primary_text_proofs": 1375,
+  "next_lot": "723",
+  "opened_text_proofs": 2590,
+  "opened_primary_text_proofs": 1381,
   "opened_secondary_text_proofs": 1209,
-  "distinct_source_urls": 1185,
+  "distinct_source_urls": 1189,
   "rejected_duplicates": 52,
   "new_rejected_duplicates": 16,
   "verification_levels": {
-    "opened_text_match": 2584,
+    "opened_text_match": 2590,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -1447,6 +1451,12 @@
       "retrieval_ref": "turn1489view0",
       "decision": "No extraction",
       "reason": "Annotation manifestement aberrante/vandalisée observée dans la section Onwards, Entrance Exams! ; témoin communautaire trop incertain, aucune citation ingérée."
+    },
+    {
+      "url": "https://www.jornaldeleiria.pt/entrevista/entrevista-ricardo-araujo-pereira-quando-dois-comediantes-sao-casados-nao-vai-dar-bom-resultado-porque-e-preciso-um-adulto-na-casa-9484",
+      "retrieval_ref": "turn1526view0",
+      "decision": "no_extraction",
+      "reason": "Article explicitement réservé aux abonnés ; aucune citation ingérée."
     }
   ]
 }

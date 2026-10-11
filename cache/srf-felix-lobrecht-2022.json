@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "srf-felix-lobrecht-2022",
+    "url": "https://www.srf.ch/kultur/gesellschaft-religion/interview-mit-felix-lobrecht-fuer-viele-war-ich-bloss-das-asi-kind-aus-berlin",
+    "title": "Interview mit Felix Lobrecht — Für viele war ich bloss das Asi-Kind aus Berlin",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:46:06.750250Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1530view1",
+    "note": "Barbara Bleisch ; version écrite abrégée de Sternstunde Philosophie du 23 janvier 2022 ; vidéo non visionnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-51c23d9b1ec2beb74a97e38a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-51c23d9b1ec2beb74a97e38a/text_witness",
+      "excerpt_sha256": "07992b28ea53e9ae4896d93c5f4052048bef8829af53220ea7b20d2983b8b484"
+    },
+    {
+      "candidate_id": "w2-5b08377e10e61e86aeabe2cc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b08377e10e61e86aeabe2cc/text_witness",
+      "excerpt_sha256": "0a7b5a91731101537f9a32b39f8ba0d9e0314e2615357a019e4bf1de0bece46b"
+    }
+  ]
+}

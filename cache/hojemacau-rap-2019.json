@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "hojemacau-rap-2019",
+    "url": "https://hojemacau.com.mo/2019/06/28/ricardo-araujo-pereira-humorista-somos-o-unico-animal-que-ri/",
+    "title": "Ricardo Araújo Pereira, humorista: “Somos o único animal que ri”",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:45:33.731255Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1527view1",
+    "note": "Sofia Margarida Mota, 28 juin 2019 ; échange avec des journalistes à Macau, avant Uma conversa sobre assuntos."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1eeef018a59a421e5620d88b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1eeef018a59a421e5620d88b/text_witness",
+      "excerpt_sha256": "9da84f1359b0f419599bbd82c2ccd5f7325a53c5775026a4588cc6154e9b6e25"
+    }
+  ]
+}

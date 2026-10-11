@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "culturmag-nora-gomringer-2013",
+    "url": "https://culturmag.de/litmag/nora-gomringer-im-e-mail-interview/68025",
+    "title": "Nora Gomringer im E-Mail-Interview mit Isabel Bogdan",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:46:04.857625Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1530view0",
+    "note": "Entretien par courriel Isabel Bogdan, 20 mars 2013 ; témoin écrit original."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-89394bcfc6c8c425bb7228a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-89394bcfc6c8c425bb7228a8/text_witness",
+      "excerpt_sha256": "f23951bfb67c148b8948e98c5edc5ddda6ab607e877c664b0d1fcd560f4c4618"
+    }
+  ]
+}

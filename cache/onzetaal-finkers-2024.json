@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "onzetaal-finkers-2024",
+    "url": "https://onzetaal.nl/tijdschrift/02-2024/artikel/herman-finkers-over-woordspelingen-twents-en-vertalen",
+    "title": "Herman Finkers over woordspelingen, Twents en vertalen",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:45:18.488593Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1526view1",
+    "note": "Entretien mars-avril 2024 de Onze Taal ; article explicitement offert, sans restriction d’abonnement."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6ec356d12976e037c9badff1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ec356d12976e037c9badff1/text_witness",
+      "excerpt_sha256": "a0c3fae2146c252ee5fab75d579fba672b34d58ab6071fb00519c6230a1ad595"
+    },
+    {
+      "candidate_id": "w2-b2bc09123a332b4cebacf20c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b2bc09123a332b4cebacf20c/text_witness",
+      "excerpt_sha256": "24398cf427dca90d5a8f22b7afdbaab6f04e043b8c3380bcf2bd22ce88557692"
+    }
+  ]
+}
