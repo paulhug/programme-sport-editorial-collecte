@@ -85,4 +85,4 @@ Les 109 notes C ne sont pas relevées : aucune source indépendante trouvée. Le
 | 9030 | Conférences Nobel (pl original ; en original) + Dal (5 sections) | 26 | A |
 | 9031 | Scénarios Sony Pictures Classics (Living, Jockey) + Dal (4 sections) | 20 | A |
 
-Total 84 (A 84), 0 doublon, 12 lignes retirées pour budget de citation. Œuvres protégées (revue juridique) : 15 (Nobel 10, scénarios 5). Langues : ru 58, en 24, pl 2. Corpus Grok Bot 2 : 904 fiches. Limites : vie-publique.fr protégé par défi anti-robot (non contourné) ; originaux Kertész/Müller introuvables. Aucun contrôle sur fac-similé.
+Total 84 (A 84), 0 doublon, 12 lignes retirées pour budget de citation. Œuvres protégées (revue juridique) : 15 (Nobel 10, scénarios 5). Langues : ru 69, en 13, pl 2. Corpus Grok Bot 2 : 904 fiches. Limites : vie-publique.fr protégé par défi anti-robot (non contourné) ; originaux Kertész/Müller introuvables. Aucun contrôle sur fac-similé.
