@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-black-panther-3978207",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3978207",
+    "title": "Black Panther (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T01:30:00Z",
+    "revision": "oldid 3978207",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot803"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-52959556111a275577a8a0e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-52959556111a275577a8a0e1/text_witness",
+      "excerpt_sha256": "b618add289bcf57299f7910948397912f98e8878a7b499d37b9f1b70f5237a81"
+    },
+    {
+      "candidate_id": "w2-5275310a62c1cbf1af50ca54",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5275310a62c1cbf1af50ca54/text_witness",
+      "excerpt_sha256": "bbbe7e8238c36d418954475f67e19a637283c62462aade8ff6afd2e27074b1ae"
+    },
+    {
+      "candidate_id": "w2-fb6dd20e66bf5cf8ae886b32",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb6dd20e66bf5cf8ae886b32/text_witness",
+      "excerpt_sha256": "076cc73c271e3fecfa751d1d8c033f3a5673aeadd182a21be9c933e1d1b9ebca"
+    }
+  ]
+}

@@ -175,6 +175,9 @@ Lot 801 : *Watchmen*, bande dessinée, 3 citations, 19 mots, 0 rejet. Alan Moore
 
 Lot 802 : *Good Will Hunting*, 4 citations, 23 mots, 0 rejet. Ben Affleck et Matt Damon. Morgan O’Mally : « My boy's wicked smart. » Sean : « Do you have a soul mate? » Will : « Why shouldn't I work for the N.S.A.? » et « I gotta see about a girl. » Cette dernière est rapportée par Chuckie. Déjà à l'index : « It's not your fault. » (`will-hunting-pas-ta-faute`). Sur *Iron Man*, « I am Iron Man. » n'apparaît que dans la bouche de Fury, non repris. *No Country for Old Men* n'a pas de répliques. Traductions de travail. `verify` : 3 203. Tests : 18, OK. Prochain lot : 803.
 
+Lot 803 : *Black Panther*, 3 citations, 25 mots, 0 rejet. Ryan Coogler et Joe Robert Cole. T'Challa : « We let the fear of our discovery stop us from doing what is right. No more! » et « I AM YOUR KING NOW! » Carton : « Long live the king. » « Wakanda Forever » est coupé par des liens. « Just bury me in the ocean » aussi. « ALL OF YOU WERE WRONG! » ne tenait plus. Traductions de travail. `verify` : 3 206. Tests : 18, OK. Prochain lot : 804.
+
+
 
 
 
