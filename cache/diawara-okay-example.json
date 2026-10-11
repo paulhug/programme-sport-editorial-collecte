@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "diawara-okay-example",
+    "url": "https://www.okayafrica.com/fatoumata-diawara-people-need-an-example-in-africa-because-politicians-cant-be-our-example/136324",
+    "title": "Fatoumata Diawara — entretien OkayAfrica, 13 juin 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:04:49.613793Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn771view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d5caa38d77c011b90b5f676f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d5caa38d77c011b90b5f676f/text_witness",
+      "excerpt_sha256": "d733800c8c121f0505268f408a533833c2f23d594db998afce9ca12a76f3186b"
+    },
+    {
+      "candidate_id": "w2-fd75748d322eff62ee312ce9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fd75748d322eff62ee312ce9/text_witness",
+      "excerpt_sha256": "3c6f4439a2ef232737c2896104d7634ad42ecd1eba218769c4ddebb3c12c0381"
+    },
+    {
+      "candidate_id": "w2-dbfd3c3576183eff793def1a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dbfd3c3576183eff793def1a/text_witness",
+      "excerpt_sha256": "a3473df534dc8b157e20759d72165fffed5bdda28fe37240924bce0d8eb99320"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "morgan-mandy-bcg",
+    "url": "https://www.comedy.co.uk/tv/mandy/interviews/diane-morgan/",
+    "title": "Diane Morgan interview — Mandy, British Comedy Guide",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:04:49.613820Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn771view1",
+    "note": "Q/R publiée le 19 juillet 2025 ; entretien promotionnel possiblement repris de matériel BBC, pas une enquête indépendante."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-08347a793bc858abd71ac137",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08347a793bc858abd71ac137/text_witness",
+      "excerpt_sha256": "f67fb4914941e66d65c0df3372b6a65b9c399bb47cb487564ee5a0d1501b012a"
+    },
+    {
+      "candidate_id": "w2-91d9b744fe091fc00209d2bb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-91d9b744fe091fc00209d2bb/text_witness",
+      "excerpt_sha256": "0418e18ba1219bb51c2301a338f068fc087fc1ec3ac3e9e04eedca694fc6741b"
+    },
+    {
+      "candidate_id": "w2-b3c5a66c8771965e1e2aa953",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3c5a66c8771965e1e2aa953/text_witness",
+      "excerpt_sha256": "00840a92ae3b41d24b2221cb7d6c8df3682270c1af4349acf1ccaffa3bbf175a"
+    }
+  ]
+}

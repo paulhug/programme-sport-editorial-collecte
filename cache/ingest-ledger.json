@@ -4597,5 +4597,87 @@
       "2a6251201776280996cc9ba1267c2e2f8ef1be3cffe51c361ddcf40c7299ff99",
       "8ca0a3ca9251eca26b5ba943e0ff3c68271b16406f6fd20fc594dbf552d6b46c"
     ]
+  },
+  "diawara-okay-example": {
+    "quoted_words": 21,
+    "processed": [
+      "8ed5f61dc1407708dc9db8f64cc10f791581ed062f085b94fd67914580e360bd",
+      "0249c2d1a1b8136bfd80fe8487499542a7400340f3aaf531358c13ef46943d7a",
+      "f87209144c9b70df490af71246691f400b6aa9e91f07b7f4e4b1a3c024883458"
+    ]
+  },
+  "morgan-mandy-bcg": {
+    "quoted_words": 23,
+    "processed": [
+      "d2fa6fa60589af9c79a884b00ca8ad60bf2855d87492db920fe232672d818b19",
+      "e5b9707a79802b378e42674dad1020f3d6c756780d6dd5527604be543c735255",
+      "364789b2b7a390aa734774a402bcac95e4ee754dec87845f809f6436dd379338"
+    ]
+  },
+  "naheulbeuk-wq": {
+    "quoted_words": 16,
+    "processed": [
+      "f3de9c9da2550860913a955baa40ea11003078a77d320be04917d388283f913c",
+      "62ec070c90424402326867ca749e70151d0006dd7111ed39a21da35910a4eea9"
+    ]
+  },
+  "sakdiyah-asiatimes": {
+    "quoted_words": 21,
+    "processed": [
+      "46db63dfb0a12376e1595f36b91338aa4cbfa1321fac0532cd705658472b5dcb",
+      "bed753975a25f8e65c19932a7e3072e8ac9a986dd1381d568779dfe63b5538c7",
+      "aa2fb9ea76f8c427ead8a310b5c5a792cb4105128865a1282c7ac40b34292dd5"
+    ]
+  },
+  "sakdiyah-index": {
+    "quoted_words": 20,
+    "processed": [
+      "ab9c746b9d4b29dd53b823b5b47fd2763b170f567f84a525185b6979efcb6830",
+      "d3c5e23db930230ba4b3b7e2acaa85bc6e622fb26802f0a9ec0e4773710c11eb"
+    ]
+  },
+  "biswa-timecab": {
+    "quoted_words": 15,
+    "processed": [
+      "56d26dc9d14d5b9956aa2a48ec4f772bc352199a470736e000adfdf1e77eecc8",
+      "014e395084808de21350cae9189de4fd3c161a9ae5356c27862a398bbe85d7ac"
+    ]
+  },
+  "goose-official-tagline": {
+    "quoted_words": 13,
+    "processed": [
+      "5e735bf56dd4d64cb69047995da1fb504dce57d3ef1501c9dbdebe26d59125d1"
+    ]
+  },
+  "kaamelott-loth-wq": {
+    "quoted_words": 18,
+    "processed": [
+      "2bbdf4bed363ce7993960da3db78e6fce74fce509ec860f2243e88250ba7d889",
+      "53c11d06f964f2d5f4b25431e0e25059b3cdf3099c776f043f56c801ee16cb17"
+    ]
+  },
+  "pugliese-humorsapiens": {
+    "quoted_words": 20,
+    "processed": [
+      "3be5af9c8f0007064b7dd7294a12b4331eb30282001519680e30059fb6ce81d3",
+      "9cde7be776b008e518cad1db48170f146e2feefcce21c9217d3b4c4118ec7e91",
+      "fab12802713b0a15980e30c990d5a125ff5e734145cf5f1bce3f7922be9954f8"
+    ]
+  },
+  "marcel-mqam": {
+    "quoted_words": 21,
+    "processed": [
+      "88211822d761419231aecc2ed36e3fee97cc2c06d98ea685e9eef78f7d8d01dd",
+      "8ddbefc3b08baa9407fb9185df6ff61dc71759acf16281550b7392c5e7286711",
+      "52965c3b7cd284271a3c5e62c80037aa317bcd5dec91f7b1534b1e24a7b47d9e"
+    ]
+  },
+  "carroza-0223": {
+    "quoted_words": 17,
+    "processed": [
+      "6ca003aac222fa4c531b1ff9b9224337882dd32dab73168b0e56ad5fed8ea68b",
+      "f5738fa455f61f663b9aede85adca73f574d0638beacb265e7cb710f0fe57355",
+      "7953efdadd390632478b74c8f67ae4cfff478be062a1a058e780bfc5cbbbd631"
+    ]
   }
 }

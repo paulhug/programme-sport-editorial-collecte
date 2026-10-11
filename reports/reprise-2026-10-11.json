@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:01:30.584307+00:00",
+  "checked_at": "2026-10-11T01:07:10.509386+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1364,
-  "new_candidates": 396,
+  "candidates": 1391,
+  "new_candidates": 423,
   "lots_added": [
     "160",
     "161",
@@ -66,17 +66,22 @@
     "217",
     "218",
     "219",
-    "220"
+    "220",
+    "221",
+    "222",
+    "223",
+    "224",
+    "225"
   ],
-  "next_lot": "221",
-  "opened_text_proofs": 1362,
-  "opened_primary_text_proofs": 661,
-  "opened_secondary_text_proofs": 701,
-  "distinct_source_urls": 625,
+  "next_lot": "226",
+  "opened_text_proofs": 1389,
+  "opened_primary_text_proofs": 673,
+  "opened_secondary_text_proofs": 716,
+  "distinct_source_urls": 636,
   "rejected_duplicates": 39,
   "new_rejected_duplicates": 3,
   "verification_levels": {
-    "opened_text_match": 1362,
+    "opened_text_match": 1389,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -178,6 +183,16 @@
       "retrieval_ref": "turn750view0",
       "reason": "Écran JavaScript / vérification anti-robot.",
       "action": "Source différée ; aucun extrait ni contournement."
+    },
+    {
+      "url": "https://tfmlog.univie.ac.at/caring-media/god-doesnt-care/",
+      "retrieval_ref": "turn776view0",
+      "reason": "Timeout fetching ; aucun extrait ingéré, source reportée."
+    },
+    {
+      "url": "https://thecreativeindependent.com/people/kim-gordon-and-bill-nace-on-collaboration/",
+      "retrieval_ref": "turn783view0",
+      "reason": "403 Forbidden ; pas de contournement, aucun extrait ingéré."
     }
   ],
   "source_decisions": [
@@ -205,6 +220,16 @@
       "url": "https://www.heraldo.es/noticias/ocio-y-cultura/2023/07/15/francisco-ibanez-retrato-del-dibujante-que-hacia-reir-a-los-ninos-y-a-los-adultos-1665132.html",
       "retrieval_ref": "turn768view2",
       "reason": "L123 réserve explicitement la reproduction à une autorisation écrite ; aucun extrait ingéré."
+    },
+    {
+      "url": "https://pitchfork.com/news/38754-janelle-monae-talks-robots-diddy-and-her-genre-bursting-new-album/",
+      "retrieval_ref": "turn780view0",
+      "reason": "Condition de reproduction et de cache avec autorisation écrite ; aucun extrait retenu."
+    },
+    {
+      "url": "https://www.lanacion.com.ar/espectaculos/esperando-carroza-frases-mas-iconicas-35-anos-nid2362252/",
+      "retrieval_ref": "turn783view1",
+      "reason": "Interdiction expresse de reproduction totale ou partielle ; aucun extrait retenu."
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "goose-official-tagline",
+    "url": "https://untitled.goose.game/",
+    "title": "Untitled Goose Game — site officiel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:06:10.895705Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn776view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c91bc33aea302f1f2cdcefbc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c91bc33aea302f1f2cdcefbc/text_witness",
+      "excerpt_sha256": "61fdeefdca980214a69e79392681b710ea0e8bd969fc6be29cb99fc2cdeb0f74"
+    }
+  ]
+}

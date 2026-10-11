@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "pugliese-humorsapiens",
+    "url": "https://humorsapiens.com/node/7493",
+    "title": "Entrevista a David Pugliese — Humor Sapiens",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:06:40.320305Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn779view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-46a30bab524c34fbaa258e9f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-46a30bab524c34fbaa258e9f/text_witness",
+      "excerpt_sha256": "c35eccbe29c46007b18a1c0f4db6c3239a0333fac64cb4d634d14fda4ae1c5ad"
+    },
+    {
+      "candidate_id": "w2-a139d3a7a8f06f4b736174bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a139d3a7a8f06f4b736174bc/text_witness",
+      "excerpt_sha256": "7f54adfdf96467dcb14df4a78cf616e4787c5816e7ede9389ccf4a0cebdf3376"
+    },
+    {
+      "candidate_id": "w2-2e37d6c417bc7cb7e6db52bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2e37d6c417bc7cb7e6db52bf/text_witness",
+      "excerpt_sha256": "3f5504fbae31755bd6dd2954df257ef1c764285b233f2a414364d9263b367180"
+    }
+  ]
+}

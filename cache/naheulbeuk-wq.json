@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "naheulbeuk-wq",
+    "url": "https://fr.wikiquote.org/wiki/Le_Donjon_de_Naheulbeuk",
+    "title": "Le Donjon de Naheulbeuk — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:04:49.613830Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn771view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-af9616ec9d4cb5a828bc8982",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af9616ec9d4cb5a828bc8982/text_witness",
+      "excerpt_sha256": "ed833abc830877c4744a65741f2e621a257dc2948991a3425de739f8350e4b59"
+    },
+    {
+      "candidate_id": "w2-f6fb86896bcb89a9c3851c10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f6fb86896bcb89a9c3851c10/text_witness",
+      "excerpt_sha256": "714484ccbf87511f67c0e5d8024460ae38b674d06a3d19bbbbdaa55ac176905c"
+    }
+  ]
+}

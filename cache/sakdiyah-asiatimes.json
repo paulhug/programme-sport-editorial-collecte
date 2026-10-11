@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "sakdiyah-asiatimes",
+    "url": "https://asiatimes.com/2018/01/punchy-punchlines-courageous-comic/",
+    "title": "Punchy punchlines of a courageous comic — Asia Times",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:05:20.253505Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn773view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a886cbb1f35346873213293c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a886cbb1f35346873213293c/text_witness",
+      "excerpt_sha256": "4f5216497747e7ee47e7865828e4bdd9243097df81ad948ec9bf25fc7fc131ee"
+    },
+    {
+      "candidate_id": "w2-1d062d2cfa73680d18506d9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d062d2cfa73680d18506d9b/text_witness",
+      "excerpt_sha256": "76d4340e87c926d4ab40b671ac4406208950201bb1710cec24b819a84fb1748a"
+    },
+    {
+      "candidate_id": "w2-1160942a86d9ef1a5d76cd98",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1160942a86d9ef1a5d76cd98/text_witness",
+      "excerpt_sha256": "ef7bf41aba198cd8ece0c324024a94f9f66085487e7f750a8ae555e4f8bde4d6"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "carroza-0223",
+    "url": "https://www.0223.com.ar/nota/2021-5-6-11-2-0-las-frases-mas-recordadas-de-esperando-la-carroza-a-36-anos-de-su-estreno",
+    "title": "Las frases más recordadas de Esperando la Carroza — 0223",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:07:08.989628Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn783view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f7ee17de932b44f6300e0c23",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f7ee17de932b44f6300e0c23/text_witness",
+      "excerpt_sha256": "3327f4db2a0edc4b457dafb39f34c074ec3a46dd04778baf084db3f141681152"
+    },
+    {
+      "candidate_id": "w2-260345c9110c0b5f735b6ce9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-260345c9110c0b5f735b6ce9/text_witness",
+      "excerpt_sha256": "c2b84a6c7d3e8ed3e27867ddd63610386cf6c7cbb9cf2884a044bab8955f0c19"
+    },
+    {
+      "candidate_id": "w2-2ba4c3f1f19668a937acbd06",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ba4c3f1f19668a937acbd06/text_witness",
+      "excerpt_sha256": "ae43308b78096e7e6277a311bac2f5468c5fdc5c63ab8ba3efee0a609bf2e6bb"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "marcel-mqam",
+    "url": "https://www.moviequotesandmore.com/marcel-the-shell-with-shoes-on-quotes/",
+    "title": "Marcel the Shell with Shoes On — MovieQuotesandMore",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:06:40.320372Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn780view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-19528eb26dc4079df58fbcaf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-19528eb26dc4079df58fbcaf/text_witness",
+      "excerpt_sha256": "fd05fbc6a22e2a29d79a62b20dcc7551ca64b1bdb6f37b479d70fb08d904a162"
+    },
+    {
+      "candidate_id": "w2-364a32b1f671ed82152db274",
+      "excerpt_pointer": "data/candidates.jsonl#w2-364a32b1f671ed82152db274/text_witness",
+      "excerpt_sha256": "dc79865eddf45798e08f447c2445df0071dd6bfb9d0e77e85686acfaa4bb4fae"
+    },
+    {
+      "candidate_id": "w2-7946b05ac66740addf749259",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7946b05ac66740addf749259/text_witness",
+      "excerpt_sha256": "78f1a034850e536b8da8158ed2daa7021f1e0c87dea6624b5b54dfab4db9db5f"
+    }
+  ]
+}

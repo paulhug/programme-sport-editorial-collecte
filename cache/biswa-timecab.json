@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "biswa-timecab",
+    "url": "https://amp.scroll.in/article/819242/why-is-it-taking-so-much-time-the-universe-is-expanding-biswa-kalyan-rath-on-time-travelling-taxis",
+    "title": "Biswa Kalyan Rath on time-travelling taxis — Scroll",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:05:20.253551Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn773view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fc107f71e04eef3b9e09cce6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc107f71e04eef3b9e09cce6/text_witness",
+      "excerpt_sha256": "16642c850b53d8f43e3de08eaf70efc595eeedc16ad0f53a0e547ca10b164746"
+    },
+    {
+      "candidate_id": "w2-0cb7da8dc28c0a922d84877b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0cb7da8dc28c0a922d84877b/text_witness",
+      "excerpt_sha256": "c1905195985ce28c25f97d0f93331beee6b8f07033eb1eff14e862ae79b77a70"
+    }
+  ]
+}

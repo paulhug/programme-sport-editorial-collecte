@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "sakdiyah-index",
+    "url": "https://www.indexoncensorship.org/2016/04/shazia-mirza-sakdiyah-maruf-interview-comedy-censorship/",
+    "title": "Shazia Mirza interviews Sakdiyah Ma’ruf — Index on Censorship",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:05:20.253541Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn773view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ac669bcc6b8d4b3448364d71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac669bcc6b8d4b3448364d71/text_witness",
+      "excerpt_sha256": "72642b599e2d64049691b7d32ee36d2c02cb537e43c1fe076e52ff6c039e0ae3"
+    },
+    {
+      "candidate_id": "w2-92b671fb82d5798a7fec4af1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-92b671fb82d5798a7fec4af1/text_witness",
+      "excerpt_sha256": "08853f3ab599697c5a6ff7ea720211cbad7dffdc62dbb7f8fbe76b4e4f338e6a"
+    }
+  ]
+}
