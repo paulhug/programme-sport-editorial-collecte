@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "obm441-ify",
+    "url": "https://maximumfun.org/transcripts/one-bad-mother/transcript-one-bad-mother-episode-441-lets-go-to-the-movies-with-or-without-kids-with-ify-nwadiwe/",
+    "title": "Maximum Fun — One Bad Mother 441, transcription",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:00:24.337000Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1052view1",
+    "note": "Transcription publiée par le producteur ; timecodes documentaires, pas preuve d’écoute ; année non établie."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5b3728416fc630f27321b5ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b3728416fc630f27321b5ed/text_witness",
+      "excerpt_sha256": "8df1f64e04d1f7d8d146e61877c9a9356ac993f55ffaa501d1ad470fdd8c04c1"
+    },
+    {
+      "candidate_id": "w2-761d02c62c476277370131fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-761d02c62c476277370131fc/text_witness",
+      "excerpt_sha256": "fd6607eef576e943a77f10e0063048ca42bb052145a2e33f2cc8e061520012d4"
+    }
+  ]
+}

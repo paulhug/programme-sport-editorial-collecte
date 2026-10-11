@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "5volt-profile",
+    "url": "https://www.nintendo.com/jp/character/wario/en/member/5-volt/index.html",
+    "title": "Nintendo — 5-Volt, Employee Showcase",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:00:53.359334Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1054view1",
+    "note": "Profil fictif officiel ; témoin anglais dans le texte alternatif."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-22e63c757f322468262cb56a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22e63c757f322468262cb56a/text_witness",
+      "excerpt_sha256": "8e9cbe16cb52ac3f4ac78862b07417d36b2b6036b46676290b6355defc789876"
+    }
+  ]
+}

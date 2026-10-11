@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "suleiman-cannes2002",
+    "url": "https://cineuropa.org/fr/newsdetail/499/",
+    "title": "Cineuropa — Cannes 2002, Palmarès",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:55:17.107214Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1046view1",
+    "note": "Compte rendu de remise de prix ; version française de propos de scène, langue originale non précisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c52227b934ed114e352e27b9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c52227b934ed114e352e27b9/text_witness",
+      "excerpt_sha256": "d7ed15b383e0a858e7780a2b4385ea219787feee8ddc3c757d1c7e54cca75d30"
+    }
+  ]
+}

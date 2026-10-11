@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "romesh-ranganation2021",
+    "url": "https://www.comedy.co.uk/tv/the_ranganation/interviews/romesh-ranganathan-on-series3/",
+    "title": "British Comedy Guide — Romesh Ranganathan, The Ranganation série 3",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:56:40.964833Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1050view0",
+    "note": "Entretien publié le 6 février 2021 ; propos réels sur les enregistrements depuis son garage, pas répliques de fiction."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67bb5481955259bbe8a6ad5b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67bb5481955259bbe8a6ad5b/text_witness",
+      "excerpt_sha256": "d5bec7c1a052733aa88f8dde4c95377ded8d7a2f252a6907df418471a71b4321"
+    },
+    {
+      "candidate_id": "w2-910f6dddda87a6fc4a19b435",
+      "excerpt_pointer": "data/candidates.jsonl#w2-910f6dddda87a6fc4a19b435/text_witness",
+      "excerpt_sha256": "50cc764ddfc4b36a255670070a47dfb4e58121a66cbee4412aecfd93effaa828"
+    }
+  ]
+}

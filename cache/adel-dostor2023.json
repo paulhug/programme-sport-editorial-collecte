@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "adel-dostor2023",
+    "url": "https://www.dostor.org/4397214",
+    "title": "Al-Dostor — Hassan Amin, répliques associées à Adel Imam",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:55:17.107184Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1046view0",
+    "note": "Article du 16 mai 2023 ; extraits de films et théâtre. Adel Imam est l’interprète, pas le scénariste ; films et vidéos non visionnés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b90531877d2bdb3b875cd10b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b90531877d2bdb3b875cd10b/text_witness",
+      "excerpt_sha256": "0941425e80a5efcec8e33ac7931e36d95e4b3758010bd967e94d634c9f2b493d"
+    },
+    {
+      "candidate_id": "w2-ed9698aa7d17d0eb85f4e380",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed9698aa7d17d0eb85f4e380/text_witness",
+      "excerpt_sha256": "9393cbc45ca8769971fcf23d0a7f695d0d3e5180b4de4e9f6a9643e208a5ced1"
+    },
+    {
+      "candidate_id": "w2-39038f3ebf07e1d9c37a9bbd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-39038f3ebf07e1d9c37a9bbd/text_witness",
+      "excerpt_sha256": "084f98255d976856c886d33745e34777a5807f7bf7e583c223f14c1368afba93"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wario-profile",
+    "url": "https://www.nintendo.com/jp/character/wario/en/member/wario/index.html",
+    "title": "Nintendo — Wario, Employee Showcase",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:00:53.359307Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1054view0",
+    "note": "Texte de personnage sur le site officiel, lu dans le texte alternatif des images ; aucune occurrence en jeu établie."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5af8b014dd8f586062d24ef8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5af8b014dd8f586062d24ef8/text_witness",
+      "excerpt_sha256": "1c54596cdf392adf98aad58eccb5543ab148f808678e32e8567f7c4d18a8608d"
+    },
+    {
+      "candidate_id": "w2-2aedec935c4e464c863b04a2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2aedec935c4e464c863b04a2/text_witness",
+      "excerpt_sha256": "3c6fbfbd831de2b4e37c2dc71aca81875040188be3bd5209474f3dec3f81eae9"
+    }
+  ]
+}

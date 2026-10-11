@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "secondo-fantozzi",
+    "url": "https://it.wikiquote.org/wiki/Il_secondo_tragico_Fantozzi",
+    "title": "Wikiquote italien — Il secondo tragico Fantozzi",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:01:05.734833Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1054view2",
+    "note": "Source communautaire secondaire ; scénario crédité à Benvenuti, De Bernardi, Villaggio et Salce ; audiovisuel non contrôlé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-695dc16810e45ed060af1008",
+      "excerpt_pointer": "data/candidates.jsonl#w2-695dc16810e45ed060af1008/text_witness",
+      "excerpt_sha256": "d5dc264b3514892b598d42c6deaf0e8b13686d696358d2b5cb88422af8d3ef28"
+    },
+    {
+      "candidate_id": "w2-2c33ac3ee0f31e964dce92fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2c33ac3ee0f31e964dce92fa/text_witness",
+      "excerpt_sha256": "df6f096e8eaec6b4f271a8b4f9cd5284e9128b12e9ebde49ea2daa54d255904c"
+    },
+    {
+      "candidate_id": "w2-62f875a4fd2702545d401b96",
+      "excerpt_pointer": "data/candidates.jsonl#w2-62f875a4fd2702545d401b96/text_witness",
+      "excerpt_sha256": "bbb5247408877b195818a71cb80cb4342245ef035ccb8f5fdca707da9bac24dc"
+    }
+  ]
+}

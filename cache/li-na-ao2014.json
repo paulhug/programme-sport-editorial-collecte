@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "li-na-ao2014",
+    "url": "https://ausopen.com/history/memorable-moments/2014-first-asian-winner",
+    "title": "Australian Open — 2014, First Asian winner",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:00:22.592144Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1052view0",
+    "note": "Rétrospective institutionnelle citant le discours ; enregistrement audiovisuel lié mais non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ec0c5062ab20ef884f1ea0ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec0c5062ab20ef884f1ea0ca/text_witness",
+      "excerpt_sha256": "0c19ce558c4b01d38921146f69877918c0dad676a929a8f847e78ec35d5648ad"
+    },
+    {
+      "candidate_id": "w2-e820a04d0ebfdce3f72726b4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e820a04d0ebfdce3f72726b4/text_witness",
+      "excerpt_sha256": "73ce4fd4bae7ba68b36a062b3a936b80a44e7ac4b487c79f8198ecd425b345ee"
+    }
+  ]
+}
