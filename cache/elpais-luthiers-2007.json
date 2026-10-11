@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "elpais-luthiers-2007",
+    "url": "https://elpais.com/diario/2007/05/01/madrid/1178018665_850215.html",
+    "title": "Es peor un chiste mal construido que la telebasura",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:25:02.787414Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn837view0",
+    "note": "Entretien de Daniel Verdú avec Les Luthiers, 1 mai 2007. Attribution de chaque réponse conservée ; pas de captation consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-44e73594e2318d5b058df073",
+      "excerpt_pointer": "data/candidates.jsonl#w2-44e73594e2318d5b058df073/text_witness",
+      "excerpt_sha256": "817428321ab1f0ba596873cc1bfec230234b29bdf1f12a4515151441f59b8a8a"
+    },
+    {
+      "candidate_id": "w2-856e16e5b7b87c8bf6729d45",
+      "excerpt_pointer": "data/candidates.jsonl#w2-856e16e5b7b87c8bf6729d45/text_witness",
+      "excerpt_sha256": "3b09c8bd348b1f517abfa173c17715485f5cdb9bfd85360102dea418a93beb4e"
+    },
+    {
+      "candidate_id": "w2-14f79274dbd4216492eadd19",
+      "excerpt_pointer": "data/candidates.jsonl#w2-14f79274dbd4216492eadd19/text_witness",
+      "excerpt_sha256": "736f44803d06b42950c732eddc657c39d9e71b82fabbdc286b9a0ee94a6c9454"
+    },
+    {
+      "candidate_id": "w2-3b8412631496497e4dc98919",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b8412631496497e4dc98919/text_witness",
+      "excerpt_sha256": "998db49b31f5a475714353c675ad34fc9b3510fa726deb1c4e58bd7a69fc60f6"
+    }
+  ]
+}

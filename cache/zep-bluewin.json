@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "zep-bluewin",
+    "url": "https://www.bluewin.ch/fr/infos/regional/zep-enfant-jaurais-bien-aime-avoir-un-copain-comme-titeuf-1876582.html",
+    "title": "Zep : Enfant, j’étais timide… — blue News",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:20:55.432768Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn824view1",
+    "note": "Entretien de Valérie Passello publié le 8 septembre 2023."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f5cb0d1bce2653b7eed99377",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f5cb0d1bce2653b7eed99377/text_witness",
+      "excerpt_sha256": "f24407e7378a8fdc9f97dae36d65f59a48c6147ceab39b60fb0b967b3ec9a9ca"
+    },
+    {
+      "candidate_id": "w2-bfadbd028208cbe6b7cac0d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bfadbd028208cbe6b7cac0d6/text_witness",
+      "excerpt_sha256": "2391388dd60972dec355bd09023687f4b6f387e07729cf5d9bee4021515d2bbe"
+    }
+  ]
+}

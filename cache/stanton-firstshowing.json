@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "stanton-firstshowing",
+    "url": "https://www.firstshowing.net/2008/interview-wall-es-writer-and-director-andrew-stanton/",
+    "title": "Interview: Wall-E’s Writer and Director Andrew Stanton — FirstShowing",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:22:20.621333Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn832view0",
+    "note": "Entretien d’Alex Billington à Pixar, publié le 23 juin 2008."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-93d8735046e7239e29bebfc1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-93d8735046e7239e29bebfc1/text_witness",
+      "excerpt_sha256": "53aaed39852c4e3629560fcfc7d6ff5dfd0a46defc4a7148436469ec313481d3"
+    },
+    {
+      "candidate_id": "w2-7999213bc91ddc1091c4fda3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7999213bc91ddc1091c4fda3/text_witness",
+      "excerpt_sha256": "1f572d1ea106bbd18d19ada11bda82b1b45cfe9cbe53dc5a358b7c4225645b71"
+    }
+  ]
+}

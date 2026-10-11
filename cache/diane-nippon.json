@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "diane-nippon",
+    "url": "https://www.nippon.com/en/japan-topics/c12601/",
+    "title": "Laughing and Learning: How Diane Kichijitsu Picked Up Japanese — Nippon.com",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:22:51.818659Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn834view1",
+    "note": "Article avec propos recueillis, Richard Medhurst, 4 juillet 2023 ; texte original anglais indiqué L50."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9894db534e7521bfcb4c294d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9894db534e7521bfcb4c294d/text_witness",
+      "excerpt_sha256": "289026fee2a06cf51f0473ea725e785af141308e48e23547a6aa09f6fded1924"
+    },
+    {
+      "candidate_id": "w2-eb43efdd896610e918a51aa2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb43efdd896610e918a51aa2/text_witness",
+      "excerpt_sha256": "a51f75804a996ff3c495e20f06ae0adf8ba5eca5d785ca38f0f1c22ed0ea15ef"
+    },
+    {
+      "candidate_id": "w2-6fa2bcebe66fdd2e01899141",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6fa2bcebe66fdd2e01899141/text_witness",
+      "excerpt_sha256": "215e9136bbfd4aac7522fc438158a8b6d0ca56ebf6f9cab0b0595928c86b557c"
+    }
+  ]
+}

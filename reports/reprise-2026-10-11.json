@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:19:30.882347+00:00",
+  "checked_at": "2026-10-11T01:25:04.672083+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1444,
-  "new_candidates": 476,
+  "candidates": 1467,
+  "new_candidates": 499,
   "lots_added": [
     "160",
     "161",
@@ -86,17 +86,22 @@
     "237",
     "238",
     "239",
-    "240"
+    "240",
+    "241",
+    "242",
+    "243",
+    "244",
+    "245"
   ],
-  "next_lot": "241",
-  "opened_text_proofs": 1442,
-  "opened_primary_text_proofs": 706,
-  "opened_secondary_text_proofs": 736,
-  "distinct_source_urls": 664,
+  "next_lot": "246",
+  "opened_text_proofs": 1465,
+  "opened_primary_text_proofs": 721,
+  "opened_secondary_text_proofs": 744,
+  "distinct_source_urls": 673,
   "rejected_duplicates": 39,
   "new_rejected_duplicates": 3,
   "verification_levels": {
-    "opened_text_match": 1442,
+    "opened_text_match": 1465,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "shozo-nippon",
+    "url": "https://www.nippon.com/en/people/e00019/",
+    "title": "The Neighborly Humor of Sit-Down Comedy — Nippon.com",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:22:51.818635Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn834view0",
+    "note": "Entretien japonais de Sakurai Shin du 4 juin 2012, traduction anglaise publiée le 28 août 2012. Histoire racontée sous forme résumée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7fe2c44fd0f1c8cf1676d1bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7fe2c44fd0f1c8cf1676d1bf/text_witness",
+      "excerpt_sha256": "d7a3eaa900d78c61aba898c676133c2bdf5cd04df52daa29df611ea46ad805f9"
+    }
+  ]
+}

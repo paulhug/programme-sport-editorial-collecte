@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "walle-wq",
+    "url": "https://en.wikiquote.org/wiki/WALL-E",
+    "title": "WALL-E — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:22:20.621301Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn831view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0c962965b0525a9e25ccc6f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c962965b0525a9e25ccc6f4/text_witness",
+      "excerpt_sha256": "d09ef072a3ac19d597aaed572f4fdbafed6fae6d59ac77b307dda5f37bae9439"
+    },
+    {
+      "candidate_id": "w2-1285279e53e9ee3880349ae1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1285279e53e9ee3880349ae1/text_witness",
+      "excerpt_sha256": "5845aea209119fe9a40539f7bb5af65c7008aea39faedc9a5bc99dcdb70c2870"
+    },
+    {
+      "candidate_id": "w2-d7f9241b664998869d4c0374",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7f9241b664998869d4c0374/text_witness",
+      "excerpt_sha256": "b2dfc703909453ef523bd09026c63565eba3791cc5b231056609e774e0283655"
+    }
+  ]
+}

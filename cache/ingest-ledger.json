@@ -4872,5 +4872,73 @@
       "7ec4a6b9ceb43fc1bce00545bc75ee7bf6f5dfbe1672ed06c0c1bf3d4cbd2960",
       "217c26f4763f4d90c26effeac521b4a611d66ea220239d53681a1d0351267dec"
     ]
+  },
+  "tsai-deserted": {
+    "quoted_words": 21,
+    "processed": [
+      "867a09c94fd5fa6fa2859db63fa0ee66d3041bb3f7f73c89e7d211407fa54aa5",
+      "73177ce67fa28f54cdc64f5935e106569d22d2c36492d1ce6ee98a13d41db134",
+      "2fe6713829e77dd591bd89d6feaca0359c23b678a3d4c1772a585d3d910e1252"
+    ]
+  },
+  "zep-bluewin": {
+    "quoted_words": 20,
+    "processed": [
+      "999f63ff685814402f226e3fdbfa4cc51be2a64b6aac1f1531057be0aa873aee",
+      "51c6b56121141328eb49387b9b73a74d6ac1b7370f240733ee165b3791262cde"
+    ]
+  },
+  "parks7-wq": {
+    "quoted_words": 24,
+    "processed": [
+      "e141b51be3fed92ebb6d6f95225b672c95d26f6862ac5c09712c7bf7684bc643",
+      "1285a8aa148bb58474c50ba717271f1fd1a775986cf777200594ee8c4aba6a99"
+    ]
+  },
+  "dnd-mqam": {
+    "quoted_words": 21,
+    "processed": [
+      "39491d124ae3ef1970df46c7f170ea3f936525095870009dbdadb74f7e71c390",
+      "6495b2871b113a62df0eccaeb9d0b50da60ce0ded3389edaf122a4fa9a827f8b",
+      "6e48c454f96cd6f20385eda185675a209caedea17fbd213f42326d9ce15c4da9"
+    ]
+  },
+  "walle-wq": {
+    "quoted_words": 15,
+    "processed": [
+      "cb4509ce2eb22e21120404208448a5b8cf05582554a212d2961ffe92b39bfe90",
+      "f1c846e81a18cfe2a4a245fe7141d75f8dd5eca26d78a40b8390b5fd7d742fbc",
+      "98858357d31049a9a58b5c37f6f13627e32d06eae46ab6d0196e09fac9fa043d"
+    ]
+  },
+  "stanton-firstshowing": {
+    "quoted_words": 23,
+    "processed": [
+      "9381753a260d0b92e5a7a42d44a0f4bda8a23f5d3b7db9abafb7bc1378d06342",
+      "3dcde64c12c4c4cf5bbc9a5d5bcef0d88c17100721dce56a42d091a89de7505e"
+    ]
+  },
+  "shozo-nippon": {
+    "quoted_words": 25,
+    "processed": [
+      "01aabba6cad02d5a40f3e444ecb6f0115d81a286760c81d475246fd402892218"
+    ]
+  },
+  "diane-nippon": {
+    "quoted_words": 21,
+    "processed": [
+      "344e80ba9bedfe22ce07c98ebc1a5e0b7347028268999e6c22c4c825d0874150",
+      "7a70c9168c0226582e9608e1fc7b2a76c8cce7fe71b641e2f4ac69e0e679363d",
+      "97dab06d033f07902832f5074c24047937f53fae435ae17bd95557b7c351b07b"
+    ]
+  },
+  "elpais-luthiers-2007": {
+    "quoted_words": 21,
+    "processed": [
+      "ff25f14618a40b9a868d4217e533a3c8b2ca6d18496d60ece8fdf1deb7b62259",
+      "1ea0536f4d40b7f019a3eb0c394161bf7f1c4e26f5a357843e9164d44ce688fc",
+      "00d8f4d80be97dd85e5d276cd32c5e3368ef663865f15c24d89f1f2a9adcf8fb",
+      "54ceff87843fe363474d69507c3f8c22a61dcf2622ecb6e58ab741d0b0278236"
+    ]
   }
 }

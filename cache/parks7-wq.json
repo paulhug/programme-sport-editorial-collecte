@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "parks7-wq",
+    "url": "https://en.wikiquote.org/wiki/Parks_and_Recreation_(season_7)",
+    "title": "Parks and Recreation, season 7 — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:21:36.791465Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn827view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f9ad0dd5802e130d453ffa60",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f9ad0dd5802e130d453ffa60/text_witness",
+      "excerpt_sha256": "caa5fdfb41be2cb6418eee7d8eceaf5e65d8c254770a8df2d1603a7083675884"
+    },
+    {
+      "candidate_id": "w2-cafaf593328bfecbfef660bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cafaf593328bfecbfef660bd/text_witness",
+      "excerpt_sha256": "b731b5cf8cf1063b3b6ac818e20595c381eae31d1fe8d55b8bbb590f85b1268a"
+    }
+  ]
+}

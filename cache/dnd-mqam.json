@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "dnd-mqam",
+    "url": "https://www.moviequotesandmore.com/dungeons-and-dragons-honor-among-thieves-quotes/",
+    "title": "Dungeons & Dragons: Honor Among Thieves Best Quotes — MovieQuotesandMore",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:21:36.791493Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn828view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f49ce3c97ef0f6ca30f6d87d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f49ce3c97ef0f6ca30f6d87d/text_witness",
+      "excerpt_sha256": "e2af99c28766ea299c17704f8456e1355055d20ceb54d7b396ffeb937102eb54"
+    },
+    {
+      "candidate_id": "w2-917eb490a7ff1da87be82692",
+      "excerpt_pointer": "data/candidates.jsonl#w2-917eb490a7ff1da87be82692/text_witness",
+      "excerpt_sha256": "e187200ad0fa97f2fb2caaa182e557df70f83c7e0640988cc544b9c52c3085d9"
+    },
+    {
+      "candidate_id": "w2-8f59dee632db8635683e1c44",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8f59dee632db8635683e1c44/text_witness",
+      "excerpt_sha256": "8d25712e96d4a2ac09d06b5c6ed9f1af48c3e0bf6ff5059b4f414485b953c307"
+    }
+  ]
+}
