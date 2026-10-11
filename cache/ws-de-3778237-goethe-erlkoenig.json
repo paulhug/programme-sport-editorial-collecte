@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-de-3778237-goethe-erlkoenig",
+    "url": "https://de.wikisource.org/w/index.php?oldid=3778237",
+    "title": "Erlkönig",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "oldid 3778237, 2021-05-14T19:34:34Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 15,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fff55830818ed8f752f0055a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fff55830818ed8f752f0055a/text_witness",
+      "excerpt_sha256": "7dcb17f101a2bce7a7e0e3461203fca0e4a62e7d1579a463ba1b9e328f5357a3"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-ru-4958966-pushkin-ya-vas",
+    "url": "https://ru.wikisource.org/w/index.php?oldid=4958966",
+    "title": "Я вас любил: любовь ещё, быть может (Пушкин)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "oldid 4958966, 2023-08-18T09:46:19Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 13,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fca1a761a87e53fa859527f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fca1a761a87e53fa859527f4/text_witness",
+      "excerpt_sha256": "771c9aa6d46389efe36dccf8798143d881c0359fe297c83a035087874bb1e67c"
+    }
+  ]
+}

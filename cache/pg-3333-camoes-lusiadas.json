@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-3333-camoes-lusiadas",
+    "url": "https://www.gutenberg.org/cache/epub/3333/pg3333.txt",
+    "title": "Os Lusíadas",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: July 1, 2002 [eBook #3333]; Most recently updated: June 11, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 22,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2574e9eeec09c5c1266d46d8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2574e9eeec09c5c1266d46d8/text_witness",
+      "excerpt_sha256": "0550f2d4a22265ba7536b75b0a258b4622e6b003ef01aad739e300e16384b3c1"
+    }
+  ]
+}

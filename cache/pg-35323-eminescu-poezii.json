@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-35323-eminescu-poezii",
+    "url": "https://www.gutenberg.org/cache/epub/35323/pg35323.txt",
+    "title": "Poezii",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: February 18, 2011 [eBook #35323]",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 9,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4221f5ad59e66ae5ed4ea00c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4221f5ad59e66ae5ed4ea00c/text_witness",
+      "excerpt_sha256": "c6b08e90aee422c2a3b57fcffdcaff22c5142af15d9aa0bd67c52711f9ff0c51"
+    }
+  ]
+}

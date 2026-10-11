@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-uk-558238-shevchenko-zapovit",
+    "url": "https://uk.wikisource.org/w/index.php?oldid=558238",
+    "title": "Струни/1/Заповіт",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "oldid 558238, 2023-02-07T18:42:32Z ; texte lu sur le rendu HTML de cette révision",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 13,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7c176ee14e7ac13958aee83e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c176ee14e7ac13958aee83e/text_witness",
+      "excerpt_sha256": "74ee68ba6104e8580569905e08d5f73eb8692bf2571a2207e313573f541d87f6"
+    }
+  ]
+}

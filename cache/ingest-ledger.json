@@ -9040,5 +9040,89 @@
       "195fa5ba8fc0bc84386c2abd15f79f10585ef7e24242a4d979a4738e45b728bd",
       "9ae9809474307ea4c50c6f4fee7b11e8f4bac035759e57e8b5b8bafdfa3930b5"
     ]
+  },
+  "pg-218-caesar-gallico": {
+    "quoted_words": 21,
+    "processed": [
+      "0dc78f8ed64f10cb8b4a0aba9cfeaaac9c58097185f0c9d2d167708d9d69ce43"
+    ]
+  },
+  "ws-it-3857646-dante-inferno-1": {
+    "quoted_words": 19,
+    "processed": [
+      "12086f73d7049a27c0bfe15c5fdfff2a6e5030e7c23562d922a19cf824c45993"
+    ]
+  },
+  "pg-3333-camoes-lusiadas": {
+    "quoted_words": 22,
+    "processed": [
+      "d9f0b2a34142c1e13a183af1967d2df2917dc4c9c087d77c49e5a5932afe5109"
+    ]
+  },
+  "pg-4650-voltaire-candide": {
+    "quoted_words": 10,
+    "processed": [
+      "7a522baf948979031a81b31a9da42621324bcb1013a2b17d14b824045030110b"
+    ]
+  },
+  "pg-2229-goethe-faust-1": {
+    "quoted_words": 16,
+    "processed": [
+      "b9e67891e56efa3a3e99190597056909f9463ca82c86d219d3886bdfbb4270cd"
+    ]
+  },
+  "ws-de-3778237-goethe-erlkoenig": {
+    "quoted_words": 15,
+    "processed": [
+      "375dc46feb1dc67b0efc17b38f976db1d9b44f3dc98466724fa028cc8c911c8f"
+    ]
+  },
+  "ws-ru-4958966-pushkin-ya-vas": {
+    "quoted_words": 13,
+    "processed": [
+      "b71d9b810c76daab2ab1efdf82030df6fd15e40542152b5e5081947edffa19c4"
+    ]
+  },
+  "pg-2000-cervantes-quijote": {
+    "quoted_words": 12,
+    "processed": [
+      "b9431724d6c5fd45890a6bba1ae1029c0bbb1a28ca514686c94aca1abe986107"
+    ]
+  },
+  "pg-7000-lonnrot-kalevala": {
+    "quoted_words": 9,
+    "processed": [
+      "0fc89df3ad293317e68d02ddee9aabc36ed475b5a7cc13d592b84598c8f9c7ee"
+    ]
+  },
+  "pg-31536-mickiewicz-tadeusz": {
+    "quoted_words": 7,
+    "processed": [
+      "927ed99762bc25d078db417d3c4f5757c2ea559d0ec1dc662f04590132cbb4b2"
+    ]
+  },
+  "pg-35323-eminescu-poezii": {
+    "quoted_words": 9,
+    "processed": [
+      "684ad2d5a5da25401252ad825f1c1d66169b4b4af9d4a700c5dd0e0d5f10c61d"
+    ]
+  },
+  "ws-he-355538-bereshit": {
+    "quoted_words": 7,
+    "processed": [
+      "907b7b6d3cee216d9f1d16686e0c91fe9af9ac8f9c6120582cdff65c706b6f13"
+    ]
+  },
+  "ws-ar-532024-imru-muallaqa": {
+    "quoted_words": 6,
+    "processed": [
+      "b05c62d968db282f710baf2e89a9166c09c8101f1a97aff82e254f7ae260261a"
+    ]
+  },
+  "ws-uk-558238-shevchenko-zapovit": {
+    "quoted_words": 13,
+    "processed": [
+      "78c93ec21e5447e17e3e0c40c94b70cba294b9d70990b08231530175694e6985"
+    ]
   }
 }

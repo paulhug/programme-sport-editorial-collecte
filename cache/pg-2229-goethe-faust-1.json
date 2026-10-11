@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-2229-goethe-faust-1",
+    "url": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+    "title": "Faust: Der Tragödie erster Teil",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: June 1, 2000 [eBook #2229]; Most recently updated: June 11, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 16,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-364cfa73ca31ac0db7896eb2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-364cfa73ca31ac0db7896eb2/text_witness",
+      "excerpt_sha256": "250b68c432d61a6f0e9eb79e64d689f9f02832bf3639df178f33ed1abe6fc671"
+    }
+  ]
+}

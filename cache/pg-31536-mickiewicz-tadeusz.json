@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-31536-mickiewicz-tadeusz",
+    "url": "https://www.gutenberg.org/cache/epub/31536/pg31536.txt",
+    "title": "Pan Tadeusz",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: March 7, 2010 [eBook #31536]; en-tête du texte ouvert sans ligne Most recently updated",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 7,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8468fc7c05b3581eafc392d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8468fc7c05b3581eafc392d6/text_witness",
+      "excerpt_sha256": "d0b27db65ef2dbfbea84c4d09b383743c096daad1ebd31c49823291d764fc30d"
+    }
+  ]
+}

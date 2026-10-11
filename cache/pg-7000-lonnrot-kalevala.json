@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-7000-lonnrot-kalevala",
+    "url": "https://www.gutenberg.org/cache/epub/7000/pg7000.txt",
+    "title": "Kalevala",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Most recently updated: December 30, 2020; fichier présenté comme l’édition 1849",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 9,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-08ca64efa938bac2610d1409",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08ca64efa938bac2610d1409/text_witness",
+      "excerpt_sha256": "af9d445550cd1b4eb19b0568442800a1ecfaae90233f9311cba32f349f932f03"
+    }
+  ]
+}

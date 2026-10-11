@@ -15344,14 +15344,14 @@
   {
     "id": "guardian-juliet-stevenson-2026",
     "url": "https://www.theguardian.com/culture/2026/oct/11/juliet-stevenson-interview-10-chaotic-questions",
-    "title": "Juliet Stevenson: ‘Do I have a nemesis? Where do we start? Putin, Musk, Trump, Erdoğan, Modi, Netanyahu’",
+    "title": "Juliet Stevenson: ‘Do I have a nemesis? Where do we start?’",
     "nature": "primary",
     "access": "opened",
-    "checked_at": "2026-10-11T07:55:00Z",
+    "checked_at": "2026-10-11T08:34:38.112Z",
     "revision": null,
     "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
     "quote_budget_words": 25,
-    "retrieval_ref": "turn5view0"
+    "retrieval_ref": "turn19view0"
   },
   {
     "id": "guardian-dan-houser-2025",
@@ -15544,18 +15544,6 @@
     "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
     "quote_budget_words": 25,
     "retrieval_ref": "turn17view2"
-  },
-  {
-    "id": "guardian-juliet-stevenson-2026",
-    "url": "https://www.theguardian.com/culture/2026/oct/11/juliet-stevenson-interview-10-chaotic-questions",
-    "title": "Juliet Stevenson: ‘Do I have a nemesis? Where do we start?’",
-    "nature": "primary",
-    "access": "opened",
-    "checked_at": "2026-10-11T08:34:38.112Z",
-    "revision": null,
-    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
-    "quote_budget_words": 25,
-    "retrieval_ref": "turn19view0"
   },
   {
     "id": "guardian-kiley-reid-2025",
@@ -15928,5 +15916,173 @@
     "rights": "Transcription bénévole d’Aozora Bunko d’après une édition Chikuma citée en bas de fichier. Aucune autorisation de publication pour Programme Sport n’en découle.",
     "quote_budget_words": 25,
     "retrieval_ref": "grok-classic-2026-10-11-lot741-aozora"
+  },
+  {
+    "id": "pg-218-caesar-gallico",
+    "url": "https://www.gutenberg.org/cache/epub/218/pg218.txt",
+    "title": "C. Iuli Caesaris De Bello Gallico, I-IV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: July 3, 2008 [eBook #218]; Most recently updated: March 15, 2009",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 21,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "ws-it-3857646-dante-inferno-1",
+    "url": "https://it.wikisource.org/w/index.php?oldid=3857646",
+    "title": "Divina Commedia/Inferno/Canto I",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "oldid 3857646, 2026-07-05T21:30:07Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 19,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "pg-3333-camoes-lusiadas",
+    "url": "https://www.gutenberg.org/cache/epub/3333/pg3333.txt",
+    "title": "Os Lusíadas",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: July 1, 2002 [eBook #3333]; Most recently updated: June 11, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 22,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "pg-4650-voltaire-candide",
+    "url": "https://www.gutenberg.org/cache/epub/4650/pg4650.txt",
+    "title": "Candide, ou l'optimisme",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: November 1, 2003 [eBook #4650]; Most recently updated: November 17, 2022",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 10,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "pg-2229-goethe-faust-1",
+    "url": "https://www.gutenberg.org/cache/epub/2229/pg2229.txt",
+    "title": "Faust: Der Tragödie erster Teil",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: June 1, 2000 [eBook #2229]; Most recently updated: June 11, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 16,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "ws-de-3778237-goethe-erlkoenig",
+    "url": "https://de.wikisource.org/w/index.php?oldid=3778237",
+    "title": "Erlkönig",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "oldid 3778237, 2021-05-14T19:34:34Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 15,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "ws-ru-4958966-pushkin-ya-vas",
+    "url": "https://ru.wikisource.org/w/index.php?oldid=4958966",
+    "title": "Я вас любил: любовь ещё, быть может (Пушкин)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "oldid 4958966, 2023-08-18T09:46:19Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 13,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "pg-2000-cervantes-quijote",
+    "url": "https://www.gutenberg.org/cache/epub/2000/pg2000.txt",
+    "title": "Don Quijote",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: December 1, 1999 [eBook #2000]; Most recently updated: January 17, 2021",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 12,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "pg-7000-lonnrot-kalevala",
+    "url": "https://www.gutenberg.org/cache/epub/7000/pg7000.txt",
+    "title": "Kalevala",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Most recently updated: December 30, 2020; fichier présenté comme l’édition 1849",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 9,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "pg-31536-mickiewicz-tadeusz",
+    "url": "https://www.gutenberg.org/cache/epub/31536/pg31536.txt",
+    "title": "Pan Tadeusz",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: March 7, 2010 [eBook #31536]; en-tête du texte ouvert sans ligne Most recently updated",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 7,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "pg-35323-eminescu-poezii",
+    "url": "https://www.gutenberg.org/cache/epub/35323/pg35323.txt",
+    "title": "Poezii",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: February 18, 2011 [eBook #35323]",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 9,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "ws-he-355538-bereshit",
+    "url": "https://he.wikisource.org/w/index.php?oldid=355538",
+    "title": "בראשית מנוקד מסומן",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "oldid 355538, 2009-11-27T11:48:15Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 7,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "ws-ar-532024-imru-muallaqa",
+    "url": "https://ar.wikisource.org/w/index.php?oldid=532024",
+    "title": "معلقة امرئ القيس",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "oldid 532024, 2025-07-15T15:44:35Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 6,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  {
+    "id": "ws-uk-558238-shevchenko-zapovit",
+    "url": "https://uk.wikisource.org/w/index.php?oldid=558238",
+    "title": "Струни/1/Заповіт",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "oldid 558238, 2023-02-07T18:42:32Z ; texte lu sur le rendu HTML de cette révision",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 13,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
   }
 ]

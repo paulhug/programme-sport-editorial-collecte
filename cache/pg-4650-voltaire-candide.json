@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-4650-voltaire-candide",
+    "url": "https://www.gutenberg.org/cache/epub/4650/pg4650.txt",
+    "title": "Candide, ou l'optimisme",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:40:30Z",
+    "revision": "Release date: November 1, 2003 [eBook #4650]; Most recently updated: November 17, 2022",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 10,
+    "retrieval_ref": "grok-classic-2026-10-11-lot742-langues-absentes"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e1fc796d1ba39079a8ca1093",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e1fc796d1ba39079a8ca1093/text_witness",
+      "excerpt_sha256": "8d6025e98891307d1b264973bf430d3d8dd781496341648038fb4ca9674e2183"
+    }
+  ]
+}
