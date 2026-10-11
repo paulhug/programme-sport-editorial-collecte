@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T03:18:04.876494+00:00",
+  "checked_at": "2026-10-11T03:23:19.873404+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1855,
-  "new_candidates": 887,
+  "candidates": 1882,
+  "new_candidates": 914,
   "lots_added": [
     "160",
     "161",
@@ -234,17 +234,26 @@
     "385",
     "386",
     "387",
-    "388"
+    "388",
+    "389",
+    "390",
+    "391",
+    "392",
+    "393",
+    "394",
+    "395",
+    "396",
+    "397"
   ],
-  "next_lot": "389",
-  "opened_text_proofs": 1853,
-  "opened_primary_text_proofs": 925,
-  "opened_secondary_text_proofs": 928,
-  "distinct_source_urls": 854,
+  "next_lot": "398",
+  "opened_text_proofs": 1880,
+  "opened_primary_text_proofs": 942,
+  "opened_secondary_text_proofs": 938,
+  "distinct_source_urls": 864,
   "rejected_duplicates": 42,
   "new_rejected_duplicates": 6,
   "verification_levels": {
-    "opened_text_match": 1853,
+    "opened_text_match": 1880,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -635,6 +644,18 @@
       "url": "https://www.ruadebaixo.com/odisseia-bruno-nogueira-goncalo-waddington-tiago-guedes-entrevista-18-3-2013.html",
       "retrieval_ref": "turn1077view2",
       "reason": "One moment please ; corps absent, aucune citation du résultat de recherche ingérée."
+    },
+    {
+      "url": "https://www.reddit.com/r/Bugsnax/comments/1evxibr",
+      "retrieval_ref": "turn1097view0",
+      "reason": "DisabledError : extraits de recherche non ingérés comme preuves.",
+      "retry": false
+    },
+    {
+      "url": "https://www.fifa.com/en/tournaments/womens/womensworldcup/australia-new-zealand2023/articles/usa-rapinoe-ertz-morgan-reaction-sweden-loss-womens-world-cup-2023",
+      "retrieval_ref": "turn1100view1",
+      "reason": "Page ouverte sans texte ; aucune réplique ingérée depuis le résultat de recherche.",
+      "retry": false
     }
   ],
   "source_decisions": [

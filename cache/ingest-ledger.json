@@ -6246,5 +6246,82 @@
       "481a9027d390e46aa0538eee690771348db2cf84e74c21d492f3e6baaaf59665",
       "1b364bdec89ed7bff29ca6b3db71d65371def22ea81b0dbf0b551ae29f327a80"
     ]
+  },
+  "bovi-sun-2026": {
+    "quoted_words": 18,
+    "processed": [
+      "0220e34afeb7327a8baaca070c1dd6283d3e6b571091c7846a38ccdf3d392c91",
+      "cbc31ae9abd552d8b86e643e99ba001ea1d89331dec44c65757f0afd9bbe41a2",
+      "82c876dbd1b5b404dede28921f613335f5956b234865fc08a21094bee0b8e510"
+    ]
+  },
+  "ali-wong-wiltern-2024-rs": {
+    "quoted_words": 20,
+    "processed": [
+      "f22368a7682dbba60d17f601941de1699ca714f1157ebcc2aaa780bb650ceef0",
+      "eda015a19d8bbd16b4968824fe947e3ed9ece6e902c1f234eaf0d3565388ac87",
+      "beee528a5e31a0b286227a63ceffa89e9c3b41b6c1c334ab2ee8cbe05a00bc20"
+    ]
+  },
+  "king-hill-s2-en-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "36f619f9c92e4ce985f1cff47fe7549a41a978756ab675213e7cf4545ce8d8e5",
+      "b7a52e8ed7b4ba0e9dedb707e338a61bee3e6e0bdf526923e73e1646667ebdc7",
+      "b3a9774094770fdaa3b88fdf86d07e004fb7ee36fe4761b909be9ede2872f8d2"
+    ]
+  },
+  "triplettes-fr-wq": {
+    "quoted_words": 13,
+    "processed": [
+      "f4d451182324075d847edf6b13fce949bdc77d47bde7451ef2b496cac23390d6"
+    ]
+  },
+  "cvc-mucho-ruido-59099": {
+    "quoted_words": 16,
+    "processed": [
+      "d5e558c707d0f7a381f3ddf288b55e12abaf453516a18f1569087d90736ae6c9",
+      "9f270c1576fa4870c81ca794ac63f827962b51d8b04ac32c4d37469c7dbfc0c6",
+      "46c8d52b21a90e261bc862600db3dbd15abfba989e5c21e4a3550cb81b873282"
+    ]
+  },
+  "nasa-earth-view-2020": {
+    "quoted_words": 24,
+    "processed": [
+      "cc673bda8cb4f12dea0a374e23b5b33a1a756438117634b4ac986b3da60edb22",
+      "1e6dca04e8df97cd0eb5cf140a3a1edd92b51660bdeec8fd0c8aee127a8b96d7",
+      "b8fe4edce3f8a4bbe5e39da3ca7ed33a3b3a60e74f505c040e1c41c55fde0b02"
+    ]
+  },
+  "fellag-placegrenet-2016": {
+    "quoted_words": 20,
+    "processed": [
+      "63464658fc972ff5305f0c5eb2403535095d12de418208f6762a3027a3e190aa",
+      "4f17af2330d21481ec214b1aa2e20f58ce8bc351189e788cb86e91d5a7fa94fe",
+      "345adb5e13365389f07cb1b5da3a8d49fac3257c6094cbd7b2e5a3c39b83c0c3"
+    ]
+  },
+  "patar-aubier-branches-2020": {
+    "quoted_words": 24,
+    "processed": [
+      "57dbfb03e3a810d550837f0f4cfe2b132246b1ab3da54fad77d2197a681808ee",
+      "48b01e755a5ebd5fb8a02d3263dc431ba5068122405c00a6471139e2307ed25a",
+      "04cb9626527240e4f078bc9f3a03a478a9587a152f57c1d9545443147862c4e5"
+    ]
+  },
+  "margolyes-guardian-2023": {
+    "quoted_words": 21,
+    "processed": [
+      "73f394388e4b598c302a142d9305547d98b55f18d273599474be926eb3fb234e",
+      "277babd627fa3c5892961e0c0029004590eacb6214978b0d7b33c69fd2d0010f"
+    ]
+  },
+  "bugsnax-official-site": {
+    "quoted_words": 16,
+    "processed": [
+      "0439c027e028634db6b7bf688b2319adf15dc60694c9a1e91faa7df667256659",
+      "2412c3f97878adaee73f96c29492afc99342be34385cad50eb04953237908bf7",
+      "926040bfb7241e4554e7650773fd8a88d7845da0f052638f5f1ad3c080f1c149"
+    ]
   }
 }

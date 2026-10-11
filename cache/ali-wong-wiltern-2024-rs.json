@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "ali-wong-wiltern-2024-rs",
+    "url": "https://ca.rollingstone.com/tv-movies/ali-wong-opened-up-about-her-divorce-dating-bill-hader-at-sold-out-comedy-show/",
+    "title": "Ali Wong Opened Up About Her Divorce, Dating Bill Hader at Sold-Out Comedy Show",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:19:57.082932Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1090view1",
+    "note": "Compte rendu de Krystie Lee Yandoli, Rolling Stone Canada, 14 mai 2024 ; courtes citations du spectacle, pas une captation consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-93b69d4b8bfe59ad06780488",
+      "excerpt_pointer": "data/candidates.jsonl#w2-93b69d4b8bfe59ad06780488/text_witness",
+      "excerpt_sha256": "aed4442bafbbd7237c9b5f09c8cbb50f738b4f46931ad704ffe822a4ecb7f8a7"
+    },
+    {
+      "candidate_id": "w2-bb7591619ef559da5fbeef79",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb7591619ef559da5fbeef79/text_witness",
+      "excerpt_sha256": "4f57a65921a02d32c16f3b598d048937f633a37b5c6c24e59f505aff7fb7dc40"
+    },
+    {
+      "candidate_id": "w2-0233b4090a561de6f9d4b9c0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0233b4090a561de6f9d4b9c0/text_witness",
+      "excerpt_sha256": "5b2387175c00116cc9445e027422fe4a6e4fae73b79aca0c43b321b5003e61dd"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "cvc-mucho-ruido-59099",
+    "url": "https://cvc.cervantes.es/lengua/refranero/ficha.aspx?Lng=0&Par=59099",
+    "title": "Refranero multilingüe — Mucho ruido y pocas nueces",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:21:01.726284Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1094view1",
+    "note": "Fiche institutionnelle de l’Instituto Cervantes ; attestation et rapprochements de proverbes, pas leur première occurrence."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c3862ab068d2831ae0bf7ff7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3862ab068d2831ae0bf7ff7/text_witness",
+      "excerpt_sha256": "bda85ba00aac7c66d67b8693989e1c93c05dd9e9e622f42294df9f6c93c08f31"
+    },
+    {
+      "candidate_id": "w2-73687e0affc4576b8d0e5633",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73687e0affc4576b8d0e5633/text_witness",
+      "excerpt_sha256": "78d0a115fc169ca9d04af6ed67ff1ffad4a9690cacc94c70a6515bef69be616f"
+    },
+    {
+      "candidate_id": "w2-446f9312fc7e6ee6c6016c94",
+      "excerpt_pointer": "data/candidates.jsonl#w2-446f9312fc7e6ee6c6016c94/text_witness",
+      "excerpt_sha256": "9c5d9e8d08b75a8c50fc73e9fa787f299e09c04a13b9eea937ba688efda61935"
+    }
+  ]
+}

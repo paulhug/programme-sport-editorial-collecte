@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "bugsnax-official-site",
+    "url": "https://www.bugsnax.com/",
+    "title": "Bugsnax — site officiel Young Horses",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:23:04.886283Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1096view1",
+    "note": "Textes promotionnels directement présents sur le site officiel ; aucun dialogue du jeu ni enregistrement collecté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-31675235346e2600d0e8892b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31675235346e2600d0e8892b/text_witness",
+      "excerpt_sha256": "6bf2110ff8206a7dca2381684893d8164d1a95425a2c3a7ab19b37b22d22b9f8"
+    },
+    {
+      "candidate_id": "w2-910310c173b6d031585cdf04",
+      "excerpt_pointer": "data/candidates.jsonl#w2-910310c173b6d031585cdf04/text_witness",
+      "excerpt_sha256": "3a112b766dfb1f1c6f83535272eedb47e6e2c1b9c421fbfb0ce6a893bb4dfa90"
+    },
+    {
+      "candidate_id": "w2-a22909b1998c6a611b867c86",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a22909b1998c6a611b867c86/text_witness",
+      "excerpt_sha256": "656ede9756aad30a76b0051b1c70d04188b7adce24408cb91cbb9e200975f9ed"
+    }
+  ]
+}

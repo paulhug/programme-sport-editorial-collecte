@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "patar-aubier-branches-2020",
+    "url": "https://branchesculture.com/2020/03/25/pic-pic-et-andre-bd-casterman-interview-vincent-patar-stephane-aubier-humour-animation-cinema-panique-au-village-belge/",
+    "title": "Pic Pic et André, du Septième au Neuvième Art de Patar et Aubier",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:22:32.140145Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1099view1",
+    "note": "Entretien d’Alexis Seny, Branchés Culture, 25–26 mars 2020. Réponses distinctement attribuées à Vincent et Stéphane."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4984bdc1072d2262a09efa74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4984bdc1072d2262a09efa74/text_witness",
+      "excerpt_sha256": "30f2dcc11391a3de11330be10148b56b4de0a1072f6553c5a7d5f7a46368f691"
+    },
+    {
+      "candidate_id": "w2-f2a9d8aa1f2f18e58332ed6f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2a9d8aa1f2f18e58332ed6f/text_witness",
+      "excerpt_sha256": "d8201f86835dc0e3cfa03f1278ab7e1ee65f4d8cf70b035a84ab761a7854afa8"
+    },
+    {
+      "candidate_id": "w2-d711c17b8939950ebc71b632",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d711c17b8939950ebc71b632/text_witness",
+      "excerpt_sha256": "035413852c10846eb9d0e7bf4f9f3eba5f3c5c215064be1823a81910a59c2616"
+    }
+  ]
+}

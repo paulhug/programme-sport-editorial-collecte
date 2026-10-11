@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "nasa-earth-view-2020",
+    "url": "https://www.nasa.gov/podcasts/on-a-mission/season-three-episode-1-an-astronauts-view-of-earth/",
+    "title": "On a Mission — An Astronaut’s View of Earth",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:21:44.314035Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1096view0",
+    "note": "Transcription officielle NASA du podcast publié le 20 octobre 2020 ; interviews originellement enregistrées pour Down to Earth, selon L466. Titre et narration indiquent saison 3, épisode 1, malgré un champ automatique saison 1."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-58ed6f890fc08cd2f9be601d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58ed6f890fc08cd2f9be601d/text_witness",
+      "excerpt_sha256": "da7c95bc89b08c32b06dd254fbbb03003fbbddf635f82fa0fc758e2b24cf9547"
+    },
+    {
+      "candidate_id": "w2-920f09ff52e64c8422c54185",
+      "excerpt_pointer": "data/candidates.jsonl#w2-920f09ff52e64c8422c54185/text_witness",
+      "excerpt_sha256": "e04561f080d9a9fb66fcfd4c2f3576c23d78530a62f1b8fbcd4a424230cd5db2"
+    },
+    {
+      "candidate_id": "w2-2bc19f657814c3cc0948850d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2bc19f657814c3cc0948850d/text_witness",
+      "excerpt_sha256": "a601cbcc9503f87fbed208275d8ab360668f504ff3bf5bafa6607f3e26512600"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "margolyes-guardian-2023",
+    "url": "https://www.theguardian.com/film/2023/jan/05/miriam-margolyes-people-have-this-idea-that-im-a-walking-cesspit-i-think-its-quite-unfair",
+    "title": "Miriam Margolyes — Film & Music reader interview",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:23:03.003050Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1100view0",
+    "note": "Réponses de Margolyes aux lecteurs, recueillies par Rich Pelley, 5 janvier 2023 ; extraits strictement courts."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-02fd8bd097f52761e319af5d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-02fd8bd097f52761e319af5d/text_witness",
+      "excerpt_sha256": "9dbb9c221ab6705923303e8a18b42ce05d565ac4e28a5f31c027a8f9427f5688"
+    },
+    {
+      "candidate_id": "w2-26b5abb9e489ba95124a056f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-26b5abb9e489ba95124a056f/text_witness",
+      "excerpt_sha256": "c0ee6bfeb9448e5ceaad4912793e4cc4141a45f2f97e37aa06c1d5f0b6e8d5b3"
+    }
+  ]
+}

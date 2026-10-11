@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "triplettes-fr-wq",
+    "url": "https://fr.wikiquote.org/wiki/Les_Triplettes_de_Belleville",
+    "title": "Les Triplettes de Belleville — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:21:01.726260Z",
+    "revision": "318788",
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1094view0",
+    "note": "Page communautaire, révision 318788 ; citation française du film, aucune parole de chanson collectée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5f3537c640c9ee32618956f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f3537c640c9ee32618956f9/text_witness",
+      "excerpt_sha256": "88eba7d5aa9cf86a1775ca7b983652f7569e6e69491a35c9e06703fa598cb247"
+    }
+  ]
+}

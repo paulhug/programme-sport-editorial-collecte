@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "bovi-sun-2026",
+    "url": "https://thesun.ng/i-once-got-a-joke-idea-at-a-cemetery-bovi-comedian/",
+    "title": "I once got a joke idea at a cemetery — Bovi, comedian",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:19:55.174871Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1090view0",
+    "note": "Entretien de Rita Okoye avec Bovi Ugboma, Saturday Sun, 10 octobre 2026."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d6b565b4269f5bf4d9fe247e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d6b565b4269f5bf4d9fe247e/text_witness",
+      "excerpt_sha256": "7f21c440535df6492d1859d65c1935156c86eeaabc4a46709891a6310a9fe3db"
+    },
+    {
+      "candidate_id": "w2-6569bdd502ce238dd2d57066",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6569bdd502ce238dd2d57066/text_witness",
+      "excerpt_sha256": "3cec471ea46cc003d55be412a8096c4b47960f29ed73001924495e6a76a6e5a2"
+    },
+    {
+      "candidate_id": "w2-be817e067c9797d36eb885f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-be817e067c9797d36eb885f3/text_witness",
+      "excerpt_sha256": "c3b0a50b4ed1c5b099b28856f489bd233074cebf3478b3cd7525ed22e2e41602"
+    }
+  ]
+}
