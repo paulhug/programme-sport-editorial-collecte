@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "bovi-guardian-549",
+    "url": "https://guardian.ng/saturday-magazine/celebrity/bovi-i-am-a-very-serious-person-when-not-on-stage/",
+    "title": "Bovi — entretien Ijeoma Thomas-Odia, 31 décembre 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:57:17.924154Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1301view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-873415fae5ad8d036c7f80f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-873415fae5ad8d036c7f80f7/text_witness",
+      "excerpt_sha256": "9aa94d894662a8218735c4ce97b13dc7f519a07ff4175845a6973cc054e50d41"
+    },
+    {
+      "candidate_id": "w2-e60376c79eb9f9be6d1811a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e60376c79eb9f9be6d1811a7/text_witness",
+      "excerpt_sha256": "f9298d9db3dd26bcca7d07685881995fffbe50dec5456b41aa82d1ecb5f47cca"
+    },
+    {
+      "candidate_id": "w2-f6b41c458c667e6c1dd3b207",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f6b41c458c667e6c1dd3b207/text_witness",
+      "excerpt_sha256": "ab7719c6563f14ca8990097621a44ddb476e4b4d9d597f2b460031ee83815145"
+    }
+  ]
+}

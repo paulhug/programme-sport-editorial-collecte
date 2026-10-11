@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gauld-creative-546",
+    "url": "https://creativelivesinprogress.com/articles/tom-gauld",
+    "title": "Tom Gauld — entretien Siham Ali, 8 avril 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:56:45.434623Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1299view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-afea88330af153487de4fba1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-afea88330af153487de4fba1/text_witness",
+      "excerpt_sha256": "30136cc712e34ede600412ecce771aca37affaf17cc3de420af0bcef2b143d63"
+    }
+  ]
+}

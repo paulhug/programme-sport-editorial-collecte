@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "sindhu-standard-554",
+    "url": "https://www.standard.co.uk/culture/sindhu-vee-interview-comedy-show-soho-theatre-bush-theatre-a4013916.html",
+    "title": "Sindhu Vee — entretien Bruce Dessau, 11 décembre 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:59:17.624845Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1310view1; turn1310view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5f23ef36c39da74e65e7a791",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f23ef36c39da74e65e7a791/text_witness",
+      "excerpt_sha256": "3383cc96785a2716de4b2d565fabd9b35f11025500aea7a8ce0ecb84caef4c88"
+    },
+    {
+      "candidate_id": "w2-fc956754d8d97c7081c3fef7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc956754d8d97c7081c3fef7/text_witness",
+      "excerpt_sha256": "386d1395346c49f053054248a4e88fc1f59d500950d192c0b2d2d53b123d2821"
+    }
+  ]
+}

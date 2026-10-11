@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "kalliala-yle-556",
+    "url": "https://yle.fi/a/3-6866642",
+    "title": "Aake Kalliala — entretien Harri Nousiainen, Yle, 5 octobre 2013",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:00:21.761660Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1314view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3c6dd84dbec3bfce60c89f10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c6dd84dbec3bfce60c89f10/text_witness",
+      "excerpt_sha256": "408aa345303974e03fae0250bec26fa73e1c6f87b3d1b1011d1e26910baaa2af"
+    },
+    {
+      "candidate_id": "w2-5421bac93150a75294d3df66",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5421bac93150a75294d3df66/text_witness",
+      "excerpt_sha256": "56943635460dd70c6f8735302d6ef996b29829f57324d795d3cab7f009722b24"
+    }
+  ]
+}

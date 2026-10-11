@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "sunshine-metropolis-552",
+    "url": "https://metropolisjapan.com/rakugo-in-english/",
+    "title": "Katsura Sunshine — entretien Tamaki Hoshi, printemps 2025, mise en ligne 10 avril 2026",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:58:07.046434Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1304view0",
+    "note": "Article d’entretien original, d’abord publié dans le magazine printemps 2025 ; version en ligne datée 2026."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-efd0ed0066d76f2516ce7c83",
+      "excerpt_pointer": "data/candidates.jsonl#w2-efd0ed0066d76f2516ce7c83/text_witness",
+      "excerpt_sha256": "bcc31e56e0534f6c6abdc7d5cf5969f2e6da0e8cd683bc8e499e30299502c93c"
+    },
+    {
+      "candidate_id": "w2-eeeffd1dace2d5ebb0b757d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eeeffd1dace2d5ebb0b757d7/text_witness",
+      "excerpt_sha256": "15847f675da21f64b9791382d6575e941f86cbc2901afe0a45bd212547612cde"
+    }
+  ]
+}

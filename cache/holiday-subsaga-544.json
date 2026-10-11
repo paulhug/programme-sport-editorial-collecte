@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "holiday-subsaga-544",
+    "url": "https://subsaga.com/bbc/films/drama/2017/what-we-did-on-our-holiday.html",
+    "title": "What We Did on Our Holiday — sous-titres reproduits par Subsaga",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:56:06.028044Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1297view0; turn1297view1",
+    "note": "Répertoire tiers de sous-titres ; locuteurs non nommés. Le répertoire 2017 ne prouve pas l’année de production du film."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-07e9a91e03ff837bacc0d418",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07e9a91e03ff837bacc0d418/text_witness",
+      "excerpt_sha256": "2f94d1a9286e23dacf57eb40aa2e58e0783adfc23029154d405d83798aeff295"
+    },
+    {
+      "candidate_id": "w2-0735948e4249f22c95f0abc8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0735948e4249f22c95f0abc8/text_witness",
+      "excerpt_sha256": "0573a9063f9d34d23306f8868b98981a8f87d76e96f0a53bf81e0c0098cee073"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "gola-okayafrica-548",
+    "url": "https://www.okayafrica.com/loyiso-gola-details-his-upcoming-netflix-special-in-new-interview/166768",
+    "title": "Loyiso Gola — OkayAfrica, reprise de GQ South Africa, 24 février 2021",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:57:16.191790Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1301view1",
+    "note": "Source secondaire qui cite un entretien GQ South Africa ; original GQ non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c8e0345ce99bc791fd050b8d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c8e0345ce99bc791fd050b8d/text_witness",
+      "excerpt_sha256": "906f4e140538ddc54ac3eb9f577e7b5279598f523558acf4ec2632a1cd0bce63"
+    }
+  ]
+}

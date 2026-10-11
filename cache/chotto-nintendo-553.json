@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "chotto-nintendo-553",
+    "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-Nintendo-DSi/Volume-6-A-little-bit-of-brain-training/1-Chotto-/1-Chotto-1049361.html",
+    "title": "Iwata Asks — Nintendo DSi, Volume 6, chapitre 1 Chotto",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:58:41.469291Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1307view0",
+    "note": "Transcription institutionnelle traduite en anglais ; date de publication non affichée dans le passage consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b8a808bb51df9d02e3a06774",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b8a808bb51df9d02e3a06774/text_witness",
+      "excerpt_sha256": "1c8edfedf60677a9795b51e272b84cac9e8d0a36a2780e109059ea97f6755a63"
+    },
+    {
+      "candidate_id": "w2-2a3ed8501cd10116c95b3e48",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a3ed8501cd10116c95b3e48/text_witness",
+      "excerpt_sha256": "2a4c090129934cd5a34c03e5dc65a86e9e68a8b2756b6ccb15f34c4c35b9ecf7"
+    }
+  ]
+}

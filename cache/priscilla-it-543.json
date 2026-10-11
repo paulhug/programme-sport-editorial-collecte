@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "priscilla-it-543",
+    "url": "https://it.wikiquote.org/w/index.php?title=Priscilla_-_La_regina_del_deserto&oldid=1130883",
+    "title": "Priscilla — Wikiquote italien",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:55:51.114668Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1296view1",
+    "note": "Version italienne publiée par une compilation communautaire ; doublage non écouté, adaptateur non identifié."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4527e4f424701b692224bdf0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4527e4f424701b692224bdf0/text_witness",
+      "excerpt_sha256": "3ab59f2a928fdecd7ca82287e127baf0e55a144e4406c62ccb7ce1bde42f1972"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "koreeda-wochikochi-547",
+    "url": "https://www.wochikochi.jp/english/topstory/2022/03/075-koreeda.php",
+    "title": "Koreeda Hirokazu — Japan Foundation, entretien novembre 2021, publication 31 mars 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:56:47.146304Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1299view2",
+    "note": "Version anglaise institutionnelle ; entretien en ligne daté novembre 2021, publication mars 2022 ; langue orale et traducteur non précisés dans le passage consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33f3bb1a1928c7105b99c964",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33f3bb1a1928c7105b99c964/text_witness",
+      "excerpt_sha256": "d1bff6873dd523a287f806afb5f0fb3c393f00ed81b5d56d5ce6fbff3ed09ea4"
+    },
+    {
+      "candidate_id": "w2-f16e21dcff62d80c4477107c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f16e21dcff62d80c4477107c/text_witness",
+      "excerpt_sha256": "42c4c19f9d976704eef3f2062412901adbcdf14ba414a8ba7aad5a13ae9d9a80"
+    }
+  ]
+}

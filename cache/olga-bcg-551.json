@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "olga-bcg-551",
+    "url": "https://www.comedy.co.uk/live/circuit_training/olga-koch-interview/",
+    "title": "Olga Koch — Circuit Training 137, 24 juin 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:58:05.249673Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1303view1; turn1304view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3c7fc69a94b5abc16b5e9139",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c7fc69a94b5abc16b5e9139/text_witness",
+      "excerpt_sha256": "81d7580961531e3332869fff714016446383bcd6f31f2f55c5caebd7adcfcf2e"
+    },
+    {
+      "candidate_id": "w2-73d637f5305a0b9b4927b1fb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73d637f5305a0b9b4927b1fb/text_witness",
+      "excerpt_sha256": "468598670e6270469f888ff9fcf5234ad947989d88cf46eac341f06c861c00c3"
+    }
+  ]
+}

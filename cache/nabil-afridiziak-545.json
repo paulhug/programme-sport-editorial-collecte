@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "nabil-afridiziak-545",
+    "url": "https://www.afridiziak.com/interviews/nabil-abdulrashid/",
+    "title": "Nabil Abdulrashid — entretien Gillian Fisher, 28 février 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:56:43.588459Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1299view0",
+    "note": "Entretien direct ; la phrase du numéro de scène est citée par la journaliste, sans visionnage du numéro."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9131dafda22d1ebd42ecd057",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9131dafda22d1ebd42ecd057/text_witness",
+      "excerpt_sha256": "69e0a27dbe35135ff85b39f353f6efd066a854cdcfd94e3cdc5f26c272268972"
+    },
+    {
+      "candidate_id": "w2-a0572f7c80706fbdde23cb5d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a0572f7c80706fbdde23cb5d/text_witness",
+      "excerpt_sha256": "d7578b1b1230094748ece5c26f796a707143fddd10a657d612f6eabc3f2a6633"
+    },
+    {
+      "candidate_id": "w2-0ac56a2a0e3b50f725abc070",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ac56a2a0e3b50f725abc070/text_witness",
+      "excerpt_sha256": "0ef7fa422d308c99e434f953c7c9c7c0ee8767c8c8746b1854d5bf4b2c8ec698"
+    }
+  ]
+}

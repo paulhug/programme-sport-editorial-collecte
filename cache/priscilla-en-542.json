@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "priscilla-en-542",
+    "url": "https://en.wikiquote.org/w/index.php?title=The_Adventures_of_Priscilla,_Queen_of_the_Desert&oldid=3911780",
+    "title": "Priscilla — Wikiquote anglais",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:55:49.515535Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1296view0",
+    "note": "Compilation communautaire ; attribution et scénario indiqués par la page ; film non visionné."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9dc273944b530dd9485779d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9dc273944b530dd9485779d5/text_witness",
+      "excerpt_sha256": "cc48098f9293a83b9b6b842b3e87fc262d46ad3d1cd2d4ba9fd6653065c4ee6b"
+    },
+    {
+      "candidate_id": "w2-ee064e4792c3d4f5fd570e8f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ee064e4792c3d4f5fd570e8f/text_witness",
+      "excerpt_sha256": "dde632c05aa9bc48b1c47f738ed4625d7a9d92a1c70aa132c7d3f8da1899f6eb"
+    }
+  ]
+}
