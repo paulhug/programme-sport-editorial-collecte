@@ -129,6 +129,9 @@ Lot 779 : 9 citations, 4 sources nouvelles, 0 rejet. *Black Mirror* (22), *The O
 
 Lot 780 : 7 citations, 3 sources nouvelles, 0 rejet. *Severance* (21), *House of the Dragon* (23, auteur non nommé), *Arcane* (25, auteur non nommé). *Game of Thrones* et *No Country* ouverts : pas de répliques exploitables. Traductions de travail. `verify` : 3 126. Tests : 18, OK. Prochain lot : 781.
 
+Lot 781 : 9 citations, 5 sources nouvelles, 0 rejet. *Whiplash* (25), *Hidden Figures* (21), *Everything Everywhere All at Once* (18), *Margin Call* (17, J. C. Chandor), *Interstellar* (17, locuteur non isolé). « Science the shit out of this » déjà à l’index. Traductions de travail. `verify` : 3 135. Tests : 18, OK. Prochain lot : 782.
+
+
 
 
 

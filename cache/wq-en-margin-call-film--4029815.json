@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-margin-call-film--4029815",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4029815",
+    "title": "Margin Call (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:10:00Z",
+    "revision": "oldid 4029815",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot781"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7468efa7fd7225d04c17075e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7468efa7fd7225d04c17075e/text_witness",
+      "excerpt_sha256": "547884991bcee91122e9f2a5dcd7fc815535fade0dc552fa3f891a71b5897fce"
+    }
+  ]
+}

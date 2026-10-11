@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-everything-everywher-3955812",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3955812",
+    "title": "Everything Everywhere All at Once",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:10:00Z",
+    "revision": "oldid 3955812",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot781"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5dd38dd362b56503a060edc8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5dd38dd362b56503a060edc8/text_witness",
+      "excerpt_sha256": "17946520e8d62345ba8f4ae74bb25481801d0f41c0fa6bb27ad3ce7d4c79dc6c"
+    },
+    {
+      "candidate_id": "w2-8e418e2bb8cf02dcce2d4456",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e418e2bb8cf02dcce2d4456/text_witness",
+      "excerpt_sha256": "a45021cea9edd80f0bd3aab00506dfd86e2f5abceb0c2494ee8731faca25b604"
+    }
+  ]
+}

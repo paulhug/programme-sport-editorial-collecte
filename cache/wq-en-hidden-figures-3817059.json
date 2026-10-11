@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-hidden-figures-3817059",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3817059",
+    "title": "Hidden Figures",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:10:00Z",
+    "revision": "oldid 3817059",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot781"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d651b4e873863d639565b943",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d651b4e873863d639565b943/text_witness",
+      "excerpt_sha256": "b4a3cb96031639d044229eee9b6a1000d7ff30c4c26b8c0de274eedca059b9c4"
+    },
+    {
+      "candidate_id": "w2-04d90b242e0a7a2425d16ca7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04d90b242e0a7a2425d16ca7/text_witness",
+      "excerpt_sha256": "f1da238331b51bf1e431048f58e78a28e8ca82a2cb85a1da17ec0becc1784c61"
+    }
+  ]
+}

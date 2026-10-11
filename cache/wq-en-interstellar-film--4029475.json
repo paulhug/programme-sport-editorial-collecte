@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-interstellar-film--4029475",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4029475",
+    "title": "Interstellar (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:10:00Z",
+    "revision": "oldid 4029475",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot781"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ec738c13db6e604d3f83ca43",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec738c13db6e604d3f83ca43/text_witness",
+      "excerpt_sha256": "04a8dc9ab5161ec64d8f9024e8c2d2e62cd5bf4ba9ea9c1f1bc5fecd53b5dd36"
+    }
+  ]
+}
