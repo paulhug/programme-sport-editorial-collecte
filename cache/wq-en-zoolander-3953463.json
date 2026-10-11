@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-zoolander-3953463",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3953463",
+    "title": "Zoolander",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:50:00Z",
+    "revision": "oldid 3953463",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot774"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-16171c1f1db42280f6ea5cc9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16171c1f1db42280f6ea5cc9/text_witness",
+      "excerpt_sha256": "d12c1d9f395f61f94f77be4f537cdf9a744997933b64224c293bda30d64e2a44"
+    },
+    {
+      "candidate_id": "w2-ad74c2472dc6fbef7ca27832",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ad74c2472dc6fbef7ca27832/text_witness",
+      "excerpt_sha256": "81ec1e13207fd990a83c9d292c2428792f3e32693897e66a867d2f5a7d109922"
+    }
+  ]
+}

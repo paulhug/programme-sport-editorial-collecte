@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-legally-blonde-4019798",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4019798",
+    "title": "Legally Blonde",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:50:00Z",
+    "revision": "oldid 4019798",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot774"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-92da004f406cfb8b8c20046f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-92da004f406cfb8b8c20046f/text_witness",
+      "excerpt_sha256": "db9a9d63d0a62c1ff42737a1cd4c7c61553d1ca316f5bdce5504664056e05499"
+    },
+    {
+      "candidate_id": "w2-9659a71e31236e3a4d4acace",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9659a71e31236e3a4d4acace/text_witness",
+      "excerpt_sha256": "97fc240d8fca07666bffd1d2206d734c996c1ca9873b046b67b18561c9fc3dbb"
+    }
+  ]
+}

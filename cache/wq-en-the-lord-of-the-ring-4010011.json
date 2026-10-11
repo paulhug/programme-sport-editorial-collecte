@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-the-lord-of-the-ring-4010011",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4010011",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:50:00Z",
+    "revision": "oldid 4010011",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot774"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a3c88a87f90aac7adb0d0b97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3c88a87f90aac7adb0d0b97/text_witness",
+      "excerpt_sha256": "680372282502e96a2733353dc47343a80a1f3347112311f19a97b5e61da05f15"
+    }
+  ]
+}

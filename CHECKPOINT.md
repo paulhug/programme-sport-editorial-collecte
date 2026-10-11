@@ -115,6 +115,9 @@ Lot 772 : 9 citations, 6 sources nouvelles, 0 rejet. *Fleabag* (19), *Indiana Jo
 
 Lot 773 : 12 citations, 7 sources nouvelles, 1 rejet de réserve. *Spider-Man* (4), *The Avengers* (8), *Mad Max: Fury Road* (15), *The IT Crowd* (11), *Mrs. Doubtfire* (11), *Father Ted* (8), *Le Dîner de cons* (7, originaux français). « Not quite my tempo », « Were you rushing » et « Y'a pas de mal à se moquer des abrutis » déjà à l’index. « I am a loose lily… » déjà dans le corpus. Traductions de travail pour l’anglais. `verify` : 3 064. Tests : 18, OK. Prochain lot : 774.
 
+Lot 774 : 9 citations, 5 sources nouvelles, 0 rejet. *The Dark Knight* (18), *The Fellowship of the Ring* (18), *Peep Show* (21), *Legally Blonde* (14), *Zoolander* (12). « watch the world burn », « die a hero » et « the smallest person » déjà à l’index. Auteurs de *Peep Show* non nommés. Traductions de travail. `verify` : 3 073. Tests : 18, OK. Prochain lot : 775.
+
+
 
 
 
