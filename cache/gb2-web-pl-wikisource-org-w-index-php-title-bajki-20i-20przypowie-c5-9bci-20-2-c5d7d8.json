@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-c5d7d8",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/W%C3%B3%C5%82%20minister&oldid=3247771",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wół minister » — pl.wikisource (révision 3247771)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:33:19+02:00",
+    "revision": "oldid 3247771",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9070"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-084a42172344fea1570a4633",
+      "excerpt_pointer": "data/candidates.jsonl#w2-084a42172344fea1570a4633/text_witness",
+      "excerpt_sha256": "7186426330e27a75c7279ef871ac91bfea989d71f07d75037aa6101e5415be0c"
+    }
+  ]
+}

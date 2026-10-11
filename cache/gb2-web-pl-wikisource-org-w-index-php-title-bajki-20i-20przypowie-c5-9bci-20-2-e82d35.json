@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-e82d35",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Pieniacze&oldid=3247705",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Pieniacze » — pl.wikisource (révision 3247705)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:33:19+02:00",
+    "revision": "oldid 3247705",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9070"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-227aadb8e447f0c07584454f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-227aadb8e447f0c07584454f/text_witness",
+      "excerpt_sha256": "8839cb7bc40581538fe67dcc71312ffa625fcefb90689d3d084865cfb4d16d73"
+    }
+  ]
+}

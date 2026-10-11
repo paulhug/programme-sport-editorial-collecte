@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-9ac24f",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Doktor&oldid=3247622",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Doktor » — pl.wikisource (révision 3247622)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:33:19+02:00",
+    "revision": "oldid 3247622",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9070"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1ab254541ace60d72460f5d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ab254541ace60d72460f5d7/text_witness",
+      "excerpt_sha256": "8009ed572dddfebf8e50c2a726d20ffc277fa7affb1270128cd479ef5ba47d77"
+    }
+  ]
+}

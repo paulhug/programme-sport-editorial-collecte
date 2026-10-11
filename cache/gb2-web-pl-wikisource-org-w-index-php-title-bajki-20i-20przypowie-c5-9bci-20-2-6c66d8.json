@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-6c66d8",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Sk%C4%85py&oldid=3247730",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Skąpy » — pl.wikisource (révision 3247730)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:33:19+02:00",
+    "revision": "oldid 3247730",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9070"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ebbc96990df90fcb3d7f0ee0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ebbc96990df90fcb3d7f0ee0/text_witness",
+      "excerpt_sha256": "a5ee73ba58abb479f6675c4104cd23e9ca30526064fba8bdd7f6a42b80f8ded6"
+    }
+  ]
+}

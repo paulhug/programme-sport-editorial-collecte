@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-0005ee",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Przyjaciele&oldid=3247715",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Przyjaciele » — pl.wikisource (révision 3247715)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:33:19+02:00",
+    "revision": "oldid 3247715",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9070"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-194a5c91734e524ae224c356",
+      "excerpt_pointer": "data/candidates.jsonl#w2-194a5c91734e524ae224c356/text_witness",
+      "excerpt_sha256": "167f0821709f3717fdce1de045130bbf0a099615eea03d7d98c2679a251fd689"
+    }
+  ]
+}

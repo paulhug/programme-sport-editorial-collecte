@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-bd71d0",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Pan%20i%20pies&oldid=3247700",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Pan i pies » — pl.wikisource (révision 3247700)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:33:19+02:00",
+    "revision": "oldid 3247700",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9070"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3c2a23874984a47a666ff633",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c2a23874984a47a666ff633/text_witness",
+      "excerpt_sha256": "c4ee3417f26d020fe9fa62f33b40a0253e693714919913e406bdca659ee50cdc"
+    }
+  ]
+}

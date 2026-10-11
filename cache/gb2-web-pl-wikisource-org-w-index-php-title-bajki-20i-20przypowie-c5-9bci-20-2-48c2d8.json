@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-48c2d8",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/M%C4%85dry%20i%20g%C5%82upi&oldid=3247684",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Mądry i głupi » — pl.wikisource (révision 3247684)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:33:19+02:00",
+    "revision": "oldid 3247684",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9070"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0606eca2100fc80afe928e9c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0606eca2100fc80afe928e9c/text_witness",
+      "excerpt_sha256": "e50c43e9f06cb11d6620b9cbbb732c206adcb1539061ef8512f4ab7cf83765fa"
+    }
+  ]
+}
