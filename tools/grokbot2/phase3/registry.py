@@ -25,8 +25,10 @@ for c in C:
     else:
         m=re.search(r"Niveau de témoin : ([^.]+)\.",json.dumps(c["uncertainties"],ensure_ascii=False)); level=m.group(1) if m else src["nature"]
     if g in "DE": st="exclue"
-    elif g in "AB" and not c["protected"]: st="prête_pour_usage_éventuel"
-    elif g in "AB": st="à_revoir (droits)"
+    elif g=="A" and not c["protected"]: st="prête_pour_usage_éventuel"
+    elif g=="A": st="à_revoir (droits)"
+    elif g=="B" and c["protected"]: st="à_revoir (preuve B + droits)"
+    elif g=="B": st="à_revoir (preuve B)"  # B jamais « prête » sans revue humaine
     else: st="à_revoir (vérification)"
     out.append(dict(id=c["id"],lot=lot,grade=g,grade_basis=how,witness_level=level,protected=c["protected"],status=st,lang=c["original_language"],kind=c["kind"],source_nature=src["nature"]))
 json.dump(out,open(f"{R}/reports/grokbot2/status-registry.json","w"),ensure_ascii=False,indent=0)

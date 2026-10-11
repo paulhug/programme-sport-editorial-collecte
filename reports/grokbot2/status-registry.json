@@ -6,7 +6,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -18,7 +18,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -54,7 +54,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -66,7 +66,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -102,7 +102,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -186,7 +186,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -198,7 +198,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -270,7 +270,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -330,7 +330,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -894,7 +894,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": false,
-"status": "prête_pour_usage_éventuel",
+"status": "à_revoir (preuve B)",
 "lang": "grc",
 "kind": "real_quote",
 "source_nature": "secondary"
@@ -906,7 +906,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "fr",
 "kind": "real_quote",
 "source_nature": "secondary"
@@ -1458,7 +1458,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": false,
-"status": "prête_pour_usage_éventuel",
+"status": "à_revoir (preuve B)",
 "lang": "cy",
 "kind": "proverb",
 "source_nature": "secondary"
@@ -1554,7 +1554,7 @@
 "grade_basis": "audit",
 "witness_level": "Wikiquote (source secondaire)",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "real_quote",
 "source_nature": "secondary"
@@ -3270,7 +3270,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "OCR d’un fac-similé (Internet Archive) consulté ; page imprimée non contrôlée visuellement",
 "protected": false,
-"status": "prête_pour_usage_éventuel",
+"status": "à_revoir (preuve B)",
 "lang": "en",
 "kind": "real_quote",
 "source_nature": "secondary"
@@ -6318,7 +6318,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "presse de référence (franceinfo) citant la réplique ; scénario ou film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "fr",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -6666,7 +6666,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "presse d’époque (El País, édition du 24 février 1981) reproduisant le message ; enregistrement non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "es",
 "kind": "real_quote",
 "source_nature": "secondary"
@@ -8106,7 +8106,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "fr",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8118,7 +8118,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "fr",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8130,7 +8130,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "fr",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8142,7 +8142,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "de",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8154,7 +8154,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "de",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8166,7 +8166,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8178,7 +8178,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8190,7 +8190,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8202,7 +8202,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "ko",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8214,7 +8214,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "ko",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8226,7 +8226,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "ko",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8238,7 +8238,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -8250,7 +8250,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "scénario publié par Deadline (« Read the Screenplay », fourni par le distributeur) ; version écrite, film non contrôlé",
 "protected": true,
-"status": "à_revoir (droits)",
+"status": "à_revoir (preuve B + droits)",
 "lang": "en",
 "kind": "fiction_quote",
 "source_nature": "secondary"
@@ -13302,7 +13302,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "transcription Wikisource consultée (fac-similé non contrôlé)",
 "protected": false,
-"status": "prête_pour_usage_éventuel",
+"status": "à_revoir (preuve B)",
 "lang": "en",
 "kind": "real_quote",
 "source_nature": "primary"
@@ -17742,7 +17742,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "transcription Wikisource consultée (fac-similé non contrôlé)",
 "protected": false,
-"status": "prête_pour_usage_éventuel",
+"status": "à_revoir (preuve B)",
 "lang": "es",
 "kind": "real_quote",
 "source_nature": "primary"
@@ -17754,7 +17754,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "transcription Wikisource consultée (fac-similé non contrôlé)",
 "protected": false,
-"status": "prête_pour_usage_éventuel",
+"status": "à_revoir (preuve B)",
 "lang": "es",
 "kind": "real_quote",
 "source_nature": "primary"
@@ -17766,7 +17766,7 @@
 "grade_basis": "note de collecte",
 "witness_level": "transcription Wikisource consultée (fac-similé non contrôlé)",
 "protected": false,
-"status": "prête_pour_usage_éventuel",
+"status": "à_revoir (preuve B)",
 "lang": "es",
 "kind": "real_quote",
 "source_nature": "primary"
