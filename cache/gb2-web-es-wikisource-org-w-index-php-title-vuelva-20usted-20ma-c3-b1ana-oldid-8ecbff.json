@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-vuelva-20usted-20ma-c3-b1ana-oldid-8ecbff",
+    "url": "https://es.wikisource.org/w/index.php?title=Vuelva%20usted%20ma%C3%B1ana&oldid=1393356",
+    "title": "Mariano José de Larra, « Vuelva usted mañana » — es.wikisource (révision 1393356)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:17:37+02:00",
+    "revision": "oldid 1393356",
+    "rights": "Larra mort en 1837 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9052"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9d9fd75f05e06020bbbdec38",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d9fd75f05e06020bbbdec38/text_witness",
+      "excerpt_sha256": "aaca13eaa39575ad5727fe2f681cde38d80aa25f6c03b459107a98ddbf8e69f2"
+    },
+    {
+      "candidate_id": "w2-85c9a0ba5b1c5788b746289d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-85c9a0ba5b1c5788b746289d/text_witness",
+      "excerpt_sha256": "49ff5dd557a98957eda95fa2d683320b24c49e95a35418358e926d9dbf1b3f4b"
+    }
+  ]
+}

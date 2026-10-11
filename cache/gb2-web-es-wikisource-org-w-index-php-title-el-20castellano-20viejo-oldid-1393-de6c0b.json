@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-el-20castellano-20viejo-oldid-1393-de6c0b",
+    "url": "https://es.wikisource.org/w/index.php?title=El%20castellano%20viejo&oldid=1393275",
+    "title": "Mariano José de Larra, « El castellano viejo » — es.wikisource (révision 1393275)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:17:37+02:00",
+    "revision": "oldid 1393275",
+    "rights": "Larra mort en 1837 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9052"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-18eb0ab101251a547859774a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-18eb0ab101251a547859774a/text_witness",
+      "excerpt_sha256": "95994954dbeaaedbdfd1993316619108bf59ededa92e5907236f5e93186e9544"
+    },
+    {
+      "candidate_id": "w2-fddeda5d4f5c17aaf0b72d27",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fddeda5d4f5c17aaf0b72d27/text_witness",
+      "excerpt_sha256": "4608caab2280b13ff6fddef9c100d64ec7325358aeccfcc14d3b6f6b0b9ec6a7"
+    }
+  ]
+}

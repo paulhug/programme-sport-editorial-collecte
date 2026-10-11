@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-4539ed",
+    "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/%C5%A0vejk%20na%20policejn%C3%ADm%20%C5%99editelstv%C3%AD%20v%20Salmov%C4%9B%20ulici&oldid=179884",
+    "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk na policejním ředitelství v Salmově ulici » — cs.wikisource (révision 179884)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:17:37+02:00",
+    "revision": "oldid 179884",
+    "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9052"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e167493e4c462cef7e5c78eb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e167493e4c462cef7e5c78eb/text_witness",
+      "excerpt_sha256": "9d04ec40109c77652efce9a8a73ed408d2bfff88cceea6e77005b26604aa5668"
+    },
+    {
+      "candidate_id": "w2-5feb23df132560b275cca25a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5feb23df132560b275cca25a/text_witness",
+      "excerpt_sha256": "71ac80bf0a828b70ced8d9494e06264f28d5448a5410e81c6792c838a40dc223"
+    }
+  ]
+}

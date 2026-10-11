@@ -1,0 +1,493 @@
+{
+ "lot": "9052",
+ "sources": [
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-bff991",
+   "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/%C5%A0vejk%20p%C5%99ed%20soudn%C3%ADmi%20l%C3%A9ka%C5%99i&oldid=185862",
+   "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk před soudními lékaři » — cs.wikisource (révision 185862)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:17:37+02:00",
+   "revision": "oldid 185862",
+   "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9052"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-4539ed",
+   "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/%C5%A0vejk%20na%20policejn%C3%ADm%20%C5%99editelstv%C3%AD%20v%20Salmov%C4%9B%20ulici&oldid=179884",
+   "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk na policejním ředitelství v Salmově ulici » — cs.wikisource (révision 179884)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:17:37+02:00",
+   "revision": "oldid 179884",
+   "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9052"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-142af9",
+   "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/%C5%A0vejk%20vojensk%C3%BDm%20sluhou%20u%20poln%C3%ADho%20kur%C3%A1ta&oldid=284522",
+   "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk vojenským sluhou u polního kuráta » — cs.wikisource (révision 284522)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:17:37+02:00",
+   "revision": "oldid 284522",
+   "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9052"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-vuelva-20usted-20ma-c3-b1ana-oldid-8ecbff",
+   "url": "https://es.wikisource.org/w/index.php?title=Vuelva%20usted%20ma%C3%B1ana&oldid=1393356",
+   "title": "Mariano José de Larra, « Vuelva usted mañana » — es.wikisource (révision 1393356)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:17:37+02:00",
+   "revision": "oldid 1393356",
+   "rights": "Larra mort en 1837 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9052"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-el-20castellano-20viejo-oldid-1393-de6c0b",
+   "url": "https://es.wikisource.org/w/index.php?title=El%20castellano%20viejo&oldid=1393275",
+   "title": "Mariano José de Larra, « El castellano viejo » — es.wikisource (révision 1393275)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:17:37+02:00",
+   "revision": "oldid 1393275",
+   "rights": "Larra mort en 1837 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9052"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-bff991",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | Soudní lékaři jsou lidi, a lidi mají svoje chyby.",
+   "text_witness": "Soudní lékaři jsou lidi, a lidi mají svoje chyby.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Les médecins légistes sont des hommes, et les hommes ont leurs défauts.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejk před soudními lékaři » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk před soudními lékaři » — cs.wikisource (révision 185862)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique du personnage (Švejk).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "WRY",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-bff991",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | Já ho prosím nevážil,“ se svým milým úsměvem odpov",
+   "text_witness": "Já ho prosím nevážil,“ se svým milým úsměvem odpověděl Švejk.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "« Je ne l’ai pas pesé, s’il vous plaît », répondit Švejk avec son aimable sourire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejk před soudními lékaři » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "À la question des psychiatres : « Le radium est-il plus lourd que le plomb ? »",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk před soudními lékaři » — cs.wikisource (révision 185862)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-4539ed",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | Pak jste ztracenej,“ zádumčivě řekl Švejk.",
+   "text_witness": "Pak jste ztracenej,“ zádumčivě řekl Švejk.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "« Alors vous êtes perdu », dit Švejk d’un air songeur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejk na policejním ředitelství v Salmově ulici » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk na policejním ředitelství v Salmově ulici » — cs.wikisource (révision 179884)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "DARK",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-4539ed",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | Abychom se smířili, museli nás oba zatknout, a hne",
+   "text_witness": "Abychom se smířili, museli nás oba zatknout, a hned to bylo v odpoledníčku.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Pour qu’on se réconcilie, il a fallu nous arrêter tous les deux, et c’était aussitôt dans le journal de l’après-midi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejk na policejním ředitelství v Salmově ulici » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk na policejním ředitelství v Salmově ulici » — cs.wikisource (révision 179884)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique du personnage (Švejk).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-142af9",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | Politickej jsem až moc,“ usmál se Švejk.",
+   "text_witness": "Politickej jsem až moc,“ usmál se Švejk.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "« Politique, je le suis même beaucoup trop », sourit Švejk.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejk vojenským sluhou u polního kuráta » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk vojenským sluhou u polního kuráta » — cs.wikisource (révision 284522)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-142af9",
+   "locator": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové vál | Velice dobře, je bez sirek a nemůže nikomu připáli",
+   "text_witness": "Velice dobře, je bez sirek a nemůže nikomu připálit.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "« Très bien, il est sans allumettes et ne peut mettre le feu à personne.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jaroslav Hašek",
+   "character": null,
+   "work": {
+    "title": "Osudy dobrého vojáka Švejka za světové války (1921-1923), « Švejk vojenským sluhou u polního kuráta » (éd. Československý spisovatel, 1983)",
+    "year": 1921,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk vojenským sluhou u polního kuráta » — cs.wikisource (révision 284522)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription cs.wikisource d’après la 32e éd. (Československý spisovatel, Prague, 1983), fournie par la Bibliothèque municipale de Prague ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique du personnage (l’aumônier Katz).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "TCHEQUIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-vuelva-20usted-20ma-c3-b1ana-oldid-8ecbff",
+   "locator": "Mariano José de Larra, « Vuelva usted mañana » — es.wikisour | La pereza es la verdadera intriga",
+   "text_witness": "La pereza es la verdadera intriga",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "La paresse est la véritable intrigue ;",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mariano José de Larra",
+   "character": null,
+   "work": {
+    "title": "« Vuelva usted mañana », El Pobrecito Hablador, n° 11 (1833)",
+    "year": 1833,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Mariano José de Larra, « Vuelva usted mañana » — es.wikisource (révision 1393356)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource de l’article paru dans El Pobrecito Hablador (1833) ; édition imprimée non identifiée sur la page, non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée exacte de la transcription non identifiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ESPAGNE",
+    "SATIRE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-vuelva-20usted-20ma-c3-b1ana-oldid-8ecbff",
+   "locator": "Mariano José de Larra, « Vuelva usted mañana » — es.wikisour | Sería lástima que se acabara el modo de hacer mal ",
+   "text_witness": "Sería lástima que se acabara el modo de hacer mal las cosas.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Ce serait dommage que disparaisse la manière de mal faire les choses.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mariano José de Larra",
+   "character": null,
+   "work": {
+    "title": "« Vuelva usted mañana », El Pobrecito Hablador, n° 11 (1833)",
+    "year": 1833,
+    "medium": "article"
+   },
+   "context_fr": "Propos ironique de Fígaro (le narrateur) face à un défenseur de la routine.",
+   "reference": "Mariano José de Larra, « Vuelva usted mañana » — es.wikisource (révision 1393356)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource de l’article paru dans El Pobrecito Hablador (1833) ; édition imprimée non identifiée sur la page, non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée exacte de la transcription non identifiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ESPAGNE",
+    "SATIRE"
+   ],
+   "tones": [
+    "IRONIC",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-el-20castellano-20viejo-oldid-1393-de6c0b",
+   "locator": "Mariano José de Larra, « El castellano viejo » — es.wikisour | un día malo, dije para mí, cualquiera lo pasa",
+   "text_witness": "un día malo, dije para mí, cualquiera lo pasa",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "un mauvais jour, me dis-je, tout le monde le supporte ;",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mariano José de Larra",
+   "character": null,
+   "work": {
+    "title": "« El castellano viejo », El Pobrecito Hablador (1832)",
+    "year": 1832,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Mariano José de Larra, « El castellano viejo » — es.wikisource (révision 1393275)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource de l’article de 1832 ; édition imprimée non identifiée sur la page, non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée exacte de la transcription non identifiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ESPAGNE",
+    "SATIRE"
+   ],
+   "tones": [
+    "WRY",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-el-20castellano-20viejo-oldid-1393-de6c0b",
+   "locator": "Mariano José de Larra, « El castellano viejo » — es.wikisour | llama a la urbanidad hipocresía, y a la decencia m",
+   "text_witness": "llama a la urbanidad hipocresía, y a la decencia monadas",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "il appelle la politesse hypocrisie, et la décence simagrées ;",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mariano José de Larra",
+   "character": null,
+   "work": {
+    "title": "« El castellano viejo », El Pobrecito Hablador (1832)",
+    "year": 1832,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Mariano José de Larra, « El castellano viejo » — es.wikisource (révision 1393275)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource de l’article de 1832 ; édition imprimée non identifiée sur la page, non contrôlée. Note Grok Bot 2 : A.",
+    "Édition imprimée exacte de la transcription non identifiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ESPAGNE",
+    "SATIRE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
