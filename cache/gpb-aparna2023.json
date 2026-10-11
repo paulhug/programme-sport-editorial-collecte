@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gpb-aparna2023",
+    "url": "https://www.gpb.org/news/2023/09/19/comic-aparna-nancherla-uses-humor-confront-self-doubt-and-anxiety",
+    "title": "Fresh Air : Aparna Nancherla — transcription diffusée par GPB",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:39:55.381370Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn877view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9398bd9fd2a2c47341fd53ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9398bd9fd2a2c47341fd53ce/text_witness",
+      "excerpt_sha256": "675e8c7aff09ac995f01ef106a236955e4d827fed6b5f6eae23561f7b378bea1"
+    },
+    {
+      "candidate_id": "w2-2ee75787a1ed6b42b9631447",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ee75787a1ed6b42b9631447/text_witness",
+      "excerpt_sha256": "95a520c4ab851ac69f7dc96d7186e9eb6acfbef950a640f65757749090fe467b"
+    },
+    {
+      "candidate_id": "w2-1e602ee350a946a3e88cd04e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e602ee350a946a3e88cd04e/text_witness",
+      "excerpt_sha256": "f47742307f0ad4b287584597a9ffac2f425e70196bfae724a25741e3b4c7b964"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:38:16.976020+00:00",
+  "checked_at": "2026-10-11T01:41:11.152291+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1517,
-  "new_candidates": 549,
+  "candidates": 1532,
+  "new_candidates": 564,
   "lots_added": [
     "160",
     "161",
@@ -106,17 +106,22 @@
     "257",
     "258",
     "259",
-    "260"
+    "260",
+    "261",
+    "262",
+    "263",
+    "264",
+    "265"
   ],
-  "next_lot": "261",
-  "opened_text_proofs": 1515,
-  "opened_primary_text_proofs": 752,
-  "opened_secondary_text_proofs": 763,
-  "distinct_source_urls": 698,
+  "next_lot": "266",
+  "opened_text_proofs": 1530,
+  "opened_primary_text_proofs": 758,
+  "opened_secondary_text_proofs": 772,
+  "distinct_source_urls": 703,
   "rejected_duplicates": 40,
   "new_rejected_duplicates": 4,
   "verification_levels": {
-    "opened_text_match": 1515,
+    "opened_text_match": 1530,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -282,6 +287,22 @@
       "observed": "2026-10-11",
       "retrieval_ref": "turn868view0",
       "reason": "Pas de paroles exposées dans le texte consulté ; aucun candidat.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.pbs.org/wnet/americanmasters/little-richard-documentary/27447/",
+      "status": "internal_error",
+      "observed": "2026-10-11",
+      "retrieval_ref": "turn877view2",
+      "reason": "Page non accessible ; aucun témoin confirmé, source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.kaakook.fr/film-249",
+      "status": "timeout",
+      "observed": "2026-10-11",
+      "retrieval_ref": "turn881view0",
+      "reason": "Pas de texte acquis sur cette URL. Un document pédagogique distinct est consulté en conservant son statut secondaire et ses limites.",
       "retry_after": null
     }
   ],

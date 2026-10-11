@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-regular-s1",
+    "url": "https://en.wikiquote.org/wiki/Regular_Show_(season_1)",
+    "title": "Regular Show, saison 1 — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:40:26.439016Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn879view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ee22d0940da563b89319a6f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ee22d0940da563b89319a6f3/text_witness",
+      "excerpt_sha256": "97eb35b730021527dd87d5d67104f8de709e39d3b7d344ab84337db11f76537b"
+    },
+    {
+      "candidate_id": "w2-fbb336eb0395ee8ded83256d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fbb336eb0395ee8ded83256d/text_witness",
+      "excerpt_sha256": "38c1d581bd2804ab56926bbce1c4f577bcc8145fe2632b4f24b8564ecbaee7e9"
+    },
+    {
+      "candidate_id": "w2-11e8079bb8dbde31ea90bcc6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-11e8079bb8dbde31ea90bcc6/text_witness",
+      "excerpt_sha256": "973900dcdf38f22f867f6eaade5e5a3facb3476d690fdbce598161c7f2d814e8"
+    }
+  ]
+}

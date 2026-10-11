@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "pulse-lol-naija",
+    "url": "https://www.pulse.ng/story/basketmouth-buchi-taaooma-igosave-on-comedy-lol-interview-2024072614280801502",
+    "title": "Basketmouth, Buchi, Taaooma, IGoSave — entretien exclusif Pulse Nigeria",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:39:54.066456Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn877view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9c4e02ecbf824d50eb6c9e28",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9c4e02ecbf824d50eb6c9e28/text_witness",
+      "excerpt_sha256": "70f9f213c55c6f26ef220613febfc454c185cc842bc8815f320f2957a1f68e4e"
+    },
+    {
+      "candidate_id": "w2-cc902328b071d46399893bd1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc902328b071d46399893bd1/text_witness",
+      "excerpt_sha256": "3fd8ea3fb59b4daeaebb9ce4abf77fd72a8baf8589176d98fe1c5fa5c525a318"
+    },
+    {
+      "candidate_id": "w2-f01149ed478316db31382979",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f01149ed478316db31382979/text_witness",
+      "excerpt_sha256": "f37fbc78896301c52cb30e167e5ebdaa5120bb2d7d7244156778e192a1badadb"
+    }
+  ]
+}

@@ -5116,5 +5116,45 @@
       "b5e6388d0db465159c4f7416faf8c1cccc6a3bf68367b51a304bbc2fffbd8f06",
       "1b8d4af158f888f58e914d7489f7898d64bcccc6eec7e6a4089d33c753bb8b13"
     ]
+  },
+  "pulse-lol-naija": {
+    "quoted_words": 23,
+    "processed": [
+      "40bf634e331a9e28c51651cc07884045b3ab04916bb7e7576bbba3932296872f",
+      "769aedf96bf45869d6f688605daa732068aca91c7caa38d88e7827c422cbe973",
+      "372605ece8568b4d4f4498fad7d2427ed6f1630a43f5af3fb33c37b676d98311"
+    ]
+  },
+  "gpb-aparna2023": {
+    "quoted_words": 24,
+    "processed": [
+      "f99e49dcacfe638759639a6b4d05fd1f2acc6193cca278532896ff55241c5ec6",
+      "89ac0e6c8c083f9aa406a0f5b1e3c7f1647629591314ebdc1d581ed247d8cf3c",
+      "4050fd58c3e5a4f13a13b93270768d00bfb89ca7125c1a67e04f4d3c3ae7dfe2"
+    ]
+  },
+  "wq-regular-s1": {
+    "quoted_words": 22,
+    "processed": [
+      "386d43deaec2c0425c48053909fcbdf1356820cadf98e460f63fd77137339d88",
+      "82b4e6e7cd44038b73522da21189699695198667e687a815236afe2f96329267",
+      "8464aa83d3193b88a1506d3d1940dacce9888dc3349b1813afaaea26589955ff"
+    ]
+  },
+  "wq-spongebob-film": {
+    "quoted_words": 21,
+    "processed": [
+      "f4a19d614809d78849a001fc5f0c7aa1e637034c1231dd25e8f1c4c0814ba056",
+      "b0fefc357c98b28ba41f9e3ea5f77316738f4db5985bfa953ce300f66a918c8f",
+      "d07ec360e937456c0012ffafc1fb5e5fae7c05f6f419a3fa7a412cb980b68a7f",
+      "0d59978d4599c53a2e6337974770d97b6441fed5c243297e3bdeda000cd38373"
+    ]
+  },
+  "canberra-amelie": {
+    "quoted_words": 23,
+    "processed": [
+      "dbc12aa1e92f9e18fea704135ca22169e803adfa28fafd3980fa22fd0b4a23c5",
+      "9a54f06c34ec7337ea75a75438f28e7807dd14a5e8730f32dcacb9540b30a75b"
+    ]
   }
 }

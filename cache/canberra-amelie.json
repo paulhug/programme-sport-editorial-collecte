@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "canberra-amelie",
+    "url": "https://www.languages.org.au/french/resources/Amelie_citations_v3.pdf",
+    "title": "Amélie — citations, adaptation pédagogique Canberra Academy of Languages",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:41:09.609164Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn882view0",
+    "note": "Adaptation déclarée du recueil Kaakook. Quelques incohérences visibles sur d’autres passages (droit aliénable/inaliénable et locuteurs) : aucune de ces lignes n’est ingérée ; attribution des extraits conservés reste secondaire."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ab29581990b007dc5621b235",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab29581990b007dc5621b235/text_witness",
+      "excerpt_sha256": "c5e24565d98eb814f6c3a8a6b2e58d146dcb3480e87c3bab9fa2d81e0e93457d"
+    },
+    {
+      "candidate_id": "w2-fee5362a106ed7da9b85ea47",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fee5362a106ed7da9b85ea47/text_witness",
+      "excerpt_sha256": "af8040379e52cb57292786d58d11fe49b6ba89c0159ce6ecbb983de813bf448e"
+    }
+  ]
+}

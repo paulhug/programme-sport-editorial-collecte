@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-spongebob-film",
+    "url": "https://en.wikiquote.org/wiki/The_SpongeBob_SquarePants_Movie",
+    "title": "The SpongeBob SquarePants Movie — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:40:51.687772Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn881view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3579589bb4515c6e292b1cbf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3579589bb4515c6e292b1cbf/text_witness",
+      "excerpt_sha256": "57036e7dfd845ac036484b67a8e598eb74b49278a6cf43d7d1f36146e1fff487"
+    },
+    {
+      "candidate_id": "w2-7e6a370bea3f2e496843356b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e6a370bea3f2e496843356b/text_witness",
+      "excerpt_sha256": "bab5a718bc87cbc38c3aa290ece0ec5d49c64dc5696babe3316be7e75d0e3f26"
+    },
+    {
+      "candidate_id": "w2-f482e2898d8bb6cfae39f6e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f482e2898d8bb6cfae39f6e8/text_witness",
+      "excerpt_sha256": "044cb01748eb206d782a723aa2df0cb34f4383d8bd92d5341760e087b3a049df"
+    },
+    {
+      "candidate_id": "w2-cfc36d76566d104ea2708088",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfc36d76566d104ea2708088/text_witness",
+      "excerpt_sha256": "bfc6a522ebe57ccab63bacb80d8f69ee99ea7a1be51d973240dfc450dcfdb069"
+    }
+  ]
+}
