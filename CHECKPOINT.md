@@ -161,6 +161,11 @@ Lot 794 : *Scarface* (1983), 3 citations, 24 mots, 0 rejet. Oliver Stone. Elvira
 
 Lot 795 : *Election*, 2 citations, 25 mots, 0 rejet. Alexander Payne et Jim Taylor, d'après Tom Perrotta. Tracy Flick : « You see, you can't interfere with destiny. That's why it's destiny. » et « It's like my mom says, "The weak are always trying to sabotage the strong." » Non reprise, plafond plein : Tammy, « Who cares about this stupid election? » *Le Goût des autres* et *Notting Hill* n'ont pas répondu (429). Traductions de travail. `verify` : 3 185. Tests : 18, OK. Prochain lot : 796.
 
+Lot 796 : *Love Actually*, 2 citations, 24 mots, 0 rejet. Richard Curtis. David : « Whenever I get gloomy with the state of the world, I think about the arrivals gate at Heathrow Airport. » À l'écran : « love actually is all around. » Les cartons « to me, you are perfect » ne sont pas sur la page. Traductions de travail. `verify` : 3 187. Prochain lot : 797.
+
+Lot 797 : *Dead Poets Society*, 2 citations, 25 mots, 0 rejet. Tom Schulman. John Keating : « I stand upon my desk to remind myself that we must constantly look at things in a different way. » et « Why do I stand up here? » Déjà à l'index officiel, donc non repris : « carpe diem, seize the day boys, make your lives extraordinary » (`dead-poets-carpe`). La page écrit « day boys », sans virgule. Traductions de travail. `verify` : 3 189. Tests : 18, OK. Prochain lot : 798.
+
+
 
 
 

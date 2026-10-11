@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-dead-poets-3980545",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3980545",
+    "title": "Dead Poets Society",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:00Z",
+    "revision": "oldid 3980545",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot797"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c1d14890fb927bfe2163f18e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c1d14890fb927bfe2163f18e/text_witness",
+      "excerpt_sha256": "9811ce46de974c89bcb69257afacce8f246959d767b84f0e3eac0b2ad9829187"
+    },
+    {
+      "candidate_id": "w2-d84b60c0e4449c615aa71e28",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d84b60c0e4449c615aa71e28/text_witness",
+      "excerpt_sha256": "5c938aa67032082a7e1c6b3c7fd16a8c5fb950a5bfae9f712f0c516b7dfc4250"
+    }
+  ]
+}

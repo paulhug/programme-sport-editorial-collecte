@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-love-actually-3909359",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3909359",
+    "title": "Love Actually",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:50:00Z",
+    "revision": "oldid 3909359",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot796"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f44e542df8dc0cdf5d8464f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f44e542df8dc0cdf5d8464f5/text_witness",
+      "excerpt_sha256": "7cb88302bf6041219d99bb3a744d55cf8b6a635ecdcc77f78547da1743a85379"
+    },
+    {
+      "candidate_id": "w2-731cec061b0eb028fab2bce9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-731cec061b0eb028fab2bce9/text_witness",
+      "excerpt_sha256": "de4821bc2fbee0b70a16e4c9e15e5efc3516447ebe18a9705b9bb490c0dc5aa2"
+    }
+  ]
+}
