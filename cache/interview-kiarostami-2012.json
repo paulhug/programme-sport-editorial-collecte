@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "interview-kiarostami-2012",
+    "url": "https://www.interviewmagazine.com/film/abbas-kiarostami-like-someone-in-love",
+    "title": "Abbas Kiarostami’s Tokyo (Short) Story — Durga Chew-Bose, 9 octobre 2012",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:23:13.286998Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn978view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2899229d4c8f7f743508b48a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2899229d4c8f7f743508b48a/text_witness",
+      "excerpt_sha256": "37f8232b45dbc293925fbcf82b8aabf4cb93a928c082c4a461e0f5c6a889c942"
+    }
+  ]
+}

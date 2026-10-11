@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "eav-maerchenprinz-2000",
+    "url": "https://www.eav.at/texte/m%C3%A4rchenprinz-2000",
+    "title": "Märchenprinz 2000 — texte publié par EAV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:24:35.579314Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 10,
+    "retrieval_ref": "turn983view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c86893f75cf1d6123187c3a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c86893f75cf1d6123187c3a4/text_witness",
+      "excerpt_sha256": "52d767b91367a8225965bba9a3e2fa5ddd1f841092811da29b04f8794ff3c543"
+    }
+  ]
+}

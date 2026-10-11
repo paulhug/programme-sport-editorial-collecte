@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "shuttleworth-futuremusic-1993",
+    "url": "https://www.shuttleworths.co.uk/gdf/extra.html",
+    "title": "Future Music nº 10, août 1993 — Dave Robinson ; reproduction dans les archives Graham Fellows",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:25:05.957098Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn985view0",
+    "note": "Reproduction sur le site du créateur ; exemplaire papier de Future Music non comparé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c6053919a4c49e3159f29191",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c6053919a4c49e3159f29191/text_witness",
+      "excerpt_sha256": "f458f53860b2b6ec70035009c9161fcf7d3ea9f183134c8e67d8362fc7c9c626"
+    },
+    {
+      "candidate_id": "w2-fab4d76c436cfeaca6ed5686",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fab4d76c436cfeaca6ed5686/text_witness",
+      "excerpt_sha256": "6e7929b0d24086bb53a99c2173fa56de39a3038df8133761e5090e71525f438a"
+    },
+    {
+      "candidate_id": "w2-215cc782bab7af558a9a445b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-215cc782bab7af558a9a445b/text_witness",
+      "excerpt_sha256": "5c4b3edbf8f29c70f08f1160e53e4784f3254500b01eceab25b9c4e33ca36c9a"
+    }
+  ]
+}

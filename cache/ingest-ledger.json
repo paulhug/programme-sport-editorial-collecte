@@ -5600,5 +5600,76 @@
       "2875068915b426d73983746cdf0525ff73f4ab668a4e542943da3d10a770ba45",
       "a026df728b03477f91b6d97e4191aa1dcf2885798b49effd36a3576e3eead3b2"
     ]
+  },
+  "apf-mis-dialogue": {
+    "quoted_words": 22,
+    "processed": [
+      "51caf1023e0fd9a4eb05dbad9820a705659ab6f16b22efa156e6cd14d002a3bb",
+      "c713a205c97a43f0d117e0720aa0860b9877cd10bc54918058ecde0dce897161"
+    ]
+  },
+  "nafilmy-pelisky": {
+    "quoted_words": 21,
+    "processed": [
+      "ec6189101d9085ea3b6e7abb04dcc09ee331513097b6af79e05cb6b65d7a887f",
+      "8bd8a5419ec6bf84b6b7278cccd1ab8c261cdfd110dbeccb68765a8240e38ba9",
+      "143a80ddc9e69c3ef8665da0f9840e13f6f606a07493e0d82bc6b3beedcdbeb4"
+    ]
+  },
+  "bild-loriot-interview-2006": {
+    "quoted_words": 23,
+    "processed": [
+      "285c4b057993b719ce6d606b63f6009528b268c538c6e1d35c20b2c29ad1fde7",
+      "267789ba84936657c52826ed0b87748d98d0c64470db0dd663d895c6f1886154",
+      "9f9cdf05678411528de5fd159645fde30a111c973b5e6110dedf4967a5f92b27"
+    ]
+  },
+  "interview-kiarostami-2012": {
+    "quoted_words": 10,
+    "processed": [
+      "708d51a34bd94f6be8b0b48d7b7a308fa21b854fae6db4d0a168dcb19e38e1e9"
+    ]
+  },
+  "interview-akiko-reported": {
+    "quoted_words": 9,
+    "processed": [
+      "758973169123ead167f9cca748441a7f7d81d5860989000e24d32c2e4998601b"
+    ]
+  },
+  "memoria-chilena-condorito": {
+    "quoted_words": 9,
+    "processed": [
+      "5a22aacbfcf6434dda4e9b622853bdb0ec1425862ffc17bd02b597ec179ae75f",
+      "e4dbe6f4455032d643535aec1ecd008b5558662a74ad79ca7403649ee7e66ddd"
+    ]
+  },
+  "eav-maerchenprinz-2000": {
+    "quoted_words": 7,
+    "processed": [
+      "ce6fb5b6acc98d38583b8c4029d80ba1bbc7ac3de43c1466e298036bde6d34e4"
+    ]
+  },
+  "wq-steven-s2": {
+    "quoted_words": 21,
+    "processed": [
+      "bfff09e63353f02e71ca9ddd19c8b0f73c75adb97c157ef2f0f96ab1645ded46",
+      "b55b5176b110133a7cf670244a6bc2f5564310bce679b73071762a5b10b74530",
+      "c654b54bd8b9b3d362d42e94d7a301d254af3636ebc70d3d178cc5d46207eea1"
+    ]
+  },
+  "shuttleworth-futuremusic-1993": {
+    "quoted_words": 25,
+    "processed": [
+      "807df2f74541445f843b9ed21b5fe91f8a82763f61cf936d2d92492df97bdeb1",
+      "80cfabf50d5c38ce20e7542f44a5e49d8977dd3bdc27c0ddec9324f195a0b6c9",
+      "773049b80bdd8fe9db41275144ccefd25785465c4d3e0da894549ba8b74435f7"
+    ]
+  },
+  "sussex-shirley-thompson-2018": {
+    "quoted_words": 18,
+    "processed": [
+      "13c2e9ae211af95f6ee90f0a99fbbbab7dd14c02698887c175ad3fd945d4b6cf",
+      "6e955ed64fa0867da5e2f3e5fecb37357e7fb00f8ef7aaa1043527699d3b9d8e"
+    ]
   }
 }

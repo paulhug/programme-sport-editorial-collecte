@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "sussex-shirley-thompson-2018",
+    "url": "https://reframe.sussex.ac.uk/composingthehistorical/2020/10/05/shirley-j-thompson/",
+    "title": "Shirley J. Thompson — Composing the Historical, entretien Ed Hughes",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:25:19.301626Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn986view0",
+    "note": "Entretien du 21 novembre 2018, South Bank Centre, Londres ; publication le 5 octobre 2020."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-582e6694d3c6cecd9a5c48af",
+      "excerpt_pointer": "data/candidates.jsonl#w2-582e6694d3c6cecd9a5c48af/text_witness",
+      "excerpt_sha256": "12b008907900f5b0f5b33036860e41b61df349636cb8b20f74c5dc4b5395bd85"
+    },
+    {
+      "candidate_id": "w2-b6724a32dba5845d0bb0741f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6724a32dba5845d0bb0741f/text_witness",
+      "excerpt_sha256": "d7c718bf5d014055680c59d2a4532994d95ffb3cb4c897aa98b3d85c023ffd71"
+    }
+  ]
+}

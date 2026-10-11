@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "memoria-chilena-condorito",
+    "url": "https://www.memoriachilena.gob.cl/602/w3-article-3343.html",
+    "title": "Condorito (1949–) — Memoria Chilena, Bibliothèque nationale du Chili",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:23:52.515898Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn979view0",
+    "note": "Notice institutionnelle secondaire ; aucune planche originale contrôlée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-707e80b9b2e6e5ef07c6eb37",
+      "excerpt_pointer": "data/candidates.jsonl#w2-707e80b9b2e6e5ef07c6eb37/text_witness",
+      "excerpt_sha256": "fc1148756546e315f8392bedf5bb51ff2fd1bc11f4b3412e521306c712fe518b"
+    },
+    {
+      "candidate_id": "w2-4ea70e336475f9d37704b7bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ea70e336475f9d37704b7bc/text_witness",
+      "excerpt_sha256": "06a0c51ebde196bc85392ce5566435bb5b459c8c312efc3daf03082e9ab20503"
+    }
+  ]
+}

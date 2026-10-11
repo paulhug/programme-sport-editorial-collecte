@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "nafilmy-pelisky",
+    "url": "https://www.nafilmy.com/pelisky/hlasky",
+    "title": "Pelíšky (1999) — Hlášky, Nafilmy",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:22:33.173227Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn976view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e68982f4d554d0d38cc2f3e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e68982f4d554d0d38cc2f3e2/text_witness",
+      "excerpt_sha256": "a68e8d8f0f61caec102fe31e9ba8b60ee3d26e67eb78b56ac8eaee4a25a6a3de"
+    },
+    {
+      "candidate_id": "w2-4dd25d6e380674d3229eafc4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4dd25d6e380674d3229eafc4/text_witness",
+      "excerpt_sha256": "4916517d8a58a8442cae463aff43761f496a80b33a648b2da7352826baf3d82b"
+    },
+    {
+      "candidate_id": "w2-74551651a1da0d9f7b0c16c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-74551651a1da0d9f7b0c16c7/text_witness",
+      "excerpt_sha256": "2f29ceeb063dcbea6f05c202668e5fca53a9b06728341baafb88a0787101fe2d"
+    }
+  ]
+}

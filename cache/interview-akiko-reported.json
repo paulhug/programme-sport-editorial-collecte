@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "interview-akiko-reported",
+    "url": "https://www.interviewmagazine.com/film/abbas-kiarostami-like-someone-in-love",
+    "title": "Réplique d’Akiko citée par Durga Chew-Bose dans l’entretien",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:23:13.287022Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn978view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dbedc889fd0eda596758c164",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dbedc889fd0eda596758c164/text_witness",
+      "excerpt_sha256": "0ae1dbf23c7b67e07f76fc794330443c31d9e349e5ec8f19d0e7f7c1c697c0df"
+    }
+  ]
+}

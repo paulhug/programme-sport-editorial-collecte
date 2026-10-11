@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "bild-loriot-interview-2006",
+    "url": "https://www.bild.de/leute/2006/loriot-interview-370422.bild.html",
+    "title": "Loriot im BamS-Interview — Angelika Hellemann, 30 avril 2006",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:22:34.613010Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn976view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-029efe08e2266dfac907b2e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-029efe08e2266dfac907b2e4/text_witness",
+      "excerpt_sha256": "af7071083e4fc416cdeb026e7b03fafeebb25b2bb146b30b074a83213cb1e28b"
+    },
+    {
+      "candidate_id": "w2-c4fa595f276257f92778e901",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c4fa595f276257f92778e901/text_witness",
+      "excerpt_sha256": "85c37195de15109e36ff3d81999aa8271f6061972ee3a5b458be1b42ba33cd45"
+    },
+    {
+      "candidate_id": "w2-3260c7c5218411fb97844f63",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3260c7c5218411fb97844f63/text_witness",
+      "excerpt_sha256": "bf16348d8829ea09689f14deb648ccb28c47b76ce0f2e2acbeead267f348ee5d"
+    }
+  ]
+}

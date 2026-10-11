@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "apf-mis-dialogue",
+    "url": "https://akademiapolskiegofilmu.pl/pl/historia-polskiego-filmu/filmy/mis/55/cytaty",
+    "title": "Miś — Akademia Polskiego Filmu, dialogue extrait",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:22:33.173195Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn976view0",
+    "note": "Transcription institutionnelle secondaire ; production 1980, première 4 mai 1981 explicitement distinguées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-22ce60a13481e4094ff22c43",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22ce60a13481e4094ff22c43/text_witness",
+      "excerpt_sha256": "cf35ea6c49b8a979b20665854e29c38a7e4b7b1308b3ecc808da3f0e62a4876e"
+    },
+    {
+      "candidate_id": "w2-4694a28b54cab786fa124673",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4694a28b54cab786fa124673/text_witness",
+      "excerpt_sha256": "104961662db0ae5d1289d9b117e96fdb583493b76f1a28c38258cbb441cf060e"
+    }
+  ]
+}
