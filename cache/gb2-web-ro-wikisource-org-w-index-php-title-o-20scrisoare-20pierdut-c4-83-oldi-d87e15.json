@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ro-wikisource-org-w-index-php-title-o-20scrisoare-20pierdut-c4-83-oldi-d87e15",
+    "url": "https://ro.wikisource.org/w/index.php?title=O%20scrisoare%20pierdut%C4%83&oldid=106053",
+    "title": "Ion Luca Caragiale, « O scrisoare pierdută » — ro.wikisource (révision 106053)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:38:03+02:00",
+    "revision": "oldid 106053",
+    "rights": "Caragiale mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9075"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ba912119fc59bfecb6caa4d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba912119fc59bfecb6caa4d4/text_witness",
+      "excerpt_sha256": "948251a24ccfd402c09885dc10d170f43f557f97a6c86ba6a2d1a48b581e0f90"
+    },
+    {
+      "candidate_id": "w2-c3f3e33c0aa374c62de60b63",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3f3e33c0aa374c62de60b63/text_witness",
+      "excerpt_sha256": "6e0377cc4febff286cd95994f2a402d6f896715d4ef1fbdc69eb985280566984"
+    },
+    {
+      "candidate_id": "w2-df5758e2093f326546b92793",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df5758e2093f326546b92793/text_witness",
+      "excerpt_sha256": "7abf4618bb59d01517795b9f17d88fd6985d6c0d75464086d4b4c8166e5bc822"
+    }
+  ]
+}

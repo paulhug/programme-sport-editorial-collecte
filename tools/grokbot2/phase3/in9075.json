@@ -1,0 +1,488 @@
+{
+ "lot": "9075",
+ "sources": [
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-01a825",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/VIII&oldid=296621",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/VIII » — pt.wikisource (révision 296621)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:38:03+02:00",
+   "revision": "oldid 296621",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9075"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-c17fca",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXXV&oldid=296710",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXXV » — pt.wikisource (révision 296710)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:38:03+02:00",
+   "revision": "oldid 296710",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9075"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-fef2e8",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/CXXVIII&oldid=296655",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CXXVIII » — pt.wikisource (révision 296655)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:38:03+02:00",
+   "revision": "oldid 296655",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9075"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-c824e2",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXX&oldid=296705",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXX » — pt.wikisource (révision 296705)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:38:03+02:00",
+   "revision": "oldid 296705",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9075"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-ca5038",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/LIII&oldid=296728",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/LIII » — pt.wikisource (révision 296728)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:38:03+02:00",
+   "revision": "oldid 296728",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9075"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-ca28ad",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/II&oldid=545855",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/II » — pt.wikisource (révision 545855)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:38:03+02:00",
+   "revision": "oldid 545855",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9075"
+  },
+  {
+   "id": "gb2-web-ro-wikisource-org-w-index-php-title-o-20scrisoare-20pierdut-c4-83-oldi-d87e15",
+   "url": "https://ro.wikisource.org/w/index.php?title=O%20scrisoare%20pierdut%C4%83&oldid=106053",
+   "title": "Ion Luca Caragiale, « O scrisoare pierdută » — ro.wikisource (révision 106053)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:38:03+02:00",
+   "revision": "oldid 106053",
+   "rights": "Caragiale mort en 1912 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9075"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-01a825",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/VIII » — | esta amavel peregrina é o terror dos proprietarios",
+   "text_witness": "esta amavel peregrina é o terror dos proprietarios.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "cette aimable pèlerine est la terreur des propriétaires.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. VIII",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "La Folie, qui occupe d’innombrables cerveaux et refuse d’en déménager.",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/VIII » — pt.wikisource (révision 296621)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-c17fca",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXXV » — | que a constituição... que a minha noiva... que o m",
+   "text_witness": "que a constituição... que a minha noiva... que o meu cavalo...",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "que la constitution... que ma fiancée... que mon cheval...",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. XXXV",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "Les raisons que se donne Brás pour obéir à son père et entrer en politique.",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXXV » — pt.wikisource (révision 296710)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "ABSURD",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-fef2e8",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CXXVIII  | não continha nada, a não ser a ambição de ser mini",
+   "text_witness": "não continha nada, a não ser a ambição de ser ministro.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "il ne contenait rien, sinon l’ambition d’être ministre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. CXXVIII",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "Lobo Neves et Brás, « comme deux bouteilles de naufragés ».",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CXXVIII » — pt.wikisource (révision 296655)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-c824e2",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXX » —  | tive umas cócegas de ser pai.",
+   "text_witness": "tive umas cócegas de ser pai.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "j’eus comme une démangeaison d’être père.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. XXX",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXX » — pt.wikisource (révision 296705)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-ca5038",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/LIII » — | Há umas plantas que nascem e crescem depressa; out",
+   "text_witness": "Há umas plantas que nascem e crescem depressa; outras são tardias e pecas.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Il y a des plantes qui naissent et croissent vite ; d’autres sont tardives et chétives.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. LIII",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/LIII » — pt.wikisource (révision 296728)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-ca28ad",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/II » — p | um emplasto anti-hypocondriaco, destinado a allivi",
+   "text_witness": "um emplasto anti-hypocondriaco, destinado a alliviar a nossa melancholica humanidade.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "un emplâtre anti-hypocondriaque, destiné à soulager notre mélancolique humanité.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. II",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/II » — pt.wikisource (révision 545855)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "ABSURD",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ro-wikisource-org-w-index-php-title-o-20scrisoare-20pierdut-c4-83-oldi-d87e15",
+   "locator": "Ion Luca Caragiale, « O scrisoare pierdută » — ro.wikisource | Industria română e admirabilă, e sublimă, putem zi",
+   "text_witness": "Industria română e admirabilă, e sublimă, putem zice, dar lipsește cu desăvârșire.",
+   "witness_language": "ro",
+   "original_language": "ro",
+   "witness_is_original": true,
+   "translation_fr": "L’industrie roumaine est admirable, sublime, pouvons-nous dire, mais elle fait totalement défaut.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ion Luca Caragiale",
+   "character": "Nae Cațavencu",
+   "work": {
+    "title": "O scrisoare pierdută (comédie, créée en 1884)",
+    "year": 1884,
+    "medium": "théâtre"
+   },
+   "context_fr": "Discours électoral.",
+   "reference": "Ion Luca Caragiale, « O scrisoare pierdută » — ro.wikisource (révision 106053)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ro.wikisource sans édition source identifiée ni fac-similé lié. Note Grok Bot 2 : B.",
+    "Réplique d’un personnage (Nae Cațavencu), pas une opinion de l’auteur.",
+    "Classée B : la page Wikisource n’indique pas l’édition transcrite ; formulation conforme à la tradition du texte mais non contrôlée sur une édition identifiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ROUMANIE",
+    "HUMOUR",
+    "SATIRE",
+    "POLITIQUE"
+   ],
+   "tones": [
+    "ABSURD",
+    "POLITICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ro-wikisource-org-w-index-php-title-o-20scrisoare-20pierdut-c4-83-oldi-d87e15",
+   "locator": "Ion Luca Caragiale, « O scrisoare pierdută » — ro.wikisource | eu pentru cine votez?",
+   "text_witness": "eu pentru cine votez?",
+   "witness_language": "ro",
+   "original_language": "ro",
+   "witness_is_original": true,
+   "translation_fr": "moi, pour qui je vote ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ion Luca Caragiale",
+   "character": "le Citoyen éméché (Cetățeanul turmentat)",
+   "work": {
+    "title": "O scrisoare pierdută (comédie, créée en 1884)",
+    "year": 1884,
+    "medium": "théâtre"
+   },
+   "context_fr": "",
+   "reference": "Ion Luca Caragiale, « O scrisoare pierdută » — ro.wikisource (révision 106053)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ro.wikisource sans édition source identifiée ni fac-similé lié. Note Grok Bot 2 : B.",
+    "Réplique d’un personnage (le Citoyen éméché (Cetățeanul turmentat)), pas une opinion de l’auteur.",
+    "Classée B : la page Wikisource n’indique pas l’édition transcrite ; formulation conforme à la tradition du texte mais non contrôlée sur une édition identifiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ROUMANIE",
+    "HUMOUR",
+    "SATIRE",
+    "POLITIQUE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ro-wikisource-org-w-index-php-title-o-20scrisoare-20pierdut-c4-83-oldi-d87e15",
+   "locator": "Ion Luca Caragiale, « O scrisoare pierdută » — ro.wikisource | Famelie mare, renumerație mică, după buget",
+   "text_witness": "Famelie mare, renumerație mică, după buget",
+   "witness_language": "ro",
+   "original_language": "ro",
+   "witness_is_original": true,
+   "translation_fr": "famille nombreuse, rémunération petite, selon le budget",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ion Luca Caragiale",
+   "character": "le policier Ghiță Pristanda",
+   "work": {
+    "title": "O scrisoare pierdută (comédie, créée en 1884)",
+    "year": 1884,
+    "medium": "théâtre"
+   },
+   "context_fr": "Leitmotiv de Pristanda (graphie fautive voulue : « famelie », « renumerație »).",
+   "reference": "Ion Luca Caragiale, « O scrisoare pierdută » — ro.wikisource (révision 106053)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ro.wikisource sans édition source identifiée ni fac-similé lié. Note Grok Bot 2 : B.",
+    "Réplique d’un personnage (le policier Ghiță Pristanda), pas une opinion de l’auteur.",
+    "Classée B : la page Wikisource n’indique pas l’édition transcrite ; formulation conforme à la tradition du texte mais non contrôlée sur une édition identifiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ROUMANIE",
+    "HUMOUR",
+    "SATIRE",
+    "POLITIQUE"
+   ],
+   "tones": [
+    "FUNNY",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
