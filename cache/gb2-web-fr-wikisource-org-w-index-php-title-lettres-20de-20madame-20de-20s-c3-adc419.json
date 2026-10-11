@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20de-20madame-20de-20s-c3-adc419",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20de%20Madame%20de%20S%C3%A9vign%C3%A9/%C3%89dition%20Monmerqu%C3%A9/Volume%2010/Texte%20entier&oldid=15526351",
+    "title": "Philippe-Emmanuel de Coulanges, « Lettres de Madame de Sévigné/Édition Monmerqué/Volume 10/Texte entier » — fr.wikisource (révision 15526351)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:08:00+02:00",
+    "revision": "oldid 15526351",
+    "rights": "Auteurs du XVIIe siècle, édition XIXe s. : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9042"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1b1fcaab5b627248e0b22980",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1b1fcaab5b627248e0b22980/text_witness",
+      "excerpt_sha256": "e7b1eb92d8e6eb2723ecbf3e7acc3fc71c0d6195d4db9428f35959b27ff0240e"
+    },
+    {
+      "candidate_id": "w2-7c22eee0e3fb2709f0778d44",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c22eee0e3fb2709f0778d44/text_witness",
+      "excerpt_sha256": "99bae2193eac1b77d74bb51f0d8cfa7eab817083a539e2b08faf423d5367eb38"
+    }
+  ]
+}

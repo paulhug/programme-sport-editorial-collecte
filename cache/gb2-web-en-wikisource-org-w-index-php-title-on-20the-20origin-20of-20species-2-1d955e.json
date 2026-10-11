@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-on-20the-20origin-20of-20species-2-1d955e",
+    "url": "https://en.wikisource.org/w/index.php?title=On%20the%20Origin%20of%20Species%20%281859%29/Chapter%20V&oldid=9427114",
+    "title": "Charles Darwin, « On the Origin of Species (1859)/Chapter V » — en.wikisource (révision 9427114)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:08:00+02:00",
+    "revision": "oldid 9427114",
+    "rights": "Darwin mort en 1882, édition 1859 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9042"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ccc22ad16f89ae6daaa7f804",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ccc22ad16f89ae6daaa7f804/text_witness",
+      "excerpt_sha256": "350e3c8bba038a6d205dc17d0448eaad9b5c7f1ff8a774058fbbcc2444c1464d"
+    }
+  ]
+}

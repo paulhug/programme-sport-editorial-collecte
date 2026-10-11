@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-on-20the-20origin-20of-20species-2-a03b61",
+    "url": "https://en.wikisource.org/w/index.php?title=On%20the%20Origin%20of%20Species%20%281859%29/Chapter%20XI&oldid=9427131",
+    "title": "Charles Darwin, « On the Origin of Species (1859)/Chapter XI » — en.wikisource (révision 9427131)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:08:00+02:00",
+    "revision": "oldid 9427131",
+    "rights": "Darwin mort en 1882, édition 1859 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9042"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-03c16976b9d1e2ce089199f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03c16976b9d1e2ce089199f0/text_witness",
+      "excerpt_sha256": "d39b4a01c29f616d8e1b895ba542832f70c0ce4c5d811c2fa2437575e3cc1e7c"
+    }
+  ]
+}

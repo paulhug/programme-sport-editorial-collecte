@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-on-20the-20origin-20of-20species-2-8a623f",
+    "url": "https://en.wikisource.org/w/index.php?title=On%20the%20Origin%20of%20Species%20%281859%29/Chapter%20VII&oldid=9427116",
+    "title": "Charles Darwin, « On the Origin of Species (1859)/Chapter VII » — en.wikisource (révision 9427116)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:08:00+02:00",
+    "revision": "oldid 9427116",
+    "rights": "Darwin mort en 1882, édition 1859 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9042"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dc8f03b69c59811d5dd5a5bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dc8f03b69c59811d5dd5a5bc/text_witness",
+      "excerpt_sha256": "f387ab06c6a5cc493c13c1d595337ae9c6b51468cbcf9054a63a761054ae4453"
+    }
+  ]
+}

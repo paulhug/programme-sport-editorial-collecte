@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-on-20the-20origin-20of-20species-2-7dca2e",
+    "url": "https://en.wikisource.org/w/index.php?title=On%20the%20Origin%20of%20Species%20%281859%29/Chapter%20VI&oldid=9427115",
+    "title": "Charles Darwin, « On the Origin of Species (1859)/Chapter VI » — en.wikisource (révision 9427115)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:08:00+02:00",
+    "revision": "oldid 9427115",
+    "rights": "Darwin mort en 1882, édition 1859 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9042"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bafa3849d10e803f7d195094",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bafa3849d10e803f7d195094/text_witness",
+      "excerpt_sha256": "9875c16cb787fcc4ea2b05b194062e20a40c4100f8589801b860f39ec0b993b3"
+    },
+    {
+      "candidate_id": "w2-89eb3e2c84a89dbafa07ca49",
+      "excerpt_pointer": "data/candidates.jsonl#w2-89eb3e2c84a89dbafa07ca49/text_witness",
+      "excerpt_sha256": "2a4bc8e7b5b49ffc747338ea3248be38edcdfb58a208294a2e09cac6772bd7c8"
+    }
+  ]
+}

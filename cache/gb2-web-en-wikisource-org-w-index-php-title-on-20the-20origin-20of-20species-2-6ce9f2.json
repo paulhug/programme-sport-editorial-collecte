@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-on-20the-20origin-20of-20species-2-6ce9f2",
+    "url": "https://en.wikisource.org/w/index.php?title=On%20the%20Origin%20of%20Species%20%281859%29/Chapter%20IX&oldid=9427127",
+    "title": "Charles Darwin, « On the Origin of Species (1859)/Chapter IX » — en.wikisource (révision 9427127)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:08:00+02:00",
+    "revision": "oldid 9427127",
+    "rights": "Darwin mort en 1882, édition 1859 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9042"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b491c855c6b72db8f8e2e159",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b491c855c6b72db8f8e2e159/text_witness",
+      "excerpt_sha256": "ee1cce1644618c80624786a2680293f30ee77b4c82e8d4094a9dc8f14457f185"
+    }
+  ]
+}

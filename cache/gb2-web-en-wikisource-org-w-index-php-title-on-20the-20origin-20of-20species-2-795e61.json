@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-on-20the-20origin-20of-20species-2-795e61",
+    "url": "https://en.wikisource.org/w/index.php?title=On%20the%20Origin%20of%20Species%20%281859%29/Chapter%20IV&oldid=9427110",
+    "title": "Charles Darwin, « On the Origin of Species (1859)/Chapter IV » — en.wikisource (révision 9427110)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:08:00+02:00",
+    "revision": "oldid 9427110",
+    "rights": "Darwin mort en 1882, édition 1859 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9042"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f6e1f953cefdc85e260fc55",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f6e1f953cefdc85e260fc55/text_witness",
+      "excerpt_sha256": "c11394437d2c66bb13fabfddb7ee31c7fbc6d4ebff8752c9f10e9363a3e962d5"
+    },
+    {
+      "candidate_id": "w2-0e2f7387798723648548de45",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e2f7387798723648548de45/text_witness",
+      "excerpt_sha256": "f666d0fe38ace88b4aacdfbae6038ec71a82744cd0275a8048b025909ae4638d"
+    }
+  ]
+}

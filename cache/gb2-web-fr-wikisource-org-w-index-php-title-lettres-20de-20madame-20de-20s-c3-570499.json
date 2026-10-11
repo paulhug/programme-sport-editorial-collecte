@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20de-20madame-20de-20s-c3-570499",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20de%20Madame%20de%20S%C3%A9vign%C3%A9/%C3%89dition%20Monmerqu%C3%A9/Volume%206/Texte%20entier&oldid=15525681",
+    "title": "Madame de Sévigné, « Lettres de Madame de Sévigné/Édition Monmerqué/Volume 6/Texte entier » — fr.wikisource (révision 15525681)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:08:00+02:00",
+    "revision": "oldid 15525681",
+    "rights": "Auteurs du XVIIe siècle, édition XIXe s. : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9042"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a778024549c4b4aaae124e2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a778024549c4b4aaae124e2a/text_witness",
+      "excerpt_sha256": "8fb1df44ba1b46d6673cdaf8993100b4939a2d1f78d06c6e77fe30d756fdbb1c"
+    }
+  ]
+}
