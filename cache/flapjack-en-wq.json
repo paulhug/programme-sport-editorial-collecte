@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "flapjack-en-wq",
+    "url": "https://en.wikiquote.org/wiki/The_Marvelous_Misadventures_of_Flapjack",
+    "title": "The Marvelous Misadventures of Flapjack — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:17:47.475966Z",
+    "revision": "3880384",
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1087view0",
+    "note": "Page communautaire, révision 3880384, dernier changement indiqué 22 janvier 2026 ; épisode et dialogues non corroborés par visionnage."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ce3e5d935d24885fb675419c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce3e5d935d24885fb675419c/text_witness",
+      "excerpt_sha256": "c8642b4eb10db8b61da7d0878f99fb8fe7d4e6f11598808f4481446f2d795b9b"
+    },
+    {
+      "candidate_id": "w2-358b8812308570cc58fb82b8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-358b8812308570cc58fb82b8/text_witness",
+      "excerpt_sha256": "8b09ccdeec29918a16fce2a8ffa50678a44eb6c95d7de7cacbf24f614bf820b6"
+    },
+    {
+      "candidate_id": "w2-aa05b4a8ab3bce2b6c83b082",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa05b4a8ab3bce2b6c83b082/text_witness",
+      "excerpt_sha256": "a8b94d6bfab6283ce2bbd1e8fb953eb0d5a20c98340924d62164d8c684e8d9f0"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "british-as-folk-2021",
+    "url": "https://www.comedy.co.uk/tv/british-as-folk/interviews/fern-brady-darren-harriott-ivo-graham/",
+    "title": "British As Folk interview",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:16:51.802187Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1084view0",
+    "note": "Questions-réponses avec Fern Brady, Darren Harriott et Ivo Graham ; 20 septembre 2021 ; origine éventuelle d’un dossier de presse non précisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-991a3e73bcf8d379d3ca30e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-991a3e73bcf8d379d3ca30e1/text_witness",
+      "excerpt_sha256": "8d3adaca2c494d6fda689574bf27783a41fdf9f801eb060f84d4207d5e1b4581"
+    },
+    {
+      "candidate_id": "w2-02001c14565b5a16097f81f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-02001c14565b5a16097f81f9/text_witness",
+      "excerpt_sha256": "d16f230401c3b8eafee3a419dc81c340a35fb25180b3959e227a3736efa1e2d0"
+    }
+  ]
+}

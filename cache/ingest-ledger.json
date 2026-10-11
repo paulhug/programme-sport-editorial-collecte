@@ -6191,5 +6191,60 @@
       "377e76e3953823cf30daaf2e0b93e3938fb964e26c5128d165ffbfb791f1321d",
       "fb45abf7f4edff4644082169faa51c2a0ba71604379cbee1778a2127e478a68b"
     ]
+  },
+  "tnm-tamil-lingo-2022": {
+    "quoted_words": 21,
+    "processed": [
+      "a9d294fbb1360bfffdca42fc2e1623eb53f30bc6eb56fff37f19c2f564e587ea",
+      "cf7841a7f4c7045fb0db38ff0067abe25fa28e0dfed57a316deed95c8109642c",
+      "cf1ca7c00d8d7a930c71a9f337ea21cef84de59b2da185d69c779afbfcc3d759",
+      "64639016c9f6c8671b24ee6d4b49d813968fbaca5daef2108fac51db02e3c0b8",
+      "71a0636bf5b1a916a03706c6845d38a97afca55602c4c0f1820d79537b052f3a"
+    ]
+  },
+  "gardell-svenskdam-2018": {
+    "quoted_words": 20,
+    "processed": [
+      "270bd1317c559e835ad028af0d6648187face1ebeb219a100543c0c4aa1e40e2",
+      "381f6721bb0f103ccafb740276e109ecc4b55052f3bb60a042a3974e902d5d6f"
+    ]
+  },
+  "british-as-folk-2021": {
+    "quoted_words": 19,
+    "processed": [
+      "e3064560cbaeb4027d5666af6e772d1fc86bb6eca81fe08c1e3de97e4803fd4c",
+      "7cfa172a6eed36b2d4870805872a2ddfe1550ebed23bb772297d6f174ae94c56"
+    ]
+  },
+  "dorfer-heute-2024": {
+    "quoted_words": 21,
+    "processed": [
+      "7098821b3fb15af5ddbbfaa41e44216189920b3dc7b267b38517f898a7fa4e22",
+      "4187e2f0ea2511ae4402e24d55a5176e51efa0cbd2723859f26b1948d6484a8e"
+    ]
+  },
+  "gilliam-bfi-2025": {
+    "quoted_words": 23,
+    "processed": [
+      "605edc6d8a944ac0d44dbbf25b9a74cc92ffabd4d783473f21f1d01a27449393",
+      "1a1d8e4b82ae0024631c7d11d6735323d93b0a7e03f8d298416ce51ad1c9b5dd",
+      "758b10fffe2cb399733fb123ff21be6ca941444b535343918813181342904f90"
+    ]
+  },
+  "flapjack-en-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "22ac63c7f95df1a01f96011fd8e048863d2f89eb56780ced39fe652a7d9b1929",
+      "d707be3fc4d7a8c3f160e5a69879a84f676921cd1311c305a6ecfd20be5ba511",
+      "b02e8e8fb443d11a45afaaccbe53534f2e87849c45101f798ca10b279bf8826b"
+    ]
+  },
+  "maitena-elpais-2006": {
+    "quoted_words": 22,
+    "processed": [
+      "8821b01bdf55a58f552036af4e47da30713dffcf3547e22e0813f887bdb9f8a8",
+      "481a9027d390e46aa0538eee690771348db2cf84e74c21d492f3e6baaaf59665",
+      "1b364bdec89ed7bff29ca6b3db71d65371def22ea81b0dbf0b551ae29f327a80"
+    ]
   }
 }

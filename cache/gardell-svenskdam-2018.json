@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "gardell-svenskdam-2018",
+    "url": "https://www.svenskdam.se/noje/jonas-gardell-om-maken-mark-nya-podden-och-privatlivet/5502872",
+    "title": "Jonas Gardell om maken Mark, nya podden och privatlivet",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:16:16.007763Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1081view1",
+    "note": "Entretien d’Erika Svernström publié le 11 mai 2018 ; déclarations historiques et plaisanteries dans leur contexte."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5659f8d184f494e0d909ce77",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5659f8d184f494e0d909ce77/text_witness",
+      "excerpt_sha256": "e2882e206fddd89729bdc833ac4c1815ff966f341bc25c52b1326d3a987f0bf6"
+    },
+    {
+      "candidate_id": "w2-1a7ccf18f1c7cd3953b90bd4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a7ccf18f1c7cd3953b90bd4/text_witness",
+      "excerpt_sha256": "d7e28f250dec6cd9cf867dc198a35dddf3447c69626c0a8fd6677b7bfe377f22"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "dorfer-heute-2024",
+    "url": "https://www.heute.at/s/alfred-dorfer-wuesste-nicht-wie-ich-cancelbar-waere-120065665",
+    "title": "Alfred Dorfer: Wüsste nicht, wie ich cancelbar wäre",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:17:17.999006Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1085view1",
+    "note": "Heute Entertainment, 9 octobre 2024 ; article rapportant un échange de Dorfer avec Heute, explicitement indiqué L98."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9cc8f471b5e69db056d8d798",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cc8f471b5e69db056d8d798/text_witness",
+      "excerpt_sha256": "a54434f50c704a012de7e41e4f283bf8eb7ddc24cd823a61adc4441fb424ee5f"
+    },
+    {
+      "candidate_id": "w2-18beaffac2cc8dcb76cce59e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-18beaffac2cc8dcb76cce59e/text_witness",
+      "excerpt_sha256": "a5e0df092fc8fe187fa3839955d4115c4e44f39721259cfb7e91ef282f09791c"
+    }
+  ]
+}

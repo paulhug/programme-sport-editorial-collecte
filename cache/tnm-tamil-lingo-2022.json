@@ -1,0 +1,42 @@
+{
+  "source": {
+    "id": "tnm-tamil-lingo-2022",
+    "url": "https://www.thenewsminute.com/amp/story/tamil-nadu/enna-koduma-saravanan-idhu-tamil-film-dialogues-are-part-everyday-lingo-160997",
+    "title": "Enna Koduma Saravanan Idhu: Tamil film dialogues that are part of everyday lingo",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:16:14.234682Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1081view0",
+    "note": "Article de Saradha U, 15 février 2022 ; répliques rapportées et romanisations journalistiques, aucun film visionné."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-23dfac6999bb21f1f6d6198f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23dfac6999bb21f1f6d6198f/text_witness",
+      "excerpt_sha256": "919a891bb60416637a07d59c71deb3f6a42d43f489c5ac0d7bbe85b7db2629f2"
+    },
+    {
+      "candidate_id": "w2-d9e7606e8797432266b2079b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d9e7606e8797432266b2079b/text_witness",
+      "excerpt_sha256": "7e3d2be83e04b0a8a4ebcfd43641b3674a2a3d4e65beeddc71ed2d5564cde98f"
+    },
+    {
+      "candidate_id": "w2-e82f7d076672c2e84e65c612",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e82f7d076672c2e84e65c612/text_witness",
+      "excerpt_sha256": "848bc24fbd9a1747e6301dbfc08c485cf881b5081d1915325a3d4af67f5eb643"
+    },
+    {
+      "candidate_id": "w2-3f42e9fdce2db5216bce1570",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f42e9fdce2db5216bce1570/text_witness",
+      "excerpt_sha256": "b7f0d45952a50e40aed23e6e81803da6ad946e8bb44e654bbb9b7994e2d43719"
+    },
+    {
+      "candidate_id": "w2-a8130cc5fca1d29dc5824169",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8130cc5fca1d29dc5824169/text_witness",
+      "excerpt_sha256": "1b0c9eeaf000f0ced012fe7301b7cb812f310105c2221f130dbd270017ab4600"
+    }
+  ]
+}
