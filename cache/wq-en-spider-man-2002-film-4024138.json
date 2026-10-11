@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-spider-man-2002-film-4024138",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4024138",
+    "title": "Spider-Man (2002 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 4024138",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot773"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3f82a9ab52ddfaddfc63283",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3f82a9ab52ddfaddfc63283/text_witness",
+      "excerpt_sha256": "fda1878b33654e9e6093e15516e12b46675b645cfa9bf49ce24d9cc6a06e8fcc"
+    }
+  ]
+}

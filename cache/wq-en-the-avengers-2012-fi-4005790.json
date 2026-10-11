@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-the-avengers-2012-fi-4005790",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4005790",
+    "title": "The Avengers (2012 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 4005790",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot773"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-158e0b23a54d19d9677d2d09",
+      "excerpt_pointer": "data/candidates.jsonl#w2-158e0b23a54d19d9677d2d09/text_witness",
+      "excerpt_sha256": "ff9a23a56910b4082ab8a1ce8d1356e79e8076a056fb0813168eb4a2d9e238b2"
+    },
+    {
+      "candidate_id": "w2-8db34e985e52333abcdc8378",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8db34e985e52333abcdc8378/text_witness",
+      "excerpt_sha256": "6b47373353880537974a5fd8c478a04a5983945e14e4671fb6f793c6116fb1ca"
+    }
+  ]
+}

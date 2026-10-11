@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-father-ted-3955558",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3955558",
+    "title": "Father Ted",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3955558",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot773"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-86137ed46128a773b25ef37b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86137ed46128a773b25ef37b/text_witness",
+      "excerpt_sha256": "a48e3a784245352d1fae3789814319ba1803bb2f779890bc0b585da515a977ba"
+    },
+    {
+      "candidate_id": "w2-3b97f20bb31129ccd542c81c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b97f20bb31129ccd542c81c/text_witness",
+      "excerpt_sha256": "b5f3459221e459d6fe910a41e483c853d3e891be8d4d9fb023c7de3b5ab60d49"
+    }
+  ]
+}

@@ -10356,5 +10356,58 @@
       "2b25745b8ae06b76885e1822bfd62cbb219fc01af179146e99b88110c9694772",
       "d28a16e0e1553fcfb83347683d4ddfe197f6bad373da10d90f871f154cc639e1"
     ]
+  },
+  "wq-en-spider-man-2002-film-4024138": {
+    "quoted_words": 4,
+    "processed": [
+      "36699175bfd31c25a789239ab2c9168a5e4e53a86d92250c607875f881d4f8bc"
+    ]
+  },
+  "wq-en-the-avengers-2012-fi-4005790": {
+    "quoted_words": 8,
+    "processed": [
+      "cd9a43160a3cb2b77c89e28fb4b5119882ee16e0e44b538c6de81e2cc945ab06",
+      "a08a27ddb5cf9e9b22d4d7240a923a18f57000d87be19470d061dace7d424bce"
+    ]
+  },
+  "wq-en-mad-max-fury-road-4025280": {
+    "quoted_words": 15,
+    "processed": [
+      "8f5d657670c1b6e98727c20bb3e3588d6a862431e2454391104715825e431675",
+      "b17f8e1cb26b19dae66b900bcb19e7ae094b0e14834d505b65b34034f1a3233b",
+      "660682412fb3993b9bdb603cb75ab1edd8a77eea0c67d4d7f2f99a3acbd19490"
+    ]
+  },
+  "wq-en-the-it-crowd-4014757": {
+    "quoted_words": 11,
+    "processed": [
+      "d2cbd4b6a9f316c8aea9f0284962d588bc85e57e9af6edfacce56428b16d5dd1"
+    ]
+  },
+  "wq-en-mrs-doubtfire-3969967": {
+    "quoted_words": 11,
+    "processed": [
+      "d44605e80836b4a7983f1268ef00fbf9e2dfe0980f3f3a604cf1442662d5b030"
+    ]
+  },
+  "wq-en-father-ted-3955558": {
+    "quoted_words": 8,
+    "processed": [
+      "6f8d4ffb2cc8532c8d9f4b3fd8f5bb91ce27e96fb2232af9be5dc75fc8a79ec5",
+      "0b30f3cfe7bfd8de7c9ff86c77a23be1ce52c3702841e0424884e93c6cb65130"
+    ]
+  },
+  "wq-en-black-books-3715991": {
+    "quoted_words": 10,
+    "processed": [
+      "3df1119f6daecc71b35fb5501e3d1b028d934b7f3c3bea5567e8574db5ad195a"
+    ]
+  },
+  "wq-fr-le-d-ner-de-cons-405489": {
+    "quoted_words": 7,
+    "processed": [
+      "ecd85fd5bbf03d565675cc192b6e2a85b027746a348cfdecc8b0ad7031e25e2e",
+      "e4efe27f3777b17e26bf9c39e06a5ce73d574d89de382b96e332285d29f90940"
+    ]
   }
 }

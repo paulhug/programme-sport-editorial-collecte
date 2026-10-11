@@ -113,6 +113,9 @@ Lot 771 : 12 citations, 7 sources nouvelles, 0 rejet. *Monty Python and the Holy
 
 Lot 772 : 9 citations, 6 sources nouvelles, 0 rejet. *Fleabag* (19), *Indiana Jones and the Last Crusade* (21), *The Shawshank Redemption* (7), *Harry Potter* (4), *Jaws* (3), *Kaamelott* (19, originaux français, Attila et Horsa). « bigger boat », « It's not your fault » et « hope is a good thing » déjà à l’index. Traductions de travail pour l’anglais. `verify` : 3 052. Tests : 18, OK. Prochain lot : 773.
 
+Lot 773 : 12 citations, 7 sources nouvelles, 1 rejet de réserve. *Spider-Man* (4), *The Avengers* (8), *Mad Max: Fury Road* (15), *The IT Crowd* (11), *Mrs. Doubtfire* (11), *Father Ted* (8), *Le Dîner de cons* (7, originaux français). « Not quite my tempo », « Were you rushing » et « Y'a pas de mal à se moquer des abrutis » déjà à l’index. « I am a loose lily… » déjà dans le corpus. Traductions de travail pour l’anglais. `verify` : 3 064. Tests : 18, OK. Prochain lot : 774.
+
+
 
 
 

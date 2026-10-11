@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-le-d-ner-de-cons-405489",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=405489",
+    "title": "Le Dîner de cons",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 405489",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot773"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-76e04d56b85a57332ad7d30c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-76e04d56b85a57332ad7d30c/text_witness",
+      "excerpt_sha256": "7a4590e1da7e1e29ff19dd294210b1f25202200542e3170f44272a9329fe4aab"
+    },
+    {
+      "candidate_id": "w2-40a926bdfde11aea07ef7fe3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40a926bdfde11aea07ef7fe3/text_witness",
+      "excerpt_sha256": "c440f90156cfed6fad4aa79c4862177df116f365b3b0460c38de25a592daa48b"
+    }
+  ]
+}

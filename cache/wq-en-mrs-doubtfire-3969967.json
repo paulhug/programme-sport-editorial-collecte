@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-mrs-doubtfire-3969967",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3969967",
+    "title": "Mrs. Doubtfire",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3969967",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot773"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0c878422eb31d2aedf1d314d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c878422eb31d2aedf1d314d/text_witness",
+      "excerpt_sha256": "512af597ff31ec289e2cd84083bd0b180b83dc90b87adc00713358100b4b73e3"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-the-it-crowd-4014757",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4014757",
+    "title": "The IT Crowd",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 4014757",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot773"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fe2e65fb8d49cff013c491f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fe2e65fb8d49cff013c491f0/text_witness",
+      "excerpt_sha256": "bce45de990c7f5a8e3b85832afd1194540a04e1b43731ed5c81a02f3a6b1ff74"
+    }
+  ]
+}
