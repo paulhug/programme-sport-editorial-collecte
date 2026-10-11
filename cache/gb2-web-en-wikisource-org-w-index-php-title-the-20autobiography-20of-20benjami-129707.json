@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20autobiography-20of-20benjami-129707",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Autobiography%20of%20Benjamin%20Franklin/Section%20Thirteen&oldid=5938751",
+    "title": "Benjamin Franklin, « The Autobiography of Benjamin Franklin/Section Thirteen » — en.wikisource (révision 5938751)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:10:10+02:00",
+    "revision": "oldid 5938751",
+    "rights": "Franklin mort en 1790 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9044"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-486ad2c6aff96a2832ca3b13",
+      "excerpt_pointer": "data/candidates.jsonl#w2-486ad2c6aff96a2832ca3b13/text_witness",
+      "excerpt_sha256": "d04aa47c886b9e61bf60625cb5e547bdb48ae4cffcd90fea8b145751e46af9b3"
+    }
+  ]
+}

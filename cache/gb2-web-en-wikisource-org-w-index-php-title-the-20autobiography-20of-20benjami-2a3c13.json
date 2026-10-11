@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20autobiography-20of-20benjami-2a3c13",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Autobiography%20of%20Benjamin%20Franklin/Section%20Six&oldid=3792559",
+    "title": "Benjamin Franklin, « The Autobiography of Benjamin Franklin/Section Six » — en.wikisource (révision 3792559)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:10:10+02:00",
+    "revision": "oldid 3792559",
+    "rights": "Franklin mort en 1790 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9044"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6e148e02a0a62497dbf6fbd5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e148e02a0a62497dbf6fbd5/text_witness",
+      "excerpt_sha256": "55d7c95eaa7e77fd7f7dcad49887285cd569493a9d13c42a4f97ee6d881d6668"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chemical-20history-20of-20a-691bb2",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Chemical%20History%20of%20a%20Candle/Lecture%20VI&oldid=6096162",
+    "title": "Michael Faraday, « The Chemical History of a Candle/Lecture VI » — en.wikisource (révision 6096162)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:10:10+02:00",
+    "revision": "oldid 6096162",
+    "rights": "Faraday mort en 1867, édition 1861 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9044"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b92a615548891c1d3202e0df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b92a615548891c1d3202e0df/text_witness",
+      "excerpt_sha256": "801b661899b9efeb33abd38902b17f11862644d06c51746110579f987b562d7e"
+    }
+  ]
+}

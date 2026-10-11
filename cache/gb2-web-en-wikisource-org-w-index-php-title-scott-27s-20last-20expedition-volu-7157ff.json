@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-scott-27s-20last-20expedition-volu-7157ff",
+    "url": "https://en.wikisource.org/w/index.php?title=Scott%27s%20Last%20Expedition/Volume%201/Chapter%2020&oldid=12554016",
+    "title": "Robert Falcon Scott, « Scott's Last Expedition/Volume 1/Chapter 20 » — en.wikisource (révision 12554016)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:10:10+02:00",
+    "revision": "oldid 12554016",
+    "rights": "Scott mort en 1912, édition 1913 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9044"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fa386927b3ab24e0ca2a65f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fa386927b3ab24e0ca2a65f4/text_witness",
+      "excerpt_sha256": "b1333c36367eeddcbdeeb7159cf8d26ec9c10366c3644a930b9f376df80beea7"
+    }
+  ]
+}

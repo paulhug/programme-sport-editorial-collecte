@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20autobiography-20of-20benjami-4fa180",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Autobiography%20of%20Benjamin%20Franklin/Section%20Eight&oldid=3792554",
+    "title": "Benjamin Franklin, « The Autobiography of Benjamin Franklin/Section Eight » — en.wikisource (révision 3792554)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:10:10+02:00",
+    "revision": "oldid 3792554",
+    "rights": "Franklin mort en 1790 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9044"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b1eeaef95a5cde21f3ec9b23",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b1eeaef95a5cde21f3ec9b23/text_witness",
+      "excerpt_sha256": "e0fc672b90d2f18cde8b21c33e9baed7270ead72bb357303bdc91b57184a551a"
+    }
+  ]
+}

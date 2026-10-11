@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-journal-20of-20researches-20into-2-dcdf1b",
+    "url": "https://en.wikisource.org/w/index.php?title=Journal%20of%20researches%20into%20the%20natural%20history%20and%20geology%20of%20the%20countries%20visited%20during%20the%20voyage%20of%20H.M.S.%20Beagle%20round%20the%20world/Chapter%208&oldid=7464212",
+    "title": "Charles Darwin, « Journal of researches into the natural history and geology of the countries visited during the voyage of H.M.S. Beagle round the world/Chapter 8 » — en.wikisource (révision 7464212)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:10:10+02:00",
+    "revision": "oldid 7464212",
+    "rights": "Darwin mort en 1882 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9044"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b9fcc81215e08d4b1d002c27",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9fcc81215e08d4b1d002c27/text_witness",
+      "excerpt_sha256": "84a7740cf5fe68c1f4fc2334c6f7d4c5cd6a4b5d54fb8427dd32eb445615302b"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20autobiography-20of-20benjami-8c6cd8",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Autobiography%20of%20Benjamin%20Franklin/Section%20Eleven&oldid=3792546",
+    "title": "Benjamin Franklin, « The Autobiography of Benjamin Franklin/Section Eleven » — en.wikisource (révision 3792546)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:10:10+02:00",
+    "revision": "oldid 3792546",
+    "rights": "Franklin mort en 1790 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9044"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5f7973ee6531b1b6032892f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f7973ee6531b1b6032892f5/text_witness",
+      "excerpt_sha256": "a963a6da0a11778b58c8fb10e1d23bebbdf9e90e0d17fa37b561ea92994f7a1e"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20autobiography-20of-20benjami-c54f88",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Autobiography%20of%20Benjamin%20Franklin/Section%20Nine&oldid=3792552",
+    "title": "Benjamin Franklin, « The Autobiography of Benjamin Franklin/Section Nine » — en.wikisource (révision 3792552)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:10:10+02:00",
+    "revision": "oldid 3792552",
+    "rights": "Franklin mort en 1790 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9044"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f07138fc81748b90ca3ed6c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f07138fc81748b90ca3ed6c/text_witness",
+      "excerpt_sha256": "73118675638de1e5cb651cead101ff223ab7e56eccf89e09906e70f71a512b50"
+    }
+  ]
+}
