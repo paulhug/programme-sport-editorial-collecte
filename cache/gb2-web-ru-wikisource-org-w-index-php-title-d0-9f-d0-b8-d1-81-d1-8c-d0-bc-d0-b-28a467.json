@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-b8-d1-81-d1-8c-d0-bc-d0-b-28a467",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%B8%D1%81%D1%8C%D0%BC%D0%BE%20%D0%BA%20%D1%83%D1%87%D1%91%D0%BD%D0%BE%D0%BC%D1%83%20%D1%81%D0%BE%D1%81%D0%B5%D0%B4%D1%83%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5680510",
+    "title": "Антон Чехов (Anton Tchekhov), « Письмо к учёному соседу (Чехов) » — ru.wikisource (révision 5680510)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:39:45+02:00",
+    "revision": "oldid 5680510",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9077"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d47bae63aead8c4dad27008c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d47bae63aead8c4dad27008c/text_witness",
+      "excerpt_sha256": "312ab7af80c870409313aa9114988a8731513918d02e983935c4ce16b7bbd0ee"
+    }
+  ]
+}

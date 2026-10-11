@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-94-d0-b0-d0-bc-d0-b0-20-d1-81-2-1334a7",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%94%D0%B0%D0%BC%D0%B0%20%D1%81%20%D1%81%D0%BE%D0%B1%D0%B0%D1%87%D0%BA%D0%BE%D0%B9%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5736015",
+    "title": "Антон Чехов (Anton Tchekhov), « Дама с собачкой (Чехов) » — ru.wikisource (révision 5736015)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:39:45+02:00",
+    "revision": "oldid 5736015",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9077"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ec410de6306185361a45c9e7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec410de6306185361a45c9e7/text_witness",
+      "excerpt_sha256": "fbca68f0f1cf0f65dbc7c76b34eef2ce720380c3a9ddd3c0545d3343140e1341"
+    },
+    {
+      "candidate_id": "w2-1d120985d285c79db2670247",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d120985d285c79db2670247/text_witness",
+      "excerpt_sha256": "f2925fc5319e91a5dc2bf5388cac71dd3ab6c6f41b142ad0f82a7adfea7d6448"
+    }
+  ]
+}

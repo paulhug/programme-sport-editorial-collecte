@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-98-d0-be-d0-bd-d1-8b-d1-87-20-2-48a86a",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%98%D0%BE%D0%BD%D1%8B%D1%87%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5321162",
+    "title": "Антон Чехов (Anton Tchekhov), « Ионыч (Чехов) » — ru.wikisource (révision 5321162)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:39:45+02:00",
+    "revision": "oldid 5321162",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9077"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ec912ac900594ab6928e1603",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec912ac900594ab6928e1603/text_witness",
+      "excerpt_sha256": "78839d059e7e4651587dade7bf11ca15216c396f5ff5832c551dd67610d41a71"
+    }
+  ]
+}
