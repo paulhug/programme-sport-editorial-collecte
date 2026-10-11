@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "zouc-lmda-2006",
+    "url": "https://www.lmda.net/2006-11-mat07801-zouc_par_zouc_-_l_entretien_avec_herve_guibert?debut_articles=@5372",
+    "title": "L’autre monde de Zouc — Pierre Hild, Le Matricule des Anges n°78, novembre 2006",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:16:41.056186Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn650view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eb4a7684ee1919d88fb2d28d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb4a7684ee1919d88fb2d28d/text_witness",
+      "excerpt_sha256": "950157958c9e0144eb3c1ea9242a02bd5a7aed5e90512da2055c8e1b29f688d9"
+    },
+    {
+      "candidate_id": "w2-ec856fe987fb2dba583d6023",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec856fe987fb2dba583d6023/text_witness",
+      "excerpt_sha256": "d2631a60377edb63efee71ee64110a7ae2a4e97a29d29c350f51b70ab6e9eb2e"
+    }
+  ]
+}

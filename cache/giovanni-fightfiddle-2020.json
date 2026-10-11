@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "giovanni-fightfiddle-2020",
+    "url": "https://fightandfiddle.com/2020/10/31/ive-done-my-job-an-interview-with-nikki-giovanni/",
+    "title": "Nikki Giovanni — Lauren K. Alleyne, Furious Flower Poetry Center, entretien 2019 publié le 31 octobre 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:18:10.324032Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn655view0",
+    "note": "La journaliste précise avoir édité environ un tiers de la conversation de 75 minutes pour la clarté et le format écrit."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7927f249b1abf33ead41fac0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7927f249b1abf33ead41fac0/text_witness",
+      "excerpt_sha256": "97e57b9f8753fdbaaf34722dabca50f97ce04400c609ecb01cfa29a61125e428"
+    },
+    {
+      "candidate_id": "w2-e3a14125178b6a0989e7fc6a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3a14125178b6a0989e7fc6a/text_witness",
+      "excerpt_sha256": "a412036aaaa285ee0b31f9ec844fb1581c381de79e50e41bfcb50a3f1e704025"
+    },
+    {
+      "candidate_id": "w2-46406eda9b48f587bb8dc9fd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-46406eda9b48f587bb8dc9fd/text_witness",
+      "excerpt_sha256": "56767b0743be59ca43d08e28aba707a8875258ad753795b437a3412a55c09083"
+    }
+  ]
+}

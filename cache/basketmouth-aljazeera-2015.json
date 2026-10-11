@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "basketmouth-aljazeera-2015",
+    "url": "https://www.aljazeera.com/video/my-nigeria/2015/8/24/basketmouth-trash-talking",
+    "title": "Basketmouth: Trash Talking — My Nigeria, Al Jazeera, 24 août 2015",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:15:12.692133Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn645view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e9d67a58f4e23a8560e4f87",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e9d67a58f4e23a8560e4f87/text_witness",
+      "excerpt_sha256": "95501fe5890c93ca9852cc53654a70487fa6aecb0a8319c381145766ce47ea2d"
+    },
+    {
+      "candidate_id": "w2-f2fd85ab64f896aef60da71b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2fd85ab64f896aef60da71b/text_witness",
+      "excerpt_sha256": "2e2f5802889c33595b14dfaf064b5e08fbd983950d9feb3da543d79bba0c4bbd"
+    }
+  ]
+}

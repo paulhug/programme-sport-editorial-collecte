@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "kenny-australiancinema-178",
+    "url": "https://australiancinema.info/db/2007/kenny3.html",
+    "title": "Kenny — fiche critique et citations, Australian Cinema",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:16:41.056158Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn648view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9330c189a5d1807973421d57",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9330c189a5d1807973421d57/text_witness",
+      "excerpt_sha256": "243d8bb46e0aab674cbc5328fa17702cb641da63c3292b047dcd69919a3679c5"
+    },
+    {
+      "candidate_id": "w2-190e48a897cdd02af70f4871",
+      "excerpt_pointer": "data/candidates.jsonl#w2-190e48a897cdd02af70f4871/text_witness",
+      "excerpt_sha256": "11b413745ab2d7411d4c9387429f982267cc5c6c7b345716c58d5db074a5e620"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "compadecida-imagilendo-177",
+    "url": "https://imagilendo.wordpress.com/2014/08/22/top-10-citacoes-auto-compadecida/",
+    "title": "O Auto da Compadecida — sélection de Tifanny Valente, Imagilendo, 22 août 2014",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:15:51.942048Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn647view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-45d33ad7d24a1675f94648dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-45d33ad7d24a1675f94648dd/text_witness",
+      "excerpt_sha256": "b911cd98a7799e10c0f04d7dd2bd61440f93109b2edff5d2b33908f4467c69c9"
+    },
+    {
+      "candidate_id": "w2-c3c1d0781e2cae1bf9044b50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3c1d0781e2cae1bf9044b50/text_witness",
+      "excerpt_sha256": "0d9a07633ef8305ec2fa34cd06271bb694a7ba1d065114bebb8f0c6c29f06433"
+    }
+  ]
+}

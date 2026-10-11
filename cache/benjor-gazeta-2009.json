@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "benjor-gazeta-2009",
+    "url": "https://www.gazetadopovo.com.br/caderno-g/carioca-de-corpo-e-alma-jorge-ben-jor-garante-minha-musica-e-universal-bmu4u8kisbm8vl9ssk1pqhl5a/",
+    "title": "Jorge Ben Jor — Angela Antunes, entretien par courriel, Gazeta do Povo, 26 juin 2009",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:18:10.324065Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn655view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-46459aae54fb25055f4fec44",
+      "excerpt_pointer": "data/candidates.jsonl#w2-46459aae54fb25055f4fec44/text_witness",
+      "excerpt_sha256": "7afb63fb0726aba78748055ed6679902ef201468db2510f248dc5f35899fe7db"
+    },
+    {
+      "candidate_id": "w2-0fc545cadb7e6ba6b70b75b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0fc545cadb7e6ba6b70b75b7/text_witness",
+      "excerpt_sha256": "7768f82539b54bf4210dbaf3f1c6c239d7c57733ff3218d08eea0cdbc14fba65"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "mayer-tci-2025",
+    "url": "https://thecreativeindependent.com/people/comedian-youngmi-mayer-on-being-afraid-of-your-own-power/",
+    "title": "Youngmi Mayer — Resham Mantri, The Creative Independent, 2 avril 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:15:12.692099Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn645view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2e647cab98e4c10c0cc678f1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2e647cab98e4c10c0cc678f1/text_witness",
+      "excerpt_sha256": "7a05dd280613ce896946a9410f425dcb384da60d86fc473f2776780322a2374b"
+    },
+    {
+      "candidate_id": "w2-688f43fdba44e0febdb8c200",
+      "excerpt_pointer": "data/candidates.jsonl#w2-688f43fdba44e0febdb8c200/text_witness",
+      "excerpt_sha256": "95a639f6aa937774c09667956e509b46d4c07c48a0a8f1a39435771a2ca58145"
+    },
+    {
+      "candidate_id": "w2-fb58dd00a17708ae6a3aa974",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb58dd00a17708ae6a3aa974/text_witness",
+      "excerpt_sha256": "19dc180f29d74e2172288b5f655f5a9d6196b54fd5064cbaa87f18bdbd6e5e50"
+    }
+  ]
+}

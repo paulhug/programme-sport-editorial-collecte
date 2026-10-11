@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gohou-digbeu-saphir-2017",
+    "url": "https://www.saphirnews.com/Gohou-et-Digbeu-L-humour-aide-a-toucher-du-doigt-ce-qui-tue-l-Afrique_a23732.html",
+    "title": "Michel Gohou et Digbeu Cravate — Samba Doucouré, Saphirnews, 20 avril 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:18:10.324058Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn655view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bf5dd7ad7e6975f2c3be6855",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bf5dd7ad7e6975f2c3be6855/text_witness",
+      "excerpt_sha256": "687573ef6e86784d750d8f21ac73656c03fac8cdb970583e87e3951a3cb07dbd"
+    },
+    {
+      "candidate_id": "w2-0ab7a6b1d60ac947efcbef91",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ab7a6b1d60ac947efcbef91/text_witness",
+      "excerpt_sha256": "57adb27bcb73201c19f640ea0ace26da61b1d3647a5afce83cad3430c91629e2"
+    }
+  ]
+}

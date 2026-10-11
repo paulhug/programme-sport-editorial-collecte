@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T00:13:27.821017+00:00",
+  "checked_at": "2026-10-11T00:18:11.675563+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1063,
-  "new_candidates": 95,
+  "candidates": 1097,
+  "new_candidates": 129,
   "lots_added": [
     "160",
     "161",
@@ -21,17 +21,22 @@
     "172",
     "173",
     "174",
-    "175"
+    "175",
+    "176",
+    "177",
+    "178",
+    "179",
+    "180"
   ],
-  "next_lot": "176",
-  "opened_text_proofs": 1061,
-  "opened_primary_text_proofs": 493,
-  "opened_secondary_text_proofs": 568,
-  "distinct_source_urls": 504,
+  "next_lot": "181",
+  "opened_text_proofs": 1095,
+  "opened_primary_text_proofs": 513,
+  "opened_secondary_text_proofs": 582,
+  "distinct_source_urls": 518,
   "rejected_duplicates": 36,
   "new_rejected_duplicates": 0,
   "verification_levels": {
-    "opened_text_match": 1061,
+    "opened_text_match": 1095,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -71,6 +76,18 @@
       "ref": "turn626view0",
       "reason": "403 Forbidden",
       "action": "différée sans contournement ; aucune citation conservée"
+    },
+    {
+      "url": "https://www.filmink.com.au/character-piece-kenny-smyth-shane-jacobson-in-kenny-2006/",
+      "retrieval_ref": "turn647view2",
+      "reason": "Page One moment, please… ; aucun texte de l’article accessible, aucun extrait ingéré.",
+      "action": "Source reportée ; pas de contournement."
+    },
+    {
+      "url": "https://www.gardihutter.com/fr/gaia-gaudi-fr",
+      "retrieval_ref": "turn652view2",
+      "reason": "Page One moment, please… ; texte du spectacle non accessible, aucun extrait ingéré.",
+      "action": "Source reportée ; pas de contournement."
     }
   ],
   "source_decisions": [

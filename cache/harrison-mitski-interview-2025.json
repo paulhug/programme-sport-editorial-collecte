@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "harrison-mitski-interview-2025",
+    "url": "https://www.interviewmagazine.com/culture/patti-harrison-and-mitski-on-caffeine-enemas-model-minorities-and-fascist-takeovers",
+    "title": "Patti Harrison interrogée par Mitski — Interview Magazine, 8 août 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:17:32.251552Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn653view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fd8cd8c529c48369acd6014a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fd8cd8c529c48369acd6014a/text_witness",
+      "excerpt_sha256": "5bc073a75223cffe2a3721224962b13ff14a6b2303d5288201e1a3c77a4d506b"
+    },
+    {
+      "candidate_id": "w2-b2961115dbe37e3800e31ccb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b2961115dbe37e3800e31ccb/text_witness",
+      "excerpt_sha256": "59d67cda5a3ab7fca23622f90a18e440991fec8ec4f536835d79f6e63d7618c2"
+    },
+    {
+      "candidate_id": "w2-b26f503439a04ee17d1fad92",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b26f503439a04ee17d1fad92/text_witness",
+      "excerpt_sha256": "74e8597c1c96dda77f1dc027a5bc0d156186368703547fba148aece90376f048"
+    }
+  ]
+}

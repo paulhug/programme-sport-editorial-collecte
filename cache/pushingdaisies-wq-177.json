@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "pushingdaisies-wq-177",
+    "url": "https://en.wikiquote.org/wiki/Pushing_Daisies",
+    "title": "Pushing Daisies — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:15:51.942040Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn647view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fa59b718f9a7a14dad89002a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fa59b718f9a7a14dad89002a/text_witness",
+      "excerpt_sha256": "b2f0c9db51ae05c4e97b28aa1e192d64f15d8d5a948434623b4c501ee24996e9"
+    },
+    {
+      "candidate_id": "w2-cd9ab6d63eb06e9ee5a75d95",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cd9ab6d63eb06e9ee5a75d95/text_witness",
+      "excerpt_sha256": "803019c8882bf6849d66647f9a3991cf285fd98af2abab3e97df187f5db68352"
+    },
+    {
+      "candidate_id": "w2-f650bc85d0fd09e8c5ebb261",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f650bc85d0fd09e8c5ebb261/text_witness",
+      "excerpt_sha256": "88c790ba9b0fcecbd452a4b19406a44949065612889e3f3fc9415011d5cf01b1"
+    }
+  ]
+}

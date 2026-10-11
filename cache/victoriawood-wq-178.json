@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "victoriawood-wq-178",
+    "url": "https://en.wikiquote.org/wiki/Victoria_Wood",
+    "title": "Victoria Wood — Wikiquote, sources indiquées par entrée",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:16:41.056179Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn650view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4513b15c6ba68d5f6292ff10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4513b15c6ba68d5f6292ff10/text_witness",
+      "excerpt_sha256": "dcc1b07693823533e66ec410a732564a0fb30610f59b66cf0bd849e83e00b6bf"
+    },
+    {
+      "candidate_id": "w2-40a08a2bb2ac1a8dcaf326fb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40a08a2bb2ac1a8dcaf326fb/text_witness",
+      "excerpt_sha256": "f34d46bf0dec4d9d76f4c090079a0706debd5df164afcf1782c6a263548d63aa"
+    }
+  ]
+}

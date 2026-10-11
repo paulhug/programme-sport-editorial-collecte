@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ono-gordon-interview-web2009",
+    "url": "https://www.interviewmagazine.com/art/yoko-ono-and-kim-gordon",
+    "title": "Yoko Ono interrogée par Kim Gordon — Interview Magazine, page datée du 27 mai 2009",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:17:32.251604Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn653view1",
+    "note": "Les événements évoqués sont ceux de 2000 ; date initiale de l’entretien non établie, année d’œuvre non assignée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5725932e1ed46c1224320686",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5725932e1ed46c1224320686/text_witness",
+      "excerpt_sha256": "3882428593f1fcc2d993aaa309095dfa1b81cc15e570241dbf85c72e48feae0b"
+    },
+    {
+      "candidate_id": "w2-1f8df59e272729f38ebf2058",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f8df59e272729f38ebf2058/text_witness",
+      "excerpt_sha256": "3b3cc682a2d6d0e23055b0c2677a54d08041e98684cdee939ee7715c30cfd303"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "betteroffted-wq-177",
+    "url": "https://en.wikiquote.org/wiki/Better_Off_Ted",
+    "title": "Better Off Ted — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:15:51.942016Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn647view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3734e60aaff88cdd318027ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3734e60aaff88cdd318027ef/text_witness",
+      "excerpt_sha256": "e5b02282b4d71c08500c232ce4aa800a262fc2dfab57f5b9e9bedf810f0097c0"
+    },
+    {
+      "candidate_id": "w2-dca87b13ab0dbf5ff9ca0058",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dca87b13ab0dbf5ff9ca0058/text_witness",
+      "excerpt_sha256": "134c89abf3b67a4f5d9ae35ce095e88322695c08178b4c918e5f5619c8c9287d"
+    },
+    {
+      "candidate_id": "w2-d800a919f3f38c9090aac355",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d800a919f3f38c9090aac355/text_witness",
+      "excerpt_sha256": "d4036715dcb7c31042c65ceb8c3f567f0ecd600db22c525d3acecdd37f31daa3"
+    }
+  ]
+}
