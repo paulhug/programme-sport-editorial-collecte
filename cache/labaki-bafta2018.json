@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "labaki-bafta2018",
+    "url": "https://www.bafta.org/media-centre/press-releases/bafta-screenwriters-lecture-series-nadine-labaki/",
+    "title": "BAFTA — Screenwriters Lecture Series, Nadine Labaki",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:09:18.280713Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1072view1",
+    "note": "Transcription de la conférence publiée par son organisateur, 28 novembre 2018 ; aucune vidéo ni séquence de film visionnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-798080775736f3fa059bce33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-798080775736f3fa059bce33/text_witness",
+      "excerpt_sha256": "562ba551c858019be4406e21388ac4740910f4a338bcb84e257de6df82b2192c"
+    },
+    {
+      "candidate_id": "w2-b770667d9831a3118bf9079a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b770667d9831a3118bf9079a/text_witness",
+      "excerpt_sha256": "12b430f4dba39a47fade7057cf087b476de00cc5387de2a4484720a520c81afc"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bailey-longrun2018",
+    "url": "https://www.comedy.co.uk/tv/in_the_long_run/interviews/bill_bailey/",
+    "title": "British Comedy Guide — Bill Bailey, In the Long Run",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:08:27.242503Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1070view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f95f9309efa04321aa67a680",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f95f9309efa04321aa67a680/text_witness",
+      "excerpt_sha256": "06fefa6ad5aaa2066efc15ccdff82424ebb483ed3ef6f5b5cf17ad6e088b115e"
+    },
+    {
+      "candidate_id": "w2-ce586a81cdece87e634d67aa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce586a81cdece87e634d67aa/text_witness",
+      "excerpt_sha256": "1d06f98ada21a1d61bfe74052bd18ec716f294912d27a8dabd517d706cdf9862"
+    }
+  ]
+}

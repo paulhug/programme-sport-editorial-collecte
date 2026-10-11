@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "yemi-guardian2016",
+    "url": "https://guardian.ng/life/on-the-cover/yemi-alade-music-creating-music-international-audience/",
+    "title": "Guardian Nigeria — Yemi Alade, Music For All",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:10:40.809206Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1077view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f0a4d1b86139654e55c76f66",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f0a4d1b86139654e55c76f66/text_witness",
+      "excerpt_sha256": "b6634f3dc30bf4884f42323b1bcfdae79ea2e759030d8ab11f2c7fac4a99397c"
+    },
+    {
+      "candidate_id": "w2-e8a5551d990ab18a5214d2fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e8a5551d990ab18a5214d2fa/text_witness",
+      "excerpt_sha256": "ddf8b4224bd6eb8dd563700008d1c8da96a9bedd0240da70f940fd656023a813"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T03:06:25.063045+00:00",
+  "checked_at": "2026-10-11T03:11:07.739191+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1823,
-  "new_candidates": 855,
+  "candidates": 1835,
+  "new_candidates": 867,
   "lots_added": [
     "160",
     "161",
@@ -220,17 +220,24 @@
     "371",
     "372",
     "373",
-    "374"
+    "374",
+    "375",
+    "376",
+    "377",
+    "378",
+    "379",
+    "380",
+    "381"
   ],
-  "next_lot": "375",
-  "opened_text_proofs": 1821,
-  "opened_primary_text_proofs": 904,
-  "opened_secondary_text_proofs": 917,
-  "distinct_source_urls": 840,
+  "next_lot": "382",
+  "opened_text_proofs": 1833,
+  "opened_primary_text_proofs": 913,
+  "opened_secondary_text_proofs": 920,
+  "distinct_source_urls": 847,
   "rejected_duplicates": 42,
   "new_rejected_duplicates": 6,
   "verification_levels": {
-    "opened_text_match": 1821,
+    "opened_text_match": 1833,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -611,6 +618,16 @@
       "url": "https://nunatsiaq.com/stories/article/65674nunavut_filmmaker_now_a_member_of_prestigious_oscars_body/",
       "retrieval_ref": "turn1065view1",
       "reason": "Vérification automatisée bloquant le corps ; résultats de recherche non promus en preuves."
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Nimona_(film)",
+      "retrieval_ref": "turn1070view0",
+      "reason": "Internal Error ; aucun extrait ingéré ni nouvelle tentative."
+    },
+    {
+      "url": "https://www.ruadebaixo.com/odisseia-bruno-nogueira-goncalo-waddington-tiago-guedes-entrevista-18-3-2013.html",
+      "retrieval_ref": "turn1077view2",
+      "reason": "One moment please ; corps absent, aucune citation du résultat de recherche ingérée."
     }
   ],
   "source_decisions": [
@@ -699,6 +716,11 @@
       "url": "https://pan-african-music.com/faada-freddy-30-ans-de-soulitude/",
       "retrieval_ref": "turn1067view0",
       "decision": "Aucun extrait ingéré : pied de page exigeant autorisation écrite préalable à reproduction/distribution. Les candidats antérieurs issus du même éditeur restent conservés avec droits non libérés ; cette restriction explicite doit être examinée avant tout usage."
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Megamind",
+      "retrieval_ref": "turn1072view2 / turn1073view1",
+      "decision": "Aucun extrait ingéré : mélange manifeste de texte de film et répliques suspectes (empire, traitor, lightning) dans le dialogue ; fiabilité insuffisante sans corroboration indépendante."
     }
   ]
 }

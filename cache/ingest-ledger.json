@@ -6144,5 +6144,52 @@
       "9fbae4fe0c30759679aec9fb001dbc977397b813bd2019122cbf214020ddc1be",
       "a097a5cc5bd62e5cf3ffea78a2010b327a1c051cd35d015cb99011a95a197758"
     ]
+  },
+  "bailey-longrun2018": {
+    "quoted_words": 19,
+    "processed": [
+      "2e9a81b995f595c26f6b494c41ee609f516aef962d568d5308c895cb483aefbb",
+      "d8458c09f9666db15382580323babc6edea38bf3ed589c1ff41cd44564393daa"
+    ]
+  },
+  "labaki-bafta2018": {
+    "quoted_words": 21,
+    "processed": [
+      "df8c879fea2c6c56970d7a0c17f61cfb11bd2f32ede9de451808b6ffb43f81bf",
+      "be455e897fb462507538a15a9ad63ea9fce2d50e48d8bf25059aa7aadba2fc4c"
+    ]
+  },
+  "giertz-ted2018-blurb": {
+    "quoted_words": 14,
+    "processed": [
+      "d56fdd687ffb057a6cabda829794aa1c409b0ac015d4f10c544e9eb6d3c08065"
+    ]
+  },
+  "nimona-tudum-cast": {
+    "quoted_words": 12,
+    "processed": [
+      "8ee3b321f2fb5551f168467dbd4b18cfdef265819e6fcaebea5cd5bfe9cd8074"
+    ]
+  },
+  "yemi-guardian2016": {
+    "quoted_words": 24,
+    "processed": [
+      "b8a377ba297a182129c91fa93c3b4dcd9ca4c8d4f9af9b6bb69201c938477e9f",
+      "d5057e235bc6fc13eca3e324a907d62e7b659e69b31455a1b736c8ade0e17443"
+    ]
+  },
+  "kishore-express2015": {
+    "quoted_words": 22,
+    "processed": [
+      "87456d06ea5130f7f92f35b9027db85d11799ef794a72c1bd1e562ab9fd44994",
+      "951a4210b29bbf6474788aac35e1afca36036561b56762bee9ed8cadaa173b1e"
+    ]
+  },
+  "waddington-observador2019": {
+    "quoted_words": 19,
+    "processed": [
+      "377e76e3953823cf30daaf2e0b93e3938fb964e26c5128d165ffbfb791f1321d",
+      "fb45abf7f4edff4644082169faa51c2a0ba71604379cbee1778a2127e478a68b"
+    ]
   }
 }

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "giertz-ted2018-blurb",
+    "url": "https://www.ted.com/talks/simone_giertz_why_you_should_make_useless_things?view=transcript",
+    "title": "TED — Simone Giertz, Why you should make useless things",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:09:58.397693Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1075view0",
+    "note": "Page de présentation du producteur citant un extrait ; le bouton transcription ne rend pas la transcription complète dans le lecteur utilisé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2ee68678bc43b887cea5d4ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ee68678bc43b887cea5d4ca/text_witness",
+      "excerpt_sha256": "2661a1b237de4355c089fcea57ae3092cf684959ecf38bbf66a2cb3f1bee2faa"
+    }
+  ]
+}

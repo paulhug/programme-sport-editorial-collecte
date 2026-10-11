@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "kishore-express2015",
+    "url": "https://indianexpress.com/article/entertainment/music/kishore-kumar-the-singer-who-hated-acting/",
+    "title": "The Indian Express — Kishore Kumar, the singer who hated acting",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:10:42.215484Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1077view1",
+    "note": "Article rétrospectif de 2015 citant un entretien avec Pritish Nandy d’avril 1985 ; publication originale non consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5c76c77e8b9acc136dfaba3a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c76c77e8b9acc136dfaba3a/text_witness",
+      "excerpt_sha256": "f7c2f37b3545ca565ccd3a87f46954ff52654fdd5256c8ad0d6195176fe3c18c"
+    },
+    {
+      "candidate_id": "w2-374144c30d6dce88523c3d0d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-374144c30d6dce88523c3d0d/text_witness",
+      "excerpt_sha256": "0e27953c477155c7165febbf483a2fe22787d842c2d2772705263acc624dcf95"
+    }
+  ]
+}

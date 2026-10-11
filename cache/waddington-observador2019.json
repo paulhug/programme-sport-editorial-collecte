@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "waddington-observador2019",
+    "url": "https://observador.pt/especiais/goncalo-waddington-muita-gente-acha-que-sou-aquele-gajo-do-ultimo-a-sair-asneirento-e-misogino/",
+    "title": "Observador — Gonçalo Waddington, entretien Miguel Branco",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:11:06.014790Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1078view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-039a8557202b61f20e845758",
+      "excerpt_pointer": "data/candidates.jsonl#w2-039a8557202b61f20e845758/text_witness",
+      "excerpt_sha256": "80af34bb2dbad47068324467d1673b02bb2dd03986db5bd70fd32255cfd50907"
+    },
+    {
+      "candidate_id": "w2-fdb73ca638860f07d8fb8e54",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fdb73ca638860f07d8fb8e54/text_witness",
+      "excerpt_sha256": "d5b5468ce9e6cd8fea7f671082f6256c09173fb498be6765d270b1c5eb26fb69"
+    }
+  ]
+}
