@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-minari-3930779",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3930779",
+    "title": "Minari",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:50:00Z",
+    "revision": "oldid 3930779",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot784"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7ec01251efab8d16c722a616",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ec01251efab8d16c722a616/text_witness",
+      "excerpt_sha256": "e571ba108389faa8c70cb0e381a3ae302d178a92c6f8ffb5b1cb4e00c6f6861d"
+    },
+    {
+      "candidate_id": "w2-3b71cd7764db5e70f68d65cc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b71cd7764db5e70f68d65cc/text_witness",
+      "excerpt_sha256": "cd8bcf471928674a720623a52b9573289dde219ffff5984622a78e20d7eaea2d"
+    }
+  ]
+}

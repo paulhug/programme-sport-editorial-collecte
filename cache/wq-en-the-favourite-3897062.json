@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-the-favourite-3897062",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3897062",
+    "title": "The Favourite",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:50:00Z",
+    "revision": "oldid 3897062",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot784"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-471c76da0844b64fbfcc6c31",
+      "excerpt_pointer": "data/candidates.jsonl#w2-471c76da0844b64fbfcc6c31/text_witness",
+      "excerpt_sha256": "e3aa2f779a12349127db74983df0c0ef584667ff11c8d39cfa029d4a2fb479aa"
+    },
+    {
+      "candidate_id": "w2-853d30ddb4ac30d70401ab6e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-853d30ddb4ac30d70401ab6e/text_witness",
+      "excerpt_sha256": "f10e4cd49bd5576b854beaf49e4a8e14a810e43a63ba5a3f402f52fb9cedcddf"
+    },
+    {
+      "candidate_id": "w2-897a8c5ce6cb51a6e9ec1056",
+      "excerpt_pointer": "data/candidates.jsonl#w2-897a8c5ce6cb51a6e9ec1056/text_witness",
+      "excerpt_sha256": "5195e677bb4764f2a1f2592bfd56730bb4814f67c038f6fa142668871c7849d5"
+    }
+  ]
+}

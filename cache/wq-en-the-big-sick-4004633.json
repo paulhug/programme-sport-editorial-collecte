@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-the-big-sick-4004633",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4004633",
+    "title": "The Big Sick",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:50:00Z",
+    "revision": "oldid 4004633",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot784"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a2dc2b7a1d0809a1b4d7d88a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a2dc2b7a1d0809a1b4d7d88a/text_witness",
+      "excerpt_sha256": "ffcec178e3eb9e9d9e2d5de43c242ecbc6d170ceb4b65736b4d0e6e4d8fbcf66"
+    }
+  ]
+}

@@ -137,6 +137,9 @@ Lot 782 : 7 citations, 3 sources nouvelles, 0 rejet. *Moneyball* (19), *Amélie*
 
 Lot 783 : 9 citations, 6 sources nouvelles, 0 rejet. *Blade Runner 2049* (24), *Get Out* (14), *Lady Bird* (15), *Juno* (3), *Knives Out* (7), *Gravity* (3). Comparaison, témoins inchangés. « got to be a stranger » et « Don't lie, it's rude » : IMDb. « You must be special » : Clip.cafe omet parfois « You ». Sunken Place : Looper et SparkNotes disent Missy ; SparkNotes ajoute une virgule ; la page ouverte en fait une légende. *Lady Bird* : le trailer EW ajoute « at least » et « where writers live in the woods ». *Juno* : le script dit « Thundercats are go! », sans O étirés. *Knives Out* : Clip.cafe « mistruthin' », Slate « mistruthing ». « I hate space » : wiki du film, Ryan Stone. « Do they know I'm black » : pas de seconde source ouverte. Traductions de travail. `verify` : 3 151. Tests : 18, OK. Prochain lot : 784.
 
+Lot 784 : 6 citations, 3 sources nouvelles, 0 rejet. *The Favourite* (25), *Minari* (23), *The Big Sick* (15). Comparaison, témoins inchangés. « tongue in me » : IMDb et Clip.cafe écrivent « I like it when she puts her tongue inside me ». « fun to be queen » : Reuters omet « Oh » ; MovieQuotesandMore ajoute une virgule. « some fun » : MovieQuotesandMore, Lady Sarah. « grows anywhere » : IMDb, extrait d’un discours plus long. « a little pee » : movie-quotes.com, même phrase. Film bilingue, coréen non ouvert. « girlfriend is in a coma » : pas de seconde source pour ce libellé ; l’auteur raconte autrement le vrai passage. *The Farewell* écarté : chinois d’origine, l’anglais d’IMDb et du script divergent de Wikiquote. Traductions de travail. `verify` : 3 157. Tests : 18, OK. Prochain lot : 785.
+
+
 
 
 
