@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T00:03:35.168786+00:00",
+  "checked_at": "2026-10-11T00:08:13.244221+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1020,
-  "new_candidates": 52,
+  "candidates": 1043,
+  "new_candidates": 75,
   "lots_added": [
     "160",
     "161",
@@ -14,17 +14,21 @@
     "165",
     "166",
     "167",
-    "168"
+    "168",
+    "169",
+    "170",
+    "171",
+    "172"
   ],
-  "next_lot": "169",
-  "opened_text_proofs": 1018,
-  "opened_primary_text_proofs": 467,
-  "opened_secondary_text_proofs": 551,
-  "distinct_source_urls": 483,
+  "next_lot": "173",
+  "opened_text_proofs": 1041,
+  "opened_primary_text_proofs": 482,
+  "opened_secondary_text_proofs": 559,
+  "distinct_source_urls": 496,
   "rejected_duplicates": 36,
   "new_rejected_duplicates": 0,
   "verification_levels": {
-    "opened_text_match": 1018,
+    "opened_text_match": 1041,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -58,6 +62,12 @@
       "ref": "turn612view2",
       "reason": "DisabledError",
       "action": "source différée sans contournement ; aucun extrait ajouté"
+    },
+    {
+      "url": "https://www.pbs.org/newshour/show/hows-the-revolution-going-egyptian-satirist-bassem-youssef-answers-satirically",
+      "ref": "turn626view0",
+      "reason": "403 Forbidden",
+      "action": "différée sans contournement ; aucune citation conservée"
     }
   ],
   "source_decisions": [
@@ -65,6 +75,16 @@
       "url": "https://armenpress.am/fr/article/1209723",
       "ref": "turn601view0",
       "reason": "L106/L109 : reproduction même partielle soumise à autorisation écrite ; aucun extrait conservé."
+    },
+    {
+      "url": "https://downloads.bbc.co.uk/writersroom/scripts/Detectorists-S2-Ep3-Shooting-Script.pdf",
+      "ref": "turn623view0",
+      "reason": "Page 1 : not to be copied and redistributed ; aucun extrait conservé."
+    },
+    {
+      "url": "https://www.visitderry.com/blog/read/2022/11/derry-girls-sayings-and-catch-phrases-b316",
+      "ref": "turn617view1",
+      "reason": "Budget de citations déjà utilisé dans un ancien lot ; nouvelles propositions retirées avant ingestion."
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "makeba-bomb-2000",
+    "url": "https://bombmagazine.org/articles/2000/07/01/miriam-makeba/",
+    "title": "Miriam Makeba by Lisa Miller — BOMB Magazine, 1 juillet 2000",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:07:01.519928Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn624view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a715864953dd84328a530117",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a715864953dd84328a530117/text_witness",
+      "excerpt_sha256": "3aaca6be88e1a9ea46c5eeca244ec4b3058ab0cc2c9297dafcdbe142562761f0"
+    },
+    {
+      "candidate_id": "w2-67ef7fee4eaafea36dcfafa2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67ef7fee4eaafea36dcfafa2/text_witness",
+      "excerpt_sha256": "b4548acdb13f4fb8a23714940e131b7f7d76cd2e569308b388251f71c939c0d7"
+    }
+  ]
+}

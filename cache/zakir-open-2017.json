@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "zakir-open-2017",
+    "url": "https://openthemagazine.com/features/comedy/zakir-khan-the-khan-of-comedy",
+    "title": "Zakir Khan: The Khan of Comedy — Suprateek Chatterjee, Open Magazine",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:07:58.767342Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn626view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ca2620f4521a9a77aaeccfdf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca2620f4521a9a77aaeccfdf/text_witness",
+      "excerpt_sha256": "5bd919a83fc0d6a3f844670691bf6de1e60cc55a9a1b5422192edc24bd4b0ed5"
+    }
+  ]
+}

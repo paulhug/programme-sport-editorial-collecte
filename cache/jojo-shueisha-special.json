@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "jojo-shueisha-special",
+    "url": "https://shinsho.shueisha.co.jp/specials/jojo/",
+    "title": "集英社新書「ジョジョの奇妙な名言集」特設ページ — Shueisha",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:06:01.536131Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn620view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7c477ffed7c12f918d384de6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c477ffed7c12f918d384de6/text_witness",
+      "excerpt_sha256": "13eac9a3d1459173bb8096d20f6dc20923314125b797d501370369ec46a83878"
+    }
+  ]
+}

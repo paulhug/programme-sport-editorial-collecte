@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fantozzi-contro-wq",
+    "url": "https://it.wikiquote.org/wiki/Fantozzi_contro_tutti",
+    "title": "Fantozzi contro tutti — Wikiquote italien",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:05:24.890513Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn617view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-001ef75a7ec09a2d5c176f0a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-001ef75a7ec09a2d5c176f0a/text_witness",
+      "excerpt_sha256": "813ca0e1a11f95f50fcc22b5e27f98a585344934656a2cda558f6a210b2c2faa"
+    },
+    {
+      "candidate_id": "w2-8b757c8ee4ccfcfeb3a780e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8b757c8ee4ccfcfeb3a780e2/text_witness",
+      "excerpt_sha256": "7b85da05e4a7d81e345c72de5de7a12f63e1c7689b6d1c463cbff38df07643bc"
+    }
+  ]
+}

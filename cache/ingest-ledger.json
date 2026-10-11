@@ -3530,5 +3530,93 @@
       "dac9e3e415e50b4741989fcdbb6c8ee7ec36430adf59129ea6510675d235fe7c",
       "39118bf237d6ef2852a4f8620082d95197ac295276dee63f4cc6a93e70de6c2f"
     ]
+  },
+  "fantozzi-contro-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "e5a1da8fcb79a40138d46aa0ae20f45606c7c2ca1ebc03c5f0482688b2aef313",
+      "3e1b1f1e64435158391a953643e51279200fafa2f0cff2796331a2adc6651279"
+    ]
+  },
+  "mchale-ew-2024": {
+    "quoted_words": 19,
+    "processed": [
+      "50b8be76112f622597e221cc06fcc0b80b9bbe3a53d7d109b5576323a1709b38"
+    ]
+  },
+  "darkplace-wq": {
+    "quoted_words": 20,
+    "processed": [
+      "be8be199ec05b8f95cd51cba48092f54acd93e5a3651bed09822c1779d2382d1",
+      "2126166c0a8dd7f4263655c71af3d00f7f2c3979ecb1b9c3f64630a0720f7009",
+      "83004d4ced8141db314ae299fbe5e4ee55f31fc1d94a078f24572be41b668541"
+    ]
+  },
+  "deanlearner-wq": {
+    "quoted_words": 23,
+    "processed": [
+      "75c2813eab98f032ff8f840a164d27d2bf8640e1f9168f00fbf7c0c16ed4fc41",
+      "781c538f08c0a26eebeed03c2cc9e3de52a181672619b1fac10548ff27437ffb"
+    ]
+  },
+  "jojo-shueisha-special": {
+    "quoted_words": 1,
+    "processed": [
+      "9ee1a1b88b1a18a4542b86151f45cc399e1e15db77d98825cdddad48f2f19989"
+    ]
+  },
+  "makeba-bomb-2000": {
+    "quoted_words": 19,
+    "processed": [
+      "0d0888bb00257eacd881fb2e445136d04911d11f7b6e3f929e5aef81d68f00d8",
+      "4e018fbdf029b4b1ce76100f1ca0c261954ded40884d086e6955b71876369143"
+    ]
+  },
+  "alexis-elle-2023": {
+    "quoted_words": 18,
+    "processed": [
+      "9c78cc53e01768786dc671977f8071f0e7d52e8549c6553e0913a53df7be1ab3",
+      "02d6de43f45f12692109a7a411767a40dd1c595c0df4fcffb13ca3fe21ae9273"
+    ]
+  },
+  "crook-bcg-2017": {
+    "quoted_words": 20,
+    "processed": [
+      "07525f0da73362765249ba0a3967aada220e7e2c77b0031ce8c6f07a025b9bd1",
+      "0dec7d70dcb84ce3e3e44de82b34c802e04ff6a32d8807a8214e85d7032441ec"
+    ]
+  },
+  "tomodachi-dev21-ch2": {
+    "quoted_words": 22,
+    "processed": [
+      "18e1cb0ee7a564c75500024e1b410b2ae0c201f15c91de2f24d60fa998c876b3",
+      "2fcd42fd370e55169988174b13ebeea09a06cbe7d34c9e0edc3a20c806856cf0"
+    ]
+  },
+  "torres-gshow-2020": {
+    "quoted_words": 18,
+    "processed": [
+      "2a3606aea93d092a0b7c8fc2529dbb8bd98872493062693eaf93039f966b4c4b",
+      "b4e7a072cf9fe9e0816dfcd13af8c3b5b5007516601b08c379ffe607dacae012"
+    ]
+  },
+  "zakir-open-2017": {
+    "quoted_words": 19,
+    "processed": [
+      "70568787b3dde8a8beb3c3af4acd4dddb7da2f2b36a39c8a0fb7e68215896a60"
+    ]
+  },
+  "aliwong-elle-2018": {
+    "quoted_words": 18,
+    "processed": [
+      "e8940955ed00389938c20d3452193c32a4421ac1342bd2a6ceba8e235165b0b7"
+    ]
+  },
+  "bassem-standard-2017": {
+    "quoted_words": 20,
+    "processed": [
+      "47081c6a5d08d5e251472f93f51608c7d8465cca1b5bef0aeb63faeed6040d68",
+      "4ba4d7360539356cc3291ccc91096b5249a92fcc0fb19602ea1a4d3fd3ba0010"
+    ]
   }
 }

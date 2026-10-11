@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bassem-standard-2017",
+    "url": "https://www.standardhotels.com/fr/culture/bassem-youssef-interview",
+    "title": "The Many Lives of Bassem Youssef — Alina Cohen, The Standard, 11 mai 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:07:58.767354Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn627view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-35cdf7aaa64a414c3631d7c2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-35cdf7aaa64a414c3631d7c2/text_witness",
+      "excerpt_sha256": "9179cae32b19e4f823d03ace89a0dacab595079249327ce4b31e73e93b068bc9"
+    },
+    {
+      "candidate_id": "w2-b9fe0297ccef8e79c22ddb7a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9fe0297ccef8e79c22ddb7a/text_witness",
+      "excerpt_sha256": "40554f961145d4639a918e97a565b4a284fe0801d7758015cf2556108e488f50"
+    }
+  ]
+}

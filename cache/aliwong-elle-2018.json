@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "aliwong-elle-2018",
+    "url": "https://www.elle.com/culture/celebrities/a19706906/ali-wong-netflix-hard-knock-wife-interview/",
+    "title": "It’s Mother-effing Time for Ali Wong — Doree Shafrir, ELLE",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:07:58.767348Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn626view3",
+    "note": "Pour ce candidat, preuve secondaire : l’article cite le spectacle. Les réponses d’entretien sont distinctes."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-674b58c87d60b0a8b1f90a8c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-674b58c87d60b0a8b1f90a8c/text_witness",
+      "excerpt_sha256": "0448b8bba9754e63f2758fa60b9e5bb222d50324ca9eceed41c8fed1cf756e02"
+    }
+  ]
+}

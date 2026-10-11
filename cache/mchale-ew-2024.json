@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "mchale-ew-2024",
+    "url": "https://ew.com/over-the-garden-wall-creator-patrick-mchale-talks-10-year-anniversary-8740276",
+    "title": "Over the Garden Wall creator reflects on 10 years — Christian Holub, EW",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:05:24.890537Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn617view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d9f3365ea37745021f1de385",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d9f3365ea37745021f1de385/text_witness",
+      "excerpt_sha256": "5333c58d19686f13aea92883d359f09824299b3dbd9fb1d3ccd8a29862c029a6"
+    }
+  ]
+}

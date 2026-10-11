@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "darkplace-wq",
+    "url": "https://en.wikiquote.org/wiki/Garth_Marenghi's_Darkplace",
+    "title": "Garth Marenghi’s Darkplace — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:06:01.536095Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn620view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b371e84c266b070ea7fc7c55",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b371e84c266b070ea7fc7c55/text_witness",
+      "excerpt_sha256": "57b7f0ecc9c4b57234c7d55246a744d8ce1b9820542b4398141bc5097be1c76a"
+    },
+    {
+      "candidate_id": "w2-6e90f18d1e26d7a1c0f1fcd8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e90f18d1e26d7a1c0f1fcd8/text_witness",
+      "excerpt_sha256": "313bef504f72dc65845d59e929c84963b985392d70947dc7bab6f2f78a990eb8"
+    },
+    {
+      "candidate_id": "w2-ed9226cbc7c0946a7c0b3d8d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed9226cbc7c0946a7c0b3d8d/text_witness",
+      "excerpt_sha256": "d2a9d0b6c354cfb74be312525dc044fa571f5ac27c47adc037d162c4b3c6bcca"
+    }
+  ]
+}

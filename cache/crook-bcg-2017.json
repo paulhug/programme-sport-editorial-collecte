@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "crook-bcg-2017",
+    "url": "https://www.comedy.co.uk/tv/detectorists/interviews/mackenzie_crook/",
+    "title": "Mackenzie Crook interview — Detectorists, British Comedy Guide, 13 décembre 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:07:01.519959Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn624view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-465572cf465c460b831d5925",
+      "excerpt_pointer": "data/candidates.jsonl#w2-465572cf465c460b831d5925/text_witness",
+      "excerpt_sha256": "7e09def4fd611f9ae357ab8514b808ba90da52e1c986bf7f4f60f536cd0bd140"
+    },
+    {
+      "candidate_id": "w2-fe863770de98d6b0a204530f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fe863770de98d6b0a204530f/text_witness",
+      "excerpt_sha256": "5d55ad1f8b64ed1534fd49160abaee45d4d1298648f8f056c74482de7f3c3de1"
+    }
+  ]
+}

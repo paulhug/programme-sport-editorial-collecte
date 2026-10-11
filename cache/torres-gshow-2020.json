@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "torres-gshow-2020",
+    "url": "https://gshow.globo.com/humor/sterblitch-nao-tem-um-talk-show/noticia/fernanda-torres-relembra-criticas-do-inicio-da-carreira-e-fala-do-jeito-workaholic-da-mae-beira-a-loucura.ghtml",
+    "title": "Fernanda Torres — Sterblitch Não Tem Um Talk Show, Gshow, 9 août 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:07:58.767308Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn626view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d4a6025a3fb0ecaa1225b75a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4a6025a3fb0ecaa1225b75a/text_witness",
+      "excerpt_sha256": "68edc06c7d482342dd82704987da0431b4356c3b707c3653f2c3226bb458883d"
+    },
+    {
+      "candidate_id": "w2-d624c0ff1c45c18b95bf9fc9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d624c0ff1c45c18b95bf9fc9/text_witness",
+      "excerpt_sha256": "3637aa953a5b5de0432ad2cba6cb744f20254d0c3799e7f793c3029679a627aa"
+    }
+  ]
+}

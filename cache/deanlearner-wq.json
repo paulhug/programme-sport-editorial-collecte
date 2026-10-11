@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "deanlearner-wq",
+    "url": "https://en.wikiquote.org/wiki/Man_To_Man_With_Dean_Learner",
+    "title": "Man to Man with Dean Learner — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:06:01.536125Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn620view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2aff5e811c6b9bf8da5cf3a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2aff5e811c6b9bf8da5cf3a4/text_witness",
+      "excerpt_sha256": "f27b24dd3c190db6233d06ffcd993e68b41dd0df075f5809af5a744318aa9778"
+    },
+    {
+      "candidate_id": "w2-733e11c616070ddecc6db47c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-733e11c616070ddecc6db47c/text_witness",
+      "excerpt_sha256": "e4beea69321c7203bf78f8a6c28fe7ed202ef7eaefada004bf78165362f0f942"
+    }
+  ]
+}

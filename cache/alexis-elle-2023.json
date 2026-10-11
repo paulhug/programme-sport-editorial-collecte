@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "alexis-elle-2023",
+    "url": "https://www.elle.com/culture/movies-tv/a44695558/paulina-alexis-reservation-dogs-interview/",
+    "title": "Paulina Alexis on Reservation Dogs Season 3, Finale, and Native Representation — ELLE",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:07:01.519952Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn623view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-612588654ce0fdbc7ffef4dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-612588654ce0fdbc7ffef4dd/text_witness",
+      "excerpt_sha256": "731de1c6440b0295bc6c91fa8ec860fbb826b5ec789853e8c0f65a41787d603f"
+    },
+    {
+      "candidate_id": "w2-85e497dc12951f7ced907b35",
+      "excerpt_pointer": "data/candidates.jsonl#w2-85e497dc12951f7ced907b35/text_witness",
+      "excerpt_sha256": "b7538fa1517bacde46632cda70347aab77a0597dbc0ade3308652e39e8cef995"
+    }
+  ]
+}
