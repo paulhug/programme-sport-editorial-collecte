@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-normal-people-ep1-green-revisions-16-0-8ea41b",
+    "url": "https://www.bbc.co.uk/writers/documents/normal-people-ep1-green-revisions-16.07.19.pdf",
+    "title": "Normal People (épisode 1) — scénario publié par BBC Writersroom (normal-people-ep1-green-revisions-16.07.19)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-99b5ea3fe3d820895929d84c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-99b5ea3fe3d820895929d84c/text_witness",
+      "excerpt_sha256": "91e401abdd3af55c4f9eccb0ad3e622597a2d6a0fbd0f6e5b930674833b61d76"
+    }
+  ]
+}

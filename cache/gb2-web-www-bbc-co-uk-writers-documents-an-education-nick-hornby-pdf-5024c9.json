@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-an-education-nick-hornby-pdf-5024c9",
+    "url": "https://www.bbc.co.uk/writers/documents/an-education-nick-hornby.pdf",
+    "title": "An Education — scénario publié par BBC Writersroom (an-education-nick-hornby)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ff38be033276cebadbbc4655",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff38be033276cebadbbc4655/text_witness",
+      "excerpt_sha256": "f6f4a7f14074cc554342eed55d0819245501fc37c05d700c55828a946fb2d9d7"
+    }
+  ]
+}

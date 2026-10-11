@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-peaky-blinders-s1-ep1-pdf-16857d",
+    "url": "https://www.bbc.co.uk/writers/documents/peaky-blinders-s1-ep1.pdf",
+    "title": "Peaky Blinders (série 1, épisode 1) — scénario publié par BBC Writersroom (peaky-blinders-s1-ep1)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-38a4f2a9e7816b491733310e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38a4f2a9e7816b491733310e/text_witness",
+      "excerpt_sha256": "1f1bebf9d074303ad8bcd5aaa65bb3520ee0be86f4055bfc86c91245b639d311"
+    }
+  ]
+}

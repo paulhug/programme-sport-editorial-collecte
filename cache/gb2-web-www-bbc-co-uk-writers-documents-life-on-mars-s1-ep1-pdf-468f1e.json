@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-life-on-mars-s1-ep1-pdf-468f1e",
+    "url": "https://www.bbc.co.uk/writers/documents/life-on-mars-s1-ep1.pdf",
+    "title": "Life on Mars (série 1, épisode 1) — scénario publié par BBC Writersroom (life-on-mars-s1-ep1)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6c46f6b4deeef5afad2101e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c46f6b4deeef5afad2101e4/text_witness",
+      "excerpt_sha256": "633fd055d8be76135d0b5a86dde1ff13796b7935108694c5d7ce972964f3c426"
+    }
+  ]
+}

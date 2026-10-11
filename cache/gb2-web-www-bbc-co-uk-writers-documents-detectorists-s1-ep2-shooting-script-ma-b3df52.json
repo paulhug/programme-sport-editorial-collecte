@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-detectorists-s1-ep2-shooting-script-ma-b3df52",
+    "url": "https://www.bbc.co.uk/writers/documents/detectorists-s1-ep2-shooting-script-mackenzie-crook.pdf",
+    "title": "Detectorists (série 1, épisode 2) — scénario publié par BBC Writersroom (detectorists-s1-ep2-shooting-script-mackenzie-crook)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8d22c668e43bdd60b5dce78f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d22c668e43bdd60b5dce78f/text_witness",
+      "excerpt_sha256": "9b16f4acfa540e0c3a75f973af6f330833fc9cd065a70f015de05f13d510e021"
+    },
+    {
+      "candidate_id": "w2-f230664584f5eb3651b534bb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f230664584f5eb3651b534bb/text_witness",
+      "excerpt_sha256": "06b86818020ae9de63f9c074bde1509e40e988f16da8913f2e70e91d7f24ec2d"
+    }
+  ]
+}

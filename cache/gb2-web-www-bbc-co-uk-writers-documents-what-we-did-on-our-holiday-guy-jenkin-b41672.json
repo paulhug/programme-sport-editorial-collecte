@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-what-we-did-on-our-holiday-guy-jenkin-b41672",
+    "url": "https://www.bbc.co.uk/writers/documents/what-we-did-on-our-holiday-guy-jenkin-andy-hamilton-shooting-script.pdf",
+    "title": "What We Did on Our Holiday — scénario publié par BBC Writersroom (what-we-did-on-our-holiday-guy-jenkin-andy-hamilton-shooting-script)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3ac588bd7cb3a99ca9f269fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3ac588bd7cb3a99ca9f269fa/text_witness",
+      "excerpt_sha256": "c6c8d371af07bd74a613affc3e9509406fd78002f727cf72b08352f8a12aa564"
+    },
+    {
+      "candidate_id": "w2-67e6dc362d1c34dfccdb6802",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67e6dc362d1c34dfccdb6802/text_witness",
+      "excerpt_sha256": "8a9f47970e85bc682d1edba73e05093a165a7ce6e37cbba342c4ea1a325362c4"
+    }
+  ]
+}

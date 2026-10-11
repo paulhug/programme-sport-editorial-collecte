@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-inside-no9-s1-ep1-sardines-steve-pembe-1fb284",
+    "url": "https://www.bbc.co.uk/writers/documents/inside-no9-s1-ep1-sardines-steve-pemberton-reece-shearsmith.pdf",
+    "title": "Inside No. 9 — Sardines — scénario publié par BBC Writersroom (inside-no9-s1-ep1-sardines-steve-pemberton-reece-shearsmith)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-419d37feb698d6ebfc0ebb4a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-419d37feb698d6ebfc0ebb4a/text_witness",
+      "excerpt_sha256": "2653b736dfd4fd93083d92bebf76a1aaf3c6bbcf7a63296c5a99db5f93f2723a"
+    }
+  ]
+}

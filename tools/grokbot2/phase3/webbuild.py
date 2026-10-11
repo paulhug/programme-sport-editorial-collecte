@@ -3,6 +3,9 @@ CACHE={}
 def fetch(url):
     if url in CACHE: return CACHE[url]
     raw=subprocess.run(["curl","-sL","-A","Mozilla/5.0 GrokBot-research","--max-time","40",url],capture_output=True).stdout.decode("utf-8","ignore")
+    if url.endswith(".pdf"):
+        import os
+        t=" ".join(open("bbc/"+os.path.basename(url)[:-4]+".txt",errors="ignore").read().replace("\u00a0"," ").split()); CACHE[url]=t; return t
     if url.endswith(".txt"):
         t=" ".join(raw.replace("\u00a0"," ").split()); CACHE[url]=t; return t
     raw=re.sub(r"<(script|style)[^>]*>.*?</\1>"," ",raw,flags=re.S|re.I)

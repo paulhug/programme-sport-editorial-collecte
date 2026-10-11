@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-motherland-pilot-shooting-script-graha-b13e62",
+    "url": "https://www.bbc.co.uk/writers/documents/motherland-pilot-shooting-script-graham-linehan-sharon-horgan-helen-linehan-holly-walsh.pdf",
+    "title": "Motherland (pilote) — scénario publié par BBC Writersroom (motherland-pilot-shooting-script-graham-linehan-sharon-horgan-helen-linehan-holly-walsh)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-63c04dcb18a5866695a510ae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-63c04dcb18a5866695a510ae/text_witness",
+      "excerpt_sha256": "ab3cc3b0c0e56aa333a37da2d3a74db0c88e126561cefe108b154f4f625aa60b"
+    }
+  ]
+}

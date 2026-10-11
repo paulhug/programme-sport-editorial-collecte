@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-pride-stephen-beresford-shooting-scrip-2ccd35",
+    "url": "https://www.bbc.co.uk/writers/documents/pride-stephen-beresford-shooting-script.pdf",
+    "title": "Pride — scénario publié par BBC Writersroom (pride-stephen-beresford-shooting-script)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ee9b955cba0785d0045693fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ee9b955cba0785d0045693fa/text_witness",
+      "excerpt_sha256": "2efa9e5f0b2ee33443382f4a3a634e3f69e055d65bd9d20329fd5b16debad7a2"
+    }
+  ]
+}

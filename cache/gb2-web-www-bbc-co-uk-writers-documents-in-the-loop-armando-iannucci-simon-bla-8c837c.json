@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-in-the-loop-armando-iannucci-simon-bla-8c837c",
+    "url": "https://www.bbc.co.uk/writers/documents/in-the-loop-armando-iannucci-simon-blackwell-tony-roche-jesse-armstrong.pdf",
+    "title": "In the Loop — scénario publié par BBC Writersroom (in-the-loop-armando-iannucci-simon-blackwell-tony-roche-jesse-armstrong)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-526dc355806b5cab6ffb1233",
+      "excerpt_pointer": "data/candidates.jsonl#w2-526dc355806b5cab6ffb1233/text_witness",
+      "excerpt_sha256": "9d1f47a44494b062e302af48821cbf644464640af808c391d0f99a5588ca8a42"
+    }
+  ]
+}

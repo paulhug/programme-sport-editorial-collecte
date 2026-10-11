@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-sherlock-s1-ep3-the-great-game-final-s-519529",
+    "url": "https://www.bbc.co.uk/writers/documents/sherlock-s1-ep3-the-great-game-final-shooting-script.pdf",
+    "title": "Sherlock — The Great Game — scénario publié par BBC Writersroom (sherlock-s1-ep3-the-great-game-final-shooting-script)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0b2c556d9024cf2415d24039",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b2c556d9024cf2415d24039/text_witness",
+      "excerpt_sha256": "ea941fa57967d1f8b129c37ea90a711156a18fde5ac036f41103ab08d1ebc988"
+    },
+    {
+      "candidate_id": "w2-10299c59f9027fefe2956be0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-10299c59f9027fefe2956be0/text_witness",
+      "excerpt_sha256": "b4efb0120067acfd285e644fa3c397260756a2b783c02cab83896638aa6ffbe2"
+    }
+  ]
+}

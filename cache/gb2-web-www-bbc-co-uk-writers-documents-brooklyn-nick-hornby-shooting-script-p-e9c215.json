@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-brooklyn-nick-hornby-shooting-script-p-e9c215",
+    "url": "https://www.bbc.co.uk/writers/documents/brooklyn-nick-hornby-shooting-script.pdf",
+    "title": "Brooklyn — scénario publié par BBC Writersroom (brooklyn-nick-hornby-shooting-script)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b61c18f1fb653761e8c001d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b61c18f1fb653761e8c001d9/text_witness",
+      "excerpt_sha256": "3af72f7e7b897c71b6c399b75fc554e2ed84e8275d3f319dc6875034970e0470"
+    }
+  ]
+}

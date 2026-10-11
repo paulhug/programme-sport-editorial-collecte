@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-the-night-manager-ep1-final-pdf-46fe59",
+    "url": "https://www.bbc.co.uk/writers/documents/the-night-manager-ep1-final.pdf",
+    "title": "The Night Manager (épisode 1) — scénario publié par BBC Writersroom (the-night-manager-ep1-final)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:11:45Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9016"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-80d9d9cde5b2c1155ec8e6da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80d9d9cde5b2c1155ec8e6da/text_witness",
+      "excerpt_sha256": "1b25176333921ea6696595545ba8b75515a43a72601d431b087a08215b8215f1"
+    }
+  ]
+}
