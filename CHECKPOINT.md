@@ -121,6 +121,9 @@ Lot 775 : 11 citations, 4 sources nouvelles, 0 rejet. *The Devil Wears Prada* (1
 
 Lot 776 : 11 citations, 6 sources nouvelles, 0 rejet. *La Haine* (15, originaux français), *OSS 117* (6, originaux français), *Deadpool* (8), *Guardians of the Galaxy* (8), *Schitt's Creek* (19), *Ex Machina* (6). « l’atterrissage » et « You fold it in » déjà dans le corpus. « beurrer la biscotte » déjà à l’index. Traductions de travail pour l’anglais. `verify` : 3 095. Tests : 18, OK. Prochain lot : 777.
 
+Lot 777 : 7 citations, 3 sources nouvelles, 0 rejet. *The Princess Bride* (24), *Bridesmaids* (21), *Derry Girls* (13). « As you wish » déjà à l’index. « I love my wee fingers » et « I’m not being individual on my own » déjà dans le corpus. Traductions de travail. `verify` : 3 102. Tests : 18, OK. Prochain lot : 778.
+
+
 
 
 

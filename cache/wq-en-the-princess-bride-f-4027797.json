@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-the-princess-bride-f-4027797",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4027797",
+    "title": "The Princess Bride (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:20:00Z",
+    "revision": "oldid 4027797",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot777"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3af74c8805d01e3a05f7c9d0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3af74c8805d01e3a05f7c9d0/text_witness",
+      "excerpt_sha256": "5028ec507689d66d961908e9b4b0e762778450f31d4a6bdb58a9a13fe200d520"
+    },
+    {
+      "candidate_id": "w2-5b4acc4a2acdc6e4bd06f711",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b4acc4a2acdc6e4bd06f711/text_witness",
+      "excerpt_sha256": "72faeba81ae660c0677e288f1eb66d1e5cf548ad433cbc94e5851330d62ae981"
+    },
+    {
+      "candidate_id": "w2-16dbb1f5e1070d182a019e5b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16dbb1f5e1070d182a019e5b/text_witness",
+      "excerpt_sha256": "326e21fa0c828c3e7ac7581675844f422455f3375aca4d3a108e85b86ee063aa"
+    },
+    {
+      "candidate_id": "w2-ca2b673527a32923277ef85c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca2b673527a32923277ef85c/text_witness",
+      "excerpt_sha256": "7dc30e2c99771aa114cfbbc94a13004dc5cbe8469c02b98be485c25305b64979"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-derry-girls-3987585",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3987585",
+    "title": "Derry Girls",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:20:00Z",
+    "revision": "oldid 3987585",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot777"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7f5e9ff0cc214b3a85258771",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f5e9ff0cc214b3a85258771/text_witness",
+      "excerpt_sha256": "9782ca887b40d48172c32c700dd0c6ff8e5421660b405dd6ffbd1a18bd530ea1"
+    },
+    {
+      "candidate_id": "w2-005bcf0ce6fdda271af6aac0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-005bcf0ce6fdda271af6aac0/text_witness",
+      "excerpt_sha256": "d2c54d12f7604ed6660d62007de10e5643efb108db72e8d81766bcf1faaad77e"
+    }
+  ]
+}

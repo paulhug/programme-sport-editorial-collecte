@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-bridesmaids-2011-fil-3575319",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3575319",
+    "title": "Bridesmaids (2011 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:20:00Z",
+    "revision": "oldid 3575319",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot777"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-32a0f96832fbc9343f12c788",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32a0f96832fbc9343f12c788/text_witness",
+      "excerpt_sha256": "d5f04a48c58128f69f3b57426146e5fcf4e31690694cd6b2e4df73fedd27d986"
+    }
+  ]
+}
