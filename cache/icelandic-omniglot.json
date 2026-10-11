@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "icelandic-omniglot",
+    "url": "https://www.omniglot.com/language/idioms/icelandic.htm",
+    "title": "Icelandic idioms — Omniglot",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:51:26.924356Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1413view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-78562693769684808ddfbc20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-78562693769684808ddfbc20/text_witness",
+      "excerpt_sha256": "9c6bfc806a3aef28fb3a1ea45a88d237c72ecb8138e728250a468cce0737db9d"
+    },
+    {
+      "candidate_id": "w2-af0b5ff69ba7ebbd1299ed18",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af0b5ff69ba7ebbd1299ed18/text_witness",
+      "excerpt_sha256": "fc48a83524b8275ef2b613ae9de08091e26b29da097659ec449d6e884d60692c"
+    },
+    {
+      "candidate_id": "w2-6edf2a501f38e9f2d83e9a68",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6edf2a501f38e9f2d83e9a68/text_witness",
+      "excerpt_sha256": "800d4c639885d2cd9a79415350104aed99f89cd7458067087ac475dde97b8e96"
+    }
+  ]
+}

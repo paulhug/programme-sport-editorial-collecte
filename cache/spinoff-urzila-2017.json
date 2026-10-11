@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "spinoff-urzila-2017",
+    "url": "https://thespinoff.co.nz/culture/25-05-2017/i-dont-leave-the-door-open-for-bullshit-to-come-in-a-conversation-with-urzila-carlson",
+    "title": "A conversation with Urzila Carlson",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:45:51.682471Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1399view1",
+    "note": "Sam Brooks, The Spinoff, 25 mai 2017 ; entretien écrit."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-149141903e3ed12e17efa29e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-149141903e3ed12e17efa29e/text_witness",
+      "excerpt_sha256": "30a6d721564798b925072ac7041c1644e075b933a032361b6290db47967c45a6"
+    },
+    {
+      "candidate_id": "w2-cb2723c2c1b110ca1fa52eb7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb2723c2c1b110ca1fa52eb7/text_witness",
+      "excerpt_sha256": "ee51947828946c794ad260dfd7c33da459f8a74a088d9675ff195a6327c481cc"
+    },
+    {
+      "candidate_id": "w2-d433c7327cfaf9d1af175ffe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d433c7327cfaf9d1af175ffe/text_witness",
+      "excerpt_sha256": "d3e995562c52839ca2194a696c40c224a62f90bc854533c6fc367cb9ee1f258a"
+    }
+  ]
+}
