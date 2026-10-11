@@ -20,11 +20,8 @@
   "verification_levels": {
     "opened_text_match": 6
   },
-  "rejected_duplicates": 52,
-  "rejection_reasons": {
-    "official_duplicate": 38,
-    "reserve_duplicate": 14
-  },
+  "rejected_duplicates": 0,
+  "rejection_reasons": {},
   "categories": {
     "humour": 4,
     "douleur": 1,

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "nasa-dave-des-marais-2025",
+    "url": "https://www.nasa.gov/general/interview-with-dave-des-marais/",
+    "title": "Interview with Dave Des Marais",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:24:47Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn12view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c13cf4bba11bc4fdb6808a52",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c13cf4bba11bc4fdb6808a52/text_witness",
+      "excerpt_sha256": "0ca59f4e891b1bda690fd3b5022670bb05a7d1ff17f6b04a7cdeaa3b92b8de3b"
+    },
+    {
+      "candidate_id": "w2-2ad0835da77118f9c679644a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ad0835da77118f9c679644a/text_witness",
+      "excerpt_sha256": "56e572a4fb91e8d4325b9bc428f287f61a17d0b85f3648f25113ecd6065f7bba"
+    }
+  ]
+}

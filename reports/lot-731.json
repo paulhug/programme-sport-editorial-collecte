@@ -21,11 +21,8 @@
   "verification_levels": {
     "opened_text_match": 3
   },
-  "rejected_duplicates": 52,
-  "rejection_reasons": {
-    "official_duplicate": 38,
-    "reserve_duplicate": 14
-  },
+  "rejected_duplicates": 0,
+  "rejection_reasons": {},
   "categories": {
     "humour": 2,
     "résistance": 1,

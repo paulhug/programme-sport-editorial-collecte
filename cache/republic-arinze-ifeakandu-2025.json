@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "republic-arinze-ifeakandu-2025",
+    "url": "https://rpublc.com/story/2025/01/19/first-draft/first-draft-arinze-ifeakandu",
+    "title": "‘My Writing Goal This Year Is to Follow My Creative Curiosities’",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:24:47Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn12view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b0c0c77072e75b32e6e6b85d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b0c0c77072e75b32e6e6b85d/text_witness",
+      "excerpt_sha256": "55ef4e6970d0eb9e98e27200820aa41ee0d8cd0d59430164693f48836ef307fc"
+    },
+    {
+      "candidate_id": "w2-7c51623fac3895c2b2a79513",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c51623fac3895c2b2a79513/text_witness",
+      "excerpt_sha256": "c5ed960cfe837c6e546ef59b7e87468edc9f0f9a63680afbefa0c7de8e8cb169"
+    }
+  ]
+}

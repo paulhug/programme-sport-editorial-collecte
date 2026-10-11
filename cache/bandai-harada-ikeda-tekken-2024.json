@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "bandai-harada-ikeda-tekken-2024",
+    "url": "https://www.bandainamcostudios.com/en/creator-interviews/2851",
+    "title": "[Tekken 30th Anniversary] Katsuhiro Harada and Kohei Ikeda Talk Tekken! Behind the Scenes on Developing Tekken 8 and the Mindset Needed of a Developer (Part 2)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:24:47Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn13view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5712ba1d31ae67d6cf3bde5c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5712ba1d31ae67d6cf3bde5c/text_witness",
+      "excerpt_sha256": "f1b36cb8533c16c12950857e759f028e87d7283ac4af4e3dc04b604acaa0914b"
+    }
+  ]
+}
