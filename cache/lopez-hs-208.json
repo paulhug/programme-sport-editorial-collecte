@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "lopez-hs-208",
+    "url": "https://humorsapiens.com/dialocos-con-humoristas/entrevista-a-jose-luis-lopez-cuba",
+    "title": "José Luis López — entretien Humor Sapiens",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:49:21.304717Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn734view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-733ee68096bb7ae3ffa8e84f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-733ee68096bb7ae3ffa8e84f/text_witness",
+      "excerpt_sha256": "b5d3884d1f9d95f0db8fdcb5227a9643d81bf5f14e42f11bf54a0aa1541be31a"
+    },
+    {
+      "candidate_id": "w2-c7c6c85afe0443c2d7b0c3f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c7c6c85afe0443c2d7b0c3f4/text_witness",
+      "excerpt_sha256": "98b174f85f8d13f10f83cbc7502ea3d8785fc5b0ea2b4597c4ebadaba83f38d2"
+    }
+  ]
+}

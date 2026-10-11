@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "quino-reported-hs-208",
+    "url": "https://humorsapiens.com/node/7445",
+    "title": "Quino — propos rapportés par Guillo dans son entretien avec Pepe Pelayo",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:49:21.304746Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn734view2",
+    "note": "Même URL que l’entretien primaire de Guillo ; ce passage est une attribution de seconde main à Quino, avec budget global de 25 mots pour la page."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3c44862833e2865f17356ad9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c44862833e2865f17356ad9/text_witness",
+      "excerpt_sha256": "77e71ad8050469debbdeb45ec238e5d558267320701bbef9c9ec3fbd3d7dd562"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "nitw-gr-207",
+    "url": "https://www.gamesradar.com/night-in-the-woods-portrayal-of-mental-health-reminded-me-that-its-okay-to-not-be-okay/",
+    "title": "Night in the Woods — article Heather Wald, GamesRadar+",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:48:17.700428Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn732view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cc403769b2577b1f4483189d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc403769b2577b1f4483189d/text_witness",
+      "excerpt_sha256": "c689567dc171fc7d72884fe4c21a4e9a1e318be86e49e9904ccb8c9e68da1d40"
+    },
+    {
+      "candidate_id": "w2-422d3230c072286f36e35624",
+      "excerpt_pointer": "data/candidates.jsonl#w2-422d3230c072286f36e35624/text_witness",
+      "excerpt_sha256": "25552dda6e463303b0135520eb3e142db3426d85a38906e7afabee9c1178180f"
+    },
+    {
+      "candidate_id": "w2-04fb67029ffa2658a9d945dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04fb67029ffa2658a9d945dc/text_witness",
+      "excerpt_sha256": "6e11655ed60fe99ee3a77743e7d2d949a9373a24f7f252beaa2fbf98aa9fc28d"
+    }
+  ]
+}

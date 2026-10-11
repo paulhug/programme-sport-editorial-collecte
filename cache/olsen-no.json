@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "olsen-no",
+    "url": "https://no.wikiquote.org/wiki/Olsenbanden",
+    "title": "Olsenbanden — Wikiquote norvégien",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:53:03.305914Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn740view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-df0a548ba5a6d15b24db57cf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df0a548ba5a6d15b24db57cf/text_witness",
+      "excerpt_sha256": "21a8809fa8c43a01aefa7b4064328714934c8fad05b9bba5ebd2c50767e8086b"
+    },
+    {
+      "candidate_id": "w2-bc90a56e1928833910e14b97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bc90a56e1928833910e14b97/text_witness",
+      "excerpt_sha256": "dea2a2494e57c678c9bb8a11d8da8082a0bdc783da28914c04118a7f662badcd"
+    }
+  ]
+}

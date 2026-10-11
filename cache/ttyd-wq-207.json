@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "ttyd-wq-207",
+    "url": "https://en.wikiquote.org/wiki/Paper_Mario:_The_Thousand-Year_Door",
+    "title": "Paper Mario: The Thousand-Year Door — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:48:17.700418Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn730view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6a0c4b2bcadb2e5c2f359699",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a0c4b2bcadb2e5c2f359699/text_witness",
+      "excerpt_sha256": "2f375a12c75de4caf271622a3ff7c5af0ff7df7f010e01dc6301888a20cef1e4"
+    },
+    {
+      "candidate_id": "w2-6ee894c98a20cd450345d250",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ee894c98a20cd450345d250/text_witness",
+      "excerpt_sha256": "be13678a54dbdf7064fc56f493a2771cd5a05035cb3e7f8bb15b3be95afcd421"
+    },
+    {
+      "candidate_id": "w2-782efb502725985847039293",
+      "excerpt_pointer": "data/candidates.jsonl#w2-782efb502725985847039293/text_witness",
+      "excerpt_sha256": "e8da01fe7a708be75f13e3dbdf3f44dbf4012f622647e079da5f459702a2fecb"
+    }
+  ]
+}

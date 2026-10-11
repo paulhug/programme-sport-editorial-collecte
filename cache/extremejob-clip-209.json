@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "extremejob-clip-209",
+    "url": "https://clip.cafe/extreme-job-2019/chicken-never-tasted-good-is-really-chicken-s1/",
+    "title": "Extreme Job (2019) — témoin anglais Clip.Cafe",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:50:30.808750Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn737view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3ea1ffc47b2aabe4e381a319",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3ea1ffc47b2aabe4e381a319/text_witness",
+      "excerpt_sha256": "ace5586fb8773d44a8636452c7ec5f39c68b8b85d2d9fb5fa5295958d298b1ad"
+    },
+    {
+      "candidate_id": "w2-ff2a820646bdd832f7575ce0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff2a820646bdd832f7575ce0/text_witness",
+      "excerpt_sha256": "15d69b5050cb0b738d3ef2901b26cd599bfe4dcaa47e73c5f26f960b0ac3f306"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "papermario-mw-207",
+    "url": "https://www.mariowiki.com/List_of_Paper_Mario_quotes",
+    "title": "Paper Mario — liste de répliques, Super Mario Wiki",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:48:17.700385Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn731view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d0d208838dd1d6898720ad17",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0d208838dd1d6898720ad17/text_witness",
+      "excerpt_sha256": "dd992179c73c0bb63a8f7c95806ba83b309fcfc16135f61ee9d88ef56f76d88d"
+    },
+    {
+      "candidate_id": "w2-a78a1d779aaefe44c16ff0c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a78a1d779aaefe44c16ff0c5/text_witness",
+      "excerpt_sha256": "b4ebab8010afe4af7e4d7499ac1cea7664c14042c443c48083142c8b6d715b1a"
+    },
+    {
+      "candidate_id": "w2-8c16195713b0d4b48321ece1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8c16195713b0d4b48321ece1/text_witness",
+      "excerpt_sha256": "f73bc52d634a0ad7c0412292f0b077ac321326fa310a46d5d72caf4cabb75a57"
+    }
+  ]
+}

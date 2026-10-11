@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "aki-sbs-209",
+    "url": "https://www.sbs.com.au/whats-on/article/le-havre-aki-kaurismaki-interview/ooi2kyb6k",
+    "title": "Aki Kaurismäki — entretien Helen Barlow, SBS, 30 mars 2012, actualisé 2016",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:50:30.808804Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn737view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67593a5fc15b3a899d824cd0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67593a5fc15b3a899d824cd0/text_witness",
+      "excerpt_sha256": "03dbae45a84bd40ae0e21e3b9007f4d6b36d85972a5bfc1913e20b7c17b4d66d"
+    },
+    {
+      "candidate_id": "w2-43176ba3efb8a62f12bcdf36",
+      "excerpt_pointer": "data/candidates.jsonl#w2-43176ba3efb8a62f12bcdf36/text_witness",
+      "excerpt_sha256": "4d0136e537189d94a2cadfc5876536db3e26adbf10ce97345c6b3b2a9e526499"
+    },
+    {
+      "candidate_id": "w2-1e35ee29771d365ed4a7f4b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e35ee29771d365ed4a7f4b5/text_witness",
+      "excerpt_sha256": "5d10b9971ba482a5eda7aa9e358a8ed1cc132ea6775ce5a6e9c6ebd11936aa4c"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "klopp-lfc-206",
+    "url": "https://www.liverpoolfc.com/news/first-team/392944-klopp-on-team-togetherness-birthday-singing-and-new-haircuts",
+    "title": "Jürgen Klopp — entretien James Carroll, Liverpool FC, 13 avril 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:47:12.392845Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn727view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-de7702931e425509ca6205f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de7702931e425509ca6205f4/text_witness",
+      "excerpt_sha256": "15b45917716f3edaa917cda402393fe4760e6bdb3ce16fb95fac54eea85cc804"
+    },
+    {
+      "candidate_id": "w2-2ec462a9d4d607140b38b080",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ec462a9d4d607140b38b080/text_witness",
+      "excerpt_sha256": "70f4b743582a46006805ba2313265a5b8490d0193c7ec37f0bcb5583378a5820"
+    }
+  ]
+}

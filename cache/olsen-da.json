@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "olsen-da",
+    "url": "https://da.wikiquote.org/wiki/Olsen-banden",
+    "title": "Olsen-banden — Wikiquote danois",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:53:03.305922Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn740view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2196abe4d2645a188411e05d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2196abe4d2645a188411e05d/text_witness",
+      "excerpt_sha256": "29ff95ae4c5f66c80f8fa01182f15c42b996fe4b9015b6e8a60fc15e9c683b37"
+    },
+    {
+      "candidate_id": "w2-548a320a60c7ad7997da19e6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-548a320a60c7ad7997da19e6/text_witness",
+      "excerpt_sha256": "70904214c7bb7d5076210f55cb70445452ecf58f0e33533233196b2e59d1008d"
+    }
+  ]
+}

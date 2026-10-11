@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "acho-suara-206",
+    "url": "https://www.suara.com/entertainment/2018/12/02/102527/interview-muhadkly-acho-dari-pegawai-jadi-komika-hingga-bintang-film?page=all",
+    "title": "Muhadkly Acho — entretien Suara.com, 2 décembre 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:47:12.392836Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn727view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f2731470fc16fe9c0727dd8d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2731470fc16fe9c0727dd8d/text_witness",
+      "excerpt_sha256": "6f6b5ed44f7079485fee8a13da95cd609237e7c236021ad1ed390fdd2e2c9e3a"
+    },
+    {
+      "candidate_id": "w2-1eeb74b9db00ba4a4fa35cec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1eeb74b9db00ba4a4fa35cec/text_witness",
+      "excerpt_sha256": "85d3bb9e7af4daf7a89c1d082183cd5d402828de0cca705990624da71c847b66"
+    }
+  ]
+}

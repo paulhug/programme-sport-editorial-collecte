@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "jonsson-sv",
+    "url": "https://sv.wikiquote.org/wiki/J%C3%B6nssonligan",
+    "title": "Jönssonligan — Wikiquote suédois",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:53:03.305880Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn739view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d0c6dc0c2e6922ebd79c8f43",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0c6dc0c2e6922ebd79c8f43/text_witness",
+      "excerpt_sha256": "6502bacc7b85b769704ab0fff730a54fbed895bfd79e00eb193fdfe22e37ecee"
+    },
+    {
+      "candidate_id": "w2-2f69dbe03a44fc76326f0dc8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f69dbe03a44fc76326f0dc8/text_witness",
+      "excerpt_sha256": "f15a4c0476a862524e5c08bcfedfc5ddf9f0ade75996ef3e4da2af2404e995b8"
+    },
+    {
+      "candidate_id": "w2-fe3d4ef6812eafd9c33b4367",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fe3d4ef6812eafd9c33b4367/text_witness",
+      "excerpt_sha256": "6dbe47337e65a746bd820bfd3aedf15880543da588039cd5f5980999a97d5c39"
+    },
+    {
+      "candidate_id": "w2-8fb42b86ce8caaaeb0f5349b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8fb42b86ce8caaaeb0f5349b/text_witness",
+      "excerpt_sha256": "c2a9ae3e7ecee9b06eda31bea6768c194d1e910572b013e5846851918ed2f4c2"
+    }
+  ]
+}

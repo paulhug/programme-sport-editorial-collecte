@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "tampopo-qn-209",
+    "url": "https://www.quotes.net/movies/tampopo_143276",
+    "title": "Tampopo (1985) — Quotes.net",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:50:30.808788Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn737view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-222f36ec72a0fcda22095e60",
+      "excerpt_pointer": "data/candidates.jsonl#w2-222f36ec72a0fcda22095e60/text_witness",
+      "excerpt_sha256": "cbb0128fb7096a01a089e10ebd50322120b9feba85278cc142e5b469d64b1441"
+    },
+    {
+      "candidate_id": "w2-7906df5ef135a2125cf0873e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7906df5ef135a2125cf0873e/text_witness",
+      "excerpt_sha256": "c18a662dcd83d08090db158a65fc8febae599e692a5829c46fbe718a6e6c2468"
+    },
+    {
+      "candidate_id": "w2-e38f133b897534a2a4062414",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e38f133b897534a2a4062414/text_witness",
+      "excerpt_sha256": "be30f9aeb595294a1df664daeeac121c99b758adf4cbd7e564cd27d467249321"
+    }
+  ]
+}

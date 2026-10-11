@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "jansson-letter-208",
+    "url": "https://tovejansson.com/story/tove-jansson-author/",
+    "title": "Tove Jansson — The attuned author, biographie de Hanna Ylöstalo, traduction Päivi Tikkanen",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:49:21.304681Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn734view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3fef29ac5d9d3281175fa91f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3fef29ac5d9d3281175fa91f/text_witness",
+      "excerpt_sha256": "3e730fd8718a4c814478e17ac6074fc3974861b7032d615001c1ff2ed78941c2"
+    }
+  ]
+}

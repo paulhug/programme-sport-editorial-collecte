@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "guillo-hs-208",
+    "url": "https://humorsapiens.com/node/7445",
+    "title": "Guillermo Bastías « Guillo » — entretien Pepe Pelayo, Humor Sapiens",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:49:21.304732Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn734view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-401fe702ec1484746a2189ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-401fe702ec1484746a2189ea/text_witness",
+      "excerpt_sha256": "63186f7ae704891c223904934b90ae5ed8b0c9d830da3af2990342f150b7f034"
+    },
+    {
+      "candidate_id": "w2-c1bcd2412d5105661a0849b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c1bcd2412d5105661a0849b1/text_witness",
+      "excerpt_sha256": "fee28de90a53f9674607ba26179d4297f994ffcf3c9cc551945fe754a16fdb17"
+    },
+    {
+      "candidate_id": "w2-dabcd14a1f33c0f84d722ec4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dabcd14a1f33c0f84d722ec4/text_witness",
+      "excerpt_sha256": "69dcddb7c7bf4f7766a3e6021ffafc99fc391c1b29e92456d0b52f6a1a23b274"
+    }
+  ]
+}

@@ -4276,5 +4276,123 @@
       "fb3ecc026ebcae2623dda4551462c4869427586fd4650c31267e24f4b71bcca4",
       "47a2870fb8b9191464d0a0075510e1cb5cae647972b7c97e3040f944cff79434"
     ]
+  },
+  "vice-star-206": {
+    "quoted_words": 19,
+    "processed": [
+      "0220b05a46e91089566c219dd559deb5732884aea4dd1c4b0046f9dbb7f2ba6f",
+      "94ff42ed1cebce73f5c84e99704972f035402f40026af65892a957901fb5da5a"
+    ]
+  },
+  "acho-suara-206": {
+    "quoted_words": 21,
+    "processed": [
+      "1f96574036a2a4dd77dacfd1caa15f68cf4dbad19fa7a6a45e0d081b286bbeef",
+      "c55773ccc7f2884343893b2e3e9c93e80691a740323bc2541456795fdeae424e"
+    ]
+  },
+  "klopp-lfc-206": {
+    "quoted_words": 16,
+    "processed": [
+      "a145c521a66247d7df700c861ad50ada218d9978bc86e63d81a2913f70c6aea0",
+      "caf67e6757fe269d37a9d13db709dbaba36d0a40454195e92a740bee39a9d3f7"
+    ]
+  },
+  "papermario-mw-207": {
+    "quoted_words": 21,
+    "processed": [
+      "e27dd2f3a065e3d3f779267d45af03472b2d49b7f6cef21f155017c00bbcc38b",
+      "5eb77ef62c2e36d17e5c5e8630d656e075f29acd4ae98c8c8302d90c87baace0",
+      "9126fd0e6530a28d761a23ecc03f410ecd7085cc4aaee5bdad8a55e304498eb6"
+    ]
+  },
+  "ttyd-wq-207": {
+    "quoted_words": 21,
+    "processed": [
+      "77acede0ffe13f1b03dc437c3ef8b230126a3062c133298c8ac1a909357da719",
+      "215c57f4b9c845aa9b780d04268b9c4cfa628b1cfa208f575fa3d9d4ff706005",
+      "17cee03199469533334fa8e8e3bbeaa4f0913e0ff8e16d42d0cde66a6c1abcc4"
+    ]
+  },
+  "nitw-gr-207": {
+    "quoted_words": 21,
+    "processed": [
+      "6be35e83c2d0321870f775e75dc5d2984c1c5dd062e70f6886e469ce7c5a26cd",
+      "c454970197ac831643363bbbe362410835697438154a26fa330af0acc48b5bb9",
+      "5887b344d4ad8294aa27fa481a56b8eb2100afcbc863c9866605974329052bae"
+    ]
+  },
+  "jansson-letter-208": {
+    "quoted_words": 22,
+    "processed": [
+      "9fffb4705b2b14cf3457e104b5c0b8f4e535d43fdfd12dc7e43527d9a2c4e9ac"
+    ]
+  },
+  "lopez-hs-208": {
+    "quoted_words": 18,
+    "processed": [
+      "ceebbaf72c150a7731dac40f01f5dd1432d0f6b11b375f1acf7de91820ce7362",
+      "6f71b0da3681a36b32615dc099577d80d44a868c74bc0cd9d766be40ae0d293b"
+    ]
+  },
+  "guillo-hs-208": {
+    "quoted_words": 17,
+    "processed": [
+      "b0ba792fd28806700ef5cca5a75cd4f901fe70f74021199efda8b75b7fedcb4d",
+      "40be16f545f92c68342f9d94bac17dedaee08cf2e063ad82602e37aa40f064b5",
+      "cfb2ca331d2e2f51d0896c69814e043882e9d1fcf3170926b8bb00decdf8bda4"
+    ]
+  },
+  "quino-reported-hs-208": {
+    "quoted_words": 4,
+    "processed": [
+      "bb1dc6aecb9a4c5e6fa453185306e9fd0aca2a537bb8b08fcc961f37b2883cc5"
+    ]
+  },
+  "extremejob-clip-209": {
+    "quoted_words": 14,
+    "processed": [
+      "1f8b2eaf9221044ccd06c87a21a2056255c86136c0630389515c59d71d907391",
+      "6a3fcbf78058d947f6a00d16a96ee8bc7b86b5b6f4f4349a368da0ade7a3c6fe"
+    ]
+  },
+  "tampopo-qn-209": {
+    "quoted_words": 20,
+    "processed": [
+      "3a7c4f155601437f6d8338b175084d7cd62ba1764b92989922a9cba0e3a84131",
+      "58f6ee7fbbfd266ee9a18f63201bb521aecceb3000bd28e2f8d782b2f5cc18f8",
+      "945b234ccb5f677c150f148c12e6b40ebf0d29a845ab7a6ee539a55c22dbb516"
+    ]
+  },
+  "aki-sbs-209": {
+    "quoted_words": 21,
+    "processed": [
+      "a0c5c15055c08ad0f8ccce9ef48432af863edc4ed5e8abd798b30d15f63b9c21",
+      "f89f22da3bf75d7992b356b77a6fe4511d2bd4386bf28f2ab9ed2abf0b514b78",
+      "919e13344edd1aa31765d0c8db6001365dff00a1d6cfb774cfb24fb32bc0d9d5"
+    ]
+  },
+  "jonsson-sv": {
+    "quoted_words": 20,
+    "processed": [
+      "e1c4314f1ec02f52f589a28aeeba03ad43ab9296795d8e74b1724f504c131b50",
+      "8c06b7614064d451e287361e673346bb2a9878df4aec18993a7247f621eaea65",
+      "b9c6d8715320fa24cfa5e72e1b63ed590bbe9059e92aa4753fd76c0f52fe4557",
+      "92ddd1e5e9df0d031bd0a8cdf9c784635406cd1e08010ab5307f9f6476fabf0c"
+    ]
+  },
+  "olsen-no": {
+    "quoted_words": 20,
+    "processed": [
+      "05c1b96b5f8914c4a7562e0fcdeb8ccd47fc4472acb94b1c15b4a21f794ff536",
+      "a694948ceb46c09b8dc3506953ac03ef9f67eded61253647734fab20ff6c6b0f"
+    ]
+  },
+  "olsen-da": {
+    "quoted_words": 14,
+    "processed": [
+      "bf59f80972ae5ea416d9da14d4b0e86216208a9a6026b81485004a7dc89f55b5",
+      "2915b050ee8e5182065b7f75de35564cc825e7fe6533a23fbbba78c293ecb604"
+    ]
   }
 }
