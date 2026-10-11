@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-gu-196716-kant-udgar",
+    "url": "https://gu.wikisource.org/w/index.php?oldid=196716",
+    "title": "ઉદ્ગાર (કાવ્ય)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:23:14Z",
+    "revision": "oldid 196716, 2023-05-31T14:50:38Z ; texte lu sur le rendu HTML, le wikitext n’a que l’appel au PDF",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 16,
+    "retrieval_ref": "grok-classic-2026-10-11-lot750-mr-or-gu"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b89284633a93ef53076a3c29",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b89284633a93ef53076a3c29/text_witness",
+      "excerpt_sha256": "d72404d1460aedb87659349007a571e0320a3415bdb195a9d3ca08ccae757a0f"
+    }
+  ]
+}

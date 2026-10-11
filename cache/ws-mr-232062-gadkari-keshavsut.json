@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-mr-232062-gadkari-keshavsut",
+    "url": "https://mr.wikisource.org/w/index.php?oldid=232062",
+    "title": "केशवसुतांची कविता वाचून",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:23:14Z",
+    "revision": "oldid 232062, 2026-06-11T14:10:07Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot750-mr-or-gu"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2f6a895f79c5b93ba9b143e7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f6a895f79c5b93ba9b143e7/text_witness",
+      "excerpt_sha256": "744c55c9658409625237320584cc162f15ffea15ccc3848d824c3050bb6410ac"
+    }
+  ]
+}
