@@ -1,0 +1,59 @@
+{
+ "lot": "9009",
+ "sources": [
+  {
+   "id": "gb2-ws-pt-mudao-se-os-tempos-mudao-se-as-vontades-447282",
+   "url": "https://pt.wikisource.org/w/index.php?oldid=447282",
+   "title": "Mudão-se os tempos, mudão-se as vontades — Wikisource (pt), oldid 447282",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:43:27Z",
+   "revision": "oldid 447282",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-ws-pt-mudao-se-os-tempos-mudao-se-as-vontades-447282",
+   "locator": "Mudão-se os tempos, mudão-se as vontades | Mudão-se os tempos, mudão-se as vontades",
+   "text_witness": "Mudão-se os tempos, mudão-se as vontades",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Les temps changent, les volontés changent",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Luís de Camões",
+   "character": null,
+   "work": {
+    "title": "Sonnet « Mudão-se os tempos »",
+    "year": 1595,
+    "medium": "poème"
+   },
+   "context_fr": "",
+   "reference": "Wikisource pt « Mudão-se os tempos, mudão-se as vontades », oldid 447282",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Graphie ancienne de l’édition transcrite (« Mudão »).",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POESIE"
+   ],
+   "tones": [
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

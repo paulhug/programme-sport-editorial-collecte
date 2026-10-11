@@ -1,0 +1,446 @@
+{
+ "lot": "9010",
+ "sources": [
+  {
+   "id": "gb2-ws-en-reginald-reginald-on-the-academy-12062057",
+   "url": "https://en.wikisource.org/w/index.php?oldid=12062057",
+   "title": "Reginald/Reginald on the Academy — Wikisource (en), oldid 12062057",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:45:22Z",
+   "revision": "oldid 12062057",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  {
+   "id": "gb2-ws-en-reginald-reginald-s-choir-treat-12062056",
+   "url": "https://en.wikisource.org/w/index.php?oldid=12062056",
+   "title": "Reginald/Reginald's Choir Treat — Wikisource (en), oldid 12062056",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:45:22Z",
+   "revision": "oldid 12062056",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  {
+   "id": "gb2-ws-en-reginald-reginald-on-besetting-sins-12062062",
+   "url": "https://en.wikisource.org/w/index.php?oldid=12062062",
+   "title": "Reginald/Reginald on Besetting Sins — Wikisource (en), oldid 12062062",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:45:22Z",
+   "revision": "oldid 12062062",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  {
+   "id": "gb2-ws-en-reginald-reginald-at-the-carlton-12062064",
+   "url": "https://en.wikisource.org/w/index.php?oldid=12062064",
+   "title": "Reginald/Reginald at the Carlton — Wikisource (en), oldid 12062064",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:45:22Z",
+   "revision": "oldid 12062064",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  {
+   "id": "gb2-ws-en-the-chronicles-of-clovis-esme-6130788",
+   "url": "https://en.wikisource.org/w/index.php?oldid=6130788",
+   "title": "The Chronicles of Clovis/Esmé — Wikisource (en), oldid 6130788",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:45:22Z",
+   "revision": "oldid 6130788",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  {
+   "id": "gb2-ws-en-the-chronicles-of-clovis-the-jesting-of-arlington-stringham-6130837",
+   "url": "https://en.wikisource.org/w/index.php?oldid=6130837",
+   "title": "The Chronicles of Clovis/The Jesting of Arlington Stringham — Wikisource (en), oldid 6130837",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:45:22Z",
+   "revision": "oldid 6130837",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  {
+   "id": "gb2-ws-en-twelve-types-tolstoy-and-the-cult-of-simplicity-10114307",
+   "url": "https://en.wikisource.org/w/index.php?oldid=10114307",
+   "title": "Twelve Types/Tolstoy and the Cult of Simplicity — Wikisource (en), oldid 10114307",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:45:22Z",
+   "revision": "oldid 10114307",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-ws-en-reginald-reginald-on-the-academy-12062057",
+   "locator": "Reginald/Reginald on the Academy | To die before being painted by Sargent is to go to",
+   "text_witness": "To die before being painted by Sargent is to go to heaven prematurely.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Mourir avant d’avoir été peint par Sargent, c’est aller au Ciel prématurément.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saki (H. H. Munro)",
+   "character": "Reginald",
+   "work": {
+    "title": "Reginald",
+    "year": 1904,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Wikisource en « Reginald/Reginald on the Academy », oldid 12062057",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-en-reginald-reginald-on-the-academy-12062057",
+   "locator": "Reginald/Reginald on the Academy | To have reached thirty,” said Reginald, “is to hav",
+   "text_witness": "To have reached thirty,” said Reginald, “is to have failed in life.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "« Avoir atteint trente ans, dit Reginald, c’est avoir raté sa vie. »",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saki (H. H. Munro)",
+   "character": "Reginald",
+   "work": {
+    "title": "Reginald",
+    "year": 1904,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Wikisource en « Reginald/Reginald on the Academy », oldid 12062057",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-en-reginald-reginald-s-choir-treat-12062056",
+   "locator": "Reginald/Reginald's Choir Treat | I always say beauty is only sin deep.",
+   "text_witness": "I always say beauty is only sin deep.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je dis toujours que la beauté n’est profonde que d’un péché.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saki (H. H. Munro)",
+   "character": "Reginald",
+   "work": {
+    "title": "Reginald",
+    "year": 1904,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Wikisource en « Reginald/Reginald's Choir Treat », oldid 12062056",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-en-reginald-reginald-on-besetting-sins-12062062",
+   "locator": "Reginald/Reginald on Besetting Sins | Children are given us to discourage our better emo",
+   "text_witness": "Children are given us to discourage our better emotions.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Les enfants nous sont donnés pour décourager nos meilleurs sentiments.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saki (H. H. Munro)",
+   "character": "Reginald",
+   "work": {
+    "title": "Reginald",
+    "year": 1904,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Wikisource en « Reginald/Reginald on Besetting Sins », oldid 12062062",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-en-reginald-reginald-on-besetting-sins-12062062",
+   "locator": "Reginald/Reginald on Besetting Sins | The cook was a good cook, as cooks go; and as cook",
+   "text_witness": "The cook was a good cook, as cooks go; and as cooks go she went.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "La cuisinière était bonne, pour une cuisinière ; et comme les cuisinières s’en vont, elle s’en alla.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saki (H. H. Munro)",
+   "character": "Reginald",
+   "work": {
+    "title": "Reginald",
+    "year": 1904,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Wikisource en « Reginald/Reginald on Besetting Sins », oldid 12062062",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "WITTY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-en-reginald-reginald-at-the-carlton-12062064",
+   "locator": "Reginald/Reginald at the Carlton | Think how many blameless lives are brightened by t",
+   "text_witness": "Think how many blameless lives are brightened by the blazing indiscretions of other people.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Pensez à toutes ces vies irréprochables qu’égayent les indiscrétions flamboyantes des autres.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saki (H. H. Munro)",
+   "character": null,
+   "work": {
+    "title": "Reginald",
+    "year": 1904,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Wikisource en « Reginald/Reginald at the Carlton », oldid 12062064",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-en-the-chronicles-of-clovis-esme-6130788",
+   "locator": "The Chronicles of Clovis/Esmé | poverty keeps together more homes than it breaks u",
+   "text_witness": "poverty keeps together more homes than it breaks up.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "La pauvreté maintient unis plus de foyers qu’elle n’en brise.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saki (H. H. Munro)",
+   "character": null,
+   "work": {
+    "title": "The Chronicles of Clovis",
+    "year": 1911,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Wikisource en « The Chronicles of Clovis/Esmé », oldid 6130788",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-en-the-chronicles-of-clovis-the-jesting-of-arlington-stringham-6130837",
+   "locator": "The Chronicles of Clovis/The Jesting of Arlington Stringham | the people of Crete unfortunately make more histor",
+   "text_witness": "the people of Crete unfortunately make more history than they can consume locally.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Les Crétois font malheureusement plus d’histoire qu’ils n’en peuvent consommer sur place.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saki (H. H. Munro)",
+   "character": null,
+   "work": {
+    "title": "The Chronicles of Clovis",
+    "year": 1911,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Wikisource en « The Chronicles of Clovis/The Jesting of Arlington Stringham », oldid 6130837",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC",
+    "WITTY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-en-twelve-types-tolstoy-and-the-cult-of-simplicity-10114307",
+   "locator": "Twelve Types/Tolstoy and the Cult of Simplicity | The simplification of anything is always sensation",
+   "text_witness": "The simplification of anything is always sensational.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "La simplification de quoi que ce soit fait toujours sensation.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "G. K. Chesterton",
+   "character": null,
+   "work": {
+    "title": "Twelve Types",
+    "year": 1902,
+    "medium": "essai"
+   },
+   "context_fr": "",
+   "reference": "Wikisource en « Twelve Types/Tolstoy and the Cult of Simplicity », oldid 10114307",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Traduction française de travail Grok Bot 2, ni publiée ni officielle."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "WITTY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

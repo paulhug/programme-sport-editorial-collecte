@@ -1,0 +1,1 @@
+ITEMS=[dict(lang="pt",page="Mudão-se os tempos, mudão-se as vontades",q="Mudão-se os tempos, mudão-se as vontades",author="Luís de Camões",work="Sonnet « Mudão-se os tempos »",year=1595,cats=["LITTERATURE","POESIE"],tones=["MELANCHOLIC"],fr="Les temps changent, les volontés changent",kind="real_quote",medium="poème",unc=["Graphie ancienne de l’édition transcrite (« Mudão »)."])]

@@ -53,3 +53,16 @@ python3 tools/collect.py verify && python3 -m unittest discover -s tests
 ```
 
 Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*` de `sources/manifest.json` (budget de 25 mots par URL appliqué). Statistiques : `reports/grokbot2/stats.json`. Corrections de revue : `reports/grokbot2/corrections-revue-qualite.json`. Rapport comparatif : `reports/grokbot2/RAPPORT-COMPARATIF.md`.
+
+
+---
+
+## Phase 2 (11/10/2026) — point d’arrêt stable
+
+- Point de départ vérifié : `a2c39902504b097ebeafc346334b43cd3ffe8d7c`.
+- **Audit :** 65 fiches de la phase 1 auditées. Notes : A 27, B 13, C 22, D 3, E 0. Détail dans `reports/grokbot2/audit-phase2.json`, et une note d’audit dans `uncertainties` de chaque fiche concernée.
+- **Collecte :** lots 9007 à 9011, 118 acceptés, tous sur témoins primaires Wikisource avec `oldid` figé. 23 doublons officiels, 42 pistes écartées avant soumission.
+- **Rapport :** `reports/grokbot2/RAPPORT-PHASE2.md`. Statistiques : `reports/grokbot2/stats-phase2.json`.
+- **Outils et entrées :** `tools/grokbot2/phase2/`. `wsbuild.py` construit un lot à partir d’une spécification, `disc.py` sert au repérage, `recheck.py` à la revérification. On y trouve aussi les journaux `timing.log` et `recheck.json`.
+- **Reprise :** le prochain lot libre est le 9012. Il faut réutiliser l’entrée existante du manifeste quand une page source est déjà connue, sinon l’erreur « Source changed » apparaît. Il faut aussi vérifier le budget de 25 mots par page, y compris l’usage passé.
+- **Pas de phase 3 engagée.**

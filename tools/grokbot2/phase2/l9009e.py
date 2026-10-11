@@ -1,0 +1,1 @@
+ITEMS=[dict(lang="fr",page="Le Mariage de Figaro/Acte V",q="Parce que vous êtes un grand seigneur, vous vous croyez un grand génie",author="Beaumarchais",work="Le Mariage de Figaro, V, 3",year=1784,cats=["LITTERATURE","THEATRE"],tones=["DEFIANT","IRONIC"],kind="fiction_quote",who="Figaro",medium="théâtre")]

@@ -1,0 +1,90 @@
+{
+ "phase": 2,
+ "date": "2026-10-11",
+ "timezone": "Europe/Paris",
+ "audit": {
+  "sampled": 65,
+  "grades": {
+   "A": 27,
+   "B": 13,
+   "C": 22,
+   "D": 3,
+   "E": 0
+  },
+  "protected_in_sample": 26,
+  "kinds": {
+   "fiction_quote": 36,
+   "real_quote": 18,
+   "proverb": 11
+  },
+  "primary_sources": {
+   "gutenberg_texts": 4,
+   "wikisource_pages": 21
+  },
+  "secondary_sources": [
+   "IMSDb (8 scénarios)",
+   "Institut Curie",
+   "Cambridge University Press",
+   "Scott Polar Research Institute",
+   "Branwen (Tegla Davies, Wikisource cy)"
+  ]
+ },
+ "collection": {
+  "lots": [
+   "9007",
+   "9008",
+   "9009",
+   "9010",
+   "9011"
+  ],
+  "items_tried": 183,
+  "submitted": 141,
+  "accepted": 118,
+  "official_duplicates": 23,
+  "pre_rejected": 42,
+  "accepted_per_lot": {
+   "9007": 26,
+   "9008": 23,
+   "9009": 19,
+   "9010": 27,
+   "9011": 23
+  },
+  "distinct_source_pages": 109,
+  "distinct_authors": 42,
+  "distinct_works": 88,
+  "languages": {
+   "fr": 46,
+   "en": 34,
+   "ru": 10,
+   "es": 9,
+   "it": 9,
+   "de": 5,
+   "la": 3,
+   "zh": 1,
+   "pt": 1
+  },
+  "working_translations_fr": 72,
+  "protected": 0,
+  "live_recheck": {
+   "checked": 118,
+   "ok": 118,
+   "failed": 0,
+   "pages": 109
+  }
+ },
+ "timings": {
+  "audit_research_start": "2026-10-11T22:25:32+02:00",
+  "audit_research_mid": "2026-10-11T22:27:19+02:00",
+  "audit_research_end": "2026-10-11T22:28:00+02:00",
+  "audit_normalization_start": "2026-10-11T22:28:08+02:00",
+  "audit_validation_end": "2026-10-11T22:28:09+02:00",
+  "collect_research_start": "2026-10-11T22:28:19+02:00",
+  "lot9007_published": "2026-10-11T22:31:24+02:00",
+  "lot9008_published": "2026-10-11T22:42:41+02:00",
+  "lot9009_published": "2026-10-11T22:44:24+02:00",
+  "lot9010_published": "2026-10-11T22:45:35+02:00",
+  "lot9011_published": "2026-10-11T22:47:12+02:00",
+  "final_verification_start": "2026-10-11T22:47:12+02:00",
+  "final_verification_end": "2026-10-11T22:48:14+02:00"
+ }
+}

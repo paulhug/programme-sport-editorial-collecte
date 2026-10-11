@@ -1,0 +1,58 @@
+{
+ "lot": "9009",
+ "sources": [
+  {
+   "id": "gb2-ws-fr-le-mariage-de-figaro-acte-v-5009052",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=5009052",
+   "title": "Le Mariage de Figaro/Acte V — Wikisource (fr), oldid 5009052",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:44:11Z",
+   "revision": "oldid 5009052",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "x"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-ws-fr-le-mariage-de-figaro-acte-v-5009052",
+   "locator": "Le Mariage de Figaro/Acte V | Parce que vous êtes un grand seigneur, vous vous c",
+   "text_witness": "Parce que vous êtes un grand seigneur, vous vous croyez un grand génie",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Beaumarchais",
+   "character": "Figaro",
+   "work": {
+    "title": "Le Mariage de Figaro, V, 3",
+    "year": 1784,
+    "medium": "théâtre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Le Mariage de Figaro/Acte V », oldid 5009052",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "THEATRE"
+   ],
+   "tones": [
+    "DEFIANT",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

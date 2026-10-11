@@ -1,0 +1,1441 @@
+{
+ "lot": "9007",
+ "sources": [
+  {
+   "id": "gb2-ws-fr-a-se-tordre-le-chambardoscope-11839873",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=11839873",
+   "title": "À se tordre/Le Chambardoscope — Wikisource (fr), oldid 11839873",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 11839873",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-a-se-tordre-abus-de-pouvoir-11839882",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=11839882",
+   "title": "À se tordre/Abus de pouvoir — Wikisource (fr), oldid 11839882",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 11839882",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-le-rouge-et-le-noir-chapitre-xxi-2260101",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=2260101",
+   "title": "Le Rouge et le Noir/Chapitre XXI — Wikisource (fr), oldid 2260101",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 2260101",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-le-rouge-et-le-noir-chapitre-xxxvii-3307607",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=3307607",
+   "title": "Le Rouge et le Noir/Chapitre XXXVII — Wikisource (fr), oldid 3307607",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 3307607",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-la-chartreuse-de-parme-edition-conquet-1883-tome-1-8-11369508",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=11369508",
+   "title": "La Chartreuse de Parme (édition Conquet, 1883)/Tome 1/8 — Wikisource (fr), oldid 11369508",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 11369508",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-les-chouans-ou-la-bretagne-en-1799-1-15450390",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=15450390",
+   "title": "Les Chouans ou la Bretagne en 1799/1 — Wikisource (fr), oldid 15450390",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 15450390",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-les-chouans-ou-la-bretagne-en-1799-2-3240395",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=3240395",
+   "title": "Les Chouans ou la Bretagne en 1799/2 — Wikisource (fr), oldid 3240395",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 3240395",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-la-peau-de-chagrin-le-talisman-10516481",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=10516481",
+   "title": "La Peau de chagrin/Le Talisman — Wikisource (fr), oldid 10516481",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 10516481",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-la-peau-de-chagrin-1855-chapitre-1-14944417",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=14944417",
+   "title": "La Peau de chagrin/1855/Chapitre 1 — Wikisource (fr), oldid 14944417",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 14944417",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-le-medecin-de-campagne-4-5671301",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=5671301",
+   "title": "Le Médecin de campagne/4 — Wikisource (fr), oldid 5671301",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 5671301",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-la-recherche-de-labsolu-14593896",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=14593896",
+   "title": "La Recherche de l’Absolu — Wikisource (fr), oldid 14593896",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 14593896",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-le-colonel-chabert-15333312",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=15333312",
+   "title": "Le Colonel Chabert — Wikisource (fr), oldid 15333312",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 15333312",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-la-vieille-fille-balzac-15306994",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=15306994",
+   "title": "La Vieille Fille (Balzac) — Wikisource (fr), oldid 15306994",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 15306994",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-ferragus-13922718",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=13922718",
+   "title": "Ferragus — Wikisource (fr), oldid 13922718",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 13922718",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-le-horla-recueil-ollendorff-1895-le-horla-7351458",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=7351458",
+   "title": "Le Horla (recueil, Ollendorff 1895)/Le Horla — Wikisource (fr), oldid 7351458",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 7351458",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-clair-de-lune-recueil-1884-la-legende-du-mont-saint-michel-14812812",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=14812812",
+   "title": "Clair de lune (recueil, 1884)/La Légende du mont Saint-Michel — Wikisource (fr), oldid 14812812",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 14812812",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-une-vie-xiv-10104062",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=10104062",
+   "title": "Une vie/XIV — Wikisource (fr), oldid 10104062",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 10104062",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-pierre-et-jean-preface-13576101",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=13576101",
+   "title": "Pierre et Jean/Préface — Wikisource (fr), oldid 13576101",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 13576101",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-la-vie-errante-ollendorff-1890-lassitude-7353277",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=7353277",
+   "title": "La Vie errante (Ollendorff, 1890)/Lassitude — Wikisource (fr), oldid 7353277",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 7353277",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-pensees-philosophiques-pensees-13472016",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=13472016",
+   "title": "Pensées philosophiques/Pensées — Wikisource (fr), oldid 13472016",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 13472016",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-jacques-le-fataliste-et-son-maitre-13645151",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=13645151",
+   "title": "Jacques le Fataliste et son maître — Wikisource (fr), oldid 13645151",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 13645151",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-le-tour-du-monde-en-quatre-vingts-jours-chapitre-3-3362598",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=3362598",
+   "title": "Le Tour du monde en quatre-vingts jours/Chapitre 3 — Wikisource (fr), oldid 3362598",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 3362598",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-michel-strogoff-partie-1-chapitre-4-12409183",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=12409183",
+   "title": "Michel Strogoff/Partie 1/Chapitre 4 — Wikisource (fr), oldid 12409183",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 12409183",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-michel-strogoff-partie-1-chapitre-11-12451953",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=12451953",
+   "title": "Michel Strogoff/Partie 1/Chapitre 11 — Wikisource (fr), oldid 12451953",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 12451953",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-les-tribulations-dun-chinois-en-chine-chapitre-1-2161368",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=2161368",
+   "title": "Les Tribulations d’un Chinois en Chine/Chapitre 1 — Wikisource (fr), oldid 2161368",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 2161368",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-le-chateau-des-carpathes-7-5256668",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=5256668",
+   "title": "Le Château des Carpathes/7 — Wikisource (fr), oldid 5256668",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 5256668",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-cinq-semaines-en-ballon-chapitre-3-3261893",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=3261893",
+   "title": "Cinq Semaines en ballon/Chapitre 3 — Wikisource (fr), oldid 3261893",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 3261893",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  },
+  {
+   "id": "gb2-ws-fr-stendhal-de-lamour-ii-1927-ed-martineau-chapitre-41-13243095",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=13243095",
+   "title": "Stendhal - De l’amour, II, 1927, éd. Martineau/Chapitre 41 — Wikisource (fr), oldid 13243095",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:30:53Z",
+   "revision": "oldid 13243095",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9007"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-ws-fr-a-se-tordre-le-chambardoscope-11839873",
+   "locator": "À se tordre/Le Chambardoscope | L’homme est si peu le roi de la Nature, qu’il est ",
+   "text_witness": "L’homme est si peu le roi de la Nature, qu’il est le seul de tous les animaux qui ne puisse rien faire sans payer.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Alphonse Allais",
+   "character": null,
+   "work": {
+    "title": "À se tordre",
+    "year": 1891,
+    "medium": "conte"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « À se tordre/Le Chambardoscope », oldid 11839873",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-a-se-tordre-abus-de-pouvoir-11839882",
+   "locator": "À se tordre/Abus de pouvoir | 14 juillet ! Sois à jamais bénie, date sacrée, car",
+   "text_witness": "14 juillet ! Sois à jamais bénie, date sacrée, car tu fais gagner joliment du temps aux amoureux",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Alphonse Allais",
+   "character": null,
+   "work": {
+    "title": "À se tordre",
+    "year": 1891,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « À se tordre/Abus de pouvoir », oldid 11839882",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Extrait coupé avant « et même aux autres »."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-le-rouge-et-le-noir-chapitre-xxi-2260101",
+   "locator": "Le Rouge et le Noir/Chapitre XXI | les vraies passions sont égoïstes.",
+   "text_witness": "les vraies passions sont égoïstes.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Stendhal",
+   "character": null,
+   "work": {
+    "title": "Le Rouge et le Noir",
+    "year": 1830,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Le Rouge et le Noir/Chapitre XXI », oldid 2260101",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-le-rouge-et-le-noir-chapitre-xxxvii-3307607",
+   "locator": "Le Rouge et le Noir/Chapitre XXXVII | L’idée la plus utile aux tyrans est celle de Dieu",
+   "text_witness": "L’idée la plus utile aux tyrans est celle de Dieu",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Stendhal",
+   "character": null,
+   "work": {
+    "title": "Le Rouge et le Noir",
+    "year": 1830,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Le Rouge et le Noir/Chapitre XXXVII », oldid 3307607",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-la-chartreuse-de-parme-edition-conquet-1883-tome-1-8-11369508",
+   "locator": "La Chartreuse de Parme (édition Conquet, 1883)/Tome 1/8 | La pensée du privilège avait desséché cette plante",
+   "text_witness": "La pensée du privilège avait desséché cette plante toujours si délicate qu’on nomme le bonheur.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Stendhal",
+   "character": null,
+   "work": {
+    "title": "La Chartreuse de Parme",
+    "year": 1839,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « La Chartreuse de Parme (édition Conquet, 1883)/Tome 1/8 », oldid 11369508",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-les-chouans-ou-la-bretagne-en-1799-1-15450390",
+   "locator": "Les Chouans ou la Bretagne en 1799/1 | Nous sommes allés chercher de la laine, et nous al",
+   "text_witness": "Nous sommes allés chercher de la laine, et nous allons revenir tondus.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Honoré de Balzac",
+   "character": null,
+   "work": {
+    "title": "Les Chouans",
+    "year": 1829,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Les Chouans ou la Bretagne en 1799/1 », oldid 15450390",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-les-chouans-ou-la-bretagne-en-1799-2-3240395",
+   "locator": "Les Chouans ou la Bretagne en 1799/2 | L’amour est la seule passion qui ne souffre ni pas",
+   "text_witness": "L’amour est la seule passion qui ne souffre ni passé ni avenir.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Honoré de Balzac",
+   "character": null,
+   "work": {
+    "title": "Les Chouans",
+    "year": 1829,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Les Chouans ou la Bretagne en 1799/2 », oldid 3240395",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-la-peau-de-chagrin-le-talisman-10516481",
+   "locator": "La Peau de chagrin/Le Talisman | nous avons tous la prétention de souffrir beaucoup",
+   "text_witness": "nous avons tous la prétention de souffrir beaucoup plus que les autres.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Honoré de Balzac",
+   "character": null,
+   "work": {
+    "title": "La Peau de chagrin",
+    "year": 1831,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « La Peau de chagrin/Le Talisman », oldid 10516481",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-la-peau-de-chagrin-1855-chapitre-1-14944417",
+   "locator": "La Peau de chagrin/1855/Chapitre 1 | Le journalisme, vois-tu, c’est la religion des soc",
+   "text_witness": "Le journalisme, vois-tu, c’est la religion des sociétés modernes, et il y a progrès.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Honoré de Balzac",
+   "character": null,
+   "work": {
+    "title": "La Peau de chagrin",
+    "year": 1831,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « La Peau de chagrin/1855/Chapitre 1 », oldid 14944417",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PRESSE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-le-medecin-de-campagne-4-5671301",
+   "locator": "Le Médecin de campagne/4 | Le sot n’est-il pas celui qui ne justifie pas la b",
+   "text_witness": "Le sot n’est-il pas celui qui ne justifie pas la bonne opinion qu’il prend de lui-même ?",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Honoré de Balzac",
+   "character": null,
+   "work": {
+    "title": "Le Médecin de campagne",
+    "year": 1833,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Le Médecin de campagne/4 », oldid 5671301",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "WITTY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-la-recherche-de-labsolu-14593896",
+   "locator": "La Recherche de l’Absolu | La gloire est le soleil des morts",
+   "text_witness": "La gloire est le soleil des morts",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Honoré de Balzac",
+   "character": null,
+   "work": {
+    "title": "La Recherche de l’Absolu",
+    "year": 1834,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « La Recherche de l’Absolu », oldid 14593896",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Début de phrase seulement."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-le-colonel-chabert-15333312",
+   "locator": "Le Colonel Chabert | toutes les horreurs que les romanciers croient inv",
+   "text_witness": "toutes les horreurs que les romanciers croient inventer sont toujours au-dessous de la vérité.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Honoré de Balzac",
+   "character": null,
+   "work": {
+    "title": "Le Colonel Chabert",
+    "year": 1832,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Le Colonel Chabert », oldid 15333312",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-la-vieille-fille-balzac-15306994",
+   "locator": "La Vieille Fille (Balzac) | l’amour-propre est un escroc qui ne manque jamais ",
+   "text_witness": "l’amour-propre est un escroc qui ne manque jamais sa dupe",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Honoré de Balzac",
+   "character": null,
+   "work": {
+    "title": "La Vieille Fille",
+    "year": 1836,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « La Vieille Fille (Balzac) », oldid 15306994",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-ferragus-13922718",
+   "locator": "Ferragus | Plus nos lois tendront à une impossible égalité, p",
+   "text_witness": "Plus nos lois tendront à une impossible égalité, plus nous nous en écarterons par les mœurs.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Honoré de Balzac",
+   "character": null,
+   "work": {
+    "title": "Ferragus",
+    "year": 1833,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Ferragus », oldid 13922718",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-le-horla-recueil-ollendorff-1895-le-horla-7351458",
+   "locator": "Le Horla (recueil, Ollendorff 1895)/Le Horla | Comme il est profond, ce mystère de l’Invisible !",
+   "text_witness": "Comme il est profond, ce mystère de l’Invisible !",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Guy de Maupassant",
+   "character": null,
+   "work": {
+    "title": "Le Horla",
+    "year": 1887,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Le Horla (recueil, Ollendorff 1895)/Le Horla », oldid 7351458",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FANTASTIQUE"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-clair-de-lune-recueil-1884-la-legende-du-mont-saint-michel-14812812",
+   "locator": "Clair de lune (recueil, 1884)/La Légende du mont Saint-Michel | Dieu a fait l’homme à son image, mais l’homme le l",
+   "text_witness": "Dieu a fait l’homme à son image, mais l’homme le lui a bien rendu.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Guy de Maupassant",
+   "character": null,
+   "work": {
+    "title": "La Légende du mont Saint-Michel",
+    "year": 1882,
+    "medium": "livre"
+   },
+   "context_fr": "Maupassant présente la phrase comme un mot qu’il rappelle, entre guillemets.",
+   "reference": "Wikisource fr « Clair de lune (recueil, 1884)/La Légende du mont Saint-Michel », oldid 14812812",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Phrase entre guillemets dans le conte : Maupassant la cite comme un mot connu ; son origine première n’est pas établie."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "IRONIC",
+    "WITTY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-une-vie-xiv-10104062",
+   "locator": "Une vie/XIV | La vie, voyez-vous, ça n’est jamais si bon ni si m",
+   "text_witness": "La vie, voyez-vous, ça n’est jamais si bon ni si mauvais qu’on croit.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Guy de Maupassant",
+   "character": "Rosalie",
+   "work": {
+    "title": "Une vie",
+    "year": 1883,
+    "medium": "livre"
+   },
+   "context_fr": "Dernière phrase du roman.",
+   "reference": "Wikisource fr « Une vie/XIV », oldid 10104062",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Locuteur (Rosalie) non contrôlé dans l’extrait ouvert."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-pierre-et-jean-preface-13576101",
+   "locator": "Pierre et Jean/Préface | Les grands artistes sont ceux qui imposent à l’hum",
+   "text_witness": "Les grands artistes sont ceux qui imposent à l’humanité leur illusion particulière.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Guy de Maupassant",
+   "character": null,
+   "work": {
+    "title": "Pierre et Jean (préface « Le Roman »)",
+    "year": 1888,
+    "medium": "essai"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Pierre et Jean/Préface », oldid 13576101",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-pierre-et-jean-preface-13576101",
+   "locator": "Pierre et Jean/Préface | J’en conclus que les Réalistes de talent devraient",
+   "text_witness": "J’en conclus que les Réalistes de talent devraient s’appeler plutôt des Illusionnistes.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Guy de Maupassant",
+   "character": null,
+   "work": {
+    "title": "Pierre et Jean (préface « Le Roman »)",
+    "year": 1888,
+    "medium": "essai"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Pierre et Jean/Préface », oldid 13576101",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "WITTY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-la-vie-errante-ollendorff-1890-lassitude-7353277",
+   "locator": "La Vie errante (Ollendorff, 1890)/Lassitude | J’ai quitté Paris et même la France, parce que la ",
+   "text_witness": "J’ai quitté Paris et même la France, parce que la tour Eiffel finissait par m’ennuyer trop.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Guy de Maupassant",
+   "character": null,
+   "work": {
+    "title": "La Vie errante",
+    "year": 1890,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « La Vie errante (Ollendorff, 1890)/Lassitude », oldid 7353277",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "VOYAGE"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-pensees-philosophiques-pensees-13472016",
+   "locator": "Pensées philosophiques/Pensées | On doit exiger de moi que je cherche la vérité, ma",
+   "text_witness": "On doit exiger de moi que je cherche la vérité, mais non que je la trouve.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Denis Diderot",
+   "character": null,
+   "work": {
+    "title": "Pensées philosophiques",
+    "year": 1746,
+    "medium": "essai"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Pensées philosophiques/Pensées », oldid 13472016",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-jacques-le-fataliste-et-son-maitre-13645151",
+   "locator": "Jacques le Fataliste et son maître | Vous êtes quelquefois si profond et si sublime que",
+   "text_witness": "Vous êtes quelquefois si profond et si sublime que je ne vous entends pas.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Denis Diderot",
+   "character": null,
+   "work": {
+    "title": "Jacques le fataliste et son maître",
+    "year": 1796,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Jacques le Fataliste et son maître », oldid 13645151",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-le-tour-du-monde-en-quatre-vingts-jours-chapitre-3-3362598",
+   "locator": "Le Tour du monde en quatre-vingts jours/Chapitre 3 | Un bon Anglais ne plaisante jamais, quand il s’agi",
+   "text_witness": "Un bon Anglais ne plaisante jamais, quand il s’agit d’une chose aussi sérieuse qu’un pari",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jules Verne",
+   "character": null,
+   "work": {
+    "title": "Le Tour du monde en quatre-vingts jours",
+    "year": 1872,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Le Tour du monde en quatre-vingts jours/Chapitre 3 », oldid 3362598",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "AVENTURE"
+   ],
+   "tones": [
+    "DRY",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-michel-strogoff-partie-1-chapitre-4-12409183",
+   "locator": "Michel Strogoff/Partie 1/Chapitre 4 | Avec la police russe, qui est très-péremptoire, il",
+   "text_witness": "Avec la police russe, qui est très-péremptoire, il est absolument inutile de vouloir raisonner.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jules Verne",
+   "character": null,
+   "work": {
+    "title": "Michel Strogoff",
+    "year": 1876,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Michel Strogoff/Partie 1/Chapitre 4 », oldid 12409183",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "AVENTURE"
+   ],
+   "tones": [
+    "DRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-michel-strogoff-partie-1-chapitre-11-12451953",
+   "locator": "Michel Strogoff/Partie 1/Chapitre 11 | quand elle part, — et à deux roues, quand elle arr",
+   "text_witness": "quand elle part, — et à deux roues, quand elle arrive !",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jules Verne",
+   "character": null,
+   "work": {
+    "title": "Michel Strogoff",
+    "year": 1876,
+    "medium": "livre"
+   },
+   "context_fr": "Définition ironique de la télègue, « voiture russe à quatre roues, quand elle part ».",
+   "reference": "Wikisource fr « Michel Strogoff/Partie 1/Chapitre 11 », oldid 12451953",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Fragment : la phrase commence par « Télègue, voiture russe à quatre roues, »."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "AVENTURE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-les-tribulations-dun-chinois-en-chine-chapitre-1-2161368",
+   "locator": "Les Tribulations d’un Chinois en Chine/Chapitre 1 | Qui peut apprécier le bonheur, si le malheur ne l’",
+   "text_witness": "Qui peut apprécier le bonheur, si le malheur ne l’a jamais touché, ne fût-ce qu’un instant !",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jules Verne",
+   "character": null,
+   "work": {
+    "title": "Les Tribulations d’un Chinois en Chine",
+    "year": 1879,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Les Tribulations d’un Chinois en Chine/Chapitre 1 », oldid 2161368",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-le-chateau-des-carpathes-7-5256668",
+   "locator": "Le Château des Carpathes/7 | Que des murs aient des oreilles, passe encore, pui",
+   "text_witness": "Que des murs aient des oreilles, passe encore, puisque c’est une locution qui a cours dans le langage usuel",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jules Verne",
+   "character": null,
+   "work": {
+    "title": "Le Château des Carpathes",
+    "year": 1892,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Le Château des Carpathes/7 », oldid 5256668",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FANTASTIQUE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-cinq-semaines-en-ballon-chapitre-3-3261893",
+   "locator": "Cinq Semaines en ballon/Chapitre 3 | l’avenir n’est qu’un présent un peu plus éloigné.",
+   "text_witness": "l’avenir n’est qu’un présent un peu plus éloigné.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jules Verne",
+   "character": null,
+   "work": {
+    "title": "Cinq Semaines en ballon",
+    "year": 1863,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Cinq Semaines en ballon/Chapitre 3 », oldid 3261893",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Fin de phrase seulement."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "AVENTURE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-ws-fr-stendhal-de-lamour-ii-1927-ed-martineau-chapitre-41-13243095",
+   "locator": "Stendhal - De l’amour, II, 1927, éd. Martineau/Chapitre 41 | L’amour est une fleur délicieuse, mais il faut avo",
+   "text_witness": "L’amour est une fleur délicieuse, mais il faut avoir le courage d’aller la cueillir sur les bords d’un précipice affreux",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Stendhal",
+   "character": null,
+   "work": {
+    "title": "De l’amour",
+    "year": 1822,
+    "medium": "essai"
+   },
+   "context_fr": "",
+   "reference": "Wikisource fr « Stendhal - De l’amour, II, 1927, éd. Martineau/Chapitre 41 », oldid 13243095",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne."
+   ],
+   "categories": [
+    "LITTERATURE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
