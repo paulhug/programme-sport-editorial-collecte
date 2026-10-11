@@ -13,6 +13,11 @@
   },
   "receipts": [
     {
+      "candidate_id": "w2-23ff7af8a3a945119c1a0f5e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23ff7af8a3a945119c1a0f5e/text_witness",
+      "excerpt_sha256": "3826aa293d55a8f3b1b699a307fd9487419e77bf7c8768975709467ff40f49d8"
+    },
+    {
       "candidate_id": "w2-17fd64b62d1ecd77bcf89a1e",
       "excerpt_pointer": "data/candidates.jsonl#w2-17fd64b62d1ecd77bcf89a1e/text_witness",
       "excerpt_sha256": "47da2ba8678356a6fb6073f81bfce65b9ec7e59f970f87d94f3c106a1e3a67e9"

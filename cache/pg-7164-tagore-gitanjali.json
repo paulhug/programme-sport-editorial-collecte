@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-7164-tagore-gitanjali",
+    "url": "https://www.gutenberg.org/cache/epub/7164/pg7164.txt",
+    "title": "Gitanjali",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: December 10, 2023",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 12,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-df4fffaa1d14c501fa9b8af4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df4fffaa1d14c501fa9b8af4/text_witness",
+      "excerpt_sha256": "48a0e8edc3a8a9e6896259060b54c23bd838dc9bc74b2b62729f01384a6206dd"
+    }
+  ]
+}

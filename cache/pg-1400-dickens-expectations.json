@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-1400-dickens-expectations",
+    "url": "https://www.gutenberg.org/cache/epub/1400/pg1400.txt",
+    "title": "Great Expectations",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: December 17, 2024",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 24,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-40eed666eff1c8d054bd7383",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40eed666eff1c8d054bd7383/text_witness",
+      "excerpt_sha256": "a3f498e185f0c39d353693e6bcaece5190b09042f7eddaa5b045bf97684949d6"
+    }
+  ]
+}

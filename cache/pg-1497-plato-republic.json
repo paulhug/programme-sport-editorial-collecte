@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-1497-plato-republic",
+    "url": "https://www.gutenberg.org/cache/epub/1497/pg1497.txt",
+    "title": "The Republic",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: October 3, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 18,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4644be58bad229a7b2f86ac9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4644be58bad229a7b2f86ac9/text_witness",
+      "excerpt_sha256": "82a60232f4c485dd9e4b97e414f2fbd8d413873049127795742752c72cc6e4d4"
+    }
+  ]
+}

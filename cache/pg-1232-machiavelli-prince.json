@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-1232-machiavelli-prince",
+    "url": "https://www.gutenberg.org/cache/epub/1232/pg1232.txt",
+    "title": "The Prince",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: July 24, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 18,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e6f05e36991c7468513a104d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e6f05e36991c7468513a104d/text_witness",
+      "excerpt_sha256": "a8a1ebd4f6fdb0e24566a0cd8414a7a3fbc72115c2e68e2209ef5b7250e454f5"
+    }
+  ]
+}

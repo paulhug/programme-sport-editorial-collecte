@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-205-thoreau-walden",
+    "url": "https://www.gutenberg.org/cache/epub/205/pg205.txt",
+    "title": "Walden",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: February 20, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 11,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-60fc5ae8f40157f5cd8c1919",
+      "excerpt_pointer": "data/candidates.jsonl#w2-60fc5ae8f40157f5cd8c1919/text_witness",
+      "excerpt_sha256": "d062c8cebe5ec6f33eff6157feccbe301a664faff41dfef6d9e73a164d946803"
+    }
+  ]
+}

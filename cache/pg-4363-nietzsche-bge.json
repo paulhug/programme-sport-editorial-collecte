@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-4363-nietzsche-bge",
+    "url": "https://www.gutenberg.org/cache/epub/4363/pg4363.txt",
+    "title": "Beyond Good and Evil",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: October 2, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 14,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e49a155904e3558c291c6393",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e49a155904e3558c291c6393/text_witness",
+      "excerpt_sha256": "7d82d2904f689a76e28648c9e2842d6cf6f12ffcc1fc0770ae846a3d86fe11e3"
+    }
+  ]
+}

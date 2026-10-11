@@ -8917,5 +8917,107 @@
     "processed": [
       "f58296032723f811a14e86f838f75b5193c204b2739aab203f9ccc3282fd9c05"
     ]
+  },
+  "pg-1342-austen-pride": {
+    "quoted_words": 23,
+    "processed": [
+      "b5efc192d874db1a26218560aaa86d8499a938aaac89b40762e1b8bc9efe32ea"
+    ]
+  },
+  "pg-174-wilde-dorian": {
+    "quoted_words": 14,
+    "processed": [
+      "11a9bd1aa6029f238a53d99b793aac60faac83cf2812113b6a6d6cbf54d240ad"
+    ]
+  },
+  "pg-1661-doyle-scandal": {
+    "quoted_words": 7,
+    "processed": [
+      "d4be752d46b1c594a279ccd2ece406fd59070539e46aa4a914a2e6f7c38fbd85"
+    ]
+  },
+  "pg-11-carroll-alice": {
+    "quoted_words": 8,
+    "processed": [
+      "2123865160c8431348f0e9fa2e8ebedbbd3b242d090efb87e802b9b572222d51"
+    ]
+  },
+  "pg-84-shelley-frankenstein": {
+    "quoted_words": 10,
+    "processed": [
+      "8c8fff27785873f50c2dca365f08bbf0015a30ba02e97d0ca43e83014d1dd7a5"
+    ]
+  },
+  "pg-205-thoreau-walden": {
+    "quoted_words": 11,
+    "processed": [
+      "354b53ac9deefdc3d27bbc04d24f0637bea3607b47560885051c30a171f49830"
+    ]
+  },
+  "pg-98-dickens-twocities": {
+    "quoted_words": 12,
+    "processed": [
+      "ee0a4e5ad45afeb91689fa9862b2bd545f3a09a8cf452fed119c73919c1c102a"
+    ]
+  },
+  "pg-1400-dickens-expectations": {
+    "quoted_words": 24,
+    "processed": [
+      "7c71a9a06d90192f518268de4f996e126b82655f5289712672878df1de0da207"
+    ]
+  },
+  "pg-1232-machiavelli-prince": {
+    "quoted_words": 18,
+    "processed": [
+      "b5ee1cc33da1f8b23e4aecce30bd0d23d91bbcb4e5981951c86334f5591fa6d7"
+    ]
+  },
+  "pg-216-laozi-tao": {
+    "quoted_words": 13,
+    "processed": [
+      "608fb131d971d6fac6b16c24eda86bcb5da0468b863c2f46c8e03c9712f38b8e"
+    ]
+  },
+  "pg-1998-nietzsche-zarathustra": {
+    "quoted_words": 17,
+    "processed": [
+      "45c5371ad066d911a80a110ab24705ceaa8f41d93df9f922285a1c17e5b97b5a"
+    ]
+  },
+  "pg-4363-nietzsche-bge": {
+    "quoted_words": 14,
+    "processed": [
+      "7dfddc6595864223009e573edde2638807f858d327ca03281938c42db852ebc4"
+    ]
+  },
+  "pg-10661-epictetus-encheiridion": {
+    "quoted_words": 11,
+    "processed": [
+      "268c5d80bcb181357c09770dc1cec0a94b4f4d8ff8044e813cbe8f6a9900e0a8"
+    ]
+  },
+  "pg-2680-aurelius-meditations": {
+    "quoted_words": 16,
+    "processed": [
+      "3f1ac75c7ba902369f0eccb5b74484cde50566a02f42e7efa2c0842d3e558b29"
+    ]
+  },
+  "pg-1497-plato-republic": {
+    "quoted_words": 18,
+    "processed": [
+      "f69bf42ae35c54aa3e160939628b64902eca9fe0da2bfc8ecdf5ad47d4f2be25"
+    ]
+  },
+  "pg-7164-tagore-gitanjali": {
+    "quoted_words": 12,
+    "processed": [
+      "d21583ce3dddad3bb8304d254b7ff40aeffd343219fbeed6c3652b36f7624b2e"
+    ]
+  },
+  "pg-4094-analects-xueer": {
+    "quoted_words": 2,
+    "processed": [
+      "b99ebcb539e9471b2097e98b78053a216ef317a2099e7a967061ffb84a2727d3"
+    ]
   }
 }

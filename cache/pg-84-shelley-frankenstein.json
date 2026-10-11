@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-84-shelley-frankenstein",
+    "url": "https://www.gutenberg.org/cache/epub/84/pg84.txt",
+    "title": "Frankenstein; or, the Modern Prometheus",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: February 10, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 10,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-176cf6ccd3b0b8e317f15d2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-176cf6ccd3b0b8e317f15d2d/text_witness",
+      "excerpt_sha256": "92c689434ce2a94d46fa975a348760dd4788b8d5b93db1601ddc8a2bf4f85211"
+    }
+  ]
+}

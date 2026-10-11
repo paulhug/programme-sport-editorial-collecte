@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-1998-nietzsche-zarathustra",
+    "url": "https://www.gutenberg.org/cache/epub/1998/pg1998.txt",
+    "title": "Thus Spake Zarathustra: A Book for All and None",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: October 1, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 17,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-48318bc314ecdf18fc7fbaf6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-48318bc314ecdf18fc7fbaf6/text_witness",
+      "excerpt_sha256": "3c9b95de729e3b070a24243d04e1d6a3a2247d7f1eecb8ad701cf6d050e262e7"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-1342-austen-pride",
+    "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+    "title": "Pride and Prejudice",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: September 1, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 23,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-79d34a326901d913978cd0c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-79d34a326901d913978cd0c1/text_witness",
+      "excerpt_sha256": "a60460a55a0fece8e2f76775235b69aa2df5cdec8767727df8c8296e27878b12"
+    }
+  ]
+}

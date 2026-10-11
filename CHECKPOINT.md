@@ -9,3 +9,16 @@ La copie scratch précédente a été supprimée par entretien automatique. GitH
 Deux candidats historiques restent insuffisamment vérifiés. Les contrôles portent sur des témoins écrits, jamais sur un visionnage ou une écoute. Traductions de travail identifiées, droits non libérés.
 
 Collecte active sans plafond de durée ni quota. Ce checkpoint est une sauvegarde intermédiaire. Les index de consultation sont générés aux jalons de 500 candidats. Claude décide librement ; aucun contact ni intégration automatique. Programme Sport et les branches Work/Claude restent strictement en lecture seule.
+
+
+## Reprise Grok classique — 11 octobre 2026
+
+Branche `grok/editorial-citations-2027`. Gel Work 2 conservé : HEAD de départ `05a9977036472eaa00235a255923cccdbedcc4fb` au-dessus de `c03a2f4c180f003f3ce3b644af7a26e9eadd879b` (lot 739, 2 642 candidats). Aucun lot 001–739 réingéré. Les 2 642 objets candidats antérieurs sont inchangés.
+
+Lot **740** : 16 candidats acceptés après lecture de fichiers texte Project Gutenberg. 1 rejet : la réplique du Chat dans *Alice* (« we’re all mad here ») est un doublon de l’index officiel `alice-tous-fous-ici`, enregistré dans `data/rejected.jsonl` sans nouvelle fiche. Témoins ouverts, pas des extraits de moteur. Plusieurs philosophies sont des traductions anglaises du XIXe siècle : la langue originale et l’absence du texte source sont notées dans les incertitudes. La fiche des *Analectes* cite la ligne chinoise du fichier, pas l’anglais de Legge.
+
+`python3 -m unittest discover -s tests` : 17 tests, OK. `python3 tools/collect.py verify` échoue **déjà sur le HEAD gelé**, avant ce lot : cinq identifiants du lot 730 ne correspondent plus à `candidate_id()` alors que les locators n’ont pas changé. Ils n’ont pas été réattribués. `report` appelle `verify` et n’a donc pas été exécuté.
+
+Effet de bord de `ingest` : ajout d’un reçu manquant dans `cache/guardian-juliet-stevenson-2026.json` pour `w2-23ff7af8a3a945119c1a0f5e`, sans modification de la fiche.
+
+Prochain lot : **741**.

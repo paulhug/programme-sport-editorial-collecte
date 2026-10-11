@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-4094-analects-xueer",
+    "url": "https://www.gutenberg.org/cache/epub/4094/pg4094.txt",
+    "title": "Confucian Analects",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: December 27, 2020",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 2,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3ec4a2635fda49b035fd2480",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3ec4a2635fda49b035fd2480/text_witness",
+      "excerpt_sha256": "90fe794e166fbfc00e6b923f0d1efa850d5acd7c224785d7c344bc258259ddcf"
+    }
+  ]
+}

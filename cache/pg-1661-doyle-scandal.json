@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-1661-doyle-scandal",
+    "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+    "title": "A Scandal in Bohemia",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: October 10, 2023",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 7,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-da119152345382467158e59a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-da119152345382467158e59a/text_witness",
+      "excerpt_sha256": "b381c287205671d289b74738dd61dc9345987a1ccfb7742072fc6b9d7aef479d"
+    }
+  ]
+}

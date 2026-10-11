@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-98-dickens-twocities",
+    "url": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+    "title": "A Tale of Two Cities",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: February 26, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 12,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0fda5a6a9be37361d015a8c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0fda5a6a9be37361d015a8c1/text_witness",
+      "excerpt_sha256": "775fce11d4fec218d105cec874901a5225b78c02eb6e86d8d4832464368c332a"
+    }
+  ]
+}

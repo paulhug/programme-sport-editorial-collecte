@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-10661-epictetus-encheiridion",
+    "url": "https://www.gutenberg.org/cache/epub/10661/pg10661.txt",
+    "title": "The Encheiridion, or Manual",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: October 28, 2024",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 11,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4d798d40ec12803da3d45c45",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d798d40ec12803da3d45c45/text_witness",
+      "excerpt_sha256": "4c4d2b98e50de56bdf1aae735c56f4538e05316af85ad53b85df9daeb6a8c10e"
+    }
+  ]
+}

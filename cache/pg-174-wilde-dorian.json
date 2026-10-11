@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-174-wilde-dorian",
+    "url": "https://www.gutenberg.org/cache/epub/174/pg174.txt",
+    "title": "The Picture of Dorian Gray",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: September 17, 2025",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 14,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9a655ae04c4651e58862ab99",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a655ae04c4651e58862ab99/text_witness",
+      "excerpt_sha256": "8b9d0cb55d6fdd027f167e8efdeb9bee33f81f41f714ca294ab4163c1d0e7ffd"
+    }
+  ]
+}

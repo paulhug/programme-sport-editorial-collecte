@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-216-laozi-tao",
+    "url": "https://www.gutenberg.org/cache/epub/216/pg216.txt",
+    "title": "The Tao Teh King, or the Tao and its Characteristics",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: May 11, 2015",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 13,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3bc931fb060e27d5c8a839d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3bc931fb060e27d5c8a839d/text_witness",
+      "excerpt_sha256": "2b3a3ea514908ce6e0f2ce583411dc01cac348cf0daf34aa15bbe8fc9a203a9f"
+    }
+  ]
+}

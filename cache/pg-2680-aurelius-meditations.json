@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "pg-2680-aurelius-meditations",
+    "url": "https://www.gutenberg.org/cache/epub/2680/pg2680.txt",
+    "title": "Meditations",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:08:14Z",
+    "revision": "Most recently updated: July 13, 2026",
+    "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 16,
+    "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cfde7b522a9dbfd1991396c8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfde7b522a9dbfd1991396c8/text_witness",
+      "excerpt_sha256": "a53c3e6395bf743944bc28d9802101398312a3bccfcde7bd384c4974bbd1d9d7"
+    }
+  ]
+}
