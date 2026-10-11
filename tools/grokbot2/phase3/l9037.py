@@ -1,0 +1,31 @@
+exec(open("l9032.py").read().split("\nITEMS=[")[0])
+XE=lambda q,fr,t,ctx="":WS("de","Xenien",q,fr,t,"Johann Wolfgang von Goethe et Friedrich Schiller","Xenien (Musen-Almanach für das Jahr 1797, Tübingen, Cotta)",1796,"poésie",["LITTERATURE","HUMOUR"],
+  "Goethe et Schiller morts en 1832 et 1805, édition 1797 : domaine public.","transcription de.wikisource de l’édition originale de 1797, marquée « fertig » (relue deux fois contre le fac-similé par la communauté Wikisource), non recontrôlée par Grok Bot 2",ctx=ctx,
+  unc=["Attribution : les Xénies furent publiées conjointement ; la part de Goethe ou de Schiller pour chaque distique n’est pas établie par la page."])
+PR=lambda q,fr,t:WS("ru","Плоды раздумья (Прутков)",q,fr,t,"Козьма Прутков (Kozma Proutkov)","Плоды раздумья (Fruits de la méditation), 1854",1854,"livre",["LITTERATURE","HUMOUR","RUSSIE"],
+  "Publié en 1854 ; auteurs (A. K. Tolstoï, frères Jemtchoujnikov) morts avant 1910 : domaine public.","transcription ru.wikisource reprise de az.lib.ru (édition imprimée non identifiée), fac-similé non disponible",grade="A",
+  unc=["Kozma Proutkov est un auteur fictif collectif (Alexeï K. Tolstoï et les frères Jemtchoujnikov).","Texte ru.wikisource repris de az.lib.ru ; édition imprimée sous-jacente non identifiée."])
+ITEMS=[
+SE("V","Saepe maximum pretium est pro quo nullum datur.","Souvent, le prix le plus élevé est celui des choses pour lesquelles on ne paie rien.",["REFLECTIVE","WRY"]),
+SE("V","Non ubique se mors tam prope ostendit: ubique tam prope est.","La mort ne se montre pas partout aussi proche ; partout elle est aussi proche.",["DARK"]),
+SE("VI","Si vero pilicrepus supervenit et numerare coepit pilas, actum est.","Mais si arrive un joueur de balle qui se met à compter les points, c’en est fait.",["FUNNY"],ctx="Sénèque décrit le vacarme des bains au-dessus desquels il loge."),
+SE("VI","Corpora nostra rapiuntur fluminum more.","Nos corps sont emportés à la manière des fleuves.",["REFLECTIVE"]),
+SE("VI","Vaco, Lucili, vaco, et ubicumque sum, ibi meus sum.","Je suis libre, Lucilius, je suis libre, et où que je sois, là je m’appartiens.",["TENDER"]),
+SE("VII","Satius est amicum reparare quam flere.","Mieux vaut remplacer un ami que le pleurer.",["CYNICAL"]),
+SE("VII","Nemo moritur nisi sua morte.","Personne ne meurt d’une autre mort que la sienne.",["DARK"]),
+SE("VII","Gloriari otio iners ambitio est.","Se glorifier de son loisir est une ambition paresseuse.",["IRONIC"]),
+LY("公冶長第五","敏而好學，不恥下問","Vif et ami de l’étude, il n’avait pas honte d’interroger ses inférieurs",["REFLECTIVE"]),
+LY("公冶長第五","道不行，乘桴浮於海","Si la Voie ne s’applique pas, je prendrai un radeau et flotterai sur la mer",["WRY"]),
+LY("雍也第六","知之者，不如好之者，好之者，不如樂之者。","Qui connaît une chose ne vaut pas qui l’aime ; qui l’aime ne vaut pas qui s’y plaît.",["REFLECTIVE"]),
+LY("泰伯第八","不在其位，不謀其政。","Qui n’occupe pas la charge ne se mêle pas de ses affaires.",["WRY"]),
+LY("泰伯第八","民可使由之，不可使知之。","On peut faire suivre la voie au peuple, on ne peut la lui faire comprendre.",["CYNICAL"]),
+LY("子路第十三","吾不如老農。","Je ne vaux pas un vieux paysan.",["FUNNY","WRY"],ctx="Réponse à un disciple qui lui demande d’enseigner l’agriculture."),
+LY("子路第十三","其身正，不令而行；其身不正，雖令不從。","Si l’on est droit soi-même, on est obéi sans ordonner ; sinon, même les ordres ne sont pas suivis.",["REFLECTIVE"]),
+LY("憲問第十四","貧而無怨，難；富而無驕，易。","Être pauvre sans rancœur est difficile ; être riche sans arrogance est facile.",["WRY"]),
+LY("憲問第十四","其然！豈其然乎？","Est-ce ainsi ? Comment serait-ce ainsi ?",["IRONIC"]),
+XE("Wenn die Könige baun, haben die Kärrner zu thun.","Quand les rois bâtissent, les charretiers ont du travail.",["CYNICAL","WRY"],ctx="Distique « Kant und seine Ausleger »."),
+XE("Er bleibt klein wie zuvor, du hast den Höcker davon.","Il reste petit comme avant, et toi tu y gagnes la bosse.",["FUNNY","CYNICAL"],ctx="Distique « An seinen Lobredner »."),
+PR("Если у тебя есть фонтан, заткни его; дай отдохнуть и фонтану.","Si tu as une fontaine, bouche-la ; laisse la fontaine se reposer aussi.",["ABSURD","FUNNY"]),
+PR("Специалист подобен флюсу: полнота его одностороння.","Le spécialiste est comme une fluxion : sa plénitude est unilatérale.",["FUNNY","CYNICAL"]),
+PR("Не всякому офицеру мундир к лицу.","L’uniforme ne va pas à tous les officiers.",["WRY"]),
+]

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-de-wikisource-org-w-index-php-title-xenien-oldid-3786442-8d43a3",
+    "url": "https://de.wikisource.org/w/index.php?title=Xenien&oldid=3786442",
+    "title": "Johann Wolfgang von Goethe et Friedrich Schiller, « Xenien » — de.wikisource (révision 3786442)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:00:50+02:00",
+    "revision": "oldid 3786442",
+    "rights": "Goethe et Schiller morts en 1832 et 1805, édition 1797 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9037"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e8d174ad0062721d6afb5b6a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e8d174ad0062721d6afb5b6a/text_witness",
+      "excerpt_sha256": "b209ecc778aa5209c9dc41df354232465ed85ab1c758ebaacfa8de5205daec08"
+    },
+    {
+      "candidate_id": "w2-eaab459c81eaa9be681973db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eaab459c81eaa9be681973db/text_witness",
+      "excerpt_sha256": "321ccc1289d7da62ebcaa4e34ce58f5586dbe531202e621f746afd25c42ee0da"
+    }
+  ]
+}

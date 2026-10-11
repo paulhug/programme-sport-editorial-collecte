@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-ab-96-e8-aa-9e-e9-9b-8d-e4-b9-9-5ae3f0",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E9%9B%8D%E4%B9%9F%E7%AC%AC%E5%85%AD&oldid=11118098",
+    "title": "孔子 (Confucius), « 論語/雍也第六 » — zh.wikisource (révision 11118098)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:00:50+02:00",
+    "revision": "oldid 11118098",
+    "rights": "Texte chinois antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9037"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-987534509633cef9f7533628",
+      "excerpt_pointer": "data/candidates.jsonl#w2-987534509633cef9f7533628/text_witness",
+      "excerpt_sha256": "5d86dbe96b4c0deed1ea9b23e3d960948db674c71e87511d0df7d74b3457dbde"
+    }
+  ]
+}

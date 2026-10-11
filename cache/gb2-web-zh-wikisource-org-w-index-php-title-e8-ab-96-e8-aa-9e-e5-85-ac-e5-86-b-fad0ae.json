@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-ab-96-e8-aa-9e-e5-85-ac-e5-86-b-fad0ae",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E5%85%AC%E5%86%B6%E9%95%B7%E7%AC%AC%E4%BA%94&oldid=973596",
+    "title": "孔子 (Confucius), « 論語/公冶長第五 » — zh.wikisource (révision 973596)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:00:50+02:00",
+    "revision": "oldid 973596",
+    "rights": "Texte chinois antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9037"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2789cffa82e72a030ac38a60",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2789cffa82e72a030ac38a60/text_witness",
+      "excerpt_sha256": "6f55b315a5993e365edeccc3643663bd8bbe84665e72723ed32ceb63d306b609"
+    },
+    {
+      "candidate_id": "w2-00388edbc2d661534cf97106",
+      "excerpt_pointer": "data/candidates.jsonl#w2-00388edbc2d661534cf97106/text_witness",
+      "excerpt_sha256": "77c2ae27c543ecc39e26453cfa64bb14fffa028d7c7ae929fa7fa4f1893dbcff"
+    }
+  ]
+}

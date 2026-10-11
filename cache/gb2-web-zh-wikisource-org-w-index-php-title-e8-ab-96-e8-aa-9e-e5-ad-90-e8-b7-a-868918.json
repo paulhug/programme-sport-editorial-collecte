@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-ab-96-e8-aa-9e-e5-ad-90-e8-b7-a-868918",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E5%AD%90%E8%B7%AF%E7%AC%AC%E5%8D%81%E4%B8%89&oldid=11118102",
+    "title": "孔子 (Confucius), « 論語/子路第十三 » — zh.wikisource (révision 11118102)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:00:50+02:00",
+    "revision": "oldid 11118102",
+    "rights": "Texte chinois antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9037"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0d028220405a83a2d89b5062",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d028220405a83a2d89b5062/text_witness",
+      "excerpt_sha256": "a5a7bd1b648ac195d4ebab6a6f46f760441a1ba2d86d841be3a4a62d8f7c845c"
+    },
+    {
+      "candidate_id": "w2-f914dd9b2ffb19edd90dfdc1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f914dd9b2ffb19edd90dfdc1/text_witness",
+      "excerpt_sha256": "42185075fbc24bbb5482c5e4b638db8dbcee743dca3481efc3ae5fbe088cabad"
+    }
+  ]
+}

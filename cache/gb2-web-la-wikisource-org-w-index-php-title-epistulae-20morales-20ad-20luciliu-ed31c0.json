@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-ed31c0",
+    "url": "https://la.wikisource.org/w/index.php?title=Epistulae%20morales%20ad%20Lucilium/Liber%20VI&oldid=228286",
+    "title": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber VI » — la.wikisource (révision 228286)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:00:50+02:00",
+    "revision": "oldid 228286",
+    "rights": "Texte latin antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9037"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f23e87f3ea995419578bd0de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f23e87f3ea995419578bd0de/text_witness",
+      "excerpt_sha256": "a90b55fde27e3556d5ed0396dbdd60a4dc902ca279ef809c3073eae437913ce3"
+    },
+    {
+      "candidate_id": "w2-cfee5d53a4650616c06c598f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfee5d53a4650616c06c598f/text_witness",
+      "excerpt_sha256": "80e94831710745a06ef27db8514c2e6b55d288e95a9ac28b8b0612365a2e9b98"
+    },
+    {
+      "candidate_id": "w2-c7847b254103e0bb121bc813",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c7847b254103e0bb121bc813/text_witness",
+      "excerpt_sha256": "c1afc1b60c7483d2424a985544a29ff42dce84f8053217adcae2d64d89d7127f"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-ab-96-e8-aa-9e-e6-86-b2-e5-95-8-764898",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E6%86%B2%E5%95%8F%E7%AC%AC%E5%8D%81%E5%9B%9B&oldid=11118101",
+    "title": "孔子 (Confucius), « 論語/憲問第十四 » — zh.wikisource (révision 11118101)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:00:50+02:00",
+    "revision": "oldid 11118101",
+    "rights": "Texte chinois antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9037"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a0a14f22a069de17199c94e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a0a14f22a069de17199c94e8/text_witness",
+      "excerpt_sha256": "8fa0a9ec7ec90db84895dc6bcae2ae297d8e6088cd8fcd9d8ea75e5643b55aaf"
+    },
+    {
+      "candidate_id": "w2-93e7be79e30c711fc84ff537",
+      "excerpt_pointer": "data/candidates.jsonl#w2-93e7be79e30c711fc84ff537/text_witness",
+      "excerpt_sha256": "1ced363b9560941c145e0c70f3ae3642ee517df6948fbb07714ade31f9d750cb"
+    }
+  ]
+}

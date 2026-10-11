@@ -117,3 +117,26 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 - Limites : vie-publique.fr renvoie un défi JavaScript/cookies anti-robot ; non contourné, piste abandonnée. Versions originales Kertész (hongrois) et Müller (allemand) introuvables sur NobelPrize.org (seules les allocutions de banquet en allemand). Sony Pictures Classics : 39 slugs testés, seuls `living` et `jockey` nouveaux répondent 200.
 - Outils : `dahlfetch.py SECTION…` (ajoute révision + texte à `dahl/dahl.json`), `nlit/get1.py URL`. Sections de Dal utilisées : voir clés de `dahl/dahl.json` (45) ; ≈120 sections restantes.
 - Reprise exacte : lot suivant = 9032. Même procédure que checkpoint 3 ; dédoublonnage Grok classique : `git show origin/grok/editorial-citations-2027:data/candidates.jsonl > /tmp/gc.jsonl` puis `dedup.py` avec `R="/tmp/gc.jsonl"`.
+
+## Phase 3 — checkpoint 5 (lots 9032-9037, 11-12/10/2026)
+
+- HEAD de départ vérifié : `2f61fbb08e38da4627e51efdb292d714c8f61429`.
+- Priorité diversité : **0 proverbe de Dal** dans ces lots (plafond fixé à 25 % par lot).
+- Lots ajoutés (acceptées / soumises) :
+  - 9032 (22/29) : Chamfort (éd. Auguis 1824), Sénèque en latin, Entretiens de Confucius en chinois, Lettres persanes ;
+  - 9033 (19/32) : La Bruyère (éd. Flammarion 1880), Bierce, Kenkō en japonais ;
+  - 9034 (24/24) : Gracián, Machiavel (texte relu sur it.wikisource), Kalîla wa Dimna en arabe (éd. Bûlâq 1937, OCR non relu), Multatuli en néerlandais (5e éd., 1881) ;
+  - 9035 (16/16) : Martial, Vieira en portugais, Cervantes (éd. 1608, non relue), Mme de Sévigné (éd. Monmerqué) ;
+  - 9036 (19/20) : conférences Nobel en langue originale (Claude Simon, Neruda, Paz, Dario Fo, Cela) et Candide (éd. Garnier 1877) ;
+  - 9037 (22/22) : Sénèque, livres V à VII, Confucius, Xénies de 1797 (texte relu deux fois sur de.wikisource), Kozma Proutkov.
+- Bilan : 122 acceptées, toutes A, dont 12 en revue des droits (Nobel). 21 doublons officiels rejetés par l’outil (7 en 9032, 13 en 9033 dont 12 de Bierce, 1 en 9036). Environ 17 lignes retirées avant ingestion pour le budget de 25 mots par URL ; 3 passages introuvables écartés.
+- Langues : fr 31, es 25, la 20, zh 18, en 8, it 6, ar 3, nl 3, ru 3, pt 2, de 2, ja 1. 23 auteurs, 54 œuvres, 72 URL sources.
+- Corpus Grok Bot 2 (9001-9037) : 1 026 (A 885, B 29, C 109, D 1, E 2). Statuts : prête 566, revue droits 348, revue vérification 109, exclue 3.
+- Horodatages (horloge du box, UTC+2) : début 23:54:01 ; ingestions 9032 23:55:18, 9033 23:56:47, 9034 23:57:49, 9035 23:58:33, 9036 23:59:49, 9037 00:00:54 (12/10). Durées par étape non séparables.
+- Outils nouveaux : `wsx.py LANG "Titre"…` récupère la révision figée (`oldid`) et le texte dans `wsx/`. `wsh.py` fournit `WS(...)`, le constructeur générique Wikisource multilingue, utilisé par `l9032.py` à `l9037.py`.
+- Leçons :
+  - l’index officiel couvre largement Bierce et les maximes célèbres : viser des passages moins connus ;
+  - ar.wikisource peut contenir de l’OCR non relu : ne retenir que des passages lisibles et le signaler ;
+  - le japonais avec furigana (balises ruby) ne s’apparie pas : éviter ces passages.
+- Pistes restantes : autres chapitres de Kalîla wa Dimna, Max Havelaar, Il Principe, Gracián (151-175, 201-300), Candide, Lettres persanes et Sévigné (volumes 4 à 14) ; livres VIII et suivants de Sénèque, livres III, IV et VI à XII de Martial ; Mo Yan et Han Kang (PDF en langue originale, Nobel), Gao (PDF chinois), Oe (PDF japonais), Soljenitsyne (PDF russe).
+- Reprise exacte : **lot suivant = 9038**. Procédure inchangée. Pour le dédoublonnage Grok classique : `sed 's#^R=.*#R="/tmp/gc.jsonl"#' tools/grokbot2/dedup.py > /tmp/dedupgc.py`.

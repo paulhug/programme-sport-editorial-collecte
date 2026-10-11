@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-961f52",
+    "url": "https://la.wikisource.org/w/index.php?title=Epistulae%20morales%20ad%20Lucilium/Liber%20VII&oldid=228284",
+    "title": "Sénèque (Lucius Annaeus Seneca), « Epistulae morales ad Lucilium/Liber VII » — la.wikisource (révision 228284)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:00:50+02:00",
+    "revision": "oldid 228284",
+    "rights": "Texte latin antique : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9037"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aa24a0d497194b6dc37a08c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa24a0d497194b6dc37a08c9/text_witness",
+      "excerpt_sha256": "61cb8ebc3cc40224904d0c37f24fab1dd769a1895517e911f8250bfbb68702c8"
+    },
+    {
+      "candidate_id": "w2-9f58f1b405c5fb38d8c36b74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f58f1b405c5fb38d8c36b74/text_witness",
+      "excerpt_sha256": "058d65d614305202313d032a5ab122f5204cee220237f68d165ad9fe8ad4c284"
+    },
+    {
+      "candidate_id": "w2-c55b1b0af7b4bcdbaa53cefc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c55b1b0af7b4bcdbaa53cefc/text_witness",
+      "excerpt_sha256": "ff11ad5f245c0236513d20242f2d66c89c393475619fcd7df7e05de490056c80"
+    }
+  ]
+}
