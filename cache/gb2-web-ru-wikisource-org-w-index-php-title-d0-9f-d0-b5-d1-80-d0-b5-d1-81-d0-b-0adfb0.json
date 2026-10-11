@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-b5-d1-80-d0-b5-d1-81-d0-b-0adfb0",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%BB%D0%B8%D0%BB%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5635182",
+    "title": "Антон Чехов (Anton Tchekhov), « Пересолил (Чехов) » — ru.wikisource (révision 5635182)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:27:16+02:00",
+    "revision": "oldid 5635182",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-07be41a652c8d818ebf9ffcf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07be41a652c8d818ebf9ffcf/text_witness",
+      "excerpt_sha256": "8c13e4d206a0ccaa07d49d71f34641c9b6b2aa481bafd66232d93fc32a6e3ba0"
+    },
+    {
+      "candidate_id": "w2-7cea4463d570c1e581497388",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7cea4463d570c1e581497388/text_witness",
+      "excerpt_sha256": "f799344d30ea7c00234b0e0bc2349c38dddb51fd065ecf6b24bb80eb6b260298"
+    }
+  ]
+}

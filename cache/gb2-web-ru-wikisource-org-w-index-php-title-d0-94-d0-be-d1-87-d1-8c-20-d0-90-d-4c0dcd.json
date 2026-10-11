@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-94-d0-be-d1-87-d1-8c-20-d0-90-d-4c0dcd",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%94%D0%BE%D1%87%D1%8C%20%D0%90%D0%BB%D1%8C%D0%B1%D0%B8%D0%BE%D0%BD%D0%B0%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5321083",
+    "title": "Антон Чехов (Anton Tchekhov), « Дочь Альбиона (Чехов) » — ru.wikisource (révision 5321083)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:27:16+02:00",
+    "revision": "oldid 5321083",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33a7802acd26cfb7fef21287",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33a7802acd26cfb7fef21287/text_witness",
+      "excerpt_sha256": "70a2b9e294e0ae3d09baa0470974ff316c7020375eeaa539f1fef448969b4bf7"
+    }
+  ]
+}

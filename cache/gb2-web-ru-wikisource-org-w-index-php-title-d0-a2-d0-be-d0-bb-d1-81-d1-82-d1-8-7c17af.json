@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a2-d0-be-d0-bb-d1-81-d1-82-d1-8-7c17af",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D1%8B%D0%B9%20%D0%B8%20%D1%82%D0%BE%D0%BD%D0%BA%D0%B8%D0%B9%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1%201975&oldid=5636082",
+    "title": "Антон Чехов (Anton Tchekhov), « Толстый и тонкий (Чехов)/ПСС 1975 » — ru.wikisource (révision 5636082)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:27:16+02:00",
+    "revision": "oldid 5636082",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3aef9fa2f22579fd22def994",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3aef9fa2f22579fd22def994/text_witness",
+      "excerpt_sha256": "eb1189b425f88e7fd8465736d9c118657e18d7dc8bc88770951be6c51b624317"
+    },
+    {
+      "candidate_id": "w2-f9b72912ab470cdb65aad544",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f9b72912ab470cdb65aad544/text_witness",
+      "excerpt_sha256": "61a96f7a7ece762d300a563b340a788c985c714eba8ff4274728e440a33ebab1"
+    }
+  ]
+}

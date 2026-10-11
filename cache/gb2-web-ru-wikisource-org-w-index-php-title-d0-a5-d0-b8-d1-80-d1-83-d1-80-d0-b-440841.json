@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a5-d0-b8-d1-80-d1-83-d1-80-d0-b-440841",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%A5%D0%B8%D1%80%D1%83%D1%80%D0%B3%D0%B8%D1%8F%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5640216",
+    "title": "Антон Чехов (Anton Tchekhov), « Хирургия (Чехов) » — ru.wikisource (révision 5640216)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:27:16+02:00",
+    "revision": "oldid 5640216",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-34b5049b97f60b3238c81d8a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-34b5049b97f60b3238c81d8a/text_witness",
+      "excerpt_sha256": "216b7c22deab7dc052afeae34533c3c34349bda0d2d500c49829ff0e107aef54"
+    },
+    {
+      "candidate_id": "w2-a568a21a63682f87702a1d83",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a568a21a63682f87702a1d83/text_witness",
+      "excerpt_sha256": "34b0d2abe7a5b1dbe30f8abcfcb4c1786d7a2e65111fb57340bc29afbf50c1b7"
+    }
+  ]
+}

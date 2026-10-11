@@ -1,0 +1,766 @@
+{
+ "lot": "9064",
+ "sources": [
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a5-d0-b0-d0-bc-d0-b5-d0-bb-d0-b-812f71",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%A5%D0%B0%D0%BC%D0%B5%D0%BB%D0%B5%D0%BE%D0%BD%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29/%D0%92%D0%B0%D1%80%D0%B8%D0%B0%D0%BD%D1%82%20%D0%9F%D0%A1%D0%A1%20%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%D0%B0%201974%E2%80%941982&oldid=5321508",
+   "title": "Антон Чехов (Anton Tchekhov), « Хамелеон (Чехов)/Вариант ПСС Чехова 1974—1982 » — ru.wikisource (révision 5321508)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:27:16+02:00",
+   "revision": "oldid 5321508",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a2-d0-be-d0-bb-d1-81-d1-82-d1-8-7c17af",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D1%8B%D0%B9%20%D0%B8%20%D1%82%D0%BE%D0%BD%D0%BA%D0%B8%D0%B9%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29/%D0%9F%D0%A1%D0%A1%201975&oldid=5636082",
+   "title": "Антон Чехов (Anton Tchekhov), « Толстый и тонкий (Чехов)/ПСС 1975 » — ru.wikisource (révision 5636082)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:27:16+02:00",
+   "revision": "oldid 5636082",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b0-d0-b7-d0-bc-d0-b0-d0-b-6d8fd1",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%BC%D0%B0%D0%B7%D0%BD%D1%8F%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5642321",
+   "title": "Антон Чехов (Anton Tchekhov), « Размазня (Чехов) » — ru.wikisource (révision 5642321)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:27:16+02:00",
+   "revision": "oldid 5642321",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a5-d0-b8-d1-80-d1-83-d1-80-d0-b-440841",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%A5%D0%B8%D1%80%D1%83%D1%80%D0%B3%D0%B8%D1%8F%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5640216",
+   "title": "Антон Чехов (Anton Tchekhov), « Хирургия (Чехов) » — ru.wikisource (révision 5640216)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:27:16+02:00",
+   "revision": "oldid 5640216",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9e-d1-80-d0-b0-d1-82-d0-be-d1-8-878981",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9E%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5642296",
+   "title": "Антон Чехов (Anton Tchekhov), « Оратор (Чехов) » — ru.wikisource (révision 5642296)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:27:16+02:00",
+   "revision": "oldid 5642296",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-b5-d1-80-d0-b5-d1-81-d0-b-0adfb0",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%BB%D0%B8%D0%BB%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5635182",
+   "title": "Антон Чехов (Anton Tchekhov), « Пересолил (Чехов) » — ru.wikisource (révision 5635182)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:27:16+02:00",
+   "revision": "oldid 5635182",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-94-d0-be-d1-87-d1-8c-20-d0-90-d-4c0dcd",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%94%D0%BE%D1%87%D1%8C%20%D0%90%D0%BB%D1%8C%D0%B1%D0%B8%D0%BE%D0%BD%D0%B0%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5321083",
+   "title": "Антон Чехов (Anton Tchekhov), « Дочь Альбиона (Чехов) » — ru.wikisource (révision 5321083)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:27:16+02:00",
+   "revision": "oldid 5321083",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9c-d0-b0-d1-81-d0-ba-d0-b0-20-2-3ca104",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%81%D0%BA%D0%B0%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5365846",
+   "title": "Антон Чехов (Anton Tchekhov), « Маска (Чехов) » — ru.wikisource (révision 5365846)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:27:16+02:00",
+   "revision": "oldid 5365846",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a5-d0-b0-d0-bc-d0-b5-d0-bb-d0-b-812f71",
+   "locator": "Антон Чехов (Anton Tchekhov), « Хамелеон (Чехов)/Вариант ПСС | Нынче не велено кусаться!",
+   "text_witness": "Нынче не велено кусаться!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Aujourd’hui, il est interdit de mordre !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Хамелеон » (1884), texte de l’édition académique (Nauka)",
+    "year": 1884,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Хамелеон (Чехов)/Вариант ПСС Чехова 1974—1982 » — ru.wikisource (révision 5321508)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (voix entendue par Otchoumelov, vraisemblablement Khrioukine (locuteur non nommé à cet endroit)), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a5-d0-b0-d0-bc-d0-b5-d0-bb-d0-b-812f71",
+   "locator": "Антон Чехов (Anton Tchekhov), « Хамелеон (Чехов)/Вариант ПСС | Собака — нежная тварь…",
+   "text_witness": "Собака — нежная тварь…",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le chien est une créature délicate…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Хамелеон » (1884), texte de l’édition académique (Nauka)",
+    "year": 1884,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Otchoumelov, dès qu’on lui dit que la chienne est peut-être au général.",
+   "reference": "Антон Чехов (Anton Tchekhov), « Хамелеон (Чехов)/Вариант ПСС Чехова 1974—1982 » — ru.wikisource (révision 5321508)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (Otchoumelov), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a5-d0-b0-d0-bc-d0-b5-d0-bb-d0-b-812f71",
+   "locator": "Антон Чехов (Anton Tchekhov), « Хамелеон (Чехов)/Вариант ПСС | Ежели сказал, что бродячая, стало быть и бродячая…",
+   "text_witness": "Ежели сказал, что бродячая, стало быть и бродячая…",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Si j’ai dit qu’elle est errante, c’est qu’elle est errante…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Хамелеон » (1884), texte de l’édition académique (Nauka)",
+    "year": 1884,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Хамелеон (Чехов)/Вариант ПСС Чехова 1974—1982 » — ru.wikisource (révision 5321508)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (Otchoumelov), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a5-d0-b0-d0-bc-d0-b5-d0-bb-d0-b-812f71",
+   "locator": "Антон Чехов (Anton Tchekhov), « Хамелеон (Чехов)/Вариант ПСС | На морде у ней не написано…",
+   "text_witness": "На морде у ней не написано…",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ce n’est pas écrit sur son museau…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Хамелеон » (1884), texte de l’édition académique (Nauka)",
+    "year": 1884,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Хамелеон (Чехов)/Вариант ПСС Чехова 1974—1982 » — ru.wikisource (révision 5321508)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le sergent de ville), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a2-d0-be-d0-bb-d1-81-d1-82-d1-8-7c17af",
+   "locator": "Антон Чехов (Anton Tchekhov), « Толстый и тонкий (Чехов)/ПСС | Тонкий пожал три пальца, поклонился всем туловищем",
+   "text_witness": "Тонкий пожал три пальца, поклонился всем туловищем и захихикал, как китаец",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le maigre serra trois doigts, s’inclina de tout le buste et ricana",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Толстый и тонкий » (1883), texte de l’édition académique (Nauka)",
+    "year": 1883,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Толстый и тонкий (Чехов)/ПСС 1975 » — ru.wikisource (révision 5636082)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a2-d0-be-d0-bb-d1-81-d1-82-d1-8-7c17af",
+   "locator": "Антон Чехов (Anton Tchekhov), « Толстый и тонкий (Чехов)/ПСС | Все трое были приятно ошеломлены.",
+   "text_witness": "Все трое были приятно ошеломлены.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Tous trois étaient agréablement abasourdis.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Толстый и тонкий » (1883), texte de l’édition académique (Nauka)",
+    "year": 1883,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Толстый и тонкий (Чехов)/ПСС 1975 » — ru.wikisource (révision 5636082)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b0-d0-b7-d0-bc-d0-b0-d0-b-6d8fd1",
+   "locator": "Антон Чехов (Anton Tchekhov), « Размазня (Чехов) » — ru.wiki | Я поглядел ей вслед и подумал: легко на этом свете",
+   "text_witness": "Я поглядел ей вслед и подумал: легко на этом свете быть сильным!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Je la suivis du regard et pensai : qu’il est facile, en ce monde, d’être fort !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Размазня » (1883), texte de l’édition académique (Nauka)",
+    "year": 1883,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Размазня (Чехов) » — ru.wikisource (révision 5642321)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "DARK",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b0-d0-b7-d0-bc-d0-b0-d0-b-6d8fd1",
+   "locator": "Антон Чехов (Anton Tchekhov), « Размазня (Чехов) » — ru.wiki | В других местах мне и вовсе не давали…",
+   "text_witness": "В других местах мне и вовсе не давали…",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "— Ailleurs, on ne me donnait rien du tout…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Размазня » (1883), texte de l’édition académique (Nauka)",
+    "year": 1883,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Размазня (Чехов) » — ru.wikisource (révision 5642321)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (Ioulia Vassilievna, la gouvernante), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a5-d0-b8-d1-80-d1-83-d1-80-d0-b-440841",
+   "locator": "Антон Чехов (Anton Tchekhov), « Хирургия (Чехов) » — ru.wiki | Не рассуждайте, ежели у вас рот раскрыт...",
+   "text_witness": "Не рассуждайте, ежели у вас рот раскрыт...",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ne raisonnez pas quand vous avez la bouche ouverte...",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Хирургия » (1884), texte de l’édition académique (Nauka)",
+    "year": 1884,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Хирургия (Чехов) » — ru.wikisource (révision 5640216)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le feldscher Kouriatine), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a5-d0-b8-d1-80-d1-83-d1-80-d0-b-440841",
+   "locator": "Антон Чехов (Anton Tchekhov), « Хирургия (Чехов) » — ru.wiki | Дело-то ведь... хирургия... Сразу нельзя...",
+   "text_witness": "Дело-то ведь... хирургия... Сразу нельзя...",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "C’est que c’est... de la chirurgie... On ne peut pas d’un coup...",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Хирургия » (1884), texte de l’édition académique (Nauka)",
+    "year": 1884,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Хирургия (Чехов) » — ru.wikisource (révision 5640216)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le feldscher Kouriatine), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9e-d1-80-d0-b0-d1-82-d0-be-d1-8-878981",
+   "locator": "Антон Чехов (Anton Tchekhov), « Оратор (Чехов) » — ru.wikiso | Оно конечно, aut mortuis nihil bene, но все-таки о",
+   "text_witness": "Оно конечно, aut mortuis nihil bene, но все-таки он жулик.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Certes, aut mortuis nihil bene, mais c’était quand même un escroc.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Оратор » (1886), texte de l’édition académique (Nauka)",
+    "year": 1886,
+    "medium": "nouvelle"
+   },
+   "context_fr": "L’orateur funèbre, qui écorche l’adage latin.",
+   "reference": "Антон Чехов (Anton Tchekhov), « Оратор (Чехов) » — ru.wikisource (révision 5642296)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (Zapoïkine), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9e-d1-80-d0-b0-d1-82-d0-be-d1-8-878981",
+   "locator": "Антон Чехов (Anton Tchekhov), « Оратор (Чехов) » — ru.wikiso | Он и не умирал! Умер Кирилл Иваныч!",
+   "text_witness": "Он и не умирал! Умер Кирилл Иваныч!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Il n’est pas mort du tout ! C’est Kirill Ivanytch qui est mort !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Оратор » (1886), texte de l’édition académique (Nauka)",
+    "year": 1886,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Zapoïkine a prononcé l’éloge funèbre du mauvais défunt.",
+   "reference": "Антон Чехов (Anton Tchekhov), « Оратор (Чехов) » — ru.wikisource (révision 5642296)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "ABSURD",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-b5-d1-80-d0-b5-d1-81-d0-b-0adfb0",
+   "locator": "Антон Чехов (Anton Tchekhov), « Пересолил (Чехов) » — ru.wik | Где лошадиный хвост, там перед, а где сидит ваша м",
+   "text_witness": "Где лошадиный хвост, там перед, а где сидит ваша милость, там зад…",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Là où est la queue du cheval, c’est l’avant ; là où est assise Votre Grâce, c’est l’arrière…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Пересолил » (1885), texte de l’édition académique (Nauka)",
+    "year": 1885,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Пересолил (Чехов) » — ru.wikisource (révision 5635182)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le cocher Klim), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-b5-d1-80-d0-b5-d1-81-d0-b-0adfb0",
+   "locator": "Антон Чехов (Anton Tchekhov), « Пересолил (Чехов) » — ru.wik | Ну, чего, дура, испугался? Я… я пошутил, а ты испу",
+   "text_witness": "Ну, чего, дура, испугался? Я… я пошутил, а ты испугался… Садись!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Eh bien, de quoi as-tu eu peur, nigaud ? Je… je plaisantais, et toi tu as eu peur… Monte !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Пересолил » (1885), texte de l’édition académique (Nauka)",
+    "year": 1885,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Пересолил (Чехов) » — ru.wikisource (révision 5635182)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (l’arpenteur Smirnov), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-94-d0-be-d1-87-d1-8c-20-d0-90-d-4c0dcd",
+   "locator": "Антон Чехов (Anton Tchekhov), « Дочь Альбиона (Чехов) » — ru | Это, брат, ей не Англия!",
+   "text_witness": "Это, брат, ей не Англия!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ça, mon vieux, ce n’est pas l’Angleterre pour elle !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Дочь Альбиона » (1883), texte de l’édition académique (Nauka)",
+    "year": 1883,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Дочь Альбиона (Чехов) » — ru.wikisource (révision 5321083)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (Griabov), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9c-d0-b0-d1-81-d0-ba-d0-b0-20-2-3ca104",
+   "locator": "Антон Чехов (Anton Tchekhov), « Маска (Чехов) » — ru.wikisou | Негодяй, подлый человек, но ведь — благодетель!.. ",
+   "text_witness": "Негодяй, подлый человек, но ведь — благодетель!.. Нельзя!..",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Un gredin, un homme vil, mais enfin — un bienfaiteur !.. Impossible !..",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Маска » (1884), texte de l’édition académique (Nauka)",
+    "year": 1884,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Маска (Чехов) » — ru.wikisource (révision 5365846)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (Evstrat Spiridonytch), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

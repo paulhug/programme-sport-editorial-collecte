@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b0-d0-b7-d0-bc-d0-b0-d0-b-6d8fd1",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%BC%D0%B0%D0%B7%D0%BD%D1%8F%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5642321",
+    "title": "Антон Чехов (Anton Tchekhov), « Размазня (Чехов) » — ru.wikisource (révision 5642321)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:27:16+02:00",
+    "revision": "oldid 5642321",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8d44dcbeb8367a2d14744fda",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d44dcbeb8367a2d14744fda/text_witness",
+      "excerpt_sha256": "770c5c02c0f1a3a52efe598c2ea45ae860f7c68c8e32b1a7f273efc0f02dd9c1"
+    },
+    {
+      "candidate_id": "w2-d6d3efcd51035f4fbd03c0a2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d6d3efcd51035f4fbd03c0a2/text_witness",
+      "excerpt_sha256": "2cb3001c2bd9f7d639fa4e8a0db5b3dd0db074513893e2dacb22ff807e1f10e1"
+    }
+  ]
+}

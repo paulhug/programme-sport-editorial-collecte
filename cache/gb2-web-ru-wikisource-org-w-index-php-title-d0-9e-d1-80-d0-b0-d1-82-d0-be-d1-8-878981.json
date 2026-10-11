@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9e-d1-80-d0-b0-d1-82-d0-be-d1-8-878981",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9E%D1%80%D0%B0%D1%82%D0%BE%D1%80%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5642296",
+    "title": "Антон Чехов (Anton Tchekhov), « Оратор (Чехов) » — ru.wikisource (révision 5642296)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:27:16+02:00",
+    "revision": "oldid 5642296",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4fffa3671dc14394c865b8d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4fffa3671dc14394c865b8d4/text_witness",
+      "excerpt_sha256": "abd8caaac6a51bbba8ea62bd7c380273e4efd1cead0ebcd2706c4ed7d9262c65"
+    },
+    {
+      "candidate_id": "w2-b7dd089ae4f3ef3e34743c89",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b7dd089ae4f3ef3e34743c89/text_witness",
+      "excerpt_sha256": "e1328eb10a4fda9a7761cb35af32371ccf8e8c06dfccf37cc631668734001cb6"
+    }
+  ]
+}

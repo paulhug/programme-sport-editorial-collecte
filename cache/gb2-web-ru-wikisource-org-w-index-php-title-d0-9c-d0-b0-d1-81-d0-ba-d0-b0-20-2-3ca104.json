@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9c-d0-b0-d1-81-d0-ba-d0-b0-20-2-3ca104",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%81%D0%BA%D0%B0%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5365846",
+    "title": "Антон Чехов (Anton Tchekhov), « Маска (Чехов) » — ru.wikisource (révision 5365846)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:27:16+02:00",
+    "revision": "oldid 5365846",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9064"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a8efd3c23856aed31616162a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8efd3c23856aed31616162a/text_witness",
+      "excerpt_sha256": "f471aa5ca9139c1ed6768045bff1e7fe37c72faef4f58809391a86fc9bef2011"
+    }
+  ]
+}
