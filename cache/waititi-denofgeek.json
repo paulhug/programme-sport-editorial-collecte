@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "waititi-denofgeek",
+    "url": "https://www.denofgeek.com/movies/taika-waititi-interview-hunt-for-the-wilderpeople-thor-3/",
+    "title": "Taika Waititi interview — Ryan Lambie, 19 septembre 2016",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:45:30.506071Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1139view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3d976f2f14fdf7bce271df3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3d976f2f14fdf7bce271df3/text_witness",
+      "excerpt_sha256": "f4c97237836502c71f8a13ac3b6784bdaca8a7929e8ea729e8aad268b7051f31"
+    },
+    {
+      "candidate_id": "w2-2a44dbe19d1e54920a2e7bc7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a44dbe19d1e54920a2e7bc7/text_witness",
+      "excerpt_sha256": "592380c5e134c70d7708613bc838fa05203533b383363dbc5cfdf996c2adeb4f"
+    }
+  ]
+}

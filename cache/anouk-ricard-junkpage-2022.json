@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "anouk-ricard-junkpage-2022",
+    "url": "https://www.junkpage.fr/anoukricard-grand-prix-angouleme-2025/",
+    "title": "Anouk Ricard — entretien JunkPage, archives 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:40:12.489895Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1130view0",
+    "note": "Propos recueillis par Marc A. Bertin en septembre 2022, numéro 95 d’octobre 2022 ; republication février 2025. Bande dessinée citée dans l’entretien, album non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f7752964de4178e088da9c53",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f7752964de4178e088da9c53/text_witness",
+      "excerpt_sha256": "773e63dccb1c36b7516726ec17228bdfb96649237b41ec87238587232fea8609"
+    },
+    {
+      "candidate_id": "w2-de1a330e28e163b8840e0c10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de1a330e28e163b8840e0c10/text_witness",
+      "excerpt_sha256": "86ba1e7cb0c894cb03d8e29520e3369735ec067482e794c953873e54d3484e01"
+    }
+  ]
+}

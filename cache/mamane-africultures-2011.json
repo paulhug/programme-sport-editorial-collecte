@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "mamane-africultures-2011",
+    "url": "https://africultures.com/mamane-le-gondwanais-lambda-10504/",
+    "title": "Mamane, le Gondwanais lambda — Julien Le Gros, 28 novembre 2011",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:45:53.045127Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1141view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ad176a43a0e0c8f73e246282",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ad176a43a0e0c8f73e246282/text_witness",
+      "excerpt_sha256": "fbff48c58bb9f619ce766498168f8032d3dfecfa566c18ea5672ab0ad87337c3"
+    },
+    {
+      "candidate_id": "w2-5808c765a4ce6745524583b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5808c765a4ce6745524583b5/text_witness",
+      "excerpt_sha256": "0e6aaee90681129f0aa9cee5d1dc48054abe346e42b629996870394feb7552e2"
+    },
+    {
+      "candidate_id": "w2-6a161d084781deb8f968fd2f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a161d084781deb8f968fd2f/text_witness",
+      "excerpt_sha256": "15f675a6707dbb33bb7d5fcae448cc85c1af6a4b2bd2ecdeeeb4626322c178e6"
+    }
+  ]
+}

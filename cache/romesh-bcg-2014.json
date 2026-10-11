@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "romesh-bcg-2014",
+    "url": "https://www.comedy.co.uk/live/circuit_training/romesh_ranganathan_interview/",
+    "title": "Circuit Training 71: Ranganathan Addresses the Nation — 20 août 2014",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:45:51.547111Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1141view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dc08501307fcab3c50a51729",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dc08501307fcab3c50a51729/text_witness",
+      "excerpt_sha256": "d6b4eee86076f1514d18d9d4d5747c85b89d962434067500806b4d373dc0817e"
+    },
+    {
+      "candidate_id": "w2-367244336720a4c8326d66cf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-367244336720a4c8326d66cf/text_witness",
+      "excerpt_sha256": "5b0f433701ef86f71cef71dc3b899dde71373ee407f9f14a800487fd93362552"
+    },
+    {
+      "candidate_id": "w2-ae0f595d0ad2ec7880c2159b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ae0f595d0ad2ec7880c2159b/text_witness",
+      "excerpt_sha256": "2ba8567b009b747e917c8a64e2daf625ee819c0de8629900ab009d1fc25ee15a"
+    }
+  ]
+}

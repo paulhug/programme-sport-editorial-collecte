@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "spaced-enwikiquote",
+    "url": "https://en.wikiquote.org/wiki/Spaced",
+    "title": "Spaced — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:41:36.761560Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1134view0 / turn1135view0",
+    "note": "Séries 1 (1999) et 2 (2001) indiquées ; scénaristes Simon Pegg et Jessica Stevenson, distincts du réalisateur Edgar Wright."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f097668c3f2d4aa3e067c392",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f097668c3f2d4aa3e067c392/text_witness",
+      "excerpt_sha256": "90b11174a768f1e3e3f83b6abfbf81f2f72f2da6a691c15794a4a4daec8b1766"
+    },
+    {
+      "candidate_id": "w2-a99fd3ad6fbcb1df2c330abc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a99fd3ad6fbcb1df2c330abc/text_witness",
+      "excerpt_sha256": "32914894b36a03e169ae078ae81d5f7a3cc3343974ae598e780f6b661734a72e"
+    },
+    {
+      "candidate_id": "w2-82dd1e09ef716efa990dc68e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-82dd1e09ef716efa990dc68e/text_witness",
+      "excerpt_sha256": "e4a868cb5fd8222ef1d09ea0c0e5feb095cb5720c60dd5701a3ba436528b71d2"
+    },
+    {
+      "candidate_id": "w2-cf912be18900a1d47d5989ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf912be18900a1d47d5989ce/text_witness",
+      "excerpt_sha256": "ce6be73af9c4422c6bafd9681ee1dee45e4b1fcf0fc843321fae42deb1324818"
+    }
+  ]
+}

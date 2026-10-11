@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nintendo-house-house-2019",
+    "url": "https://www.nintendo.com/jp/topics/article/8b7459ca-deac-11e9-b641-063b7ac45a6d",
+    "title": "Hello! インディー 第29回 — entretien House House, Nintendo, 27 septembre 2019",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:46:18.548001Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1142view0",
+    "note": "Témoin japonais publié par Nintendo ; langue effective des réponses avant publication non indiquée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8560ca0d8e06e697b595c78e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8560ca0d8e06e697b595c78e/text_witness",
+      "excerpt_sha256": "6403b003d69bafb9aae65059eb582c4084ac6b9c4e3d8f354221b476875ecaff"
+    },
+    {
+      "candidate_id": "w2-96bb871dde2f7cbb4d73d738",
+      "excerpt_pointer": "data/candidates.jsonl#w2-96bb871dde2f7cbb4d73d738/text_witness",
+      "excerpt_sha256": "98f3fc193393739106bfa992eb31c8598e69028855edab3af0e6fb8e9c19356b"
+    }
+  ]
+}

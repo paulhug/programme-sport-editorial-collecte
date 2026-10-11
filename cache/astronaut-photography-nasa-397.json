@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "astronaut-photography-nasa-397",
+    "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/the-art-of-astronaut-photography/",
+    "title": "The Art of Astronaut Photography — Houston We Have a Podcast 397",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:38:59.449430Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1127view0",
+    "note": "Transcription officielle NASA ; épisode 397 publié le 15 août 2025, enregistré le 17 juillet 2025."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a402c33324f6f32e17ee0da8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a402c33324f6f32e17ee0da8/text_witness",
+      "excerpt_sha256": "2c09bd5b0b183138caf4a3a10bdf9d759b54f84d5d0f266890cae03f22b1617b"
+    },
+    {
+      "candidate_id": "w2-9df648e1e9e9220df3f248f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9df648e1e9e9220df3f248f3/text_witness",
+      "excerpt_sha256": "afda505a51438660f815d6363d092ebe38c3df51f2855d08d32feae88dbcff04"
+    }
+  ]
+}

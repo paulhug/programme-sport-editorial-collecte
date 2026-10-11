@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bailey-denofgeek",
+    "url": "https://www.denofgeek.com/tv/bill-bailey-interview/",
+    "title": "Bill Bailey interview — Simon Brew, 18 novembre 2009",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:45:29.055497Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1139view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-95616b40d64e07338f85a948",
+      "excerpt_pointer": "data/candidates.jsonl#w2-95616b40d64e07338f85a948/text_witness",
+      "excerpt_sha256": "011cb6b59e71c57aaa0c717e913cb3359f2fa0f28b24bc6d2b39a5621d874ae5"
+    },
+    {
+      "candidate_id": "w2-9778470ca409b4a11d8576ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9778470ca409b4a11d8576ed/text_witness",
+      "excerpt_sha256": "f8239a5a24e3575ec2f6d7f7cbe16d36679506e6e1fca0fbc241c17e110d1e87"
+    }
+  ]
+}

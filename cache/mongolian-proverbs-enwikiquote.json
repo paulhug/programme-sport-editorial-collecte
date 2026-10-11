@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "mongolian-proverbs-enwikiquote",
+    "url": "https://en.wikiquote.org/wiki/Mongolian_proverbs",
+    "title": "Mongolian proverbs — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:40:14.393824Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1131view0",
+    "note": "Révision 2674797 ; référence secondaire Namzhil, Dalaĭ, 1999, p.116 ; ouvrage non consulté. Transcription cyrillique distinguée de la translittération divergente."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0bb2e1dbe132e1b78770956e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0bb2e1dbe132e1b78770956e/text_witness",
+      "excerpt_sha256": "8b8b52552013170c63dbdfaed336ed15cee2aaf522da9c7723fd51554434c5ba"
+    }
+  ]
+}

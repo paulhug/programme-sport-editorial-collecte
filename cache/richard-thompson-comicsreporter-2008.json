@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "richard-thompson-comicsreporter-2008",
+    "url": "https://www.comicsreporter.com/index.php/resources/interviews/12135/",
+    "title": "A Short Interview With Richard Thompson — The Comics Reporter",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:39:58.152845Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1130view1",
+    "note": "Entretien de Tom Spurgeon, publié le 25 janvier 2008 ; propos de Richard Thompson, dessinateur de Cul de Sac, distinct du musicien homonyme."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-612fa8860e7374062df725d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-612fa8860e7374062df725d9/text_witness",
+      "excerpt_sha256": "c17b62841c153b7848f148f9382d7d9501bfece29d59c4e005b0bfd52c620274"
+    },
+    {
+      "candidate_id": "w2-5d051d3a46e95bcf73f88aae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5d051d3a46e95bcf73f88aae/text_witness",
+      "excerpt_sha256": "01b4a20433b11c3a7960f0940277b8ba0f9c5c0a6c3190aaad92ff3993c6d333"
+    }
+  ]
+}

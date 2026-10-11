@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ranma-frwikiquote",
+    "url": "https://fr.wikiquote.org/wiki/Ranma_%C2%BD",
+    "title": "Ranma ½ — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:38:57.666329Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1126view0",
+    "note": "Révision 339936 ; citations attribuées au manga, Glénat 1996, tome 1, avec pages. Ne pas confondre avec le doublage de l’anime."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d0f33d58641e080b5f5e0e68",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0f33d58641e080b5f5e0e68/text_witness",
+      "excerpt_sha256": "5b151c9ffdeecaad95df40a53031f0d92659cfbc0f3f270c7637928254809d72"
+    },
+    {
+      "candidate_id": "w2-f243f2fd988c2664fceeacf5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f243f2fd988c2664fceeacf5/text_witness",
+      "excerpt_sha256": "ca95f8e7a6648090d2827f830b30a0712e3477ddda9ee16f8000b107dbe86b5d"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "kiarostami-aghdashloo-offscreen",
+    "url": "https://offscreen.com/view/an-interview-with-abbas-kiarostami-and-aydin-aghdashloo",
+    "title": "An Interview With Abbas Kiarostami and Aydin Aghdashloo — Offscreen",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:39:01.163708Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1128view0",
+    "note": "Traduction anglaise par Najmeh Khalili Mahani, volume 21/7, juillet 2017, d’un entretien de Shargh en persan ; la note indique que l’autorisation de traduction n’a pas été obtenue. Date de l’entretien non corroborée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-38a4a70d9b63fca9be1cfd13",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38a4a70d9b63fca9be1cfd13/text_witness",
+      "excerpt_sha256": "ae911d917380526c2f4813d9f832c92c9b4b3b78ef09526a001f235538477527"
+    },
+    {
+      "candidate_id": "w2-d0e052b33f2bb3dfbdef581f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0e052b33f2bb3dfbdef581f/text_witness",
+      "excerpt_sha256": "3d8a44a145caee56b9b64250664e2a9719f27574a37b0dbe82492872124ae7fa"
+    },
+    {
+      "candidate_id": "w2-13ff240557f46e9478f5cb5b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13ff240557f46e9478f5cb5b/text_witness",
+      "excerpt_sha256": "cfe35db7d6d7a4aa7bfc919951cf0254dcc6518d26680fe104d507e88eb5ffa4"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T03:36:09.237149+00:00",
+  "checked_at": "2026-10-11T03:46:20.402404+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1937,
-  "new_candidates": 969,
+  "candidates": 1968,
+  "new_candidates": 1000,
   "lots_added": [
     "160",
     "161",
@@ -263,17 +263,30 @@
     "414",
     "415",
     "416",
-    "417"
+    "417",
+    "418",
+    "419",
+    "420",
+    "421",
+    "422",
+    "423",
+    "424",
+    "425",
+    "426",
+    "427",
+    "428",
+    "429",
+    "430"
   ],
-  "next_lot": "418",
-  "opened_text_proofs": 1935,
-  "opened_primary_text_proofs": 965,
-  "opened_secondary_text_proofs": 970,
-  "distinct_source_urls": 885,
+  "next_lot": "431",
+  "opened_text_proofs": 1966,
+  "opened_primary_text_proofs": 986,
+  "opened_secondary_text_proofs": 980,
+  "distinct_source_urls": 898,
   "rejected_duplicates": 44,
   "new_rejected_duplicates": 8,
   "verification_levels": {
-    "opened_text_match": 1935,
+    "opened_text_match": 1966,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -682,6 +695,18 @@
       "retrieval_ref": "turn1121view0",
       "reason": "Écran Terms and Conditions of Use seul ; article non consulté, pas de contournement ni preuve primaire comptabilisée.",
       "retry": false
+    },
+    {
+      "url": "https://nintendowire.com/news/2020/08/21/indie-worlds-qa-with-untitled-goose-game-developers-house-house/",
+      "retrieval_ref": "turn1141view2",
+      "status": "Internal Error",
+      "action": "Aucun candidat ; autre entretien indépendant Nintendo consulté."
+    },
+    {
+      "url": "https://www.readersdigest.ca/culture/schitts-creek-quotes/",
+      "retrieval_ref": "turn1134view1",
+      "status": "Internal Error",
+      "action": "Aucun candidat ; piste reportée."
     }
   ],
   "source_decisions": [
@@ -787,6 +812,13 @@
       "url": "https://en.wikiquote.org/wiki/The_Lego_Movie_2:_The_Second_Part",
       "retrieval_ref": "turn1105search0",
       "decision": "Piste non ingérée : distribution suspecte (Brendan Fraser donné pour Rex Dangervest), nécessitant corroboration indépendante avant toute exploitation ; résultat de recherche non traité comme preuve."
+    },
+    {
+      "sources": [
+        "https://en.wikiquote.org/wiki/The_Muppets_(film)",
+        "https://en.wikiquote.org/wiki/Lilo_%26_Stitch"
+      ],
+      "decision": "Aucun extrait retenu : résultats présentant des signes de corruption de personnages ou de scénario ; corroboration indépendante nécessaire."
     }
   ]
 }
