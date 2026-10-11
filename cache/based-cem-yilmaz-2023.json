@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "based-cem-yilmaz-2023",
+    "url": "https://basedistanbul.com/subconscious-w-cem-yilmaz",
+    "title": "Subconscious w/ Cem Yılmaz — entretien de Duygu Bengi",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:57:23.744312Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn920view0",
+    "note": "Entretien collectif autour de Do Not Disturb publié le 15 octobre 2023. Fragments choisis dans les réponses explicitement attribuées à Cem Yılmaz."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-abca7b7aef3db82763f084ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abca7b7aef3db82763f084ac/text_witness",
+      "excerpt_sha256": "2c1efa63e16175bd93d71566401d1215c48659431289836075564fb84159aab1"
+    },
+    {
+      "candidate_id": "w2-6572cb806fcc1ef347aa59ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6572cb806fcc1ef347aa59ce/text_witness",
+      "excerpt_sha256": "82451b6cb66861554ce55554703721ab9b95139b0150299430c13431c9c65ba3"
+    },
+    {
+      "candidate_id": "w2-059c0d4f27bd4979ef23bf43",
+      "excerpt_pointer": "data/candidates.jsonl#w2-059c0d4f27bd4979ef23bf43/text_witness",
+      "excerpt_sha256": "6b59bfd75c51a5f1927ae612a7b7f7131703754ea3c5a4034ef208ee0e5f820a"
+    },
+    {
+      "candidate_id": "w2-209d7d81369636367d296ea6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-209d7d81369636367d296ea6/text_witness",
+      "excerpt_sha256": "11e50bd13cff4ed20e9ff9f58044acb41cadafe3f46d154bbac23d5d85b5853e"
+    }
+  ]
+}
