@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-be-246501-kupala-hto",
+    "url": "https://be.wikisource.org/w/index.php?oldid=246501",
+    "title": "А хто там ідзе? (1919)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:10:22Z",
+    "revision": "oldid 246501, 2025-01-09T09:32:49Z ; texte lu sur le rendu HTML, le wikitext n’a que l’appel au PDF",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 14,
+    "retrieval_ref": "grok-classic-2026-10-11-lot747-be-sr-ml"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-77523317ba382c6ab6a18d75",
+      "excerpt_pointer": "data/candidates.jsonl#w2-77523317ba382c6ab6a18d75/text_witness",
+      "excerpt_sha256": "b0134df73af9a5061edc6b6136d67f5492423d9c6309a90b6edfa29c1aa45f60"
+    }
+  ]
+}

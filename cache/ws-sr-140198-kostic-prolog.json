@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-sr-140198-kostic-prolog",
+    "url": "https://sr.wikisource.org/w/index.php?oldid=140198",
+    "title": "Пролог за Горски вијенац",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:10:22Z",
+    "revision": "oldid 140198, 2025-09-25T10:49:52Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 12,
+    "retrieval_ref": "grok-classic-2026-10-11-lot747-be-sr-ml"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cb2cee9aa266a2f3346b3437",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb2cee9aa266a2f3346b3437/text_witness",
+      "excerpt_sha256": "12b612f68430fa531114e104e078cfe6830a8a20ecc92c3c0833cd937bbede2d"
+    }
+  ]
+}

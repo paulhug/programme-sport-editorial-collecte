@@ -9227,5 +9227,23 @@
     "processed": [
       "21dae30bea829a09da93892405ac6eedc9d65759fb828edcca95588ec80481ce"
     ]
+  },
+  "ws-be-246501-kupala-hto": {
+    "quoted_words": 14,
+    "processed": [
+      "bf00ad534aed32fa97fd7122cf1556a85eee52e5872433d5e82855dc199eb7aa"
+    ]
+  },
+  "ws-sr-140198-kostic-prolog": {
+    "quoted_words": 12,
+    "processed": [
+      "d15f98c2cbe4dbb1b5be7ab0b7030540ff5332fe7ea5a64f6ea9432db8bee597"
+    ]
+  },
+  "ws-ml-145620-asan-achan": {
+    "quoted_words": 11,
+    "processed": [
+      "6adc9f1deef5ffc706aa7e2a8454896f2b94d08e543bbd71937ef55aeec38287"
+    ]
   }
 }
