@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2007-lessing-lecture-6eb9fc",
+    "url": "https://www.nobelprize.org/prizes/literature/2007/lessing/lecture/",
+    "title": "Doris Lessing — Conférence Nobel de littérature 2007, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:51:58+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9030"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-60d6dbf83c9aff02692cab39",
+      "excerpt_pointer": "data/candidates.jsonl#w2-60d6dbf83c9aff02692cab39/text_witness",
+      "excerpt_sha256": "dd7b48a41feef3bd88b519c75ab8fd3759e112c2231507c67b0b00e0b3d94660"
+    },
+    {
+      "candidate_id": "w2-24046bf8045a440a78f1f7a9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-24046bf8045a440a78f1f7a9/text_witness",
+      "excerpt_sha256": "296f20b9be0fc6efe007fd763032860371aa84d45e265eb58072604ce625125b"
+    }
+  ]
+}

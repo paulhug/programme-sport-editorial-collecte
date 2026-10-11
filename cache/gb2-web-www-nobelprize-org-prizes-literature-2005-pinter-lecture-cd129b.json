@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2005-pinter-lecture-cd129b",
+    "url": "https://www.nobelprize.org/prizes/literature/2005/pinter/lecture/",
+    "title": "Harold Pinter — Conférence Nobel de littérature 2005, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:51:58+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9030"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aec0ba1c777e222c2f2b92bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aec0ba1c777e222c2f2b92bf/text_witness",
+      "excerpt_sha256": "d7a7a3247aa4c0dae64c80fff486e25ad5a61894213e927aae51083efcd7071e"
+    },
+    {
+      "candidate_id": "w2-f2a560101c76ad00159151f1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2a560101c76ad00159151f1/text_witness",
+      "excerpt_sha256": "258700e92e92a5858f2969834ef8b28f5017bfc73bfffcccb2472a5aaf3f7bcb"
+    },
+    {
+      "candidate_id": "w2-f1fd72a128ef8ce9f0db614b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f1fd72a128ef8ce9f0db614b/text_witness",
+      "excerpt_sha256": "f2f73f03fb92219304ad703ab3934f0f676d7fb7e9c7b1e663c0add79c951736"
+    }
+  ]
+}

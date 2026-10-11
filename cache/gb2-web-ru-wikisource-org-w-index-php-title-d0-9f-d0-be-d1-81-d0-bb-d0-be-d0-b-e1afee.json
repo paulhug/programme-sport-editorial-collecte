@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-e1afee",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9E%D1%81%D1%82%D0%BE%D1%80%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D1%8C&oldid=2239210",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Осторожность » — ru.wikisource (révision 2239210)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:51:58+02:00",
+    "revision": "oldid 2239210",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9030"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8294311ab9a93491c72864d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8294311ab9a93491c72864d2/text_witness",
+      "excerpt_sha256": "3d944927a9ac7555e809c32ddf56a29ad5bb61faef0c56d5510c0ca887a75f8a"
+    },
+    {
+      "candidate_id": "w2-403adf846559be39d1925f04",
+      "excerpt_pointer": "data/candidates.jsonl#w2-403adf846559be39d1925f04/text_witness",
+      "excerpt_sha256": "9f362f656b7f4a3363ee13abdd6f211e708e55aac38eb8524e8fa11512803601"
+    },
+    {
+      "candidate_id": "w2-1447feadf93c27dd9a3b7cbf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1447feadf93c27dd9a3b7cbf/text_witness",
+      "excerpt_sha256": "ed0176ab6ee1e8e316af45d7f0a2c381df3c6de89930ae6f7792c68b6c9ca38d"
+    },
+    {
+      "candidate_id": "w2-bca30bd75140362673a97c35",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bca30bd75140362673a97c35/text_witness",
+      "excerpt_sha256": "82b302c3070b9614005909f94109f996db1cf3b263258e213522097f984efbb1"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2018-tokarczuk-104870-lecture-pol-1a2f02",
+    "url": "https://www.nobelprize.org/prizes/literature/2018/tokarczuk/104870-lecture-polish/",
+    "title": "Olga Tokarczuk — Conférence Nobel de littérature 2018, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:51:58+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9030"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-165cceb751c66aab0aa2822f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-165cceb751c66aab0aa2822f/text_witness",
+      "excerpt_sha256": "719c6242a3053a5e522059c65fac015313d74ed358ed8b93741ce82d30ded3d2"
+    },
+    {
+      "candidate_id": "w2-649b10b0ca3b372d19c0158e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-649b10b0ca3b372d19c0158e/text_witness",
+      "excerpt_sha256": "cde4d89b5c4c84290b71503538f762879ffe6266c327bc3c61a1e135f5d22374"
+    }
+  ]
+}

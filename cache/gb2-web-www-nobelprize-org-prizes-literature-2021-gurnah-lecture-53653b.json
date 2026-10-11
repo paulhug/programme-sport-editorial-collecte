@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2021-gurnah-lecture-53653b",
+    "url": "https://www.nobelprize.org/prizes/literature/2021/gurnah/lecture/",
+    "title": "Abdulrazak Gurnah — Conférence Nobel de littérature 2021, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:51:58+02:00",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9030"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ae51104c9c24b0f9f77aa41d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ae51104c9c24b0f9f77aa41d/text_witness",
+      "excerpt_sha256": "fb7257afc16ca6a1777334997bc715f5d042cdf6e67720691425007bdf7b43d8"
+    }
+  ]
+}
