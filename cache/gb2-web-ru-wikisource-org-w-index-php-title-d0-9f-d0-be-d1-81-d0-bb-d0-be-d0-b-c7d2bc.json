@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-c7d2bc",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%96%D0%B8%D0%B7%D0%BD%D1%8C%20%E2%80%94%20%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C&oldid=2239111",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Жизнь — Смерть » — ru.wikisource (révision 2239111)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 2239111",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6e2d1523317cf17e6a39fbfc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e2d1523317cf17e6a39fbfc/text_witness",
+      "excerpt_sha256": "ddfa7aaebd81c0aa66dfda5c0cd9e1ce3d0be96ad959299e5e8ba96b64da273e"
+    },
+    {
+      "candidate_id": "w2-2c9fe509f517a02ddf14dbc3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2c9fe509f517a02ddf14dbc3/text_witness",
+      "excerpt_sha256": "d91fafb1056b936b420d6c1a2d281c9cd0d93131de8c504c96b3bfed8570bb95"
+    },
+    {
+      "candidate_id": "w2-1d9a92f9ec48ef05c6d8142c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d9a92f9ec48ef05c6d8142c/text_witness",
+      "excerpt_sha256": "2b003d595bb93d4509ee3f1f79217e0c3077504a2958638e3583131eb6dd66da"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-2c-20przypowie-c5-aeb12f",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%2C%20przypowie%C5%9Bci%20i%20ciekawsze%20zwroty%20j%C4%99zykowe%20ludu%20polskiego%20na%20%C5%9Al%C4%85sku%2C%20w%20ksi%C4%99stwie%20Cieszy%C5%84ski%C3%A9m&oldid=3911006",
+    "title": "Andrzej Cinciała, « Przysłowia, przypowieści i ciekawsze zwroty językowe ludu polskiego na Śląsku » (Cieszyn, 1885) — pl.wikisource (révision 3911006)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 3911006",
+    "rights": "Ouvrage de 1885 ; Cinciała mort en 1898 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e0ab9199024eab05ccfa5c50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e0ab9199024eab05ccfa5c50/text_witness",
+      "excerpt_sha256": "b3231bfd6fb5a10c9f2d6d305238384a98f5040115250c59e68b9eddda030168"
+    },
+    {
+      "candidate_id": "w2-f15494d6409365348afce723",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f15494d6409365348afce723/text_witness",
+      "excerpt_sha256": "428e480d7ecbf1cb21fe2ecc54087ccd25177c955a234d3ec87f185db4f3d244"
+    },
+    {
+      "candidate_id": "w2-1053ba671f4073ddcd80709d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1053ba671f4073ddcd80709d/text_witness",
+      "excerpt_sha256": "f939a8e61f903a5b636ba5d2a7d05fb181093bffc02fb6b7e94c7a24b770725d"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-2b250d",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Stycze%C5%84&oldid=2856999",
+    "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Styczeń » — pl.wikisource (révision 2856999)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 2856999",
+    "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-757a3bba480144d5eea85502",
+      "excerpt_pointer": "data/candidates.jsonl#w2-757a3bba480144d5eea85502/text_witness",
+      "excerpt_sha256": "9f1cfb59350109c0f78fa217b48881fde981097cc000b0ca826fe738d9ccd822"
+    },
+    {
+      "candidate_id": "w2-211f162bfaeba2bb8c985205",
+      "excerpt_pointer": "data/candidates.jsonl#w2-211f162bfaeba2bb8c985205/text_witness",
+      "excerpt_sha256": "2e9ff3c4324245975541a7c4ef15f69293ec1e06f20832b7843aacbf652e25a9"
+    }
+  ]
+}

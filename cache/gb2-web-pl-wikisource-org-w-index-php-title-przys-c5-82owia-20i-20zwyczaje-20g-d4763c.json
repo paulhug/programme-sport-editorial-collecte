@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-d4763c",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Luty&oldid=2857001",
+    "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Luty » — pl.wikisource (révision 2857001)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 2857001",
+    "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-49b9342c286282f3af099533",
+      "excerpt_pointer": "data/candidates.jsonl#w2-49b9342c286282f3af099533/text_witness",
+      "excerpt_sha256": "bdaa4682fbc727a26e934e665221b604d1a6f4cc07bd528dfcf4daec42794c10"
+    },
+    {
+      "candidate_id": "w2-0c6ad4d0dc73de5bb7a24df1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c6ad4d0dc73de5bb7a24df1/text_witness",
+      "excerpt_sha256": "3f9a3c5168432d2fc24e98fff09d1934bee63f71a50a8d4ce1295e96230b7447"
+    }
+  ]
+}

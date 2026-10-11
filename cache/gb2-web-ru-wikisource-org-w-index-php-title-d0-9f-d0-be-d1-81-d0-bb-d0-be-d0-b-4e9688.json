@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-4e9688",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%97%D0%B0%D0%B2%D0%B8%D1%81%D1%82%D1%8C%20%E2%80%94%20%D0%96%D0%B0%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C&oldid=2239179",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Зависть — Жадность » — ru.wikisource (révision 2239179)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 2239179",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eb03c96b5c3cd476c8a2520d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb03c96b5c3cd476c8a2520d/text_witness",
+      "excerpt_sha256": "1fb8e499a3e7848e5e0c072c4d3e493ebd9953e2dff7ef82c647a134a45f1812"
+    },
+    {
+      "candidate_id": "w2-33cd758b1e8878b71fd9d1f6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33cd758b1e8878b71fd9d1f6/text_witness",
+      "excerpt_sha256": "03d68698c5a1614fbd7aaec64868e50aaf4a119486775f010481f2ed4890a294"
+    },
+    {
+      "candidate_id": "w2-972ec666e55a05cd7623ee9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-972ec666e55a05cd7623ee9b/text_witness",
+      "excerpt_sha256": "43652fcacd3842c1973ce9c2085ef68b6b48fcf0233a9815ef410d99d5187a11"
+    }
+  ]
+}

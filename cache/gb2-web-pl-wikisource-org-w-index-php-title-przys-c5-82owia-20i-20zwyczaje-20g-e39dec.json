@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-e39dec",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Kwiecie%C5%84&oldid=2857009",
+    "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Kwiecień » — pl.wikisource (révision 2857009)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 2857009",
+    "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-db70e108c5743602d6a2efc5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-db70e108c5743602d6a2efc5/text_witness",
+      "excerpt_sha256": "a4f953b721749087887fcc81550e1f5065a5032e5f62b052a2fa0501644526d4"
+    },
+    {
+      "candidate_id": "w2-aea7ec353ffc2fc9393579c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aea7ec353ffc2fc9393579c9/text_witness",
+      "excerpt_sha256": "436ae4110e5405c8e20d89bb0a1fa3b6914313802a13a7a11c09d37d04506521"
+    }
+  ]
+}

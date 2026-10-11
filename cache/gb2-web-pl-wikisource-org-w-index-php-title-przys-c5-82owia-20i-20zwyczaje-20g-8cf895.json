@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-8cf895",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Listopad&oldid=2857022",
+    "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Listopad » — pl.wikisource (révision 2857022)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 2857022",
+    "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-126eb22abb8ed53a2a7d1300",
+      "excerpt_pointer": "data/candidates.jsonl#w2-126eb22abb8ed53a2a7d1300/text_witness",
+      "excerpt_sha256": "3d37d427ecabc435ebe043ffecc1ac90191760c45b557d36cad0fe1a04f5de24"
+    },
+    {
+      "candidate_id": "w2-a782c04e1827e242c8e88122",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a782c04e1827e242c8e88122/text_witness",
+      "excerpt_sha256": "47e25d2e2db95ce6dcfe5dea425b86166b2d57765a0685d95bf6f57c2ad4bc1b"
+    }
+  ]
+}

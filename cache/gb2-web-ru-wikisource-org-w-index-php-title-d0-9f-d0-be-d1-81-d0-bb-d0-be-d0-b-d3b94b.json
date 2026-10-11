@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-d3b94b",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%93%D0%BE%D1%81%D1%82%D1%8C%20%E2%80%94%20%D0%A5%D0%BB%D0%B5%D0%B1%D0%BE%D1%81%D0%BE%D0%BB%D1%8C%D1%81%D1%82%D0%B2%D0%BE&oldid=2239098",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Гость — Хлебосольство » — ru.wikisource (révision 2239098)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 2239098",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bc9392a1692cab0f9379d6a2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bc9392a1692cab0f9379d6a2/text_witness",
+      "excerpt_sha256": "20b7c8bce68f16a8ffbb37ae96cb71689c6573f2bcd8674fa8a850257a6b3bdc"
+    },
+    {
+      "candidate_id": "w2-7e19e19513ac34096f64c3af",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e19e19513ac34096f64c3af/text_witness",
+      "excerpt_sha256": "f556bbde3794add3f8a7b7a50a5b3e89a291a1fa063981752f90b860bbc83c67"
+    },
+    {
+      "candidate_id": "w2-90929c0ea08818a8d3fb4144",
+      "excerpt_pointer": "data/candidates.jsonl#w2-90929c0ea08818a8d3fb4144/text_witness",
+      "excerpt_sha256": "676339c15fd41d690fcb06c29ff804ce65a97bc79c1562dc85a4d1b6b934ce9c"
+    }
+  ]
+}

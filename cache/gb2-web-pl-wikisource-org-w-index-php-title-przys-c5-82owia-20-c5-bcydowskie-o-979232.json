@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20-c5-bcydowskie-o-979232",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20%C5%BCydowskie&oldid=3234749",
+    "title": "Samuel Adalberg, « Przysłowia żydowskie » (tiré à part de Wisła, t. IV, Varsovie, 1890) — pl.wikisource (révision 3234749)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 3234749",
+    "rights": "Publication de 1890 ; Adalberg mort en 1939 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-967dfe754a90e9fa7b9c6074",
+      "excerpt_pointer": "data/candidates.jsonl#w2-967dfe754a90e9fa7b9c6074/text_witness",
+      "excerpt_sha256": "c7782cc34e105f6e2eee6a89b4793f738b6ea07df8819676901d6f10b45366b8"
+    },
+    {
+      "candidate_id": "w2-3014c0ea9ffebee51fec8e8c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3014c0ea9ffebee51fec8e8c/text_witness",
+      "excerpt_sha256": "4e6593f5fd64df88915fb914f0683cee5b356a4030bb3624d57ff46c1d00e398"
+    },
+    {
+      "candidate_id": "w2-c271ec21d900b4b8a45df355",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c271ec21d900b4b8a45df355/text_witness",
+      "excerpt_sha256": "1e3ebf715e8811103232d853951bccd3bf2922e0e06db1b273d2fd91a59137b2"
+    }
+  ]
+}

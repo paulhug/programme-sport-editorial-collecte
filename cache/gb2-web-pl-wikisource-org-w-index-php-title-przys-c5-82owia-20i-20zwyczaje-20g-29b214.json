@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-przys-c5-82owia-20i-20zwyczaje-20g-29b214",
+    "url": "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Maj&oldid=2857010",
+    "title": "Józef Ignacy Kraszewski, « Przysłowia i zwyczaje gospodarskie », Kalendarz Gospodarski na rok 1870, mois « Maj » — pl.wikisource (révision 2857010)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 2857010",
+    "rights": "Calendrier de 1870 ; Kraszewski mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e2fab94a9d433a2296f01529",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e2fab94a9d433a2296f01529/text_witness",
+      "excerpt_sha256": "e9446aeb5b687bbf6569a45128dbe62734347dca11e1162b75dd6fdc63c5515b"
+    },
+    {
+      "candidate_id": "w2-afb5f03a31a66a7e5e77189e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-afb5f03a31a66a7e5e77189e/text_witness",
+      "excerpt_sha256": "10ecd3616d0cfec3e51435166f2524d9cfcfbd476c04db7ad28e094d246ed58f"
+    }
+  ]
+}

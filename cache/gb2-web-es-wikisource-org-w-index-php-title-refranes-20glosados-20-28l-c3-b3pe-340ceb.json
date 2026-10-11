@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-refranes-20glosados-20-28l-c3-b3pe-340ceb",
+    "url": "https://es.wikisource.org/w/index.php?title=Refranes%20glosados%20%28L%C3%B3pez%20de%20Mendoza%29&oldid=1549904",
+    "title": "« Refranes glosados » attribués à Íñigo López de Mendoza, édition de 1541 reproduite par J. M. Sbarbi, El Refranero general español — es.wikisource (révision 1549904)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:39:15Z",
+    "revision": "oldid 1549904",
+    "rights": "Texte du XVIe siècle, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9023"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8ac2fcf1562d18319d1a46f8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ac2fcf1562d18319d1a46f8/text_witness",
+      "excerpt_sha256": "b50a7bfae550da41bbfd4f397e47c6c3705042c2ebe0940fa13ae7db1bcd9064"
+    },
+    {
+      "candidate_id": "w2-974d377a39fbb2f0d254fa6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-974d377a39fbb2f0d254fa6b/text_witness",
+      "excerpt_sha256": "366731ead7b22867f5ce412bfebcf95d64fa7d075660d900ffe0b160a7de4285"
+    },
+    {
+      "candidate_id": "w2-8fbd355a5d9f6ffaae176d98",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8fbd355a5d9f6ffaae176d98/text_witness",
+      "excerpt_sha256": "14bc5383e03f1f9468f9285954518ff62752e5e8b84bae6d445f410f8082dc1f"
+    },
+    {
+      "candidate_id": "w2-458f3e876954402417d38934",
+      "excerpt_pointer": "data/candidates.jsonl#w2-458f3e876954402417d38934/text_witness",
+      "excerpt_sha256": "5002ef3a623299943967bcf782165560971aa1e2bdcecad59863667907fc1f9f"
+    }
+  ]
+}
