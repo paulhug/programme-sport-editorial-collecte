@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-b26006",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Wino%20i%20woda&oldid=3247759",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wino i woda » — pl.wikisource (révision 3247759)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247759",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-076e2fed888f27cab255ea7b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-076e2fed888f27cab255ea7b/text_witness",
+      "excerpt_sha256": "28430df04b5959eacf5ceefa9d0a7c716c0537eab74aaf4d9f517f8f09cafb8c"
+    }
+  ]
+}

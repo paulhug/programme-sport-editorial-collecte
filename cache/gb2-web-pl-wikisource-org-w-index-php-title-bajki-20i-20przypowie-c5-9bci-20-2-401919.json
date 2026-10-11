@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-401919",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Kruk%20i%20lis&oldid=3247663",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Kruk i lis » — pl.wikisource (révision 3247663)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247663",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9b7acd7033a7e3ab61c7bd6d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b7acd7033a7e3ab61c7bd6d/text_witness",
+      "excerpt_sha256": "8d183f90d76e7c437de295d025ac9e6ac15c927ff2216b6200953380257293af"
+    }
+  ]
+}

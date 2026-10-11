@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-1157fb",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Dwa%20%C5%BC%C3%B3%C5%82wie&oldid=3247626",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Dwa żółwie » — pl.wikisource (révision 3247626)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247626",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b7ced0cfa45a9bbb55afb5f6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b7ced0cfa45a9bbb55afb5f6/text_witness",
+      "excerpt_sha256": "4060ede5c1d2ebca9e8019186e3a1302c298b1b304f0dea38a751abbaf6ee9e5"
+    },
+    {
+      "candidate_id": "w2-0d71b3f6344241bc5003a25e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d71b3f6344241bc5003a25e/text_witness",
+      "excerpt_sha256": "35822fdc846e315ea9899d1689b94e704fff5f309f286208dcea30f895014f9e"
+    }
+  ]
+}

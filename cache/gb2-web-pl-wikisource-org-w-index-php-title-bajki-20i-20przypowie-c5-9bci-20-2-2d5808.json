@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-2d5808",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Lew%20i%20zwierz%C4%99ta&oldid=3247671",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lew i zwierzęta » — pl.wikisource (révision 3247671)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247671",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fae387061665cfa734d2da81",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fae387061665cfa734d2da81/text_witness",
+      "excerpt_sha256": "bf48b0914ffb8aa7b777e28d97f4aff782d26d74ace07a9bc2bb9504f84ecb56"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-d428f6",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Ka%C5%82amarz%20i%20pi%C3%B3ro&oldid=3247653",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Kałamarz i pióro » — pl.wikisource (révision 3247653)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247653",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f1ef5f80040c3e37bb18fcd3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f1ef5f80040c3e37bb18fcd3/text_witness",
+      "excerpt_sha256": "ed7f6cd14e488c6a6157512c4f3ec4171283f9e3dc0596cca6230ac85de9e7bb"
+    }
+  ]
+}

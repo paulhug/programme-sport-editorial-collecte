@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-2426f6",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Lis%20i%20wilk&oldid=3247675",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lis i wilk » — pl.wikisource (révision 3247675)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247675",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-22699898de0dbeab0f8f26d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22699898de0dbeab0f8f26d3/text_witness",
+      "excerpt_sha256": "b80a633573b353824bc28b6e2b4ded668c65bb8537e6acc8958f98b23bc55cf1"
+    }
+  ]
+}

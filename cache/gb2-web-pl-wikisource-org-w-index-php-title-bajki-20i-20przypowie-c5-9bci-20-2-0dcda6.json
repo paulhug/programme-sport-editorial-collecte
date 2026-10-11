@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-0dcda6",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Groch%20przy%20drodze&oldid=3247642",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Groch przy drodze » — pl.wikisource (révision 3247642)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247642",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f49c94a3476ff9e21c8a942d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f49c94a3476ff9e21c8a942d/text_witness",
+      "excerpt_sha256": "00621fddd56ea11a1de570010fa8a3e96521fc6e83e0113ba980e576b4b52467"
+    }
+  ]
+}

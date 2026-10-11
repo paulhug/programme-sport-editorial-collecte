@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-8ffbd8",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Filozof%20i%20ch%C5%82op&oldid=3247637",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Filozof i chłop » — pl.wikisource (révision 3247637)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247637",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f675957a13a10e23617c98f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f675957a13a10e23617c98f/text_witness",
+      "excerpt_sha256": "95df8f56782bcc0fe3e212f494400a5418be39a2a6442963f04cec389fad7e79"
+    }
+  ]
+}

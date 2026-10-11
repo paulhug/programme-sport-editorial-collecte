@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-eb1d75",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Hipokryt&oldid=3247646",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Hipokryt » — pl.wikisource (révision 3247646)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247646",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-02ec2712146341dab10775c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-02ec2712146341dab10775c5/text_witness",
+      "excerpt_sha256": "7295690e78324bbead32922bebe03266ebc4ab6b10784bc07f472477c45cbef4"
+    }
+  ]
+}

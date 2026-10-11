@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-1596df",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Ksi%C4%99gi&oldid=3247665",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Księgi » — pl.wikisource (révision 3247665)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247665",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-55009423e5e48df99a565d05",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55009423e5e48df99a565d05/text_witness",
+      "excerpt_sha256": "3dbd62e201b8a7f58e34c54c39791acf75d361b5a6aecbe9d9aca05b3fd6ec1b"
+    }
+  ]
+}

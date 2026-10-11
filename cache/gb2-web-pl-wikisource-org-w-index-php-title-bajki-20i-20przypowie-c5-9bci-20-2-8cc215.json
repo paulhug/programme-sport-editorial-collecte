@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-8cc215",
+    "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Wst%C4%99p%20do%20bajek&oldid=3247764",
+    "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wstęp do bajek » — pl.wikisource (révision 3247764)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:37:11+02:00",
+    "revision": "oldid 3247764",
+    "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bab9d99607a7a488240b2acf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bab9d99607a7a488240b2acf/text_witness",
+      "excerpt_sha256": "d3d377341335b79044750c1c573028b1c0406142dad6ed9d3948dee59cb63681"
+    },
+    {
+      "candidate_id": "w2-45d3e0756225e3339fcbc67d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-45d3e0756225e3339fcbc67d/text_witness",
+      "excerpt_sha256": "48a8c4c113031e6eddc3059ee0fb878a6c84c5fcfc2319fc7b028ae15b200684"
+    }
+  ]
+}

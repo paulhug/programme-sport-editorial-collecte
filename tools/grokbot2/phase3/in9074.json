@@ -1,0 +1,804 @@
+{
+ "lot": "9074",
+ "sources": [
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-8cc215",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Wst%C4%99p%20do%20bajek&oldid=3247764",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wstęp do bajek » — pl.wikisource (révision 3247764)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247764",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-401919",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Kruk%20i%20lis&oldid=3247663",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Kruk i lis » — pl.wikisource (révision 3247663)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247663",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-8ffbd8",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Filozof%20i%20ch%C5%82op&oldid=3247637",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Filozof i chłop » — pl.wikisource (révision 3247637)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247637",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-2d5808",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Lew%20i%20zwierz%C4%99ta&oldid=3247671",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lew i zwierzęta » — pl.wikisource (révision 3247671)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247671",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-1157fb",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Dwa%20%C5%BC%C3%B3%C5%82wie&oldid=3247626",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Dwa żółwie » — pl.wikisource (révision 3247626)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247626",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-eb1d75",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Hipokryt&oldid=3247646",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Hipokryt » — pl.wikisource (révision 3247646)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247646",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-2426f6",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Lis%20i%20wilk&oldid=3247675",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lis i wilk » — pl.wikisource (révision 3247675)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247675",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-453dc4",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Ma%C5%82%C5%BCe%C5%84stwo&oldid=3247680",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Małżeństwo » — pl.wikisource (révision 3247680)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247680",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-d428f6",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Ka%C5%82amarz%20i%20pi%C3%B3ro&oldid=3247653",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Kałamarz i pióro » — pl.wikisource (révision 3247653)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247653",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-1596df",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Ksi%C4%99gi&oldid=3247665",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Księgi » — pl.wikisource (révision 3247665)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247665",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-6de133",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Filozof&oldid=3247635",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Filozof » — pl.wikisource (révision 3247635)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247635",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-b26006",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Wino%20i%20woda&oldid=3247759",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wino i woda » — pl.wikisource (révision 3247759)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247759",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  },
+  {
+   "id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-0dcda6",
+   "url": "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Groch%20przy%20drodze&oldid=3247642",
+   "title": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Groch przy drodze » — pl.wikisource (révision 3247642)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:37:11+02:00",
+   "revision": "oldid 3247642",
+   "rights": "Krasicki mort en 1801, édition 1856 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9074"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-8cc215",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wstęp do baje | A cóżto jest za bajka? wszystko to bydź może. Praw",
+   "text_witness": "A cóżto jest za bajka? wszystko to bydź może. Prawda, jednakże ja to między bajki włożę.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Et quelle fable est-ce là ? Tout cela peut être. C’est vrai, et pourtant je le range parmi les fables.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Wstęp do bajek » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "Après une liste : jeune homme tempérant, douanier qui ne vole pas, ministre intègre, poète qui n’invente rien.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wstęp do bajek » — pl.wikisource (révision 3247764)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Vers cités sur deux lignes : saut de vers rendu par un espace.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "IRONIC",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-8cc215",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wstęp do baje | Był nakoniec poeta, co nigdy nie zmyślał.",
+   "text_witness": "Był nakoniec poeta, co nigdy nie zmyślał.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Il y avait enfin un poète qui n’inventait jamais rien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Wstęp do bajek » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wstęp do bajek » — pl.wikisource (révision 3247764)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-401919",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Kruk i lis »  | Ser wypadł, lis go porwał, i kruka zostawił.",
+   "text_witness": "Ser wypadł, lis go porwał, i kruka zostawił.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Le fromage tomba, le renard le saisit, et planta là le corbeau.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Kruk i lis » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Kruk i lis » — pl.wikisource (révision 3247663)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-8ffbd8",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Filozof i chł | Jak lepiej milczeć, niźli gadać nic do rzeczy.",
+   "text_witness": "Jak lepiej milczeć, niźli gadać nic do rzeczy.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Qu’il vaut mieux se taire que parler pour ne rien dire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Filozof i chłop » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "Ce que la pie jacassante enseigne au paysan illettré.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Filozof i chłop » — pl.wikisource (révision 3247637)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "WRY",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-2d5808",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lew i zwierzę | On jadł mięso, kompanom ustępował kości.",
+   "text_witness": "On jadł mięso, kompanom ustępował kości.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Lui mangeait la viande, et cédait les os à ses compagnons.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Lew i zwierzęta » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "La « générosité » du lion envers ses favoris.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lew i zwierzęta » — pl.wikisource (révision 3247671)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "POLITICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-1157fb",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Dwa żółwie »  | Pierwej, niżeli biegać, nauczcie się chodzić.",
+   "text_witness": "Pierwej, niżeli biegać, nauczcie się chodzić.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Avant de courir, apprenez à marcher.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Dwa żółwie » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "L’hirondelle aux deux tortues engagées dans une course.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Dwa żółwie » — pl.wikisource (révision 3247626)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-1157fb",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Dwa żółwie »  | Spektatorowie poszli, sędziowie zasnęli.",
+   "text_witness": "Spektatorowie poszli, sędziowie zasnęli.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Les spectateurs s’en allèrent, les juges s’endormirent.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Dwa żółwie » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Dwa żółwie » — pl.wikisource (révision 3247626)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "FUNNY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-eb1d75",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Hipokryt » —  | Mniej szkodzi impet jawny, niźli złość ukryta.",
+   "text_witness": "Mniej szkodzi impet jawny, niźli złość ukryta.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "L’emportement déclaré nuit moins que la méchanceté cachée.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Hipokryt » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Hipokryt » — pl.wikisource (révision 3247646)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-2426f6",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lis i wilk »  | Kto nikomu nie wierzył, nikt temu nie wierzy.",
+   "text_witness": "Kto nikomu nie wierzył, nikt temu nie wierzy.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Qui ne s’est fié à personne, personne ne se fie à lui.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Lis i wilk » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Lis i wilk » — pl.wikisource (révision 3247675)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-453dc4",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Małżeństwo »  | To szkoda, że mąż umarł w tydzień po weselu!",
+   "text_witness": "To szkoda, że mąż umarł w tydzień po weselu!",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Dommage que le mari soit mort une semaine après les noces !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Małżeństwo » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "Chute d’une fable louant un mariage parfaitement heureux.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Małżeństwo » — pl.wikisource (révision 3247680)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "DARK",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-d428f6",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Kałamarz i pi | Wieleż takich na świecie piór i kałamarzów!",
+   "text_witness": "Wieleż takich na świecie piór i kałamarzów!",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Combien de plumes et d’encriers de cette sorte en ce monde !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Kałamarz i pióro » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "L’encrier et la plume se disputent la paternité du livre ; l’auteur en rit.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Kałamarz i pióro » — pl.wikisource (révision 3247653)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-1596df",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Księgi » — pl | On zmyśla to, co będzie; ty zmyślasz, co było.",
+   "text_witness": "On zmyśla to, co będzie; ty zmyślasz, co było.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Lui invente ce qui sera ; toi, tu inventes ce qui a été.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Księgi » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "Le bibliothécaire à la chronique, vexée d’être rangée à côté de l’almanach.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Księgi » — pl.wikisource (révision 3247665)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-6de133",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Filozof » — p | Nie tylko w pana boga, i w upiory wierzył.",
+   "text_witness": "Nie tylko w pana boga, i w upiory wierzył.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Non seulement il crut au bon Dieu, mais aussi aux revenants.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Filozof » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "Le philosophe incrédule, une fois tombé malade.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Filozof » — pl.wikisource (révision 3247635)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-b26006",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wino i woda » | Ja panom, a ty chłopom jesteś ku wygodzie.",
+   "text_witness": "Ja panom, a ty chłopom jesteś ku wygodzie.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "Moi, je sers aux seigneurs, et toi aux paysans.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Wino i woda » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "Le vin parlant à l’eau.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Wino i woda » — pl.wikisource (révision 3247759)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "POLITICAL",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pl-wikisource-org-w-index-php-title-bajki-20i-20przypowie-c5-9bci-20-2-0dcda6",
+   "locator": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Groch przy dr | Drugiego roku wszystek groch posiał za żytem.",
+   "text_witness": "Drugiego roku wszystek groch posiał za żytem.",
+   "witness_language": "pl",
+   "original_language": "pl",
+   "witness_is_original": true,
+   "translation_fr": "L’année suivante, il sema tout son pois derrière le seigle.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ignacy Krasicki",
+   "character": null,
+   "work": {
+    "title": "Bajki i przypowieści, fable « Groch przy drodze » (éd. K. J. Turowski, Biblioteka Polska, Sanok, 1856)",
+    "year": 1779,
+    "medium": "fable"
+   },
+   "context_fr": "Le paysan dont les passants avaient mangé les pois semés au bord du chemin.",
+   "reference": "Ignacy Krasicki, « Bajki i przypowieści (1856)/Groch przy drodze » — pl.wikisource (révision 3247642)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pl.wikisource de l’édition de Sanok (1856), liée au fac-similé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Date : recueil publié en 1779 ; texte suivant l’édition de 1856 (graphie de cette édition).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "POLOGNE",
+    "HUMOUR",
+    "FABLE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
