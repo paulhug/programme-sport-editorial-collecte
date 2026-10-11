@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-2dc865",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Economia%20domestica&oldid=3749508",
+    "title": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Economia domestica » — it.wikisource (révision 3749508)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:35:02+02:00",
+    "revision": "oldid 3749508",
+    "rights": "Recueil publié en 1875 ; Tiraboschi mort en 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9072"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-69b73a98cc3d53573467259e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69b73a98cc3d53573467259e/text_witness",
+      "excerpt_sha256": "613557d267809d248290a6c32feeeaf9937e83d4d6525764610721fa71adcf3a"
+    },
+    {
+      "candidate_id": "w2-d32354b18f4982a65d689ef6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d32354b18f4982a65d689ef6/text_witness",
+      "excerpt_sha256": "1256a1cc3c5721d4c065dcc5de3f611f06356e27f063d5ab0fc47b2a0733c2b3"
+    }
+  ]
+}

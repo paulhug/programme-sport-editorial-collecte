@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-aa2e6a",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Famiglia&oldid=3823965",
+    "title": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Famiglia » — it.wikisource (révision 3823965)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:35:02+02:00",
+    "revision": "oldid 3823965",
+    "rights": "Recueil publié en 1875 ; Tiraboschi mort en 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9072"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f11b8b195398fc433a4fcfcb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f11b8b195398fc433a4fcfcb/text_witness",
+      "excerpt_sha256": "01e2fca54aa7bc5cc73344652cfcf5b29c3fc0ae0af9066653056bc4b0c244d5"
+    },
+    {
+      "candidate_id": "w2-942d95c0f44050965ecec575",
+      "excerpt_pointer": "data/candidates.jsonl#w2-942d95c0f44050965ecec575/text_witness",
+      "excerpt_sha256": "037191901efe299e255f900c1b4ed4f1ebdb23fb4affb51cf84bb0b57d141473"
+    },
+    {
+      "candidate_id": "w2-f6a2669255856a5869bef723",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f6a2669255856a5869bef723/text_witness",
+      "excerpt_sha256": "cbacfd7d28412a002d18644b7235e7aa81703ae71eb3aa6fb0b30b0bf234ab18"
+    }
+  ]
+}

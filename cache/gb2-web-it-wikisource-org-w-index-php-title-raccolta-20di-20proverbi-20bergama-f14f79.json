@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-f14f79",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Ira%2C%20collera&oldid=3749527",
+    "title": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Ira, collera » — it.wikisource (révision 3749527)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:35:02+02:00",
+    "revision": "oldid 3749527",
+    "rights": "Recueil publié en 1875 ; Tiraboschi mort en 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9072"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fbef0a7489266bffbb4d5f60",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fbef0a7489266bffbb4d5f60/text_witness",
+      "excerpt_sha256": "4dd655e5dcc60949dccff58b7fbd6f021de47d00eafe5df8c3138f1071341c95"
+    },
+    {
+      "candidate_id": "w2-4576e8a1ea66fb95c4e39628",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4576e8a1ea66fb95c4e39628/text_witness",
+      "excerpt_sha256": "5bd7832fcbc1e0ee640fe9a05a8e868b6d8ad640ed4a25fdcd1f8b4a5c9b2eca"
+    }
+  ]
+}

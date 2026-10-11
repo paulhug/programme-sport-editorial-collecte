@@ -1,0 +1,340 @@
+{
+ "lot": "9072",
+ "sources": [
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-f14f79",
+   "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Ira%2C%20collera&oldid=3749527",
+   "title": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Ira, collera » — it.wikisource (révision 3749527)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:35:02+02:00",
+   "revision": "oldid 3749527",
+   "rights": "Recueil publié en 1875 ; Tiraboschi mort en 1883 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9072"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-aa2e6a",
+   "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Famiglia&oldid=3823965",
+   "title": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Famiglia » — it.wikisource (révision 3823965)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:35:02+02:00",
+   "revision": "oldid 3823965",
+   "rights": "Recueil publié en 1875 ; Tiraboschi mort en 1883 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9072"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-2dc865",
+   "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Economia%20domestica&oldid=3749508",
+   "title": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Economia domestica » — it.wikisource (révision 3749508)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:35:02+02:00",
+   "revision": "oldid 3749508",
+   "rights": "Recueil publié en 1875 ; Tiraboschi mort en 1883 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9072"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-f14f79",
+   "locator": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi | La rabia de la sira sàlvela per la matina",
+   "text_witness": "La rabia de la sira sàlvela per la matina",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "La colère du soir, garde-la pour le matin",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe bergamasque, A. Tiraboschi, Raccolta di proverbi bergamaschi (Bergame, 1875), section « Ira, collera »",
+    "year": 1875,
+    "medium": "proverbe"
+   },
+   "context_fr": "Équivalent italien donné par Tiraboschi : « La collera della sera va serbata alla mattina ».",
+   "reference": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Ira, collera » — it.wikisource (révision 3749527)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource liée au fac-similé (texte « completo, ma ancora da rileggere » : non relu par les contributeurs) ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Dialecte bergamasque (lombard oriental) dans la graphie de Tiraboschi ; codé « it » faute de code dialectal dans les conventions du lot.",
+    "Transcription Wikisource non relue (SAL 75 %).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "ITALIE",
+    "LOMBARDIE",
+    "DIALECTE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-f14f79",
+   "locator": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi | Quando ’l gós l’è pié, bisogna che l’isćiòpe",
+   "text_witness": "Quando ’l gós l’è pié, bisogna che l’isćiòpe",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Quand le gosier est plein, il faut qu’il éclate",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe bergamasque, A. Tiraboschi, Raccolta di proverbi bergamaschi (Bergame, 1875), section « Ira, collera »",
+    "year": 1875,
+    "medium": "proverbe"
+   },
+   "context_fr": "Équivalent italien donné par Tiraboschi : « Quando il gozzo è pieno, bisogna che scoppii ».",
+   "reference": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Ira, collera » — it.wikisource (révision 3749527)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource liée au fac-similé (texte « completo, ma ancora da rileggere » : non relu par les contributeurs) ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Dialecte bergamasque (lombard oriental) dans la graphie de Tiraboschi ; codé « it » faute de code dialectal dans les conventions du lot.",
+    "Transcription Wikisource non relue (SAL 75 %).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "ITALIE",
+    "LOMBARDIE",
+    "DIALECTE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-aa2e6a",
+   "locator": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi | I sćèć i è compàgn di póe; i mangia töć i momènć",
+   "text_witness": "I sćèć i è compàgn di póe; i mangia töć i momènć",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Les gamins sont comme les poulets : ils mangent à tout moment",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe bergamasque, A. Tiraboschi, Raccolta di proverbi bergamaschi (Bergame, 1875), section « Famiglia »",
+    "year": 1875,
+    "medium": "proverbe"
+   },
+   "context_fr": "Équivalent italien donné par Tiraboschi : « i ragazzi sono come i polli; mangiano ad ogni momento ».",
+   "reference": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Famiglia » — it.wikisource (révision 3823965)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource liée au fac-similé (texte « completo, ma ancora da rileggere » : non relu par les contributeurs) ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Dialecte bergamasque (lombard oriental) dans la graphie de Tiraboschi ; codé « it » faute de code dialectal dans les conventions du lot.",
+    "Transcription Wikisource non relue (SAL 75 %).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "ITALIE",
+    "LOMBARDIE",
+    "DIALECTE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-aa2e6a",
+   "locator": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi | Chi gh’à madrégna, gh’à padrégn",
+   "text_witness": "Chi gh’à madrégna, gh’à padrégn",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Qui a une marâtre a un parâtre",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe bergamasque, A. Tiraboschi, Raccolta di proverbi bergamaschi (Bergame, 1875), section « Famiglia »",
+    "year": 1875,
+    "medium": "proverbe"
+   },
+   "context_fr": "Équivalent italien donné par Tiraboschi : « Chi ha matrigna, ha patrigno ».",
+   "reference": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Famiglia » — it.wikisource (révision 3823965)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource liée au fac-similé (texte « completo, ma ancora da rileggere » : non relu par les contributeurs) ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Dialecte bergamasque (lombard oriental) dans la graphie de Tiraboschi ; codé « it » faute de code dialectal dans les conventions du lot.",
+    "Transcription Wikisource non relue (SAL 75 %).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "ITALIE",
+    "LOMBARDIE",
+    "DIALECTE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-aa2e6a",
+   "locator": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi | Dés fiöi no manté miga ü pader",
+   "text_witness": "Dés fiöi no manté miga ü pader",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Dix enfants ne nourrissent pas un père",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe bergamasque, A. Tiraboschi, Raccolta di proverbi bergamaschi (Bergame, 1875), section « Famiglia »",
+    "year": 1875,
+    "medium": "proverbe"
+   },
+   "context_fr": "Équivalent italien donné par Tiraboschi : « Dieci figli non mantengono un padre ».",
+   "reference": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Famiglia » — it.wikisource (révision 3823965)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource liée au fac-similé (texte « completo, ma ancora da rileggere » : non relu par les contributeurs) ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Dialecte bergamasque (lombard oriental) dans la graphie de Tiraboschi ; codé « it » faute de code dialectal dans les conventions du lot.",
+    "Transcription Wikisource non relue (SAL 75 %).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "ITALIE",
+    "LOMBARDIE",
+    "DIALECTE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-2dc865",
+   "locator": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi | Grassa cüsina, magher testamènt",
+   "text_witness": "Grassa cüsina, magher testamènt",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Cuisine grasse, testament maigre",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe bergamasque, A. Tiraboschi, Raccolta di proverbi bergamaschi (Bergame, 1875), section « Economia domestica »",
+    "year": 1875,
+    "medium": "proverbe"
+   },
+   "context_fr": "Équivalent italien donné par Tiraboschi : « Grassa cucina, magro testamento ».",
+   "reference": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Economia domestica » — it.wikisource (révision 3749508)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource liée au fac-similé (texte « completo, ma ancora da rileggere » : non relu par les contributeurs) ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Dialecte bergamasque (lombard oriental) dans la graphie de Tiraboschi ; codé « it » faute de code dialectal dans les conventions du lot.",
+    "Transcription Wikisource non relue (SAL 75 %).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "ITALIE",
+    "LOMBARDIE",
+    "DIALECTE"
+   ],
+   "tones": [
+    "WRY",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-2dc865",
+   "locator": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi | Töte i ròbe i vé a tai, fina i onge d’ pelà l’ ai",
+   "text_witness": "Töte i ròbe i vé a tai, fina i onge d’ pelà l’ ai",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Tout finit par servir, même les ongles pour peler l’ail",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe bergamasque, A. Tiraboschi, Raccolta di proverbi bergamaschi (Bergame, 1875), section « Economia domestica »",
+    "year": 1875,
+    "medium": "proverbe"
+   },
+   "context_fr": "Équivalent italien donné par Tiraboschi : « Tutte le cose vengono a taglio, perfino le unghie per pelar l’aglio ».",
+   "reference": "Antonio Tiraboschi (éd.), « Raccolta di proverbi bergamaschi/Economia domestica » — it.wikisource (révision 3749508)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource liée au fac-similé (texte « completo, ma ancora da rileggere » : non relu par les contributeurs) ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Dialecte bergamasque (lombard oriental) dans la graphie de Tiraboschi ; codé « it » faute de code dialectal dans les conventions du lot.",
+    "Transcription Wikisource non relue (SAL 75 %).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "ITALIE",
+    "LOMBARDIE",
+    "DIALECTE"
+   ],
+   "tones": [
+    "FUNNY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
