@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "efe-maria-galiana-2026",
+    "url": "https://efe.com/cultura/2026-09-15/entrevista-actriz-maria-galiana/",
+    "title": "María Galiana: «Me molesta una barbaridad morirme. No he renunciado a vivir»",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:44:45.080Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn29view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e46ca94433276c36a4da975",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e46ca94433276c36a4da975/text_witness",
+      "excerpt_sha256": "daf70bef4b85d3a89e44aa4ee1756968388ba52fdad3538b29f8204284d97aef"
+    }
+  ]
+}

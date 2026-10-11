@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "efe-tomas-pozzi-2026",
+    "url": "https://efe.com/cultura/2026-07-15/pozzi-defiende-ritos-pueblos-estres-urbano/",
+    "title": "Tomás Pozzi insta a reducir «la velocidad del día a día»",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:44:45.080Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn29view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-154e37304a6392a4925d4e36",
+      "excerpt_pointer": "data/candidates.jsonl#w2-154e37304a6392a4925d4e36/text_witness",
+      "excerpt_sha256": "ed63e6eb6c0194df4c86421d4849f4db56190d4819a6befc6dbd6d4e16f36360"
+    }
+  ]
+}
