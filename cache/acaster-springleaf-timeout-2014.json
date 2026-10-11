@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "acaster-springleaf-timeout-2014",
+    "url": "https://www.timeout.com/london/comedy/james-acaster-interview",
+    "title": "James Acaster (well, Pat Springleaf) interview — Time Out",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:14:35.280386Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1343view0",
+    "note": "16 octobre 2014 ; entretien comique en personnage de Pat Springleaf, lié au spectacle Recognise. Aucune confirmation d’une carrière réelle de policier."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bae6656b850323b280330398",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bae6656b850323b280330398/text_witness",
+      "excerpt_sha256": "ac770a1254be026a24e133fd6799ec124ea9cda526ef8e5f20bea5b7fb7b545b"
+    },
+    {
+      "candidate_id": "w2-52f7ec6ce836fad9082733c2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-52f7ec6ce836fad9082733c2/text_witness",
+      "excerpt_sha256": "caf9fc9271212a8cbbdc725c15876e7505957c421b5e0fdb7baac88e85853523"
+    },
+    {
+      "candidate_id": "w2-395b6a2931b26d5968f492ec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-395b6a2931b26d5968f492ec/text_witness",
+      "excerpt_sha256": "e5bfd1b4d569d4b95e779a2420a1be9a49ca5da12afd30fcbd1e0f66fff98a0b"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pangina-werrrk-2024",
+    "url": "https://werrrk.com/2024/10/16/exclusive-interview-pangina-heals-leading-thai-drag-excellence/",
+    "title": "Pangina Heals: Leading Thai Drag Excellence — WERRRK",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:14:00.858996Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1341view0",
+    "note": "Entretien Kirsty Bright, URL du 16 octobre 2024 ; mise à jour indiquée le 22 octobre 2024. Langue parlée non contrôlée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-56b16fbfa6138a79698050b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-56b16fbfa6138a79698050b3/text_witness",
+      "excerpt_sha256": "b22ca72134133b6226fb8b8c07b3fea5f231e792d54e76f5f4281480eff4f037"
+    },
+    {
+      "candidate_id": "w2-27a3106a1d431b3e01d66c69",
+      "excerpt_pointer": "data/candidates.jsonl#w2-27a3106a1d431b3e01d66c69/text_witness",
+      "excerpt_sha256": "19ba62c3b394efca68986d5f1ca881c283c9264c0e02b7fc8d566bfc40d0529b"
+    }
+  ]
+}

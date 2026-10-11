@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "mpho-tfg-club",
+    "url": "https://tfgmedia.co.za/celeb-news/get-to-know-mr-mpho-popps/",
+    "title": "Get to know Mr Mpho Popps — TFG Media / Club magazine",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:14:02.572513Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1341view2",
+    "note": "Texte de Koketso Mashika, avec mention Text courtesy of Club magazine ; date de publication non visible sur la page consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fd7f2f48439195a4399e00f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fd7f2f48439195a4399e00f3/text_witness",
+      "excerpt_sha256": "fede49623e43e9eabd761d656d28ab53e9ea4b700d2378e6979cd21b0ba9dc28"
+    },
+    {
+      "candidate_id": "w2-884c2a09acc2bc6217fbd279",
+      "excerpt_pointer": "data/candidates.jsonl#w2-884c2a09acc2bc6217fbd279/text_witness",
+      "excerpt_sha256": "f085e825fb9cc8f9637e547d7ec1744dd3f18fce2e5f79f89bcf912b59f1e1c4"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "samin-cherrybombe-rosner",
+    "url": "https://cherrybombe.com/pages/samin-nosrathelen-rosner",
+    "title": "Samin Nosrat / Helen Rosner Transcript — Cherry Bombe",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:15:49.729844Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1347view1",
+    "note": "Transcription publiée par l’organisateur/producteur ; date de l’échange non visible dans le texte consulté. Audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-acd6130fe12df0226f4a62d1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-acd6130fe12df0226f4a62d1/text_witness",
+      "excerpt_sha256": "a55f54dc33aeaed874ad95c07c705995bffb746a9df0ec9f8df282c7b2b97c02"
+    },
+    {
+      "candidate_id": "w2-5c5ca83a0e2b7349cb5ad9f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c5ca83a0e2b7349cb5ad9f3/text_witness",
+      "excerpt_sha256": "68b22964c93b71ea340ad5742c980c8738fc5123a501bb1b1790578033259cc7"
+    }
+  ]
+}

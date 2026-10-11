@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T05:09:52.918300+00:00",
+  "checked_at": "2026-10-11T05:15:51.792731+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2281,
-  "new_candidates": 1313,
+  "candidates": 2312,
+  "new_candidates": 1344,
   "lots_added": [
     "160",
     "161",
@@ -416,17 +416,32 @@
     "568",
     "569",
     "570",
-    "571"
+    "571",
+    "572",
+    "573",
+    "574",
+    "575",
+    "576",
+    "577",
+    "578",
+    "579",
+    "580",
+    "581",
+    "582",
+    "583",
+    "584",
+    "585",
+    "586"
   ],
-  "next_lot": "572",
-  "opened_text_proofs": 2279,
-  "opened_primary_text_proofs": 1160,
-  "opened_secondary_text_proofs": 1119,
-  "distinct_source_urls": 1039,
+  "next_lot": "587",
+  "opened_text_proofs": 2310,
+  "opened_primary_text_proofs": 1188,
+  "opened_secondary_text_proofs": 1122,
+  "distinct_source_urls": 1054,
   "rejected_duplicates": 47,
   "new_rejected_duplicates": 11,
   "verification_levels": {
-    "opened_text_match": 2279,
+    "opened_text_match": 2310,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -967,6 +982,12 @@
       "retrieval_ref": "turn1311view0",
       "status": "URL non accessible par l’outil",
       "action": "Aucune ingestion ; recherche du titre exact, sans contournement de contrôle d’accès."
+    },
+    {
+      "url": "https://lepolyester.com/entretien-avec-pangina-heals/",
+      "status": "406 Not Acceptable",
+      "retrieval_ref": "turn1341view1",
+      "action": "Source reportée sans reprise ni contournement ; aucun extrait ingéré."
     }
   ],
   "source_decisions": [

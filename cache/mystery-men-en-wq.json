@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "mystery-men-en-wq",
+    "url": "https://en.wikiquote.org/wiki/Mystery_Men",
+    "title": "Mystery Men — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:15:47.992038Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1347view0",
+    "note": "Métadonnées scénario/année également consultées : turn1348view0. Compilation communautaire ; film non visionné."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a7a310376b18ebeef0798276",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a7a310376b18ebeef0798276/text_witness",
+      "excerpt_sha256": "36d43e4351874b1998a471694b81a8eea50b343fa96a2b37490d78adf7b76f7f"
+    },
+    {
+      "candidate_id": "w2-3dcdf4c908c67c52eb22870e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3dcdf4c908c67c52eb22870e/text_witness",
+      "excerpt_sha256": "01c435dd1a672778ad46c2a9aee3f97f66b91efd09f904a7bf52fa29978948fc"
+    },
+    {
+      "candidate_id": "w2-1d1d537a1e4621a6f8e55d15",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d1d537a1e4621a6f8e55d15/text_witness",
+      "excerpt_sha256": "82f77d313b4f175e600099bf8c627aa03949e609527a7379b85b3245d5dc40cb"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "kidjo-erie-2023",
+    "url": "https://www.eriereader.com/article/an-exclusive-interview-with-angelique-kidjo",
+    "title": "An Exclusive Interview with Angelique Kidjo — Erie Reader",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:12:14.826102Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1335view0",
+    "note": "Entretien Zoom avec Erin Phillips publié le 10 avril 2023 ; témoin anglais, langue parlée non contrôlée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-35ae54edd46c873299867115",
+      "excerpt_pointer": "data/candidates.jsonl#w2-35ae54edd46c873299867115/text_witness",
+      "excerpt_sha256": "d92659f6aa1c5239a2824b60aa537608d6a1bc824186f5b7ead6395b5a30bfdc"
+    },
+    {
+      "candidate_id": "w2-197ce0b4b90b818a9c68a1ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-197ce0b4b90b818a9c68a1ac/text_witness",
+      "excerpt_sha256": "5b25fe46e67d980fbe41cc099451d5c9d6fc2c73a0d472cef0b7f7d7b700ee86"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "we-were-dangerous-awardsdaily-2024",
+    "url": "https://www.awardsdaily.com/2024/04/23/we-were-dangerous-an-interview-with-the-creative-team-behind-one-of-sxsws-most-endearing-experiences/",
+    "title": "We Were Dangerous — entretien de l’équipe — Awards Daily",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:13:22.452142Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1339view0",
+    "note": "Entretien Shadan Larki, publié le 23 avril 2024. Les deux fragments viennent des réponses de l’équipe, pas du dialogue du film."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a7795b656d8855bb08d6c6aa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a7795b656d8855bb08d6c6aa/text_witness",
+      "excerpt_sha256": "bbbfbfdbf5e233aa682054fd73c8c60e0c5ff9e86e88cffc3012f705ab7f19fd"
+    },
+    {
+      "candidate_id": "w2-c87fb1cf39a9926168180dae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c87fb1cf39a9926168180dae/text_witness",
+      "excerpt_sha256": "ff6c26a3d7f1551db79697a6cab766750b4f350874dfeae77e445f8570bd56a0"
+    }
+  ]
+}

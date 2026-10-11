@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "chris-browne-mrmedia-2011",
+    "url": "https://mrmedia.com/2011/03/horrible-hagar-cartoonist-chris-browne-is-anything-but-interview/",
+    "title": "Chris Browne — Mr. Media, entretien 769",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:12:16.411018Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1335view1",
+    "note": "Bob Andelman, publication du 20 mars 2011 ; seul l’extrait écrit du podcast est contrôlé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c4613357e6684e2097c30194",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c4613357e6684e2097c30194/text_witness",
+      "excerpt_sha256": "cec2af80cc6425b456251f15a79287468657cc6ff9c2f7c0e23776f85e3ba761"
+    }
+  ]
+}

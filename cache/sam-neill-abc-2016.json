@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "sam-neill-abc-2016",
+    "url": "https://www.abc.net.au/news/2016-05-13/interview:-actor-sam-neill/7414136",
+    "title": "Interview: Actor Sam Neill — ABC 7.30",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:13:00.729212Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1338view0",
+    "note": "Transcription officielle Monique Schafter, 13 mai 2016 ; extraits de films distingués des réponses de l’acteur. Seules ses réponses sont collectées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-300a0589c9f64055d90649ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-300a0589c9f64055d90649ef/text_witness",
+      "excerpt_sha256": "1cf99b298532f20fc79bb7871a18422e6663ed86d546132ef3fba040be90d2d8"
+    },
+    {
+      "candidate_id": "w2-f8b5c7b5008d9a0c216b7009",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f8b5c7b5008d9a0c216b7009/text_witness",
+      "excerpt_sha256": "516886b18fc9a468ed8f0e4707466ee99b43d656838e55b7e01527b64fc0ee90"
+    }
+  ]
+}
