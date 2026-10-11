@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "enwq-ourflag",
+    "url": "https://en.wikiquote.org/wiki/Our_Flag_Means_Death",
+    "title": "Our Flag Means Death — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:13:08.877327Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn954view0",
+    "note": "Deux échanges sans numéro d’épisode ni source de transcription indépendante ; statut de témoin secondaire seulement."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-57f07c849296016f3fde24a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-57f07c849296016f3fde24a1/text_witness",
+      "excerpt_sha256": "84632750b9d129c94766ef4e17f9d23c7f9be3f0e0202696c6e6630003ed36f2"
+    },
+    {
+      "candidate_id": "w2-4c1c6065203122be48775a79",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c1c6065203122be48775a79/text_witness",
+      "excerpt_sha256": "5c31b4668a16b8017f54837963ac9167e14aca8a9369e2ee54da366e063fd4be"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "krdict-nupda62063",
+    "url": "https://krdict.korean.go.kr/fra/dicSearch/SearchView?ParaWordNo=62063&nation=fra",
+    "title": "Dictionnaire de base de la langue coréenne — 눕다, expressions et proverbes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:13:58.389702Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn957view1",
+    "note": "Institut national de la langue coréenne ; attestation lexicographique institutionnelle secondaire pour la tradition orale. Date d’origine et auteur inconnus."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67413062281b10be5ceb8540",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67413062281b10be5ceb8540/text_witness",
+      "excerpt_sha256": "2e3efb707297facfed1f1b94c71ca0b126797edbc211a046d3f1bd1dd7017b8b"
+    },
+    {
+      "candidate_id": "w2-6736f5857c1a8c08f066200a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6736f5857c1a8c08f066200a/text_witness",
+      "excerpt_sha256": "a705c542ccdcdd88914d85f3626789f197b591eb787611a125ec2c28bfc9b064"
+    },
+    {
+      "candidate_id": "w2-bac6ad78190bab51bf33f6e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bac6ad78190bab51bf33f6e1/text_witness",
+      "excerpt_sha256": "3206932d5c4f19afade6c12aa6877562e1489e24cb94f1a1b5b913f3f32ac738"
+    }
+  ]
+}

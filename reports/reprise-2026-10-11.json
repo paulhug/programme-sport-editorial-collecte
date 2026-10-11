@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T02:11:37.830400+00:00",
+  "checked_at": "2026-10-11T02:14:57.461630+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1638,
-  "new_candidates": 670,
+  "candidates": 1648,
+  "new_candidates": 680,
   "lots_added": [
     "160",
     "161",
@@ -157,17 +157,21 @@
     "308",
     "309",
     "310",
-    "311"
+    "311",
+    "312",
+    "313",
+    "314",
+    "315"
   ],
-  "next_lot": "312",
-  "opened_text_proofs": 1636,
-  "opened_primary_text_proofs": 816,
-  "opened_secondary_text_proofs": 820,
-  "distinct_source_urls": 751,
+  "next_lot": "316",
+  "opened_text_proofs": 1646,
+  "opened_primary_text_proofs": 818,
+  "opened_secondary_text_proofs": 828,
+  "distinct_source_urls": 755,
   "rejected_duplicates": 41,
   "new_rejected_duplicates": 5,
   "verification_levels": {
-    "opened_text_match": 1636,
+    "opened_text_match": 1646,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -438,6 +442,18 @@
       "retrieval_ref": "turn940view1",
       "status": "403",
       "note": "Entretien non ingéré, aucune tentative de contournement."
+    },
+    {
+      "url": "https://krdict.korean.go.kr/eng/dicSearch/SearchView?ParaWordNo=74128&nation=eng",
+      "retrieval_ref": "turn957view0",
+      "status": "tool_inaccessible",
+      "note": "Entrée tigre non consultable ; aucune ingestion ni tentative de contournement. Autre entrée indépendante 눕다 consultée en français."
+    },
+    {
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000074823_fre",
+      "retrieval_ref": "turn962view0",
+      "status": "empty_page",
+      "note": "Notice liée au numéro humour d’avril 1976 ; aucun texte PDF acquis, pas ingestion."
     }
   ],
   "source_decisions": [

@@ -5503,5 +5503,35 @@
       "0906fde51843af59b364e36ad3bfcbea6bb1dc077df036fb8440e5f48aafd359",
       "923978e0fce2489739100b9d0406b6d8b1104877fa9683dadfb524b69913c01d"
     ]
+  },
+  "enwq-ourflag": {
+    "quoted_words": 18,
+    "processed": [
+      "206358373f998410063d6d5db4c290d9d2b151c73bf17a931578288e27b94f34",
+      "3a9005a93e51495f25916564733f4858917b23b72eb17abc7ba90097be293ac1"
+    ]
+  },
+  "enwq-daria4": {
+    "quoted_words": 23,
+    "processed": [
+      "0e65950ae08c382c6fa31e8698ede926b22623e84df809732387d2094454401b",
+      "3918907253c7d8452659062110ad69f2401dd8ed55acbd1b0195aab67bc2573e",
+      "ac7b5ef5d11d61419c729f7014cbe213d12b7597a5d3a609e1584980edb7f1d0"
+    ]
+  },
+  "krdict-nupda62063": {
+    "quoted_words": 12,
+    "processed": [
+      "ab7bfd375618601260d263340553e0e9d5a007445a44ecf97a4a4c60ff96c828",
+      "8da862ec8444ba7bdff9c7d10bbdfc69cd60e1baee33eeef16dd2314fbe5de5f",
+      "c7418d8e4be5ea8ac99a76aeca0d6ee86fc7bb435e0caa81d32d571d8d178fbe"
+    ]
+  },
+  "planet-helge2007": {
+    "quoted_words": 19,
+    "processed": [
+      "bb618936716a686d0473f45cb2754f6b7e3ce3dd5e289d5b3ae82f5ec1439f7b",
+      "88501054963e730ac57a6af8bd8dfcd62993a28f90ef966452843dd23108ca0e"
+    ]
   }
 }

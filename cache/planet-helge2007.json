@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "planet-helge2007",
+    "url": "https://www.planet-interview.de/interviews/helge-schneider/34293/",
+    "title": "Helge Schneider — entretien Martin Höche, Planet Interview",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:14:34.482268Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn961view0",
+    "note": "Entretien du 11 janvier 2007 à propos du film Mein Führer ; extraits distincts du dialogue filmé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9d102982cd0cf14b63ad3980",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d102982cd0cf14b63ad3980/text_witness",
+      "excerpt_sha256": "99d577e092da69f3585b88bc078573609d89b0aaf6eb4c8d7f2c991984839a98"
+    },
+    {
+      "candidate_id": "w2-965b5fc37c8de5f16dac9701",
+      "excerpt_pointer": "data/candidates.jsonl#w2-965b5fc37c8de5f16dac9701/text_witness",
+      "excerpt_sha256": "bcbfb8fec415352624a71c7d0801c170056696bd1b83aed786e52b6e99154013"
+    }
+  ]
+}
