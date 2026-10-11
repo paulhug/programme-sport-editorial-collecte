@@ -140,3 +140,16 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
   - le japonais avec furigana (balises ruby) ne s’apparie pas : éviter ces passages.
 - Pistes restantes : autres chapitres de Kalîla wa Dimna, Max Havelaar, Il Principe, Gracián (151-175, 201-300), Candide, Lettres persanes et Sévigné (volumes 4 à 14) ; livres VIII et suivants de Sénèque, livres III, IV et VI à XII de Martial ; Mo Yan et Han Kang (PDF en langue originale, Nobel), Gao (PDF chinois), Oe (PDF japonais), Soljenitsyne (PDF russe).
 - Reprise exacte : **lot suivant = 9038**. Procédure inchangée. Pour le dédoublonnage Grok classique : `sed 's#^R=.*#R="/tmp/gc.jsonl"#' tools/grokbot2/dedup.py > /tmp/dedupgc.py`.
+
+## Phase 3 — checkpoint 6 (lots 9038-9040, 12/10/2026)
+
+- HEAD de départ vérifié : `9e7b08c00b0cf1c3b112a2fb1e8a892a86bec6d3`.
+- Lots ajoutés (acceptées / soumises à l’outil) :
+  - 9038 (13/13) : Sénèque livres VIII-X, Martial III-IV, Machiavel (chap. III, VI, XXIII), Candide (chap. 3, 22) ;
+  - 9039 (9/14) : Gogol, *Le Révizor* (éd. académique 1951), Griboïedov, Molière (*L’Avare*, *Le Misanthrope*), discours de Gettysburg (copie Bliss, « validated »), Darwin 1859 ; 5 doublons officiels (Gogol « Чему смеетесь », Molière « manger pour vivre », Lincoln, Darwin x2) ; 2 doublons internes écartés avant ingestion (Griboïedov, déjà en C dans la phase 1 : candidats à reclasser A avec cette source) ;
+  - 9040 (14/14) : Gogol actes II et IV (répliques moins connues), Molière *L’Avare* I, Gracián 151-250.
+- Bilan : 36 acceptées, toutes A (transcriptions Wikisource figées par `oldid`, fac-similé non contrôlé), 0 en revue des droits. Écartées avant ingestion : 6 pour le budget de 25 mots par URL, 2 passages non appariés (tiret typographique, mauvais chapitre), 1 pour source déjà utilisée (Max Havelaar, chap. 1 : budget et manifeste figés).
+- Corpus Grok Bot 2 (9001-9040) : 1 062 (A 921, B 29, C 109, D 1, E 2). Statuts : prête 602, revue droits 348, revue vérification 109, exclue 3. Phase 3 nouvelles acceptées : environ 791.
+- Leçons : les citations célèbres (Lincoln, Darwin, Molière) sont déjà dans l’index officiel ; réutiliser une URL déjà au manifeste fait échouer l’ingestion (« Source changed ») ; les vers numérotés de Wikisource (« 580L’art ») ne s’apparient pas.
+- Pistes : Gogol actes I/III/V (budget restant), Gracián 251-300, Sévigné vol. 4-14, Lettres persanes, Kalîla wa Dimna, PDF Nobel (Gao, Oe, Soljenitsyne, Mo Yan), Origin chap. IV-XIII ; reclasser en A les deux Griboïedov de phase 1 (`w2-f38768e6641f1aec1cf74844`, `w2-e1f6cd35230a752004dd515b`) via la page « Горе от ума (Грибоедов)/Версия 2 ».
+- Reprise exacte : **lot suivant = 9041**. Lancer depuis `/workspace/wq/p2` ; `l9040.py` montre comment réutiliser les constructeurs (`exec` des en-têtes de `l9034.py`, `l9039.py`).

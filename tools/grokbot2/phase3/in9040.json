@@ -1,0 +1,660 @@
+{
+ "lot": "9040",
+ "sources": [
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b5-d0-b2-d0-b8-d0-b7-d0-b-d9a847",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%A0%D0%B5%D0%B2%D0%B8%D0%B7%D0%BE%D1%80%20%28%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C%29/%D0%94%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5%20II&oldid=5634220",
+   "title": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие II » (ПСС АН СССР, t. 4, 1951) — ru.wikisource (révision 5634220)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:04:53+02:00",
+   "revision": "oldid 5634220",
+   "rights": "Gogol mort en 1852 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9040"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b5-d0-b2-d0-b8-d0-b7-d0-b-bb25bc",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%A0%D0%B5%D0%B2%D0%B8%D0%B7%D0%BE%D1%80%20%28%D0%93%D0%BE%D0%B3%D0%BE%D0%BB%D1%8C%29/%D0%94%D0%B5%D0%B9%D1%81%D1%82%D0%B2%D0%B8%D0%B5%20IV&oldid=5644344",
+   "title": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие IV » (ПСС АН СССР, t. 4, 1951) — ru.wikisource (révision 5644344)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:04:53+02:00",
+   "revision": "oldid 5644344",
+   "rights": "Gogol mort en 1852 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9040"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-l-e2-80-99avare-20-28moli-c3-a8re-451b76",
+   "url": "https://fr.wikisource.org/w/index.php?title=L%E2%80%99Avare%20%28Moli%C3%A8re%29/%C3%89dition%20Louandre%2C%201910/Acte%20I&oldid=13025060",
+   "title": "Molière, « L’Avare (Molière)/Édition Louandre, 1910/Acte I » (éd. Louandre 1910) — fr.wikisource (révision 13025060)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:04:53+02:00",
+   "revision": "oldid 13025060",
+   "rights": "Molière mort en 1673, édition 1910 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9040"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-7707b3",
+   "url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo%20manual%20y%20arte%20de%20prudencia/Aforismos%20%28151-175%29&oldid=1285978",
+   "title": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (151-175) » — es.wikisource (révision 1285978)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:04:53+02:00",
+   "revision": "oldid 1285978",
+   "rights": "Gracián mort en 1658 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9040"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-077d6e",
+   "url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo%20manual%20y%20arte%20de%20prudencia/Aforismos%20%28201-225%29&oldid=1285980",
+   "title": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (201-225) » — es.wikisource (révision 1285980)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:04:53+02:00",
+   "revision": "oldid 1285980",
+   "rights": "Gracián mort en 1658 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9040"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-193f55",
+   "url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo%20manual%20y%20arte%20de%20prudencia/Aforismos%20%28226-250%29&oldid=1285981",
+   "title": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (226-250) » — es.wikisource (révision 1285981)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:04:53+02:00",
+   "revision": "oldid 1285981",
+   "rights": "Gracián mort en 1658 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "gb2-p3-9040"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b5-d0-b2-d0-b8-d0-b7-d0-b-d9a847",
+   "locator": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие  | Да зачем же бы мне валяться? Не видал я разве кров",
+   "text_witness": "Да зачем же бы мне валяться? Не видал я разве кровати, что ли?",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Et pourquoi donc je me vautrerais ? Je n’ai jamais vu de lit, peut-être ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Николай Гоголь (Nicolas Gogol)",
+   "character": "Ossip (Осип)",
+   "work": {
+    "title": "Ревизор (Le Révizor), acte II",
+    "year": 1836,
+    "medium": "théâtre"
+   },
+   "context_fr": "Le valet Ossip, accusé par son maître de s’être couché sur le lit.",
+   "reference": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие II » (ПСС АН СССР, t. 4, 1951) — ru.wikisource (révision 5634220)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource d’après l’édition académique (Полное собрание сочинений, АН СССР, t. 4, 1951), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "THEATRE",
+    "HUMOUR",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b5-d0-b2-d0-b8-d0-b7-d0-b-d9a847",
+   "locator": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие  | Несут! несут! несут!",
+   "text_witness": "Несут! несут! несут!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "On apporte ! on apporte ! on apporte !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Николай Гоголь (Nicolas Gogol)",
+   "character": "Khlestakov (Хлестаков)",
+   "work": {
+    "title": "Ревизор (Le Révizor), acte II",
+    "year": 1836,
+    "medium": "théâtre"
+   },
+   "context_fr": "Khlestakov, affamé et sans le sou, voit arriver le repas de l’auberge.",
+   "reference": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие II » (ПСС АН СССР, t. 4, 1951) — ru.wikisource (révision 5634220)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource d’après l’édition académique (Полное собрание сочинений, АН СССР, t. 4, 1951), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "THEATRE",
+    "HUMOUR",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b5-d0-b2-d0-b8-d0-b7-d0-b-d9a847",
+   "locator": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие  | Как, только два блюда?",
+   "text_witness": "Как, только два блюда?",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Comment, seulement deux plats ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Николай Гоголь (Nicolas Gogol)",
+   "character": "Khlestakov (Хлестаков)",
+   "work": {
+    "title": "Ревизор (Le Révizor), acte II",
+    "year": 1836,
+    "medium": "théâtre"
+   },
+   "context_fr": "",
+   "reference": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие II » (ПСС АН СССР, t. 4, 1951) — ru.wikisource (révision 5634220)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource d’après l’édition académique (Полное собрание сочинений, АН СССР, t. 4, 1951), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "THEATRE",
+    "HUMOUR",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b5-d0-b2-d0-b8-d0-b7-d0-b-bb25bc",
+   "locator": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие  | А выгодно, однако же, быть судьею?",
+   "text_witness": "А выгодно, однако же, быть судьею?",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Mais c’est avantageux, tout de même, d’être juge ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Николай Гоголь (Nicolas Gogol)",
+   "character": "Khlestakov (Хлестаков)",
+   "work": {
+    "title": "Ревизор (Le Révizor), acte IV",
+    "year": 1836,
+    "medium": "théâtre"
+   },
+   "context_fr": "",
+   "reference": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие IV » (ПСС АН СССР, t. 4, 1951) — ru.wikisource (révision 5644344)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource d’après l’édition académique (Полное собрание сочинений, АН СССР, t. 4, 1951), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "THEATRE",
+    "HUMOUR",
+    "RUSSIE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b5-d0-b2-d0-b8-d0-b7-d0-b-bb25bc",
+   "locator": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие  | Знаете ли что? дайте их мне взаймы.",
+   "text_witness": "Знаете ли что? дайте их мне взаймы.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Savez-vous quoi ? Prêtez-les-moi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Николай Гоголь (Nicolas Gogol)",
+   "character": "Khlestakov (Хлестаков)",
+   "work": {
+    "title": "Ревизор (Le Révizor), acte IV",
+    "year": 1836,
+    "medium": "théâtre"
+   },
+   "context_fr": "Le juge vient de laisser tomber des billets, que Khlestakov ramasse.",
+   "reference": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие IV » (ПСС АН СССР, t. 4, 1951) — ru.wikisource (révision 5644344)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource d’après l’édition académique (Полное собрание сочинений, АН СССР, t. 4, 1951), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "THEATRE",
+    "HUMOUR",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a0-d0-b5-d0-b2-d0-b8-d0-b7-d0-b-bb25bc",
+   "locator": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие  | присох, теперь совсем присох.",
+   "text_witness": "присох, теперь совсем присох.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "il a séché, maintenant il a tout à fait séché.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Николай Гоголь (Nicolas Gogol)",
+   "character": "Bobtchinski (Бобчинский)",
+   "work": {
+    "title": "Ревизор (Le Révizor), acte IV",
+    "year": 1836,
+    "medium": "théâtre"
+   },
+   "context_fr": "Réponse à Khlestakov, qui s’inquiète du nez de Bobtchinski après sa chute.",
+   "reference": "Николай Гоголь (Nicolas Gogol), « Ревизор (Гоголь)/Действие IV » (ПСС АН СССР, t. 4, 1951) — ru.wikisource (révision 5644344)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource d’après l’édition académique (Полное собрание сочинений, АН СССР, t. 4, 1951), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "THEATRE",
+    "HUMOUR",
+    "RUSSIE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-l-e2-80-99avare-20-28moli-c3-a8re-451b76",
+   "locator": "Molière, « L’Avare (Molière)/Édition Louandre, 1910/Acte I » | Il est vrai ; cela ferme la bouche à tout. Sans do",
+   "text_witness": "Il est vrai ; cela ferme la bouche à tout. Sans dot ! Le moyen de résister à une raison comme celle-là?",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Molière",
+   "character": "Valère",
+   "work": {
+    "title": "L’Avare, acte I",
+    "year": 1668,
+    "medium": "théâtre"
+   },
+   "context_fr": "Valère feint d’approuver Harpagon, qui veut marier sa fille à un vieillard parce qu’il la prend « sans dot ».",
+   "reference": "Molière, « L’Avare (Molière)/Édition Louandre, 1910/Acte I » (éd. Louandre 1910) — fr.wikisource (révision 13025060)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource de l’édition Louandre (Charpentier, 1910) ; fac-similé non contrôlé. Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "THEATRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-7707b3",
+   "locator": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Afori | Saber sufrir necios.",
+   "text_witness": "Saber sufrir necios.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Savoir supporter les sots.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Baltasar Gracián",
+   "character": null,
+   "work": {
+    "title": "Oráculo manual y arte de prudencia",
+    "year": 1647,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (151-175) » — es.wikisource (révision 1285978)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource (texte de 1647, édition imprimée source non indiquée sur la page) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page es.wikisource.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WRY",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-7707b3",
+   "locator": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Afori | Vencer a lo ruin no es victoria, sino rendimiento.",
+   "text_witness": "Vencer a lo ruin no es victoria, sino rendimiento.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Vaincre ce qui est vil n’est pas une victoire, mais une reddition.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Baltasar Gracián",
+   "character": null,
+   "work": {
+    "title": "Oráculo manual y arte de prudencia",
+    "year": 1647,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (151-175) » — es.wikisource (révision 1285978)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource (texte de 1647, édition imprimée source non indiquée sur la page) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page es.wikisource.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-7707b3",
+   "locator": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Afori | Los árboles que no dan fruto, sino hojas, no suele",
+   "text_witness": "Los árboles que no dan fruto, sino hojas, no suelen tener corazón.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Les arbres qui ne donnent pas de fruits, mais seulement des feuilles, n’ont d’ordinaire pas de cœur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Baltasar Gracián",
+   "character": null,
+   "work": {
+    "title": "Oráculo manual y arte de prudencia",
+    "year": 1647,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (151-175) » — es.wikisource (révision 1285978)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource (texte de 1647, édition imprimée source non indiquée sur la page) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page es.wikisource.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-077d6e",
+   "locator": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Afori | Son tontos todos los que lo parecen y la mitad de ",
+   "text_witness": "Son tontos todos los que lo parecen y la mitad de los que no lo parecen.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Sont sots tous ceux qui le paraissent, et la moitié de ceux qui ne le paraissent pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Baltasar Gracián",
+   "character": null,
+   "work": {
+    "title": "Oráculo manual y arte de prudencia",
+    "year": 1647,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (201-225) » — es.wikisource (révision 1285980)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource (texte de 1647, édition imprimée source non indiquée sur la page) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page es.wikisource.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-077d6e",
+   "locator": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Afori | No hacer de una necedad dos.",
+   "text_witness": "No hacer de una necedad dos.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Ne pas faire d’une sottise deux.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Baltasar Gracián",
+   "character": null,
+   "work": {
+    "title": "Oráculo manual y arte de prudencia",
+    "year": 1647,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (201-225) » — es.wikisource (révision 1285980)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource (texte de 1647, édition imprimée source non indiquée sur la page) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page es.wikisource.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-193f55",
+   "locator": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Afori | El ver guisar el manjar más regalado sirve antes d",
+   "text_witness": "El ver guisar el manjar más regalado sirve antes de asco que de apetito.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Voir cuisiner le mets le plus délicat inspire le dégoût plutôt que l’appétit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Baltasar Gracián",
+   "character": null,
+   "work": {
+    "title": "Oráculo manual y arte de prudencia",
+    "year": 1647,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (226-250) » — es.wikisource (révision 1285981)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource (texte de 1647, édition imprimée source non indiquée sur la page) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page es.wikisource.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-193f55",
+   "locator": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Afori | Quiebran muchos el espejo porque les acuerda la fe",
+   "text_witness": "Quiebran muchos el espejo porque les acuerda la fealdad.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Beaucoup brisent le miroir parce qu’il leur rappelle leur laideur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Baltasar Gracián",
+   "character": null,
+   "work": {
+    "title": "Oráculo manual y arte de prudencia",
+    "year": 1647,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (226-250) » — es.wikisource (révision 1285981)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription es.wikisource (texte de 1647, édition imprimée source non indiquée sur la page) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Édition imprimée sous-jacente non identifiée sur la page es.wikisource.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "LITTERATURE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

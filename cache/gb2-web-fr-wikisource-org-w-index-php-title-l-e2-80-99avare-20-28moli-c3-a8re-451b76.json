@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-l-e2-80-99avare-20-28moli-c3-a8re-451b76",
+    "url": "https://fr.wikisource.org/w/index.php?title=L%E2%80%99Avare%20%28Moli%C3%A8re%29/%C3%89dition%20Louandre%2C%201910/Acte%20I&oldid=13025060",
+    "title": "Molière, « L’Avare (Molière)/Édition Louandre, 1910/Acte I » (éd. Louandre 1910) — fr.wikisource (révision 13025060)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:04:53+02:00",
+    "revision": "oldid 13025060",
+    "rights": "Molière mort en 1673, édition 1910 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9040"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fbcf300832bf8fffdce78f4d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fbcf300832bf8fffdce78f4d/text_witness",
+      "excerpt_sha256": "7e4eb3fa6095ccf626b6c68790fd5e6ec5aa2deb3f1e2461ada191baeb6c279d"
+    }
+  ]
+}

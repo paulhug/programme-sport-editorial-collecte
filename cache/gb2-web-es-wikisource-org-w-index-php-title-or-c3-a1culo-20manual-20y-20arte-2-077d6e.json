@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-or-c3-a1culo-20manual-20y-20arte-2-077d6e",
+    "url": "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo%20manual%20y%20arte%20de%20prudencia/Aforismos%20%28201-225%29&oldid=1285980",
+    "title": "Baltasar Gracián, « Oráculo manual y arte de prudencia/Aforismos (201-225) » — es.wikisource (révision 1285980)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:04:53+02:00",
+    "revision": "oldid 1285980",
+    "rights": "Gracián mort en 1658 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9040"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e21ddcfd866342748d0524ab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e21ddcfd866342748d0524ab/text_witness",
+      "excerpt_sha256": "779c19a9f9e52b8558d62d9b6da34ba5a0ab67df1756c5d65765f9721c33cbb5"
+    },
+    {
+      "candidate_id": "w2-0c84bda957f0495a1027d6f1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c84bda957f0495a1027d6f1/text_witness",
+      "excerpt_sha256": "53e6ae9075c3fb3f280fd67896c0419772eeb33887f2b5f9664a1ed7c5b2617e"
+    }
+  ]
+}
