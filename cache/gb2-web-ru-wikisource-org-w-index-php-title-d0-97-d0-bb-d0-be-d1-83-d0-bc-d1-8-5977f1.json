@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-97-d0-bb-d0-be-d1-83-d0-bc-d1-8-5977f1",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%97%D0%BB%D0%BE%D1%83%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5628098",
+    "title": "Антон Чехов (Anton Tchekhov), « Злоумышленник (Чехов) » — ru.wikisource (révision 5628098)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:53+02:00",
+    "revision": "oldid 5628098",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-595a4a8de03607c8e0db914c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-595a4a8de03607c8e0db914c/text_witness",
+      "excerpt_sha256": "c0b602b64f3d838207a6e0743531b5ec0d6b301480ec21622f610ae81f3334e0"
+    },
+    {
+      "candidate_id": "w2-19d345b614d033561620665f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-19d345b614d033561620665f/text_witness",
+      "excerpt_sha256": "588b7d2193eb09aa376af6bede1a4f30a32f9ac90a21aad03b123c8353cd9701"
+    },
+    {
+      "candidate_id": "w2-e00900bdc1d89f37603cfc7e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e00900bdc1d89f37603cfc7e/text_witness",
+      "excerpt_sha256": "5cb771335370bf6678da45d957dbb39383af4f07b2c721f16067e905d9f84915"
+    }
+  ]
+}

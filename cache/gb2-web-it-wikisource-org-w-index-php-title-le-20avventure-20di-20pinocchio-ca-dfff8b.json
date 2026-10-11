@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-dfff8b",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2018&oldid=3720668",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 18 » — it.wikisource (révision 3720668)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:53+02:00",
+    "revision": "oldid 3720668",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2ec4059f852889f3b01913f2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ec4059f852889f3b01913f2/text_witness",
+      "excerpt_sha256": "39ee45272b4e7ce5fcf816a34b431760fd8121616d6ec6bd7199da55c8f69d22"
+    },
+    {
+      "candidate_id": "w2-1ddd23f7a31de1115cda9cd7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ddd23f7a31de1115cda9cd7/text_witness",
+      "excerpt_sha256": "a9d01cde83ce74dd34b6021e9d1aafec7cf099bd1d5ff450858f1ef3fbe43957"
+    }
+  ]
+}

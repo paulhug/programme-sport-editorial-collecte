@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-d890ce",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%201&oldid=3720659",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 1 » — it.wikisource (révision 3720659)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:53+02:00",
+    "revision": "oldid 3720659",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fbbcb4b04e47e8a7ab830f26",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fbbcb4b04e47e8a7ab830f26/text_witness",
+      "excerpt_sha256": "c5580916f9fc597590b1fe7e020db38aab61f3e77cc2259f4f3e28e618c062ac"
+    },
+    {
+      "candidate_id": "w2-3c115337ea1b83bc8b540181",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c115337ea1b83bc8b540181/text_witness",
+      "excerpt_sha256": "740ed15746e1e8fb6283a9085f26ec110c831fa94acd085dc3c435d76bfd3e10"
+    }
+  ]
+}

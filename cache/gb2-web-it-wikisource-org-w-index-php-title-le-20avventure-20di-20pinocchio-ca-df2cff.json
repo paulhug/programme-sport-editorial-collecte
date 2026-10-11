@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-df2cff",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2017&oldid=3720667",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 17 » — it.wikisource (révision 3720667)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:53+02:00",
+    "revision": "oldid 3720667",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e7338ae11b396f4618aa32a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e7338ae11b396f4618aa32a/text_witness",
+      "excerpt_sha256": "1b4e257fb423d44ca748b42bb18188f86d43ab8222a5b6150a622ae1b336f4fa"
+    },
+    {
+      "candidate_id": "w2-9d11d7eb6c32a6087d71c24d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d11d7eb6c32a6087d71c24d/text_witness",
+      "excerpt_sha256": "3f4b32edd2a3e97be60004a718e2f541941de185dbaa7cf7322f13811894b7f3"
+    }
+  ]
+}

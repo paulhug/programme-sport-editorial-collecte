@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-78ad92",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%205&oldid=3720690",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 5 » — it.wikisource (révision 3720690)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:53+02:00",
+    "revision": "oldid 3720690",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4935e08db8299fd206a44ce3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4935e08db8299fd206a44ce3/text_witness",
+      "excerpt_sha256": "b0573553ceb143c1c12bdded5fd9a204845e37003c82eede23ae74e57842aa18"
+    },
+    {
+      "candidate_id": "w2-5c46a6863bc781cf9af9d49a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c46a6863bc781cf9af9d49a/text_witness",
+      "excerpt_sha256": "67b3e3357f18625251880a0275f8e09d9a494efa13eead280cdebd43b9fbe7d9"
+    }
+  ]
+}

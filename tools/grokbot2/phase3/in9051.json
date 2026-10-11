@@ -1,0 +1,802 @@
+{
+ "lot": "9051",
+ "sources": [
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-d890ce",
+   "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%201&oldid=3720659",
+   "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 1 » — it.wikisource (révision 3720659)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:16:53+02:00",
+   "revision": "oldid 3720659",
+   "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-78ad92",
+   "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%205&oldid=3720690",
+   "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 5 » — it.wikisource (révision 3720690)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:16:53+02:00",
+   "revision": "oldid 3720690",
+   "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-df2cff",
+   "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2017&oldid=3720667",
+   "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 17 » — it.wikisource (révision 3720667)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:16:53+02:00",
+   "revision": "oldid 3720667",
+   "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-dfff8b",
+   "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2018&oldid=3720668",
+   "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 18 » — it.wikisource (révision 3720668)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:16:53+02:00",
+   "revision": "oldid 3720668",
+   "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-97-d0-bb-d0-be-d1-83-d0-bc-d1-8-5977f1",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%97%D0%BB%D0%BE%D1%83%D0%BC%D1%8B%D1%88%D0%BB%D0%B5%D0%BD%D0%BD%D0%B8%D0%BA%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5628098",
+   "title": "Антон Чехов (Anton Tchekhov), « Злоумышленник (Чехов) » — ru.wikisource (révision 5628098)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:16:53+02:00",
+   "revision": "oldid 5628098",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9b-d0-be-d1-88-d0-b0-d0-b4-d0-b-aecc17",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9B%D0%BE%D1%88%D0%B0%D0%B4%D0%B8%D0%BD%D0%B0%D1%8F%20%D1%84%D0%B0%D0%BC%D0%B8%D0%BB%D0%B8%D1%8F%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5644354",
+   "title": "Антон Чехов (Anton Tchekhov), « Лошадиная фамилия (Чехов) » — ru.wikisource (révision 5644354)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:16:53+02:00",
+   "revision": "oldid 5644354",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-96-d0-b0-d0-bb-d0-be-d0-b1-d0-b-cbf2b8",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%96%D0%B0%D0%BB%D0%BE%D0%B1%D0%BD%D0%B0%D1%8F%20%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5647256",
+   "title": "Антон Чехов (Anton Tchekhov), « Жалобная книга (Чехов) » — ru.wikisource (révision 5647256)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:16:53+02:00",
+   "revision": "oldid 5647256",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a3-d0-bd-d1-82-d0-b5-d1-80-20-d-088585",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%A3%D0%BD%D1%82%D0%B5%D1%80%20%D0%9F%D1%80%D0%B8%D1%88%D0%B8%D0%B1%D0%B5%D0%B5%D0%B2%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5644360",
+   "title": "Антон Чехов (Anton Tchekhov), « Унтер Пришибеев (Чехов) » — ru.wikisource (révision 5644360)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:16:53+02:00",
+   "revision": "oldid 5644360",
+   "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-d890ce",
+   "locator": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 1 » — it | C’era una volta un pezzo di legno.",
+   "text_witness": "C’era una volta un pezzo di legno.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Il était une fois un morceau de bois.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Carlo Collodi",
+   "character": null,
+   "work": {
+    "title": "Le avventure di Pinocchio (Paggi, Florence, 1883), chapitre 1",
+    "year": 1883,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 1 » — it.wikisource (révision 3720659)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource « riletto e controllato » sur le fac-similé de l’édition 1883 (contrôle effectué par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JEUNESSE",
+    "ITALIE"
+   ],
+   "tones": [
+    "PLAYFUL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-d890ce",
+   "locator": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 1 » — it | Se c’è nascosto qualcuno, tanto peggio per lui.",
+   "text_witness": "Se c’è nascosto qualcuno, tanto peggio per lui.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "S’il y a quelqu’un de caché, tant pis pour lui.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Carlo Collodi",
+   "character": null,
+   "work": {
+    "title": "Le avventure di Pinocchio (Paggi, Florence, 1883), chapitre 1",
+    "year": 1883,
+    "medium": "livre"
+   },
+   "context_fr": "Maître Cerise, avant de frapper la bûche qui parle.",
+   "reference": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 1 » — it.wikisource (révision 3720659)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource « riletto e controllato » sur le fac-similé de l’édition 1883 (contrôle effectué par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JEUNESSE",
+    "ITALIE"
+   ],
+   "tones": [
+    "DARK",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-78ad92",
+   "locator": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 5 » — it | che brutta malattia che è la fame!",
+   "text_witness": "che brutta malattia che è la fame!",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "quelle vilaine maladie que la faim !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Carlo Collodi",
+   "character": null,
+   "work": {
+    "title": "Le avventure di Pinocchio (Paggi, Florence, 1883), chapitre 5",
+    "year": 1883,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 5 » — it.wikisource (révision 3720690)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource « riletto e controllato » sur le fac-similé de l’édition 1883 (contrôle effectué par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JEUNESSE",
+    "ITALIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-78ad92",
+   "locator": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 5 » — it | La gioia del burattino è impossibile descriverla: ",
+   "text_witness": "La gioia del burattino è impossibile descriverla: bisogna sapersela figurare.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "La joie de la marionnette est impossible à décrire : il faut savoir se la figurer.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Carlo Collodi",
+   "character": null,
+   "work": {
+    "title": "Le avventure di Pinocchio (Paggi, Florence, 1883), chapitre 5",
+    "year": 1883,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 5 » — it.wikisource (révision 3720690)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource « riletto e controllato » sur le fac-similé de l’édition 1883 (contrôle effectué par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JEUNESSE",
+    "ITALIE"
+   ],
+   "tones": [
+    "PLAYFUL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-df2cff",
+   "locator": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 17 » — i | Abbiamo più paura delle medicine che del male.",
+   "text_witness": "Abbiamo più paura delle medicine che del male.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Nous avons plus peur des médicaments que de la maladie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Carlo Collodi",
+   "character": null,
+   "work": {
+    "title": "Le avventure di Pinocchio (Paggi, Florence, 1883), chapitre 17",
+    "year": 1883,
+    "medium": "livre"
+   },
+   "context_fr": "Pinocchio à la Fée.",
+   "reference": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 17 » — it.wikisource (révision 3720667)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource « riletto e controllato » sur le fac-similé de l’édition 1883 (contrôle effectué par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JEUNESSE",
+    "ITALIE"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-df2cff",
+   "locator": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 17 » — i | Per questa volta abbiamo fatto il viaggio a ufo.",
+   "text_witness": "Per questa volta abbiamo fatto il viaggio a ufo.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Pour cette fois, nous avons fait le voyage pour rien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Carlo Collodi",
+   "character": null,
+   "work": {
+    "title": "Le avventure di Pinocchio (Paggi, Florence, 1883), chapitre 17",
+    "year": 1883,
+    "medium": "livre"
+   },
+   "context_fr": "Les lapins noirs croque-morts, repartant avec leur cercueil vide.",
+   "reference": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 17 » — it.wikisource (révision 3720667)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource « riletto e controllato » sur le fac-similé de l’édition 1883 (contrôle effectué par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JEUNESSE",
+    "ITALIE"
+   ],
+   "tones": [
+    "DARK",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-dfff8b",
+   "locator": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 18 » — i | Se tutti i gatti ti somigliassero, fortunati i top",
+   "text_witness": "Se tutti i gatti ti somigliassero, fortunati i topi!",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Si tous les chats te ressemblaient, heureuses les souris !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Carlo Collodi",
+   "character": null,
+   "work": {
+    "title": "Le avventure di Pinocchio (Paggi, Florence, 1883), chapitre 18",
+    "year": 1883,
+    "medium": "livre"
+   },
+   "context_fr": "Pinocchio au Chat, qui vient de manger un merle.",
+   "reference": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 18 » — it.wikisource (révision 3720668)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource « riletto e controllato » sur le fac-similé de l’édition 1883 (contrôle effectué par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JEUNESSE",
+    "ITALIE"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-dfff8b",
+   "locator": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 18 » — i | In che mondo siamo condannati a vivere?",
+   "text_witness": "In che mondo siamo condannati a vivere?",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Dans quel monde sommes-nous condamnés à vivre ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Carlo Collodi",
+   "character": null,
+   "work": {
+    "title": "Le avventure di Pinocchio (Paggi, Florence, 1883), chapitre 18",
+    "year": 1883,
+    "medium": "livre"
+   },
+   "context_fr": "Indignation hypocrite du Renard, lui-même voleur.",
+   "reference": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 18 » — it.wikisource (révision 3720668)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource « riletto e controllato » sur le fac-similé de l’édition 1883 (contrôle effectué par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JEUNESSE",
+    "ITALIE"
+   ],
+   "tones": [
+    "IRONIC",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-97-d0-bb-d0-be-d1-83-d0-bc-d1-8-5977f1",
+   "locator": "Антон Чехов (Anton Tchekhov), « Злоумышленник (Чехов) » — ru | Отродясь не врал, а тут вру…",
+   "text_witness": "Отродясь не врал, а тут вру…",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "De ma vie je n’ai menti, et là je mentirais…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Злоумышленник » (1885), texte de l’édition académique (Nauka)",
+    "year": 1885,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Злоумышленник (Чехов) » — ru.wikisource (révision 5628098)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le paysan Denis Grigoriev), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-97-d0-bb-d0-be-d1-83-d0-bc-d1-8-5977f1",
+   "locator": "Антон Чехов (Anton Tchekhov), « Злоумышленник (Чехов) » — ru | Отвинти две-три гайки, вот тебе и крушение!",
+   "text_witness": "Отвинти две-три гайки, вот тебе и крушение!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Dévisse deux ou trois écrous, et te voilà avec un déraillement !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Злоумышленник » (1885), texte de l’édition académique (Nauka)",
+    "year": 1885,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Злоумышленник (Чехов) » — ru.wikisource (révision 5628098)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le juge d’instruction), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-97-d0-bb-d0-be-d1-83-d0-bc-d1-8-5977f1",
+   "locator": "Антон Чехов (Anton Tchekhov), « Злоумышленник (Чехов) » — ru | Мы ведь не всё отвинчиваем…",
+   "text_witness": "Мы ведь не всё отвинчиваем…",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "C’est qu’on ne dévisse pas tout…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Злоумышленник » (1885), texte de l’édition académique (Nauka)",
+    "year": 1885,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Злоумышленник (Чехов) » — ru.wikisource (révision 5628098)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le paysan Denis Grigoriev), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9b-d0-be-d1-88-d0-b0-d0-b4-d0-b-aecc17",
+   "locator": "Антон Чехов (Anton Tchekhov), « Лошадиная фамилия (Чехов) »  | Помню, фамилия лошадиная, а какая — из головы выши",
+   "text_witness": "Помню, фамилия лошадиная, а какая — из головы вышибло…",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Je me souviens que c’est un nom de cheval, mais lequel, ça m’est sorti de la tête…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Лошадиная фамилия » (1885), texte de l’édition académique (Nauka)",
+    "year": 1885,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Лошадиная фамилия (Чехов) » — ru.wikisource (révision 5644354)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (l’intendant Ivan Evseïtch), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9b-d0-be-d1-88-d0-b0-d0-b4-d0-b-aecc17",
+   "locator": "Антон Чехов (Anton Tchekhov), « Лошадиная фамилия (Чехов) »  | Это уж собачья, а не лошадиная.",
+   "text_witness": "Это уж собачья, а не лошадиная.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ça, c’est un nom de chien, pas de cheval.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Лошадиная фамилия » (1885), texte de l’édition académique (Nauka)",
+    "year": 1885,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Лошадиная фамилия (Чехов) » — ru.wikisource (révision 5644354)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le général Bouldeïev), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-96-d0-b0-d0-bb-d0-be-d0-b1-d0-b-cbf2b8",
+   "locator": "Антон Чехов (Anton Tchekhov), « Жалобная книга (Чехов) » — r | Кто писал не знаю, а я дурак читаю».",
+   "text_witness": "Кто писал не знаю, а я дурак читаю».",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "« Qui a écrit, je ne sais pas, et moi, imbécile, je lis. »",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Жалобная книга » (1884), texte de l’édition académique (Nauka)",
+    "year": 1884,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Inscription dans le registre des réclamations d’une gare.",
+   "reference": "Антон Чехов (Anton Tchekhov), « Жалобная книга (Чехов) » — ru.wikisource (révision 5647256)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "SELF_DEPRECATING"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-96-d0-b0-d0-bb-d0-be-d0-b1-d0-b-cbf2b8",
+   "locator": "Антон Чехов (Anton Tchekhov), « Жалобная книга (Чехов) » — r | Хоть ты и седьмой, а дурак».",
+   "text_witness": "Хоть ты и седьмой, а дурак».",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "« Tout septième que tu sois, tu es un imbécile. »",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Жалобная книга » (1884), texte de l’édition académique (Nauka)",
+    "year": 1884,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Réponse à la mise en garde signée « Ivanov 7e ».",
+   "reference": "Антон Чехов (Anton Tchekhov), « Жалобная книга (Чехов) » — ru.wikisource (révision 5647256)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "FUNNY",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a3-d0-bd-d1-82-d0-b5-d1-80-20-d-088585",
+   "locator": "Антон Чехов (Anton Tchekhov), « Унтер Пришибеев (Чехов) » —  | Виновен не я, а все прочие.",
+   "text_witness": "Виновен не я, а все прочие.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le coupable, ce n’est pas moi, ce sont tous les autres.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Унтер Пришибеев » (1885), texte de l’édition académique (Nauka)",
+    "year": 1885,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "Антон Чехов (Anton Tchekhov), « Унтер Пришибеев (Чехов) » — ru.wikisource (révision 5644360)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Réplique d’un personnage (le sous-officier Prichibéïev), pas une opinion de l’auteur.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "IRONIC",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a3-d0-bd-d1-82-d0-b5-d1-80-20-d-088585",
+   "locator": "Антон Чехов (Anton Tchekhov), « Унтер Пришибеев (Чехов) » —  | Закона, говорит, такого нет, чтоб песни петь.",
+   "text_witness": "Закона, говорит, такого нет, чтоб песни петь.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Il n’y a pas de loi, qu’il dit, qui autorise à chanter des chansons.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Антон Чехов (Anton Tchekhov)",
+   "character": null,
+   "work": {
+    "title": "« Унтер Пришибеев » (1885), texte de l’édition académique (Nauka)",
+    "year": 1885,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Un villageois rapporte les interdictions de Prichibéïev.",
+   "reference": "Антон Чехов (Anton Tchekhov), « Унтер Пришибеев (Чехов) » — ru.wikisource (révision 5644360)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ru.wikisource référencée sur les Œuvres complètes en 30 vol. (Nauka) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "ABSURD",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

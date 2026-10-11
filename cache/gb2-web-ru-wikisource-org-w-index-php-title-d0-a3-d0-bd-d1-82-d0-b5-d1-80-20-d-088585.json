@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a3-d0-bd-d1-82-d0-b5-d1-80-20-d-088585",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%A3%D0%BD%D1%82%D0%B5%D1%80%20%D0%9F%D1%80%D0%B8%D1%88%D0%B8%D0%B1%D0%B5%D0%B5%D0%B2%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5644360",
+    "title": "Антон Чехов (Anton Tchekhov), « Унтер Пришибеев (Чехов) » — ru.wikisource (révision 5644360)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:53+02:00",
+    "revision": "oldid 5644360",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9051"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fc350319686f72545df81f11",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc350319686f72545df81f11/text_witness",
+      "excerpt_sha256": "bb42bfb1e34395a06f94e5d6d18ee8101fee796b9a1164fe9899c5dd5c305a9f"
+    },
+    {
+      "candidate_id": "w2-af03d33b128a3eb85a3a3fb2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af03d33b128a3eb85a3a3fb2/text_witness",
+      "excerpt_sha256": "c838a0e4067a069758fbe626bfc46b5517419d0a4cab75b9ddac6aefd7af90f5"
+    }
+  ]
+}
