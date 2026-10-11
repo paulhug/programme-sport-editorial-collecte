@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-irish-proverbs-2943520",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=2943520",
+    "title": "Irish proverbs — Wikiquote (en), oldid 2943520",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 2943520",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-36891ae8f7440caa6fa1d3e6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36891ae8f7440caa6fa1d3e6/text_witness",
+      "excerpt_sha256": "903796f54accb07dfc10a59b59374798bf3d52a6f600277eaf7ee6448e93cb6e"
+    },
+    {
+      "candidate_id": "w2-aa684d90616a9533e39fcaea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa684d90616a9533e39fcaea/text_witness",
+      "excerpt_sha256": "452c625af386fa851e2b12561e14f8a86dd9a63d3e486e74482fda88f7656b53"
+    }
+  ]
+}

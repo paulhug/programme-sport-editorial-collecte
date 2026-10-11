@@ -1,0 +1,178 @@
+{
+ "branche": "grokbot/editorial-citations-2027",
+ "depart": "b473369233fe1c34f7090e1560585189f8c0cd11",
+ "lots": {
+  "9001": 28,
+  "9002": 30,
+  "9003": 30,
+  "9004": 37,
+  "9005": 24,
+  "9006": 4
+ },
+ "propositions_soumises": 165,
+ "candidats_acceptes": 153,
+ "texte_verifie_sur_page_ouverte": 153,
+ "doublons_rejetes": 12,
+ "doublons_detail": [
+  {
+   "locator": "Sunset Boulevard (film) | Norma Desmond | We didn't need dialogue. We had faces!",
+   "matches": [
+    "sunset-des-visages"
+   ]
+  },
+  {
+   "locator": "Lawrence of Arabia (film) | Dryden | Big things have small beginnings.",
+   "matches": [
+    "lawrence-petits-commencements"
+   ]
+  },
+  {
+   "locator": "Rashomon | Le roturier | No one tells a lie after he's said he's ",
+   "matches": [
+    "rashomon-mentir"
+   ]
+  },
+  {
+   "locator": "Dorothy Parker | Dorothy Parker | Salary is no object: I want only enough ",
+   "matches": [
+    "parker-corps-et-ame-separes"
+   ]
+  },
+  {
+   "locator": "Groucho Marx | Groucho Marx | From the moment I picked your book up un",
+   "matches": [
+    "groucho-votre-livre"
+   ]
+  },
+  {
+   "locator": "Jules Renard | Jules Renard | Je sais nager juste assez pour me reteni",
+   "matches": [
+    "renard-nager-juste-assez"
+   ]
+  },
+  {
+   "locator": "Jules Renard | Jules Renard | Écrire, c'est une façon de parler sans ê",
+   "matches": [
+    "renard-ecrire-sans-etre-interrompu"
+   ]
+  },
+  {
+   "locator": "Sacha Guitry | Sacha Guitry | Si vous êtes un jour traité de parvenu, ",
+   "matches": [
+    "guitry-parvenu"
+   ]
+  },
+  {
+   "locator": "Pierre Desproges | Pierre Desproges | L'ennemi est bête : il croit que c'est n",
+   "matches": [
+    "desproges-l-ennemi-est-bete"
+   ]
+  },
+  {
+   "locator": "Ada Lovelace | Ada Lovelace | Our family are an alternate stratificati",
+   "matches": [
+    "lovelace-poesie-et-mathematiques"
+   ]
+  },
+  {
+   "locator": "Wings of Desire | Homer, le vieux poète | What is wrong with peace that its inspir",
+   "matches": [
+    "ailes-du-desir-paix"
+   ]
+  },
+  {
+   "locator": "Pan's Labyrinth | Ofelia | Hello. I am Princess Moanna, and I am no",
+   "matches": [
+    "pan-princesse-moanna"
+   ]
+  }
+ ],
+ "rejets_qualite_avant_ingestion": "voir HANDOFF (dépassements de budget et lignes retirées avant ingestion, non comptés comme candidats)",
+ "sources_distinctes": 90,
+ "urls_distinctes": 90,
+ "wikis": {
+  "en": 81,
+  "fr": 9
+ },
+ "langues_originales": {
+  "en": 79,
+  "ja": 5,
+  "fr": 11,
+  "grc": 4,
+  "ru": 5,
+  "es": 6,
+  "it": 6,
+  "ar": 3,
+  "de": 6,
+  "zh": 2,
+  "yi": 2,
+  "ko": 2,
+  "tr": 2,
+  "ga": 2,
+  "pl": 2,
+  "pt": 2,
+  "el": 2,
+  "hi": 2,
+  "vi": 2,
+  "fa": 1,
+  "cy": 2,
+  "da": 2,
+  "sv": 3
+ },
+ "types": {
+  "fiction_quote": 97,
+  "real_quote": 19,
+  "proverb": 37
+ },
+ "categories": {
+  "CINEMA": 40,
+  "PROVERBE": 37,
+  "SERIE": 36,
+  "LITTERATURE": 26,
+  "HISTOIRE": 19,
+  "DRAME": 19,
+  "SCIENCE-FICTION": 16,
+  "POLAR": 12,
+  "COMEDIE": 9,
+  "THEATRE": 9,
+  "GUERRE": 8,
+  "ANIMATION": 8,
+  "PHILOSOPHIE": 7,
+  "FANTASTIQUE": 5,
+  "HUMOUR": 5,
+  "ACTION": 4,
+  "JAPON": 3,
+  "DISCOURS": 3,
+  "EXPLORATION": 3,
+  "MUSIQUE": 2,
+  "THRILLER": 2,
+  "PRESSE": 2,
+  "AVENTURE": 2,
+  "SCIENCE": 2,
+  "JAPONAIS": 2,
+  "RUSSE": 2,
+  "ESPAGNOL": 2,
+  "ITALIEN": 2,
+  "ARABE": 2,
+  "ALLEMAND": 2,
+  "CHINOIS": 2,
+  "YIDDISH": 2,
+  "CORÉEN": 2,
+  "TURC": 2,
+  "IRLANDAIS": 2,
+  "POLONAIS": 2,
+  "PORTUGAIS": 2,
+  "GREC": 2,
+  "HINDI": 2,
+  "VIETNAMIEN": 2,
+  "GALLOIS": 2,
+  "DANOIS": 2,
+  "POESIE": 1,
+  "PERSAN": 1
+ },
+ "temoin_original": 92,
+ "traductions_de_travail": 143,
+ "proteges": 87,
+ "recontrole_live_oldid": "153/153 textes retrouvés sur la révision citée (2026-10-11)",
+ "corrections_revue": 10
+}

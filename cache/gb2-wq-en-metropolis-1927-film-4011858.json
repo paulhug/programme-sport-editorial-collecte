@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-metropolis-1927-film-4011858",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4011858",
+    "title": "Metropolis (1927 film) — Wikiquote (en), oldid 4011858",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 4011858",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4b1847d4dd837f2eead6787a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b1847d4dd837f2eead6787a/text_witness",
+      "excerpt_sha256": "96c5dc281362462f66fbd2c71d2d106ab1d21093f076e7f3f91e99f2186667e7"
+    }
+  ]
+}

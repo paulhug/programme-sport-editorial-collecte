@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-yiddish-proverbs-3915172",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3915172",
+    "title": "Yiddish proverbs — Wikiquote (en), oldid 3915172",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3915172",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-96d6007a3647e1e501ebb4cd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-96d6007a3647e1e501ebb4cd/text_witness",
+      "excerpt_sha256": "537e830b6cd510b382c713dfd86bff8ff3b58654b9769253ab0ebf9faee3dd66"
+    },
+    {
+      "candidate_id": "w2-768a727dba18e4304259ac0e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-768a727dba18e4304259ac0e/text_witness",
+      "excerpt_sha256": "b989c92f1747f18c73a17db9f59c013a9f04c8439733b712c530ab5b4d203d6b"
+    }
+  ]
+}

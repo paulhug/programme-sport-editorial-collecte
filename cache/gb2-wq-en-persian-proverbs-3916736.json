@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-persian-proverbs-3916736",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3916736",
+    "title": "Persian proverbs — Wikiquote (en), oldid 3916736",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3916736",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-31cc43e9260253ea7965b3dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31cc43e9260253ea7965b3dd/text_witness",
+      "excerpt_sha256": "372292aa12f9af792be0ee4e6afabf422f92ba4777b1dd29d9700ff1dc5c5edf"
+    }
+  ]
+}

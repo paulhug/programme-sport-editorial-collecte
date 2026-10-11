@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-ibn-battuta-4007119",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4007119",
+    "title": "Ibn Battuta — Wikiquote (en), oldid 4007119",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 4007119",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c803969b039f56d5c7dff804",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c803969b039f56d5c7dff804/text_witness",
+      "excerpt_sha256": "668e31b033132f4b77b218967996ac3c6852932afe9d02c78e0e8c08bcecbe40"
+    }
+  ]
+}

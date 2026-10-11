@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-japanese-proverbs-3955112",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3955112",
+    "title": "Japanese proverbs — Wikiquote (en), oldid 3955112",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3955112",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f3a8b4a61fe249ca491ccf3a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3a8b4a61fe249ca491ccf3a/text_witness",
+      "excerpt_sha256": "d24165df7429a6c6d3bde41a71903b71b3765c0009510bb6ed5acc8e547999b0"
+    },
+    {
+      "candidate_id": "w2-e0f13ce64e1c68a582b20a2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e0f13ce64e1c68a582b20a2a/text_witness",
+      "excerpt_sha256": "8db71179953d3bbaf356f8b0142b09970222e19d72e7aeb73c6ccbf4c5ea0ecb"
+    }
+  ]
+}

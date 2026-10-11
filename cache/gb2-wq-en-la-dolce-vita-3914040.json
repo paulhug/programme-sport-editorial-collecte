@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-la-dolce-vita-3914040",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3914040",
+    "title": "La Dolce Vita — Wikiquote (en), oldid 3914040",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3914040",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7393e11cf0c4f2c5f25f33c0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7393e11cf0c4f2c5f25f33c0/text_witness",
+      "excerpt_sha256": "17220b6d340eff7048870d9307f146d086af2ff42dceb896214967bb65a44ed8"
+    },
+    {
+      "candidate_id": "w2-899094a4458426f41d778edf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-899094a4458426f41d778edf/text_witness",
+      "excerpt_sha256": "512b1d2b5a5a45920ae5371de8ec32edaf2ff6f7a713c09a8f7de9b77d85d9b4"
+    }
+  ]
+}

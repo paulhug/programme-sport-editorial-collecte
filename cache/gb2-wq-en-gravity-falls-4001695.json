@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-wq-en-gravity-falls-4001695",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4001695",
+    "title": "Gravity Falls — Wikiquote (en), oldid 4001695",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 4001695",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e5c5c78e8a68b224330d29c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e5c5c78e8a68b224330d29c/text_witness",
+      "excerpt_sha256": "9b23cbaa7a8340d6c388bf7125fc7646a55b7d408fa97c873afb7516d48dceb0"
+    },
+    {
+      "candidate_id": "w2-ff9441040d2df065b3356f8f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff9441040d2df065b3356f8f/text_witness",
+      "excerpt_sha256": "9be5c205636f437cdd42fed2513679e52f35c9ff8df87084e3f8027592fe4aa1"
+    },
+    {
+      "candidate_id": "w2-f5af26c3e0094f7caad33680",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f5af26c3e0094f7caad33680/text_witness",
+      "excerpt_sha256": "e642725f9c012bf08e4e22c5a079ff2b1c36e73620a1ee5787b918c137a50c39"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-chinese-proverbs-3975984",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3975984",
+    "title": "Chinese proverbs — Wikiquote (en), oldid 3975984",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3975984",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-08f2af8dcaba60a25aabf98f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08f2af8dcaba60a25aabf98f/text_witness",
+      "excerpt_sha256": "d04e2d633ed945100dea211f7f32ed920b2874668a0581b1e90a17bd4f214f76"
+    },
+    {
+      "candidate_id": "w2-cd57de8c47c007911449e8c8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cd57de8c47c007911449e8c8/text_witness",
+      "excerpt_sha256": "d49207e3dbac0d8eda32d249a7554693f16c3e72352dd1212ab81f41de18e6bd"
+    }
+  ]
+}

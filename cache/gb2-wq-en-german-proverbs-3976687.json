@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-german-proverbs-3976687",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3976687",
+    "title": "German proverbs — Wikiquote (en), oldid 3976687",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3976687",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4edd2f80a43a73b3afbe5925",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4edd2f80a43a73b3afbe5925/text_witness",
+      "excerpt_sha256": "974b686038a39dac17140c5b55b508c550e2f17800ed198c1b7392ee55d894cf"
+    },
+    {
+      "candidate_id": "w2-8d07711103f358168325c664",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d07711103f358168325c664/text_witness",
+      "excerpt_sha256": "49127f9f3a5b89974e44f84d97899efe1830a4c2c272487072c185ff2a6ba8a8"
+    }
+  ]
+}

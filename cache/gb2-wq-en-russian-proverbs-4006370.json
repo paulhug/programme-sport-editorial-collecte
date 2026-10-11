@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-russian-proverbs-4006370",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4006370",
+    "title": "Russian proverbs — Wikiquote (en), oldid 4006370",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 4006370",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1a5872232b4793580bc73c95",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a5872232b4793580bc73c95/text_witness",
+      "excerpt_sha256": "aa5b7079a6565416dd67cfb01161f36bed8e888e686aac3540d508e4d51d8cee"
+    },
+    {
+      "candidate_id": "w2-ab78f61d76769eaa05ffe4b8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab78f61d76769eaa05ffe4b8/text_witness",
+      "excerpt_sha256": "f1b53ec5692b7bfa8bd9af21c151c827020e4edaa0821ec366286014d8e2aa1f"
+    }
+  ]
+}

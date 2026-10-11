@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-welsh-proverbs-3971022",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3971022",
+    "title": "Welsh proverbs — Wikiquote (en), oldid 3971022",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3971022",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2488f18cc9317f0b32759c35",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2488f18cc9317f0b32759c35/text_witness",
+      "excerpt_sha256": "34222b32b1ae9e5d046a3a33dd8682a807b1ad8fa2d4ab6cf3f0c3da97df517b"
+    },
+    {
+      "candidate_id": "w2-c37bcc1224874194ef05d9b0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c37bcc1224874194ef05d9b0/text_witness",
+      "excerpt_sha256": "8dd92798782938748e731a409a1c6aaf573d91c92d99059217cf567a848fe97e"
+    }
+  ]
+}

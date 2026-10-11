@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-vietnamese-proverbs-4005780",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4005780",
+    "title": "Vietnamese proverbs — Wikiquote (en), oldid 4005780",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 4005780",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-13b75a21a69e1d96ead5e3b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13b75a21a69e1d96ead5e3b2/text_witness",
+      "excerpt_sha256": "c315c9a9a42e3d9b380a5cf45bfba1341b78957eb4eae24ccb05bb5bded1259f"
+    },
+    {
+      "candidate_id": "w2-573691a073fdbd562905b1a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-573691a073fdbd562905b1a6/text_witness",
+      "excerpt_sha256": "337b95d8735d9ce17d6a030f086c5e696e759fd3f244a5f9ba93107c656b3f65"
+    }
+  ]
+}

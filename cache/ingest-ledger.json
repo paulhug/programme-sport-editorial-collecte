@@ -10599,5 +10599,253 @@
     "processed": [
       "973060988cd5934c42b4212314244aa0cd58f91a53b8cd36516def9af74acb52"
     ]
+  },
+  "gb2-wq-en-japanese-proverbs-3955112": {
+    "quoted_words": 2,
+    "processed": [
+      "c818323bfa0738fb60273c414bec3e136bdb51d6c9a8d4ad46a88a2de89706fd",
+      "fc0412cd795e7895a7478e97fa343396d7c1de5374640d8a12be01c1e5c29a55"
+    ]
+  },
+  "gb2-wq-en-russian-proverbs-4006370": {
+    "quoted_words": 13,
+    "processed": [
+      "94fb246ca4f1d41cb7f606b9fcd33c70230de66416cae74daaa33f4c523a5106",
+      "650b089c5decf887bb3dc94f1a8c73cd6197d4b162e9579c539bf46de4e23a80"
+    ]
+  },
+  "gb2-wq-en-spanish-proverbs-4024522": {
+    "quoted_words": 13,
+    "processed": [
+      "d5728170a2dbf457d0ff24961a24f1e4bd49911518fc8100a78d87ccfb49710e",
+      "482df93e90126608ba6a99858aae5a56e4a406a514c234ec313f56dcb092dda0"
+    ]
+  },
+  "gb2-wq-en-italian-proverbs-3916700": {
+    "quoted_words": 23,
+    "processed": [
+      "3bc7e0bb2afe3c528abca11a41a7f134981ad032c51d0c24566d9d3dfb26e8e5",
+      "7091ffa55914e6b4a9c5d1cf020075cd6daf1d2b141d8a9a8824936d65e27b57"
+    ]
+  },
+  "gb2-wq-en-arabic-proverbs-3520765": {
+    "quoted_words": 10,
+    "processed": [
+      "52e3faa01d89e01d7713f708ad55033797b125dd6736531c2b9aeb6e91de8774",
+      "f0372aa74a30cae87befb411e3adee96a378c728109d484c66a18ce35e749875"
+    ]
+  },
+  "gb2-wq-en-german-proverbs-3976687": {
+    "quoted_words": 14,
+    "processed": [
+      "edbda8c2178d9a0c825e5cfe488997308044ae710f46076c83149435dd051b67",
+      "d4a18807d9e7b79b56bfaea33636f26d4b7d669c5fb925c62d4c5990f8bd825c"
+    ]
+  },
+  "gb2-wq-en-chinese-proverbs-3975984": {
+    "quoted_words": 2,
+    "processed": [
+      "840e1d7dafdc4496035807fa2d69c609247fc19078be711cb24118e62a3be033",
+      "6b43de7188ee534207be6f2833fc808f63e965494188850177b6ab8cf702941c"
+    ]
+  },
+  "gb2-wq-en-yiddish-proverbs-3915172": {
+    "quoted_words": 11,
+    "processed": [
+      "cf4e1b31695729f60e05e613c1e742c0f39f3f8f7a45dcf50e0f41739b719bb7",
+      "c6ce972917e5a325973207757d39a0a1fdb3fe3376f617c32a4fed77cb106d5a"
+    ]
+  },
+  "gb2-wq-en-korean-proverbs-3469819": {
+    "quoted_words": 7,
+    "processed": [
+      "6af674e8994e6a029f01440a5247a949f5612a5b021e1eefca75d92907e1abe5",
+      "cefe8823cae75031920b0d2ec39d17317117916f99d5c0d57b40eccb93df7a94"
+    ]
+  },
+  "gb2-wq-en-turkish-proverbs-3780722": {
+    "quoted_words": 15,
+    "processed": [
+      "6cf9b408fedaa59581ac122cf816dc5f636fb659d24538e2fac10f38031ab5b0",
+      "d30225cc899a06eb658a75ca5b2b303145194f49b88109b39dcdea663a554fbd"
+    ]
+  },
+  "gb2-wq-en-irish-proverbs-2943520": {
+    "quoted_words": 18,
+    "processed": [
+      "b7315d2065dd1a47ea85d1938d8d9735c3d53be19cf4ca5ce09b979dcfc17d5f",
+      "95a2060d05bccac49bbd7c9addff02c4d753daf623abeacc43f9d23ea335203d"
+    ]
+  },
+  "gb2-wq-en-polish-proverbs-3981092": {
+    "quoted_words": 12,
+    "processed": [
+      "eb2158cc1ae21bf8951232cae4de4e40a73b92bcb5f21bfd09887521cb6470b1",
+      "d9e439332a84fafb2035f0f193bdea9a869eb97cf9ddeb0984a4a1a311eaa89b"
+    ]
+  },
+  "gb2-wq-en-portuguese-proverbs-3648741": {
+    "quoted_words": 12,
+    "processed": [
+      "10ea70d460fa399a81972f89d09c6797d5ebfea59304e70d4ffce26a6f716620",
+      "925ea5668637a36fe725883dc68e3a4503bbc92123907fc31127137ee5d221a2"
+    ]
+  },
+  "gb2-wq-en-greek-proverbs-3916718": {
+    "quoted_words": 11,
+    "processed": [
+      "40b39802c723583341b4cb4953cc5625618f3b65b6bf412ed6c1ba44ac0b0e6b",
+      "fa9a22c3e6634b7f1330a6a8f383fb5ccfa290d1a1fef89a9e3168bb6e86bd8b"
+    ]
+  },
+  "gb2-wq-en-hindi-proverbs-3665606": {
+    "quoted_words": 13,
+    "processed": [
+      "3a39035570e2efc9d063ad8201c6ca2ea7d3814d88416a7f165d76380e24c56d",
+      "34804f57e233ac839f18e8ebf9aeb3ac1bd66e0b0ec65237eff4ae488b5278bd"
+    ]
+  },
+  "gb2-wq-en-vietnamese-proverbs-4005780": {
+    "quoted_words": 10,
+    "processed": [
+      "4c231887161c1b9b845c66b26fc8e2744e3933e128c51cf70686b6d5331ffd9c",
+      "c736b616000a5deab2e0e17c071efa6c7479cfbd8dec79d9a84526c34473dcbd"
+    ]
+  },
+  "gb2-wq-en-persian-proverbs-3916736": {
+    "quoted_words": 8,
+    "processed": [
+      "bca5a57f9d290137de99fd54d89ac69cd2d69a9231a8860106fc0806e1e4e701"
+    ]
+  },
+  "gb2-wq-en-welsh-proverbs-3971022": {
+    "quoted_words": 11,
+    "processed": [
+      "29aa4d07b600c1aa38aa42cb7d001ab3548f98997bf0b87724c95438ae396b28",
+      "f8de2cae7afa0308990200f1e0c6643f2e2430c406fbdecb7c04732beae95651"
+    ]
+  },
+  "gb2-wq-en-danish-proverbs-3555041": {
+    "quoted_words": 10,
+    "processed": [
+      "76ecc61d863d0a790fb442b535440a2c05b9248ecd51a970b4a98992f936b320",
+      "48020911f75ae0b40396b0ddda854492021b9bd3bbdec12637d846e98f1e3ee8"
+    ]
+  },
+  "gb2-wq-en-sim-n-bol-var-3901621": {
+    "quoted_words": 19,
+    "processed": [
+      "a6342e14b22a276454590cdcffd773adf88ad19316196ee9838996f07c81e572",
+      "93d40bdfd21d2de38b441ac9dd2356a0818dcfb582252badeadc3c4b79274266"
+    ]
+  },
+  "gb2-wq-en-toussaint-louverture-4010810": {
+    "quoted_words": 21,
+    "processed": [
+      "6cbb2bbc6b10a13ef824bb71118d704aefd05ad0e71976b18998975b506eecd6"
+    ]
+  },
+  "gb2-wq-en-ibn-battuta-4007119": {
+    "quoted_words": 15,
+    "processed": [
+      "fdaf87e3a2c69d88b37b2df3b718349902e3bebc4f4f74659a2b51b13ebefaf2"
+    ]
+  },
+  "gb2-wq-en-ada-lovelace-4021425": {
+    "quoted_words": 10,
+    "processed": [
+      "db0b109312f0e26b53388ca4a33c2a1541191a9ebb5bd8e623fae788e1923b02"
+    ]
+  },
+  "gb2-wq-en-richard-feynman-3976084": {
+    "quoted_words": 19,
+    "processed": [
+      "3c960d7347c8c1f3300a6eeaa4d26ab0ccf853a933984ed5198b2255795a4939"
+    ]
+  },
+  "gb2-wq-en-metropolis-1927-film-4011858": {
+    "quoted_words": 17,
+    "processed": [
+      "f52426649e40710e3b080e423c55a62e7013ecc49736b5f7a9e7390c2c3db109"
+    ]
+  },
+  "gb2-wq-en-m-1931-film-3970028": {
+    "quoted_words": 16,
+    "processed": [
+      "9686530a40034262b449f274df182101d87d3d5f8e082536de0d78dee74b0c99",
+      "27be61d6037d6b21570fbf5c2b86c797d59b1e71ae533fcc32ca0a2b0084378e"
+    ]
+  },
+  "gb2-wq-en-la-dolce-vita-3914040": {
+    "quoted_words": 18,
+    "processed": [
+      "ba6986821f5fedcf72105752373bfe8a749d004cf2b866dfce32739fbf1c2a44",
+      "d57ebc8617693d386e2193965502d7747c6846042cf6c8b1bca363775a1c5e6e"
+    ]
+  },
+  "gb2-wq-en-bicycle-thieves-4011651": {
+    "quoted_words": 18,
+    "processed": [
+      "39bccee8ae5d5b154aa77c15aeb124236921aa7f3f9fc3183bcb72596a51ba8c",
+      "ce02bf9eb4cd8071c168e7f05587f2be783611a3e03f03d5375282baeee464ac"
+    ]
+  },
+  "gb2-wq-en-the-seventh-seal-4014614": {
+    "quoted_words": 25,
+    "processed": [
+      "895d6b8248f449897c92f15f74b6b8831dd60e22bd5b5258758e8b3f28ce2be9",
+      "a83d194e10e82e031b2ee3ade30740e7c97c14eda4fea9af200406d70633fdfd",
+      "482564e72184ce6329c2e5625c673c1272b5eeaebf61c9d9ecf52efcad210600"
+    ]
+  },
+  "gb2-wq-en-wings-of-desire-3915583": {
+    "quoted_words": 23,
+    "processed": [
+      "1f2dd197c6f186fa287ad90fddc1c7e12d498ce4d44dbb9a8cbd7f7fa03901c2",
+      "84da203b4cd4bdb5298b55a234c3e270f0229bcdb9a48dcd141044e2fce5914e"
+    ]
+  },
+  "gb2-wq-en-pan-s-labyrinth-3976212": {
+    "quoted_words": 17,
+    "processed": [
+      "ea48dbaae06be4a616238d2006e0f735ac47f8ec83a44e550982f0c4ba01a035",
+      "b124af2ce802f38ef4b7b53b7dd4738a26f5130658325ab548abdf36cc65bff3"
+    ]
+  },
+  "gb2-wq-en-one-hundred-years-of-solitude-4009185": {
+    "quoted_words": 9,
+    "processed": [
+      "b38082dfc23198a01badd35503cf1fd760c3cd9e9fc2bcdbb420c9a456c32f3d"
+    ]
+  },
+  "gb2-wq-en-nikolai-gogol-3929350": {
+    "quoted_words": 25,
+    "processed": [
+      "4ee00febbd351b113cfc948bb72b20f37b4544eb9f25e3fb62a7498d7bb999ab",
+      "36a6c4c87ad1f09678d42805345a5cc073eb4a4fd13e56fd89802e013de2d315",
+      "7fe862708cdadb111c06e4ec222ece19707733814f3b9e3a46be48cb7ece14ef"
+    ]
+  },
+  "gb2-wq-en-murasaki-shikibu-4011481": {
+    "quoted_words": 19,
+    "processed": [
+      "209a4d71672ae2139158668f6afdd199ba47adb4b618ba57ffd3a3ada0310934"
+    ]
+  },
+  "gb2-wq-en-avatar-the-last-airbender-season-2-4031951": {
+    "quoted_words": 20,
+    "processed": [
+      "31e779e4939be10eaeaaf1c005973c23677c3838e43f0fe66a3d378aa7365fcf",
+      "2e70945807bfa14730a903bd108984e3ca44cb20180e8712c9c11aa6d58775ea",
+      "17878b5412581706fa77d85a307688ae09f0da9560af920947c17b434945e285"
+    ]
+  },
+  "gb2-wq-en-gravity-falls-4001695": {
+    "quoted_words": 17,
+    "processed": [
+      "d7dd039d619de3c920a5944bd423dfa134b8f976bd8236dc289b8ec402cadd25",
+      "4efe893068a83d18acc399fc789c1ee239b65df108fc992b1f0266ae2d656fdc",
+      "432a1d80429caada88d0458af007ebb31719fa144d1bd83b8f2a32d0e60de30d"
+    ]
   }
 }

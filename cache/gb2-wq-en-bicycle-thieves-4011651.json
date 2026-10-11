@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-bicycle-thieves-4011651",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4011651",
+    "title": "Bicycle Thieves — Wikiquote (en), oldid 4011651",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 4011651",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0a28f81c1dbf7dc1aa6bac76",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0a28f81c1dbf7dc1aa6bac76/text_witness",
+      "excerpt_sha256": "6051111c14e78f2c7e0a1a64f35b72e79419e5539f09cfbd22a844e56592d43e"
+    },
+    {
+      "candidate_id": "w2-c5ce54e8ff46d5253b0d8573",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5ce54e8ff46d5253b0d8573/text_witness",
+      "excerpt_sha256": "b0a49f33d059fa73550346ebf19d096a12aaf80b592b0a0bfdb3120ae4e85812"
+    }
+  ]
+}

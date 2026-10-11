@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-one-hundred-years-of-solitude-4009185",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4009185",
+    "title": "One Hundred Years of Solitude — Wikiquote (en), oldid 4009185",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 4009185",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3cb2a17b014adcbe5ed8465",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3cb2a17b014adcbe5ed8465/text_witness",
+      "excerpt_sha256": "546f386f274e28f95197fb1e422005eae738e48bec5ec59d0420667642c0392a"
+    }
+  ]
+}

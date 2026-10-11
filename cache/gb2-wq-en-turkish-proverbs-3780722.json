@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-turkish-proverbs-3780722",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3780722",
+    "title": "Turkish proverbs — Wikiquote (en), oldid 3780722",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3780722",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-25c7c9490aa40f833a954bfb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25c7c9490aa40f833a954bfb/text_witness",
+      "excerpt_sha256": "e5b4e007fd4461f716a1a114b9f96950e2d3242c82b2f62dd4db3fd95f63c6af"
+    },
+    {
+      "candidate_id": "w2-a14084bfb369bb22d0e01e70",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a14084bfb369bb22d0e01e70/text_witness",
+      "excerpt_sha256": "d2c7ca3df57f194f19d075b209e111c4325b431c1fb1e1eea694bbbfc7efe8b5"
+    }
+  ]
+}

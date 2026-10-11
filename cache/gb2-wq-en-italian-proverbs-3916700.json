@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-italian-proverbs-3916700",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3916700",
+    "title": "Italian proverbs — Wikiquote (en), oldid 3916700",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3916700",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-adbc01b3d5499023f3e5bf42",
+      "excerpt_pointer": "data/candidates.jsonl#w2-adbc01b3d5499023f3e5bf42/text_witness",
+      "excerpt_sha256": "a3852eb32bccd94d4c3e5b3eb67e95fcca3342e53cb84f47c93e3297355c3d98"
+    },
+    {
+      "candidate_id": "w2-1c94d7986d005e3eb8d66ff5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c94d7986d005e3eb8d66ff5/text_witness",
+      "excerpt_sha256": "64b62ff0185cc610ecba9166ab255a172272726f4fa87214d8ec46eed7647b3d"
+    }
+  ]
+}

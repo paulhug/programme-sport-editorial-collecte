@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-greek-proverbs-3916718",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3916718",
+    "title": "Greek proverbs — Wikiquote (en), oldid 3916718",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3916718",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fef5e92e80c2b61e0b20783e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fef5e92e80c2b61e0b20783e/text_witness",
+      "excerpt_sha256": "bbdaa72462737c3f105a6ee130d0c0f0925d537cdaaa15ede79d7f6f0c1e9bbf"
+    },
+    {
+      "candidate_id": "w2-02d5a984fac0fe16b52c3446",
+      "excerpt_pointer": "data/candidates.jsonl#w2-02d5a984fac0fe16b52c3446/text_witness",
+      "excerpt_sha256": "f144d5ef428e48f538657cf2b302e8baf8e48f249781f22fc8033a4d52f7835e"
+    }
+  ]
+}

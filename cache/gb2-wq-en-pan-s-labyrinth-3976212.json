@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-pan-s-labyrinth-3976212",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3976212",
+    "title": "Pan's Labyrinth — Wikiquote (en), oldid 3976212",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3976212",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3383973ce56e234e9f97b14c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3383973ce56e234e9f97b14c/text_witness",
+      "excerpt_sha256": "5d56d3b493b6356f7450a4d1225770a81bd1f40f161de12275d5606780c5db06"
+    }
+  ]
+}

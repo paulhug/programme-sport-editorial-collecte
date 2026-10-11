@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-portuguese-proverbs-3648741",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3648741",
+    "title": "Portuguese proverbs — Wikiquote (en), oldid 3648741",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3648741",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9ae97e14b2aa2b206e748122",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ae97e14b2aa2b206e748122/text_witness",
+      "excerpt_sha256": "18b4382f73ac34e337b3012cd404fff7366ed2ea3eb2e88e28592b13ffe76cbf"
+    },
+    {
+      "candidate_id": "w2-e241667be8502677388d7db9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e241667be8502677388d7db9/text_witness",
+      "excerpt_sha256": "2c7a4bbcc9648fd68c43253fb7a188dca4324c5c4927950562ffcdfc9fff5469"
+    }
+  ]
+}

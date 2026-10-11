@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-m-1931-film-3970028",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3970028",
+    "title": "M (1931 film) — Wikiquote (en), oldid 3970028",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3970028",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a009124a60076f5691227d64",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a009124a60076f5691227d64/text_witness",
+      "excerpt_sha256": "ccda33c98f7a31615231d162b4b2a8599269f3f156bda47aa8ce2690c264fa46"
+    },
+    {
+      "candidate_id": "w2-111e26ef2ccd4b1a19f229e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-111e26ef2ccd4b1a19f229e3/text_witness",
+      "excerpt_sha256": "3325701bd71d4a364952794ef549307f042e25245aa9c4c2e12e7d2fe28c2aba"
+    }
+  ]
+}

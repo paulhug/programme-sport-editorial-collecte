@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-wings-of-desire-3915583",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3915583",
+    "title": "Wings of Desire — Wikiquote (en), oldid 3915583",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3915583",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1ae606be67b952209e3e9ccc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ae606be67b952209e3e9ccc/text_witness",
+      "excerpt_sha256": "78e142bdaf97ae94f66a41b795753859fab9341ce6af3c08a2b4e7f524f81242"
+    }
+  ]
+}

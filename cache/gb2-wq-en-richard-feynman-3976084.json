@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-richard-feynman-3976084",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3976084",
+    "title": "Richard Feynman — Wikiquote (en), oldid 3976084",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3976084",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a846756ede08cb4103c2a0df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a846756ede08cb4103c2a0df/text_witness",
+      "excerpt_sha256": "907c746aa9365b8aa7721596d23cf2a234818410d20ef79fd6e629874b618aa5"
+    }
+  ]
+}

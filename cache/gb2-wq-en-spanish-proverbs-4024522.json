@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-spanish-proverbs-4024522",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4024522",
+    "title": "Spanish proverbs — Wikiquote (en), oldid 4024522",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 4024522",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6920445633a3317f5bec6310",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6920445633a3317f5bec6310/text_witness",
+      "excerpt_sha256": "f87dd666d338cf05da16fa61fc87310aeb9366f968849ea88f7e838f60271a9b"
+    },
+    {
+      "candidate_id": "w2-25a5102ea12ab3e5df9716d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25a5102ea12ab3e5df9716d4/text_witness",
+      "excerpt_sha256": "44a6e5c8f03d870d26dcc6e694552139e0f3007f4239f63d9d1ff6bd240eafd5"
+    }
+  ]
+}

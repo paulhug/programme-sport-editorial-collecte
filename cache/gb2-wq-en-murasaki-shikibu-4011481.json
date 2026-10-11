@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-murasaki-shikibu-4011481",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4011481",
+    "title": "Murasaki Shikibu — Wikiquote (en), oldid 4011481",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 4011481",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-434c178f56369573a21b66c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-434c178f56369573a21b66c7/text_witness",
+      "excerpt_sha256": "b454145a18187ff028808cace41207bf1a8b91ead48546201a301c70e394c021"
+    }
+  ]
+}

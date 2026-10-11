@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-wq-en-the-seventh-seal-4014614",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4014614",
+    "title": "The Seventh Seal — Wikiquote (en), oldid 4014614",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 4014614",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a12842feae03d1adf2c632ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a12842feae03d1adf2c632ac/text_witness",
+      "excerpt_sha256": "2f89f6654003e43d64494d24ebd13d344c42dbf2cb28f86e450c32fdf159d0fc"
+    },
+    {
+      "candidate_id": "w2-f97a202607b12b9d4f37a0f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f97a202607b12b9d4f37a0f9/text_witness",
+      "excerpt_sha256": "07b2865c228fab07999cce49eadf88d518644e5fdacec110f247211d29744024"
+    },
+    {
+      "candidate_id": "w2-db30c9ca09d1b571d348cea4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-db30c9ca09d1b571d348cea4/text_witness",
+      "excerpt_sha256": "e184ec16461ee7b510f364e961d12caa192cbd0085ba6ea629be1d1d2196f8fb"
+    }
+  ]
+}

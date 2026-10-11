@@ -1,0 +1,345 @@
+{
+  "lot": "9004",
+  "scope": "batch",
+  "total_candidates": 3176,
+  "total_rejected_duplicates": 72,
+  "status": "CANDIDATS_NON_INTEGRES",
+  "candidates": 37,
+  "sources_with_candidates": 19,
+  "source_manifest_entries": 1531,
+  "media": {
+    "proverbe": 37
+  },
+  "lots": {
+    "9004": 37
+  },
+  "distinct_source_urls_with_candidates": 19,
+  "opened_text_proofs": 37,
+  "opened_primary_text_proofs": 0,
+  "opened_secondary_text_proofs": 37,
+  "verification_levels": {
+    "opened_text_match": 37
+  },
+  "rejected_duplicates": 0,
+  "rejection_reasons": {},
+  "categories": {
+    "PROVERBE": 37,
+    "JAPONAIS": 2,
+    "RUSSE": 2,
+    "ESPAGNOL": 2,
+    "ITALIEN": 2,
+    "ARABE": 2,
+    "ALLEMAND": 2,
+    "CHINOIS": 2,
+    "YIDDISH": 2,
+    "CORÉEN": 2,
+    "TURC": 2,
+    "IRLANDAIS": 2,
+    "POLONAIS": 2,
+    "PORTUGAIS": 2,
+    "GREC": 2,
+    "HINDI": 2,
+    "VIETNAMIEN": 2,
+    "PERSAN": 1,
+    "GALLOIS": 2,
+    "DANOIS": 2
+  },
+  "tones": {
+    "REFLECTIVE": 13,
+    "CYNICAL": 4,
+    "FUNNY": 3,
+    "IRONIC": 5,
+    "TENDER": 4,
+    "WITTY": 1,
+    "WRY": 8,
+    "DRY": 2,
+    "DARK": 1
+  },
+  "witness_languages": {
+    "en": 37
+  },
+  "original_languages": {
+    "ja": 2,
+    "ru": 2,
+    "es": 2,
+    "it": 2,
+    "ar": 2,
+    "de": 2,
+    "zh": 2,
+    "yi": 2,
+    "ko": 2,
+    "tr": 2,
+    "ga": 2,
+    "pl": 2,
+    "pt": 2,
+    "el": 2,
+    "hi": 2,
+    "vi": 2,
+    "fa": 1,
+    "cy": 2,
+    "da": 2
+  },
+  "unavailable_originals": [
+    "w2-f3a8b4a61fe249ca491ccf3a",
+    "w2-e0f13ce64e1c68a582b20a2a",
+    "w2-1a5872232b4793580bc73c95",
+    "w2-ab78f61d76769eaa05ffe4b8",
+    "w2-6920445633a3317f5bec6310",
+    "w2-25a5102ea12ab3e5df9716d4",
+    "w2-adbc01b3d5499023f3e5bf42",
+    "w2-1c94d7986d005e3eb8d66ff5",
+    "w2-75de877b4fe6aa0563eafa5a",
+    "w2-5351d299018a0e0cb0e182e4",
+    "w2-4edd2f80a43a73b3afbe5925",
+    "w2-8d07711103f358168325c664",
+    "w2-08f2af8dcaba60a25aabf98f",
+    "w2-cd57de8c47c007911449e8c8",
+    "w2-96d6007a3647e1e501ebb4cd",
+    "w2-768a727dba18e4304259ac0e",
+    "w2-46cefba0d0c88f7957f94851",
+    "w2-480a7e0480e4cdcec71e7691",
+    "w2-25c7c9490aa40f833a954bfb",
+    "w2-a14084bfb369bb22d0e01e70",
+    "w2-36891ae8f7440caa6fa1d3e6",
+    "w2-aa684d90616a9533e39fcaea",
+    "w2-783471dd9021608dabe8265e",
+    "w2-cbdb5b398851f918e8b8c687",
+    "w2-9ae97e14b2aa2b206e748122",
+    "w2-e241667be8502677388d7db9",
+    "w2-fef5e92e80c2b61e0b20783e",
+    "w2-02d5a984fac0fe16b52c3446",
+    "w2-553737b21725ad66bb41a982",
+    "w2-f42c787d092018e097042c64",
+    "w2-13b75a21a69e1d96ead5e3b2",
+    "w2-573691a073fdbd562905b1a6",
+    "w2-31cc43e9260253ea7965b3dd",
+    "w2-2488f18cc9317f0b32759c35",
+    "w2-c37bcc1224874194ef05d9b0",
+    "w2-b48b3ecec185cb1ce0139ae9",
+    "w2-946725a4b9c253dfa95ab199"
+  ],
+  "near_neighbours": [],
+  "deferred": [
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/1996/szymborska/lecture/",
+      "status": "access_error",
+      "observed": "2026-10-10",
+      "reason": "Ouverture refusée ; variante print a répondu 403. Aucune tentative supplémentaire prévue dans ce lot.",
+      "alternative": "Chronologie de la Fondation, explicitement secondaire",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/1993/morrison/lecture/",
+      "status": "access_error",
+      "observed": "2026-10-10",
+      "reason": "Page inaccessible à l’ouverture. Aucun candidat Morrison confirmé.",
+      "retry_after": null
+    },
+    {
+      "url": "https://nmaahc.si.edu/about/news/statement-passing-toni-morrison",
+      "status": "redirect_without_evidence",
+      "observed": "2026-10-10",
+      "reason": "Redirection vers la page générale Smithsonian Visit : la preuve de citation annoncée par la recherche n’y figure pas.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.poetryfoundation.org/poems/42889/hope-is-the-thing-with-feathers-314",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Piste de recherche conservée sans contrôle textuel externe.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.poetrysociety.org/poetry-in-motion/hope-is-the-thing-with-feathers",
+      "status": "502",
+      "observed": "2026-10-10",
+      "reason": "Alternative inaccessible, recherche arrêtée pour ce lot.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.readersdigest.ca/culture/the-good-place-quotes/",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn20view0",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.rte.ie/culture/2018/0827/987775-the-big-lebowski-at-20-the-dude-still-abides/",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn20view1",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.pbs.org/newshour/show/irreverent-comedian-george-carlin-dies-at-71",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn22view1",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.hachette.fr/livre/lhorreur-est-humaine-9782253063711",
+      "status": "robots_denied",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn25view2",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.northcountrypublicradio.org/news/npr/477520580/george-carlin-s-stuff-gets-a-new-home-at-national-comedy-center",
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn26view1",
+      "retry_after": null
+    },
+    {
+      "url": "https://assets.nintendo.com/image/upload/v1675114089/Microsites/zelda-breath-of-the-wild/pdf/ExplorersGuide.pdf",
+      "status": "retrieval_size_limit",
+      "observed": "2026-10-10",
+      "reason": "Ouverture non aboutie ; pas de preuve textuelle revendiquée ni de nouvelle tentative sur cette URL.",
+      "retrieval_ref": "turn17view2",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/literature/2006/pamuk/lecture/",
+      "status": "403",
+      "retrieval_ref": "turn31view0",
+      "observed": "2026-10-10",
+      "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.manutd.com/en/news/utd-podcast-5-things-we-learned-from-eric-cantona",
+      "status": "content_missing",
+      "retrieval_ref": "turn34view0",
+      "observed": "2026-10-10",
+      "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.ina.fr/ina-eclaire-actu/raymond-devos-sketch-ironie-humour-politique-parlons-de-la-situation",
+      "status": "internal_error",
+      "retrieval_ref": "turn35view0",
+      "observed": "2026-10-10",
+      "reason": "Pas de preuve textuelle acquise à l’ouverture ; source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.doncio.navy.mil/chips/ArticleDetails.aspx?id=3563",
+      "status": "request_rejected",
+      "retrieval_ref": "turn55view1",
+      "observed": "2026-10-10",
+      "reason": "Page ouverte mais refus d’accès affiché ; aucune preuve de citation confirmée sur cette URL.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.gov-online.go.jp/eng/publicity/book/hlj/html/202206/202206_12_en.html",
+      "status": "403",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn149view0",
+      "reason": "Haiku seulement disponible en résultat de recherche ; pas de nouveau candidat confirmé, aucune nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://docent.asia.si.edu/wp-content/uploads/Arts-of-Japan.pdf",
+      "status": "authentication_redirect",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn149view1",
+      "reason": "Redirection vers authentification ; collecte arrêtée pour cette URL sans contournement.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.cultura.gob.es/cultura/areas/archivos/mc/centros/cida/4-difusion-cooperacion/4-1-guias-de-lectura/escritoras/campoamor-clara",
+      "status": "internal_error",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn151view0",
+      "reason": "Ouverture non aboutie ; autre témoin universitaire examiné, pas de nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.grace.umd.edu/~jklumpp/ARD/MilkSpeech.pdf",
+      "status": "internal_error",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn151view2",
+      "reason": "Ouverture non aboutie ; autre édition universitaire datée 1977 utilisée, versions non confondues.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.fifa.com/pt/news/articles/morre-zagallo-homenagem-fifa",
+      "status": "content_missing",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn160view1",
+      "reason": "Page ouverte sans texte exploitable ; pas de preuve textuelle revendiquée, aucune nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.townsandcountrymag.com/leisure/arts-and-culture/a73346438/miss-piggy-interview-2026/",
+      "status": "timeout",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn171view1",
+      "reason": "Ouverture expirée ; source reportée sans nouvelle tentative, aucune preuve confirmée.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www1.rfi.fr/actufr/articles/048/article_25500.asp",
+      "status": "502",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn204view0",
+      "reason": "Entretien seulement visible en résultat de recherche ; aucun candidat confirmé sur cette URL, source reportée sans nouvelle tentative.",
+      "retry_after": null
+    },
+    {
+      "url": "https://ew.com/brooklyn-nine-nine-cast-creatives-tear-up-remembering-andre-braugher-12164808",
+      "status": "internal_error",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn226view0",
+      "reason": "Nouvelle ouverture de la piste non aboutie ; attribution de la courte phrase non établie, pas de candidat.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.pbs.org/wnet/americanmasters/she-was-no-angel-8-mae-west-quotes-that-will-get-your-blood-flowing/15059/",
+      "status": "403",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn230view1",
+      "reason": "Source reportée sans nouvelle tentative ; pas de candidat.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.comedie-francaise.fr/fr/evenements/la-seule-certitude-que-jai-cest-detre-dans-le-doute18-19",
+      "status": "redirect_without_evidence",
+      "observed": "2026-10-10",
+      "retrieval_ref": "turn242view1",
+      "reason": "Redirection vers recherche générale ; le titre trouvé n’est pas une preuve de réplique.",
+      "retry_after": null
+    },
+    {
+      "url": null,
+      "status": "403",
+      "observed": "2026-10-10",
+      "reason": "403 observé sur turn256view2 ; URL exacte non recopiée. Relecture de la référence renvoie une erreur interne, aucune preuve acquise.",
+      "retrieval_ref": "turn256view2",
+      "retry_after": null,
+      "title": "Roots — Poetry Society"
+    }
+  ],
+  "official_snapshot": {
+    "repository": "paulhug/programme-sport",
+    "branch": "claude/v2-specialized-systems",
+    "commit": "bf21d4a4af682295f9757fc7c4ed0f898c8110db",
+    "files": 43,
+    "count": 3374,
+    "read_only": true
+  },
+  "limits": [
+    "No audio or video watched",
+    "No scan-level comparison",
+    "No legal publication clearance",
+    "Source-page hashes unavailable; stored hashes cover excerpt only",
+    "Exact/subtext dedup only; semantic and translation equivalents need Claude review",
+    "Snapshot dated; Claude may have added candidates since it was read"
+  ]
+}

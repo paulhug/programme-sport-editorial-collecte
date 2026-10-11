@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-wq-en-nikolai-gogol-3929350",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3929350",
+    "title": "Nikolai Gogol — Wikiquote (en), oldid 3929350",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3929350",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-931f3d838739ffb27ea9c100",
+      "excerpt_pointer": "data/candidates.jsonl#w2-931f3d838739ffb27ea9c100/text_witness",
+      "excerpt_sha256": "7b53e7aa945944386e2322af9622b010e95e18df05c907af42ede8e6cd21ffd3"
+    },
+    {
+      "candidate_id": "w2-553e49424ed317c13761c268",
+      "excerpt_pointer": "data/candidates.jsonl#w2-553e49424ed317c13761c268/text_witness",
+      "excerpt_sha256": "713258ab47c5085a2a6665ef4ca24d33d996f65a217afd0043d0a629e7f0151b"
+    },
+    {
+      "candidate_id": "w2-0d1aa1ef840e709c12371619",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d1aa1ef840e709c12371619/text_witness",
+      "excerpt_sha256": "88184ae9214e1a2f07644dc5074cc6f47d485b80fe96348cd401f03b42765b7c"
+    }
+  ]
+}

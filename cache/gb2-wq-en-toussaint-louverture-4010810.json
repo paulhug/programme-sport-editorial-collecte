@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-toussaint-louverture-4010810",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4010810",
+    "title": "Toussaint Louverture — Wikiquote (en), oldid 4010810",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 4010810",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-03b2d3355b75786176a298bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03b2d3355b75786176a298bc/text_witness",
+      "excerpt_sha256": "a3507670526997bb081125f69c8fcd7d3d5647da480e8b2a4a3f0e75520587ec"
+    }
+  ]
+}

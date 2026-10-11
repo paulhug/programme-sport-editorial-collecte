@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-danish-proverbs-3555041",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3555041",
+    "title": "Danish proverbs — Wikiquote (en), oldid 3555041",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3555041",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b48b3ecec185cb1ce0139ae9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b48b3ecec185cb1ce0139ae9/text_witness",
+      "excerpt_sha256": "da0c2ffd703fac777a637901b241c4a9b9289d325895088b2395dc04e654048b"
+    },
+    {
+      "candidate_id": "w2-946725a4b9c253dfa95ab199",
+      "excerpt_pointer": "data/candidates.jsonl#w2-946725a4b9c253dfa95ab199/text_witness",
+      "excerpt_sha256": "917eca4d5068b6cf8bb92e2b06490000e5172c4ee22697a60249ea76c3fdc552"
+    }
+  ]
+}

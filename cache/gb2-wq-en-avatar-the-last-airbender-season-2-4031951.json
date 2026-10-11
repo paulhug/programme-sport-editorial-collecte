@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-wq-en-avatar-the-last-airbender-season-2-4031951",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4031951",
+    "title": "Avatar: The Last Airbender (season 2) — Wikiquote (en), oldid 4031951",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 4031951",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a94e2518ad80abfacaf307e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a94e2518ad80abfacaf307e4/text_witness",
+      "excerpt_sha256": "0963c25d115d2efb266d95a34ed02334d70591cd62b62a3bb8a094eb1971c912"
+    },
+    {
+      "candidate_id": "w2-ffca68573650c3e9387c03dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffca68573650c3e9387c03dd/text_witness",
+      "excerpt_sha256": "4b0184ab2b0949d0c57397da3053e35234e97459c8f82f66e2ff3d743569b688"
+    },
+    {
+      "candidate_id": "w2-8b1a21e8895f2415c7037870",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8b1a21e8895f2415c7037870/text_witness",
+      "excerpt_sha256": "62485f0249c1392468f2310196429260d9dc35c05e80e11de0fd3b3e49e39771"
+    }
+  ]
+}

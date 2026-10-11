@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-arabic-proverbs-3520765",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3520765",
+    "title": "Arabic proverbs — Wikiquote (en), oldid 3520765",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3520765",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-75de877b4fe6aa0563eafa5a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-75de877b4fe6aa0563eafa5a/text_witness",
+      "excerpt_sha256": "0b5a29cac05d9dd6f79ce3ffdb5ae6a726b22bd11c5d57184394791ec28d7923"
+    },
+    {
+      "candidate_id": "w2-5351d299018a0e0cb0e182e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5351d299018a0e0cb0e182e4/text_witness",
+      "excerpt_sha256": "c573acd0825d5a0b7b6b172fe3d7bd0421765c6866f37c0b4ef0cc698166b6bb"
+    }
+  ]
+}

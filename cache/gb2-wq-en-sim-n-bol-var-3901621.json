@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-sim-n-bol-var-3901621",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3901621",
+    "title": "Simón Bolívar — Wikiquote (en), oldid 3901621",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3901621",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9005"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-deb8866fb914da5cd717ed85",
+      "excerpt_pointer": "data/candidates.jsonl#w2-deb8866fb914da5cd717ed85/text_witness",
+      "excerpt_sha256": "ebbb0ccbae76defee8676f9cc6d7a81847b55c5d3497ac16c5297e4f04c62fb3"
+    },
+    {
+      "candidate_id": "w2-7aea557ef02baa8db5a5cd94",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7aea557ef02baa8db5a5cd94/text_witness",
+      "excerpt_sha256": "1e03cc043e53ceff0a03cd2e812d94c49b1e0723d2d80bca5be80cca148c351f"
+    }
+  ]
+}

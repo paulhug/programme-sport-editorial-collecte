@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-korean-proverbs-3469819",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3469819",
+    "title": "Korean proverbs — Wikiquote (en), oldid 3469819",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3469819",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-46cefba0d0c88f7957f94851",
+      "excerpt_pointer": "data/candidates.jsonl#w2-46cefba0d0c88f7957f94851/text_witness",
+      "excerpt_sha256": "25d24cb9b2e2f8e11c1740b779ed51c32e001f44a429c9565cfd08d8f5754e6c"
+    },
+    {
+      "candidate_id": "w2-480a7e0480e4cdcec71e7691",
+      "excerpt_pointer": "data/candidates.jsonl#w2-480a7e0480e4cdcec71e7691/text_witness",
+      "excerpt_sha256": "65ef50cf8a90240f0ebcc4bb513047733aca659f16b7eb767fdb63dc101b6970"
+    }
+  ]
+}

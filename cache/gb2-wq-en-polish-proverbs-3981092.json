@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-polish-proverbs-3981092",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3981092",
+    "title": "Polish proverbs — Wikiquote (en), oldid 3981092",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3981092",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-783471dd9021608dabe8265e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-783471dd9021608dabe8265e/text_witness",
+      "excerpt_sha256": "667e332299feaf4d128a80ee420841bc9e2550de5e30f405238f490b93cad8e8"
+    },
+    {
+      "candidate_id": "w2-cbdb5b398851f918e8b8c687",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cbdb5b398851f918e8b8c687/text_witness",
+      "excerpt_sha256": "8a2f27f0b0596fe56531a6869198215867fac765fbb3fb6711b37b407525aec1"
+    }
+  ]
+}

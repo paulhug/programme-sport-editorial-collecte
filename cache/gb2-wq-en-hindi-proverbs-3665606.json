@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-hindi-proverbs-3665606",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3665606",
+    "title": "Hindi proverbs — Wikiquote (en), oldid 3665606",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:00Z",
+    "revision": "oldid 3665606",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9004"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-553737b21725ad66bb41a982",
+      "excerpt_pointer": "data/candidates.jsonl#w2-553737b21725ad66bb41a982/text_witness",
+      "excerpt_sha256": "d2a2c262758d058820da83d68f2a1f5717dfbd17fd125a7e7308564163a19ae4"
+    },
+    {
+      "candidate_id": "w2-f42c787d092018e097042c64",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f42c787d092018e097042c64/text_witness",
+      "excerpt_sha256": "7b9b7e0e75b405386b9af9ec2a9a82474ab2eac6f4c7060a0f4dc9edf76f4558"
+    }
+  ]
+}
