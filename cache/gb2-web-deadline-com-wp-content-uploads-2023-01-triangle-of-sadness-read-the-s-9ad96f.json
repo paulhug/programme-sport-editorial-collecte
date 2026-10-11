@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-deadline-com-wp-content-uploads-2023-01-triangle-of-sadness-read-the-s-9ad96f",
+    "url": "https://deadline.com/wp-content/uploads/2023/01/Triangle-Of-Sadness-Read-The-Screenplay.pdf",
+    "title": "« Sans filtre (Triangle of Sadness) » — scénario (Deadline)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Ruben Östlund) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a6998eb11e0a34ef2f492794",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6998eb11e0a34ef2f492794/text_witness",
+      "excerpt_sha256": "b18b92b5d91077ed213865a5813d29e2bfcb71b1d02a85bbf09c5591908434ee"
+    },
+    {
+      "candidate_id": "w2-dab9b7ad6b6d6519140fba15",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dab9b7ad6b6d6519140fba15/text_witness",
+      "excerpt_sha256": "5a0d875282972be585ff4cecd80f4d664f08f3513829643f927adee043c9b820"
+    }
+  ]
+}

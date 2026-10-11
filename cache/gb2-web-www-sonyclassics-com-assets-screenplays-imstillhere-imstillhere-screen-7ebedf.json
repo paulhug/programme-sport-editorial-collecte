@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-imstillhere-imstillhere-screen-7ebedf",
+    "url": "https://www.sonyclassics.com/assets/screenplays/imstillhere/imstillhere-screenplay.pdf",
+    "title": "« Je suis toujours là (Ainda Estou Aqui) » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Murilo Hauser et Heitor Lorega) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6c13bc967ae95453aa680149",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c13bc967ae95453aa680149/text_witness",
+      "excerpt_sha256": "7d5f1cc33080a39ce87f365780a2c2744d2c44612b416a468223ba42f2c94eb1"
+    },
+    {
+      "candidate_id": "w2-f5bc15d8269f3888dc739f7b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f5bc15d8269f3888dc739f7b/text_witness",
+      "excerpt_sha256": "e0351fb9a892249eb4abc7d99702fa3656859af453119444da200b9b6caab654"
+    },
+    {
+      "candidate_id": "w2-9422dda9be07b25c607f3884",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9422dda9be07b25c607f3884/text_witness",
+      "excerpt_sha256": "c43109dc17d2b831fe994cbc9c969a8fe9377374eb9b77c90b9c3a311abd1ee9"
+    }
+  ]
+}

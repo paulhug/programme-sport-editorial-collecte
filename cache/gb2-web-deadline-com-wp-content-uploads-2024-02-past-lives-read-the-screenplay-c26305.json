@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-deadline-com-wp-content-uploads-2024-02-past-lives-read-the-screenplay-c26305",
+    "url": "https://deadline.com/wp-content/uploads/2024/02/Past-Lives-Read-The-Screenplay.pdf",
+    "title": "« Past Lives » — scénario (Deadline)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Celine Song) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4c8f80b177f8b31399fe1581",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c8f80b177f8b31399fe1581/text_witness",
+      "excerpt_sha256": "7685f9479df23cafa00f7988b420586a5ab7a1ea08d14d43e9bcb6d15ddbc8c9"
+    },
+    {
+      "candidate_id": "w2-e66ad83f02cf471120cb9147",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e66ad83f02cf471120cb9147/text_witness",
+      "excerpt_sha256": "419475c3e7b34f1c366ed84b56d7d2af5be4d69665b5960cde2b54571a6cc48a"
+    },
+    {
+      "candidate_id": "w2-61ae2c5ed45b78b80f66346b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-61ae2c5ed45b78b80f66346b/text_witness",
+      "excerpt_sha256": "9cb5bbf130c9092e4e1bebd32f526738826ce77ffd3e4b0756e0afc03f61a566"
+    }
+  ]
+}

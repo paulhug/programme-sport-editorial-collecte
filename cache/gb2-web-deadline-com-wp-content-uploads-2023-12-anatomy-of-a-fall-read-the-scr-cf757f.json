@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-deadline-com-wp-content-uploads-2023-12-anatomy-of-a-fall-read-the-scr-cf757f",
+    "url": "https://deadline.com/wp-content/uploads/2023/12/Anatomy-Of-A-Fall-Read-The-Screenplay.pdf",
+    "title": "« Anatomie d’une chute » — scénario (Deadline)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Justine Triet et Arthur Harari) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-60a03eb6801bf48a3562e66b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-60a03eb6801bf48a3562e66b/text_witness",
+      "excerpt_sha256": "8b5d41a53ea00393c47da7b4fe21711244ba0523776faeec668522a07a84f2f8"
+    },
+    {
+      "candidate_id": "w2-d765f0889b5f053dfd09d090",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d765f0889b5f053dfd09d090/text_witness",
+      "excerpt_sha256": "3efe3697d223e2ab6a1351f9dd555e3206909cd95990fc57cc2220d9ac9e4c45"
+    },
+    {
+      "candidate_id": "w2-fb0f3f707c323d2e51ab724a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb0f3f707c323d2e51ab724a/text_witness",
+      "excerpt_sha256": "27638d734348619a58758c483a74bb0108a0bd1664038f68384492588509ef52"
+    }
+  ]
+}

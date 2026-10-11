@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-24ed59",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Esperienza&oldid=3749510",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Esperienza » — it.wikisource (révision 3749510)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "oldid 3749510",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5aebda5c08eb2429c9d5d691",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5aebda5c08eb2429c9d5d691/text_witness",
+      "excerpt_sha256": "1e4bbe6c7750e7b35c4d270746c559fc922ffccd91874236fffe8cb46640e26a"
+    },
+    {
+      "candidate_id": "w2-e389213fda871ebcf938770c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e389213fda871ebcf938770c/text_witness",
+      "excerpt_sha256": "00ed3ee1f2385e7216f90b2a95c4d522908263dcb99fb6550942e7c36f9b485d"
+    },
+    {
+      "candidate_id": "w2-7348e587646c1949c4df2258",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7348e587646c1949c4df2258/text_witness",
+      "excerpt_sha256": "7a2179522ba91211e1f9f44589cac29124a0a7b5359d4d749548afb353564434"
+    }
+  ]
+}

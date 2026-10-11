@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-theroomnextdoor-theroomnextdoo-2bdc85",
+    "url": "https://www.sonyclassics.com/assets/screenplays/theroomnextdoor/theroomnextdoor-screenplay.pdf",
+    "title": "« La Chambre d’à côté (The Room Next Door) » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Pedro Almodóvar) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f526edfe7932e629c6a203a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f526edfe7932e629c6a203a3/text_witness",
+      "excerpt_sha256": "a39d39e6177f130edadd72bb776789c55047e0685add9b6190d0ccd3f24a9f53"
+    },
+    {
+      "candidate_id": "w2-dd035d683c1e6e026800dced",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd035d683c1e6e026800dced/text_witness",
+      "excerpt_sha256": "2fa51bb4285f1311f0641ca1a91c8025b5beb2fd9ceff149a58364d9c0b3ac39"
+    }
+  ]
+}

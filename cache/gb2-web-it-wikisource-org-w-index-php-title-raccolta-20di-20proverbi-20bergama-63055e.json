@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-63055e",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Casa&oldid=3823962",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Casa » — it.wikisource (révision 3823962)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "oldid 3823962",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-71d5bdd5f627878a3ef27f0f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71d5bdd5f627878a3ef27f0f/text_witness",
+      "excerpt_sha256": "cdd47a3b92719b8238760d014ab6bffa9d59188ab9b826bb242772da39cc459d"
+    },
+    {
+      "candidate_id": "w2-5994c25176aa8d7f0ab6c111",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5994c25176aa8d7f0ab6c111/text_witness",
+      "excerpt_sha256": "d21bc375bc767f36831c6815a19391fdfd664926250983098c3402e716fb1459"
+    }
+  ]
+}

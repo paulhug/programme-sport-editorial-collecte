@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-4b3b4d",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Avarizia&oldid=3749486",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Avarizia » — it.wikisource (révision 3749486)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "oldid 3749486",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dd8a65699b9be1bbbf597f49",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd8a65699b9be1bbbf597f49/text_witness",
+      "excerpt_sha256": "0d80e220107455a483788d76b778714de6a8f774893c55651fbc82ec481891ba"
+    },
+    {
+      "candidate_id": "w2-36d8044d99fd3dc51912d53e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36d8044d99fd3dc51912d53e/text_witness",
+      "excerpt_sha256": "00d3c7d26119e5de7973ff25521ffd2ccaa303ffafeebcac45511611d6aa5ed0"
+    }
+  ]
+}

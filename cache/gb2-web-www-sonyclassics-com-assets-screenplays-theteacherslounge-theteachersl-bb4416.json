@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-theteacherslounge-theteachersl-bb4416",
+    "url": "https://www.sonyclassics.com/assets/screenplays/theteacherslounge/theteacherslounge-screenplay.pdf",
+    "title": "« La Salle des profs (Das Lehrerzimmer) » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (İlker Çatak et Johannes Duncker) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-35b28103767bf71d62078436",
+      "excerpt_pointer": "data/candidates.jsonl#w2-35b28103767bf71d62078436/text_witness",
+      "excerpt_sha256": "95406f6f085d397ba82adcefba2fe66970f5a7b733d4ba4b004d62a394a32f0c"
+    },
+    {
+      "candidate_id": "w2-e222fe7e62e2d56a11072124",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e222fe7e62e2d56a11072124/text_witness",
+      "excerpt_sha256": "7bbbb79d6968ae1b30e4bbb3b2ea951c8dd4e55dfa80a8d7126e0f5df3cba596"
+    },
+    {
+      "candidate_id": "w2-48aaba9acead303ffcabbe97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-48aaba9acead303ffcabbe97/text_witness",
+      "excerpt_sha256": "fdf2219135ffa6658c3c10f4ef5ff75e9a14c4ab2a9069b47dfeb5e392eed9c2"
+    }
+  ]
+}

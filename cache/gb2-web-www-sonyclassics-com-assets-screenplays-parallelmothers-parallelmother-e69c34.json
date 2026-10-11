@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-parallelmothers-parallelmother-e69c34",
+    "url": "https://www.sonyclassics.com/assets/screenplays/parallelmothers/parallelmothers-screenplay.pdf",
+    "title": "« Madres paralelas » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Pedro Almodóvar) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f6babd79c243461c969d01fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f6babd79c243461c969d01fc/text_witness",
+      "excerpt_sha256": "565f4a7495b59c3e25e6325fb146f69ad4178990fd73a98b1454aafcd8565df9"
+    },
+    {
+      "candidate_id": "w2-e4e2f0470e23ce7df5917d96",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e4e2f0470e23ce7df5917d96/text_witness",
+      "excerpt_sha256": "da5d2c96e7cf76605df364409662d6455b078068a180e2d77c9a6c736776cc8b"
+    }
+  ]
+}

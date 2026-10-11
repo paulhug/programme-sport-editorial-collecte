@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-deadline-com-wp-content-uploads-2024-01-the-zone-of-interest-read-the-89e7d7",
+    "url": "https://deadline.com/wp-content/uploads/2024/01/The-Zone-Of-Interest-Read-The-Screenplay.pdf",
+    "title": "« The Zone of Interest » — scénario (Deadline)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Jonathan Glazer) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-712f874c8a300dbcde1c6629",
+      "excerpt_pointer": "data/candidates.jsonl#w2-712f874c8a300dbcde1c6629/text_witness",
+      "excerpt_sha256": "461aa97d8598767cc990d6d39cca1c6275fec8b2317562216d6fcc4d72afa403"
+    },
+    {
+      "candidate_id": "w2-6755ff26a791dae779b6122b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6755ff26a791dae779b6122b/text_witness",
+      "excerpt_sha256": "9045851575866bbbf49fec967f456e760900899715e05bca46b0041937460cfb"
+    }
+  ]
+}

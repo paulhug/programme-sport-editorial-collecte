@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-deadline-com-wp-content-uploads-2020-01-parasite-script-pdf-58f35c",
+    "url": "https://deadline.com/wp-content/uploads/2020/01/parasite-script.pdf",
+    "title": "« Parasite » — scénario (Deadline)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:41:20Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée (Bong Joon-ho et Han Jin-won) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9024"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fe18e8dc05c2c034b7ba050b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fe18e8dc05c2c034b7ba050b/text_witness",
+      "excerpt_sha256": "d9dd6c48336049c834cf7ee16037e548c1fe67fe0f354c44c6e208f5579362df"
+    },
+    {
+      "candidate_id": "w2-d36e8be9076fa10c0fc7fe31",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d36e8be9076fa10c0fc7fe31/text_witness",
+      "excerpt_sha256": "344faed7371b288f0c8bc05e6ac0fdc93479ce762cb157106e642b9adfa87515"
+    },
+    {
+      "candidate_id": "w2-b8f0727b493e000233f5f4f8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b8f0727b493e000233f5f4f8/text_witness",
+      "excerpt_sha256": "080e1c2d71c28204d64b5f040d442639dbbe6c1347e823b2fabd60b94328dce4"
+    }
+  ]
+}
