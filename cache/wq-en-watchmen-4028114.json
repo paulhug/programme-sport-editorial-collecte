@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-watchmen-4028114",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4028114",
+    "title": "Watchmen",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T01:15:00Z",
+    "revision": "oldid 4028114",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l'album n'a pas été relu. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot801"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b675296cb50572a805cec915",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b675296cb50572a805cec915/text_witness",
+      "excerpt_sha256": "7664acb366f18ba4b3275c3905a97782a71eda54921bb4a5e788d7bb2bfe2846"
+    },
+    {
+      "candidate_id": "w2-5c525ccc59c68ce142b20657",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c525ccc59c68ce142b20657/text_witness",
+      "excerpt_sha256": "30e0290922de95abae732b5a0eb1adef2be05ef92fb3c795a79b49c2b2cb7aad"
+    },
+    {
+      "candidate_id": "w2-19db9250100e91621771b5a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-19db9250100e91621771b5a8/text_witness",
+      "excerpt_sha256": "b368e1482b9b6977334486978c60fe58bf6951314ed3fbfcd43ea9bcac48c863"
+    }
+  ]
+}

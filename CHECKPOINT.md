@@ -171,6 +171,9 @@ Lot 799 : *La La Land*, 3 citations, 20 mots, 0 rejet. Damien Chazelle. Carton :
 
 Lot 800 : *Le Petit Prince*, livre, 2 citations, 17 mots, 0 rejet. Antoine de Saint-Exupéry, 1943. Déjà en français, pas de traduction. Le petit prince : « S'il vous plaît... dessine-moi un mouton. » Sans locuteur sur la page : « Tu deviens responsable pour toujours de ce que tu as apprivoisé. » Déjà à l'index officiel : « On ne voit bien qu'avec le cœur » et « L'essentiel est invisible pour les yeux » (`saint-exupery-essentiel`). *Hamlet* n'a pas répondu, *Mad Men* et *Cyrano* sont des résumés vides, *Maus* est absent. `verify` : 3 196. Tests : 18, OK. Prochain lot : 801.
 
+Lot 801 : *Watchmen*, bande dessinée, 3 citations, 19 mots, 0 rejet. Alan Moore, dessins de Dave Gibbons, 1986-87. Adrian Veidt : « I did it thirty-five minutes ago. » Rorschach : « No. Not even in the face of Armageddon. » Ozymandias : « We can save this world. » « Never compromise » est en italique, non repris. La phrase de Doctor Manhattan sur la vie (12 mots) ne tenait plus. *The Sopranos* n'a pas répondu. Traductions de travail. `verify` : 3 199. Tests : 18, OK. Prochain lot : 802.
+
+
 
 
 
