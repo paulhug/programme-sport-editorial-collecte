@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "mamo-geneon-wq-173",
+    "url": "https://en.wikiquote.org/wiki/Mystery_of_Mamo",
+    "title": "The Mystery of Mamo — Wikiquote, section sous-titres Geneon",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:11:47.786691Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn633view0",
+    "note": "La page revendique des sous-titres officiels Geneon ; édition matérielle non consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-35b322ee4129efa6baa6b801",
+      "excerpt_pointer": "data/candidates.jsonl#w2-35b322ee4129efa6baa6b801/text_witness",
+      "excerpt_sha256": "012d8911fcaf8950905209f98d2f534fc7cdf149d09ac3c3373fb12de87b8103"
+    },
+    {
+      "candidate_id": "w2-0512f8fe16857dbc75391aa2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0512f8fe16857dbc75391aa2/text_witness",
+      "excerpt_sha256": "63ba5d6d926e409e0691696bb14f985f9d6ade1abef87161e6b3a313e641250a"
+    }
+  ]
+}

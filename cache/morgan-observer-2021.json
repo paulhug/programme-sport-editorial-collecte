@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "morgan-observer-2021",
+    "url": "https://www.theguardian.com/culture/2021/dec/05/we-always-need-stuff-that-cheers-us-up-diane-morgan-on-love-laughs-and-learning-to-let-go",
+    "title": "Diane Morgan — Michael Segalov, The Observer, 5 décembre 2021",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:12:35.067489Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn636view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4d26ef521e5de914800aa1d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d26ef521e5de914800aa1d2/text_witness",
+      "excerpt_sha256": "e4ae2a0facb1643776e87bec64e4a3cec36815b0910098bdd04069e296777cc7"
+    },
+    {
+      "candidate_id": "w2-5c37dbc72667cf49e58f3ccb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c37dbc72667cf49e58f3ccb/text_witness",
+      "excerpt_sha256": "66ee1433f4d95bdf14fcc5b0703d5f80d15b90409ff803d00edca93b95763bcd"
+    }
+  ]
+}

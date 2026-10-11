@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "reaper-wq-173",
+    "url": "https://en.wikiquote.org/wiki/Reaper_(TV_series)",
+    "title": "Reaper — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:11:47.786660Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn632view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-66cea9ce98fcfa81e223f415",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66cea9ce98fcfa81e223f415/text_witness",
+      "excerpt_sha256": "c658760bf033d593ae68e54c06924ee3c511c308bba4b7dbda645f04e21fbd23"
+    },
+    {
+      "candidate_id": "w2-4bcb1fe265f89f522c403add",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4bcb1fe265f89f522c403add/text_witness",
+      "excerpt_sha256": "50d3f9e594f3c3564fb18cbdebb8df36070497809f67d66817b14383855303ac"
+    },
+    {
+      "candidate_id": "w2-7883e4dbfed0e408d463e85c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7883e4dbfed0e408d463e85c/text_witness",
+      "excerpt_sha256": "03787af8fe94ae7d87bd099b3126bebbb06631aca34aac1f9aa8bc0f064686b8"
+    }
+  ]
+}

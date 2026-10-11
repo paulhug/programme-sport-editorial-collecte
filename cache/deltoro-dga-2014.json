@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "deltoro-dga-2014",
+    "url": "https://www.dga.org/craft/dgaq/issues/1401-winter-2014/dga-interview-del-toro",
+    "title": "Beauty and the Beasts — Guillermo del Toro, Rob Feld, DGA Quarterly, hiver 2014",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:12:35.067496Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn637view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e997cf1b4ec135b246c51494",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e997cf1b4ec135b246c51494/text_witness",
+      "excerpt_sha256": "c8983d4fd366dc126df6a629be3ee0b755d6322d725d1e148c6612207432c9ec"
+    },
+    {
+      "candidate_id": "w2-759156aada643ca1587bdb3b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-759156aada643ca1587bdb3b/text_witness",
+      "excerpt_sha256": "70b5dcf8d9e97e65c8b466dc1e5e2c72d0838d5e056f85379aa89393ab3a2127"
+    },
+    {
+      "candidate_id": "w2-50f8340d399137be29e6a34a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-50f8340d399137be29e6a34a/text_witness",
+      "excerpt_sha256": "85f8391127385ff4de5fb049866ef0a2e59857ab7581660f479404955a14c74e"
+    }
+  ]
+}

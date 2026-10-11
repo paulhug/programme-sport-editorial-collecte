@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "takahashi-gematsu-2019",
+    "url": "https://www.gematsu.com/2019/06/wattam-interview-with-creator-keita-takahashi-at-bitsummit-7-spirits",
+    "title": "Keita Takahashi, entretien avec Sal Romano au BitSummit — Gematsu, 5 juin 2019",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:13:22.708906Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn640view0",
+    "note": "Gematsu autorise la reproduction avec reconnaissance de la source : titre et URL conservés. Aucun entretien complet copié."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2d47b5f0132698fdb277b83d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d47b5f0132698fdb277b83d/text_witness",
+      "excerpt_sha256": "51a6fbd352afebd8d189327e8662703962152052a7e0d89170d8f9bdfda89512"
+    },
+    {
+      "candidate_id": "w2-0c76898dbfde8160f059e7f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c76898dbfde8160f059e7f3/text_witness",
+      "excerpt_sha256": "39fc8ed933c1e1911c32f642af0101956e353b671b17e6d522a3e57d6243965d"
+    }
+  ]
+}

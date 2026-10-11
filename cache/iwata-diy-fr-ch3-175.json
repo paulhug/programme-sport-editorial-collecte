@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "iwata-diy-fr-ch3-175",
+    "url": "https://www.nintendo.com/fr-fr/Iwata-demande/Iwata-demande-WarioWare-D-I-Y-/Iwata-demande-WarioWare-D-I-Y-/3-Differents-mouvements-combines/3-Differents-mouvements-combines-215105.html",
+    "title": "Iwata demande — WarioWare D.I.Y., chapitre 3, Nintendo FR",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:13:22.708932Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn640view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c65d32554ffba07d7267fe13",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c65d32554ffba07d7267fe13/text_witness",
+      "excerpt_sha256": "4707502e8445a6bbea9c66dd00962004d62d518af5aead5856c17a7ee0cb1169"
+    },
+    {
+      "candidate_id": "w2-0529aa0f1a0ac494114c4311",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0529aa0f1a0ac494114c4311/text_witness",
+      "excerpt_sha256": "d5188f71b38e4cec7b2d86a00c922d2a9a855395090667f4587ca4e41c759783"
+    }
+  ]
+}
