@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2084-old-7c4149",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2084&oldid=9395243",
+    "title": "Montesquieu, « Lettres persanes/Lettre 84 » (éd. Lefèvre 1873) — fr.wikisource (révision 9395243)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 9395243",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-563b6aa4346d77833a4d1f61",
+      "excerpt_pointer": "data/candidates.jsonl#w2-563b6aa4346d77833a4d1f61/text_witness",
+      "excerpt_sha256": "968c0eef33cb8ed9cf3b1e751a51ef00f5437d620c24f04845f8e00a833d37b7"
+    },
+    {
+      "candidate_id": "w2-25d56f6d4ce96156e044b9fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25d56f6d4ce96156e044b9fa/text_witness",
+      "excerpt_sha256": "08eacfb0c1df263f859fec22fee20a6e2b99f0bf1af7ebdb3c828b13392608c9"
+    }
+  ]
+}

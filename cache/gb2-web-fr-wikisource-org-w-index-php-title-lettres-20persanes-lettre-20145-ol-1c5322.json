@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-20145-ol-1c5322",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20145&oldid=6155267",
+    "title": "Montesquieu, « Lettres persanes/Lettre 145 » (éd. Lefèvre 1873) — fr.wikisource (révision 6155267)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 6155267",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-baebc842389b940a787c1194",
+      "excerpt_pointer": "data/candidates.jsonl#w2-baebc842389b940a787c1194/text_witness",
+      "excerpt_sha256": "a5f98f6c92732d136ff33ce2c54a926dac805ca9d75c036b7c612f489c347165"
+    },
+    {
+      "candidate_id": "w2-87c7f2f1919183704849c619",
+      "excerpt_pointer": "data/candidates.jsonl#w2-87c7f2f1919183704849c619/text_witness",
+      "excerpt_sha256": "c588d45862d603b310ded78e0dd7b234adb24c163900f0016d38b970022c545f"
+    }
+  ]
+}

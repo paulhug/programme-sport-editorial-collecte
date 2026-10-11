@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xlix-old-d13e47",
+    "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XLIX&oldid=3737732",
+    "title": "Giacomo Leopardi, « Pensieri (Leopardi)/XLIX » — it.wikisource (révision 3737732)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 3737732",
+    "rights": "Leopardi mort en 1837 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3ae756bd3436d327719b321f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3ae756bd3436d327719b321f/text_witness",
+      "excerpt_sha256": "8bce7286f048b074284b1dacb074902c4f91a2986e35d9830b6a7c414d2bb1e9"
+    }
+  ]
+}

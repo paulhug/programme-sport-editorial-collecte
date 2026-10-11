@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xxiv-old-5f0f75",
+    "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XXIV&oldid=3737745",
+    "title": "Giacomo Leopardi, « Pensieri (Leopardi)/XXIV » — it.wikisource (révision 3737745)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 3737745",
+    "rights": "Leopardi mort en 1837 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9b2e27ce63f52111c3e632ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b2e27ce63f52111c3e632ea/text_witness",
+      "excerpt_sha256": "40fa82a0d18b593052685ae08df2a54eadbf02fe3879ccfa09bff3d0b1091267"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2073-old-8e2401",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2073&oldid=9329958",
+    "title": "Montesquieu, « Lettres persanes/Lettre 73 » (éd. Lefèvre 1873) — fr.wikisource (révision 9329958)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 9329958",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8af8281698e684bdda165fe1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8af8281698e684bdda165fe1/text_witness",
+      "excerpt_sha256": "03d2344e9569d47fb9a664d6792f3100ae99456ec33533f1d131496951e9c00c"
+    }
+  ]
+}

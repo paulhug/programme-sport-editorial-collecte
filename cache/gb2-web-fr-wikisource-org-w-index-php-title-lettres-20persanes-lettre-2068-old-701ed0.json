@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2068-old-701ed0",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2068&oldid=9323089",
+    "title": "Montesquieu, « Lettres persanes/Lettre 68 » (éd. Lefèvre 1873) — fr.wikisource (révision 9323089)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 9323089",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2231827dbedf1d229cc3df83",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2231827dbedf1d229cc3df83/text_witness",
+      "excerpt_sha256": "f3c06065097ad4cacb2c4e889cf337bc2aa0c4d9ee106c304b3b529eef80b64c"
+    }
+  ]
+}

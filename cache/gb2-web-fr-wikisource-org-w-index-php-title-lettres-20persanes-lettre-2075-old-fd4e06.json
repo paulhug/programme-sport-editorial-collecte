@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2075-old-fd4e06",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2075&oldid=9332777",
+    "title": "Montesquieu, « Lettres persanes/Lettre 75 » (éd. Lefèvre 1873) — fr.wikisource (révision 9332777)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 9332777",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-93ded8247eb30b0844b6fbb2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-93ded8247eb30b0844b6fbb2/text_witness",
+      "excerpt_sha256": "853d91526c60c5f047d28fd52334229bca6b62c629b76811c7890374c48d9e21"
+    },
+    {
+      "candidate_id": "w2-a501e5d292cc5e8c3b29dad2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a501e5d292cc5e8c3b29dad2/text_witness",
+      "excerpt_sha256": "b09ba94e310e3ce36e57663db26a7c23348db902be500ba211c994ef81f1f4b0"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-lix-oldi-078528",
+    "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/LIX&oldid=3737672",
+    "title": "Giacomo Leopardi, « Pensieri (Leopardi)/LIX » — it.wikisource (révision 3737672)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 3737672",
+    "rights": "Leopardi mort en 1837 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5947d1096a800e4821ecb953",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5947d1096a800e4821ecb953/text_witness",
+      "excerpt_sha256": "ea2f462710003d99ba51f4440ce0665dea48f958611c1ca02efd1ed10325532a"
+    }
+  ]
+}

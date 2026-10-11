@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-20117-ol-479ed3",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20117&oldid=6155200",
+    "title": "Montesquieu, « Lettres persanes/Lettre 117 » (éd. Lefèvre 1873) — fr.wikisource (révision 6155200)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 6155200",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bb33d4bbc3f97e4c75c0e75c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb33d4bbc3f97e4c75c0e75c/text_witness",
+      "excerpt_sha256": "fbfb1d54b7d9d089726385838f6b5d3a9ff63c91405666ff083dbb66dd8f12ab"
+    }
+  ]
+}

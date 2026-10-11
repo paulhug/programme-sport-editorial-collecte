@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-20101-ol-f8d15b",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20101&oldid=6155182",
+    "title": "Montesquieu, « Lettres persanes/Lettre 101 » (éd. Lefèvre 1873) — fr.wikisource (révision 6155182)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 6155182",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fa3f2df6616f9c496101a36f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fa3f2df6616f9c496101a36f/text_witness",
+      "excerpt_sha256": "d2a7add8e2d0d6d91f1e9772c5bae1e6bbb96fb0b93e39601d234c54ac95979a"
+    }
+  ]
+}

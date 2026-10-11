@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-20108-ol-aa5d86",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20108&oldid=6155190",
+    "title": "Montesquieu, « Lettres persanes/Lettre 108 » (éd. Lefèvre 1873) — fr.wikisource (révision 6155190)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:56+02:00",
+    "revision": "oldid 6155190",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9048"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f90819fc598c9c7bacee6a10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f90819fc598c9c7bacee6a10/text_witness",
+      "excerpt_sha256": "4d2ccefd710ef41af1579fa2fca0b1a97509d45903e2d8c6d5bf67ed6e5c03a7"
+    }
+  ]
+}
