@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-strangelove-4027462",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4027462",
+    "title": "Dr. Strangelove",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T14:17:58Z",
+    "revision": "oldid 4027462",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 21,
+    "retrieval_ref": "grok-classic-2026-10-11-lot755-en-fr-pop"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-74300006e9e9b4401434da20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-74300006e9e9b4401434da20/text_witness",
+      "excerpt_sha256": "29ba4826f42a41e6c20cfc79da353f90ba1e4b7dc4bed7c1b8f4772bc8231157"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-meangirls-4001554",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4001554",
+    "title": "Mean Girls (2004 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T14:17:58Z",
+    "revision": "oldid 4001554",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 15,
+    "retrieval_ref": "grok-classic-2026-10-11-lot755-en-fr-pop"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dd7d0e07cd415058f31f2c73",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd7d0e07cd415058f31f2c73/text_witness",
+      "excerpt_sha256": "3bba87a4173fea6f867142733cab13cc0ce289e3a943b1ddcf12d71b7e6e43a8"
+    },
+    {
+      "candidate_id": "w2-cce20ef7ddd5ecc86804c37b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cce20ef7ddd5ecc86804c37b/text_witness",
+      "excerpt_sha256": "4323c4b44d172b15843b10f91824625439cd608998eff7f401f61e463bc14dab"
+    }
+  ]
+}

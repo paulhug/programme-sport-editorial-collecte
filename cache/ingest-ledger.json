@@ -9385,5 +9385,35 @@
       "a51dfc32f83108c91e2c961e65ea2867eb66c01a10dd0ca55dc82f00d1a00281",
       "4d332bd14b5ef3816207d7d7a2bc5eb7bfbbcf95b1df9d07868cc5350ccff86d"
     ]
+  },
+  "wq-en-seinfeld-s7-4029867": {
+    "quoted_words": 21,
+    "processed": [
+      "e04ee026607d7ff5d1efa1a020336dc329ed4602917ab2798fb4d0ec17525bb4",
+      "300691ec9b50f9de63ba8d66e86ffcd0fb0d6e2df18850580d394cfb7a1d7d19",
+      "1ad8394ba3c6ad2eea7b1b03571001d8d641a8f78fe79d012c897d1a64fc0352"
+    ]
+  },
+  "wq-en-meangirls-4001554": {
+    "quoted_words": 15,
+    "processed": [
+      "f1f0e2ee1fc7bd9d3cd47085208be303b3e3057568476cb5a0ea6bc070fd0d97",
+      "fa0a39aa9744d9a1993b4c381ef04138627abe23aea3b8984992176df97be495"
+    ]
+  },
+  "wq-en-strangelove-4027462": {
+    "quoted_words": 21,
+    "processed": [
+      "129c60e336ddeac31cc4c3ff75da4e619ebe126d748a93eb536ed62704163c58",
+      "143a1912ce5b2bf72f1d7798d001c65aa54391f91b7fc5db66543e279e2699de",
+      "d834c124637885be6f181985d6a49d5ad083c7a483abbc650e5045771e357d03"
+    ]
+  },
+  "wq-fr-chtis-318532": {
+    "quoted_words": 19,
+    "processed": [
+      "bf423b73b78ec28dbe749aa6b416a32ff8a4c880db97d71a14ae55720ca2930b",
+      "1e438fd236f096617b4d172db86eeabe8f759f44d1596e6849e347b49c9c4bd0"
+    ]
   }
 }

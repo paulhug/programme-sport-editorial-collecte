@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-chtis-318532",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=318532",
+    "title": "Bienvenue chez les Ch'tis",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T14:17:58Z",
+    "revision": "oldid 318532",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 19,
+    "retrieval_ref": "grok-classic-2026-10-11-lot755-en-fr-pop"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-27662905bec2933806886fe0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-27662905bec2933806886fe0/text_witness",
+      "excerpt_sha256": "bbc97586c1721e66393293a52b31929c9ebf8ebd5a676d1463844d2bf7ed07e1"
+    },
+    {
+      "candidate_id": "w2-36905414cfb4d73b4efa48e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36905414cfb4d73b4efa48e2/text_witness",
+      "excerpt_sha256": "85b5f44bdb8d31626731318809ddd88cdbfee8208edf107dec4a0a5fb0754ecf"
+    }
+  ]
+}
