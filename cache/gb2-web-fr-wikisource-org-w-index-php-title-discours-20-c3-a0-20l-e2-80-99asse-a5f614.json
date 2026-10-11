@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-discours-20-c3-a0-20l-e2-80-99asse-a5f614",
+    "url": "https://fr.wikisource.org/w/index.php?title=Discours%20%C3%A0%20l%E2%80%99Assembl%C3%A9e%20l%C3%A9gislative%201849-1851%20LA%20LIBERT%C3%89%20DE%20L%27ENSEIGNEMENT&oldid=16088950",
+    "title": "Victor Hugo, « Discours à l’Assemblée législative 1849-1851 LA LIBERTÉ DE L'ENSEIGNEMENT » — fr.wikisource (révision 16088950)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:24:22+02:00",
+    "revision": "oldid 16088950",
+    "rights": "Hugo mort en 1885 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9061"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e1e28cbe2a7f4268e790dd2c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e1e28cbe2a7f4268e790dd2c/text_witness",
+      "excerpt_sha256": "c7eff37d7b9162513cd6fea29bd894fe5bfaaa4e4b003af6d31e1323aa801f6c"
+    },
+    {
+      "candidate_id": "w2-c4b1ba658c4e765a42e911c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c4b1ba658c4e765a42e911c7/text_witness",
+      "excerpt_sha256": "c2a3bbb3230f83462af2c2fb631a8f156967a5adf015473fc5fcbceca647c69e"
+    },
+    {
+      "candidate_id": "w2-e33782dc1b1ecbea3a8ed3b0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e33782dc1b1ecbea3a8ed3b0/text_witness",
+      "excerpt_sha256": "346bbedad21ce00585a3b883abde3a508083cad8241b03c903cce07ab5b3f5a2"
+    }
+  ]
+}

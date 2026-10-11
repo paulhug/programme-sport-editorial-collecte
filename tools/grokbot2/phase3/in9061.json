@@ -1,0 +1,237 @@
+{
+ "lot": "9061",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-d-c3-a9truire-20la-20mis-c3-a8re-2-b807a3",
+   "url": "https://fr.wikisource.org/w/index.php?title=D%C3%A9truire%20la%20mis%C3%A8re%2C%20Discours%20%C3%A0%20l%27Assembl%C3%A9e%20nationale%20l%C3%A9gislative%209%20juillet%201849%20%28extrait%29&oldid=16088959",
+   "title": "Victor Hugo, « Détruire la misère, Discours à l'Assemblée nationale législative 9 juillet 1849 (extrait) » — fr.wikisource (révision 16088959)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:24:22+02:00",
+   "revision": "oldid 16088959",
+   "rights": "Hugo mort en 1885 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9061"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-discours-20-c3-a0-20l-e2-80-99asse-a5f614",
+   "url": "https://fr.wikisource.org/w/index.php?title=Discours%20%C3%A0%20l%E2%80%99Assembl%C3%A9e%20l%C3%A9gislative%201849-1851%20LA%20LIBERT%C3%89%20DE%20L%27ENSEIGNEMENT&oldid=16088950",
+   "title": "Victor Hugo, « Discours à l’Assemblée législative 1849-1851 LA LIBERTÉ DE L'ENSEIGNEMENT » — fr.wikisource (révision 16088950)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:24:22+02:00",
+   "revision": "oldid 16088950",
+   "rights": "Hugo mort en 1885 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9061"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-d-c3-a9truire-20la-20mis-c3-a8re-2-b807a3",
+   "locator": "Victor Hugo, « Détruire la misère, Discours à l'Assemblée na | c’est l’anarchie qui ouvre les abîmes, mais c’est ",
+   "text_witness": "c’est l’anarchie qui ouvre les abîmes, mais c’est la misère qui les creuse.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Discours sur la misère, Assemblée nationale législative, 9 juillet 1849",
+    "year": 1849,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "Victor Hugo, « Détruire la misère, Discours à l'Assemblée nationale législative 9 juillet 1849 (extrait) » — fr.wikisource (révision 16088959)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource (extrait, catégorie « 100 % ») ; édition imprimée source non indiquée sur la page, non contrôlée. Note Grok Bot 2 : A.",
+    "Page Wikisource d’extraits sans édition source indiquée ; le compte rendu officiel (Moniteur universel) et Actes et paroles n’ont pas été comparés."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "DISCOURS",
+    "POLITIQUE"
+   ],
+   "tones": [
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-d-c3-a9truire-20la-20mis-c3-a8re-2-b807a3",
+   "locator": "Victor Hugo, « Détruire la misère, Discours à l'Assemblée na | Vous n’avez rien fait tant que le peuple souffre!",
+   "text_witness": "Vous n’avez rien fait tant que le peuple souffre!",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Discours sur la misère, Assemblée nationale législative, 9 juillet 1849",
+    "year": 1849,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "Victor Hugo, « Détruire la misère, Discours à l'Assemblée nationale législative 9 juillet 1849 (extrait) » — fr.wikisource (révision 16088959)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource (extrait, catégorie « 100 % ») ; édition imprimée source non indiquée sur la page, non contrôlée. Note Grok Bot 2 : A.",
+    "Page Wikisource d’extraits sans édition source indiquée ; le compte rendu officiel (Moniteur universel) et Actes et paroles n’ont pas été comparés."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "DISCOURS",
+    "POLITIQUE"
+   ],
+   "tones": [
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-discours-20-c3-a0-20l-e2-80-99asse-a5f614",
+   "locator": "Victor Hugo, « Discours à l’Assemblée législative 1849-1851  | Quand vous forgez une chaîne, vous dites : Voici u",
+   "text_witness": "Quand vous forgez une chaîne, vous dites : Voici une liberté!",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Discours sur la liberté de l’enseignement, Assemblée législative, 15 janvier 1850, dans Actes et paroles, vol. 2 (Hetzel)",
+    "year": 1850,
+    "medium": "discours"
+   },
+   "context_fr": "Apostrophe au « parti clérical ».",
+   "reference": "Victor Hugo, « Discours à l’Assemblée législative 1849-1851 LA LIBERTÉ DE L'ENSEIGNEMENT » — fr.wikisource (révision 16088950)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource d’Actes et paroles, vol. 2 (Hetzel) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Version revue par Hugo pour Actes et paroles ; peut différer du compte rendu de séance."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "DISCOURS",
+    "POLITIQUE",
+    "RELIGION"
+   ],
+   "tones": [
+    "IRONIC",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-discours-20-c3-a0-20l-e2-80-99asse-a5f614",
+   "locator": "Victor Hugo, « Discours à l’Assemblée législative 1849-1851  | C’est une confiscation intitulée donation.",
+   "text_witness": "C’est une confiscation intitulée donation.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Discours sur la liberté de l’enseignement, Assemblée législative, 15 janvier 1850, dans Actes et paroles, vol. 2 (Hetzel)",
+    "year": 1850,
+    "medium": "discours"
+   },
+   "context_fr": "À propos du projet de loi Falloux.",
+   "reference": "Victor Hugo, « Discours à l’Assemblée législative 1849-1851 LA LIBERTÉ DE L'ENSEIGNEMENT » — fr.wikisource (révision 16088950)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource d’Actes et paroles, vol. 2 (Hetzel) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Version revue par Hugo pour Actes et paroles ; peut différer du compte rendu de séance."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "DISCOURS",
+    "POLITIQUE",
+    "RELIGION"
+   ],
+   "tones": [
+    "IRONIC",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-discours-20-c3-a0-20l-e2-80-99asse-a5f614",
+   "locator": "Victor Hugo, « Discours à l’Assemblée législative 1849-1851  | Vous êtes les metteurs en scène de la sainteté.",
+   "text_witness": "Vous êtes les metteurs en scène de la sainteté.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Discours sur la liberté de l’enseignement, Assemblée législative, 15 janvier 1850, dans Actes et paroles, vol. 2 (Hetzel)",
+    "year": 1850,
+    "medium": "discours"
+   },
+   "context_fr": "Apostrophe au « parti clérical ».",
+   "reference": "Victor Hugo, « Discours à l’Assemblée législative 1849-1851 LA LIBERTÉ DE L'ENSEIGNEMENT » — fr.wikisource (révision 16088950)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource d’Actes et paroles, vol. 2 (Hetzel) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Version revue par Hugo pour Actes et paroles ; peut différer du compte rendu de séance."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "DISCOURS",
+    "POLITIQUE",
+    "RELIGION"
+   ],
+   "tones": [
+    "IRONIC",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

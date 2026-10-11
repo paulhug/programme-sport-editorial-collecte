@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-d-c3-a9truire-20la-20mis-c3-a8re-2-b807a3",
+    "url": "https://fr.wikisource.org/w/index.php?title=D%C3%A9truire%20la%20mis%C3%A8re%2C%20Discours%20%C3%A0%20l%27Assembl%C3%A9e%20nationale%20l%C3%A9gislative%209%20juillet%201849%20%28extrait%29&oldid=16088959",
+    "title": "Victor Hugo, « Détruire la misère, Discours à l'Assemblée nationale législative 9 juillet 1849 (extrait) » — fr.wikisource (révision 16088959)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:24:22+02:00",
+    "revision": "oldid 16088959",
+    "rights": "Hugo mort en 1885 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9061"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-364ab80a388f2e8bd17d2e35",
+      "excerpt_pointer": "data/candidates.jsonl#w2-364ab80a388f2e8bd17d2e35/text_witness",
+      "excerpt_sha256": "1777fe3e90929a754ae25483fe7de067e0d67cdec76ca66f88946232eb1fbc2c"
+    },
+    {
+      "candidate_id": "w2-78f9a1f2e1f1ddb6b6a6c571",
+      "excerpt_pointer": "data/candidates.jsonl#w2-78f9a1f2e1f1ddb6b6a6c571/text_witness",
+      "excerpt_sha256": "24a9421ec5fe43bad1d1064320c8adedc7e4e2d424aa61ff9803bf3f4280d704"
+    }
+  ]
+}
