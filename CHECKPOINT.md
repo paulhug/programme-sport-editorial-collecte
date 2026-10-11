@@ -22,3 +22,5 @@ Lot **740** : 16 candidats acceptés après lecture de fichiers texte Project Gu
 Effet de bord de `ingest` : ajout d’un reçu manquant dans `cache/guardian-juliet-stevenson-2026.json` pour `w2-23ff7af8a3a945119c1a0f5e`, sans modification de la fiche.
 
 Prochain lot : **741**.
+
+Lot **741** : 6 candidats acceptés, 0 rejet. Témoins japonais ouverts sur Aozora Bunko (fichiers HTML Shift_JIS lus) : 芥川龍之介『羅生門』, 夏目漱石『吾輩は猫である』, 宮沢賢治『銀河鉄道の夜』. Une phrase par extrait. Ce sont des transcriptions d’éditions modernes, pas les périodiques d’origine. Total après ce lot : 2 642 + 16 + 6 = 2 664 candidats si l’on ne compte pas le rejet Alice du lot 740. Prochain lot : **742**.

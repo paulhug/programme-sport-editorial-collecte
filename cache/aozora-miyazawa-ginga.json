@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "aozora-miyazawa-ginga",
+    "url": "https://www.aozora.gr.jp/cards/000081/files/456_15050.html",
+    "title": "銀河鉄道の夜",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:19:47Z",
+    "revision": "Aozora 修正 2010-11-01 ; 底本「新編 銀河鉄道の夜」新潮文庫 1989",
+    "rights": "Transcription bénévole d’Aozora Bunko d’après une édition Chikuma citée en bas de fichier. Aucune autorisation de publication pour Programme Sport n’en découle.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot741-aozora"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8764c67a5b08cc79132088ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8764c67a5b08cc79132088ca/text_witness",
+      "excerpt_sha256": "e3b0db3a27e815997cf43786a4584375a261171a64acaf60cb3d8fa2159f83dc"
+    },
+    {
+      "candidate_id": "w2-cda3bae98b5998e6d1827664",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cda3bae98b5998e6d1827664/text_witness",
+      "excerpt_sha256": "d91060738c28463ab15f72e309dcc33839373d4a1bc60120273097211c7c853b"
+    }
+  ]
+}

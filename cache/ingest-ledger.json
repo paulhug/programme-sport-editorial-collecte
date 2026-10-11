@@ -9019,5 +9019,26 @@
     "processed": [
       "b99ebcb539e9471b2097e98b78053a216ef317a2099e7a967061ffb84a2727d3"
     ]
+  },
+  "aozora-akutagawa-rashomon": {
+    "quoted_words": 2,
+    "processed": [
+      "8499c7391872941d06e373de9517f154f4b324d886f81afd7696302eb7633c3f",
+      "67744472befad7e8454cd2a3bfca55386e70ea715428c3aaa7b192ff82b775b2"
+    ]
+  },
+  "aozora-soseki-wagahai": {
+    "quoted_words": 2,
+    "processed": [
+      "361b3c12ad8a4797c06c3910fe220b8004534c9b6c764d479500cb3e0e8056a9",
+      "a2fb4ce7f6bf554bc40cb4657156dbe422ed30313015b64d456245e238ca5865"
+    ]
+  },
+  "aozora-miyazawa-ginga": {
+    "quoted_words": 2,
+    "processed": [
+      "195fa5ba8fc0bc84386c2abd15f79f10585ef7e24242a4d979a4738e45b728bd",
+      "9ae9809474307ea4c50c6f4fee7b11e8f4bac035759e57e8b5b8bafdfa3930b5"
+    ]
   }
 }

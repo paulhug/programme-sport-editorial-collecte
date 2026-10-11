@@ -15892,5 +15892,41 @@
     "rights": "En-tête Project Gutenberg : ouvrage présenté comme libre aux États-Unis ; transcription, pas un scan comparé. Aucune autorisation de publication pour Programme Sport.",
     "quote_budget_words": 2,
     "retrieval_ref": "grok-classic-2026-10-11-lot740-gutenberg-txt"
+  },
+  {
+    "id": "aozora-akutagawa-rashomon",
+    "url": "https://www.aozora.gr.jp/cards/000879/files/127_15260.html",
+    "title": "羅生門",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:19:47Z",
+    "revision": "Aozora 修正 2022-07-16 ; 底本ちくま文庫 1986 ; 初出『帝国文学』1915年11月",
+    "rights": "Transcription bénévole d’Aozora Bunko d’après une édition Chikuma citée en bas de fichier. Aucune autorisation de publication pour Programme Sport n’en découle.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot741-aozora"
+  },
+  {
+    "id": "aozora-soseki-wagahai",
+    "url": "https://www.aozora.gr.jp/cards/000148/files/789_14547.html",
+    "title": "吾輩は猫である",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:19:47Z",
+    "revision": "Aozora 修正 2018-02-05 ; 底本ちくま文庫 1987 ; 初出『ホトトギス』1905-1906",
+    "rights": "Transcription bénévole d’Aozora Bunko d’après une édition Chikuma citée en bas de fichier. Aucune autorisation de publication pour Programme Sport n’en découle.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot741-aozora"
+  },
+  {
+    "id": "aozora-miyazawa-ginga",
+    "url": "https://www.aozora.gr.jp/cards/000081/files/456_15050.html",
+    "title": "銀河鉄道の夜",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:19:47Z",
+    "revision": "Aozora 修正 2010-11-01 ; 底本「新編 銀河鉄道の夜」新潮文庫 1989",
+    "rights": "Transcription bénévole d’Aozora Bunko d’après une édition Chikuma citée en bas de fichier. Aucune autorisation de publication pour Programme Sport n’en découle.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot741-aozora"
   }
 ]

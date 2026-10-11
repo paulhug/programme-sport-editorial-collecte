@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "aozora-akutagawa-rashomon",
+    "url": "https://www.aozora.gr.jp/cards/000879/files/127_15260.html",
+    "title": "羅生門",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:19:47Z",
+    "revision": "Aozora 修正 2022-07-16 ; 底本ちくま文庫 1986 ; 初出『帝国文学』1915年11月",
+    "rights": "Transcription bénévole d’Aozora Bunko d’après une édition Chikuma citée en bas de fichier. Aucune autorisation de publication pour Programme Sport n’en découle.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot741-aozora"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b651bffee7980ee2b461b5a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b651bffee7980ee2b461b5a1/text_witness",
+      "excerpt_sha256": "a00129bed9a5a28c83e3857bb3923818da6d724084b0384f665b9e825b0d96ed"
+    },
+    {
+      "candidate_id": "w2-4ff840fcc575df113947bb62",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ff840fcc575df113947bb62/text_witness",
+      "excerpt_sha256": "2c3b72161b214ac5796d2b15d0b9d6562eec0501eeaef8e00e2bfb17bbcf0ff5"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "aozora-soseki-wagahai",
+    "url": "https://www.aozora.gr.jp/cards/000148/files/789_14547.html",
+    "title": "吾輩は猫である",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:19:47Z",
+    "revision": "Aozora 修正 2018-02-05 ; 底本ちくま文庫 1987 ; 初出『ホトトギス』1905-1906",
+    "rights": "Transcription bénévole d’Aozora Bunko d’après une édition Chikuma citée en bas de fichier. Aucune autorisation de publication pour Programme Sport n’en découle.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot741-aozora"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c5b6a63abeb429e6c50d4e66",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5b6a63abeb429e6c50d4e66/text_witness",
+      "excerpt_sha256": "c3c32be6a6711792642071ba7730b71b2c496c0a6e47b270db0132244d2ff48d"
+    },
+    {
+      "candidate_id": "w2-a9d29696a6191f21acdda06f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a9d29696a6191f21acdda06f/text_witness",
+      "excerpt_sha256": "7a8e0d70c4b05cab979378f3179a61071a187df6c05f864c53f4d545335b481d"
+    }
+  ]
+}
