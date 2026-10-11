@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "andersson-mubi",
+    "url": "https://mubi.com/en/notebook/posts/figurative-and-abstract-an-interview-with-roy-andersson",
+    "title": "Figurative and Abstract: An Interview with Roy Andersson — MUBI Notebook",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:15:31.237527Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn806view0",
+    "note": "Interview téléphonique publiée par Ignatiy Vishnevetsky le 9 août 2009 ; langue parlée non établie."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c630038e8aa1ca17325255fe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c630038e8aa1ca17325255fe/text_witness",
+      "excerpt_sha256": "9c57a1f4262b0828adad44a79e4de4e337e1aeecbccc192c8205f314fa6dcfa5"
+    },
+    {
+      "candidate_id": "w2-20e8c07b0b48785ae851a961",
+      "excerpt_pointer": "data/candidates.jsonl#w2-20e8c07b0b48785ae851a961/text_witness",
+      "excerpt_sha256": "615d65d4677a5dd9f347a602f4bc806a025e98af30c1af3af80e4ac555072580"
+    },
+    {
+      "candidate_id": "w2-5ec49462fbd5f80d61937ebd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ec49462fbd5f80d61937ebd/text_witness",
+      "excerpt_sha256": "fdf5c1bd993b98e5954d6bf58bdb9791c064352cda53a263581496ca91655ce8"
+    }
+  ]
+}

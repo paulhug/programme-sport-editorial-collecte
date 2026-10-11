@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wario-ridiculous",
+    "url": "https://www.nintendo.com/en-gb/Iwata-Asks/Iwata-Asks-Wii/Iwata-Asks-WarioWare-Smooth-Moves/2-This-is-ridiculous-is-the-best-compliment/2-This-is-ridiculous-is-the-best-compliment-228514.html",
+    "title": "Iwata Asks — WarioWare: Smooth Moves, partie 2",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:15:56.224795Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn808view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-89ca5e7079594bc89331c60a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-89ca5e7079594bc89331c60a/text_witness",
+      "excerpt_sha256": "af7d7d89dc016a9cd2b1ccd2535ab1840963cd7f1ebf4b76180bb5cee03bdbec"
+    },
+    {
+      "candidate_id": "w2-cf94b9b7252fe0ec254373bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf94b9b7252fe0ec254373bd/text_witness",
+      "excerpt_sha256": "7b70d1a65b55a21500e54830fe18f77b1ea456825d72d3556d595527786de53a"
+    }
+  ]
+}

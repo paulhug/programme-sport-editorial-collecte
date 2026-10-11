@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:10:45.264084+00:00",
+  "checked_at": "2026-10-11T01:15:58.029232+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1408,
-  "new_candidates": 440,
+  "candidates": 1426,
+  "new_candidates": 458,
   "lots_added": [
     "160",
     "161",
@@ -76,17 +76,22 @@
     "227",
     "228",
     "229",
-    "230"
+    "230",
+    "231",
+    "232",
+    "233",
+    "234",
+    "235"
   ],
-  "next_lot": "231",
-  "opened_text_proofs": 1406,
-  "opened_primary_text_proofs": 683,
-  "opened_secondary_text_proofs": 723,
-  "distinct_source_urls": 645,
+  "next_lot": "236",
+  "opened_text_proofs": 1424,
+  "opened_primary_text_proofs": 694,
+  "opened_secondary_text_proofs": 730,
+  "distinct_source_urls": 655,
   "rejected_duplicates": 39,
   "new_rejected_duplicates": 3,
   "verification_levels": {
-    "opened_text_match": 1406,
+    "opened_text_match": 1424,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -203,6 +208,11 @@
       "url": "https://www.nobelprize.org/prizes/physics/2010/geim/169941-2010-physics-laureates-interview-transcript/",
       "retrieval_ref": "turn789view0",
       "reason": "403 Forbidden ; aucun extrait ingéré, pas de contournement."
+    },
+    {
+      "url": "https://www.yoshimotobanana.com/question_e/",
+      "retrieval_ref": "turn798view0",
+      "reason": "Timeout fetching ; source reportée, aucun extrait ingéré."
     }
   ],
   "source_decisions": [
@@ -240,6 +250,11 @@
       "url": "https://www.lanacion.com.ar/espectaculos/esperando-carroza-frases-mas-iconicas-35-anos-nid2362252/",
       "retrieval_ref": "turn783view1",
       "reason": "Interdiction expresse de reproduction totale ou partielle ; aucun extrait retenu."
+    },
+    {
+      "url": "https://gq.co.za/culture/entertainment/2026-02-20-queen-of-comedy-celeste-ntuli-brings-da-big-dudes-to-cape-town/",
+      "retrieval_ref": "turn806view1",
+      "reason": "L158 réserve reproduction, transmission et cache à une autorisation écrite ; aucun extrait retenu."
     }
   ]
 }

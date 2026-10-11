@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "wolof-kuddu",
+    "url": "https://www.au-senegal.com/Ku-am-kuddu-du-lakk.html?lang=fr",
+    "title": "Léébu, proverbes wolof — Au Sénégal",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:12:47.539531Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn800view1",
+    "note": "Page bilingue citant Léébu, proverbes wolof, CILF/edicef/ACCT, 1986 ; édition non consultée. URL finale après redirection."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-627ffc270bbd77f8ea60790e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-627ffc270bbd77f8ea60790e/text_witness",
+      "excerpt_sha256": "c3d39662189cc7b6511fcb830da9abfb48476bc15e7474852be35b680f8a31b5"
+    }
+  ]
+}

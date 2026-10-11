@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "wolof-yagg",
+    "url": "https://www.au-senegal.com/Yagg-du-saabu-waaye-dana-foot.html?lang=fr",
+    "title": "Léébu, proverbes wolof — Au Sénégal",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:12:47.539538Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn801view0",
+    "note": "Page bilingue citant Léébu, proverbes wolof, CILF/edicef/ACCT, 1986 ; édition non consultée. URL finale après redirection."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e35669e2c07e1a3d1e22aebc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e35669e2c07e1a3d1e22aebc/text_witness",
+      "excerpt_sha256": "28761f13dbdc8496fb02ecd75bf58ad33ba346ce201cc0bba06c2e3c673520e7"
+    }
+  ]
+}

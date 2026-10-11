@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "murakami-ogawa-waseda",
+    "url": "https://www.waseda.jp/culture/wihl/news-en/2448?lng=en",
+    "title": "Authors Alive — Haruki Murakami et Yoko Ogawa, compte rendu Waseda",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:12:07.159944Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn798view1",
+    "note": "Compte rendu de participante publié par l’organisateur ; événement du 9 octobre 2021, rapport japonais du 28 octobre 2021 traduit en anglais en juin 2022. Ce n’est pas une transcription intégrale."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-099e73a83d2ad4d36077c891",
+      "excerpt_pointer": "data/candidates.jsonl#w2-099e73a83d2ad4d36077c891/text_witness",
+      "excerpt_sha256": "671fb1f429de48b8370df338224abbf7a41c47d4ec90ed6e27abdad363d6b8f9"
+    },
+    {
+      "candidate_id": "w2-ef6b93d4a1179b7d97950356",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ef6b93d4a1179b7d97950356/text_witness",
+      "excerpt_sha256": "7c6f66c08f8cefe096ec8e9884d2e4af9e0897c18c5de5a8ed9a506cef2ca4b3"
+    }
+  ]
+}

@@ -4741,5 +4741,73 @@
     "processed": [
       "02005d3dd03631910c3b92a6a7e14767ff23843aa5db0f006ef76fab6f04fb0d"
     ]
+  },
+  "murakami-ogawa-waseda": {
+    "quoted_words": 18,
+    "processed": [
+      "69f54946c025f27e4a31315183c8e050190285983992d4aa9f938bbda7af3f15",
+      "ef558ad4aaa3794f14a46f4e3982f5a1c3ed6dfb3223021921f96de8599f4bd1"
+    ]
+  },
+  "murata-gentlewoman": {
+    "quoted_words": 20,
+    "processed": [
+      "42d2daa49082b3be2d1f71c3324ce54146c2259c7275caead38e2c089eb68e60",
+      "c020579a697058b603eeab841f6a8b93227bb7e878c9fa0824dd4091d2e6a793"
+    ]
+  },
+  "wolof-jikko": {
+    "quoted_words": 8,
+    "processed": [
+      "e5e18392d7307643d75671653e18348fca9d5a05a961b5a2ca888dc0840b0110"
+    ]
+  },
+  "wolof-kuddu": {
+    "quoted_words": 5,
+    "processed": [
+      "4f20063ca1fb1e791cda2190be99f463d7c346a529e52f63788f28f20c13acba"
+    ]
+  },
+  "wolof-yagg": {
+    "quoted_words": 6,
+    "processed": [
+      "79b06edbef534a1b06292f569bc85bb2362df291413cf112fb023a8cc2363b43"
+    ]
+  },
+  "wolof-taccu": {
+    "quoted_words": 4,
+    "processed": [
+      "de2a44768b79e480b961dca9f4f548f2fa1923622a6216880cce24bdb3359e02"
+    ]
+  },
+  "vedrine-proverbes": {
+    "quoted_words": 20,
+    "processed": [
+      "36197b95199a7d34acd41eef7ae14da4a4603196fc0b85b946e2c4afae30f02b",
+      "be7cc017baa015331632c94ae1892975de92f37ee8bc264db2da947afe49c181",
+      "b64dbadaa1c44c37a84978df7a8460f4c76aa72571d7f5cd7e1be9239667c98b"
+    ]
+  },
+  "andersson-mubi": {
+    "quoted_words": 23,
+    "processed": [
+      "0260eac091cde16fb940005dc5ef18f5511b36a6705e1590dadc6fa2e2eb2727",
+      "770d89ebccb363565a156819e081be452488f626a45115fe3cc86700ea7cf4ca",
+      "b119579582b0b8dd634efeb08d2bc060bdce2bc1decf2d33a0762bdca721ba49"
+    ]
+  },
+  "wario-ridiculous": {
+    "quoted_words": 20,
+    "processed": [
+      "89ce32afda78fd3f45ee0cf06e6af9a45fec93a94ec29b6da68ce51599f3c4a1",
+      "569642a70753fb64838053d94e158c169c73e8a3e2f7fdb315fc1f4f5f4a22a8"
+    ]
+  },
+  "kaurismaki-sander": {
+    "quoted_words": 19,
+    "processed": [
+      "595ecf3aa25d8308ca3df13894b826a1eef7317a20bd2a8c42d77f60abc74357",
+      "ba803352cc950d06e33133d81b47ace672fba2bc6a536706ddf816d4082b6d8d"
+    ]
   }
 }

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "kaurismaki-sander",
+    "url": "https://www.gordonsander.com/archives-aki-kaurismki-ft-202",
+    "title": "ARCHIVES: AKI KAURISMÄKI (FT 2/02) — Gordon F. Sander",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:15:56.224822Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn808view1",
+    "note": "Article d’entretien repris sur le site de son journaliste ; date d’origine suggérée par titre d’archive mais non contrôlée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4cf70700f1cae98065e1c900",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cf70700f1cae98065e1c900/text_witness",
+      "excerpt_sha256": "6b5bbd93edbdfd433877172cde6746956c137a7e56586811dbfaf306ca8e11a3"
+    },
+    {
+      "candidate_id": "w2-671168d4079478126ce9f9f8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-671168d4079478126ce9f9f8/text_witness",
+      "excerpt_sha256": "7c4b9374394d3d9bc72a5b8580c2b257f21a813789fe3286ac4d30930d07bfa2"
+    }
+  ]
+}

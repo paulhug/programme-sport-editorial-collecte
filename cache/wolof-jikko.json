@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "wolof-jikko",
+    "url": "https://www.au-senegal.com/Jikko-dana-soppiku-jaan-walbatiku.html?lang=fr",
+    "title": "Léébu, proverbes wolof — Au Sénégal",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:12:47.539504Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn800view0",
+    "note": "Page bilingue citant Léébu, proverbes wolof, CILF/edicef/ACCT, 1986 ; édition non consultée. URL finale après redirection."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ac1d1e18695ed75b4f328c69",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac1d1e18695ed75b4f328c69/text_witness",
+      "excerpt_sha256": "a52b30defe3ba7c773dec2bbeec71fe95d206804d656400ef7cbd0284956c5d1"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "vedrine-proverbes",
+    "url": "https://www.potomitan.info/vedrine/pwoveb.php",
+    "title": "Kritik Ak Rechèch Sou Pwovèb Ayisyen — Emmanuel W. Védrine",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:15:07.699072Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn804view0",
+    "note": "Révision secondaire des proverbes de You can learn Creole ; édition 1960 citée, livre non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-babb608d797af071d8a418c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-babb608d797af071d8a418c7/text_witness",
+      "excerpt_sha256": "6eec14716bef6dfbfd73b4b5f6061c4b2d6491ceabe17f41ec054dbc0e8f5fb1"
+    },
+    {
+      "candidate_id": "w2-bfc0a1c59c81fc0b754d06d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bfc0a1c59c81fc0b754d06d2/text_witness",
+      "excerpt_sha256": "7cfd491f303a3441289a5a2876fdd2090e732847c162740cb2ac7de542ed4303"
+    },
+    {
+      "candidate_id": "w2-fc125058e47af61ce204cf8b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc125058e47af61ce204cf8b/text_witness",
+      "excerpt_sha256": "68a9f33e3a40ee42bc7afd39a213367c22e2315243b6e9d6289392396e55ddea"
+    }
+  ]
+}

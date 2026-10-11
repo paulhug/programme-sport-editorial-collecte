@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "murata-gentlewoman",
+    "url": "https://thegentlewoman.co.uk/library/sayaka-murata",
+    "title": "Sayaka Murata — The cosmic novelist, The Gentlewoman nº29",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:12:07.159977Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn798view2",
+    "note": "Entretien de Susie Mesure, via l’interprète Bethan Jones ; numéro printemps/été 2024."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a0e28704440190cc660e12d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a0e28704440190cc660e12d3/text_witness",
+      "excerpt_sha256": "1289b6ffff6246e48e0271dfd775ee448ae99e101ecde24d783ff29174116f5c"
+    },
+    {
+      "candidate_id": "w2-4788e92b7221a8066f44754e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4788e92b7221a8066f44754e/text_witness",
+      "excerpt_sha256": "daf7001dc6f13ed29d8f6bb2f25c66502b48fd44b9aef49f61aea83188c10a57"
+    }
+  ]
+}
