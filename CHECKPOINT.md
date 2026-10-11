@@ -133,6 +133,9 @@ Lot 781 : 9 citations, 5 sources nouvelles, 0 rejet. *Whiplash* (25), *Hidden Fi
 
 Comparaison hors Wikiquote, lot 781, fiches non réécrites. *Whiplash* : la chaise et « In four, damn it » concordent (TV Tropes, Clip.cafe, Foxtel). « I’m here for a reason » est bien d’Andrew, après que Fletcher le lui fait répéter (IMDb). *Interstellar* : IMDb, GradeSaver et le scénario cité sur Goodreads attribuent la phrase à Brand, mais sans le « that » de Wikiquote (« the one thing we're capable », pas « the one thing that we're »). *Hidden Figures* : IMDb confirme Harrison ; un shooting draft ajoute « all » (« We all get to the peak »). *Margin Call* : la première phrase concorde (Movieclips, Tuld). *EEAAO* : Waymond confirmé (Know Your Meme, Ranker) ; le témoin est la fin de phrase, d’où la minuscule.
 
+Lot 782 : 7 citations, 3 sources nouvelles, 0 rejet. *Moneyball* (19), *Amélie* (21, français, pas de traduction), *The Martian* (25). Comparaison : « Adapt or die » et « I asked you to do three » concordent (Forbes, IMDb). « 51 » est en toutes lettres chez IMDb et Clip.cafe. « Les temps sont durs pour les rêveurs » : un relevé audio enchaîne avec « Bon alors, Eva », attribution non tranchée. « ne seraient » : Le Parisien écrit « ne sont ». « Let's make NASA proud » : IMDb, même phrase, Melissa Lewis. « why we fly » : seulement quotes.net, source faible. Témoins Wikiquote inchangés. `verify` : 3 142. Tests : 18, OK. Prochain lot : 783.
+
+
 
 
 

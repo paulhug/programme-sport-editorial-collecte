@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-am-lie-3946780",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3946780",
+    "title": "Amélie",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:20:00Z",
+    "revision": "oldid 3946780",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot782"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0c08b4446d9253d14c363c7a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c08b4446d9253d14c363c7a/text_witness",
+      "excerpt_sha256": "c48f3ef94cf9d3027d8cc2c956fb8be4ab1130b344b4dc25000e0b4c40b7d6ac"
+    },
+    {
+      "candidate_id": "w2-6b7599da34d89d30e70c861b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6b7599da34d89d30e70c861b/text_witness",
+      "excerpt_sha256": "3890947b242dca731b0ecbf1cb6f52c3f2a3296e18be4b999ad8cd5ac3feb792"
+    }
+  ]
+}

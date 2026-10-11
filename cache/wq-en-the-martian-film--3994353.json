@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-the-martian-film--3994353",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3994353",
+    "title": "The Martian (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:20:00Z",
+    "revision": "oldid 3994353",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot782"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aa58729517c7706e28cd69ba",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa58729517c7706e28cd69ba/text_witness",
+      "excerpt_sha256": "78d15711cebf7712ae460798916543290e460979c9f4f17d17fca03f85f629d8"
+    },
+    {
+      "candidate_id": "w2-c1da4f2a9410403c90fcff80",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c1da4f2a9410403c90fcff80/text_witness",
+      "excerpt_sha256": "0b2c5ad0e10e782b103e6d1089e92e298980020c42fa1a84f684ddb1c60130aa"
+    }
+  ]
+}

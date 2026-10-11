@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-moneyball-film--4011945",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4011945",
+    "title": "Moneyball (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T22:20:00Z",
+    "revision": "oldid 4011945",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot782"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-98bc0118dfecffc0f7c1c3b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98bc0118dfecffc0f7c1c3b5/text_witness",
+      "excerpt_sha256": "703757480bfb102e1a0185dcf8269cb3043af5592c32429b36dca19762ca4ca3"
+    },
+    {
+      "candidate_id": "w2-8bc7fd5c6d793c951c9fdd6d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8bc7fd5c6d793c951c9fdd6d/text_witness",
+      "excerpt_sha256": "0aaba696a04cc34d74de75ada99a4bf884fc81d39e04dcfbd503d7bf301e8fa6"
+    },
+    {
+      "candidate_id": "w2-55381bbc9040c849c1a4b034",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55381bbc9040c849c1a4b034/text_witness",
+      "excerpt_sha256": "4d3648358e365578b08652f9c445000acd4e71f6a2f4ef838c5043808ffae124"
+    }
+  ]
+}
