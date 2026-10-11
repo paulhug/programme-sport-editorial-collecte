@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2054-old-e6ea65",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2054&oldid=9312364",
+    "title": "Montesquieu, « Lettres persanes/Lettre 54 » (éd. Lefèvre 1873) — fr.wikisource (révision 9312364)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 9312364",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-062738a4f203f9cdfc9f45c0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-062738a4f203f9cdfc9f45c0/text_witness",
+      "excerpt_sha256": "ff9e06794855f9980acab29abf2d2dc1528cc95c1b0d0b791677b1c51b042023"
+    }
+  ]
+}

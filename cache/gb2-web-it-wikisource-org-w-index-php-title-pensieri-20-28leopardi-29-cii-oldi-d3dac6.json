@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-cii-oldi-d3dac6",
+    "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/CII&oldid=3737652",
+    "title": "Giacomo Leopardi, « Pensieri (Leopardi)/CII » — it.wikisource (révision 3737652)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 3737652",
+    "rights": "Leopardi mort en 1837 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c683d94569fb04a464323a4d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c683d94569fb04a464323a4d/text_witness",
+      "excerpt_sha256": "2aa9dd4e3a695f2793dc526bd486230f1ab07949eb0850da2b7db676dc1fd50e"
+    }
+  ]
+}

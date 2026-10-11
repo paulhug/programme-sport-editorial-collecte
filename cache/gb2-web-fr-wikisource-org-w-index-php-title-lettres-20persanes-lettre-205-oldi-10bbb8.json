@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-205-oldi-10bbb8",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%205&oldid=6142175",
+    "title": "Montesquieu, « Lettres persanes/Lettre 5 » (éd. Lefèvre 1873) — fr.wikisource (révision 6142175)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 6142175",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-269b62028fbc0a4c8918fc93",
+      "excerpt_pointer": "data/candidates.jsonl#w2-269b62028fbc0a4c8918fc93/text_witness",
+      "excerpt_sha256": "f968804a0d9544a5f1ac5a0a338a361dc22551e37dbd6e8f0a04dbf7526d1896"
+    }
+  ]
+}

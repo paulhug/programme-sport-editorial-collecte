@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2022-old-fcf2ab",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2022&oldid=12303012",
+    "title": "Montesquieu, « Lettres persanes/Lettre 22 » (éd. Lefèvre 1873) — fr.wikisource (révision 12303012)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 12303012",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8447f53613ca8338ff8d4b0f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8447f53613ca8338ff8d4b0f/text_witness",
+      "excerpt_sha256": "381dffd836923d5ae8406243a17a0f203932d3d62f07a01bfc2ff39bffb3e761"
+    }
+  ]
+}

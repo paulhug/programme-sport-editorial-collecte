@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2029-old-7443f5",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2029&oldid=6236124",
+    "title": "Montesquieu, « Lettres persanes/Lettre 29 » (éd. Lefèvre 1873) — fr.wikisource (révision 6236124)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 6236124",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dff8f3d6fcf085dd06a1f0f6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dff8f3d6fcf085dd06a1f0f6/text_witness",
+      "excerpt_sha256": "72118b46033cd0fa6db71a93f860489994fb327cdb832aba79224beee0369e19"
+    },
+    {
+      "candidate_id": "w2-ff22d73c1afd934e35fa6b76",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff22d73c1afd934e35fa6b76/text_witness",
+      "excerpt_sha256": "923c3d359dd8e260393a585e38fb07154272cc9f4b6f867d0a35c7220774f7eb"
+    }
+  ]
+}

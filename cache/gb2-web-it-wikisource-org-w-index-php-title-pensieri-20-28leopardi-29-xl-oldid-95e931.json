@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xl-oldid-95e931",
+    "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XL&oldid=3737727",
+    "title": "Giacomo Leopardi, « Pensieri (Leopardi)/XL » — it.wikisource (révision 3737727)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 3737727",
+    "rights": "Leopardi mort en 1837 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-995d00e443b2e14a7c57213d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-995d00e443b2e14a7c57213d/text_witness",
+      "excerpt_sha256": "1c47d05310b820e613f2224967002c3159fa5e23c0b6b7d126a308c6672fa58d"
+    }
+  ]
+}

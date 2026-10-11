@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2035-old-6702bf",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2035&oldid=9298999",
+    "title": "Montesquieu, « Lettres persanes/Lettre 35 » (éd. Lefèvre 1873) — fr.wikisource (révision 9298999)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 9298999",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-458b62d47a1ffb798abab651",
+      "excerpt_pointer": "data/candidates.jsonl#w2-458b62d47a1ffb798abab651/text_witness",
+      "excerpt_sha256": "d7923ff10c4733cbc8b09fce5bbb869f56124878d6fb35f4f99e328e90630438"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2038-old-5d898d",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2038&oldid=9298996",
+    "title": "Montesquieu, « Lettres persanes/Lettre 38 » (éd. Lefèvre 1873) — fr.wikisource (révision 9298996)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 9298996",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-65d7a33d19901271083d55b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-65d7a33d19901271083d55b7/text_witness",
+      "excerpt_sha256": "17be6b97c80550f73b0bebf937db407de00c2b3262910c470c6cec8a2751a73f"
+    },
+    {
+      "candidate_id": "w2-6b35f0809c92f1f7180c24dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6b35f0809c92f1f7180c24dd/text_witness",
+      "excerpt_sha256": "0e7a82701ceb1e0656fc35f4ea161223fd444fef5dc18956f3fd607a0106079e"
+    }
+  ]
+}

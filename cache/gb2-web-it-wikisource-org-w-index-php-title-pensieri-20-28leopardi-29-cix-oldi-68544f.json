@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-cix-oldi-68544f",
+    "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/CIX&oldid=3737655",
+    "title": "Giacomo Leopardi, « Pensieri (Leopardi)/CIX » — it.wikisource (révision 3737655)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 3737655",
+    "rights": "Leopardi mort en 1837 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2f2e09bb6d65fbe280e3c444",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f2e09bb6d65fbe280e3c444/text_witness",
+      "excerpt_sha256": "8b41454e85a3a249b24789110760c57674fcb848f15c709609b659131cbe7cb6"
+    }
+  ]
+}

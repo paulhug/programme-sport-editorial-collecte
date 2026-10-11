@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2057-old-ae5049",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2057&oldid=9312438",
+    "title": "Montesquieu, « Lettres persanes/Lettre 57 » (éd. Lefèvre 1873) — fr.wikisource (révision 9312438)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 9312438",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b6cf2228c6877137002a7b2e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6cf2228c6877137002a7b2e/text_witness",
+      "excerpt_sha256": "d05e532ae8700978b1676914c782b58a89b7be2e015fedf597e8b81b09ae2643"
+    },
+    {
+      "candidate_id": "w2-ff16eb6cb3d508e6e1beefce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff16eb6cb3d508e6e1beefce/text_witness",
+      "excerpt_sha256": "a37f29dc8183cce49730edae2b7fb8ecf1d5cbd51acef12e42c363769b10451f"
+    }
+  ]
+}

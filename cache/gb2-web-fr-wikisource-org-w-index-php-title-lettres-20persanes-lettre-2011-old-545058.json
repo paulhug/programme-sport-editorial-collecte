@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-lettres-20persanes-lettre-2011-old-545058",
+    "url": "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2011&oldid=6142190",
+    "title": "Montesquieu, « Lettres persanes/Lettre 11 » (éd. Lefèvre 1873) — fr.wikisource (révision 6142190)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:13:16+02:00",
+    "revision": "oldid 6142190",
+    "rights": "Montesquieu mort en 1755, édition 1873 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9047"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e23719864d7da53c1f1e2342",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e23719864d7da53c1f1e2342/text_witness",
+      "excerpt_sha256": "7aba7d6b6a165f7fd22dd4c77e523abb26c62fc049e46b93ab3ca954868ad73f"
+    }
+  ]
+}
