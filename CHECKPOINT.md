@@ -165,6 +165,11 @@ Lot 796 : *Love Actually*, 2 citations, 24 mots, 0 rejet. Richard Curtis. David 
 
 Lot 797 : *Dead Poets Society*, 2 citations, 25 mots, 0 rejet. Tom Schulman. John Keating : « I stand upon my desk to remind myself that we must constantly look at things in a different way. » et « Why do I stand up here? » Déjà à l'index officiel, donc non repris : « carpe diem, seize the day boys, make your lives extraordinary » (`dead-poets-carpe`). La page écrit « day boys », sans virgule. Traductions de travail. `verify` : 3 189. Tests : 18, OK. Prochain lot : 798.
 
+Lot 798 : *Fallout 3*, jeu, 2 citations, 21 mots, 0 rejet. James : « What about you? What kind of person are you going to be? » et « Water, clean and free, for everyone in the Wasteland! » La page crédite Bethesda, pas un scénariste. « War never changes » n'y est pas. Traductions de travail, pas une VF. `verify` : 3 191. Prochain lot : 799.
+
+Lot 799 : *La La Land*, 3 citations, 20 mots, 0 rejet. Damien Chazelle. Carton : « Here's to the fools who dream. » Sebastian : « That's L.A. They worship everything and they value nothing. » Mia : « I'm always gonna love you. » Le carton est aussi un chant ; le couplet coupé par des balises n'est pas repris. Traductions de travail. `verify` : 3 194. Tests : 18, OK. Prochain lot : 800.
+
+
 
 
 

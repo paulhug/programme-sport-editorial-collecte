@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-fallout3-3675768",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3675768",
+    "title": "Fallout 3",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T01:00:00Z",
+    "revision": "oldid 3675768",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été consultée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot798"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4ecc621c2a05a15a3eda773d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ecc621c2a05a15a3eda773d/text_witness",
+      "excerpt_sha256": "fc85428407cc2b3fc3efca9b3886d891b6876ab130cc4e5affbfc9a032986156"
+    },
+    {
+      "candidate_id": "w2-a968557e9e29f742b8d3f32f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a968557e9e29f742b8d3f32f/text_witness",
+      "excerpt_sha256": "f84eee0eb29ce2f9b47b8167bae76cac1866e497f8dce18507861d3642cf890a"
+    }
+  ]
+}

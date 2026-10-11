@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-lalaland-4013738",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4013738",
+    "title": "La La Land",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T01:00:00Z",
+    "revision": "oldid 4013738",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été consultée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot799"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-09f7678370d8155b870ddc7c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-09f7678370d8155b870ddc7c/text_witness",
+      "excerpt_sha256": "d136093873453ece8697e9629bde8ab246dc07482873d302786f732dd7b36fd6"
+    },
+    {
+      "candidate_id": "w2-473dce2b6d07252e44c0c5d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-473dce2b6d07252e44c0c5d3/text_witness",
+      "excerpt_sha256": "a202b6cd845a953f31529e61056758a94a535f7341ef95aeaf63344e53ee3c99"
+    },
+    {
+      "candidate_id": "w2-eba99163d9005db48092b889",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eba99163d9005db48092b889/text_witness",
+      "excerpt_sha256": "4ecff101b00b31fffa20bec5c39cbfb37579c5b4a066ab534d1a18534ac961c5"
+    }
+  ]
+}
