@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-the-mirror-and-the-light-episode-4-15t-560811",
+    "url": "https://www.bbc.co.uk/writers/documents/the-mirror-and-the-light-episode-4-15th-november-2024.pdf",
+    "title": "The Mirror and the Light (Wolf Hall, épisode 4) — scénario publié par BBC Writersroom (the-mirror-and-the-light-episode-4-15th-november-2024)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:52+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9046"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cb23803feb5ce105eb487e9e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb23803feb5ce105eb487e9e/text_witness",
+      "excerpt_sha256": "9ce21eff6327b02a5a509c3702e4ff8606df28768daa55311a6b63191311acf6"
+    },
+    {
+      "candidate_id": "w2-32640606aedfa3053b39b72d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32640606aedfa3053b39b72d/text_witness",
+      "excerpt_sha256": "3bce2f143e12c2eaaadebd672e0e8efe4ca19bbf392b8ccba4b1724ab40364e9"
+    },
+    {
+      "candidate_id": "w2-4a555159b1ee7c595dc94b3f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a555159b1ee7c595dc94b3f/text_witness",
+      "excerpt_sha256": "15a2c968bf9d5d3bf7a4b6caacca5c3fc251a8f732d6d0f1e2c1d3b75a762025"
+    }
+  ]
+}

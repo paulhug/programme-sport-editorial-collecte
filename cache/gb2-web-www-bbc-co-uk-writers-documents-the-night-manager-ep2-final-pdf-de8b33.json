@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-the-night-manager-ep2-final-pdf-de8b33",
+    "url": "https://www.bbc.co.uk/writers/documents/the-night-manager-ep2-final.pdf",
+    "title": "The Night Manager (épisode 2) — scénario publié par BBC Writersroom (the-night-manager-ep2-final)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:52+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9046"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-16615d6ec54a6babd5249a68",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16615d6ec54a6babd5249a68/text_witness",
+      "excerpt_sha256": "51604238ed05291cab24e01a2c986287a6151ace01071bda6e3537ba818781bc"
+    },
+    {
+      "candidate_id": "w2-4b5d2b257251267c375aec4e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b5d2b257251267c375aec4e/text_witness",
+      "excerpt_sha256": "706f9286bf8789574bdc1ef3df8b9c2920f0f6841fbe3c56521ceafc688691cc"
+    }
+  ]
+}

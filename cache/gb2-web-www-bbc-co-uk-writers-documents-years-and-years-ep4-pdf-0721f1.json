@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-years-and-years-ep4-pdf-0721f1",
+    "url": "https://www.bbc.co.uk/writers/documents/years-and-years-ep4.pdf",
+    "title": "Years and Years (épisode 4) — scénario publié par BBC Writersroom (years-and-years-ep4)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:52+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9046"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-abfdb2b7a67e8eac24f87cc6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abfdb2b7a67e8eac24f87cc6/text_witness",
+      "excerpt_sha256": "8ebb139336d3a4a1db4d88ade742f3157e4222d8cbb228c3f81eabfc7a44cc10"
+    },
+    {
+      "candidate_id": "w2-6cf2da839ad87723243b5825",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6cf2da839ad87723243b5825/text_witness",
+      "excerpt_sha256": "4b7e08f3968866891f61fd8a9313898d1980ad0d191d42257860cde96d7745be"
+    },
+    {
+      "candidate_id": "w2-de4e2af2a71be0d5e8190d3b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de4e2af2a71be0d5e8190d3b/text_witness",
+      "excerpt_sha256": "05b9db8f633927cf773cdcc930a0070590b72a89a6a737bd2d411fb7cd949147"
+    }
+  ]
+}

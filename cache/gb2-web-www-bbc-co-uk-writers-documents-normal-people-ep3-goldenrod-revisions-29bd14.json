@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-normal-people-ep3-goldenrod-revisions-29bd14",
+    "url": "https://www.bbc.co.uk/writers/documents/normal-people-ep3-goldenrod-revisions-10.07.19.pdf",
+    "title": "Normal People (épisode 3) — scénario publié par BBC Writersroom (normal-people-ep3-goldenrod-revisions-10.07.19)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:52+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9046"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3e7623d1cf59479a94bf57f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3e7623d1cf59479a94bf57f7/text_witness",
+      "excerpt_sha256": "2d4973163f13b477424fea4037eda650e84f8e3a50109c68db24558de15ad105"
+    },
+    {
+      "candidate_id": "w2-e376e57a12bf29d59aec969c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e376e57a12bf29d59aec969c/text_witness",
+      "excerpt_sha256": "d9882e5070c1245ed0bd6d6323b87f0fd28309a592ff5332227d5cd35c832c91"
+    },
+    {
+      "candidate_id": "w2-3a7c4bf02060840184edde61",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3a7c4bf02060840184edde61/text_witness",
+      "excerpt_sha256": "5a98472280297bf797d398b1e3f3a88833b7a1c6e9445396030d3009761f1601"
+    }
+  ]
+}

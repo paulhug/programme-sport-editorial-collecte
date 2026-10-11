@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-ashes-to-ashes-s1-ep2-ashley-pharoah-p-6d4316",
+    "url": "https://www.bbc.co.uk/writers/documents/ashes-to-ashes-s1-ep2-ashley-pharoah.pdf",
+    "title": "Ashes to Ashes (série 1, épisode 2) — scénario publié par BBC Writersroom (ashes-to-ashes-s1-ep2-ashley-pharoah)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:52+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9046"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-281949d48db7073b6d2a4cfa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-281949d48db7073b6d2a4cfa/text_witness",
+      "excerpt_sha256": "e43608c3e81a7f60abab6560033b901028c628ff62dca86bd85436a418d9c49b"
+    },
+    {
+      "candidate_id": "w2-de2a8dcd85153e2b92cc3fec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de2a8dcd85153e2b92cc3fec/text_witness",
+      "excerpt_sha256": "f82591ec30f2d0de2039fa811fff8cee4b4c1ff79fc5a65fe9421dfd7d9db1d4"
+    },
+    {
+      "candidate_id": "w2-27846ea2261a9231e202f746",
+      "excerpt_pointer": "data/candidates.jsonl#w2-27846ea2261a9231e202f746/text_witness",
+      "excerpt_sha256": "3251b288a992ade42d37646b72c6f593f4bea6f828ae6f76b8fc9cc20aab566c"
+    }
+  ]
+}

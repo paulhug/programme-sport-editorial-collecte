@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-happy-valley-s1-ep4-sally-wainwright-p-007891",
+    "url": "https://www.bbc.co.uk/writers/documents/happy-valley-s1-ep4-sally-wainwright.pdf",
+    "title": "Happy Valley (série 1, épisode 4) — scénario publié par BBC Writersroom (happy-valley-s1-ep4-sally-wainwright)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:52+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9046"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-56869d5863a26ea8987e8f68",
+      "excerpt_pointer": "data/candidates.jsonl#w2-56869d5863a26ea8987e8f68/text_witness",
+      "excerpt_sha256": "99d95bfc6ccc8f5ccf97cdca8486e31fef93d9be1457d757ac08900271c64dd2"
+    },
+    {
+      "candidate_id": "w2-edc2f13f0c35156e36e6534f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-edc2f13f0c35156e36e6534f/text_witness",
+      "excerpt_sha256": "ec41668d13a9a4ce96b2834b4e2cc7e7c8aeca19a11fb0768cf89f2cc068e2ca"
+    }
+  ]
+}

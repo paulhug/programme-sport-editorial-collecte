@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-line-of-duty-s1-ep1-uk-tx-pp-script-pd-b297e6",
+    "url": "https://www.bbc.co.uk/writers/documents/line-of-duty-s1-ep1-uk-tx-pp-script.pdf",
+    "title": "Line of Duty (série 1, épisode 1) — scénario publié par BBC Writersroom (line-of-duty-s1-ep1-uk-tx-pp-script)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:52+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9046"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3962966286612117876a85f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3962966286612117876a85f0/text_witness",
+      "excerpt_sha256": "15be2772919dd1305974d8e8bc24238f653973dc5039dab340d136fcd03b7eb2"
+    },
+    {
+      "candidate_id": "w2-ab57c7603fadfb65c29d606c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab57c7603fadfb65c29d606c/text_witness",
+      "excerpt_sha256": "d62423d2c1b938be34e56695151e8da4a6eb26f1908d1c619190061db99faf7d"
+    },
+    {
+      "candidate_id": "w2-b9e2b8d1d1b143181d25304a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9e2b8d1d1b143181d25304a/text_witness",
+      "excerpt_sha256": "f559b84d2e66b812788797c66cf94f2a80aebf5100e6a99da42f3d37cd51074a"
+    }
+  ]
+}

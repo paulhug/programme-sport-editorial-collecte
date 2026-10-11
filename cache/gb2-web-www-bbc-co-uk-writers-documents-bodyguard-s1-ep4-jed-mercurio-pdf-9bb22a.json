@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-bodyguard-s1-ep4-jed-mercurio-pdf-9bb22a",
+    "url": "https://www.bbc.co.uk/writers/documents/bodyguard-s1-ep4-jed-mercurio.pdf",
+    "title": "Bodyguard (série 1, épisode 4) — scénario publié par BBC Writersroom (bodyguard-s1-ep4-jed-mercurio)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:52+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9046"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-af0a252c4943b8df2d5f9da5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af0a252c4943b8df2d5f9da5/text_witness",
+      "excerpt_sha256": "8eb030c224a724447c51e200e9c6d6dc93132e382e879c0c2f38915c5a862025"
+    },
+    {
+      "candidate_id": "w2-3791a4fc1fd18c3140d46068",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3791a4fc1fd18c3140d46068/text_witness",
+      "excerpt_sha256": "12a3670e35cb6cd06725ca7524fde7781968c6fc6f44648d7a9d95e54d3fba97"
+    },
+    {
+      "candidate_id": "w2-130681e303c51a46ab090301",
+      "excerpt_pointer": "data/candidates.jsonl#w2-130681e303c51a46ab090301/text_witness",
+      "excerpt_sha256": "0b8e13df45fe50b53203c0e32d37e182482b49ca1947f261af404189c4c08e2a"
+    }
+  ]
+}

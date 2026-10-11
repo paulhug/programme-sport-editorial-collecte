@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-the-night-manager-ep4-final-pdf-c4e98c",
+    "url": "https://www.bbc.co.uk/writers/documents/the-night-manager-ep4-final.pdf",
+    "title": "The Night Manager (épisode 4) — scénario publié par BBC Writersroom (the-night-manager-ep4-final)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:52+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9046"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f6393b1dc6004e0cd1f3e47",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f6393b1dc6004e0cd1f3e47/text_witness",
+      "excerpt_sha256": "7a7075d07f2bd248e8e6dba64e95e9ca13a09ef1c207bc1b734161da9d5f5c2f"
+    },
+    {
+      "candidate_id": "w2-abaf4321d1f63b71cda6baa9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abaf4321d1f63b71cda6baa9/text_witness",
+      "excerpt_sha256": "a81d31c26384f9d771b24c7ac3264d88d5bb8cff90fcc3705c292c0b3b0e1122"
+    },
+    {
+      "candidate_id": "w2-3c5d65038c44a7aee276b641",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c5d65038c44a7aee276b641/text_witness",
+      "excerpt_sha256": "07482b43d8d14f41cc7455b39f515a528720952aaef8573199195fe399421669"
+    }
+  ]
+}
