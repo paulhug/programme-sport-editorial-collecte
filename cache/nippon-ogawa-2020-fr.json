@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "nippon-ogawa-2020-fr",
+    "url": "https://www.nippon.com/fr/people/bg900133/",
+    "title": "Ogawa Yôko, la romancière de la mémoire et de la perte",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:52:00.590895Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn907view0",
+    "note": "Entretien et texte de Itakura Kimie, publié le 17 avril 2020. Version française ; japonais non contrôlé. La date de Kobako indiquée dans le corps présente une incohérence et n’est pas reprise."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d62aba4f233e6bc0ba0be5cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d62aba4f233e6bc0ba0be5cb/text_witness",
+      "excerpt_sha256": "0da4b166529b65c868e6e0d39d4a733c47eb0bb0e28127dcac03e25407fecfd5"
+    },
+    {
+      "candidate_id": "w2-872398026f4ebf1fa181ca8b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-872398026f4ebf1fa181ca8b/text_witness",
+      "excerpt_sha256": "29d83b185906c42af74caedf863677c1fba0f14f2982fefec3e2879cb792aa29"
+    },
+    {
+      "candidate_id": "w2-574ec787632f516e74a8a92d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-574ec787632f516e74a8a92d/text_witness",
+      "excerpt_sha256": "622456052271a0781897b02e33c9f919630e1bea4ff2a365a84c8cad3e06c78e"
+    }
+  ]
+}

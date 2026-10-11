@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "islaminfo-kidjo-2021",
+    "url": "https://islaminfo.org/enterview-angelique-kidjo-hors-de-question-de-vivre-dans-un-bocal-suite-et-fin/",
+    "title": "Angélique Kidjo — Hors de question de vivre dans un bocal, suite et fin",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:52:02.165760Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn907view1",
+    "note": "Republication le 12 septembre 2021 ; crédit Sophie Rosemont, Afrique Magazine n°418, juillet 2021, pages 62–67. Original imprimé non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d6ef124aeae6ff9ef5476ca1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d6ef124aeae6ff9ef5476ca1/text_witness",
+      "excerpt_sha256": "d706b9d78d912ef5994d9f2a898349319cda77ad33641559969aa5253fef20b6"
+    },
+    {
+      "candidate_id": "w2-9ee6a798e55b854985795bd7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ee6a798e55b854985795bd7/text_witness",
+      "excerpt_sha256": "805cf714ad0e70fe2c59c8c51aa945e47e2a066cccb93b7b1ec0e151e10442f8"
+    }
+  ]
+}

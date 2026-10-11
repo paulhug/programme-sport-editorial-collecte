@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "electric-sheep-satrapi",
+    "url": "https://www.electricsheepmagazine.co.uk/2008/04/02/interview-with-marjane-satrapi/",
+    "title": "Interview with Marjane Satrapi — Virginie Sélavy",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:52:37.979450Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn910view1",
+    "note": "Publié le 2 avril 2008 ; introduction situe la rencontre au London Film Festival de l’année précédente. Pas d’enregistrement consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d7dc720fc4b49bfd04f114ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7dc720fc4b49bfd04f114ff/text_witness",
+      "excerpt_sha256": "1ae6f6fbfd605846b6ca0b3b66c9e57714e40e5e42a4d257f8e84aa7e5e5d71d"
+    },
+    {
+      "candidate_id": "w2-b31de45877b0e4dc99072c1e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b31de45877b0e4dc99072c1e/text_witness",
+      "excerpt_sha256": "d2981e469e6c47099a25b78a17fc4cd769b6dc406f3e98671f1140128050c034"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "olj-ziad-letter-2025",
+    "url": "https://www.lorientlejour.com/article/1472909/lettre-a-ziad-rahbani.html",
+    "title": "Lettre à Ziad Rahbani — Waddah Olabi",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:51:59.019842Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn908view0",
+    "note": "Lettre de lecteur publiée le 9 août 2025. Attribution rétrospective, émission originale non consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-63521ec3107041f54cdbdfa3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-63521ec3107041f54cdbdfa3/text_witness",
+      "excerpt_sha256": "bba4f54e120d3a3a46a8c9d3b9fc1e927505321fad87d92d4d6632117e906c99"
+    }
+  ]
+}

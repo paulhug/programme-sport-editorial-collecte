@@ -5243,5 +5243,40 @@
       "0b581dee7b0d8a6175249d1016276a150f7a681bd541668bc0823127b356befa",
       "ad3df3b4378f5708020bdcd8af550cd6208348e5a97139207587b4bbfdc8d241"
     ]
+  },
+  "olj-ziad-letter-2025": {
+    "quoted_words": 15,
+    "processed": [
+      "4b218f979c0582aa7aa67a492dc65de5fd95c6d57a94eb2851fc1e7d65d172bf"
+    ]
+  },
+  "nippon-ogawa-2020-fr": {
+    "quoted_words": 22,
+    "processed": [
+      "4a61aa04df7b758ed6b438e566d296fff031bb58af98c2a6b8bd9d26d85a22d8",
+      "2d0f913d1952b6cc65da7872a3ab2e27b1afd67a27c5bb7e288618cfa41e9521",
+      "5be0b9bcdd5d558bfc2e7f6d332fe141193e7041676485c26e78656d3651a275"
+    ]
+  },
+  "islaminfo-kidjo-2021": {
+    "quoted_words": 22,
+    "processed": [
+      "3d2ad7ab94ef0d863091dfa2b2bbfa77464661197c20eeb9e92e1027583cbc9a",
+      "c7a4da8854bc0d851216a2f908b22663aaa7bed5fb846150ecd3fdd340a3d31f"
+    ]
+  },
+  "wq-edith-finch": {
+    "quoted_words": 23,
+    "processed": [
+      "ab8f9e75405aae2842dc804734f41107fcaa9e32eabc7474b5ff74ef097b3a03",
+      "b1747efab4c09270817e881119035ce44f477c503293a31a4084029f5afd0d9c"
+    ]
+  },
+  "electric-sheep-satrapi": {
+    "quoted_words": 20,
+    "processed": [
+      "3108e0e49837c2ebd4cc6b7302085d73174908fe9f921ee215b67dac23b3352e",
+      "7fb99c48dcf5535d0a7ea953c8c10a5be087dd0154744c16ddcf2a7e7fe54514"
+    ]
   }
 }
