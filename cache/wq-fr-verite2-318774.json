@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-fr-verite2-318774",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=318774",
+    "title": "La Vérité si je mens ! 2",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 318774",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0380c2de04ad2f8772a79f42",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0380c2de04ad2f8772a79f42/text_witness",
+      "excerpt_sha256": "ebe860db2410d5b37b1f89932a3cef00e0aef099c3130f58752dc8373bd228ae"
+    },
+    {
+      "candidate_id": "w2-a068743ad63a97a07dff3388",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a068743ad63a97a07dff3388/text_witness",
+      "excerpt_sha256": "2da6dd6a7b2cc1de8eec9465e1d9066804a8887d94bb87c0c42c89355a5a832e"
+    },
+    {
+      "candidate_id": "w2-545d2050e604541bce3f3117",
+      "excerpt_pointer": "data/candidates.jsonl#w2-545d2050e604541bce3f3117/text_witness",
+      "excerpt_sha256": "b5dc336017f63d1ba3218d72d3245232a6746e80ae0ae31c2649dd726cb19acf"
+    }
+  ]
+}

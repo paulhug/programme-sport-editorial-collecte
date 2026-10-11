@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-thick-4025556",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4025556",
+    "title": "The Thick of It",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 4025556",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0b9d301a4b3751069680efb8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b9d301a4b3751069680efb8/text_witness",
+      "excerpt_sha256": "a9d7009ee948e7935e62ab6723e26b20b8ec1cf15c03f213209de63c156d11cb"
+    },
+    {
+      "candidate_id": "w2-6a8e4db649d66e0dc08ff33a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a8e4db649d66e0dc08ff33a/text_witness",
+      "excerpt_sha256": "1942b8fab171673439eded3ac248e5d9ab762409c9c91111081e42e5bf31e282"
+    },
+    {
+      "candidate_id": "w2-efa163a01891357123020cae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-efa163a01891357123020cae/text_witness",
+      "excerpt_sha256": "1f345bdab7b4b34bebb17881b567da24dd0afb65160a16eb36931dd6392486aa"
+    }
+  ]
+}

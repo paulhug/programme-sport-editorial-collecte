@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-mwlook-3783209",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3783209",
+    "title": "That Mitchell and Webb Look",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 3783209",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f45ff12ab06fde4cd536269",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f45ff12ab06fde4cd536269/text_witness",
+      "excerpt_sha256": "66d4c0020381a0429f81577559069662fd82179531185809d7730517161f6232"
+    },
+    {
+      "candidate_id": "w2-a62f10227dec2a2e2a5f1028",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a62f10227dec2a2e2a5f1028/text_witness",
+      "excerpt_sha256": "891939d1ddae064caadc10026cfbf4466eafe409d6d5946cddc5d89393a06ca7"
+    },
+    {
+      "candidate_id": "w2-7a0d9ea2b6a1ff9d6a954f6c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a0d9ea2b6a1ff9d6a954f6c/text_witness",
+      "excerpt_sha256": "14f58ef34f869e5607633cf4155eecc8bc40b794c578a3f30035543c0ff24969"
+    }
+  ]
+}

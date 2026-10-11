@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-loop-3492507",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3492507",
+    "title": "In the Loop (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 3492507",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d2275dd48b83eaf10251ecdc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2275dd48b83eaf10251ecdc/text_witness",
+      "excerpt_sha256": "6cd79b02d48bc9c940191441f0d5975a9f4df133e6969881afd9f8a29f87c0e0"
+    },
+    {
+      "candidate_id": "w2-27f8b099c37d644381b9b94b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-27f8b099c37d644381b9b94b/text_witness",
+      "excerpt_sha256": "6f43a6f2bfe6be8dd5752cd6d934ecfa3d6d008e5635b08a926c26d3814ec519"
+    },
+    {
+      "candidate_id": "w2-57961b5c48bef40b55fcff24",
+      "excerpt_pointer": "data/candidates.jsonl#w2-57961b5c48bef40b55fcff24/text_witness",
+      "excerpt_sha256": "df7d0b95627271951704e69e975f5f40dba8d14ab71d6fcebcd897450061ae06"
+    }
+  ]
+}

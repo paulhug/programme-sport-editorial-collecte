@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-veep-s1-2879622",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=2879622",
+    "title": "Veep (season 1)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 2879622",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e79c0260b3abf9e0e552f81",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e79c0260b3abf9e0e552f81/text_witness",
+      "excerpt_sha256": "bb2a49e34ca6c12a455d5453b531da2b7fb7791db3e7e6de0a1daaa026a04171"
+    },
+    {
+      "candidate_id": "w2-5e358d6a1ac2f47ab5ab9b88",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5e358d6a1ac2f47ab5ab9b88/text_witness",
+      "excerpt_sha256": "722c73565b86f87bb28483bf098f1d5d535eb86bf2a91804093ac0aec681f6ac"
+    },
+    {
+      "candidate_id": "w2-a4c97d962dfd61299969e298",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4c97d962dfd61299969e298/text_witness",
+      "excerpt_sha256": "9d7377a1910297fadc671208a651e937d96ed2b46b7b38217588b458dae26d4f"
+    },
+    {
+      "candidate_id": "w2-311952ab908db0d0b9b104a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-311952ab908db0d0b9b104a1/text_witness",
+      "excerpt_sha256": "f928b8cbd9e98b68f0358374a11a1087215d4646d15b3f6c817574af18f9f628"
+    }
+  ]
+}

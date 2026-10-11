@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-pjdn-3624021",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3624021",
+    "title": "People Just Do Nothing",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 3624021",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3259fbee191c1a35d488f9bb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3259fbee191c1a35d488f9bb/text_witness",
+      "excerpt_sha256": "7a541b2328b269a6eac246a153d33d6050769c721c7bfc365055629caea6162f"
+    },
+    {
+      "candidate_id": "w2-b78295a90cd347fde37c5bd4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b78295a90cd347fde37c5bd4/text_witness",
+      "excerpt_sha256": "5f8621a1bdcccca2a5ec1e6b53d80e673aadae7b63f37f2f44ee0c94cdee47cd"
+    },
+    {
+      "candidate_id": "w2-d50202190a58a73a63448037",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d50202190a58a73a63448037/text_witness",
+      "excerpt_sha256": "5b57c4b91f735c5db4876ddf7e90a72d4dbc78879e5203714852fafa4bc62479"
+    },
+    {
+      "candidate_id": "w2-60b01e42e27969c976705951",
+      "excerpt_pointer": "data/candidates.jsonl#w2-60b01e42e27969c976705951/text_witness",
+      "excerpt_sha256": "08890a483290450a76df5e81dfcb0d48ac3972cf06961339d8fbc578a8eb217e"
+    }
+  ]
+}

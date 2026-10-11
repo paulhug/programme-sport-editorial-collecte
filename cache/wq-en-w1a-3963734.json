@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-w1a-3963734",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3963734",
+    "title": "W1A (TV series)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 3963734",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-78b7192fbf88cadeebac834e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-78b7192fbf88cadeebac834e/text_witness",
+      "excerpt_sha256": "b3cd878b5439c6091f59967fccc36ee47428b6bd519257f2a509a15dbd93d990"
+    },
+    {
+      "candidate_id": "w2-cba5ef6acfb479a2db933849",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cba5ef6acfb479a2db933849/text_witness",
+      "excerpt_sha256": "25c5d5a88116a3c69ddf72d1afa735e51e02345868c162b4b65cea1ccb205491"
+    },
+    {
+      "candidate_id": "w2-15545e7402ccbd404c79797d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-15545e7402ccbd404c79797d/text_witness",
+      "excerpt_sha256": "cd974903ce7f0a2ff043d06fedc62d909f9cc948c9c4603687ac2af66cfc9e3a"
+    }
+  ]
+}

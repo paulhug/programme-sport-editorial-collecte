@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-inbetweeners-3943640",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3943640",
+    "title": "The Inbetweeners",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 3943640",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2872a3909f170fc20c6b6d61",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2872a3909f170fc20c6b6d61/text_witness",
+      "excerpt_sha256": "f061670913f0937085c3327ae740252cae2bb0f4697c0ea3fab0f5ebba9e228f"
+    },
+    {
+      "candidate_id": "w2-3083dc7a57daa0ac5df156d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3083dc7a57daa0ac5df156d4/text_witness",
+      "excerpt_sha256": "5b0682b1c0e9a80357971c97b5cf7a6fc9dc6fdfef49da2289fe292d386da56e"
+    },
+    {
+      "candidate_id": "w2-1085e61ed5c8816603fc3c2f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1085e61ed5c8816603fc3c2f/text_witness",
+      "excerpt_sha256": "0836196f5f95d03b4baed007ef3ea2ad376f3dc355a7d9a1e3dba586af1c1eea"
+    },
+    {
+      "candidate_id": "w2-ef93474f181bf292f2ff002b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ef93474f181bf292f2ff002b/text_witness",
+      "excerpt_sha256": "534618cf7f0e20553f10c05f7d339f0b1a78a52a0246bbb943d3c13142c1fdd9"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-fr-prenom-396512",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=396512",
+    "title": "Le Prénom",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 396512",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1e5f4d592005aaffbeb311ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e5f4d592005aaffbeb311ea/text_witness",
+      "excerpt_sha256": "f37dff17dce7ea122e35c61880c36b4d68ddfcf6351f5c3431d91330cffa8164"
+    },
+    {
+      "candidate_id": "w2-7a2f7d2c603411e48f728fb5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a2f7d2c603411e48f728fb5/text_witness",
+      "excerpt_sha256": "165b28074aed0cc5f33e28fc96b40e58e472fe4862183bd7126c1a9dc5ee35c8"
+    },
+    {
+      "candidate_id": "w2-57f60fe2bf48ab5af24ab163",
+      "excerpt_pointer": "data/candidates.jsonl#w2-57f60fe2bf48ab5af24ab163/text_witness",
+      "excerpt_sha256": "da8a90a6a3d3009e1a1aec225c73ed2f52ab7350bb7022bc27890874f7366fab"
+    }
+  ]
+}

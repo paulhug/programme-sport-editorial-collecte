@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-fnd-3943357",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3943357",
+    "title": "Friday Night Dinner (TV series)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 3943357",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6688da90d1af942051e61327",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6688da90d1af942051e61327/text_witness",
+      "excerpt_sha256": "352a8d96ed02c0a9370ae9cbfdb2282db13b931717ac27d605e96af4350bc9e6"
+    },
+    {
+      "candidate_id": "w2-5b38d5c7f19957b4b62d61d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b38d5c7f19957b4b62d61d6/text_witness",
+      "excerpt_sha256": "0488a563bb65feca5398a19846337b481d53f471bc9414d1233b960ec3611711"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-bondieu-318777",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=318777",
+    "title": "Qu'est-ce qu'on a fait au Bon Dieu ?",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 318777",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c2db322d74fbe227756a06dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c2db322d74fbe227756a06dc/text_witness",
+      "excerpt_sha256": "306eee2e02fc483d43c6a1eb812297bb5a2c69a0103ea601d5184eabb409a953"
+    },
+    {
+      "candidate_id": "w2-3127ae31d2f38f3c13b71721",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3127ae31d2f38f3c13b71721/text_witness",
+      "excerpt_sha256": "3d278e7d623b47b4edc11fdadbf531b55d96802cc7ae9059dde777c8d57d9f15"
+    }
+  ]
+}

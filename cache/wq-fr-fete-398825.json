@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-fr-fete-398825",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=398825",
+    "title": "Le Sens de la fête",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 398825",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e9bee73a74e27beea72ecaf8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e9bee73a74e27beea72ecaf8/text_witness",
+      "excerpt_sha256": "e0be31a369a62f6d4f8b31c32d8cf8a9b906e997b3c6d8fd7e604d4d236a138a"
+    },
+    {
+      "candidate_id": "w2-44921e494376c8d84cdf45ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-44921e494376c8d84cdf45ce/text_witness",
+      "excerpt_sha256": "9f47ac45d1d9a8e0c145597ae25a59b6c1d724277ab0e60879bc7665f05d799d"
+    },
+    {
+      "candidate_id": "w2-1cf1ae502412b43a2ec798ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1cf1ae502412b43a2ec798ca/text_witness",
+      "excerpt_sha256": "d020bfc48e2251019c52ce933377258b8ac687691bebf207115f4f6d5434ee61"
+    }
+  ]
+}

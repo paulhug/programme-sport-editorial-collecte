@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-daytoday-3622997",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3622997",
+    "title": "The Day Today",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 3622997",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d050f908d43ad9897d46ea2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d050f908d43ad9897d46ea2a/text_witness",
+      "excerpt_sha256": "88ea846b7c6269864fcd54e51976f4242b12be154da49ecb854be1e930f804db"
+    },
+    {
+      "candidate_id": "w2-a66620b57c51c15f0269872a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a66620b57c51c15f0269872a/text_witness",
+      "excerpt_sha256": "f9d83d8f66fb2aa1031af4f4ae9bd50bcbff625f52cc9af1b8f89539497bd184"
+    }
+  ]
+}

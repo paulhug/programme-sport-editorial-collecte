@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-succession-3992445",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3992445",
+    "title": "Succession (TV series)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 3992445",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-981788c4bc932d7ff370db38",
+      "excerpt_pointer": "data/candidates.jsonl#w2-981788c4bc932d7ff370db38/text_witness",
+      "excerpt_sha256": "5dedd3c10aa2910bc6334b888867e8fb60c4ef724ae3d38cbd951d448585eb87"
+    },
+    {
+      "candidate_id": "w2-ae2bbbcb98621f03a60b1eb2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ae2bbbcb98621f03a60b1eb2/text_witness",
+      "excerpt_sha256": "087247f792404a6004aa547d66e0a71b38e34d0603e0a17fc37f07e11b23f6a3"
+    },
+    {
+      "candidate_id": "w2-529240e560b426a3a3d95ec7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-529240e560b426a3a3d95ec7/text_witness",
+      "excerpt_sha256": "41aa4a465a64063e248a52f7e8ea00493e04c54257942382f9cbcf793139373b"
+    }
+  ]
+}

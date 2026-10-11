@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-bear-4013204",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4013204",
+    "title": "The Bear (TV series)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T18:20:00Z",
+    "revision": "oldid 4013204",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot758"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6e586c9edca291876b7c9f77",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e586c9edca291876b7c9f77/text_witness",
+      "excerpt_sha256": "bfd9ea5cfb5eea42806154da73f56067fc8a7d659b10cbf30ea9c1642171e836"
+    },
+    {
+      "candidate_id": "w2-1400ab35d52e15b947208246",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1400ab35d52e15b947208246/text_witness",
+      "excerpt_sha256": "5e9ccf66519274ccba087530b4685d1beb08d012357f5da5de6d82c5e4a3e84f"
+    },
+    {
+      "candidate_id": "w2-317c75d2651ca415e6aa0ee5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-317c75d2651ca415e6aa0ee5/text_witness",
+      "excerpt_sha256": "46e906a8ab2e065611755541b4b1b0b5b2c3288cdffeece527084c035bafa590"
+    },
+    {
+      "candidate_id": "w2-18036e8ade413c7e18669e30",
+      "excerpt_pointer": "data/candidates.jsonl#w2-18036e8ade413c7e18669e30/text_witness",
+      "excerpt_sha256": "dde5a089c04432ee6e138cd095bade79189166330488dc87f05bea814627ddbe"
+    }
+  ]
+}
