@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-e68b05",
+    "url": "https://ar.wikisource.org/w/index.php?title=%D9%83%D9%84%D9%8A%D9%84%D8%A9%20%D9%88%D8%AF%D9%85%D9%86%D8%A9%20%28%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C%201937%29/%D8%A8%D8%A7%D8%A8%20%D8%A7%D8%A8%D9%86%20%D8%A7%D9%84%D9%85%D9%84%D9%83%20%D9%88%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8%D9%87&oldid=593539",
+    "title": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب ابن الملك وأصحابه » — ar.wikisource (révision 593539)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:24:59+02:00",
+    "revision": "oldid 593539",
+    "rights": "Texte du VIIIe siècle ; édition Bûlâq 1937 : texte ancien du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9062"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b783b2cf1f4aa066fa53b432",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b783b2cf1f4aa066fa53b432/text_witness",
+      "excerpt_sha256": "e11a9834c7b981917787554675ed636cb768cb16e4acc1d22b11ef2d1aad8d5a"
+    },
+    {
+      "candidate_id": "w2-ca86c58b182c62477e4c75a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca86c58b182c62477e4c75a4/text_witness",
+      "excerpt_sha256": "50aaaae053a63cfd7deb03160cf938359e6dd50556e87efb81397ace2bccc176"
+    }
+  ]
+}

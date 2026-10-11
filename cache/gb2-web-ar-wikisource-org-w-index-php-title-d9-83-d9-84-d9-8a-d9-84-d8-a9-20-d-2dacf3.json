@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-2dacf3",
+    "url": "https://ar.wikisource.org/w/index.php?title=%D9%83%D9%84%D9%8A%D9%84%D8%A9%20%D9%88%D8%AF%D9%85%D9%86%D8%A9%20%28%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C%201937%29/%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D8%AF%20%D9%88%D8%A7%D9%84%D8%B4%D8%BA%D8%A8%D8%B1%20%D8%A7%D9%84%D9%86%D8%A7%D8%B3%D9%83%20%D9%88%D9%87%D9%88%20%D8%A7%D8%A8%D9%86%20%D8%A2%D9%88%D9%89&oldid=593511",
+    "title": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الأسد والشغبر الناسك وهو ابن آوى » — ar.wikisource (révision 593511)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:24:59+02:00",
+    "revision": "oldid 593511",
+    "rights": "Texte du VIIIe siècle ; édition Bûlâq 1937 : texte ancien du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9062"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3f04230d8f12c500ec14748b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f04230d8f12c500ec14748b/text_witness",
+      "excerpt_sha256": "11f41e9dba534db898acb1c954817e22069c0bb71e803a7f26e7a88c67864d2c"
+    }
+  ]
+}
