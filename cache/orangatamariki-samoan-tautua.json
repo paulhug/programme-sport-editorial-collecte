@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "orangatamariki-samoan-tautua",
+    "url": "https://practice.orangatamariki.govt.nz/practice-framework/whai-oranga/vaaifetu/tautua-samoan-cultural-approach",
+    "title": "Tautua — Samoan cultural approach, Oranga Tamariki",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:28:19.058709Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn991view1",
+    "note": "Page institutionnelle secondaire pour les proverbes, révisée le 29 septembre 2025 ; pas une attestation d’origine."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a4278e8fbf1c513929d2177f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4278e8fbf1c513929d2177f/text_witness",
+      "excerpt_sha256": "ab89e4e33fd38fc9f3060fabe15ee14aeb9d0c4ceced9f071ff6ab0e9b750b66"
+    },
+    {
+      "candidate_id": "w2-9cfb152bf3d60f7b92e1f1c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cfb152bf3d60f7b92e1f1c9/text_witness",
+      "excerpt_sha256": "6aadf2bde441d58266f5967fb906d852d13324feb456957cc9f3612e0c717ec1"
+    }
+  ]
+}

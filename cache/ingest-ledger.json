@@ -5671,5 +5671,54 @@
       "13c2e9ae211af95f6ee90f0a99fbbbab7dd14c02698887c175ad3fd945d4b6cf",
       "6e955ed64fa0867da5e2f3e5fecb37357e7fb00f8ef7aaa1043527699d3b9d8e"
     ]
+  },
+  "moviezine-morran-tobias-2016": {
+    "quoted_words": 22,
+    "processed": [
+      "7e412a3bad6223c169bf12516f3537ed260c48d8f5a381a43ceda2bfcf52ef14",
+      "a983000a19c409f35776423bce7d599ad84e995be045e37dd86e0722e6abb5f0"
+    ]
+  },
+  "calq-tremblay-2019": {
+    "quoted_words": 17,
+    "processed": [
+      "64d2042f958787b8a2440e9f730eb217f7528b2010b0736fd1955c531c6e6e0d",
+      "954cc6c8ac4b3a9a278a07559da1e89365eaf79fed9a32eedc5aefaf9c6a4f90"
+    ]
+  },
+  "redgreen-steve-remember": {
+    "quoted_words": 15,
+    "processed": [
+      "6e2cce8daa0bb1105f6218dbff59b73b043422fbcad6da1ab02ef8de131a592e"
+    ]
+  },
+  "bouzer-maurice-proverbes-2011": {
+    "quoted_words": 21,
+    "processed": [
+      "7b44368b17c02d5bc26aacac6f95b55b0ecf80a5019520e2f633cfc123a8fc98",
+      "ca114366cdfcfa68e3db481cfa80f2df88c22dbd33632434b227fb6975ae91c0",
+      "11419a0932d26d70e85e4801d64e45cb0f65df8f9b43d5cc99e8c4b295d4d826"
+    ]
+  },
+  "orangatamariki-samoan-tautua": {
+    "quoted_words": 19,
+    "processed": [
+      "f28457f828fcbffaa1bba7371962b6f93b54ad3823b7848dd36f5409dc682b3f",
+      "30d0bff4a96abaabdf92f6327bec770a811ef32e7d3ecd682358444de59c51b3"
+    ]
+  },
+  "manganews-yamada-2020": {
+    "quoted_words": 16,
+    "processed": [
+      "35f5ce366f0b9577dc74f6deab251f57cae85904de5dd42422de34294986436b",
+      "2c44f60aec6336cfa62dd76b2852640db000dda2ad4cbdef1a5175a03c7800b3"
+    ]
+  },
+  "bodoi-yamada-2020": {
+    "quoted_words": 23,
+    "processed": [
+      "d55bfa8476df9de3117bb84d8c6b3ee86e0cf70a4542fb8672a4ccec103a0870",
+      "3b11ee9f5773b9a5604d753f71bf8ebda3c7b3884376eeab0153a4fdcec1dfd1"
+    ]
   }
 }

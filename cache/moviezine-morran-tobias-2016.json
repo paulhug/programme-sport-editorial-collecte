@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "moviezine-morran-tobias-2016",
+    "url": "https://www.moviezine.se/nyheter/17-skona-citat-fran-morran-tobias-filmen",
+    "title": "17 sköna citat från Morran & Tobias-filmen — MovieZine, 25 octobre 2016",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:27:18.019492Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn988view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2540ff92def39039ba2d4026",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2540ff92def39039ba2d4026/text_witness",
+      "excerpt_sha256": "813088893851fa429ad8f3f6d868c9dacfa3485f6613c43fbfa3dcdda088dc1b"
+    },
+    {
+      "candidate_id": "w2-c4ae204606f1aa4142134a49",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c4ae204606f1aa4142134a49/text_witness",
+      "excerpt_sha256": "bbcb6a88fb77432bbbd120b88639e685cd3695f091e34bff47efa3f02205f5ec"
+    }
+  ]
+}

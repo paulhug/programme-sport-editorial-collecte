@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "calq-tremblay-2019",
+    "url": "https://www.calq.gouv.qc.ca/actualites-et-publications/balados/episodes/michel-tremblay",
+    "title": "L’inspiration, et puis après ? — Michel Tremblay, DIALOGUES CALQ",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:27:19.414104Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn988view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4fb159d0b95901061d7cdc21",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4fb159d0b95901061d7cdc21/text_witness",
+      "excerpt_sha256": "18708a4c9c6f64eadb467ecf0e81f02597d9eba4dd6058852a8def80741cba22"
+    },
+    {
+      "candidate_id": "w2-1c76b2b1d6f73b94ff5cf51a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c76b2b1d6f73b94ff5cf51a/text_witness",
+      "excerpt_sha256": "bedac5c7f62fc9c4fefa72468ae43c988eb40c10c91a69f8343f4317a3e4251e"
+    }
+  ]
+}

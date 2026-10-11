@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "bouzer-maurice-proverbes-2011",
+    "url": "https://www.bouzermaurice.com/blog/Sayings-from-Mauritius-Proverbes-Mauriciens-ProverbGran-cozer-Morisien-a6.html",
+    "title": "Gran cozer Morisien — BouzerMaurice, 2 mars 2011",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:28:19.058680Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn991view0",
+    "note": "Recueil local en ligne non académique ; orthographe du témoin conservée, transmission orale et ancienneté non établies."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e9f78f8795b67ac987921e94",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e9f78f8795b67ac987921e94/text_witness",
+      "excerpt_sha256": "c32cb4fd56b84bf8ffb50f5900f9b2d7d370c30536c252736797c14e9d1814dc"
+    },
+    {
+      "candidate_id": "w2-4f76dd9464d43f71f3336027",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f76dd9464d43f71f3336027/text_witness",
+      "excerpt_sha256": "f076ed8915f68db8b17245b48b0ddcf1d244a128b911b59cbbfe860a4552d551"
+    },
+    {
+      "candidate_id": "w2-2bdcf08d360cebf922387e9c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2bdcf08d360cebf922387e9c/text_witness",
+      "excerpt_sha256": "3f65240ac085852f8c8be5b9decb652fe8fd93ffa52c3fc0c63e8817982696a4"
+    }
+  ]
+}

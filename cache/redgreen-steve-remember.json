@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "redgreen-steve-remember",
+    "url": "https://redgreen.com/blogs/the-daily-movement/duct-tape-and-diamonds-the-great-one-takes-his-place-among-canadas-finest",
+    "title": "Duct Tape and Diamonds — article du site Red Green",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:27:40.403117Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn989view0",
+    "note": "Témoin secondaire pour une citation attribuée à Steve Smith ; déclaration originale non localisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-463580b5f810b9f5effc7578",
+      "excerpt_pointer": "data/candidates.jsonl#w2-463580b5f810b9f5effc7578/text_witness",
+      "excerpt_sha256": "7824dc32104853b9852f1673f57f8b92c2db4a98ff3db14c2aa36917a3c2ba76"
+    }
+  ]
+}

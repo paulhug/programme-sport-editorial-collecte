@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "manganews-yamada-2020",
+    "url": "https://www.manga-news.com/index.php/actus/2020/07/05/Interview-de-Sansuke-Yamada-lauteur-du-manga-Sengo",
+    "title": "Sansuke Yamada — entretien Koiwai, Manga-news, 5 juillet 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:28:48.821542Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn993view0",
+    "note": "Entretien à Angoulême ; interprétation créditée à Sébastien Ludmann."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-218aeb98f9b268b1dc452a74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-218aeb98f9b268b1dc452a74/text_witness",
+      "excerpt_sha256": "f5fc9dcd44a721f9c69c12337f05d72de0a00203ed11a18ead086c9d6b6ca960"
+    },
+    {
+      "candidate_id": "w2-560b7befc3067a67e06ea46b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-560b7befc3067a67e06ea46b/text_witness",
+      "excerpt_sha256": "d1e3c6409e1554354ddab0654fb924bb95a912e6c9172800c85eb57747c9203d"
+    }
+  ]
+}
