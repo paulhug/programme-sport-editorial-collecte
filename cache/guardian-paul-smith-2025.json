@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "guardian-paul-smith-2025",
+    "url": "https://www.theguardian.com/culture/2025/jul/10/paul-smith-comedian-interview-pablo-tour-hot-water-comedy-club-liverpool",
+    "title": "Comedian Paul Smith: ‘People get disappointed when they meet me in real life. I’m really quiet’",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:22:01Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn10view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-412caef3db7396b83e9d73d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-412caef3db7396b83e9d73d2/text_witness",
+      "excerpt_sha256": "0816881e79797919655cedead9d0802de22a65d579276303387847e6417d74c9"
+    },
+    {
+      "candidate_id": "w2-8e5239c089969ab7338823c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e5239c089969ab7338823c1/text_witness",
+      "excerpt_sha256": "73cba20f8e12fca80eac874b2b8a3577878ec2a9c145a4bfd902d42543901133"
+    }
+  ]
+}

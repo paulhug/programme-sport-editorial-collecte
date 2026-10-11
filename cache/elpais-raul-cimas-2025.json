@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "elpais-raul-cimas-2025",
+    "url": "https://elpais.com/television/2025-09-21/raul-cimas-la-fama-es-un-gran-enemigo-o-bajas-a-tierra-o-te-quedas-arriba-hablando-de-ricos.html",
+    "title": "Raúl Cimas: «La fama es un gran enemigo: o bajas a tierra, o te quedas arriba, hablando de ricos»",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:22:01Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn10view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-631803bdaa83bf513d1f7faf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-631803bdaa83bf513d1f7faf/text_witness",
+      "excerpt_sha256": "0e22102bff50fd4fb8d723a0edf36c0687b8be6810c982e608ef6dd40bc11f36"
+    },
+    {
+      "candidate_id": "w2-be4174a8ff3bbb5aa513cbfa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-be4174a8ff3bbb5aa513cbfa/text_witness",
+      "excerpt_sha256": "9ed8f9538a73d47d5e49a21b2da263bfb7aa5311885505c6c44f6d7d378a9edc"
+    }
+  ]
+}

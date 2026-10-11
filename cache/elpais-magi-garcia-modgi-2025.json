@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "elpais-magi-garcia-modgi-2025",
+    "url": "https://elpais.com/quadern/2025-04-28/magi-garcia-modgi-per-fer-riure-no-has-de-tenir-por.html?outputType=amp",
+    "title": "Magí Garcia (Modgi): «Per fer riure no has de tenir por»",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:22:01Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn10view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3d3bd9683b12c215ce1fbf8a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3d3bd9683b12c215ce1fbf8a/text_witness",
+      "excerpt_sha256": "20c5f57ba798af52b76788262b6aeea8c182a6465e9b1c18b9d5272e448c3ab1"
+    },
+    {
+      "candidate_id": "w2-e7ee6ef523537b8fcfd68f88",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e7ee6ef523537b8fcfd68f88/text_witness",
+      "excerpt_sha256": "c96d845661ddd0c350c6d7f5b530f1523c509b264cff2a55d12579531fd06e77"
+    }
+  ]
+}
