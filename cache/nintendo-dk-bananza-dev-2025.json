@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "nintendo-dk-bananza-dev-2025",
+    "url": "https://www.nintendo.com/fr-fr/News/2025/Juillet/Les-developpeurs-ont-la-parole-Vol-19-Donkey-Kong-Bananza-Chapitre-3-2871379.html",
+    "title": "Les développeurs ont la parole, Vol. 19 : Donkey Kong Bananza – Chapitre 3",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T07:45:00Z",
+    "revision": null,
+    "rights": "Version française officielle d’un entretien initialement publié en japonais ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn2view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-336fd471c654328685b166c0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-336fd471c654328685b166c0/text_witness",
+      "excerpt_sha256": "0691312e3fcc74937b80749e783eb40f3d7251e1b2133b190ebf66d28c357a75"
+    }
+  ]
+}

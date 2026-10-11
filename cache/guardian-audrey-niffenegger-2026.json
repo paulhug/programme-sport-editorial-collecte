@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-audrey-niffenegger-2026",
+    "url": "https://www.theguardian.com/books/2026/oct/10/people-forgot-i-existed-audrey-niffenegger-on-taking-14-years-to-write-a-sequel-to-the-time-travelers-wife",
+    "title": "‘People forgot I existed’: Audrey Niffenegger on taking 14 years to write a sequel to The Time Traveler’s Wife",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T07:45:00Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn2view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8de4d8360e97d0d7d29417b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8de4d8360e97d0d7d29417b1/text_witness",
+      "excerpt_sha256": "e1ce8afbb34b08c83a0d114b84145c5243b214c138e35bf0b4503ea4c9a83858"
+    }
+  ]
+}
