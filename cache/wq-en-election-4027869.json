@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-election-4027869",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4027869",
+    "title": "Election (1999 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:40:00Z",
+    "revision": "oldid 4027869",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot795"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0c18e7842a5fba014aa639f1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c18e7842a5fba014aa639f1/text_witness",
+      "excerpt_sha256": "6c25ccb655a24880acf5fcf831fe713a9613698ef4be6537d761e5e74dc74a0a"
+    },
+    {
+      "candidate_id": "w2-1e88c9b27549e1cc015d647a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e88c9b27549e1cc015d647a/text_witness",
+      "excerpt_sha256": "6290eef06cd8f17a2bdaf54241651808951f94acbbb7ea406674acda92e56ffb"
+    }
+  ]
+}

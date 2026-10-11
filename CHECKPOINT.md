@@ -159,6 +159,9 @@ Lot 793 : *Heathers*, 4 citations, 25 mots, 0 rejet. Daniel Waters. Heather Chan
 
 Lot 794 : *Scarface* (1983), 3 citations, 24 mots, 0 rejet. Oliver Stone. Elvira Hancock : « Lesson number two: Don't get high on your own supply. » La page lui donne la réplique ; Frank Lopez la répète ensuite. Tony Montana : « SAY HELLO TO MY LITTLE FRIEND! » et « So say good night to the bad guy! » Non repris, trop long pour le reste : « All I have in this world is my balls and my word… » (20 mots). Traductions de travail. `verify` : 3 183. Tests : 18, OK. Prochain lot : 795.
 
+Lot 795 : *Election*, 2 citations, 25 mots, 0 rejet. Alexander Payne et Jim Taylor, d'après Tom Perrotta. Tracy Flick : « You see, you can't interfere with destiny. That's why it's destiny. » et « It's like my mom says, "The weak are always trying to sabotage the strong." » Non reprise, plafond plein : Tammy, « Who cares about this stupid election? » *Le Goût des autres* et *Notting Hill* n'ont pas répondu (429). Traductions de travail. `verify` : 3 185. Tests : 18, OK. Prochain lot : 796.
+
+
 
 
 
