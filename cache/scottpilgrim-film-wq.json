@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "scottpilgrim-film-wq",
+    "url": "https://en.wikiquote.org/wiki/Scott_Pilgrim_vs._the_World",
+    "title": "Scott Pilgrim vs. the World — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:57:40.454007Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1429view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e9d88ab95bf31b7cc7864504",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e9d88ab95bf31b7cc7864504/text_witness",
+      "excerpt_sha256": "bdb65d84ebe6adf5a1e48c89563c21258631d1c507a1f5899b940fcf98c38407"
+    },
+    {
+      "candidate_id": "w2-1d60456d73401dbe95f5a283",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d60456d73401dbe95f5a283/text_witness",
+      "excerpt_sha256": "89fdaa0c7c7e53d351645bc985ef482b4a953fea3e097c26c35855e8600e113f"
+    },
+    {
+      "candidate_id": "w2-2f2e2c948f6a899178081e19",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f2e2c948f6a899178081e19/text_witness",
+      "excerpt_sha256": "b4502dcafce2859e19aa5c0c7d4a70dc1bc22da75164c15d9883bd2d2e6b0967"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "borrowing-junta-2021",
+    "url": "https://borrowingtape.com/interviews/beyond-the-infinite-two-minutes-interview-director-junta-yamaguchi",
+    "title": "Beyond the Infinite Two Minutes — Interview with Director Junta Yamaguchi",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:02:02.432480Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1438view0",
+    "note": "Entretien bilingue japonais/anglais, publié le 22 décembre 2021 par Jez Stoker (Ceren Erenci). Témoin japonais retenu ; la traduction française est faite par Work 2."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3acfb425793c22bb01b460e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3acfb425793c22bb01b460e8/text_witness",
+      "excerpt_sha256": "a55f267385166daa35c72cc73f3aafd0b66936bc9cec7ba0924c09a696ac9976"
+    }
+  ]
+}

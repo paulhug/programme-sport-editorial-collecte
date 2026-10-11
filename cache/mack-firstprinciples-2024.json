@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "mack-firstprinciples-2024",
+    "url": "https://www.firstprinciplesfoundation.org/article/7-questions-with-katie-astrokatie-mack",
+    "title": "7 Questions with Katie AstroKatie Mack — FirstPrinciples, 9 septembre 2024, mise à jour 14 juillet 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:56:52.021997Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1427view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d24ae4fa6f91c2addf3093de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d24ae4fa6f91c2addf3093de/text_witness",
+      "excerpt_sha256": "41b87cd55852d918da1c9f7a3da3d168e195899796f1826a2aaa5ef1a807f653"
+    },
+    {
+      "candidate_id": "w2-809283b243bcbe3f61136b4e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-809283b243bcbe3f61136b4e/text_witness",
+      "excerpt_sha256": "ba0348f0872dbc30d9aa2bd10bf54ccd734f5b243aec2753c97c8ccbb57f22c3"
+    }
+  ]
+}

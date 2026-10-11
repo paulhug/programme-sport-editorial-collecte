@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "fa-sergio-1988",
+    "url": "https://comiczine-fa.com/interviews/sergio-aragones",
+    "title": "Sergio Aragonés — entretien Martin Skidmore",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:01:38.181973Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1435view1; turn1436view0",
+    "note": "Entretien par Martin Skidmore au congrès de San Diego en 1988, remis en ligne le 26 décembre 2010 ; pas de bande audio consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a29f55c608eaa6a617b8b2da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a29f55c608eaa6a617b8b2da/text_witness",
+      "excerpt_sha256": "227cfbfcaf184cff3bb3415284182fe0bcc54dde02dc521a15da8bbd405bb93e"
+    }
+  ]
+}

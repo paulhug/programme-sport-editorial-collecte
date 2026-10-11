@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "irishnews-osman-2025",
+    "url": "https://www.irishnews.com/life/richard-osman-i-am-essentially-an-80-year-old-woman-in-everything-apart-from-my-frame-VUE5DEGKIRN67PLZSAQSYGLCWE/",
+    "title": "Richard Osman: I am essentially an 80-year-old woman in everything apart from my frame",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:00:55.873338Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1433view1",
+    "note": "Relais de l’entretien d’Ella Walker pour PA, publié le 30 septembre 2025 ; entretien situé début juillet dans le texte. Aucun enregistrement consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cc115269f55e8103618cf77a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc115269f55e8103618cf77a/text_witness",
+      "excerpt_sha256": "98ee29293d1b0a2659ac9200a41a39cf5e51e3458f45286ac1da744dfb935d59"
+    },
+    {
+      "candidate_id": "w2-bf77e6f360e43d5c30202834",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bf77e6f360e43d5c30202834/text_witness",
+      "excerpt_sha256": "6bb9a67f5619f0f6c529cadf33260c14767aa3ec1b09607b4328f01b23f114b1"
+    },
+    {
+      "candidate_id": "w2-12b944f0076402056b008dab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-12b944f0076402056b008dab/text_witness",
+      "excerpt_sha256": "f595e0666bbd9efe165522228775999779d98b927e2644cd9fec1def011fb0ac"
+    }
+  ]
+}

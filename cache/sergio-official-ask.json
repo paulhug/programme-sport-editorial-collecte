@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "sergio-official-ask",
+    "url": "https://sergioaragones.com/ask-sergio/",
+    "title": "Ask Sergio",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:01:26.736198Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1435view0",
+    "note": "Questions et réponses sur le site officiel ; page sans date explicite. Passage espagnol puis glose anglaise distincte ; aucune correction orthographique du témoin."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-daaaf68b194487990df1c604",
+      "excerpt_pointer": "data/candidates.jsonl#w2-daaaf68b194487990df1c604/text_witness",
+      "excerpt_sha256": "69dbba9ee5bc9020ea607227c3f5df300caafcf8c654df24ceb5b11bc8c85c1e"
+    },
+    {
+      "candidate_id": "w2-76a55ad75c35a71009ae894a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-76a55ad75c35a71009ae894a/text_witness",
+      "excerpt_sha256": "f8c4dec90ad10bd8ba059fe6c01227146a6b4160608651dcfd9cd486e35bd276"
+    }
+  ]
+}

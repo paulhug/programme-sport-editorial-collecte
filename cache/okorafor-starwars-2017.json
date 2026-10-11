@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "okorafor-starwars-2017",
+    "url": "https://www.starwars.com/news/nnedi-okorafor-dianoga-from-a-certain-point-of-view",
+    "title": "Nnedi Okorafor on Giving the Dianoga a Soul — Kristin Baver, 12 octobre 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:55:26.949173Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1422view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2c9c0f81ff1ca788104ae12f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2c9c0f81ff1ca788104ae12f/text_witness",
+      "excerpt_sha256": "a2ed9f77f6b7b4b3f555ec3b060235a87c6166c4edcc4255f1e460faa6648d62"
+    },
+    {
+      "candidate_id": "w2-aaa993a34e56c110ffc01e86",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aaa993a34e56c110ffc01e86/text_witness",
+      "excerpt_sha256": "3e29825cacf9dff2b8d83836d01dc3f3bcb3431c2a55bc92d41b0214e61f91f3"
+    }
+  ]
+}

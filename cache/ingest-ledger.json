@@ -8151,5 +8151,112 @@
       "8ee3bc414ee96c12cb4787aeba4ab4bb8a6af428d72ae84dbb0f69295be1ad16",
       "811d17b62ab9b693196c5e27eaf0b2b8464860c56f2680d92aa7e8585db0e144"
     ]
+  },
+  "wilson-abc-2024": {
+    "quoted_words": 19,
+    "processed": [
+      "740fd8f992852b848b85de00c688e477acee7c67db4305a8ad9ec6253a96034c",
+      "ac657f789dcbe9ad0fdd9218cb35c97462fb5a6cfba5e55068ce2cdb84951f01"
+    ]
+  },
+  "pera-bullseye-2020": {
+    "quoted_words": 18,
+    "processed": [
+      "11d24f79d1d1e25ac96a3b028cf459eebaa66eb8bc549ed7da3acc38ea36ad22",
+      "fa3cb98c0d5174afe61fbe4772d4286625c3b9226d009d2cf34e272066d821c2"
+    ]
+  },
+  "novak-guardian-2022": {
+    "quoted_words": 15,
+    "processed": [
+      "a4c677af3b690b10d2dd6bc51a3da58fee2668483d5fbf40e0aad527e07bf615",
+      "9e3d60220924334d10ce315b0f3914e2ac4547a56b63575d3af979955b5ef4d0"
+    ]
+  },
+  "okorafor-starwars-2017": {
+    "quoted_words": 22,
+    "processed": [
+      "4e48432a92ba68e2c0e8817a462823195699d5042909d285f658daece186aef5",
+      "34f8ff3c8e9de85e5aadeee58a2c36d568d8ab7bacdbc3bc0caa4eccabd6b7b5"
+    ]
+  },
+  "dua-ht-2020": {
+    "quoted_words": 9,
+    "processed": [
+      "c79ce057b0fc07e1f4a741e4b6282197100396deff30e8a69041b3c82de02a17",
+      "b890191e886d089917f177b6c3348d1fe3e968b3b73ba4ef39af722e21406881"
+    ]
+  },
+  "rabate-prudhomme-sociopoetiques-2020": {
+    "quoted_words": 24,
+    "processed": [
+      "8ce80f3bdda84e58000fcf71f3110daa5ed4f011762640e90e6b35bc086caeff",
+      "52b75bc2102e4bc9e158260ca0d81cfa219cffba188951e4a6cfa23cc9585383",
+      "7523b5038b1df94c8f5cecc38e506ebb000be7c8b4b7ffa5f93468dc7b035a63"
+    ]
+  },
+  "mack-firstprinciples-2024": {
+    "quoted_words": 20,
+    "processed": [
+      "61a10bf0119275d4fe97ebdb3c9154ccf1b488b9b13e43f144d26a8a46336823",
+      "d7b4fead4d66c6987158ab2c52882ece00afc135a5cb5041710cf9a8fe8ba4b8"
+    ]
+  },
+  "levin-gbh-particles": {
+    "quoted_words": 19,
+    "processed": [
+      "31bf0b354a491adfbd8f1c131c4addf6fdcd4d57ccbdd21404c6689da4f4896f",
+      "0b2abdefaf90219577bced8ede8564747ac06e1c8f086bb90d53e7a935be23ea"
+    ]
+  },
+  "scottpilgrim-film-wq": {
+    "quoted_words": 20,
+    "processed": [
+      "7dfa197c7a61f190989dfcb11bdca9ff23e661819dd1e266b18c019cca680971",
+      "ccc490233c79b8b6ebd20b29b5ba146464675ead6c2c26712899ee5e7f3c8111",
+      "9b8f390dee43a1d0fafe120c76970b04a6e99eab83d98478e10c0033d10b71da"
+    ]
+  },
+  "whataboutbob-wq": {
+    "quoted_words": 19,
+    "processed": [
+      "eb35199402b30158afb8159add2cb8be4552a682b6ee603107a0d842dd5f703c",
+      "e988b5a6afc7f8e853673bdd2196fbacc2c6ee1fc43c679ad4f80b1a6895aebb"
+    ]
+  },
+  "numero-fary-2025": {
+    "quoted_words": 24,
+    "processed": [
+      "381b3a72982a00dd26d82e540d098b3b3acc63c71318a84c1908f004fcbc8cc1",
+      "193c62d4709becf9e26d2c20ed89c30513fb1895e02699da189ab68e9d53d2b9",
+      "fd6f889f5370f095a22a0d8fd9fa2b35d6fdb7611c21749b60429d8d9df9aabe"
+    ]
+  },
+  "irishnews-osman-2025": {
+    "quoted_words": 24,
+    "processed": [
+      "86c1131adc5a525f26d2e8b7bde8aa701ecd42c7af6b8b182b40f7e8bd969351",
+      "1363e121776307cc32c2bf4c944321325e01e35bfd0f5e7537b416d16049db15",
+      "5c1fe739e5545e05795e98267649f7c988ca7c270bf6cd744485fffc4ef91a30"
+    ]
+  },
+  "sergio-official-ask": {
+    "quoted_words": 19,
+    "processed": [
+      "c8a4035c4e2b748a4b6616c7346fcf1c6e3c59687110dcab17f52accfa07c6c4",
+      "4286dd1724a696b1dcf922d68313d41c6884f80fa6eab31e6de430ee96c18b6b"
+    ]
+  },
+  "fa-sergio-1988": {
+    "quoted_words": 21,
+    "processed": [
+      "21077d4931bee303b2cdbb8bacc4b0a509586734772bb067d585829618a30b38"
+    ]
+  },
+  "borrowing-junta-2021": {
+    "quoted_words": 1,
+    "processed": [
+      "94b79704d41dbb16e9ac601dfb4e6f300c6662072f74fd9a0cd1f1bab18cca26"
+    ]
   }
 }

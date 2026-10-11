@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wilson-abc-2024",
+    "url": "https://www.abc.net.au/news/2024-02-12/how-to-with-john-wilson-tv-show-interview-documentarian/103441434",
+    "title": "How to with John Wilson — Jared Richards, ABC, 12 février 2024",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:54:14.892061Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1417view2",
+    "note": "Entretien propre à ABC signé Jared Richards ; pas un contenu d’agence signalé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a2771f00f430bad264dfa7f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a2771f00f430bad264dfa7f0/text_witness",
+      "excerpt_sha256": "1fe308797149697dae9343abe65af80cb939516ea7f99dbd510752df1bbe00c2"
+    },
+    {
+      "candidate_id": "w2-38396939719bc5649b970984",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38396939719bc5649b970984/text_witness",
+      "excerpt_sha256": "3ba2546043a39b990fc9f23b961a0a5ea6c2e3d6cfefafab3df5981a7be35cc6"
+    }
+  ]
+}

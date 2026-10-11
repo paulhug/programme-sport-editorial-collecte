@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pera-bullseye-2020",
+    "url": "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-joe-pera-of-joe-pera-talks-with-you/",
+    "title": "Bullseye: Joe Pera — transcription officielle, entretien initial janvier 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:54:30.681875Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1418view0",
+    "note": "Rediffusion après saison trois ; date du propos initial donnée explicitement L21. Timecodes de la transcription, audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f550e760dc326d8b8dc807f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f550e760dc326d8b8dc807f/text_witness",
+      "excerpt_sha256": "70aee73de0a6c249ab26291d4cc6320d75bc641f235f657503efa5a6c5cce202"
+    },
+    {
+      "candidate_id": "w2-e26cbc30fe6e45addaaeb376",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e26cbc30fe6e45addaaeb376/text_witness",
+      "excerpt_sha256": "fe087ab81a46ebcb78ad783526dc4c2805a114772f4b8f818e861b13c020b6a2"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T05:51:49.313302+00:00",
+  "checked_at": "2026-10-11T06:02:04.751144+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2443,
-  "new_candidates": 1475,
+  "candidates": 2475,
+  "new_candidates": 1507,
   "lots_added": [
     "160",
     "161",
@@ -490,17 +490,32 @@
     "642",
     "643",
     "644",
-    "645"
+    "645",
+    "646",
+    "647",
+    "648",
+    "649",
+    "650",
+    "651",
+    "652",
+    "653",
+    "654",
+    "655",
+    "656",
+    "657",
+    "658",
+    "659",
+    "660"
   ],
-  "next_lot": "646",
-  "opened_text_proofs": 2441,
-  "opened_primary_text_proofs": 1276,
-  "opened_secondary_text_proofs": 1165,
-  "distinct_source_urls": 1113,
+  "next_lot": "661",
+  "opened_text_proofs": 2473,
+  "opened_primary_text_proofs": 1300,
+  "opened_secondary_text_proofs": 1173,
+  "distinct_source_urls": 1128,
   "rejected_duplicates": 49,
   "new_rejected_duplicates": 13,
   "verification_levels": {
-    "opened_text_match": 2441,
+    "opened_text_match": 2473,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -1100,6 +1115,11 @@
       "url": "https://nadeshiko.co/en/media/saiki-kusuo-no-nan?episode=23",
       "retrieval_ref": "turn1405view0",
       "status": "403 lors du contrôle détaillé ; aucun candidat ingéré dans cette reprise"
+    },
+    {
+      "url": "https://ffsf-eicd-ens.mg/TOUT%20DICO%20FINAL.pdf",
+      "retrieval_ref": "turn1409view1",
+      "status": "400, document trop volumineux (25 225 372 octets) ; aucun extrait conservé"
     }
   ],
   "source_decisions": [
@@ -1288,6 +1308,17 @@
       "url": "https://www.quino.com.ar/entrevistas",
       "retrieval_ref": "turn1381view0",
       "decision": "Budget de citation déjà consommé dans des lots antérieurs ; ingestion 620 rejetée atomiquement, zéro ajout. Numéro 620 réutilisé pour une autre source nouvelle."
+    },
+    {
+      "url": "https://www.lightspeedmagazine.com/nonfiction/interview-nnedi-okorafor/",
+      "policy_url": "https://www.lightspeedmagazine.com/anti-scraping-policy/",
+      "retrieval_ref": "turn1421view0",
+      "decision": "Aucun extrait conservé ; politique interdisant extraction automatisée et redistribution sans permission."
+    },
+    {
+      "url": "https://www.du9.org/entretien/pascal-rabate-interieur-exterieur/",
+      "retrieval_ref": "turn1424view0",
+      "decision": "Aucun extrait ajouté ; reproduction interdite sans accord préalable, L143."
     }
   ]
 }

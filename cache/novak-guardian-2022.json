@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "novak-guardian-2022",
+    "url": "https://www.theguardian.com/stage/2022/mar/04/jacqueline-novak-my-show-is-not-a-takedown-of-the-penis",
+    "title": "Jacqueline Novak — Rachel Aroesti, 4 mars 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:55:05.797902Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1421view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dc61c83bc4c6e3c4a27bb37a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dc61c83bc4c6e3c4a27bb37a/text_witness",
+      "excerpt_sha256": "fc47e324cf06d860fcc2a92a4498da336e0f18a94706b06b87b95d08c971c9ee"
+    },
+    {
+      "candidate_id": "w2-004d282f0f48d7e93ea8d9c2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-004d282f0f48d7e93ea8d9c2/text_witness",
+      "excerpt_sha256": "3f1509334a974219e057042b13bd4999e18b72665f76145cec75a816eb250e28"
+    }
+  ]
+}

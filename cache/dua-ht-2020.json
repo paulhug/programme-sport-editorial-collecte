@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "dua-ht-2020",
+    "url": "https://www.hindustantimes.com/brunch/personal-agenda-with-mallika-dua-best-way-to-handle-trolls-is-to-troll-them-back-and-hug-the/story-IFiWu04zZtAcyUG90ih46J.html",
+    "title": "Personal Agenda with Mallika Dua — Veenu Singh, HT Brunch 8 mars 2020, page mise à jour 21 mars",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T05:56:02.833113Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1424view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a6549ecd7b72fa360bc213a0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6549ecd7b72fa360bc213a0/text_witness",
+      "excerpt_sha256": "d44be49afaf525a48018ba7e9783cb5616c1c047b3dc80646917f7bd6ee6bee7"
+    },
+    {
+      "candidate_id": "w2-b13daa50048084bf9f7ff798",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b13daa50048084bf9f7ff798/text_witness",
+      "excerpt_sha256": "c659acf6dfee9107251003cfb592621751e3e28f613349707cc2956bc331f39f"
+    }
+  ]
+}
