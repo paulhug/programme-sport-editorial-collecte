@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-e0219c",
+    "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/Katastrofa&oldid=179870",
+    "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Katastrofa » — cs.wikisource (révision 179870)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:18:07+02:00",
+    "revision": "oldid 179870",
+    "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9053"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f5afa78ff611c82f0f402df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f5afa78ff611c82f0f402df/text_witness",
+      "excerpt_sha256": "ea30ca43a188fc4c4e1ef8c9a1706f281180046ca9278299752d2d71b003ff2a"
+    }
+  ]
+}

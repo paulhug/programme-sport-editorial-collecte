@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-a4a159",
+    "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/V%20Budape%C5%A1ti&oldid=296800",
+    "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/V Budapešti » — cs.wikisource (révision 296800)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:18:07+02:00",
+    "revision": "oldid 296800",
+    "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9053"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-649b6628dafe574e206e2558",
+      "excerpt_pointer": "data/candidates.jsonl#w2-649b6628dafe574e206e2558/text_witness",
+      "excerpt_sha256": "ba50ff985ef03a3b8a32080197d2f070cae1dd4972cf6a517699bcb6829bb696"
+    },
+    {
+      "candidate_id": "w2-65ec2584222f42121d71cdb3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-65ec2584222f42121d71cdb3/text_witness",
+      "excerpt_sha256": "2d9987b761d07d482bc019c2f0ac5414723b7a337b4028153db824dfae83b3f9"
+    }
+  ]
+}

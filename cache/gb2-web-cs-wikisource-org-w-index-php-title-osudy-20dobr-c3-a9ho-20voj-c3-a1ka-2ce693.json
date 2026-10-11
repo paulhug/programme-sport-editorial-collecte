@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-2ce693",
+    "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/%C5%A0vejk%20na%20garniz%C3%B3n%C4%9B&oldid=284521",
+    "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Švejk na garnizóně » — cs.wikisource (révision 284521)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:18:07+02:00",
+    "revision": "oldid 284521",
+    "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9053"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-18f2ac789bb813840e6da435",
+      "excerpt_pointer": "data/candidates.jsonl#w2-18f2ac789bb813840e6da435/text_witness",
+      "excerpt_sha256": "f20c1f9bce585507b00459ecab99fef525f79e763615b034700995bb7df35835"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-ca45ac",
+    "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/Zas%C3%A1hnut%C3%AD%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20do%20sv%C4%9Btov%C3%A9%20v%C3%A1lky&oldid=185857",
+    "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Zasáhnutí dobrého vojáka Švejka do světové války » — cs.wikisource (révision 185857)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:18:07+02:00",
+    "revision": "oldid 185857",
+    "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9053"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-588bbd675564f925201265cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-588bbd675564f925201265cb/text_witness",
+      "excerpt_sha256": "93986227fbc42c8b65994fad2619b55a592f7da59503f264cfba020ba9019384"
+    },
+    {
+      "candidate_id": "w2-d264743373e51c6fce44e116",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d264743373e51c6fce44e116/text_witness",
+      "excerpt_sha256": "3c09a7b9d47ae34e32f56e29b5fd855b8ecbf0779cf37f9e8152eb3d39e03567"
+    }
+  ]
+}

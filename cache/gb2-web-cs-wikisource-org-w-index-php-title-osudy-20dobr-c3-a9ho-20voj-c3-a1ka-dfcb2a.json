@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-cs-wikisource-org-w-index-php-title-osudy-20dobr-c3-a9ho-20voj-c3-a1ka-dfcb2a",
+    "url": "https://cs.wikisource.org/w/index.php?title=Osudy%20dobr%C3%A9ho%20voj%C3%A1ka%20%C5%A0vejka%20za%20sv%C4%9Btov%C3%A9%20v%C3%A1lky/P%C5%99es%20Uhry&oldid=306434",
+    "title": "Jaroslav Hašek, « Osudy dobrého vojáka Švejka za světové války/Přes Uhry » — cs.wikisource (révision 306434)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:18:07+02:00",
+    "revision": "oldid 306434",
+    "rights": "Hašek mort en 1923 : domaine public (PD old 70).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9053"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67f4cc34820afe4d43f35c90",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67f4cc34820afe4d43f35c90/text_witness",
+      "excerpt_sha256": "9a6054ea0e86f2a7779ec3e566aed2875183e9e89864ee3f106aeaea1ea374bc"
+    }
+  ]
+}
