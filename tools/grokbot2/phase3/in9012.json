@@ -1,0 +1,1583 @@
+{
+ "lot": "9012",
+ "sources": [
+  {
+   "id": "gb2-ws-fr-essais-edition-michaud-1907-livre-i-chapitre-19-14242508",
+   "url": "https://fr.wikisource.org/w/index.php?oldid=14242508",
+   "title": "Essais/édition Michaud, 1907/Livre I/Chapitre 19 — Wikisource (fr), oldid 14242508",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:59:27Z",
+   "revision": "oldid 14242508",
+   "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-archive-org-download-lifeofsirernests00milluoft-lifeofsirernests00mill-57343d",
+   "url": "https://archive.org/download/lifeofsirernests00milluoft/lifeofsirernests00milluoft_djvu.txt",
+   "title": "Hugh Robert Mill, The Life of Sir Ernest Shackleton (Londres, Heinemann, 1923), p. 159 — OCR Internet Archive (lifeofsirernests00milluoft)",
+   "nature": "secondary",
+   "access": "opened",
+   "checked_at": "2026-10-11T20:59:56Z",
+   "revision": "OCR djvu.txt, exemplaire lifeofsirernests00milluoft",
+   "rights": "Ouvrage de 1923 (H. R. Mill, mort en 1950) : domaine public ; exemplaire numérisé University of Toronto sur Internet Archive.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1954-hemingway-speech-597e6f",
+   "url": "https://www.nobelprize.org/prizes/literature/1954/hemingway/speech/",
+   "title": "Ernest Hemingway — Banquet speech, Nobel Prize in Literature 1954 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1957-camus-speech-3b192d",
+   "url": "https://www.nobelprize.org/prizes/literature/1957/camus/speech/",
+   "title": "Albert Camus — Banquet speech, Nobel Prize in Literature 1957 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1952-mauriac-speech-1b9ea5",
+   "url": "https://www.nobelprize.org/prizes/literature/1952/mauriac/speech/",
+   "title": "François Mauriac — Banquet speech, Nobel Prize in Literature 1952 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1953-churchill-speech-1b60c6",
+   "url": "https://www.nobelprize.org/prizes/literature/1953/churchill/speech/",
+   "title": "Winston Churchill — Banquet speech, Nobel Prize in Literature 1953 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1962-steinbeck-speech-0b1185",
+   "url": "https://www.nobelprize.org/prizes/literature/1962/steinbeck/speech/",
+   "title": "John Steinbeck — Banquet speech, Nobel Prize in Literature 1962 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1976-bellow-speech-518faa",
+   "url": "https://www.nobelprize.org/prizes/literature/1976/bellow/speech/",
+   "title": "Saul Bellow — Banquet speech, Nobel Prize in Literature 1976 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1978-singer-speech-ca832f",
+   "url": "https://www.nobelprize.org/prizes/literature/1978/singer/speech/",
+   "title": "Isaac Bashevis Singer — Banquet speech, Nobel Prize in Literature 1978 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1975-montale-speech-b12d91",
+   "url": "https://www.nobelprize.org/prizes/literature/1975/montale/speech/",
+   "title": "Eugenio Montale — Banquet speech, Nobel Prize in Literature 1975 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1980-milosz-speech-9e6f16",
+   "url": "https://www.nobelprize.org/prizes/literature/1980/milosz/speech/",
+   "title": "Czesław Miłosz — Banquet speech, Nobel Prize in Literature 1980 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1983-golding-speech-731a93",
+   "url": "https://www.nobelprize.org/prizes/literature/1983/golding/speech/",
+   "title": "William Golding — Banquet speech, Nobel Prize in Literature 1983 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1990-paz-speech-b31ce2",
+   "url": "https://www.nobelprize.org/prizes/literature/1990/paz/speech/",
+   "title": "Octavio Paz — Banquet speech, Nobel Prize in Literature 1990 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1991-gordimer-speech-80d5d4",
+   "url": "https://www.nobelprize.org/prizes/literature/1991/gordimer/speech/",
+   "title": "Nadine Gordimer — Banquet speech, Nobel Prize in Literature 1991 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1995-heaney-speech-f7a752",
+   "url": "https://www.nobelprize.org/prizes/literature/1995/heaney/speech/",
+   "title": "Seamus Heaney — Banquet speech, Nobel Prize in Literature 1995 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1997-fo-speech-892847",
+   "url": "https://www.nobelprize.org/prizes/literature/1997/fo/speech/",
+   "title": "Dario Fo — Banquet speech, Nobel Prize in Literature 1997 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1998-saramago-speech-d58d2e",
+   "url": "https://www.nobelprize.org/prizes/literature/1998/saramago/speech/",
+   "title": "José Saramago — Banquet speech, Nobel Prize in Literature 1998 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2001-naipaul-speech-da3cf8",
+   "url": "https://www.nobelprize.org/prizes/literature/2001/naipaul/speech/",
+   "title": "V. S. Naipaul — Banquet speech, Nobel Prize in Literature 2001 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2003-coetzee-speech-9baf17",
+   "url": "https://www.nobelprize.org/prizes/literature/2003/coetzee/speech/",
+   "title": "J. M. Coetzee — Banquet speech, Nobel Prize in Literature 2003 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2009-muller-speech-3983a6",
+   "url": "https://www.nobelprize.org/prizes/literature/2009/muller/speech/",
+   "title": "Herta Müller — Banquet speech, Nobel Prize in Literature 2009 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2012-yan-speech-055d9c",
+   "url": "https://www.nobelprize.org/prizes/literature/2012/yan/speech/",
+   "title": "Mo Yan — Banquet speech, Nobel Prize in Literature 2012 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2015-alexievich-speech-b940f8",
+   "url": "https://www.nobelprize.org/prizes/literature/2015/alexievich/speech/",
+   "title": "Svetlana Alexievich — Banquet speech, Nobel Prize in Literature 2015 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2016-dylan-speech-5f5fb8",
+   "url": "https://www.nobelprize.org/prizes/literature/2016/dylan/speech/",
+   "title": "Bob Dylan — Banquet speech, Nobel Prize in Literature 2016 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2017-ishiguro-speech-cd78e3",
+   "url": "https://www.nobelprize.org/prizes/literature/2017/ishiguro/speech/",
+   "title": "Kazuo Ishiguro — Banquet speech, Nobel Prize in Literature 2017 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2018-tokarczuk-speech-d98e9c",
+   "url": "https://www.nobelprize.org/prizes/literature/2018/tokarczuk/speech/",
+   "title": "Olga Tokarczuk — Banquet speech, Nobel Prize in Literature 2018 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2022-ernaux-speech-e65403",
+   "url": "https://www.nobelprize.org/prizes/literature/2022/ernaux/speech/",
+   "title": "Annie Ernaux — Banquet speech, Nobel Prize in Literature 2022 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-1960-perse-speech-c6deed",
+   "url": "https://www.nobelprize.org/prizes/literature/1960/perse/speech/",
+   "title": "Saint-John Perse — Banquet speech, Nobel Prize in Literature 1960 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  {
+   "id": "gb2-web-www-nobelprize-org-prizes-literature-2002-kertesz-speech-5bd9a7",
+   "url": "https://www.nobelprize.org/prizes/literature/2002/kertesz/speech/",
+   "title": "Imre Kertész — Banquet speech, Nobel Prize in Literature 2002 (NobelPrize.org, Nobel Prize Outreach)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:03:13Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-ws-fr-essais-edition-michaud-1907-livre-i-chapitre-19-14242508",
+   "locator": "Essais/édition Michaud, 1907/Livre I/Chapitre 19 | Ie veux qu’on agisse, et qu’on allonge les offices",
+   "text_witness": "Ie veux qu’on agisse, et qu’on allonge les offices de la vie, tant qu’on peut : et que la mort me treuue plantant mes choux",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Michel de Montaigne",
+   "character": null,
+   "work": {
+    "title": "Essais, I, 19 (« Que philosopher c’est apprendre à mourir »)",
+    "year": 1580,
+    "medium": "essai"
+   },
+   "context_fr": "Texte original (graphie de l’édition Michaud 1907) de la formule souvent condensée en « Je veux que la mort me trouve plantant mes choux ».",
+   "reference": "Wikisource fr « Essais/édition Michaud, 1907/Livre I/Chapitre 19 », oldid 14242508",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Transcription Wikisource : texte primaire, mais le fac-similé imprimé n’a pas été comparé ligne à ligne.",
+    "Correction de la fiche w2-dd7d84e7dd98fbd8368e80da (formulation condensée, notée E)."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-archive-org-download-lifeofsirernests00milluoft-lifeofsirernests00mill-57343d",
+   "locator": "Hugh Robert Mill, The Life of Sir Ernest Shackleton (Londres | I thought you would like a living donkey better th",
+   "text_witness": "I thought you would like a living donkey better than a dead lion.\"",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je pensais que tu aimerais mieux un âne vivant qu’un lion mort.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ernest Shackleton",
+   "character": null,
+   "work": {
+    "title": "Propos à Emily Shackleton, juin 1909, rapportés par H. R. Mill (1923)",
+    "year": 1909,
+    "medium": "propos rapportés"
+   },
+   "context_fr": "Mill rapporte la remarque faite par Shackleton à sa femme à son retour de l’expédition Nimrod, après avoir renoncé au pôle Sud.",
+   "reference": "Hugh Robert Mill, The Life of Sir Ernest Shackleton (Londres, Heinemann, 1923), p. 159 — OCR Internet Archive (lifeofsirernests00milluoft)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : OCR d’un fac-similé (Internet Archive) consulté ; page imprimée non contrôlée visuellement. Note Grok Bot 2 : B (biographie autorisée, propos rapportés).",
+    "Correction de la fiche w2-bb9f3a111f2087e205ac33de (« Better a live donkey than a dead lion », formulation non attestée, notée E).",
+    "L’OCR lit « An5rway, darling, » pour « Anyway, darling, » au début de la phrase.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "EXPLORATION"
+   ],
+   "tones": [
+    "WRY",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1954-hemingway-speech-597e6f",
+   "locator": "Ernest Hemingway — Banquet speech, Nobel Prize in Literature | Writing, at its best, is a lonely life.",
+   "text_witness": "Writing, at its best, is a lonely life.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Écrire, dans le meilleur des cas, est une vie solitaire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Ernest Hemingway",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1954",
+    "year": 1954,
+    "medium": "discours"
+   },
+   "context_fr": "Discours écrit par Hemingway et lu par l’ambassadeur des États-Unis.",
+   "reference": "https://www.nobelprize.org/prizes/literature/1954/hemingway/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "MELANCHOLIC"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1957-camus-speech-3b192d",
+   "locator": "Albert Camus — Banquet speech, Nobel Prize in Literature 195 | Truth is mysterious, elusive, always to be conquer",
+   "text_witness": "Truth is mysterious, elusive, always to be conquered.",
+   "witness_language": "en",
+   "original_language": "fr",
+   "witness_is_original": false,
+   "translation_fr": "La vérité est mystérieuse, fuyante, toujours à conquérir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Albert Camus",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1957",
+    "year": 1957,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1957/camus/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en fr (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2 (le texte original français de Camus n’a pas été contrôlé)."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "SOLEMN"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1957-camus-speech-3b192d",
+   "locator": "Albert Camus — Banquet speech, Nobel Prize in Literature 195 | they are obliged to understand rather than to judg",
+   "text_witness": "they are obliged to understand rather than to judge",
+   "witness_language": "en",
+   "original_language": "fr",
+   "witness_is_original": false,
+   "translation_fr": "ils s’obligent à comprendre au lieu de juger",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Albert Camus",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1957",
+    "year": 1957,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1957/camus/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en fr (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2 (original français non contrôlé)."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1952-mauriac-speech-1b9ea5",
+   "locator": "François Mauriac — Banquet speech, Nobel Prize in Literature | The mystery of evil – there are no two ways of app",
+   "text_witness": "The mystery of evil – there are no two ways of approaching it.",
+   "witness_language": "en",
+   "original_language": "fr",
+   "witness_is_original": false,
+   "translation_fr": "Le mystère du mal : il n’y a pas deux manières de l’aborder.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "François Mauriac",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1952",
+    "year": 1952,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1952/mauriac/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en fr (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1953-churchill-speech-1b60c6",
+   "locator": "Winston Churchill — Banquet speech, Nobel Prize in Literatur | I feel we are both running a considerable risk and",
+   "text_witness": "I feel we are both running a considerable risk and that I do not deserve it.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "J’ai le sentiment que nous courons tous deux un risque considérable, et que je ne le mérite pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Winston Churchill",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1953",
+    "year": 1953,
+    "medium": "discours"
+   },
+   "context_fr": "Discours lu par Lady Churchill.",
+   "reference": "https://www.nobelprize.org/prizes/literature/1953/churchill/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1962-steinbeck-speech-0b1185",
+   "locator": "John Steinbeck — Banquet speech, Nobel Prize in Literature 1 | We have usurped many of the powers we once ascribe",
+   "text_witness": "We have usurped many of the powers we once ascribed to God.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nous avons usurpé bien des pouvoirs que nous attribuions autrefois à Dieu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "John Steinbeck",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1962",
+    "year": 1962,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1962/steinbeck/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "DARK",
+    "SOLEMN"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1976-bellow-speech-518faa",
+   "locator": "Saul Bellow — Banquet speech, Nobel Prize in Literature 1976 | No one can bear to be ignored.",
+   "text_witness": "No one can bear to be ignored.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Personne ne supporte d’être ignoré.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saul Bellow",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1976",
+    "year": 1976,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1976/bellow/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1976-bellow-speech-518faa",
+   "locator": "Saul Bellow — Banquet speech, Nobel Prize in Literature 1976 | For when I am praised on all sides I worry a bit.",
+   "text_witness": "For when I am praised on all sides I worry a bit.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Car quand on me loue de toutes parts, je m’inquiète un peu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saul Bellow",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1976",
+    "year": 1976,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1976/bellow/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "FUNNY",
+    "WRY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1978-singer-speech-ca832f",
+   "locator": "Isaac Bashevis Singer — Banquet speech, Nobel Prize in Liter | Yiddish is my mother language and a mother is neve",
+   "text_witness": "Yiddish is my mother language and a mother is never really dead.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Le yiddish est ma langue maternelle, et une mère n’est jamais vraiment morte.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Isaac Bashevis Singer",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1978",
+    "year": 1978,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1978/singer/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1978-singer-speech-ca832f",
+   "locator": "Isaac Bashevis Singer — Banquet speech, Nobel Prize in Liter | The deader the language the more alive is the ghos",
+   "text_witness": "The deader the language the more alive is the ghost.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Plus la langue est morte, plus le fantôme est vivant.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Isaac Bashevis Singer",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1978",
+    "year": 1978,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1978/singer/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "WITTY",
+    "DARK"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1975-montale-speech-b12d91",
+   "locator": "Eugenio Montale — Banquet speech, Nobel Prize in Literature  | I have always knocked at the door of that wonderfu",
+   "text_witness": "I have always knocked at the door of that wonderful and terrible enigma which is life.",
+   "witness_language": "en",
+   "original_language": "it",
+   "witness_is_original": false,
+   "translation_fr": "J’ai toujours frappé à la porte de cette énigme merveilleuse et terrible qu’est la vie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eugenio Montale",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1975",
+    "year": 1975,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1975/montale/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en it (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1980-milosz-speech-9e6f16",
+   "locator": "Czesław Miłosz — Banquet speech, Nobel Prize in Literature 1 | There is a paradox inherent in the poet’s calling.",
+   "text_witness": "There is a paradox inherent in the poet’s calling.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Il y a un paradoxe inhérent à la vocation du poète.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Czesław Miłosz",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1980",
+    "year": 1980,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1980/milosz/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1983-golding-speech-731a93",
+   "locator": "William Golding — Banquet speech, Nobel Prize in Literature  | I only wish all borders were as easy to cross and ",
+   "text_witness": "I only wish all borders were as easy to cross and all international exchanges as friendly.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je voudrais seulement que toutes les frontières soient aussi faciles à franchir et tous les échanges internationaux aussi amicaux.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "William Golding",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1983",
+    "year": 1983,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1983/golding/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1990-paz-speech-b31ce2",
+   "locator": "Octavio Paz — Banquet speech, Nobel Prize in Literature 1990 | Yet we can be certain of one thing: life on our pl",
+   "text_witness": "Yet we can be certain of one thing: life on our planet is endangered.",
+   "witness_language": "en",
+   "original_language": "es",
+   "witness_is_original": false,
+   "translation_fr": "Nous pouvons pourtant être sûrs d’une chose : la vie sur notre planète est en danger.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Octavio Paz",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1990",
+    "year": 1990,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1990/paz/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en es (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS",
+    "SCIENCE"
+   ],
+   "tones": [
+    "SOLEMN"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1991-gordimer-speech-80d5d4",
+   "locator": "Nadine Gordimer — Banquet speech, Nobel Prize in Literature  | We had to enter through the tragedy of our own par",
+   "text_witness": "We had to enter through the tragedy of our own particular place.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nous avons dû entrer par la tragédie de notre propre lieu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Nadine Gordimer",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1991",
+    "year": 1991,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1991/gordimer/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1995-heaney-speech-f7a752",
+   "locator": "Seamus Heaney — Banquet speech, Nobel Prize in Literature 19 | Oscar Wilde once said that the only way to survive",
+   "text_witness": "Oscar Wilde once said that the only way to survive temptation was to yield to it.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Oscar Wilde a dit un jour que la seule façon de survivre à la tentation était d’y céder.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Seamus Heaney",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1995",
+    "year": 1995,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1995/heaney/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Heaney paraphrase un mot de Wilde (The Picture of Dorian Gray : « The only way to get rid of a temptation is to yield to it ») ; la fiche atteste la phrase de Heaney, pas celle de Wilde.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1997-fo-speech-892847",
+   "locator": "Dario Fo — Banquet speech, Nobel Prize in Literature 1997 (N | And if you have any problems, seek the support of ",
+   "text_witness": "And if you have any problems, seek the support of the Pope.",
+   "witness_language": "en",
+   "original_language": "it",
+   "witness_is_original": false,
+   "translation_fr": "Et si vous avez le moindre problème, demandez le soutien du pape.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Dario Fo",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1997",
+    "year": 1997,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1997/fo/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en it (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1998-saramago-speech-d58d2e",
+   "locator": "José Saramago — Banquet speech, Nobel Prize in Literature 19 | Let us think that no human rights will exist witho",
+   "text_witness": "Let us think that no human rights will exist without symmetry of the duties that correspond to them.",
+   "witness_language": "en",
+   "original_language": "pt",
+   "witness_is_original": false,
+   "translation_fr": "Pensons qu’aucun droit humain n’existera sans la symétrie des devoirs qui lui correspondent.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "José Saramago",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1998",
+    "year": 1998,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1998/saramago/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en pt (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS",
+    "POLITIQUE"
+   ],
+   "tones": [
+    "SOLEMN"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2001-naipaul-speech-da3cf8",
+   "locator": "V. S. Naipaul — Banquet speech, Nobel Prize in Literature 20 | Now my strapless watch, benign again, tells me wit",
+   "text_witness": "Now my strapless watch, benign again, tells me without threat that my time is running out.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Maintenant ma montre sans bracelet, redevenue bienveillante, m’annonce sans menace que mon temps s’achève.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "V. S. Naipaul",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2001",
+    "year": 2001,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/2001/naipaul/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2003-coetzee-speech-9baf17",
+   "locator": "J. M. Coetzee — Banquet speech, Nobel Prize in Literature 20 | Now eat your carrots before they get cold.",
+   "text_witness": "Now eat your carrots before they get cold.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Maintenant mange tes carottes avant qu’elles refroidissent.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "J. M. Coetzee",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2003",
+    "year": 2003,
+    "medium": "discours"
+   },
+   "context_fr": "Coetzee imagine la réponse de sa mère à l’annonce du prix.",
+   "reference": "https://www.nobelprize.org/prizes/literature/2003/coetzee/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "FUNNY",
+    "TENDER"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2009-muller-speech-3983a6",
+   "locator": "Herta Müller — Banquet speech, Nobel Prize in Literature 200 | luck is not something that can be deserved",
+   "text_witness": "luck is not something that can be deserved",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "la chance n’est pas quelque chose qui se mérite",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Herta Müller",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2009",
+    "year": 2009,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/2009/muller/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en de (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2012-yan-speech-055d9c",
+   "locator": "Mo Yan — Banquet speech, Nobel Prize in Literature 2012 (Nob | Without you, there would be no world literature.",
+   "text_witness": "Without you, there would be no world literature.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Sans vous, il n’y aurait pas de littérature mondiale.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mo Yan",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2012",
+    "year": 2012,
+    "medium": "discours"
+   },
+   "context_fr": "Adressé aux traducteurs.",
+   "reference": "https://www.nobelprize.org/prizes/literature/2012/yan/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en zh (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2015-alexievich-speech-b940f8",
+   "locator": "Svetlana Alexievich — Banquet speech, Nobel Prize in Literat | Freedom is not an instantaneous holiday, as we onc",
+   "text_witness": "Freedom is not an instantaneous holiday, as we once dreamed.",
+   "witness_language": "en",
+   "original_language": "ru",
+   "witness_is_original": false,
+   "translation_fr": "La liberté n’est pas une fête instantanée, comme nous l’avions rêvé.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Svetlana Alexievich",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2015",
+    "year": 2015,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/2015/alexievich/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en ru (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "MELANCHOLIC"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2016-dylan-speech-5f5fb8",
+   "locator": "Bob Dylan — Banquet speech, Nobel Prize in Literature 2016 ( | That I now join the names on such a list is truly ",
+   "text_witness": "That I now join the names on such a list is truly beyond words.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Que je rejoigne maintenant les noms d’une telle liste dépasse vraiment les mots.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Bob Dylan",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2016",
+    "year": 2016,
+    "medium": "discours"
+   },
+   "context_fr": "Discours lu par l’ambassadrice des États-Unis Azita Raji.",
+   "reference": "https://www.nobelprize.org/prizes/literature/2016/dylan/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2017-ishiguro-speech-cd78e3",
+   "locator": "Kazuo Ishiguro — Banquet speech, Nobel Prize in Literature 2 | We live today in a time of growing tribal enmities",
+   "text_witness": "We live today in a time of growing tribal enmities, of communities fracturing into bitterly opposed groups.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nous vivons aujourd’hui un temps d’hostilités tribales croissantes, de communautés qui se fracturent en groupes violemment opposés.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Kazuo Ishiguro",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2017",
+    "year": 2017,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/2017/ishiguro/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS",
+    "POLITIQUE"
+   ],
+   "tones": [
+    "SOLEMN"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2018-tokarczuk-speech-d98e9c",
+   "locator": "Olga Tokarczuk — Banquet speech, Nobel Prize in Literature 2 | I can solemnly declare that I wrote all my own boo",
+   "text_witness": "I can solemnly declare that I wrote all my own books myself.",
+   "witness_language": "en",
+   "original_language": "pl",
+   "witness_is_original": false,
+   "translation_fr": "je peux déclarer solennellement que j’ai écrit tous mes livres moi-même.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Olga Tokarczuk",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2018",
+    "year": 2018,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/2018/tokarczuk/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en pl (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2022-ernaux-speech-e65403",
+   "locator": "Annie Ernaux — Banquet speech, Nobel Prize in Literature 202 | Gratitude de m’avoir permis de rejoindre Camus et ",
+   "text_witness": "Gratitude de m’avoir permis de rejoindre Camus et ces écrivains disparus ou contemporains que j’admire.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Annie Ernaux",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2022",
+    "year": 2022,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/2022/ernaux/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-1960-perse-speech-c6deed",
+   "locator": "Saint-John Perse — Banquet speech, Nobel Prize in Literature | poetry is above all a way of life, of integral lif",
+   "text_witness": "poetry is above all a way of life, of integral life",
+   "witness_language": "en",
+   "original_language": "fr",
+   "witness_is_original": false,
+   "translation_fr": "la poésie est avant tout un mode de vie, et de vie intégrale",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Saint-John Perse",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 1960",
+    "year": 1960,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/1960/perse/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en fr (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS"
+   ],
+   "tones": [
+    "SOLEMN"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-nobelprize-org-prizes-literature-2002-kertesz-speech-5bd9a7",
+   "locator": "Imre Kertész — Banquet speech, Nobel Prize in Literature 200 | I have not changed my opinion that the Holocaust i",
+   "text_witness": "I have not changed my opinion that the Holocaust is a trauma of European civilization.",
+   "witness_language": "en",
+   "original_language": "hu",
+   "witness_is_original": false,
+   "translation_fr": "Je n’ai pas changé d’avis : l’Holocauste est un traumatisme de la civilisation européenne.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Imre Kertész",
+   "character": null,
+   "work": {
+    "title": "Discours au banquet Nobel 2002",
+    "year": 2002,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "https://www.nobelprize.org/prizes/literature/2002/kertesz/speech/",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription officielle en ligne (Fondation Nobel). Note Grok Bot 2 : A.",
+    "Le texte en ligne est la version anglaise publiée par la Fondation Nobel ; discours prononcé ou écrit en hu (original non contrôlé).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "DISCOURS",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "DARK",
+    "SOLEMN"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  }
+ ]
+}

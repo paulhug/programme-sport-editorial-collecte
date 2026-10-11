@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1960-perse-speech-c6deed",
+    "url": "https://www.nobelprize.org/prizes/literature/1960/perse/speech/",
+    "title": "Saint-John Perse — Banquet speech, Nobel Prize in Literature 1960 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6de478524651f27daf3a2dad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6de478524651f27daf3a2dad/text_witness",
+      "excerpt_sha256": "e86c00420f7df1745d7d77c0b4d6e47dca19df9939c992e9c45bcc3322be4320"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-archive-org-download-lifeofsirernests00milluoft-lifeofsirernests00mill-57343d",
+    "url": "https://archive.org/download/lifeofsirernests00milluoft/lifeofsirernests00milluoft_djvu.txt",
+    "title": "Hugh Robert Mill, The Life of Sir Ernest Shackleton (Londres, Heinemann, 1923), p. 159 — OCR Internet Archive (lifeofsirernests00milluoft)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:59:56Z",
+    "revision": "OCR djvu.txt, exemplaire lifeofsirernests00milluoft",
+    "rights": "Ouvrage de 1923 (H. R. Mill, mort en 1950) : domaine public ; exemplaire numérisé University of Toronto sur Internet Archive.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eda14be130ab42b4b245ae18",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eda14be130ab42b4b245ae18/text_witness",
+      "excerpt_sha256": "f983a791e2af103b6a871e8100173fa7fab1d00ea12cad687cf527be7584f5e1"
+    }
+  ]
+}

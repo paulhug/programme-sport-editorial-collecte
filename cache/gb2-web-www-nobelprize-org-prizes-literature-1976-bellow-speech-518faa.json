@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1976-bellow-speech-518faa",
+    "url": "https://www.nobelprize.org/prizes/literature/1976/bellow/speech/",
+    "title": "Saul Bellow — Banquet speech, Nobel Prize in Literature 1976 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e9a3beaa4e6dce576740739",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e9a3beaa4e6dce576740739/text_witness",
+      "excerpt_sha256": "e1213d47a5fbf9cd09ed0ad75d46f1e1fbd1e774a268fcea9cbf545315fe6075"
+    },
+    {
+      "candidate_id": "w2-d7d55c110c115271761c3796",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7d55c110c115271761c3796/text_witness",
+      "excerpt_sha256": "ed3f4815e0f5d87bffab011499b086018f00c6ab1020e22ff02132275b45aaed"
+    }
+  ]
+}

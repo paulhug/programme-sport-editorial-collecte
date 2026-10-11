@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2022-ernaux-speech-e65403",
+    "url": "https://www.nobelprize.org/prizes/literature/2022/ernaux/speech/",
+    "title": "Annie Ernaux — Banquet speech, Nobel Prize in Literature 2022 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9caa8de1b47392e6dca2b4fb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9caa8de1b47392e6dca2b4fb/text_witness",
+      "excerpt_sha256": "a4feb2e0cca2440ccd5ac3018410a139a9768676c96659c1543e672614da9a48"
+    }
+  ]
+}

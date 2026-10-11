@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1990-paz-speech-b31ce2",
+    "url": "https://www.nobelprize.org/prizes/literature/1990/paz/speech/",
+    "title": "Octavio Paz — Banquet speech, Nobel Prize in Literature 1990 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f0be5b06c9eb825f6933ccd3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f0be5b06c9eb825f6933ccd3/text_witness",
+      "excerpt_sha256": "963e89e235f08ce5d4169c0ff56242b64df749709da27ce94b717f6aeeca2a52"
+    }
+  ]
+}

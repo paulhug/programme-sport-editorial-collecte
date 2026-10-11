@@ -1,0 +1,6 @@
+ITEMS=[dict(url="https://archive.org/download/lifeofsirernests00milluoft/lifeofsirernests00milluoft_djvu.txt",stitle="Hugh Robert Mill, The Life of Sir Ernest Shackleton (Londres, Heinemann, 1923), p. 159 — OCR Internet Archive (lifeofsirernests00milluoft)",
+ rights="Ouvrage de 1923 (H. R. Mill, mort en 1950) : domaine public ; exemplaire numérisé University of Toronto sur Internet Archive.",nature="secondary",rev="OCR djvu.txt, exemplaire lifeofsirernests00milluoft",
+ lang="en",q="I thought you would like a living donkey better than a dead lion.",author="Ernest Shackleton",work="Propos à Emily Shackleton, juin 1909, rapportés par H. R. Mill (1923)",year=1909,medium="propos rapportés",
+ cats=["HISTOIRE","EXPLORATION"],tones=["WRY","TENDER"],fr="Je pensais que tu aimerais mieux un âne vivant qu’un lion mort.",level="OCR d’un fac-similé (Internet Archive) consulté ; page imprimée non contrôlée visuellement",grade="B (biographie autorisée, propos rapportés)",
+ ctx="Mill rapporte la remarque faite par Shackleton à sa femme à son retour de l’expédition Nimrod, après avoir renoncé au pôle Sud.",
+ unc=["Correction de la fiche w2-bb9f3a111f2087e205ac33de (« Better a live donkey than a dead lion », formulation non attestée, notée E).","L’OCR lit « An5rway, darling, » pour « Anyway, darling, » au début de la phrase."])]

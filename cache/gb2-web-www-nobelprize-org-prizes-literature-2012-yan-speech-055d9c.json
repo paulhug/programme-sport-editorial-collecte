@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2012-yan-speech-055d9c",
+    "url": "https://www.nobelprize.org/prizes/literature/2012/yan/speech/",
+    "title": "Mo Yan — Banquet speech, Nobel Prize in Literature 2012 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-76807f05700f4243c4576acb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-76807f05700f4243c4576acb/text_witness",
+      "excerpt_sha256": "75e45b0470191446e9f6996fbdcf01769e80d5255c0fac297e4426bd44518b16"
+    }
+  ]
+}

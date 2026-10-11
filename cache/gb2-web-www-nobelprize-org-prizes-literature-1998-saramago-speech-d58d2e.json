@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1998-saramago-speech-d58d2e",
+    "url": "https://www.nobelprize.org/prizes/literature/1998/saramago/speech/",
+    "title": "José Saramago — Banquet speech, Nobel Prize in Literature 1998 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9a7f9c55ffec3ff9de330429",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a7f9c55ffec3ff9de330429/text_witness",
+      "excerpt_sha256": "fdd60cc3480c48fd6473f3ea07d96f854dc7066e4a28b80ac087a09382177c36"
+    }
+  ]
+}

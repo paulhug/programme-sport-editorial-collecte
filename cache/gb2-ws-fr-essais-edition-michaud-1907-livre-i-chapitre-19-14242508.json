@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-essais-edition-michaud-1907-livre-i-chapitre-19-14242508",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=14242508",
+    "title": "Essais/édition Michaud, 1907/Livre I/Chapitre 19 — Wikisource (fr), oldid 14242508",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:59:27Z",
+    "revision": "oldid 14242508",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-314dfd70fd1921e90d9514db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-314dfd70fd1921e90d9514db/text_witness",
+      "excerpt_sha256": "4860fcd2c9dd8995f04f128da6f643056d340e96e03a9b5f0c21c8e9008eb6b5"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1975-montale-speech-b12d91",
+    "url": "https://www.nobelprize.org/prizes/literature/1975/montale/speech/",
+    "title": "Eugenio Montale — Banquet speech, Nobel Prize in Literature 1975 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-af5c5ceed4fb4b00e1394099",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af5c5ceed4fb4b00e1394099/text_witness",
+      "excerpt_sha256": "cf8891890f02efd60922e403fbfeb86bcdf7082cc1b92fcc7b678079120350c9"
+    }
+  ]
+}

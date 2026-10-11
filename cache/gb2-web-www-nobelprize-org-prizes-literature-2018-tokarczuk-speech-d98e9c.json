@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2018-tokarczuk-speech-d98e9c",
+    "url": "https://www.nobelprize.org/prizes/literature/2018/tokarczuk/speech/",
+    "title": "Olga Tokarczuk — Banquet speech, Nobel Prize in Literature 2018 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-faabd8467174cc0a8bbe7393",
+      "excerpt_pointer": "data/candidates.jsonl#w2-faabd8467174cc0a8bbe7393/text_witness",
+      "excerpt_sha256": "cc7abd82b0505f44198137bff1d18ee02d7d7699c62e660e01454749b0da02c7"
+    }
+  ]
+}

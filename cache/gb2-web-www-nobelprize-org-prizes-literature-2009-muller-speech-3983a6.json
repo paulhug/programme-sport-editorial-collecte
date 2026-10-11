@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2009-muller-speech-3983a6",
+    "url": "https://www.nobelprize.org/prizes/literature/2009/muller/speech/",
+    "title": "Herta Müller — Banquet speech, Nobel Prize in Literature 2009 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0310edc8c6df490f213a7c5e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0310edc8c6df490f213a7c5e/text_witness",
+      "excerpt_sha256": "1a70af3013c598669e1d7216d63caf3853840bbf647e25667c4bebb66e2dbadc"
+    }
+  ]
+}

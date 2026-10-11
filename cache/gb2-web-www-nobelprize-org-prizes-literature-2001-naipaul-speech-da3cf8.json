@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2001-naipaul-speech-da3cf8",
+    "url": "https://www.nobelprize.org/prizes/literature/2001/naipaul/speech/",
+    "title": "V. S. Naipaul — Banquet speech, Nobel Prize in Literature 2001 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0cc3d86487f759ffaa4477c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0cc3d86487f759ffaa4477c7/text_witness",
+      "excerpt_sha256": "4fb167c5ad176e7874d91a0fe31749c33b0bef137d1ed9ab79d5dded78c40ad6"
+    }
+  ]
+}

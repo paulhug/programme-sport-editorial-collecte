@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1980-milosz-speech-9e6f16",
+    "url": "https://www.nobelprize.org/prizes/literature/1980/milosz/speech/",
+    "title": "Czesław Miłosz — Banquet speech, Nobel Prize in Literature 1980 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-438ec5866aadf07f22f4318b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-438ec5866aadf07f22f4318b/text_witness",
+      "excerpt_sha256": "4b66b855ffb3abb10bc23a34dcbd1367b40cbf0aaacc15ada61d4643310c85aa"
+    }
+  ]
+}

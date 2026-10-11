@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1953-churchill-speech-1b60c6",
+    "url": "https://www.nobelprize.org/prizes/literature/1953/churchill/speech/",
+    "title": "Winston Churchill — Banquet speech, Nobel Prize in Literature 1953 (NobelPrize.org, Nobel Prize Outreach)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:03:13Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9012"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-55b600d14df9739b9fec6702",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55b600d14df9739b9fec6702/text_witness",
+      "excerpt_sha256": "65f1bf75e179132744ef3f3d0ab424686bb6fde3801e830b05cae9fdf81e4dc6"
+    }
+  ]
+}
