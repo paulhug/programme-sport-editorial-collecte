@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-theson-theson-screenplay-pdf-d043de",
+    "url": "https://www.sonyclassics.com/assets/screenplays/theson/theson-screenplay.pdf",
+    "title": "« The Son » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:40:30+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée (Florian Zeller et Christopher Hampton (d’après la pièce « Le Fils » de Florian Zeller)) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9078"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1dd18c13ed16b5a2683d8dc2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1dd18c13ed16b5a2683d8dc2/text_witness",
+      "excerpt_sha256": "1c8a9430088e105ed51bf7d3aa5026b50456709b1382fa34dad5fab46fc63be2"
+    },
+    {
+      "candidate_id": "w2-b3908edc3d144fda238492c0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3908edc3d144fda238492c0/text_witness",
+      "excerpt_sha256": "1e5d0d16f940181a49d76271dd5ff1c032187d546e91e2e5ee20d1f3c3e11a59"
+    }
+  ]
+}

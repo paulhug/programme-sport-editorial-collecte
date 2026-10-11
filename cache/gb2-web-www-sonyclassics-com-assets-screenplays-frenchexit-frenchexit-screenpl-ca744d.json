@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-frenchexit-frenchexit-screenpl-ca744d",
+    "url": "https://www.sonyclassics.com/assets/screenplays/frenchexit/frenchexit-screenplay.pdf",
+    "title": "« French Exit » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:40:30+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée (Patrick deWitt (d’après son roman « French Exit »)) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9078"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c74358222e5ced50cd5536ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c74358222e5ced50cd5536ee/text_witness",
+      "excerpt_sha256": "8608eb664bd7bc678bfc1d67d14104f763b0b08ea5168682fedfa01cd7f357e0"
+    },
+    {
+      "candidate_id": "w2-8c6b6315d494d24934e31a17",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8c6b6315d494d24934e31a17/text_witness",
+      "excerpt_sha256": "6070b412e414437ecfdc57b44de0939afc4c2b4bdb34035b833077d6e88f1566"
+    }
+  ]
+}

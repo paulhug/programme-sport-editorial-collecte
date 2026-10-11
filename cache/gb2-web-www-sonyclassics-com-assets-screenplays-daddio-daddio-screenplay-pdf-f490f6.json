@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-sonyclassics-com-assets-screenplays-daddio-daddio-screenplay-pdf-f490f6",
+    "url": "https://www.sonyclassics.com/assets/screenplays/daddio/daddio-screenplay.pdf",
+    "title": "« Daddio » — scénario (Sony Pictures Classics)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:40:30+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée (Christy Hall) ; extrait très court, revue juridique obligatoire.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9078"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-39966a5fed591695545ebb0f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-39966a5fed591695545ebb0f/text_witness",
+      "excerpt_sha256": "a976c7d45231800d5d3caec1d1615e4dff457bd70a76095ae0e91b7fbaa202b1"
+    },
+    {
+      "candidate_id": "w2-9c8654671b3f95f0b18b3508",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9c8654671b3f95f0b18b3508/text_witness",
+      "excerpt_sha256": "3cfdb08909cf2ab44996209c8dd0c33315e2ebf42dc70bc1db7ab1e6879cd231"
+    },
+    {
+      "candidate_id": "w2-df723539a4a58494cb822396",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df723539a4a58494cb822396/text_witness",
+      "excerpt_sha256": "0833e9415beabc76823773df1b7fe964a6a623ca0156d40a26142e49928f8db9"
+    }
+  ]
+}

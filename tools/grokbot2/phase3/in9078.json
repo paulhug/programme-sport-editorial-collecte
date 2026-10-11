@@ -1,0 +1,334 @@
+{
+ "lot": "9078",
+ "sources": [
+  {
+   "id": "gb2-web-www-sonyclassics-com-assets-screenplays-frenchexit-frenchexit-screenpl-ca744d",
+   "url": "https://www.sonyclassics.com/assets/screenplays/frenchexit/frenchexit-screenplay.pdf",
+   "title": "« French Exit » — scénario (Sony Pictures Classics)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:40:30+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Œuvre protégée (Patrick deWitt (d’après son roman « French Exit »)) ; extrait très court, revue juridique obligatoire.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9078"
+  },
+  {
+   "id": "gb2-web-www-sonyclassics-com-assets-screenplays-theson-theson-screenplay-pdf-d043de",
+   "url": "https://www.sonyclassics.com/assets/screenplays/theson/theson-screenplay.pdf",
+   "title": "« The Son » — scénario (Sony Pictures Classics)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:40:30+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Œuvre protégée (Florian Zeller et Christopher Hampton (d’après la pièce « Le Fils » de Florian Zeller)) ; extrait très court, revue juridique obligatoire.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9078"
+  },
+  {
+   "id": "gb2-web-www-sonyclassics-com-assets-screenplays-daddio-daddio-screenplay-pdf-f490f6",
+   "url": "https://www.sonyclassics.com/assets/screenplays/daddio/daddio-screenplay.pdf",
+   "title": "« Daddio » — scénario (Sony Pictures Classics)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:40:30+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Œuvre protégée (Christy Hall) ; extrait très court, revue juridique obligatoire.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9078"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-frenchexit-frenchexit-screenpl-ca744d",
+   "locator": "« French Exit » — scénario (Sony Pictures Classics) | We’re vacationists. I want to see the Eiffel Tower",
+   "text_witness": "We’re vacationists. I want to see the Eiffel Tower, then die.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nous sommes vacancières. Je veux voir la tour Eiffel, et puis mourir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Patrick deWitt (d’après son roman « French Exit »)",
+   "character": "Frances Price",
+   "work": {
+    "title": "French Exit",
+    "year": 2020,
+    "medium": "film"
+   },
+   "context_fr": "Au douanier français, qui lui demande le motif de son séjour.",
+   "reference": "« French Exit » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "DARK",
+    "IRONIC"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-frenchexit-frenchexit-screenpl-ca744d",
+   "locator": "« French Exit » — scénario (Sony Pictures Classics) | Did you drink to the brink of sound reasoning?",
+   "text_witness": "Did you drink to the brink of sound reasoning?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Avez-vous bu jusqu’au bord du bon sens ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Patrick deWitt (d’après son roman « French Exit »)",
+   "character": "Frances Price",
+   "work": {
+    "title": "French Exit",
+    "year": 2020,
+    "medium": "film"
+   },
+   "context_fr": "",
+   "reference": "« French Exit » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-theson-theson-screenplay-pdf-d043de",
+   "locator": "« The Son » — scénario (Sony Pictures Classics) | I’ve never been fitter!",
+   "text_witness": "I’ve never been fitter!",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je ne me suis jamais aussi bien porté !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Florian Zeller et Christopher Hampton (d’après la pièce « Le Fils » de Florian Zeller)",
+   "character": "Anthony",
+   "work": {
+    "title": "The Son",
+    "year": 2022,
+    "medium": "film"
+   },
+   "context_fr": "Le père de Peter, démentant les rumeurs sur sa santé.",
+   "reference": "« The Son » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-theson-theson-screenplay-pdf-d043de",
+   "locator": "« The Son » — scénario (Sony Pictures Classics) | Is this why you came to see me? To tell me what a ",
+   "text_witness": "Is this why you came to see me? To tell me what a good dad you are?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "C’est pour ça que tu es venu me voir ? Pour me dire quel bon père tu es ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Florian Zeller et Christopher Hampton (d’après la pièce « Le Fils » de Florian Zeller)",
+   "character": "Anthony",
+   "work": {
+    "title": "The Son",
+    "year": 2022,
+    "medium": "film"
+   },
+   "context_fr": "",
+   "reference": "« The Son » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "CYNICAL",
+    "DARK"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-daddio-daddio-screenplay-pdf-f490f6",
+   "locator": "« Daddio » — scénario (Sony Pictures Classics) | I honest-to-god would have never guessed Oklahoma.",
+   "text_witness": "I honest-to-god would have never guessed Oklahoma.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Franchement, jamais j’aurais deviné l’Oklahoma.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Christy Hall",
+   "character": "Clark",
+   "work": {
+    "title": "Daddio",
+    "year": 2023,
+    "medium": "film"
+   },
+   "context_fr": "Le chauffeur de taxi, à sa passagère.",
+   "reference": "« Daddio » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-daddio-daddio-screenplay-pdf-f490f6",
+   "locator": "« Daddio » — scénario (Sony Pictures Classics) | Ones and zeros mean... true or false?",
+   "text_witness": "Ones and zeros mean... true or false?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Les uns et les zéros, ça veut dire... vrai ou faux ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Christy Hall",
+   "character": "Clark",
+   "work": {
+    "title": "Daddio",
+    "year": 2023,
+    "medium": "film"
+   },
+   "context_fr": "La passagère est programmeuse.",
+   "reference": "« Daddio » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "PLAYFUL"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  },
+  {
+   "source_id": "gb2-web-www-sonyclassics-com-assets-screenplays-daddio-daddio-screenplay-pdf-f490f6",
+   "locator": "« Daddio » — scénario (Sony Pictures Classics) | Easy. Make it about your daddy.",
+   "text_witness": "Easy. Make it about your daddy.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Facile. Ramène tout à ton papa.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Christy Hall",
+   "character": "Clark",
+   "work": {
+    "title": "Daddio",
+    "year": 2023,
+    "medium": "film"
+   },
+   "context_fr": "",
+   "reference": "« Daddio » — scénario (Sony Pictures Classics)",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : scénario publié par le distributeur (Sony Pictures Classics) pour la campagne des prix ; version écrite, film non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2 : ne pas présenter comme sous-titrage ou doublage officiels.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "CINEMA",
+    "CONTEMPORAIN"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": true,
+   "rights_review_required": true
+  }
+ ]
+}
