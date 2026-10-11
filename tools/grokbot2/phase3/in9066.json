@@ -1,0 +1,410 @@
+{
+ "lot": "9066",
+ "sources": [
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e6-95-85-e9-84-89-oldid-2570945-969a95",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E6%95%85%E9%84%89&oldid=2570945",
+   "title": "魯迅 (Lu Xun), « 故鄉 » — zh.wikisource (révision 2570945)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:28:18+02:00",
+   "revision": "oldid 2570945",
+   "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9066"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-97-a5-oldid-2523886-28a98c",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%97%A5&oldid=2523886",
+   "title": "魯迅 (Lu Xun), « 藥 » — zh.wikisource (révision 2523886)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:28:18+02:00",
+   "revision": "oldid 2523886",
+   "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9066"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-a2-a8-e6-b3-a2-oldid-2629202-ed369b",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E9%A2%A8%E6%B3%A2&oldid=2629202",
+   "title": "魯迅 (Lu Xun), « 風波 » — zh.wikisource (révision 2629202)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:28:18+02:00",
+   "revision": "oldid 2629202",
+   "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9066"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e7-ab-af-e5-8d-88-e7-af-80-oldid-2-9aee41",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E7%AB%AF%E5%8D%88%E7%AF%80&oldid=2673910",
+   "title": "魯迅 (Lu Xun), « 端午節 » — zh.wikisource (révision 2673910)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:28:18+02:00",
+   "revision": "oldid 2673910",
+   "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9066"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e7-8b-82-e4-ba-ba-e6-97-a5-e8-a8-9-be6f89",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E7%8B%82%E4%BA%BA%E6%97%A5%E8%A8%98&oldid=2605391",
+   "title": "魯迅 (Lu Xun), « 狂人日記 » — zh.wikisource (révision 2605391)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:28:18+02:00",
+   "revision": "oldid 2605391",
+   "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9066"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e6-95-85-e9-84-89-oldid-2570945-969a95",
+   "locator": "魯迅 (Lu Xun), « 故鄉 » — zh.wikisource (révision 2570945) | 我想：希望是本無所謂有，無所謂無的",
+   "text_witness": "我想：希望是本無所謂有，無所謂無的",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Je pensai : l’espoir, on ne peut dire qu’il existe, ni qu’il n’existe pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《故鄉》 (1921), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1921,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "魯迅 (Lu Xun), « 故鄉 » — zh.wikisource (révision 2570945)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "DARK",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e6-95-85-e9-84-89-oldid-2570945-969a95",
+   "locator": "魯迅 (Lu Xun), « 故鄉 » — zh.wikisource (révision 2570945) | 現在我所謂希望，不也是我自己手製的偶像麽",
+   "text_witness": "現在我所謂希望，不也是我自己手製的偶像麽",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Ce que j’appelle maintenant l’espoir, n’est-ce pas aussi une idole fabriquée de mes propres mains ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《故鄉》 (1921), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1921,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "魯迅 (Lu Xun), « 故鄉 » — zh.wikisource (révision 2570945)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-97-a5-oldid-2523886-28a98c",
+   "locator": "魯迅 (Lu Xun), « 藥 » — zh.wikisource (révision 2523886) | 這樣的人血饅頭，什麽癆病都包好",
+   "text_witness": "這樣的人血饅頭，什麽癆病都包好",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Un petit pain au sang humain comme celui-là guérit à coup sûr n’importe quelle phtisie !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《藥》 (1919), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1919,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Le bourreau Kang, au salon de thé, après l’exécution d’un révolutionnaire.",
+   "reference": "魯迅 (Lu Xun), « 藥 » — zh.wikisource (révision 2523886)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "DARK",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-a2-a8-e6-b3-a2-oldid-2629202-ed369b",
+   "locator": "魯迅 (Lu Xun), « 風波 » — zh.wikisource (révision 2629202) | 這眞是一代不如一代",
+   "text_witness": "這眞是一代不如一代",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "« Vraiment, chaque génération vaut moins que la précédente ! »",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《風波》 (1920), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1920,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Refrain de la vieille Neuf-Livres.",
+   "reference": "魯迅 (Lu Xun), « 風波 » — zh.wikisource (révision 2629202)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "WRY",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-a2-a8-e6-b3-a2-oldid-2629202-ed369b",
+   "locator": "魯迅 (Lu Xun), « 風波 » — zh.wikisource (révision 2629202) | 皇恩大赦？——大赦是慢慢的總要大赦罷",
+   "text_witness": "皇恩大赦？——大赦是慢慢的總要大赦罷",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "« L’amnistie impériale ? — L’amnistie, tôt ou tard, il y aura bien une amnistie. »",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《風波》 (1920), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1920,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Rumeur de restauration impériale (1917) au village.",
+   "reference": "魯迅 (Lu Xun), « 風波 » — zh.wikisource (révision 2629202)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "IRONIC",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-a2-a8-e6-b3-a2-oldid-2629202-ed369b",
+   "locator": "魯迅 (Lu Xun), « 風波 » — zh.wikisource (révision 2629202) | 還是趕快喫你的飯罷！哭喪着臉，就會長出辮子來麽",
+   "text_witness": "還是趕快喫你的飯罷！哭喪着臉，就會長出辮子來麽",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "« Mange donc vite ton riz ! Ce n’est pas en faisant une tête d’enterrement que ta natte va repousser ! »",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《風波》 (1920), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1920,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "魯迅 (Lu Xun), « 風波 » — zh.wikisource (révision 2629202)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "FUNNY",
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e7-ab-af-e5-8d-88-e7-af-80-oldid-2-9aee41",
+   "locator": "魯迅 (Lu Xun), « 端午節 » — zh.wikisource (révision 2673910) | 方玄綽近來愛說『差不多』這一句話，幾乎成了『口頭禪』似的",
+   "text_witness": "方玄綽近來愛說『差不多』這一句話，幾乎成了『口頭禪』似的",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Fang Xuanchuo aimait depuis peu dire « à peu près pareil », c’était presque devenu sa formule favorite",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《端午節》 (1922), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1922,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "魯迅 (Lu Xun), « 端午節 » — zh.wikisource (révision 2673910)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "IRONIC",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e7-8b-82-e4-ba-ba-e6-97-a5-e8-a8-9-be6f89",
+   "locator": "魯迅 (Lu Xun), « 狂人日記 » — zh.wikisource (révision 2605391) | 從來如此，便對麽",
+   "text_witness": "從來如此，便對麽",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "« Cela a toujours été ainsi : est-ce juste pour autant ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "魯迅 (Lu Xun)",
+   "character": null,
+   "work": {
+    "title": "《狂人日記》 (1918), recueilli dans 《呐喊》 (Cris, 1923)",
+    "year": 1918,
+    "medium": "nouvelle"
+   },
+   "context_fr": "",
+   "reference": "魯迅 (Lu Xun), « 狂人日記 » — zh.wikisource (révision 2605391)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription zh.wikisource (caractères traditionnels ; texte du 《魯迅全集》, 1938, selon la page) ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Édition exacte de la transcription : la page cite les Œuvres complètes de 1938 ; non vérifié sur fac-similé.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "CHINE",
+    "HUMOUR",
+    "SATIRE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

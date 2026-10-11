@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-97-a5-oldid-2523886-28a98c",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%97%A5&oldid=2523886",
+    "title": "魯迅 (Lu Xun), « 藥 » — zh.wikisource (révision 2523886)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:28:18+02:00",
+    "revision": "oldid 2523886",
+    "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9066"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-86488f2bb74496c7c5d4558c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86488f2bb74496c7c5d4558c/text_witness",
+      "excerpt_sha256": "8c4bf42a6d45619efadf910067b15ae74458068d00e45a92554efe31416a5e7f"
+    }
+  ]
+}

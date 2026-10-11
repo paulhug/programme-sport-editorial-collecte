@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e7-ab-af-e5-8d-88-e7-af-80-oldid-2-9aee41",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E7%AB%AF%E5%8D%88%E7%AF%80&oldid=2673910",
+    "title": "魯迅 (Lu Xun), « 端午節 » — zh.wikisource (révision 2673910)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:28:18+02:00",
+    "revision": "oldid 2673910",
+    "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9066"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cddeb8ecf67b33cc29bf7065",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cddeb8ecf67b33cc29bf7065/text_witness",
+      "excerpt_sha256": "1ed8d839d7c2795ad4b6a60895b9fa2e14084706bf9668d2ca5d0d59fd19f416"
+    }
+  ]
+}

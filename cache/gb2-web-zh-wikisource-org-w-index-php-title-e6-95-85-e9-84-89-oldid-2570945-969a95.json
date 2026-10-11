@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e6-95-85-e9-84-89-oldid-2570945-969a95",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E6%95%85%E9%84%89&oldid=2570945",
+    "title": "魯迅 (Lu Xun), « 故鄉 » — zh.wikisource (révision 2570945)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:28:18+02:00",
+    "revision": "oldid 2570945",
+    "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9066"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-83a4c676728242036b775dd5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-83a4c676728242036b775dd5/text_witness",
+      "excerpt_sha256": "4e1b531721f7da98344bc0ae2ced58e93157ab6a6fffc567eb102aab9c6e0541"
+    },
+    {
+      "candidate_id": "w2-5ae4db4e3afdc19e459e8e89",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ae4db4e3afdc19e459e8e89/text_witness",
+      "excerpt_sha256": "5be72164bc30abad42fa7a92f44da782268601ff45acf7839b0b0a8bfa5119cb"
+    }
+  ]
+}

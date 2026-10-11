@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e9-a2-a8-e6-b3-a2-oldid-2629202-ed369b",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E9%A2%A8%E6%B3%A2&oldid=2629202",
+    "title": "魯迅 (Lu Xun), « 風波 » — zh.wikisource (révision 2629202)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:28:18+02:00",
+    "revision": "oldid 2629202",
+    "rights": "Lu Xun mort en 1936 : domaine public (Chine : 50 ans ; UE : 70 ans, depuis 2007).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9066"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5266e5a5690d8ad96a4fd79f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5266e5a5690d8ad96a4fd79f/text_witness",
+      "excerpt_sha256": "04ba5bd9271fa6ebaadb63e3d5a823336bb4d9ac8833677e2b0d6f069c3d2f69"
+    },
+    {
+      "candidate_id": "w2-8a93d081c41dc108378f082a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8a93d081c41dc108378f082a/text_witness",
+      "excerpt_sha256": "f2623a7599cb6c6d4f5865fd99d08c75c314c08f7467dc1628a644339cc2f046"
+    },
+    {
+      "candidate_id": "w2-2d3310295850ef305af84582",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d3310295850ef305af84582/text_witness",
+      "excerpt_sha256": "70871e7ea5929b8e8d18211539175108221dae723593025efda49bda7b560bea"
+    }
+  ]
+}
