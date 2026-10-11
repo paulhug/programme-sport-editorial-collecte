@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tokyogendai-apichatpong-2026",
+    "url": "https://tokyogendai.com/artist-interview-apichatpong-weerasethakul-2026/",
+    "title": "Another Kind of Time, Shaped by Light and Dreams — Interview with Apichatpong Weerasethakul",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:06:36.378817Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1448view1",
+    "note": "Entretien publié par Tokyo Gendai le 6 septembre 2026 ; langue originale de formulation et modalités de traduction non indiquées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b0829b5d5febd75c9f2cff14",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b0829b5d5febd75c9f2cff14/text_witness",
+      "excerpt_sha256": "ef2221d350660fd448d6a9924306e9a2655e40dc69d79273475df5928c0c8ee8"
+    },
+    {
+      "candidate_id": "w2-7ad7bd50540155a90fa4d095",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ad7bd50540155a90fa4d095/text_witness",
+      "excerpt_sha256": "afc5c1b5f41b83674363dc3593fce51fe859f8d10fa53d1cc405c16f502214ee"
+    }
+  ]
+}

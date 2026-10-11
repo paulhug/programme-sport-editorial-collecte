@@ -8258,5 +8258,97 @@
     "processed": [
       "94b79704d41dbb16e9ac601dfb4e6f300c6662072f74fd9a0cd1f1bab18cca26"
     ]
+  },
+  "fccj-fukuda-2017": {
+    "quoted_words": 16,
+    "processed": [
+      "e516d4dbcdfacb6317058b9bf0dc30f492f3ff8e281d0c43a8782d934da14cc4",
+      "6e95b0b4aa0d70d2db3dd3063d5535b194d9e743ac44641e953c5279c914cc49"
+    ]
+  },
+  "empoderado-laerte-2024": {
+    "quoted_words": 21,
+    "processed": [
+      "755b969f8016d9823d8b3d005ce47f600d2d8aca8ff0d0b21db907520abdabd8"
+    ]
+  },
+  "copo-laerte-2025": {
+    "quoted_words": 20,
+    "processed": [
+      "00eb7db302ec11eae78f6c58b6321d4285b15137a0fcd4fd0d2334ca93ea59c6",
+      "64b8ae948bf3d08b463abebd580905e617649a44f506d62e865f4339c759b57b",
+      "f416354ea19421c56323dc117012a4a6b0c1528dab780b5b88f5fe7ccbe7fa36"
+    ]
+  },
+  "npo-youp-2022": {
+    "quoted_words": 23,
+    "processed": [
+      "7487d069cd41b719a3d4876beef135764fc9a09e113755ef988503f7769ae38a",
+      "a4ef82412afcb6f437968c6bb1ffb9d6080fff68692a8551e372a7a14d9aceac"
+    ]
+  },
+  "chickens-johanson-2015": {
+    "quoted_words": 18,
+    "processed": [
+      "a9324d7406dc17c4f446f5cc959b70b04ad399130dcf789194d6b8baa962cec6",
+      "cf871c9c8cf5d350fe64df400bec4116e5d758d0b2f79fa0da101ee3d8886b0d"
+    ]
+  },
+  "hotpress-lenny-2007": {
+    "quoted_words": 23,
+    "processed": [
+      "39a08fc8f254836ace01d5d37586e25e0caa2d217fc406d317d00a70ad9c3305",
+      "7337aaa2c9d535864646304817c22c51c6fac0f2ec60dc07790c4246a2b92ff8"
+    ]
+  },
+  "uncaged-nawapol-2022": {
+    "quoted_words": 18,
+    "processed": [
+      "ce0824adc4f92a3437d5c686dccc492414b44eb57f4d156a867e6fdfa4126dab",
+      "cc53c025e893a8715d1fa67dc42820c82703ea28ad59d28855589ffcf034feea"
+    ]
+  },
+  "tokyogendai-apichatpong-2026": {
+    "quoted_words": 21,
+    "processed": [
+      "2a70e2feba3be61463408929cdc92de8d0e35037ea6997c114bd5dd3a4d5f7be",
+      "7144ca1320cccbbffe52e8e82c6ce132a7e23356975f797d969d2cab977cbf7b"
+    ]
+  },
+  "wikiquote-superbad": {
+    "quoted_words": 18,
+    "processed": [
+      "4e5384669c238c1c4593c4cf7534a9d9227b6ed058ac7abe9b7bb3bb54983f84",
+      "01c2dd8e25c957b32e90c399f26f0839a46a569d372655d32ebb99ecb9c69ddd",
+      "2660b09c4bbae4be751bf867c713bce277383f235c742ec9e401dfd163ed27a6"
+    ]
+  },
+  "geek-tucker-dale": {
+    "quoted_words": 24,
+    "processed": [
+      "aa68cd165608a7ede18fac2a9b56014e3e4d86e3eb8bdfc318f10eaa033bc2f7",
+      "70c05111be9e9f3be585d6bf4ee9e657ad47887ff10b8e876975ae2fe695fa59"
+    ]
+  },
+  "omniglot-tausug": {
+    "quoted_words": 19,
+    "processed": [
+      "cedd23bfedac329a27cb0e00d5af7faa0cf7423b4d18fbac25bc9d4960730f93",
+      "93f0f77e76fa4c30881879d47d4c67e226faa6b66ea111589791826b11ef9721"
+    ]
+  },
+  "pcc-samoan-language": {
+    "quoted_words": 21,
+    "processed": [
+      "bd7d40985e8757e8a82f393e7104137f62d2b3810f443ebe07eefb05f2113c2f",
+      "dec7a9a733112e5caf14884cb9e6af62f9631783495d70ff23e4b00195a2bba7"
+    ]
+  },
+  "pcc-tongan-family": {
+    "quoted_words": 15,
+    "processed": [
+      "217d0457efb4244278e7ba430499deb30b3de71fb7c0105f2c7dd278667f514d",
+      "8806d61995b1db68721af7f6dee43ae53b39946b18f8f18dc293c8a15e9c2d58"
+    ]
   }
 }

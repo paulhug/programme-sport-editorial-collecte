@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "hotpress-lenny-2007",
+    "url": "https://www.hotpress.com/culture/henry-the-great-3975972",
+    "title": "Henry the great",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:06:00.301388Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1446view1",
+    "note": "Entretien Paul Nolan, 16 août 2007 ; récit publié de la rencontre, sans écoute ni visionnage du spectacle."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d8c3427152177d32708136ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d8c3427152177d32708136ff/text_witness",
+      "excerpt_sha256": "42b7331d2bdf033f84762f17b3e7bf98d54a9cde8bc2f9adcc6fb6193432329d"
+    },
+    {
+      "candidate_id": "w2-48776a7a486e1c56bdd268f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-48776a7a486e1c56bdd268f9/text_witness",
+      "excerpt_sha256": "d2ee7adc9a2f719132f35edfaa4b4246013067a2fcbdbf2fc0ad50d70d101f32"
+    }
+  ]
+}

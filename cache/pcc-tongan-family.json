@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pcc-tongan-family",
+    "url": "https://www.polynesia.com/blog/tongan-proverbs-family-devotion",
+    "title": "Tongan Proverbs: Wisdom, Stories & Cultural Significance",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:08:38.941439Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1457view1",
+    "note": "Récit de Mike Foley comprenant une expression tongienne recueillie auprès de Semisi Fakatava et un souvenir samoan propre à Foley ; langues explicitement distinguées. Pas de date explicite."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0a70a3017b8ef2354d8c747e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0a70a3017b8ef2354d8c747e/text_witness",
+      "excerpt_sha256": "6bd3e3684cdd1388316b5b6d08a3b748082de754f6339aea98a328aaf1a371b5"
+    },
+    {
+      "candidate_id": "w2-24a7003782365a84f4f6e6ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-24a7003782365a84f4f6e6ea/text_witness",
+      "excerpt_sha256": "bc444fe3a33ba493389a328a4a2ca82ee3b17cf4ad524e6b3e8c083968dda83e"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "geek-tucker-dale",
+    "url": "https://mygeekblasphemy.com/2011/10/11/weve-got-your-friend/",
+    "title": "We’ve Got Your Friend! — My Geek Blasphemy",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:07:18.315509Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1450view1; turn1451view0",
+    "note": "Critique datée 11 octobre 2011 comportant une section de répliques ; source secondaire, film non visionné."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0d772989cf7faacfbe5ca9bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d772989cf7faacfbe5ca9bc/text_witness",
+      "excerpt_sha256": "0139932a108180c00dae518974a559040691c303670dd8fd58ae2ae4da3d0cff"
+    },
+    {
+      "candidate_id": "w2-ef1fd36ff1331866c68a0b5b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ef1fd36ff1331866c68a0b5b/text_witness",
+      "excerpt_sha256": "c40406c9ffe4b27b2a2f13d6644d3452f4f7fe9ffdef4358e77b6c6af85a3418"
+    }
+  ]
+}

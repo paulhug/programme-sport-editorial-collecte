@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "npo-youp-2022",
+    "url": "https://www.nporadio1.nl/nieuws/cultuur-media/a7353ac4-1481-4e18-8415-a96f6c8741e2/youp-van-t-hek-de-samenleving-is-gevoeliger-geworden",
+    "title": "Youp van ’t Hek: De samenleving is gevoeliger geworden",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:05:06.612313Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1442view0",
+    "note": "Compte rendu NPO Radio 1 du passage dans Nooit Meer Slapen/VPRO, 19 octobre 2022 ; citations écrites uniquement, podcast non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d4b59867f79eebefd5a6e14d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4b59867f79eebefd5a6e14d/text_witness",
+      "excerpt_sha256": "7c6ce7cbba35abf48b3289d79cafd2fe6ebb60056f8db5ad1253aad34b6955fe"
+    },
+    {
+      "candidate_id": "w2-c6dcccd8c76c4b3c49431679",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c6dcccd8c76c4b3c49431679/text_witness",
+      "excerpt_sha256": "ed624f4cad89155c0da24d6ea13705d720c07b51be58c8b4bcf879cf69d42d5d"
+    }
+  ]
+}

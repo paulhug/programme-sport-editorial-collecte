@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "pcc-samoan-language",
+    "url": "https://www.polynesia.com/blog/samoan-language",
+    "title": "Samoan Language: Proverbs for Family and Community",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:08:36.933755Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1457view0",
+    "note": "Présentation contemporaine du Polynesian Cultural Center, issue d’une série de Sione Milford ; preuve de cette attestation, pas de l’origine historique. Page sans date explicite dans le corps consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-48b945d6c5ba2323b0e13c07",
+      "excerpt_pointer": "data/candidates.jsonl#w2-48b945d6c5ba2323b0e13c07/text_witness",
+      "excerpt_sha256": "ffcfb526a55226f67c0c009a0c8da05b4c7ad5812aafb69f60b4b3800252f670"
+    },
+    {
+      "candidate_id": "w2-391ae1399bccccf313ded73b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-391ae1399bccccf313ded73b/text_witness",
+      "excerpt_sha256": "114db21faeca879aa519d2c9bcb5fb242d79c1533748fe5a0780b0357f123923"
+    }
+  ]
+}

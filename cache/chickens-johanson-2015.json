@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "chickens-johanson-2015",
+    "url": "https://dinosaursarechickens.wordpress.com/2015/07/01/jay-jay-johanson-interview-at-birthdays-dalston/",
+    "title": "Jay-Jay Johanson — Interview at Birthday’s, Dalston",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:05:58.405379Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1446view0",
+    "note": "Entretien de Rich B Knight / Rich Knight, 1 juillet 2015, rencontre à Londres ; témoin anglais publié, bande enregistrée non écoutée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e69adc8ef65ad29eaa7c0474",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e69adc8ef65ad29eaa7c0474/text_witness",
+      "excerpt_sha256": "25ed62289a6f6a5a5d5110810b7c29f86539c63d0ad6590c79227964d5888eb5"
+    },
+    {
+      "candidate_id": "w2-55b3f3fb539d53557d906175",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55b3f3fb539d53557d906175/text_witness",
+      "excerpt_sha256": "a2c8455a39e414a66c9cba8a007dad74093085f2f540cfbb05ed259562024170"
+    }
+  ]
+}

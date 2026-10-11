@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "fccj-fukuda-2017",
+    "url": "https://www.fccj.or.jp/committee-blog/psychic-kusuo",
+    "title": "PSYCHIC KUSUO — Q&A Yuichi Fukuda",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:03:58.120190Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1438view1",
+    "note": "Compte rendu de Karen Severns pour l’organisateur FCCJ ; daté 19 octobre 2017, signature de publication 20 octobre. Interprète nommée Mihoko Imai. Aucun enregistrement visionné."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5dc8e5614a5e04405ffec7d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5dc8e5614a5e04405ffec7d6/text_witness",
+      "excerpt_sha256": "3e18eacfcb57d5edc7add31a5b1cb00abd2935fd5d1627839e8dadba13284902"
+    },
+    {
+      "candidate_id": "w2-5a54e3d807267b10c6042526",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a54e3d807267b10c6042526/text_witness",
+      "excerpt_sha256": "cd4a0a7170a106b6a66cab896654583fca5ffbb60e375af2a221ddc5c4da40cb"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "uncaged-nawapol-2022",
+    "url": "https://uncaged.asia/interview-with-nawapol-thamrongrattanarit/",
+    "title": "Interview with Nawapol Thamrongrattanarit",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:06:34.565178Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1448view0",
+    "note": "Entretien Alexandra Bentzien / NYAFF le 15 juillet 2022, publié le 19 juillet. Anglais de la rencontre indiqué par le réalisateur lorsqu’il évoque la difficulté de répondre même en thaï."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-85ff8f2e8fa34713fd931815",
+      "excerpt_pointer": "data/candidates.jsonl#w2-85ff8f2e8fa34713fd931815/text_witness",
+      "excerpt_sha256": "e5bf9f295cbd17fb734b9043de1fcb5caecb3e863f51c0bbc52cf4f1b7bb4374"
+    },
+    {
+      "candidate_id": "w2-6d5ba0ac5d6d622dbe7400ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6d5ba0ac5d6d622dbe7400ed/text_witness",
+      "excerpt_sha256": "8b6070c2c1fa06c0c26f94c30e8870c2f6dd51856a6b73ddf1220216c7ea166b"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "copo-laerte-2025",
+    "url": "https://sociedadedocopo.com/2025/02/12/entrevistacomlaertecoutinho/",
+    "title": "Entrevista com Laerte Coutinho — Sociedade do Copo",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:04:38.904682Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1440view1",
+    "note": "12 février 2025 ; interlocuteurs nommés Gabriel Jansen, Leonardo Alves et Paulo Vinicius Coelho. Témoin portugais contrôlé, captation non consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f70454c56c8b08209e72cd0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f70454c56c8b08209e72cd0/text_witness",
+      "excerpt_sha256": "e828fd0665a330b6bc59e7b3c32e5b4b42486a6b34ef3a45dbd86fdd92b65717"
+    },
+    {
+      "candidate_id": "w2-153b1dbd71893b4df6a8e636",
+      "excerpt_pointer": "data/candidates.jsonl#w2-153b1dbd71893b4df6a8e636/text_witness",
+      "excerpt_sha256": "734bc55347cb71ead3a3c17454f19323075f2accad1236e9746df23352b57e9a"
+    },
+    {
+      "candidate_id": "w2-31e997382e0993bd6713373a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31e997382e0993bd6713373a/text_witness",
+      "excerpt_sha256": "e65d423b4b90c2d905aa2a65979e1085254e4670cfa214801bfc42c8592546a6"
+    }
+  ]
+}

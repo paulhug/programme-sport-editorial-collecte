@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "empoderado-laerte-2024",
+    "url": "https://jornalempoderado.com.br/entrevista-exclusiva-com-a-laerte-coutinho/",
+    "title": "Entrevista exclusiva com a Laerte Coutinho",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:04:37.084442Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1440view0",
+    "note": "Anderson Moraes, 24 mai 2024 : nouvelles questions mêlées à un entretien de 2019, ces dernières sont signalées. Passage retenu dans les nouvelles questions."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-74679c6ed916c02a3a101914",
+      "excerpt_pointer": "data/candidates.jsonl#w2-74679c6ed916c02a3a101914/text_witness",
+      "excerpt_sha256": "d7f461875b7608fb0b699f763e612d2e72428d3049a0d862f9ee886f645f454a"
+    }
+  ]
+}
