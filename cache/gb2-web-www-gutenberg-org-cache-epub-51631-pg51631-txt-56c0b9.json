@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-www-gutenberg-org-cache-epub-51631-pg51631-txt-56c0b9",
+    "url": "https://www.gutenberg.org/cache/epub/51631/pg51631.txt",
+    "title": "P.-M. Quitard, « Dictionnaire étymologique, historique et anecdotique des proverbes » (1842) — Project Gutenberg n° 51631",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:18Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Ouvrage de 1842, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c3abe4b5aaf7afa24cb4481b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3abe4b5aaf7afa24cb4481b/text_witness",
+      "excerpt_sha256": "0c519cbfec0f9a88e9f88f58d2985fa85e2925466865ef684206eeb473cdddac"
+    },
+    {
+      "candidate_id": "w2-7ed749d0ec2641d150337d82",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ed749d0ec2641d150337d82/text_witness",
+      "excerpt_sha256": "6d9a17bdd5cc64014f6647246fd08409aed87a5672e7d2a9a3c9bfabe2814983"
+    },
+    {
+      "candidate_id": "w2-8137b96d4314ba4ddd700ffc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8137b96d4314ba4ddd700ffc/text_witness",
+      "excerpt_sha256": "487beb31be2ef6ad5b1742911ce2648feef7cb6baba28f1324f759b1ea265162"
+    },
+    {
+      "candidate_id": "w2-ac7ec22394199b8cf4a20def",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac7ec22394199b8cf4a20def/text_witness",
+      "excerpt_sha256": "54eb9303b04344a2f8ff9fb4506087346dc5efd6a1a09fe1c189f18a7876edda"
+    }
+  ]
+}

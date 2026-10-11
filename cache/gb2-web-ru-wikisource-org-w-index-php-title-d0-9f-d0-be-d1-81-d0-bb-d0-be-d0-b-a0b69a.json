@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a0b69a",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9F%D1%80%D0%B0%D0%B2%D0%B4%D0%B0%20%E2%80%94%20%D0%9A%D1%80%D0%B8%D0%B2%D0%B4%D0%B0&oldid=2239222",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Правда — Кривда » — ru.wikisource (révision 2239222)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:04Z",
+    "revision": "oldid 2239222",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e968cf138ece4ace6ae2380e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e968cf138ece4ace6ae2380e/text_witness",
+      "excerpt_sha256": "20e33befb21ee04cc614d186a690028aed3b0c10eac7257e692c97d703c288b6"
+    },
+    {
+      "candidate_id": "w2-b0d8fd2fba0ba6873233d03c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b0d8fd2fba0ba6873233d03c/text_witness",
+      "excerpt_sha256": "84426e05091f73ec342795eb9f6d1dc58d47266c634e487ef5690c2557a4aa18"
+    },
+    {
+      "candidate_id": "w2-4def255172d44012de67cb8f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4def255172d44012de67cb8f/text_witness",
+      "excerpt_sha256": "5c76017d6380aae1a9cf01859b01b8810feff63a3b2f6f2270acbb91c7f08c92"
+    }
+  ]
+}

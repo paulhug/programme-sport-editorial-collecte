@@ -1,0 +1,2174 @@
+{
+ "lot": "9021",
+ "sources": [
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-4964ad",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A3%D0%BC%20%E2%80%94%20%D0%93%D0%BB%D1%83%D0%BF%D0%BE%D1%81%D1%82%D1%8C&oldid=2239289",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ум — Глупость » — ru.wikisource (révision 2239289)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 2239289",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a0b69a",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9F%D1%80%D0%B0%D0%B2%D0%B4%D0%B0%20%E2%80%94%20%D0%9A%D1%80%D0%B8%D0%B2%D0%B4%D0%B0&oldid=2239222",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Правда — Кривда » — ru.wikisource (révision 2239222)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 2239222",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-b63280",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%E2%80%94%20%D0%9F%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C&oldid=2239254",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Работа — Праздность » — ru.wikisource (révision 2239254)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 2239254",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-7e18f0",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D1%87%D0%B0%D1%81%D1%82%D1%8C%D0%B5%20%E2%80%94%20%D0%A3%D0%B4%D0%B0%D1%87%D0%B0&oldid=2239157",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Счастье — Удача » — ru.wikisource (révision 2239157)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 2239157",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-474262",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%94%D1%80%D1%83%D0%B3%20%E2%80%94%20%D0%9D%D0%B5%D0%B4%D1%80%D1%83%D0%B3&oldid=2239173",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Друг — Недруг » — ru.wikisource (révision 2239173)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 2239173",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-125069",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A3%D1%87%D0%B5%D0%BD%D1%8C%D0%B5%20%E2%80%94%20%D0%9D%D0%B0%D1%83%D0%BA%D0%B0&oldid=3905927",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ученье — Наука » — ru.wikisource (révision 3905927)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 3905927",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-c8da59",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D0%BC%D0%B5%D1%85%20%E2%80%94%20%D0%A8%D1%83%D1%82%D0%BA%D0%B0%20%E2%80%94%20%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D1%8C%D0%B5&oldid=2239270",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Смех — Шутка — Веселье » — ru.wikisource (révision 2239270)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 2239270",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-46c6f3",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9F%D0%BE%D1%85%D0%B2%D0%B0%D0%BB%D0%B0%20%E2%80%94%20%D0%9F%D0%BE%D1%85%D0%B2%D0%B0%D0%BB%D1%8C%D0%B1%D0%B0&oldid=2239242",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Похвала — Похвальба » — ru.wikisource (révision 2239242)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 2239242",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-c1bf5e",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A2%D0%BE%D1%80%D0%B3%D0%BE%D0%B2%D0%BB%D1%8F&oldid=3541907",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Торговля » — ru.wikisource (révision 3541907)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 3541907",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-f4daf2",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%AF%D0%B7%D1%8B%D0%BA%20%E2%80%94%20%D0%A0%D0%B5%D1%87%D1%8C&oldid=2239298",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Язык — Речь » — ru.wikisource (révision 2239298)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 2239298",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-ec34a5",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%BE%D1%81%D1%82%D1%8C%20%E2%80%94%20%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D1%81%D1%82%D1%8C&oldid=2239192",
+   "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Молодость — Старость » — ru.wikisource (révision 2239192)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:04Z",
+   "revision": "oldid 2239192",
+   "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-www-gutenberg-org-cache-epub-64130-pg64130-txt-add356",
+   "url": "https://www.gutenberg.org/cache/epub/64130/pg64130.txt",
+   "title": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — Project Gutenberg n° 64130",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:18Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Recueil de la fin du XVe siècle, domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-www-gutenberg-org-cache-epub-54248-pg54248-txt-2adaf9",
+   "url": "https://www.gutenberg.org/cache/epub/54248/pg54248.txt",
+   "title": "Artur Landsberger (éd.), « Jüdische Sprichwörter » (Leipzig, 1912) — Project Gutenberg n° 54248",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:18Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Édition de 1912 ; Landsberger mort en 1933 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-www-gutenberg-org-cache-epub-48070-pg48070-txt-1f82f6",
+   "url": "https://www.gutenberg.org/cache/epub/48070/pg48070.txt",
+   "title": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gênes, 1884) — Project Gutenberg n° 48070",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:18Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Ouvrage de 1884, domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-www-gutenberg-org-cache-epub-63380-pg63380-txt-ee2b45",
+   "url": "https://www.gutenberg.org/cache/epub/63380/pg63380.txt",
+   "title": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour et le mariage » (1861) — Project Gutenberg n° 63380",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:18Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Ouvrage de 1861, domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  {
+   "id": "gb2-web-www-gutenberg-org-cache-epub-51631-pg51631-txt-56c0b9",
+   "url": "https://www.gutenberg.org/cache/epub/51631/pg51631.txt",
+   "title": "P.-M. Quitard, « Dictionnaire étymologique, historique et anecdotique des proverbes » (1842) — Project Gutenberg n° 51631",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-11T21:36:18Z",
+   "revision": "page consultée le 2026-10-11",
+   "rights": "Ouvrage de 1842, domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-4964ad",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Ум городьбой не обгородишь.",
+   "text_witness": "Ум городьбой не обгородишь.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "On n’enferme pas l’esprit derrière une palissade.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Ум — Глупость »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Ум — Глупость » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ум — Глупость » — ru.wikisource (révision 2239289)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-4964ad",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Сила — ума могила.",
+   "text_witness": "Сила — ума могила.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "La force est le tombeau de l’esprit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Ум — Глупость »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Ум — Глупость » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ум — Глупость » — ru.wikisource (révision 2239289)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-4964ad",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Много на свете умного, да хорошего мало.",
+   "text_witness": "Много на свете умного, да хорошего мало.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Il y a au monde beaucoup d’intelligent, mais peu de bon.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Ум — Глупость »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Ум — Глупость » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ум — Глупость » — ru.wikisource (révision 2239289)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a0b69a",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Не обижай голыша: у голыша та же душа.",
+   "text_witness": "Не обижай голыша: у голыша та же душа.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "N’offense pas le va-nu-pieds : le va-nu-pieds a la même âme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Правда — Кривда »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Правда — Кривда » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Правда — Кривда » — ru.wikisource (révision 2239222)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a0b69a",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Кулик невелик, а все-таки птица.",
+   "text_witness": "Кулик невелик, а все-таки птица.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le bécasseau n’est pas grand, mais c’est tout de même un oiseau.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Правда — Кривда »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Правда — Кривда » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Правда — Кривда » — ru.wikisource (révision 2239222)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-a0b69a",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Чему посмеешься, тому и поработаешь.",
+   "text_witness": "Чему посмеешься, тому и поработаешь.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ce dont tu te moques, tu finiras par le servir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Правда — Кривда »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Правда — Кривда » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Правда — Кривда » — ru.wikisource (révision 2239222)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-b63280",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Без дела жить — только небо коптить.",
+   "text_witness": "Без дела жить — только небо коптить.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Vivre sans rien faire, c’est seulement enfumer le ciel.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Работа — Праздность »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Работа — Праздность » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Работа — Праздность » — ru.wikisource (révision 2239254)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-b63280",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Он состоит в комитете по утаптыванию мостовой.",
+   "text_witness": "Он состоит в комитете по утаптыванию мостовой.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Il siège au comité de piétinement de la chaussée.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Работа — Праздность »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Работа — Праздность » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Работа — Праздность » — ru.wikisource (révision 2239254)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-b63280",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Лежа не работают.",
+   "text_witness": "Лежа не работают.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "On ne travaille pas couché.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Работа — Праздность »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Работа — Праздность » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Работа — Праздность » — ru.wikisource (révision 2239254)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-7e18f0",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Судьба не авоська.",
+   "text_witness": "Судьба не авоська.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le destin n’est pas un « peut-être bien ».",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Счастье — Удача »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Счастье — Удача » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Счастье — Удача » — ru.wikisource (révision 2239157)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-7e18f0",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Не радуйся нашедши, не плачь потерявши.",
+   "text_witness": "Не радуйся нашедши, не плачь потерявши.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ne te réjouis pas d’avoir trouvé, ne pleure pas d’avoir perdu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Счастье — Удача »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Счастье — Удача » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Счастье — Удача » — ru.wikisource (révision 2239157)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-7e18f0",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Голым родился, гол и умру.",
+   "text_witness": "Голым родился, гол и умру.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Né nu, je mourrai nu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Счастье — Удача »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Счастье — Удача » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Счастье — Удача » — ru.wikisource (révision 2239157)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "DARK",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-474262",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Стал бы кормить и волка, коли б траву ел.",
+   "text_witness": "Стал бы кормить и волка, коли б траву ел.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Je nourrirais bien le loup aussi, s’il mangeait de l’herbe.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Друг — Недруг »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Друг — Недруг » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Друг — Недруг » — ru.wikisource (révision 2239173)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-474262",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Не давай денег, не теряй дружбы.",
+   "text_witness": "Не давай денег, не теряй дружбы.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ne prête pas d’argent, ne perds pas l’amitié.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Друг — Недруг »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Друг — Недруг » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Друг — Недруг » — ru.wikisource (révision 2239173)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-474262",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Полюбил его, как собака палку.",
+   "text_witness": "Полюбил его, как собака палку.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Il l’a pris en affection, comme le chien aime le bâton.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Друг — Недруг »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Друг — Недруг » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Друг — Недруг » — ru.wikisource (révision 2239173)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-125069",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Наука не пиво, в рот не вольешь.",
+   "text_witness": "Наука не пиво, в рот не вольешь.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le savoir n’est pas de la bière : on ne le verse pas dans la bouche.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Ученье — Наука »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Ученье — Наука » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ученье — Наука » — ru.wikisource (révision 3905927)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-125069",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Сытое брюхо к учению глухо.",
+   "text_witness": "Сытое брюхо к учению глухо.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ventre repu est sourd à l’étude.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Ученье — Наука »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Ученье — Наука » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ученье — Наука » — ru.wikisource (révision 3905927)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-125069",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Учи других — и сам поймешь.",
+   "text_witness": "Учи других — и сам поймешь.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Enseigne aux autres, et tu comprendras toi-même.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Ученье — Наука »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Ученье — Наука » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ученье — Наука » — ru.wikisource (révision 3905927)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-c8da59",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Шутник покойник: пошутил да и помер.",
+   "text_witness": "Шутник покойник: пошутил да и помер.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le plaisantin est un défunt : il a plaisanté, puis il est mort.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Смех — Шутка — Веселье »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Смех — Шутка — Веселье » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Смех — Шутка — Веселье » — ru.wikisource (révision 2239270)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "DARK",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-c8da59",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Нет лучше шутки, как над собою.",
+   "text_witness": "Нет лучше шутки, как над собою.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Il n’est meilleure plaisanterie que celle qu’on fait sur soi-même.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Смех — Шутка — Веселье »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Смех — Шутка — Веселье » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Смех — Шутка — Веселье » — ru.wikisource (révision 2239270)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-c8da59",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Мыши кота погребают.",
+   "text_witness": "Мыши кота погребают.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Les souris enterrent le chat.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Смех — Шутка — Веселье »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Смех — Шутка — Веселье » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Смех — Шутка — Веселье » — ru.wikisource (révision 2239270)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-46c6f3",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Хвастать — не косить, спина не болит.",
+   "text_witness": "Хвастать — не косить, спина не болит.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Se vanter, ce n’est pas faucher : le dos ne fait pas mal.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Похвала — Похвальба »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Похвала — Похвальба » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Похвала — Похвальба » — ru.wikisource (révision 2239242)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-46c6f3",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Высоко летаешь, да низко садишься.",
+   "text_witness": "Высоко летаешь, да низко садишься.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Tu voles haut, mais tu te poses bas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Похвала — Похвальба »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Похвала — Похвальба » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Похвала — Похвальба » — ru.wikisource (révision 2239242)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-46c6f3",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Три дня не евши, да в зубах ковыряет.",
+   "text_witness": "Три дня не евши, да в зубах ковыряет.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Trois jours sans manger, et il se cure les dents.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Похвала — Похвальба »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Похвала — Похвальба » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Похвала — Похвальба » — ru.wikisource (révision 2239242)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-c1bf5e",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Не солгать, так и не продать.",
+   "text_witness": "Не солгать, так и не продать.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Qui ne ment pas ne vend pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Торговля »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Торговля » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Торговля » — ru.wikisource (révision 3541907)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-c1bf5e",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Нужда цены не ждет.",
+   "text_witness": "Нужда цены не ждет.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le besoin n’attend pas le bon prix.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Торговля »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Торговля » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Торговля » — ru.wikisource (révision 3541907)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-c1bf5e",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Купил, не купил, а поторговаться можно.",
+   "text_witness": "Купил, не купил, а поторговаться можно.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Qu’on achète ou non, on peut toujours marchander.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Торговля »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Торговля » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Торговля » — ru.wikisource (révision 3541907)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-f4daf2",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Бог дал два уха, а один язык.",
+   "text_witness": "Бог дал два уха, а один язык.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Dieu a donné deux oreilles, mais une seule langue.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Язык — Речь »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Язык — Речь » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Язык — Речь » — ru.wikisource (révision 2239298)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-f4daf2",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Много говорено, да мало сказано.",
+   "text_witness": "Много говорено, да мало сказано.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Beaucoup a été parlé, mais peu a été dit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Язык — Речь »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Язык — Речь » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Язык — Речь » — ru.wikisource (révision 2239298)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-f4daf2",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Петь хорошо вместе, а говорить порознь.",
+   "text_witness": "Петь хорошо вместе, а говорить порознь.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Il est bon de chanter ensemble, mais de parler chacun son tour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Язык — Речь »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Язык — Речь » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Язык — Речь » — ru.wikisource (révision 2239298)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-ec34a5",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Не годы, а горе старит.",
+   "text_witness": "Не годы, а горе старит.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Ce ne sont pas les années, c’est le chagrin qui vieillit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Молодость — Старость »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Молодость — Старость » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Молодость — Старость » — ru.wikisource (révision 2239192)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-ec34a5",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Седина в бороду — ум в голову.",
+   "text_witness": "Седина в бороду — ум в голову.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le gris dans la barbe, la raison dans la tête.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Молодость — Старость »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Молодость — Старость » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Молодость — Старость » — ru.wikisource (révision 2239192)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-ec34a5",
+   "locator": "Vladimir Dal, « Пословицы русского народа » (1862), section  | Старый конь борозды не портит.",
+   "text_witness": "Старый конь борозды не портит.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Le vieux cheval ne gâte pas le sillon.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe russe recueilli par Vladimir Dal, « Пословицы русского народа », section « Молодость — Старость »",
+    "year": 1862,
+    "medium": "proverbe"
+   },
+   "context_fr": "Section thématique « Молодость — Старость » du recueil de Dal.",
+   "reference": "Vladimir Dal, « Пословицы русского народа » (1862), section « Молодость — Старость » — ru.wikisource (révision 2239192)",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource consultée (orthographe modernisée), fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-64130-pg64130-txt-add356",
+   "locator": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — P | Aux grans pescheurs eschapent les anguillez.",
+   "text_witness": "Aux grans pescheurs eschapent les anguillez.",
+   "witness_language": "frm",
+   "original_language": "frm",
+   "witness_is_original": true,
+   "translation_fr": "Aux grands pêcheurs échappent les anguilles.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Les proverbes communs (Jean de La Véprie)",
+    "year": 1495,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — Project Gutenberg n° 64130",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Moyen français ; graphie de l’édition. Traduction française moderne de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-64130-pg64130-txt-add356",
+   "locator": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — P | Besoing fait vielle trotter.",
+   "text_witness": "Besoing fait vielle trotter.",
+   "witness_language": "frm",
+   "original_language": "frm",
+   "witness_is_original": true,
+   "translation_fr": "Besoin fait trotter la vieille.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Les proverbes communs (Jean de La Véprie)",
+    "year": 1495,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — Project Gutenberg n° 64130",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Moyen français ; graphie de l’édition. Traduction française moderne de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-64130-pg64130-txt-add356",
+   "locator": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — P | Beaulté sans bonté ne vault riens.",
+   "text_witness": "Beaulté sans bonté ne vault riens.",
+   "witness_language": "frm",
+   "original_language": "frm",
+   "witness_is_original": true,
+   "translation_fr": "Beauté sans bonté ne vaut rien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Les proverbes communs (Jean de La Véprie)",
+    "year": 1495,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — Project Gutenberg n° 64130",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Moyen français ; graphie de l’édition. Traduction française moderne de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-64130-pg64130-txt-add356",
+   "locator": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — P | Belle chiere vault ung mets.",
+   "text_witness": "Belle chiere vault ung mets.",
+   "witness_language": "frm",
+   "original_language": "frm",
+   "witness_is_original": true,
+   "translation_fr": "Bon accueil vaut un plat.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Les proverbes communs (Jean de La Véprie)",
+    "year": 1495,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — Project Gutenberg n° 64130",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Moyen français ; graphie de l’édition. Traduction française moderne de travail Grok Bot 2, non officielle.",
+    "« Chiere » : visage, accueil.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-54248-pg54248-txt-2adaf9",
+   "locator": "Artur Landsberger (éd.), « Jüdische Sprichwörter » (Leipzig, | Wer ertrinken soll, ertrinkt in einem Löffel Wasse",
+   "text_witness": "Wer ertrinken soll, ertrinkt in einem Löffel Wasser.",
+   "witness_language": "de",
+   "original_language": "yi",
+   "witness_is_original": false,
+   "translation_fr": "Qui doit se noyer se noie dans une cuillerée d’eau.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe yiddish, version allemande d’Artur Landsberger",
+    "year": 1912,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Artur Landsberger (éd.), « Jüdische Sprichwörter » (Leipzig, 1912) — Project Gutenberg n° 54248",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Témoin allemand d’un proverbe juif d’Europe de l’Est, langue d’origine présumée yiddish ; original yiddish non contrôlé.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "DARK",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-54248-pg54248-txt-2adaf9",
+   "locator": "Artur Landsberger (éd.), « Jüdische Sprichwörter » (Leipzig, | Frag' einen Feind um Rat, und mach es umgekehrt.",
+   "text_witness": "Frag' einen Feind um Rat, und mach es umgekehrt.",
+   "witness_language": "de",
+   "original_language": "yi",
+   "witness_is_original": false,
+   "translation_fr": "Demande conseil à un ennemi, et fais le contraire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe yiddish, version allemande d’Artur Landsberger",
+    "year": 1912,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Artur Landsberger (éd.), « Jüdische Sprichwörter » (Leipzig, 1912) — Project Gutenberg n° 54248",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Langue d’origine présumée yiddish ; original non contrôlé.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-54248-pg54248-txt-2adaf9",
+   "locator": "Artur Landsberger (éd.), « Jüdische Sprichwörter » (Leipzig, | Iß dich satt, bevor du Kinder kriegst.",
+   "text_witness": "Iß dich satt, bevor du Kinder kriegst.",
+   "witness_language": "de",
+   "original_language": "yi",
+   "witness_is_original": false,
+   "translation_fr": "Mange à ta faim avant d’avoir des enfants.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe yiddish, version allemande d’Artur Landsberger",
+    "year": 1912,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Artur Landsberger (éd.), « Jüdische Sprichwörter » (Leipzig, 1912) — Project Gutenberg n° 54248",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Langue d’origine présumée yiddish ; original non contrôlé.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-48070-pg48070-txt-1f82f6",
+   "locator": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gê | Il vino non ha timone.",
+   "text_witness": "Il vino non ha timone.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Le vin n’a pas de gouvernail.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe marin italien recueilli par Emanuele Celesia",
+    "year": 1884,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gênes, 1884) — Project Gutenberg n° 48070",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-48070-pg48070-txt-1f82f6",
+   "locator": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gê | E’ darebbe fondo a una nave di sughero.",
+   "text_witness": "E’ darebbe fondo a una nave di sughero.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Il ferait couler un navire de liège.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe marin italien recueilli par Emanuele Celesia",
+    "year": 1884,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gênes, 1884) — Project Gutenberg n° 48070",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-48070-pg48070-txt-1f82f6",
+   "locator": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gê | Tempesta senz’acqua.",
+   "text_witness": "Tempesta senz’acqua.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Tempête sans eau.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Locution marine italienne recueillie par Emanuele Celesia",
+    "year": 1884,
+    "medium": "proverbe"
+   },
+   "context_fr": "Celesia : « Si dice di coloro che mangiano senza bere » (se dit de ceux qui mangent sans boire).",
+   "reference": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gênes, 1884) — Project Gutenberg n° 48070",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-48070-pg48070-txt-1f82f6",
+   "locator": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gê | Andare colla vela a mezz’arbore.",
+   "text_witness": "Andare colla vela a mezz’arbore.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Aller la voile à mi-mât.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Locution marine italienne recueillie par Emanuele Celesia",
+    "year": 1884,
+    "medium": "proverbe"
+   },
+   "context_fr": "Celesia : se dit de qui se contente du médiocre.",
+   "reference": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gênes, 1884) — Project Gutenberg n° 48070",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-63380-pg63380-txt-ee2b45",
+   "locator": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour | No hay mejor espejo que el amigo viejo.",
+   "text_witness": "No hay mejor espejo que el amigo viejo.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Il n'y a pas de plus fidèle miroir qu'un vieil ami.",
+   "translation_by": "P.-M. Quitard — traduction publiée dans l’ouvrage (1861)",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe espagnol cité par Quitard",
+    "year": 1861,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour et le mariage » (1861) — Project Gutenberg n° 63380",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française attestée, imprimée dans l’ouvrage source (pas une traduction Grok Bot 2)."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-63380-pg63380-txt-ee2b45",
+   "locator": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour | Freundes Stimme, Gottes Stimme.",
+   "text_witness": "Freundes Stimme, Gottes Stimme.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Conseil d'ami, conseil de Dieu.",
+   "translation_by": "P.-M. Quitard — traduction publiée dans l’ouvrage (1861)",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe allemand cité par Quitard",
+    "year": 1861,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour et le mariage » (1861) — Project Gutenberg n° 63380",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française attestée, imprimée dans l’ouvrage source (pas une traduction Grok Bot 2)."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-63380-pg63380-txt-ee2b45",
+   "locator": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour | Cad' amic que s'y found demoro tout en crasso.",
+   "text_witness": "Cad' amic que s'y found demoro tout en crasso.",
+   "witness_language": "oc",
+   "original_language": "oc",
+   "witness_is_original": true,
+   "translation_fr": "Chaque ami qui s'y fond demeure tout en crasse.",
+   "translation_by": "P.-M. Quitard — traduction publiée dans l’ouvrage (1861)",
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Vers proverbial en patois aveyronnais cité par Quitard",
+    "year": 1861,
+    "medium": "proverbe"
+   },
+   "context_fr": "À propos des amitiés éprouvées comme au creuset.",
+   "reference": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour et le mariage » (1861) — Project Gutenberg n° 63380",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Traduction française attestée, imprimée dans l’ouvrage source (pas une traduction Grok Bot 2)."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-63380-pg63380-txt-ee2b45",
+   "locator": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour | Pluralité d'amis, nullité d'amis.",
+   "text_witness": "Pluralité d'amis, nullité d'amis.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Proverbe français cité par Quitard",
+    "year": 1861,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour et le mariage » (1861) — Project Gutenberg n° 63380",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-51631-pg51631-txt-56c0b9",
+   "locator": "P.-M. Quitard, « Dictionnaire étymologique, historique et an | Avaleur de charrettes ferrées.",
+   "text_witness": "Avaleur de charrettes ferrées.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Locution proverbiale expliquée par Quitard",
+    "year": 1842,
+    "medium": "proverbe"
+   },
+   "context_fr": "Se dit d’un fanfaron.",
+   "reference": "P.-M. Quitard, « Dictionnaire étymologique, historique et anecdotique des proverbes » (1842) — Project Gutenberg n° 51631",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-51631-pg51631-txt-56c0b9",
+   "locator": "P.-M. Quitard, « Dictionnaire étymologique, historique et an | Au bout du fossé la culbute.",
+   "text_witness": "Au bout du fossé la culbute.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Locution proverbiale expliquée par Quitard",
+    "year": 1842,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "P.-M. Quitard, « Dictionnaire étymologique, historique et anecdotique des proverbes » (1842) — Project Gutenberg n° 51631",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "DARK",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-51631-pg51631-txt-56c0b9",
+   "locator": "P.-M. Quitard, « Dictionnaire étymologique, historique et an | La glose d’Orléans est pire que le texte.",
+   "text_witness": "La glose d’Orléans est pire que le texte.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Locution proverbiale expliquée par Quitard",
+    "year": 1842,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "P.-M. Quitard, « Dictionnaire étymologique, historique et anecdotique des proverbes » (1842) — Project Gutenberg n° 51631",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-gutenberg-org-cache-epub-51631-pg51631-txt-56c0b9",
+   "locator": "P.-M. Quitard, « Dictionnaire étymologique, historique et an | Devenir d’évêque meunier.",
+   "text_witness": "Devenir d’évêque meunier.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": null,
+   "character": null,
+   "work": {
+    "title": "Locution proverbiale expliquée par Quitard",
+    "year": 1842,
+    "medium": "proverbe"
+   },
+   "context_fr": "",
+   "reference": "P.-M. Quitard, « Dictionnaire étymologique, historique et anecdotique des proverbes » (1842) — Project Gutenberg n° 51631",
+   "kind": "proverb",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Project Gutenberg d’une édition imprimée ; fac-similé non contrôlé. Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "PROVERBE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

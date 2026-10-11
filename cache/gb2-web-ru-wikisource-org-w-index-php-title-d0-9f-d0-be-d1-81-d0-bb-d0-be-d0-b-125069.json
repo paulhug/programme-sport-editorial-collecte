@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-125069",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A3%D1%87%D0%B5%D0%BD%D1%8C%D0%B5%20%E2%80%94%20%D0%9D%D0%B0%D1%83%D0%BA%D0%B0&oldid=3905927",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Ученье — Наука » — ru.wikisource (révision 3905927)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:04Z",
+    "revision": "oldid 3905927",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a3b35447ce2f67893611887c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3b35447ce2f67893611887c/text_witness",
+      "excerpt_sha256": "72c2bf13aa541e8e52af05cf832de6b4ee914d3cad1d830e04883701850b1f6c"
+    },
+    {
+      "candidate_id": "w2-81d43cf38fe094ed4ba1cba9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-81d43cf38fe094ed4ba1cba9/text_witness",
+      "excerpt_sha256": "5d1584f56d907bf7025a2e5220f90624183857b0f3f54d973c329f8e819d977e"
+    },
+    {
+      "candidate_id": "w2-7da66953b8fc9cc8b951f269",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7da66953b8fc9cc8b951f269/text_witness",
+      "excerpt_sha256": "d76a92ec611e7dc0b916a1be6674b1d8322b38824ac3aca553390cc4bf894ebb"
+    }
+  ]
+}

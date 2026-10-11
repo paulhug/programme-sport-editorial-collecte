@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-gutenberg-org-cache-epub-54248-pg54248-txt-2adaf9",
+    "url": "https://www.gutenberg.org/cache/epub/54248/pg54248.txt",
+    "title": "Artur Landsberger (éd.), « Jüdische Sprichwörter » (Leipzig, 1912) — Project Gutenberg n° 54248",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:18Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Édition de 1912 ; Landsberger mort en 1933 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d0897fb199e1ca23dac48f0e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0897fb199e1ca23dac48f0e/text_witness",
+      "excerpt_sha256": "ebf9be6ec088804e2ed94917e26262096dd922dcb5513fc815729610b4e167a5"
+    },
+    {
+      "candidate_id": "w2-270f33591320f828b70e6884",
+      "excerpt_pointer": "data/candidates.jsonl#w2-270f33591320f828b70e6884/text_witness",
+      "excerpt_sha256": "7e23ca0c03fc156f7f1024a6e8927030777cf9d4500494535777ae565418cf3f"
+    },
+    {
+      "candidate_id": "w2-6da2e247cfbdca0e8d2f5af8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6da2e247cfbdca0e8d2f5af8/text_witness",
+      "excerpt_sha256": "aab8558aa390616658d15b7c6db27c7a2e636db6f1d1b19d8f31450a87cd7e10"
+    }
+  ]
+}

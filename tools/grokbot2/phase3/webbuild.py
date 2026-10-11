@@ -11,7 +11,7 @@ def fetch(url):
             subprocess.run(["curl","-sL","-A","Mozilla/5.0 (X11; Linux x86_64)","-o",p,url]); f=p[:-4]+".txt"; subprocess.run(["pdftotext",p,f])
         t=" ".join(open(f,errors="ignore").read().replace("\u00a0"," ").split()); CACHE[url]=t; return t
     if url.endswith(".txt"):
-        t=" ".join(raw.replace("\u00a0"," ").split()); CACHE[url]=t; return t
+        t=" ".join(raw.replace("\u00a0"," ").replace("_"," ").split()); CACHE[url]=t; return t
     raw=re.sub(r"<(script|style)[^>]*>.*?</\1>"," ",raw,flags=re.S|re.I)
     t=html.unescape(re.sub(r"<[^>]+>"," ",raw)); t=" ".join(t.replace("\u00a0"," ").split()); CACHE[url]=t; return t
 def find(text,q):

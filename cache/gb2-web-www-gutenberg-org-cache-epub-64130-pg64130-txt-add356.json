@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-www-gutenberg-org-cache-epub-64130-pg64130-txt-add356",
+    "url": "https://www.gutenberg.org/cache/epub/64130/pg64130.txt",
+    "title": "Jean de La Véprie, « Les proverbes communs » (vers 1495) — Project Gutenberg n° 64130",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:18Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Recueil de la fin du XVe siècle, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ab0e736845e9718fb88a99f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab0e736845e9718fb88a99f5/text_witness",
+      "excerpt_sha256": "5c557838fe0210c0a85248ccfeb42fb6631376afa3814c53089b8737476f8eae"
+    },
+    {
+      "candidate_id": "w2-b10daad11bdc46adf3016443",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b10daad11bdc46adf3016443/text_witness",
+      "excerpt_sha256": "c58c42561128e7d12c5d621eae3cf021ffcd112a6aee97a90bdc23eab1b3417b"
+    },
+    {
+      "candidate_id": "w2-8837d0de1bf4d2f1f1024c2c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8837d0de1bf4d2f1f1024c2c/text_witness",
+      "excerpt_sha256": "cbad4518b0ca3ba325691e12831c5348dc145dfa06b7eaf867bddbddfc7a341b"
+    },
+    {
+      "candidate_id": "w2-d30b93d3a2c15d7e8d7edec0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d30b93d3a2c15d7e8d7edec0/text_witness",
+      "excerpt_sha256": "3d882807a8b1a39a0a7df2db989b12fc42d4fdf564fc0083cbc51af33220b81f"
+    }
+  ]
+}

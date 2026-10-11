@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-www-gutenberg-org-cache-epub-63380-pg63380-txt-ee2b45",
+    "url": "https://www.gutenberg.org/cache/epub/63380/pg63380.txt",
+    "title": "P.-M. Quitard, « Proverbes sur les femmes, l’amitié, l’amour et le mariage » (1861) — Project Gutenberg n° 63380",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:18Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Ouvrage de 1861, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3248bbd636bb700d579cc1e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3248bbd636bb700d579cc1e/text_witness",
+      "excerpt_sha256": "af696f08cf71727f3ca5f5bfa13b463a82aece37ccabd36ffdba5e7f8c3126e1"
+    },
+    {
+      "candidate_id": "w2-743d2928f50f9da9c4516480",
+      "excerpt_pointer": "data/candidates.jsonl#w2-743d2928f50f9da9c4516480/text_witness",
+      "excerpt_sha256": "ca7f094040277b5bf58b8cbd262e2feeecefbff5efec694067d5d8249e0de3b0"
+    },
+    {
+      "candidate_id": "w2-001b2d4a606d000b9426c282",
+      "excerpt_pointer": "data/candidates.jsonl#w2-001b2d4a606d000b9426c282/text_witness",
+      "excerpt_sha256": "32d9ee4b0c67e0fe63f2bb7ef0258f1c1560c09c489633a51d859bc0db7bf826"
+    },
+    {
+      "candidate_id": "w2-67546cd2801a78b803fc2f1e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67546cd2801a78b803fc2f1e/text_witness",
+      "excerpt_sha256": "27147dfb178017d4005b0515093f13446d60a456c15571055c2057633f296841"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-7e18f0",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D1%87%D0%B0%D1%81%D1%82%D1%8C%D0%B5%20%E2%80%94%20%D0%A3%D0%B4%D0%B0%D1%87%D0%B0&oldid=2239157",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Счастье — Удача » — ru.wikisource (révision 2239157)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:04Z",
+    "revision": "oldid 2239157",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-708644d4940a6b778bd5b8f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-708644d4940a6b778bd5b8f4/text_witness",
+      "excerpt_sha256": "b89f5b517421430854a7b424590b649ab69b45471c6c3add0ea15146341e2647"
+    },
+    {
+      "candidate_id": "w2-d2e649d1999ccac597710d7a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2e649d1999ccac597710d7a/text_witness",
+      "excerpt_sha256": "b652ef170c3f79ac021eab6bca8b1ed335b587f2151f6185d699f425b59e5c0e"
+    },
+    {
+      "candidate_id": "w2-214b2ce9639fa4ef2f2ed820",
+      "excerpt_pointer": "data/candidates.jsonl#w2-214b2ce9639fa4ef2f2ed820/text_witness",
+      "excerpt_sha256": "58fa0ae0fb746b4f1631b5b6fa73b7ae0032cc51e021e080829b5ed184623418"
+    }
+  ]
+}

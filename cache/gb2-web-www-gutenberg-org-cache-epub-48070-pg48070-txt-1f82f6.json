@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "gb2-web-www-gutenberg-org-cache-epub-48070-pg48070-txt-1f82f6",
+    "url": "https://www.gutenberg.org/cache/epub/48070/pg48070.txt",
+    "title": "Emanuele Celesia, « Linguaggio e proverbi marinareschi » (Gênes, 1884) — Project Gutenberg n° 48070",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:18Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Ouvrage de 1884, domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b24c8091003fb9e052f0a996",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b24c8091003fb9e052f0a996/text_witness",
+      "excerpt_sha256": "c81be9f3be8c486f5e9232ba2a1b19e2fb09a4b49bd5280852a062c9d2428f49"
+    },
+    {
+      "candidate_id": "w2-083aeb03d522800aa44f110d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-083aeb03d522800aa44f110d/text_witness",
+      "excerpt_sha256": "2c00c0817e97c26de96e2d630870a1e1d70a1b95b4d72b19cf0ad530f7b45cc0"
+    },
+    {
+      "candidate_id": "w2-35e78acea6fe6b221ea5b34e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-35e78acea6fe6b221ea5b34e/text_witness",
+      "excerpt_sha256": "c1a4649b64e3e8195054f5a913e33b45a5d4d813b4358f8f5dabd59b17ddfaf3"
+    },
+    {
+      "candidate_id": "w2-056c14a126bd7318d7724da3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-056c14a126bd7318d7724da3/text_witness",
+      "excerpt_sha256": "2c82daa48aba889092161657cad5e97691cffbd49ed947d8d712d14e279f9a79"
+    }
+  ]
+}

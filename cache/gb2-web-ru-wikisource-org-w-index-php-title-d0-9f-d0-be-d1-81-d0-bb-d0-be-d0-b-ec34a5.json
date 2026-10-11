@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-ec34a5",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9C%D0%BE%D0%BB%D0%BE%D0%B4%D0%BE%D1%81%D1%82%D1%8C%20%E2%80%94%20%D0%A1%D1%82%D0%B0%D1%80%D0%BE%D1%81%D1%82%D1%8C&oldid=2239192",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Молодость — Старость » — ru.wikisource (révision 2239192)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:04Z",
+    "revision": "oldid 2239192",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-73a8955f234aab97c7ef6b85",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73a8955f234aab97c7ef6b85/text_witness",
+      "excerpt_sha256": "3bb5d45dc861d9d8c5e613ac1158685ad29789614db408f4888e5bd42de3e471"
+    },
+    {
+      "candidate_id": "w2-4072e83312c60ab059cdf441",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4072e83312c60ab059cdf441/text_witness",
+      "excerpt_sha256": "6002be42aa04b97feca66d3b05a380d52c46defad2289ffccacf898e1debfd86"
+    },
+    {
+      "candidate_id": "w2-3e8acab19e4189a68cb3a7ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3e8acab19e4189a68cb3a7ed/text_witness",
+      "excerpt_sha256": "8e33b5acc0c44e09445968451cebc68b5f93f5eceb76c606c571add7cedfb93b"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d0-be-d1-81-d0-bb-d0-be-d0-b-b63280",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0%20%E2%80%94%20%D0%9F%D1%80%D0%B0%D0%B7%D0%B4%D0%BD%D0%BE%D1%81%D1%82%D1%8C&oldid=2239254",
+    "title": "Vladimir Dal, « Пословицы русского народа » (1862), section « Работа — Праздность » — ru.wikisource (révision 2239254)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:36:04Z",
+    "revision": "oldid 2239254",
+    "rights": "Recueil publié en 1862 ; Dal mort en 1872 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9021"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f3cfa8eb9951a7c2c901d8f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f3cfa8eb9951a7c2c901d8f/text_witness",
+      "excerpt_sha256": "58b2b556d249a1bbef2d03359301acf5a2410e1ec3105eb015b3824d95efaac2"
+    },
+    {
+      "candidate_id": "w2-074b7e16cbfb33a72fc91b5c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-074b7e16cbfb33a72fc91b5c/text_witness",
+      "excerpt_sha256": "4fd20297af1aacb84fe5de0f84fc68fc6eac495f9cfa59acb4964e20c8d676e7"
+    },
+    {
+      "candidate_id": "w2-4155a84ce5372b8f08d1c40a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4155a84ce5372b8f08d1c40a/text_witness",
+      "excerpt_sha256": "826592c2278bcaec19d7428bb5e953634ebc83b4d269a3af7bf3a4baa60341eb"
+    }
+  ]
+}
