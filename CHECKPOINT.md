@@ -173,6 +173,9 @@ Lot 800 : *Le Petit Prince*, livre, 2 citations, 17 mots, 0 rejet. Antoine de Sa
 
 Lot 801 : *Watchmen*, bande dessinée, 3 citations, 19 mots, 0 rejet. Alan Moore, dessins de Dave Gibbons, 1986-87. Adrian Veidt : « I did it thirty-five minutes ago. » Rorschach : « No. Not even in the face of Armageddon. » Ozymandias : « We can save this world. » « Never compromise » est en italique, non repris. La phrase de Doctor Manhattan sur la vie (12 mots) ne tenait plus. *The Sopranos* n'a pas répondu. Traductions de travail. `verify` : 3 199. Tests : 18, OK. Prochain lot : 802.
 
+Lot 802 : *Good Will Hunting*, 4 citations, 23 mots, 0 rejet. Ben Affleck et Matt Damon. Morgan O’Mally : « My boy's wicked smart. » Sean : « Do you have a soul mate? » Will : « Why shouldn't I work for the N.S.A.? » et « I gotta see about a girl. » Cette dernière est rapportée par Chuckie. Déjà à l'index : « It's not your fault. » (`will-hunting-pas-ta-faute`). Sur *Iron Man*, « I am Iron Man. » n'apparaît que dans la bouche de Fury, non repris. *No Country for Old Men* n'a pas de répliques. Traductions de travail. `verify` : 3 203. Tests : 18, OK. Prochain lot : 803.
+
+
 
 
 

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-goodwill-3956346",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3956346",
+    "title": "Good Will Hunting",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T01:25:00Z",
+    "revision": "oldid 3956346",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot802"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2838e975c97ba9612ab85b01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2838e975c97ba9612ab85b01/text_witness",
+      "excerpt_sha256": "d51ca97dc357ea1810a038de4840559468331421d7807d2fe19b014475a95e23"
+    },
+    {
+      "candidate_id": "w2-2483dcc7c5eb807d62a97649",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2483dcc7c5eb807d62a97649/text_witness",
+      "excerpt_sha256": "436fb35617dac8bbf0677cd8a3cbaa282c96009ec330ba7f2dde28025a4ac858"
+    },
+    {
+      "candidate_id": "w2-8ade3711efd45dd550778d9c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ade3711efd45dd550778d9c/text_witness",
+      "excerpt_sha256": "25b8dfba98e96d4e2b39df85f706a42ce9ac5839c46a0e9bf0fbd10e259819b4"
+    },
+    {
+      "candidate_id": "w2-d5b5de933b31b229d436b3d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d5b5de933b31b229d436b3d2/text_witness",
+      "excerpt_sha256": "232f92a4a8e2250097ab052b29538d123c72cbf4b8ea6069009477aeb03ade69"
+    }
+  ]
+}
