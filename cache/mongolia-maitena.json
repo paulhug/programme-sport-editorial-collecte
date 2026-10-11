@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "mongolia-maitena",
+    "url": "https://www.revistamongolia.com/node/3536",
+    "title": "Maitena — entretien avec Elisa McCausland, Mongolia",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:42:40.937329Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn885view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e043bffc2fbc4ad917d69e9d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e043bffc2fbc4ad917d69e9d/text_witness",
+      "excerpt_sha256": "a93a1138f2400e3be1b3ba7f3f7799907ae1c4c86aedb9f33e46b0ebbafe9171"
+    },
+    {
+      "candidate_id": "w2-77cee68f608e880d16c7330a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-77cee68f608e880d16c7330a/text_witness",
+      "excerpt_sha256": "f85ffae126584b27d592ec8d3f194530d17ea3be48c5c36a6626e26754fbdc6d"
+    }
+  ]
+}

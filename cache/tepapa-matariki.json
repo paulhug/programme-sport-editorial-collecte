@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "tepapa-matariki",
+    "url": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/matariki-maori-new-year/what-and-who-matariki/stars-matariki",
+    "title": "Ngā whetū o Matariki — Te Papa, texte Rangi Matamua",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:43:19.525543Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn886view1",
+    "note": "Texte dérivé du livre Matariki: The Star of the Year de Rangi Matamua, reproduit par Te Papa avec permission de Huia Publishers. Cette permission n’est pas transférée à la collecte."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-863d7a33d71c02149f45e53b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-863d7a33d71c02149f45e53b/text_witness",
+      "excerpt_sha256": "a9f9ffa3fea1d60696d52d6e3f64d2c87f7421a978a7854e3452a1a2993a405f"
+    },
+    {
+      "candidate_id": "w2-48dcec023a6391b43ceead2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-48dcec023a6391b43ceead2a/text_witness",
+      "excerpt_sha256": "2a674e35579400c510b4b4fff3039ddee5f073fa3d87947d2261f8e5721935ef"
+    },
+    {
+      "candidate_id": "w2-d612268411bb7dc2207db5e6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d612268411bb7dc2207db5e6/text_witness",
+      "excerpt_sha256": "2b48becd651293b945fbcb0ecc243f6006a9a7f930e39f0e4084371c0f34d602"
+    },
+    {
+      "candidate_id": "w2-8b3eadcefcb6cd77eabc2dda",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8b3eadcefcb6cd77eabc2dda/text_witness",
+      "excerpt_sha256": "4d0d74b909c4a0d3fe399457e7f649ced39a1ebe0b079056bdf5203169963d1b"
+    }
+  ]
+}

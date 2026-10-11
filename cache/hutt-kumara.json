@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "hutt-kumara",
+    "url": "https://www.huttcity.govt.nz/people-and-communities/news/2024/success-for-hutt-city-council-at-the-kumara-awards",
+    "title": "Kūmara Awards — Hutt City Council",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:43:19.525521Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn886view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-331ba38972accd86e1b4f1cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-331ba38972accd86e1b4f1cb/text_witness",
+      "excerpt_sha256": "64b06323d1ca9f32eef8c0bd85fcb90ce074679135b1677c24728d13a6f3ffbb"
+    }
+  ]
+}

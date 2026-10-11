@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "tepapa-taiao",
+    "url": "https://blog.tepapa.govt.nz/2024/11/21/maori-ways-of-knowing-arent-always-best-supported-by-pakeha-ways-of-being/",
+    "title": "Māori ways of knowing — Mero Rokx et Sarah Hopkinson, Te Papa",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:43:19.525556Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn886view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-22001c47c6f77138d0292351",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22001c47c6f77138d0292351/text_witness",
+      "excerpt_sha256": "1f3a204f54d86784d80279092cebba51e0462622864a2aeb6b2e14651ec343a6"
+    },
+    {
+      "candidate_id": "w2-dfbaed30481d1eab7157c18d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dfbaed30481d1eab7157c18d/text_witness",
+      "excerpt_sha256": "5696b713ee09a81c3f24c822cfc4fe1ab5791c417816d410ce6c43f1f81d5bb1"
+    }
+  ]
+}

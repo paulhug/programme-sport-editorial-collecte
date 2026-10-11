@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-broken-sword",
+    "url": "https://en.wikiquote.org/wiki/Broken_Sword",
+    "title": "Broken Sword — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:45:18.388735Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn897view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4597b989652fe1b776f4f25c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4597b989652fe1b776f4f25c/text_witness",
+      "excerpt_sha256": "600d8280cf018254a8514eba8ebc64f186f39f5981217329ed3f0873fcf5b9d2"
+    }
+  ]
+}

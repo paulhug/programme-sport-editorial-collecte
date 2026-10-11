@@ -8865,5 +8865,91 @@
     "quote_budget_words": 25,
     "retrieval_ref": "turn882view0",
     "note": "Adaptation déclarée du recueil Kaakook. Quelques incohérences visibles sur d’autres passages (droit aliénable/inaliénable et locuteurs) : aucune de ces lignes n’est ingérée ; attribution des extraits conservés reste secondaire."
+  },
+  {
+    "id": "mongolia-maitena",
+    "url": "https://www.revistamongolia.com/node/3536",
+    "title": "Maitena — entretien avec Elisa McCausland, Mongolia",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:42:40.937329Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn885view0"
+  },
+  {
+    "id": "hutt-kumara",
+    "url": "https://www.huttcity.govt.nz/people-and-communities/news/2024/success-for-hutt-city-council-at-the-kumara-awards",
+    "title": "Kūmara Awards — Hutt City Council",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:43:19.525521Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn886view0"
+  },
+  {
+    "id": "tepapa-matariki",
+    "url": "https://www.tepapa.govt.nz/digital-museum/explore-digital-museum/matariki-maori-new-year/what-and-who-matariki/stars-matariki",
+    "title": "Ngā whetū o Matariki — Te Papa, texte Rangi Matamua",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:43:19.525543Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn886view1",
+    "note": "Texte dérivé du livre Matariki: The Star of the Year de Rangi Matamua, reproduit par Te Papa avec permission de Huia Publishers. Cette permission n’est pas transférée à la collecte."
+  },
+  {
+    "id": "tepapa-taiao",
+    "url": "https://blog.tepapa.govt.nz/2024/11/21/maori-ways-of-knowing-arent-always-best-supported-by-pakeha-ways-of-being/",
+    "title": "Māori ways of knowing — Mero Rokx et Sarah Hopkinson, Te Papa",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:43:19.525556Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn886view2"
+  },
+  {
+    "id": "wq-telephone2",
+    "url": "https://fr.wikiquote.org/wiki/Le_t%C3%A9l%C3%A9phone_sonne_toujours_deux_fois_%21%21",
+    "title": "Le téléphone sonne toujours deux fois !! — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:43:47.335218Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn888view0"
+  },
+  {
+    "id": "terra-donaflor",
+    "url": "https://www.terra.com.br/diversao/infograficos/jorge-amado-centenario/pdf/dona-flor-e-seus-dois-maridos.pdf",
+    "title": "Dona Flor e seus dois maridos — PDF éditorial, Companhia das Letras, hébergé par Terra",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:44:35.950314Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn892view0",
+    "note": "Édition Companhia das Letras 2008, 2e réimpression 2012, ISBN 978-85-359-1170-1. Colophon p.6 du volume/P7 PDF ; pages 8, 73 et 74 du volume consultées en texte. Notice éditeur https://www.companhiadasletras.com.br/9788535911701-dona-flor-e-seus-dois-maridos-2712/p consultée turn891view0 L12–18 : auteur et première publication 1966. Seuls les fragments courts sont conservés, pas le PDF intégral."
+  },
+  {
+    "id": "wq-broken-sword",
+    "url": "https://en.wikiquote.org/wiki/Broken_Sword",
+    "title": "Broken Sword — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:45:18.388735Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn897view0"
   }
 ]

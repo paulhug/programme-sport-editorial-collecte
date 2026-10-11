@@ -5156,5 +5156,56 @@
       "dbc12aa1e92f9e18fea704135ca22169e803adfa28fafd3980fa22fd0b4a23c5",
       "9a54f06c34ec7337ea75a75438f28e7807dd14a5e8730f32dcacb9540b30a75b"
     ]
+  },
+  "mongolia-maitena": {
+    "quoted_words": 19,
+    "processed": [
+      "0a11bbda077d72fb533e5c1c9e47f9c95e195b9d0b285ef84a04e8a32f096850",
+      "1c7141fd0b9cfcee4971feb87dd957b8af1d99711807d50bf6acda73753e4098"
+    ]
+  },
+  "hutt-kumara": {
+    "quoted_words": 9,
+    "processed": [
+      "a644e399ffc6577c72d44633b8fbe93e2c922367db2146852b8642daf649ff48"
+    ]
+  },
+  "tepapa-matariki": {
+    "quoted_words": 22,
+    "processed": [
+      "f79f748796571e83aca3df5c7f9965c3c9d68e51b52dac49e3cf6b01da0c256e",
+      "1e79dc8d1015b72e301af5975106af7820bd20b0de11b80efa32087b29e327c7",
+      "4e221fc75fda085af42d895c336a27e3501d2043584942b2c70e3844c3c273b5",
+      "a488d8141d0401e0f790e0806dfc7865f5268b93dd1e196381659493446020da"
+    ]
+  },
+  "tepapa-taiao": {
+    "quoted_words": 13,
+    "processed": [
+      "4fe2684293dfe0128b2212cdb6e5e44c7da24c114274f1549ae1eed83a2bb018",
+      "a0fd70ba0eae0ed6ae1b9913f24592d245a6c39a471db140f26ddcb2e55f19ff"
+    ]
+  },
+  "wq-telephone2": {
+    "quoted_words": 25,
+    "processed": [
+      "94e950e9e2763beff05ff1a4cf843e8f564c5c58924938e4b7c53d009ae0c263",
+      "41c70979cbc852fde817c725a3bf3d818dc04d22744f23246aafe248f61c8158",
+      "aede022647b2a389f3c590d2daee1eab4538498aa04def476d95f5c0881be7a7"
+    ]
+  },
+  "terra-donaflor": {
+    "quoted_words": 20,
+    "processed": [
+      "fdbcf056b21e067a3b7175710804f70501b05c895a3f1db15eab2aac0f2fa8fb",
+      "3676d052afab2c5c870a1b45eb8f27857f9bf00e10e5e5b25c774395726864aa",
+      "6d4e3d3a84c31485016a69e558830ab7367534288d5739a1355eab986007ae9c"
+    ]
+  },
+  "wq-broken-sword": {
+    "quoted_words": 22,
+    "processed": [
+      "c6320bbbd0fe36268b2ef9fb09f6158115127da1e988be78b5c7349bc4614b78"
+    ]
   }
 }

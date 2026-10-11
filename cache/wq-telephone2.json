@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-telephone2",
+    "url": "https://fr.wikiquote.org/wiki/Le_t%C3%A9l%C3%A9phone_sonne_toujours_deux_fois_%21%21",
+    "title": "Le téléphone sonne toujours deux fois !! — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:43:47.335218Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn888view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dd6e544e14721cc64fc0d273",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd6e544e14721cc64fc0d273/text_witness",
+      "excerpt_sha256": "855796f0a9b4f718941b8d53ea287c8527822f184eb6859d0f4a4c7653bab05b"
+    },
+    {
+      "candidate_id": "w2-dc8208e0c7cc26c3efea0522",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dc8208e0c7cc26c3efea0522/text_witness",
+      "excerpt_sha256": "92fa3b23de525a5b3d9168e001e9bb860905b003feab03fb279aa935906d6828"
+    },
+    {
+      "candidate_id": "w2-92524460263173d305660811",
+      "excerpt_pointer": "data/candidates.jsonl#w2-92524460263173d305660811/text_witness",
+      "excerpt_sha256": "9411eee00878e96246399b55d3828cc44d2038298df4adf5f6acf2164de2aacd"
+    }
+  ]
+}
