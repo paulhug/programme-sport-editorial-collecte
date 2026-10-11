@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T00:18:11.675563+00:00",
+  "checked_at": "2026-10-11T00:24:12.684443+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1097,
-  "new_candidates": 129,
+  "candidates": 1129,
+  "new_candidates": 161,
   "lots_added": [
     "160",
     "161",
@@ -26,17 +26,22 @@
     "177",
     "178",
     "179",
-    "180"
+    "180",
+    "181",
+    "182",
+    "183",
+    "184",
+    "185"
   ],
-  "next_lot": "181",
-  "opened_text_proofs": 1095,
-  "opened_primary_text_proofs": 513,
-  "opened_secondary_text_proofs": 582,
-  "distinct_source_urls": 518,
+  "next_lot": "186",
+  "opened_text_proofs": 1127,
+  "opened_primary_text_proofs": 527,
+  "opened_secondary_text_proofs": 600,
+  "distinct_source_urls": 531,
   "rejected_duplicates": 36,
   "new_rejected_duplicates": 0,
   "verification_levels": {
-    "opened_text_match": 1095,
+    "opened_text_match": 1127,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -88,6 +93,18 @@
       "retrieval_ref": "turn652view2",
       "reason": "Page One moment, please… ; texte du spectacle non accessible, aucun extrait ingéré.",
       "action": "Source reportée ; pas de contournement."
+    },
+    {
+      "url": "https://katanazero.wiki.gg/wiki/The_Receptionist",
+      "retrieval_ref": "turn661view0",
+      "status": "403 Forbidden",
+      "decision": "Source reportée ; aucun extrait ingéré, aucun contournement."
+    },
+    {
+      "url": "https://www.letras.ufmg.br/literafro/literafricas/entrevistas/1832-rosalia-estelita-gregorio-diogo-mia-couto-narrar-o-lado-menos-bonito-e-que-muitas-vezes-nao-e-falado-tambem-e-parte-do-oficio-do-escritor",
+      "retrieval_ref": "turn668view1",
+      "status": "400 Timeout fetching",
+      "decision": "Source reportée ; aucun extrait ingéré."
     }
   ],
   "source_decisions": [

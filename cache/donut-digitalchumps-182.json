@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "donut-digitalchumps-182",
+    "url": "https://digitalchumps.com/donutcounty",
+    "title": "Donut County — Eric Layman, Digital Chumps, 27 août 2018",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:22:01.767547Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn661view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bf250d6d586b4db55523d0c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bf250d6d586b4db55523d0c5/text_witness",
+      "excerpt_sha256": "bd0762c2c815bed3eb9bf65b8b2338e1879becc8515754bc9c61a9aa47daf8db"
+    },
+    {
+      "candidate_id": "w2-58ef2d3e84d508f8ff1f744e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58ef2d3e84d508f8ff1f744e/text_witness",
+      "excerpt_sha256": "3fc77808fbf67bdd551da9288c8f0ce7f69536edc7800e8173fb66cbba328d55"
+    },
+    {
+      "candidate_id": "w2-3c1007d6c801a299983d3a8f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c1007d6c801a299983d3a8f/text_witness",
+      "excerpt_sha256": "aff3f8cbbc90cee60e23158b5f197c3b7b921681c3628179255130f8c15fc4b9"
+    },
+    {
+      "candidate_id": "w2-0b0daa8c9aa32a9bcab29f90",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b0daa8c9aa32a9bcab29f90/text_witness",
+      "excerpt_sha256": "9bee51ab8d6f365d23f7f1abfa61b51e3bf0c8d4c1e4937a1d63188b0235ec5a"
+    }
+  ]
+}

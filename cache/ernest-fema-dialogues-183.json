@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "ernest-fema-dialogues-183",
+    "url": "https://festival-larochelle.org/wp-content/uploads/2024/06/Dossier-pedagogique-FEMA-2024.pdf",
+    "title": "FEMA 2024 — dossier pédagogique, dialogues Ernest et Célestine, page imprimée 20",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:22:46.665937Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn663view1",
+    "note": "Transcription pédagogique d’un extrait de film, page PDF 10 ; pas scénario original ni visionnage."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f1ea82539a4b0c75f2e7f333",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f1ea82539a4b0c75f2e7f333/text_witness",
+      "excerpt_sha256": "aa13cae0f74c4cda920966a2596d3cc39c614b962950b609966e8bd9c7a6db9e"
+    },
+    {
+      "candidate_id": "w2-adb95bc0447d365cc0e42a86",
+      "excerpt_pointer": "data/candidates.jsonl#w2-adb95bc0447d365cc0e42a86/text_witness",
+      "excerpt_sha256": "414b1e2fdc1c67c61b60527da8ac9f83b6c1bab779a942cdfdd1e6e34c859c86"
+    },
+    {
+      "candidate_id": "w2-8ce312960edca53accd8ffb5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ce312960edca53accd8ffb5/text_witness",
+      "excerpt_sha256": "0193dcd6ad9d1449b9169194826116a02b934f1bc208fc19a3f23e10418f5a99"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "esposito-apple-donut-182",
+    "url": "https://apps.apple.com/tc/mac/story/id1434315848",
+    "title": "Ben Esposito — The mayor of Donut County, entretien App Store",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:22:01.767605Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn661view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dd5e11df5f4376714bc82e50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd5e11df5f4376714bc82e50/text_witness",
+      "excerpt_sha256": "f882d18befb5b5cfbf6e975e5e05e384106455ec159e645ac151d266b57820b2"
+    },
+    {
+      "candidate_id": "w2-63a2e5a10ca586ad0981701c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-63a2e5a10ca586ad0981701c/text_witness",
+      "excerpt_sha256": "c11a25b1ff0cc56b92d4de9a01c4fd152275ab540d1ca1bc9d54751cd1f8f71a"
+    }
+  ]
+}

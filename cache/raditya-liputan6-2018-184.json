@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "raditya-liputan6-2018-184",
+    "url": "https://www.liputan6.com/showbiz/read/3488278/di-xyz-day-2018-raditya-dika-ungkap-komedi-berasal-dari-kekesalan",
+    "title": "Raditya Dika — Abbas/Kapanlagi, propos recueillis au XYZ Day, Liputan6, 25 avril 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:23:25.640528Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn666view2",
+    "note": "Reportage qui précise avoir rencontré le comédien à The Hall Senayan City ; entretien et conférence non écoutés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-39965067761e6a4f1eb18326",
+      "excerpt_pointer": "data/candidates.jsonl#w2-39965067761e6a4f1eb18326/text_witness",
+      "excerpt_sha256": "50243421fff47a9ad245c983a20ee59a535550ac3b6d3d833ee44243f0bef985"
+    },
+    {
+      "candidate_id": "w2-51e9d7eeef3c6b17ffd16c74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-51e9d7eeef3c6b17ffd16c74/text_witness",
+      "excerpt_sha256": "e776cc2904ea3eb77213760ca1bf692c583bb6396f4e5651790eb133610ed652"
+    }
+  ]
+}

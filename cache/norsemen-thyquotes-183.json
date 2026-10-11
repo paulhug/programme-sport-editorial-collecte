@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "norsemen-thyquotes-183",
+    "url": "https://www.thyquotes.com/norsemen/",
+    "title": "Norsemen — recueil thyQuotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:22:46.665949Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn664view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e69ca3b53535fb86a9fd1c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e69ca3b53535fb86a9fd1c1/text_witness",
+      "excerpt_sha256": "d88ef098495ca729c125837ee2fc9b28810dea30a2278ffc7828ecf13acaa171"
+    },
+    {
+      "candidate_id": "w2-f51e52952594ff06f6fd20a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f51e52952594ff06f6fd20a6/text_witness",
+      "excerpt_sha256": "8ce2196032db9727851cb347f9a1cad3bc68f72e989390271808c4d383935a58"
+    }
+  ]
+}

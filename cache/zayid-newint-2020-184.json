@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "zayid-newint-2020-184",
+    "url": "https://newint.org/features/2020/08/11/mixed-media-spotlight-maysoon-zayid",
+    "title": "Maysoon Zayid — Subi Shah, New Internationalist, 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:23:25.640491Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn666view1",
+    "note": "Page datée du 29 octobre 2020 malgré le chemin URL août ; numéro septembre-octobre 2020."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-af9f98fb0b06c1c1a17477fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af9f98fb0b06c1c1a17477fc/text_witness",
+      "excerpt_sha256": "d6066f8bcbbe334edeb44fdd12651dfd6e4c60098ceebf8238767f0a96bb2fb0"
+    },
+    {
+      "candidate_id": "w2-201aca608b4552a89e06a673",
+      "excerpt_pointer": "data/candidates.jsonl#w2-201aca608b4552a89e06a673/text_witness",
+      "excerpt_sha256": "cea0eaaa754fb2eb855fb4a6ae1db783018166cce4ea93e255247e18d2e0b45d"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "clement-spinoff-2022-181",
+    "url": "https://thespinoff.co.nz/culture/16-02-2022/wellington-paranormal-promises-a-monstrous-final-season",
+    "title": "Jemaine Clement et Paul Yates — Alex Casey, The Spinoff, 16 février 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:21:32.681730Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn659view0",
+    "note": "Entretien Zoom rapporté par la journaliste ; aucun enregistrement visionné."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f4a313d7a07fe6abc4d3bec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f4a313d7a07fe6abc4d3bec/text_witness",
+      "excerpt_sha256": "45e79414cc6ba3f0bb727d678d5835bfda29ed0d11f2d57a0de7360e64f54563"
+    },
+    {
+      "candidate_id": "w2-b3518d4cb8c3a24cf4e25632",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3518d4cb8c3a24cf4e25632/text_witness",
+      "excerpt_sha256": "52a6e2230d9a81bdf5def8e76c9d8b678b6e6f65be424ec99d7cda95622ea9c6"
+    }
+  ]
+}

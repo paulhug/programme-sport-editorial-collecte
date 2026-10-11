@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ernest-fondation-themes-183",
+    "url": "https://www.fondation-monique-martin.be/ernest-et-celestine-zoom-sur-les-grands-themes-de-la-serie/",
+    "title": "Ernest et Célestine — thèmes des albums, Fondation Monique Martin, 3 avril 2015",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:22:46.665906Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn663view0",
+    "note": "Extraits présentés dans un article thématique de la fondation ; albums eux-mêmes non consultés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dc47853d39853ee1a62c40b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dc47853d39853ee1a62c40b6/text_witness",
+      "excerpt_sha256": "2b7830dd0ac11c81594823f4508a047284c47425d73519113d5d46ca8df29b8c"
+    },
+    {
+      "candidate_id": "w2-cfa3da4553f1eaa65ef25658",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfa3da4553f1eaa65ef25658/text_witness",
+      "excerpt_sha256": "91ba3d41a4aaff707131fbf4e8823b002ee6a9c3def327e8b28563a3add5a124"
+    }
+  ]
+}

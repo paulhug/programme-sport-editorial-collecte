@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "goodbadweird-moviemistakes-181",
+    "url": "https://www.moviemistakes.com/film8530/quotes",
+    "title": "The Good, The Bad, The Weird (2008) — Movie Mistakes, quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:21:32.681720Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn657view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d4718c221fe78c0acd2211e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4718c221fe78c0acd2211e2/text_witness",
+      "excerpt_sha256": "79b055d12553c8b0f6f1762b9f2a230ebcad2257af78217cd1028479ea0908b9"
+    },
+    {
+      "candidate_id": "w2-e170b2c0e11552e52b9354cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e170b2c0e11552e52b9354cb/text_witness",
+      "excerpt_sha256": "57284fc3b971eec4238ff4b2803a2ecea1cb2e40aed8fb5d8654f767ae010ca4"
+    },
+    {
+      "candidate_id": "w2-f667f65f328633aaeb020824",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f667f65f328633aaeb020824/text_witness",
+      "excerpt_sha256": "97be38156d88c39aad0e9a53d0245324a614757051271efd755342781edf073f"
+    }
+  ]
+}

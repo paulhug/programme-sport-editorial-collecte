@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "michaelv-philstar-2019-184",
+    "url": "https://www.philstar.com/lifestyle/supreme/2019/07/27/1938087/after-laughter",
+    "title": "Michael V — Fiel Estrella, After laughter, Philippine Star, 27 juillet 2019",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:23:25.640519Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn666view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a8cf5bd79caaf0fa53bcccbf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8cf5bd79caaf0fa53bcccbf/text_witness",
+      "excerpt_sha256": "b1d26ef32eb968253c75757ae0dedb63530a3a6a717c30dee999454ccb243925"
+    },
+    {
+      "candidate_id": "w2-94fd145ee6c11b326e6ed8ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-94fd145ee6c11b326e6ed8ea/text_witness",
+      "excerpt_sha256": "9dc9620bc3c28b027bcf44ebbcc8ad08e5b37a26be3f624ed9d8c6b5f3b64c54"
+    },
+    {
+      "candidate_id": "w2-3d440d5439bbc353bb80fd34",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3d440d5439bbc353bb80fd34/text_witness",
+      "excerpt_sha256": "77e4c07c7a8e5e08477d0a8242bf86e5f7962da6acd1cbacf86bacbe0c83bf72"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "natsume-goodreads-185",
+    "url": "https://www.goodreads.com/quotes/978120-thank-you-for-not-growing-to-hate-humans",
+    "title": "Natsume’s Book of Friends, Volume 1 — citation communautaire Goodreads",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:24:03.508082Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn668view2",
+    "note": "Goodreads indique expressément ne pas vérifier les citations ajoutées par sa communauté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-94ded5ebbda45e6823e4dfb7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-94ded5ebbda45e6823e4dfb7/text_witness",
+      "excerpt_sha256": "1bb311a61077cac03c2ba012314242be386972022f4747eef82ae6473ffb7806"
+    }
+  ]
+}

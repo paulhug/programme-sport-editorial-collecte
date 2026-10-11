@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "satrapi-cnc-2024-185",
+    "url": "https://www.cnc.fr/cinema/actualites/marjane-satrapi-lhumour-noir-a-toujours-ete-present-dans-mon-travail_2207462",
+    "title": "Marjane Satrapi — entretien CNC sur Paradis Paris, 14 juin 2024",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:24:03.508054Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn668view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0596298a224a4863a088da37",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0596298a224a4863a088da37/text_witness",
+      "excerpt_sha256": "65adaef162ad2fd4cf1a07551d366ab0e3640ac14b5d5aa5ee9ecc076a5e7ce6"
+    },
+    {
+      "candidate_id": "w2-9a331a2642ad52c05248591f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a331a2642ad52c05248591f/text_witness",
+      "excerpt_sha256": "7b45a338b1dd6a7eece0ff69ea0d9efffbae8d1c5814fd6b7726117452ba1049"
+    },
+    {
+      "candidate_id": "w2-4d9a50a315ebbf84af86ab56",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d9a50a315ebbf84af86ab56/text_witness",
+      "excerpt_sha256": "2c3d1c7d7da5b49a051f5a2eab38a163ff859057fd6c2298d1f6bdf6b4b6211f"
+    }
+  ]
+}

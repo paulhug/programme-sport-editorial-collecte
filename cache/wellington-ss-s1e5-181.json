@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wellington-ss-s1e5-181",
+    "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e05&tv-show=wellington-paranormal-2018",
+    "title": "Wellington Paranormal — A Normal Night, transcription Springfield! Springfield!",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:21:32.681693Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn658view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6f3fb234834428845990c9cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6f3fb234834428845990c9cb/text_witness",
+      "excerpt_sha256": "db16e0cb31405404fd29aac138c30fd70bbc746ba04d5a2ab7e7ca70f015d9b2"
+    },
+    {
+      "candidate_id": "w2-581018e816dfa48c66414e69",
+      "excerpt_pointer": "data/candidates.jsonl#w2-581018e816dfa48c66414e69/text_witness",
+      "excerpt_sha256": "9ba4636c69674fc2a77e697f1af97c39d03e85d567c5e8504ef62d488e4eb130"
+    },
+    {
+      "candidate_id": "w2-b6a95a26d6ae71403933970c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6a95a26d6ae71403933970c/text_witness",
+      "excerpt_sha256": "a07262537748735afead27eb614ea08a5925edb6b50b715858a2b9762ac96c8e"
+    }
+  ]
+}
