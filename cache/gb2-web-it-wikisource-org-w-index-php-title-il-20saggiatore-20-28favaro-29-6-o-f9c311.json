@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20saggiatore-20-28favaro-29-6-o-f9c311",
+    "url": "https://it.wikisource.org/w/index.php?title=Il%20Saggiatore%20%28Favaro%29/6&oldid=3702871",
+    "title": "Galileo Galilei, « Il Saggiatore (Favaro)/6 » — it.wikisource (révision 3702871)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:31:15+02:00",
+    "revision": "oldid 3702871",
+    "rights": "Galilée mort en 1642 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-28caa3b671b55d9fb536a942",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28caa3b671b55d9fb536a942/text_witness",
+      "excerpt_sha256": "53db14f0797792dce49aeabe78a6fb407a369e6a8243cbdfc222eada88376b67"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-trait-c3-a9-20-c3-a9l-c3-a9mentair-780c2f",
+    "url": "https://fr.wikisource.org/w/index.php?title=Trait%C3%A9%20%C3%A9l%C3%A9mentaire%20de%20chimie/Partie%201/Chapitre%2013&oldid=1763556",
+    "title": "Antoine Laurent de Lavoisier, « Traité élémentaire de chimie/Partie 1/Chapitre 13 » — fr.wikisource (révision 1763556)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:31:15+02:00",
+    "revision": "oldid 1763556",
+    "rights": "Lavoisier mort en 1794 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-346e00f88c325f0d9548c0f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-346e00f88c325f0d9548c0f4/text_witness",
+      "excerpt_sha256": "4f4e4252949dcdeee4f1c57f78c972c01bf333f3623fb9cc5352a46344011573"
+    }
+  ]
+}

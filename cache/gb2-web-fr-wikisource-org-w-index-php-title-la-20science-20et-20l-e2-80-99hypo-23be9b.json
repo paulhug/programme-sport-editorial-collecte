@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-la-20science-20et-20l-e2-80-99hypo-23be9b",
+    "url": "https://fr.wikisource.org/w/index.php?title=La%20Science%20et%20l%E2%80%99Hypoth%C3%A8se/Introduction&oldid=4689463",
+    "title": "Henri Poincaré, « La Science et l’Hypothèse/Introduction » — fr.wikisource (révision 4689463)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:31:15+02:00",
+    "revision": "oldid 4689463",
+    "rights": "Poincaré mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-667329e630031f65a065997d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-667329e630031f65a065997d/text_witness",
+      "excerpt_sha256": "8f086fb46ca70b917ab5eee4afc7bf619571eb3bd7112cb9ca7a4e79445ebe9f"
+    }
+  ]
+}

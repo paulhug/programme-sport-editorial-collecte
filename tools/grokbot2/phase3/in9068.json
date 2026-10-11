@@ -1,0 +1,326 @@
+{
+ "lot": "9068",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-la-20science-20et-20l-e2-80-99hypo-23be9b",
+   "url": "https://fr.wikisource.org/w/index.php?title=La%20Science%20et%20l%E2%80%99Hypoth%C3%A8se/Introduction&oldid=4689463",
+   "title": "Henri Poincaré, « La Science et l’Hypothèse/Introduction » — fr.wikisource (révision 4689463)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:31:15+02:00",
+   "revision": "oldid 4689463",
+   "rights": "Poincaré mort en 1912 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-la-20science-20et-20l-e2-80-99hypo-4d3a69",
+   "url": "https://fr.wikisource.org/w/index.php?title=La%20Science%20et%20l%E2%80%99Hypoth%C3%A8se/Chapitre%209&oldid=4689450",
+   "title": "Henri Poincaré, « La Science et l’Hypothèse/Chapitre 9 » — fr.wikisource (révision 4689450)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:31:15+02:00",
+   "revision": "oldid 4689450",
+   "rights": "Poincaré mort en 1912 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-introduction-20-c3-a0-20l-e2-80-99-db89b0",
+   "url": "https://fr.wikisource.org/w/index.php?title=Introduction%20%C3%A0%20l%E2%80%99%C3%A9tude%20de%20la%20m%C3%A9decine%20exp%C3%A9rimentale/Premi%C3%A8re%20partie/Chapitre%20II&oldid=3072847",
+   "title": "Claude Bernard, « Introduction à l’étude de la médecine expérimentale/Première partie/Chapitre II » — fr.wikisource (révision 3072847)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:31:15+02:00",
+   "revision": "oldid 3072847",
+   "rights": "Claude Bernard mort en 1878 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-trait-c3-a9-20-c3-a9l-c3-a9mentair-780c2f",
+   "url": "https://fr.wikisource.org/w/index.php?title=Trait%C3%A9%20%C3%A9l%C3%A9mentaire%20de%20chimie/Partie%201/Chapitre%2013&oldid=1763556",
+   "title": "Antoine Laurent de Lavoisier, « Traité élémentaire de chimie/Partie 1/Chapitre 13 » — fr.wikisource (révision 1763556)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:31:15+02:00",
+   "revision": "oldid 1763556",
+   "rights": "Lavoisier mort en 1794 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-d-c3-a9fense-20de-20louise-20miche-f2bf70",
+   "url": "https://fr.wikisource.org/w/index.php?title=D%C3%A9fense%20de%20Louise%20Michel&oldid=5604079",
+   "title": "Louise Michel, « Défense de Louise Michel » — fr.wikisource (révision 5604079)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:31:15+02:00",
+   "revision": "oldid 5604079",
+   "rights": "Louise Michel morte en 1905 ; brochure de 1883 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20saggiatore-20-28favaro-29-6-o-f9c311",
+   "url": "https://it.wikisource.org/w/index.php?title=Il%20Saggiatore%20%28Favaro%29/6&oldid=3702871",
+   "title": "Galileo Galilei, « Il Saggiatore (Favaro)/6 » — it.wikisource (révision 3702871)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:31:15+02:00",
+   "revision": "oldid 3702871",
+   "rights": "Galilée mort en 1642 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-la-20science-20et-20l-e2-80-99hypo-23be9b",
+   "locator": "Henri Poincaré, « La Science et l’Hypothèse/Introduction » — | Douter de tout ou tout croire, ce sont deux soluti",
+   "text_witness": "Douter de tout ou tout croire, ce sont deux solutions également commodes, qui l’une et l’autre nous dispensent de réfléchir.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Henri Poincaré",
+   "character": null,
+   "work": {
+    "title": "La Science et l’Hypothèse (Flammarion, 1917), Introduction",
+    "year": 1902,
+    "medium": "essai"
+   },
+   "context_fr": "",
+   "reference": "Henri Poincaré, « La Science et l’Hypothèse/Introduction » — fr.wikisource (révision 4689463)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource liée au fac-similé de l’édition Flammarion 1917 ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Première édition 1902 ; texte suivant le tirage Flammarion 1917."
+   ],
+   "categories": [
+    "SCIENCES",
+    "PHILOSOPHIE",
+    "FRANCE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-la-20science-20et-20l-e2-80-99hypo-4d3a69",
+   "locator": "Henri Poincaré, « La Science et l’Hypothèse/Chapitre 9 » — f | une accumulation de faits n’est pas plus une scien",
+   "text_witness": "une accumulation de faits n’est pas plus une science qu’un tas de pierres n’est une maison.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Henri Poincaré",
+   "character": null,
+   "work": {
+    "title": "La Science et l’Hypothèse (Flammarion, 1917), Chapitre 9",
+    "year": 1902,
+    "medium": "essai"
+   },
+   "context_fr": "",
+   "reference": "Henri Poincaré, « La Science et l’Hypothèse/Chapitre 9 » — fr.wikisource (révision 4689450)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource liée au fac-similé de l’édition Flammarion 1917 ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Première édition 1902 ; texte suivant le tirage Flammarion 1917."
+   ],
+   "categories": [
+    "SCIENCES",
+    "PHILOSOPHIE",
+    "FRANCE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-introduction-20-c3-a0-20l-e2-80-99-db89b0",
+   "locator": "Claude Bernard, « Introduction à l’étude de la médecine expé | à chaque instant, l’expérience lui donne la consci",
+   "text_witness": "à chaque instant, l’expérience lui donne la conscience de son ignorance relative et absolue.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Claude Bernard",
+   "character": null,
+   "work": {
+    "title": "Introduction à l’étude de la médecine expérimentale (J.-B. Baillière, Paris, 1865), Première partie/Chapitre II",
+    "year": 1865,
+    "medium": "essai"
+   },
+   "context_fr": "À propos de l’expérimentateur, opposé au scolastique.",
+   "reference": "Claude Bernard, « Introduction à l’étude de la médecine expérimentale/Première partie/Chapitre II » — fr.wikisource (révision 3072847)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource liée au fac-similé de l’édition originale Baillière 1865 ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A."
+   ],
+   "categories": [
+    "SCIENCES",
+    "MEDECINE",
+    "FRANCE",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-trait-c3-a9-20-c3-a9l-c3-a9mentair-780c2f",
+   "locator": "Antoine Laurent de Lavoisier, « Traité élémentaire de chimie | car rien ne se crée, ni dans les opérations de l’a",
+   "text_witness": "car rien ne se crée, ni dans les opérations de l’art, ni dans celles de la nature",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Antoine Laurent de Lavoisier",
+   "character": null,
+   "work": {
+    "title": "Traité élémentaire de chimie (Paris, Cuchet, 1789), t. I, chap. XIII",
+    "year": 1789,
+    "medium": "traité"
+   },
+   "context_fr": "",
+   "reference": "Antoine Laurent de Lavoisier, « Traité élémentaire de chimie/Partie 1/Chapitre 13 » — fr.wikisource (révision 1763556)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource du Traité de 1789 (graphie d’époque) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Source de la maxime populaire « Rien ne se perd, rien ne se crée, tout se transforme », qui n’est pas la formulation de Lavoisier."
+   ],
+   "categories": [
+    "SCIENCES",
+    "CHIMIE",
+    "FRANCE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-d-c3-a9fense-20de-20louise-20miche-f2bf70",
+   "locator": "Louise Michel, « Défense de Louise Michel » — fr.wikisource  | On nous parle de liberté : il y a la liberté de la",
+   "text_witness": "On nous parle de liberté : il y a la liberté de la tribune avec cinq ans de bagne au bout.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Louise Michel",
+   "character": null,
+   "work": {
+    "title": "Défense de Louise Michel, discours devant la cour d’assises de la Seine, 22 juin 1883 (Bordeaux, Imprimerie du Progrès, 1883)",
+    "year": 1883,
+    "medium": "discours"
+   },
+   "context_fr": "",
+   "reference": "Louise Michel, « Défense de Louise Michel » — fr.wikisource (révision 5604079)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription fr.wikisource liée au fac-similé de la brochure de 1883 ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Texte du discours tel que publié dans une brochure militante de 1883, non un compte rendu sténographique officiel du procès."
+   ],
+   "categories": [
+    "HISTOIRE",
+    "DISCOURS",
+    "FRANCE",
+    "POLITIQUE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-il-20saggiatore-20-28favaro-29-6-o-f9c311",
+   "locator": "Galileo Galilei, « Il Saggiatore (Favaro)/6 » — it.wikisourc | La filosofia è scritta in questo grandissimo libro",
+   "text_witness": "La filosofia è scritta in questo grandissimo libro che continuamente ci sta aperto innanzi a gli occhi (io dico l'universo",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "La philosophie est écrite dans ce très grand livre qui se tient constamment ouvert devant nos yeux (je veux dire l’univers)",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Galileo Galilei",
+   "character": null,
+   "work": {
+    "title": "Il Saggiatore (Rome, 1623), § 6 — texte de l’Édition nationale (A. Favaro, Le Opere di Galileo Galilei, vol. VI, 1896)",
+    "year": 1623,
+    "medium": "traité"
+   },
+   "context_fr": "",
+   "reference": "Galileo Galilei, « Il Saggiatore (Favaro)/6 » — it.wikisource (révision 3702871)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription it.wikisource marquée « incompleto » (ensemble de l’œuvre), passage présent ; édition Favaro indiquée par le titre de la page, fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Phrase tronquée avant « ma non si può intendere… » pour le budget de mots ; le sens complet exige la suite (langue mathématique).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCES",
+    "PHILOSOPHIE",
+    "ITALIE",
+    "HISTOIRE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

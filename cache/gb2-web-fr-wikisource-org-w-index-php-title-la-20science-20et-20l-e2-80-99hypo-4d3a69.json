@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-la-20science-20et-20l-e2-80-99hypo-4d3a69",
+    "url": "https://fr.wikisource.org/w/index.php?title=La%20Science%20et%20l%E2%80%99Hypoth%C3%A8se/Chapitre%209&oldid=4689450",
+    "title": "Henri Poincaré, « La Science et l’Hypothèse/Chapitre 9 » — fr.wikisource (révision 4689450)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:31:15+02:00",
+    "revision": "oldid 4689450",
+    "rights": "Poincaré mort en 1912 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f716a9558853ea4543e62861",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f716a9558853ea4543e62861/text_witness",
+      "excerpt_sha256": "990377541715726fa529b674bc703fc12c2190800d6094692c1c1fddd33bdd49"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-d-c3-a9fense-20de-20louise-20miche-f2bf70",
+    "url": "https://fr.wikisource.org/w/index.php?title=D%C3%A9fense%20de%20Louise%20Michel&oldid=5604079",
+    "title": "Louise Michel, « Défense de Louise Michel » — fr.wikisource (révision 5604079)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:31:15+02:00",
+    "revision": "oldid 5604079",
+    "rights": "Louise Michel morte en 1905 ; brochure de 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9068"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ff8542743f0f43d2c086e153",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff8542743f0f43d2c086e153/text_witness",
+      "excerpt_sha256": "96901160a4a609e86efb6fa3d93d42482c65c4c1377d08365c40a86863fd8ebb"
+    }
+  ]
+}
