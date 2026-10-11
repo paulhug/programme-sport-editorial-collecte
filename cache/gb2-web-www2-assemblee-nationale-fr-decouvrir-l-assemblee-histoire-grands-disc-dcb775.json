@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-dcb775",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/robespierre-25-janvier-1790",
+    "title": "Robespierre (25 janvier 1790) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire ancien, domaine public ; texte reproduit par l’Assemblée nationale d’après le compte rendu des débats.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a56eec881ec0ee1797d221ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a56eec881ec0ee1797d221ac/text_witness",
+      "excerpt_sha256": "a594c6c2e55c89cfb704a7be422e88a4df410dc27d46c09b759d4a00fe26beb6"
+    }
+  ]
+}

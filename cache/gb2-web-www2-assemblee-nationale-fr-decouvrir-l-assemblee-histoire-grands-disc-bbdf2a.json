@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-bbdf2a",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/robespierre-10-mai-1793",
+    "title": "Robespierre (10 mai 1793) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire ancien, domaine public ; texte reproduit par l’Assemblée nationale d’après le compte rendu des débats.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9df5eed9d0e7bd4e66f932f6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9df5eed9d0e7bd4e66f932f6/text_witness",
+      "excerpt_sha256": "75434b8202a0cf9836f08cb21744a656625d738f7cf5e8b410aebdc2800d80fa"
+    }
+  ]
+}

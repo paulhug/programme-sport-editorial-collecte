@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-378591",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/francois-mitterrand-1er-juin-1958",
+    "title": "François Mitterrand (1er juin 1958) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire d’un auteur mort depuis moins de 70 ans ou vivant ; reproduction d’information prévue par le CPI, extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-822cb271dd9274dbaf66b838",
+      "excerpt_pointer": "data/candidates.jsonl#w2-822cb271dd9274dbaf66b838/text_witness",
+      "excerpt_sha256": "b9554591d3668819b3bd4aa1c2da337db416b481e71dc841621e08a5ed404822"
+    }
+  ]
+}

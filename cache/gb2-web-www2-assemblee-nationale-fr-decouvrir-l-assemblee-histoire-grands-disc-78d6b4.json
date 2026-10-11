@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-78d6b4",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/paul-rabuan-15-septembre-1848",
+    "title": "Paul Rabuan (15 septembre 1848) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire ancien, domaine public ; texte reproduit par l’Assemblée nationale d’après le compte rendu des débats.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d28106113d618dd19489f8ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d28106113d618dd19489f8ed/text_witness",
+      "excerpt_sha256": "80c3134bf64c51559d36109df13facf5482c743791a5830eca432bde579a42b0"
+    }
+  ]
+}

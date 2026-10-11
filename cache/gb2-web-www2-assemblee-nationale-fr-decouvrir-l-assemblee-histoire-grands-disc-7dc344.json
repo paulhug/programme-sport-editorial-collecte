@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-7dc344",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/georges-clemenceau-8-mars-1918",
+    "title": "Georges Clemenceau (8 mars 1918) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire ancien, domaine public ; texte reproduit par l’Assemblée nationale d’après le compte rendu des débats.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2d75d73b7595271059fbe3fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d75d73b7595271059fbe3fa/text_witness",
+      "excerpt_sha256": "9d8bdc06ea9a49cc9b9b398313f94e5b298c050a2289a97142a4e1cb173fcc83"
+    },
+    {
+      "candidate_id": "w2-1218d378e7c17e93b43660fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1218d378e7c17e93b43660fc/text_witness",
+      "excerpt_sha256": "469d7f861c408275832dad70c179840fdba0bed48c38b4eaf3ddf81a1c00a33e"
+    }
+  ]
+}

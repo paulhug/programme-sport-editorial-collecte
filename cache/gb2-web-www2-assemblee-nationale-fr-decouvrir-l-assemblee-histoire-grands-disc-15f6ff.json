@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-15f6ff",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/victor-hugo-11-septembre-1848",
+    "title": "Victor Hugo (11 septembre 1848) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire ancien, domaine public ; texte reproduit par l’Assemblée nationale d’après le compte rendu des débats.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1868187331d89e73197877d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1868187331d89e73197877d7/text_witness",
+      "excerpt_sha256": "be512289f896541a9784b97b8d8e3ff54f741af017be6f75eda04e37fd72cbe6"
+    }
+  ]
+}

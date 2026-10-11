@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-3c6aea",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/albert-de-mun-25-janvier-1884",
+    "title": "Albert de Mun (25 janvier 1884) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire ancien, domaine public ; texte reproduit par l’Assemblée nationale d’après le compte rendu des débats.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2a5d7f868de01b0598710792",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a5d7f868de01b0598710792/text_witness",
+      "excerpt_sha256": "ffdac2a5660d7db9cb03dc50f6aaa71642df7a2c60c5fef93b7ca361baed1bc7"
+    }
+  ]
+}

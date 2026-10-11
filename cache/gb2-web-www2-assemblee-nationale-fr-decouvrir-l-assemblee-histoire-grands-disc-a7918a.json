@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-a7918a",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/andre-malraux-27-octobre-1966",
+    "title": "André Malraux (27 octobre 1966) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire d’un auteur mort depuis moins de 70 ans ou vivant ; reproduction d’information prévue par le CPI, extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5163ef63b65e3bf4a3031f75",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5163ef63b65e3bf4a3031f75/text_witness",
+      "excerpt_sha256": "8285e0e232af6b61650aa8acd5f5d744ef700464b8fa157f062ab3c74ba6d278"
+    }
+  ]
+}

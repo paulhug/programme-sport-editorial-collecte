@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-2806f5",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/jacqueline-thome-patenotre-14-decembre-1967",
+    "title": "Jacqueline Thome-Patenôtre (14 décembre 1967) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire d’un auteur mort depuis moins de 70 ans ou vivant ; reproduction d’information prévue par le CPI, extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-196ef3e54d923039000c5277",
+      "excerpt_pointer": "data/candidates.jsonl#w2-196ef3e54d923039000c5277/text_witness",
+      "excerpt_sha256": "0402cadeed707139d2a523c5867465ae470eb0220a87ce38e5f16bb8b1966dd9"
+    }
+  ]
+}

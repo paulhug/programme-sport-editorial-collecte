@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-931ebb",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/l-abbe-gregoire-4-juin-1794",
+    "title": "L'abbé Grégoire  (4 juin 1794) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire ancien, domaine public ; texte reproduit par l’Assemblée nationale d’après le compte rendu des débats.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5fcb9f656e3cd6fc3b75b6ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5fcb9f656e3cd6fc3b75b6ef/text_witness",
+      "excerpt_sha256": "9c0e4900babb9e80cc6e023fffffc5550b27aa77e0dd63526bc7ab0c27b3d9ea"
+    }
+  ]
+}

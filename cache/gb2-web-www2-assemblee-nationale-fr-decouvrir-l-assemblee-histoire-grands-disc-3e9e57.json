@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-3e9e57",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/barnave-15-juillet-1791",
+    "title": "Barnave (15 juillet 1791) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire ancien, domaine public ; texte reproduit par l’Assemblée nationale d’après le compte rendu des débats.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-41f8db63006f4ac49ba33cbf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-41f8db63006f4ac49ba33cbf/text_witness",
+      "excerpt_sha256": "1dce4e9566820e11ff46ed3beb9b4766050abf1d29fed69ec1747efbe5d470d0"
+    }
+  ]
+}

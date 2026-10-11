@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www2-assemblee-nationale-fr-decouvrir-l-assemblee-histoire-grands-disc-cfa0d9",
+    "url": "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/jean-jaures-4-decembre-1905",
+    "title": "Jean Jaurès (4 décembre 1905) — Grands discours parlementaires, site de l’Assemblée nationale",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:15:54Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours parlementaire ancien, domaine public ; texte reproduit par l’Assemblée nationale d’après le compte rendu des débats.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9017"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-150a16546f407c0a8a36f086",
+      "excerpt_pointer": "data/candidates.jsonl#w2-150a16546f407c0a8a36f086/text_witness",
+      "excerpt_sha256": "257c68bf1f2eae36697b474c911a8252534aa31751eb199067d9e34c81f99c74"
+    }
+  ]
+}
