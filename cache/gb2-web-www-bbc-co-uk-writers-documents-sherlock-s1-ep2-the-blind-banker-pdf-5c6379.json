@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-sherlock-s1-ep2-the-blind-banker-pdf-5c6379",
+    "url": "https://www.bbc.co.uk/writers/documents/sherlock-s1-ep2-the-blind-banker.pdf",
+    "title": "Sherlock — The Blind Banker — scénario publié par BBC Writersroom (sherlock-s1-ep2-the-blind-banker)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9d4427208a99e0d353efdb90",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d4427208a99e0d353efdb90/text_witness",
+      "excerpt_sha256": "f50bbbd112a734fe4ccba8102915b062e4aefbc6dcbd1a6d7086622fc2f68f50"
+    },
+    {
+      "candidate_id": "w2-da2c00a861d8f9d6cb218c0a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-da2c00a861d8f9d6cb218c0a/text_witness",
+      "excerpt_sha256": "96c8b030ca87f256dedd69d1c60902b1a751ad15cce00d415816d3f0c18f9d04"
+    }
+  ]
+}

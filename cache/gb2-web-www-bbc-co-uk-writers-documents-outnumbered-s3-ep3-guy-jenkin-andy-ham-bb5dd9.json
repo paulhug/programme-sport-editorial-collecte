@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-outnumbered-s3-ep3-guy-jenkin-andy-ham-bb5dd9",
+    "url": "https://www.bbc.co.uk/writers/documents/outnumbered-s3-ep3-guy-jenkin-andy-hamilton.pdf",
+    "title": "Outnumbered (série 3, épisode 3) — scénario publié par BBC Writersroom (outnumbered-s3-ep3-guy-jenkin-andy-hamilton)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0b8165ac9e8eca61e48fbf34",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b8165ac9e8eca61e48fbf34/text_witness",
+      "excerpt_sha256": "88bbba676039bc729a2043bb68838ebf8ac180b4e2960d10186e30a2258d82d0"
+    },
+    {
+      "candidate_id": "w2-27b3ae696d03bfc461aa5e6f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-27b3ae696d03bfc461aa5e6f/text_witness",
+      "excerpt_sha256": "d56a4cefc2cd9be532a0be6a393085490422eb2cc0d0f87915cb7385d667d095"
+    }
+  ]
+}

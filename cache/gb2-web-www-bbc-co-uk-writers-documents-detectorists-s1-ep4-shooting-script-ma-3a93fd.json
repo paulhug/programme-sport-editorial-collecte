@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-detectorists-s1-ep4-shooting-script-ma-3a93fd",
+    "url": "https://www.bbc.co.uk/writers/documents/detectorists-s1-ep4-shooting-script-mackenzie-crook.pdf",
+    "title": "Detectorists (série 1, épisode 4) — scénario publié par BBC Writersroom (detectorists-s1-ep4-shooting-script-mackenzie-crook)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-73b1b2300e4197b479499800",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73b1b2300e4197b479499800/text_witness",
+      "excerpt_sha256": "891dbb60ae73690a3a911b35def5909846f240cb6e8e65e501291988ff7f0bf2"
+    }
+  ]
+}

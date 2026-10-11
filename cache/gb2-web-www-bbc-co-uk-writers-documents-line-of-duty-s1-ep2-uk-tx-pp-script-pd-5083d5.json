@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-line-of-duty-s1-ep2-uk-tx-pp-script-pd-5083d5",
+    "url": "https://www.bbc.co.uk/writers/documents/line-of-duty-s1-ep2-uk-tx-pp-script.pdf",
+    "title": "Line of Duty (série 1, épisode 2) — scénario publié par BBC Writersroom (line-of-duty-s1-ep2-uk-tx-pp-script)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aa372aa050bc139cd55a3e87",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa372aa050bc139cd55a3e87/text_witness",
+      "excerpt_sha256": "8a175f543d29ea54354bf71b7c78aaa5da21165c853bc86099550a474d87b242"
+    }
+  ]
+}

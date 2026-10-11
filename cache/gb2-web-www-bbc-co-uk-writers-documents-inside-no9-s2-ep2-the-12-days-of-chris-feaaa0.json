@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-inside-no9-s2-ep2-the-12-days-of-chris-feaaa0",
+    "url": "https://www.bbc.co.uk/writers/documents/inside-no9-s2-ep2-the-12-days-of-christine-steve-pemberton-reece-shearsmith.pdf",
+    "title": "Inside No. 9 — The 12 Days of Christine — scénario publié par BBC Writersroom (inside-no9-s2-ep2-the-12-days-of-christine-steve-pemberton-reece-shearsmith)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f856af630db6c335c3313798",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f856af630db6c335c3313798/text_witness",
+      "excerpt_sha256": "84ec7785cd05304620ea5fb862bf29fda6c30054bf12a15a2eced5e15f5144b6"
+    }
+  ]
+}

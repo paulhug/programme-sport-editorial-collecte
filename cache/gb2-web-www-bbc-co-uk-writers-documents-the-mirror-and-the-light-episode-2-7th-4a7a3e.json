@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-the-mirror-and-the-light-episode-2-7th-4a7a3e",
+    "url": "https://www.bbc.co.uk/writers/documents/the-mirror-and-the-light-episode-2-7th-november-2024.pdf",
+    "title": "Wolf Hall: The Mirror and the Light (épisode 2) — scénario publié par BBC Writersroom (the-mirror-and-the-light-episode-2-7th-november-2024)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d0e3e744623dbb8c90305bfc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d0e3e744623dbb8c90305bfc/text_witness",
+      "excerpt_sha256": "b15a29e0ff2811057d033ed6abefe87adc686ccbe64ba256cea6c2b6cd20bd0a"
+    }
+  ]
+}

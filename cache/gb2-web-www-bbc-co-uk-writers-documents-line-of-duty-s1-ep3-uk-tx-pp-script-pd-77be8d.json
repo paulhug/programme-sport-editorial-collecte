@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-line-of-duty-s1-ep3-uk-tx-pp-script-pd-77be8d",
+    "url": "https://www.bbc.co.uk/writers/documents/line-of-duty-s1-ep3-uk-tx-pp-script.pdf",
+    "title": "Line of Duty (série 1, épisode 3) — scénario publié par BBC Writersroom (line-of-duty-s1-ep3-uk-tx-pp-script)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6e0e12a5d6e9ac98daf595cf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e0e12a5d6e9ac98daf595cf/text_witness",
+      "excerpt_sha256": "161903dca6b6f4d84a497ea99e9d96d4459c27b891a7167748d5d8f31da5041d"
+    }
+  ]
+}

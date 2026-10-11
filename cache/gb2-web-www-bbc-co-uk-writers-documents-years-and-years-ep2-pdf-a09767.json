@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-years-and-years-ep2-pdf-a09767",
+    "url": "https://www.bbc.co.uk/writers/documents/years-and-years-ep2.pdf",
+    "title": "Years and Years (épisode 2) — scénario publié par BBC Writersroom (years-and-years-ep2)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7a23536b5c7ee96221b12fd8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a23536b5c7ee96221b12fd8/text_witness",
+      "excerpt_sha256": "0ddea90df077ce635d4b31b8c35fcda2304b4673b457efd746763c056211571b"
+    },
+    {
+      "candidate_id": "w2-1fc2118ed558f72d2e3435b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1fc2118ed558f72d2e3435b2/text_witness",
+      "excerpt_sha256": "7e5c289b8af68868104f8d0c62ebdefa1cf326bf36596cb4e237f7077266410a"
+    }
+  ]
+}

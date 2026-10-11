@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-outnumbered-s4-ep4-guy-jenkin-andy-ham-e1c84c",
+    "url": "https://www.bbc.co.uk/writers/documents/outnumbered-s4-ep4-guy-jenkin-andy-hamilton.pdf",
+    "title": "Outnumbered (série 4, épisode 4) — scénario publié par BBC Writersroom (outnumbered-s4-ep4-guy-jenkin-andy-hamilton)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4807907d43e31972ae022c10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4807907d43e31972ae022c10/text_witness",
+      "excerpt_sha256": "c4def4a51b77fd132bebf8166a43abc605919f1ed6d94bcc1841e28c429c227a"
+    },
+    {
+      "candidate_id": "w2-c1d0a40b0e0d4326a0756077",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c1d0a40b0e0d4326a0756077/text_witness",
+      "excerpt_sha256": "4c8a652881653c901bcc4c036c01d84fc57c68a55ebe4e8dc86e3db333bbc001"
+    }
+  ]
+}

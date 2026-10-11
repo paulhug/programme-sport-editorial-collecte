@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-normal-people-ep2-yellow-revisions-10-8e3d9c",
+    "url": "https://www.bbc.co.uk/writers/documents/normal-people-ep2-yellow-revisions-10.07.19.pdf",
+    "title": "Normal People (épisode 2) — scénario publié par BBC Writersroom (normal-people-ep2-yellow-revisions-10.07.19)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-725270dbb40ab9728cbec0e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-725270dbb40ab9728cbec0e3/text_witness",
+      "excerpt_sha256": "031aa79f5da8f2e9384683d91c7e228c2b1ef471252071803a62c56945988bd9"
+    }
+  ]
+}

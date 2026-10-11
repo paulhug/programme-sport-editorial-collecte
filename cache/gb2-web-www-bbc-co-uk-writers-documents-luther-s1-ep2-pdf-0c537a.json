@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-luther-s1-ep2-pdf-0c537a",
+    "url": "https://www.bbc.co.uk/writers/documents/luther-s1-ep2.pdf",
+    "title": "Luther (série 1, épisode 2) — scénario publié par BBC Writersroom (luther-s1-ep2)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bc41d885d129b4123b81f2d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bc41d885d129b4123b81f2d7/text_witness",
+      "excerpt_sha256": "f0cf7c9919f0d594d046a1895e1bf707ac8bd95ed6e0a72192f749f95d5b1486"
+    }
+  ]
+}

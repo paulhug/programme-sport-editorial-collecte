@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-rev-s3-ep5-james-wood-pdf-7fe854",
+    "url": "https://www.bbc.co.uk/writers/documents/rev-s3-ep5-james-wood.pdf",
+    "title": "Rev. (série 3, épisode 5) — scénario publié par BBC Writersroom (rev-s3-ep5-james-wood)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-abdb9f148e46a7cc4f978abc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abdb9f148e46a7cc4f978abc/text_witness",
+      "excerpt_sha256": "c13b41769092a54ba34f9080a3f2f089ba568ec6f7ee1ad48bc1cf070ab1bcb4"
+    }
+  ]
+}

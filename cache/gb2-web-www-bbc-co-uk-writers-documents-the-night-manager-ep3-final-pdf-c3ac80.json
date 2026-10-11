@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-the-night-manager-ep3-final-pdf-c3ac80",
+    "url": "https://www.bbc.co.uk/writers/documents/the-night-manager-ep3-final.pdf",
+    "title": "The Night Manager (épisode 3) — scénario publié par BBC Writersroom (the-night-manager-ep3-final)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:18:37Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9018"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67a69ca30093d80aa1a44260",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67a69ca30093d80aa1a44260/text_witness",
+      "excerpt_sha256": "21223d6f0fbe32a37187639bc86295d46ac2f7946eb452d071292aa21df1e8e6"
+    },
+    {
+      "candidate_id": "w2-4e9dcb83dd23e2fbe75fea0d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e9dcb83dd23e2fbe75fea0d/text_witness",
+      "excerpt_sha256": "e957dc73bf9563672b59bc0b8d659c365f99f749739fe908e38b547e307f481a"
+    }
+  ]
+}
