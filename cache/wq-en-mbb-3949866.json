@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-mbb-3949866",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3949866",
+    "title": "Men Behaving Badly",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:20:00Z",
+    "revision": "oldid 3949866",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot761"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-997a7959394d7906f4ec7f1d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-997a7959394d7906f4ec7f1d/text_witness",
+      "excerpt_sha256": "9d9c4fd08b4012bbe36e319bc093a96c7e070d126826d11a42bd8b9cb8107597"
+    },
+    {
+      "candidate_id": "w2-ea76dacbcc1a83a71314128b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea76dacbcc1a83a71314128b/text_witness",
+      "excerpt_sha256": "4259dfeb764757de7ec53d8dcbc7f542a154f18c0e78e58eec4dee97720b3c90"
+    },
+    {
+      "candidate_id": "w2-4e5ad40553514010150c11e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e5ad40553514010150c11e9/text_witness",
+      "excerpt_sha256": "fa35ae6229a569cb245a12c2b6d9c6b8f9ce88d9b5f3b346b5f28c4617717c2e"
+    }
+  ]
+}

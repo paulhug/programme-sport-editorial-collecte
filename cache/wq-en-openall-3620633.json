@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-openall-3620633",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3620633",
+    "title": "Open All Hours",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:20:00Z",
+    "revision": "oldid 3620633",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot761"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-09df6cb64487c44eeb5fa821",
+      "excerpt_pointer": "data/candidates.jsonl#w2-09df6cb64487c44eeb5fa821/text_witness",
+      "excerpt_sha256": "346e9ada3353495bf7d01657ad983ed934e6e66d5c82c80ef93cb29270f37c5f"
+    },
+    {
+      "candidate_id": "w2-70800658d6624dc21e851a3a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-70800658d6624dc21e851a3a/text_witness",
+      "excerpt_sha256": "e674ce7c100d5f7888f90393e45f18b4b0bf2d631e7c5db8837b54e785180613"
+    },
+    {
+      "candidate_id": "w2-ac496b950d7bcb97d47bd92a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac496b950d7bcb97d47bd92a/text_witness",
+      "excerpt_sha256": "ce3f325933f53214ab9eb7709ed44cdce6d2b40e796bce5732e5fdc9292d3130"
+    },
+    {
+      "candidate_id": "w2-be623585f53cd5b781a4eb4f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-be623585f53cd5b781a4eb4f/text_witness",
+      "excerpt_sha256": "5d62b36e1076cde690e3513d9112e291cd90ae65b587ef1f69a7da6f2afc9c44"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-dibley-3914559",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3914559",
+    "title": "The Vicar of Dibley",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:20:00Z",
+    "revision": "oldid 3914559",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot761"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea3846bad19eb9d0673c6ac9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea3846bad19eb9d0673c6ac9/text_witness",
+      "excerpt_sha256": "26e9f8bbfee7bd5933b114dd46ae5187695ee42f869728316ff8b8a9d074d5f5"
+    },
+    {
+      "candidate_id": "w2-d8275e37e1a2e8948b622460",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d8275e37e1a2e8948b622460/text_witness",
+      "excerpt_sha256": "b15b0198e947ac281ade82c74c5688337aa8c8ee2c81a8b74ba8543a5adac480"
+    },
+    {
+      "candidate_id": "w2-5747fe6b7044d7c4caf5ef3d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5747fe6b7044d7c4caf5ef3d/text_witness",
+      "excerpt_sha256": "1eebfdd1047c17207c5f2df49236d3fceadf24bef2674453cbd49868336caa72"
+    },
+    {
+      "candidate_id": "w2-b02d0d2a229c3535225ea905",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b02d0d2a229c3535225ea905/text_witness",
+      "excerpt_sha256": "9736228cd9d6cef4d963869013cde6a219d0070ba7249a9ba9c7364d0277c0b2"
+    }
+  ]
+}

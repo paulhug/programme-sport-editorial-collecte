@@ -1,0 +1,41 @@
+{
+  "source": {
+    "id": "wq-en-allo-3383260",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3383260",
+    "title": "'Allo 'Allo!",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:20:00Z",
+    "revision": "oldid 3383260",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot761"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-70da334da1778b873d9a6b4d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-70da334da1778b873d9a6b4d/text_witness",
+      "excerpt_sha256": "1b8804ced10c1a05d2909b388fdb5843b1eb3fd07fa777f6bf353336a0e0c1f3"
+    },
+    {
+      "candidate_id": "w2-f6c1252aed4229a342da4896",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f6c1252aed4229a342da4896/text_witness",
+      "excerpt_sha256": "23253456030cb1111c95f468f3dce3f66155b5d97e6f3950c7cec33ab9869162"
+    },
+    {
+      "candidate_id": "w2-54cafbf1c45b603d000291be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-54cafbf1c45b603d000291be/text_witness",
+      "excerpt_sha256": "b0d1df616075228d344933f9aa5fc4aeff2b1990081e7095255a01976fa93cde"
+    },
+    {
+      "candidate_id": "w2-541b6e14ff691e732970f0ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-541b6e14ff691e732970f0ee/text_witness",
+      "excerpt_sha256": "840bcb4c1175478d8312401e33128d4724b8ee862396705661df730348e824d2"
+    },
+    {
+      "candidate_id": "w2-d01ffdc189162551891166cf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d01ffdc189162551891166cf/text_witness",
+      "excerpt_sha256": "923a4f02defc4d7455a402c7e750729eb5a654b4e6652476505a86f858d7a154"
+    }
+  ]
+}

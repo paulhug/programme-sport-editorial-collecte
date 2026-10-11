@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-onefoot-3966679",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3966679",
+    "title": "One Foot In The Grave",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:20:00Z",
+    "revision": "oldid 3966679",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot761"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a1f93bb341ef37476fd0cd33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a1f93bb341ef37476fd0cd33/text_witness",
+      "excerpt_sha256": "76dd4fe74769a687824f04a8643116a5a7d1a0ee0006fbf075b7d96a992ffd18"
+    },
+    {
+      "candidate_id": "w2-e57783d2e92a56c7eec214c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e57783d2e92a56c7eec214c9/text_witness",
+      "excerpt_sha256": "8f64f97defa56ebc55b5da2cf4ebe23623349b0b65d815c566ca92932ebd9117"
+    },
+    {
+      "candidate_id": "w2-1a89ded7521fdb8e1c743fd0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a89ded7521fdb8e1c743fd0/text_witness",
+      "excerpt_sha256": "eb0ce12a39554931bf6a81861b3175c288f82d11c0a86750673327bfe736ceaa"
+    },
+    {
+      "candidate_id": "w2-58af48bb5979c52d2e64d9a2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58af48bb5979c52d2e64d9a2/text_witness",
+      "excerpt_sha256": "feec74bfc7a85796b739964249d2943c9c5045615a58318c727661155b071f42"
+    }
+  ]
+}

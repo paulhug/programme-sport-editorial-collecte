@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-brittas-3299137",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3299137",
+    "title": "The Brittas Empire",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:20:00Z",
+    "revision": "oldid 3299137",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot761"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-73fc871f3920c9ed23da33ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73fc871f3920c9ed23da33ff/text_witness",
+      "excerpt_sha256": "0b7efee62380b6cd01a2b7e2986633b4b83d2c51c02db44b836a028dae727b28"
+    },
+    {
+      "candidate_id": "w2-3d5d1d3927c5f6433a4263d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3d5d1d3927c5f6433a4263d2/text_witness",
+      "excerpt_sha256": "6a74546322113d78276926c4687f824b1fc448e78bef4391380f8de73b9139e5"
+    },
+    {
+      "candidate_id": "w2-c34bf5f52fd557e7ef574be5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c34bf5f52fd557e7ef574be5/text_witness",
+      "excerpt_sha256": "1c119dbeac460069258b04b23436aa7e02eabb82f91908af7ddb2b0b74651dae"
+    },
+    {
+      "candidate_id": "w2-34730cb5f63e711059781080",
+      "excerpt_pointer": "data/candidates.jsonl#w2-34730cb5f63e711059781080/text_witness",
+      "excerpt_sha256": "c04878f86e90d29f4dcb3476d4ecdac8c3ee992910cd66070b9489ce85dc652d"
+    }
+  ]
+}

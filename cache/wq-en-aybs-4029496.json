@@ -1,0 +1,41 @@
+{
+  "source": {
+    "id": "wq-en-aybs-4029496",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4029496",
+    "title": "Are You Being Served?",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:20:00Z",
+    "revision": "oldid 4029496",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot761"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d8833eac9179b6889f9f7da1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d8833eac9179b6889f9f7da1/text_witness",
+      "excerpt_sha256": "54a9184a7f676f155ad8d10597011d9c64a79f65d5f5cdec1a6f8d3daf63432a"
+    },
+    {
+      "candidate_id": "w2-bb9ae1efd5e2258fe4741374",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb9ae1efd5e2258fe4741374/text_witness",
+      "excerpt_sha256": "d8860a7d514282b8451f2290a9f3595e4835280481d02bc800d910e313dac082"
+    },
+    {
+      "candidate_id": "w2-f963e849c237c5e711d8be24",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f963e849c237c5e711d8be24/text_witness",
+      "excerpt_sha256": "188bee5394ee7e033a468039ac233071623015b4060649a4214f9c3112ad3de8"
+    },
+    {
+      "candidate_id": "w2-04d74d397d2d76f04f1d5bf7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04d74d397d2d76f04f1d5bf7/text_witness",
+      "excerpt_sha256": "244fc073614089d4aeb948c47dd8e1e29aa6c312fcf7586200eab0a5ad3234ed"
+    },
+    {
+      "candidate_id": "w2-77ae60ef5d8b7f059cd024c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-77ae60ef5d8b7f059cd024c6/text_witness",
+      "excerpt_sha256": "f61ec73d8aeb70cd6cf26fb8c8ea98cd0e11c1ba321c9f73ffd4497e03bbdf3a"
+    }
+  ]
+}

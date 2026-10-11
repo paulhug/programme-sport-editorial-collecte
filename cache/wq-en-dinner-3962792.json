@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-dinner-3962792",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3962792",
+    "title": "Dinnerladies",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:20:00Z",
+    "revision": "oldid 3962792",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot761"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-946702823478331232566ecd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-946702823478331232566ecd/text_witness",
+      "excerpt_sha256": "5686c355db1f7f04f145301141d78c28e9e7a482b0689b7e30686ad025d4ae1f"
+    },
+    {
+      "candidate_id": "w2-285e516878f2c327296aa1d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-285e516878f2c327296aa1d7/text_witness",
+      "excerpt_sha256": "a86ce3c873da2c60d587e57a2f2cf166b931244340818e11617e68b16018939c"
+    },
+    {
+      "candidate_id": "w2-f3821c5e3811e17f6a62284b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3821c5e3811e17f6a62284b/text_witness",
+      "excerpt_sha256": "0cbf1772e0ecc6aeec9422468fa30e7ec42cc1ec0d56398baf9e02101df515da"
+    }
+  ]
+}

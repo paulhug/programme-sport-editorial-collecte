@@ -9705,5 +9705,85 @@
       "db36fe0eed1360fc7aba2be505adfd2af3e8f51a27993cb8d6ece300f93c0aab",
       "6ab3b2ffa6afb4a31edd3b32734e4142ca639b6cbfba0b71f92d0c9b4ebec104"
     ]
+  },
+  "wq-en-allo-3383260": {
+    "quoted_words": 25,
+    "processed": [
+      "f19e86891cb1ff327b5dead3954ec4f0729d6b34ce7ac7fd6b8a893958dcd8c0",
+      "0658d7d2a537f809a61687375af9146be61ea6100ef4e6c60396ad28b029d82d",
+      "4c9e7d9ee8e7c5c46813cc4534d1282f0e5fdf6235812528816ad556b1e2efe2",
+      "5c4bdc16d215916c123aad0d7244067e05baa5917aee059ce5d3aa687924880b",
+      "e400570c5dc990067ddb761dfbec80ceea78bb89ac1e4727a7aba1279ed6a1f3"
+    ]
+  },
+  "wq-en-aybs-4029496": {
+    "quoted_words": 23,
+    "processed": [
+      "bd1e62c98fc98954cdc85e20d3a8f978fa2f1936b95230bcfbaa32cb23f3c987",
+      "2f37415230c35a5d249f967259c34b8672fca94c8e658a8874914cdee3a9b1d6",
+      "d4f0011fdc8414b3a729bf6e5fcb91f7ed97832c363ee7edfd5db31e3bc5f380",
+      "97ba0119ba2e8b471c25fc4ced552942c73c7425133bba0a3d54e20df077e6e3",
+      "8d7ae223ce0d1bbe12a87e3aa1795e55a0b6f1902c7887c07731f6150a02e74c"
+    ]
+  },
+  "wq-en-onefoot-3966679": {
+    "quoted_words": 20,
+    "processed": [
+      "9047fcf4397f7c205054a02ddf8fe251fbbbbf98913bf00182500735775179ae",
+      "e2f8abb20595140582c90ae9386e0521d6553f651859265cad7fdc21f2903d76",
+      "cafb6f48e37a0509c6f5f21df5524be6700efeffb0dcf9c1701396e34fe0ab33",
+      "dee418abc4602aa2ea9f53783e5b3c3ec142db785dbffc837025466c174aff64"
+    ]
+  },
+  "wq-en-openall-3620633": {
+    "quoted_words": 24,
+    "processed": [
+      "688f1126b7bd951d7a41f4c19a59f6fab751bb176437827a70ac904c2287824a",
+      "fb4f27c9bc5bd3280ef95f0fd95f380f1f236a717ac2a000e8d35222f975aeac",
+      "c4b6e9e7c2d1e93d0f41acb89d5e115c572288bde342bd55581c77e1ecdfd512",
+      "fafd867895166776a68544e4d30f7053f484279b7817afdb4f6a9378433ff199"
+    ]
+  },
+  "wq-en-dinner-3962792": {
+    "quoted_words": 20,
+    "processed": [
+      "f524dd05edc1184587a045387d315b20d6e1108a74342c2894b70f5c17d57d6a",
+      "06820c960c5346e85dc4d425131a2a53d285de56ff02c68ca5ef932caf2d2cd7",
+      "fadc3383868ffdad62b25af9107be36f2497a80468d1287ff7b0e4a6703f8139"
+    ]
+  },
+  "wq-en-mbb-3949866": {
+    "quoted_words": 22,
+    "processed": [
+      "353fa8cb79060a02cdf4eecf5bf206fd090cc73650afc0f802bfa18e56bf1e98",
+      "f9818b42e568e6d0d6dbc1a626f3db2fd32d9394655958b2c4c4ce7c08161be0",
+      "0fcc98a4405c80a0bcf6643e7f67d94882c8f2b2a2b3901c577030db90e3f158"
+    ]
+  },
+  "wq-en-brittas-3299137": {
+    "quoted_words": 21,
+    "processed": [
+      "686a0d014e48e540e46d627ed4c06bad37be03df3d025d4a288ef6cd311a22f6",
+      "6c42170aa8a72d3d3d17aa0b184c15a63636013aa46eed8cd0a921537f91334c",
+      "fcf06773f215185061b2e18616c30d81fcda2b6e2bb31333a50c76a8d002b4ff",
+      "375009bd1c84eae2913b254e4f1cdf782a149082217ec6d5cedb4994ce0901bc"
+    ]
+  },
+  "wq-en-dibley-3914559": {
+    "quoted_words": 25,
+    "processed": [
+      "5214c8e1eedd9d398cf3a330396df8cc063894bf9a53cd070392eadaeffa20de",
+      "371729dffb508dd34992f1c07e5958ade8eeb5afbc7fc4f3319707280ed3d008",
+      "e63f31d8a93259f99bd092c46efb167c18102ba744804f8eb9416bc41c8761fa",
+      "5fcfcc11374ba3868c124d9127a7ba9505873f4003df1958df07030bc45504f2"
+    ]
+  },
+  "wq-en-steptoe-3880864": {
+    "quoted_words": 25,
+    "processed": [
+      "08a1754ac0094e2f1d6a2763a7e16e1b40bb9b34c316c3315f173929c9f3352b",
+      "b21beed1400d25719c2ce90e5049497417754c43e6f1acdcd9bb1ed8c1fe41b0",
+      "3eb9f3ca29449371a8db0ca2a353350dcdfd66aae09abc5506293c37d65d7159"
+    ]
   }
 }

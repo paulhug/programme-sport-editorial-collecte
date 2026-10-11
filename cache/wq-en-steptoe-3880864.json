@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-steptoe-3880864",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3880864",
+    "title": "Steptoe and Son",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:20:00Z",
+    "revision": "oldid 3880864",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot761"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9072ddf6d5495f8ff8dd59c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9072ddf6d5495f8ff8dd59c6/text_witness",
+      "excerpt_sha256": "77fdb62330b4a512236b1e868113d5a7f80bf942a8690d1610126d27e9c7242d"
+    },
+    {
+      "candidate_id": "w2-a525f85c9fed34fc7b2711e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a525f85c9fed34fc7b2711e0/text_witness",
+      "excerpt_sha256": "ff7167d5e44ca6ad77bca177db9c08f2d9ed28d1ce60d243dfffb332a79a89cd"
+    },
+    {
+      "candidate_id": "w2-1f5fa785794f4949324c5416",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f5fa785794f4949324c5416/text_witness",
+      "excerpt_sha256": "6de14e104291716cb4c2a541ebb9f7cc1a0d291cbbdd460c6554d926cac06f8a"
+    }
+  ]
+}
