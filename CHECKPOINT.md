@@ -169,6 +169,9 @@ Lot 798 : *Fallout 3*, jeu, 2 citations, 21 mots, 0 rejet. James : « What about
 
 Lot 799 : *La La Land*, 3 citations, 20 mots, 0 rejet. Damien Chazelle. Carton : « Here's to the fools who dream. » Sebastian : « That's L.A. They worship everything and they value nothing. » Mia : « I'm always gonna love you. » Le carton est aussi un chant ; le couplet coupé par des balises n'est pas repris. Traductions de travail. `verify` : 3 194. Tests : 18, OK. Prochain lot : 800.
 
+Lot 800 : *Le Petit Prince*, livre, 2 citations, 17 mots, 0 rejet. Antoine de Saint-Exupéry, 1943. Déjà en français, pas de traduction. Le petit prince : « S'il vous plaît... dessine-moi un mouton. » Sans locuteur sur la page : « Tu deviens responsable pour toujours de ce que tu as apprivoisé. » Déjà à l'index officiel : « On ne voit bien qu'avec le cœur » et « L'essentiel est invisible pour les yeux » (`saint-exupery-essentiel`). *Hamlet* n'a pas répondu, *Mad Men* et *Cyrano* sont des résumés vides, *Maus* est absent. `verify` : 3 196. Tests : 18, OK. Prochain lot : 801.
+
+
 
 
 

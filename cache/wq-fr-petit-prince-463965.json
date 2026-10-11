@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-petit-prince-463965",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=463965",
+    "title": "Le Petit Prince",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T01:10:00Z",
+    "revision": "oldid 463965",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le livre n'a pas été relu. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot800"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ac997f76fefe24b7f03058df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ac997f76fefe24b7f03058df/text_witness",
+      "excerpt_sha256": "2c2a145ac0e2be7dd52255727d82adc537ba57995ca0f3db06168e17eafb817b"
+    },
+    {
+      "candidate_id": "w2-09a8b478eec5111fcc94071f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-09a8b478eec5111fcc94071f/text_witness",
+      "excerpt_sha256": "ac3d2444d63bed674abaf094d9c38fb2eeb8f1e62b36fa3ce325012812398a70"
+    }
+  ]
+}
