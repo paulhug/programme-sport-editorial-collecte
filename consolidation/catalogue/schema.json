@@ -1,0 +1,476 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "consolidation/catalogue/schema.json",
+  "title": "Consolidation éditoriale 2027",
+  "description": "Schéma d'accueil. Aucune citation n'est copiée à cette étape. Les originaux des collecteurs ne sont ni déplacés ni réécrits.",
+  "type": "object",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/citation"
+    },
+    {
+      "$ref": "#/$defs/source"
+    },
+    {
+      "$ref": "#/$defs/doublon"
+    },
+    {
+      "$ref": "#/$defs/contestation"
+    },
+    {
+      "$ref": "#/$defs/droits"
+    }
+  ],
+  "$defs": {
+    "collector": {
+      "type": "string",
+      "enum": [
+        "grok_classique",
+        "grok_bot",
+        "work_2",
+        "claude",
+        "unknown"
+      ]
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "not_copied",
+        "pending_audit",
+        "duplicate_candidate",
+        "contested",
+        "rights_blocked",
+        "ready_for_review",
+        "rejected"
+      ]
+    },
+    "work": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "year": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "medium": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "source_ref": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "nature": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "primary",
+            "secondary",
+            null
+          ]
+        },
+        "access": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "opened",
+            "search_only",
+            null
+          ]
+        }
+      }
+    },
+    "citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "consolidation_id",
+        "collector",
+        "consolidation_status"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "citation"
+        },
+        "consolidation_id": {
+          "type": "string"
+        },
+        "source_candidate_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "collector": {
+          "$ref": "#/$defs/collector"
+        },
+        "source_branch": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_commit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text_witness": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "text_original": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "author": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "character": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "work": {
+          "$ref": "#/$defs/work"
+        },
+        "original_language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "witness_language": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "translation_fr": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "translation_by": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "translation_status": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "none",
+            "working",
+            "official",
+            "unknown",
+            null
+          ]
+        },
+        "locator": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source": {
+          "$ref": "#/$defs/source_ref"
+        },
+        "verification": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verified_fields": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "rights": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "protected": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "rights_review_required": {
+              "type": [
+                "boolean",
+                "null"
+              ]
+            },
+            "reuse_status": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "enum": [
+                "unknown",
+                "review_required",
+                "blocked",
+                "noted",
+                null
+              ]
+            },
+            "note": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "collector": {
+              "$ref": "#/$defs/collector"
+            },
+            "retrieved_at": {
+              "type": [
+                "string",
+                "null"
+              ]
+            },
+            "path": {
+              "type": [
+                "string",
+                "null"
+              ]
+            }
+          }
+        },
+        "consolidation_status": {
+          "$ref": "#/$defs/status"
+        },
+        "uncertainties": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "source_id"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "source"
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "collector": {
+          "$ref": "#/$defs/collector"
+        },
+        "source_branch": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "source_commit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "url": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "title": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "revision": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "nature": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "access": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rights_note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "doublon": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "left_id",
+        "right_id",
+        "relation"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "duplicate_or_variant"
+        },
+        "left_id": {
+          "type": "string"
+        },
+        "right_id": {
+          "type": "string"
+        },
+        "relation": {
+          "type": "string",
+          "enum": [
+            "exact",
+            "variant",
+            "uncertain"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    },
+    "contestation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "consolidation_id",
+        "claim"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "contestation"
+        },
+        "consolidation_id": {
+          "type": "string"
+        },
+        "claim": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "open",
+            "kept",
+            "withdrawn"
+          ]
+        }
+      }
+    },
+    "droits": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_type",
+        "consolidation_id",
+        "reuse_status"
+      ],
+      "properties": {
+        "record_type": {
+          "const": "rights"
+        },
+        "consolidation_id": {
+          "type": "string"
+        },
+        "reuse_status": {
+          "type": "string",
+          "enum": [
+            "unknown",
+            "review_required",
+            "blocked",
+            "noted"
+          ]
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      }
+    }
+  }
+}
