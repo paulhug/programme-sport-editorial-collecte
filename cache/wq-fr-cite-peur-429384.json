@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-cite-peur-429384",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=429384",
+    "title": "La Cité de la peur",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T14:07:36Z",
+    "revision": "oldid 429384",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot754-fr-comedies"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f47e2548e246b9ed3c7eea14",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f47e2548e246b9ed3c7eea14/text_witness",
+      "excerpt_sha256": "a4dddb84fb6f688588c9e8947b59ad467f6a0ef263654590a1fe923e8ccd3045"
+    },
+    {
+      "candidate_id": "w2-50aebc1cd21c267deaea0cdb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-50aebc1cd21c267deaea0cdb/text_witness",
+      "excerpt_sha256": "f33124b487829c7a1b464fdfc7190dc371eeca8d38b0b302a8ec6ceb7958673f"
+    }
+  ]
+}

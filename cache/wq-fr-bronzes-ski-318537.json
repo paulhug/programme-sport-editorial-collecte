@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-bronzes-ski-318537",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=318537",
+    "title": "Les Bronzés font du ski",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T14:07:36Z",
+    "revision": "oldid 318537",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 23,
+    "retrieval_ref": "grok-classic-2026-10-11-lot754-fr-comedies"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e05594b8cedd05730a0e3ad6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e05594b8cedd05730a0e3ad6/text_witness",
+      "excerpt_sha256": "33af4239757c77989f6c6d933be59f567f45577e92a502f5df811816b77cf04c"
+    },
+    {
+      "candidate_id": "w2-08cbab958f1b55df0ef91943",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08cbab958f1b55df0ef91943/text_witness",
+      "excerpt_sha256": "650c23e7a92029c6bbd3f5951c24309f5b2cbf555d12d491628385f434da8124"
+    }
+  ]
+}

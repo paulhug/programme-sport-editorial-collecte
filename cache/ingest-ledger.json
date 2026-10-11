@@ -9356,5 +9356,34 @@
       "db62b3086305bfd1889eefccd02ebdba2820a44fd69031194e45ccd50219f7fc",
       "10bb638fc0171614eaa373f3bccf484ec67564d11ee188d50b2a7e504ecf9c62"
     ]
+  },
+  "wq-fr-cite-peur-429384": {
+    "quoted_words": 25,
+    "processed": [
+      "7f959379ba6c237df986af9fc32e1d4fb9b8ef02003dc4d1ebe9ca33a41fd0a8",
+      "d0292fb6d382e85342e5629238b15f3ee1bcfde319a146670b786c4d541e2758"
+    ]
+  },
+  "wq-fr-amelie-318592": {
+    "quoted_words": 19,
+    "processed": [
+      "ae10c724c216a1bb0d9865d1cabd80d50065ffdde3cc8984669d916dccb0ae3f",
+      "4c5ed6f1fdbacb8eb0ecd514fe53720a6b5cf9d24ffcaef1e2cc7396bc05cbc2"
+    ]
+  },
+  "wq-fr-bronzes-ski-318537": {
+    "quoted_words": 23,
+    "processed": [
+      "badc2c954876aea1ac35a0f219e6f672dc692f0bd3b526ff63c6a6433621e50f",
+      "d16aa270145974adb9f9ef445d0495bc198f50877a6e76a29618f24e6c7997be",
+      "24d8a076812b6535d4363551e15a0cd7987ca08200d1fed48b7d2a3302f5b16c"
+    ]
+  },
+  "wq-fr-air-famille-462368": {
+    "quoted_words": 23,
+    "processed": [
+      "a51dfc32f83108c91e2c961e65ea2867eb66c01a10dd0ca55dc82f00d1a00281",
+      "4d332bd14b5ef3816207d7d7a2bc5eb7bfbbcf95b1df9d07868cc5350ccff86d"
+    ]
   }
 }

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-amelie-318592",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=318592",
+    "title": "Le Fabuleux Destin d'Amélie Poulain",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T14:07:36Z",
+    "revision": "oldid 318592",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 19,
+    "retrieval_ref": "grok-classic-2026-10-11-lot754-fr-comedies"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-50b60b398cceebfb4e8e9ac2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-50b60b398cceebfb4e8e9ac2/text_witness",
+      "excerpt_sha256": "e28ef8a1adf6e06450285b6cc239f756014b5b6471965c73ea6894771ee00481"
+    },
+    {
+      "candidate_id": "w2-594358f5070e7346fb853f38",
+      "excerpt_pointer": "data/candidates.jsonl#w2-594358f5070e7346fb853f38/text_witness",
+      "excerpt_sha256": "f4835dec4dfc03b9525cfaef0c1a2ae67b6a81a7e23b8a1f80d03ee493846dcc"
+    }
+  ]
+}

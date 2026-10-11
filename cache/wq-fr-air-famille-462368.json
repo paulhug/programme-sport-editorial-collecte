@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-air-famille-462368",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=462368",
+    "title": "Un air de famille",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T14:07:36Z",
+    "revision": "oldid 462368",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 23,
+    "retrieval_ref": "grok-classic-2026-10-11-lot754-fr-comedies"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c2cda0b7d70e276a94f9c141",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c2cda0b7d70e276a94f9c141/text_witness",
+      "excerpt_sha256": "4861ba0a46711f3f92dadc005e9640dbca3ba008b00c41032d3c45afb3f9d1c4"
+    },
+    {
+      "candidate_id": "w2-d350cafa9c900c8f0bdf231f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d350cafa9c900c8f0bdf231f/text_witness",
+      "excerpt_sha256": "93eaa33485a8f624a870e74bc3f8576ae66baec87bacdc5c887761cff650e85a"
+    }
+  ]
+}
