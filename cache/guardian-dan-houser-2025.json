@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-dan-houser-2025",
+    "url": "https://www.theguardian.com/games/2025/dec/15/dan-houser-grand-theft-auto-rockstar",
+    "title": "He wrote the world’s most successful video games – now what? Rockstar co-founder Dan Houser on life after Grand Theft Auto",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T07:55:00Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn5view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-63c87505f1438cebb69d6b62",
+      "excerpt_pointer": "data/candidates.jsonl#w2-63c87505f1438cebb69d6b62/text_witness",
+      "excerpt_sha256": "863df2b097912efe65761ca7093c128beb36a5123b231c504077c9201c376e92"
+    }
+  ]
+}

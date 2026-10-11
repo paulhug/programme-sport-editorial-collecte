@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-nima-taleghani-2025",
+    "url": "https://www.theguardian.com/stage/2025/sep/12/nima-taleghani-bacchae-interview-national-theatre-olivier-euripides",
+    "title": "Heartstopper star Nima Taleghani on his National Theatre debut: ‘I hadn’t even googled how to write a play’",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T07:55:00Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn4view3"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3024374fd1d8bbd17e92b06b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3024374fd1d8bbd17e92b06b/text_witness",
+      "excerpt_sha256": "c07df648e3bdfd364b2f09157edd204bbe3cda2c87502414c03085a235a0f527"
+    }
+  ]
+}

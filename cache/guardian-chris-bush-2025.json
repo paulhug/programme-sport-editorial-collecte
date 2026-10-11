@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-chris-bush-2025",
+    "url": "https://www.theguardian.com/stage/2025/feb/16/it-is-absolutely-fundamentally-not-autobiography-chris-bush-on-her-new-play-about-the-trans-experience",
+    "title": "‘It is absolutely, fundamentally not autobiography’: Chris Bush on her new play about the trans experience",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T07:55:00Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn4view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f61860675364e2187600c9b8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f61860675364e2187600c9b8/text_witness",
+      "excerpt_sha256": "b11b46d9cf2da7a8ef0a165bdc1b42df8c13d10f9c6f84151730a8f640020ab4"
+    }
+  ]
+}

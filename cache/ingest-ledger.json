@@ -8731,15 +8731,40 @@
     ]
   },
   "guardian-audrey-niffenegger-2026": {
-    "quoted_words": 5,
+    "quoted_words": 19,
     "processed": [
-      "6388e9b7f3b18cfdd460ac0c8499c5f14bd6e839e74353f029cfaa35e81c872e"
+      "6388e9b7f3b18cfdd460ac0c8499c5f14bd6e839e74353f029cfaa35e81c872e",
+      "b30ce3029300b830eda5b2dfd783f10da74cafb353a17215a3ff77a8a32cba4f"
     ]
   },
   "nintendo-dk-bananza-dev-2025": {
     "quoted_words": 15,
     "processed": [
       "a306df8060236b9f6db3d10ddbdcd4db400b52fc739f6dfc48e434f926a8ef4a"
+    ]
+  },
+  "guardian-juliet-stevenson-2026": {
+    "quoted_words": 22,
+    "processed": [
+      "14fe0d4ad75fe889537d87f73e8bbb6ddbeb74c5d3d6130df42ea472684198dc"
+    ]
+  },
+  "guardian-dan-houser-2025": {
+    "quoted_words": 11,
+    "processed": [
+      "d06b7b49b5fcda8df047bfb15151ef55122bf69672145993667ecaf2f09e52f9"
+    ]
+  },
+  "guardian-chris-bush-2025": {
+    "quoted_words": 19,
+    "processed": [
+      "391ba7d0c6993aeb6768ed3adf1d08b2687278df8609a812ab76c30a75dbe472"
+    ]
+  },
+  "guardian-nima-taleghani-2025": {
+    "quoted_words": 6,
+    "processed": [
+      "95c085621ed58bdfdd0b88f2823d9474255e8cf82a15041a657ac0e67b96fa1c"
     ]
   }
 }
