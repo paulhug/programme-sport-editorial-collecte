@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nasa-apollo10-panel",
+    "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/apollo-10/",
+    "title": "NASA — Houston We Have a Podcast, Apollo 10, épisode 92",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:42:41.098486Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1021view1 / turn1021view2",
+    "note": "Table ronde enregistrée le 25 avril 2019, publiée le 17 mai 2019 ; dates confirmées dans le transcript institutionnel."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d2ef33cb81fc839df88194db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2ef33cb81fc839df88194db/text_witness",
+      "excerpt_sha256": "e58e4c42a438042d47a0c7178704d38d69a06ed138a58747eeb7c144ad6261ce"
+    },
+    {
+      "candidate_id": "w2-4a381145d98c1bdec6bd7dad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a381145d98c1bdec6bd7dad/text_witness",
+      "excerpt_sha256": "08aa3b0cb7b5d6eb6499503177deed121267ca36e1b1af38d8c6ebddf0a9bc3b"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bcg-paul-foot-2011",
+    "url": "https://www.comedy.co.uk/live/circuit_training/paul_foot_interview/",
+    "title": "Paul Foot — Circuit Training 33, British Comedy Guide, 7 juin 2011",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:39:04.835164Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1017view0",
+    "note": "Entretien à réponses délibérément absurdes ; ne pas traiter ses anecdotes comme des faits biographiques établis."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-57f564a35b19158ae6d87deb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-57f564a35b19158ae6d87deb/text_witness",
+      "excerpt_sha256": "c0405321a650b7b73ad5a8bf30ce52b35acf9f0cdec9207976efdace51f1c6c8"
+    },
+    {
+      "candidate_id": "w2-08d469ecd58143c9f3cba22e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08d469ecd58143c9f3cba22e/text_witness",
+      "excerpt_sha256": "243ff4673a6a53688086540e6305590c9d956599bcbeae9f61e940fa7756a520"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "hyperbole-faemino-cansado-2012",
+    "url": "https://hyperbole.es/2012/06/a-veces-veo-el-telediario-y-me-hace-mas-gracia-que-un-programa-de-humor-eso-es-insuperable/",
+    "title": "Faemino et Cansado — Conchi Sánchez, Hyperbole, 27 juin 2012",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:39:04.835195Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1017view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c0be6c74b46f46e2ae8c2843",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c0be6c74b46f46e2ae8c2843/text_witness",
+      "excerpt_sha256": "fa7818b48ec32324ab50888e0f1caf2f12031b0011b9d2ae0a93bb011f8b9703"
+    },
+    {
+      "candidate_id": "w2-86264a483592f8ff57f0e20a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86264a483592f8ff57f0e20a/text_witness",
+      "excerpt_sha256": "4a6d9f05b42ffdeea444e8b45637b6bff4183b93230ea2d45999a753601aa5f0"
+    },
+    {
+      "candidate_id": "w2-c2fd30ad8e4a7b565ea1ee31",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c2fd30ad8e4a7b565ea1ee31/text_witness",
+      "excerpt_sha256": "e59b5daff34da22bfea31e95be70e51ec9a3a129e1e5d1288296dbb9d5880e46"
+    }
+  ]
+}

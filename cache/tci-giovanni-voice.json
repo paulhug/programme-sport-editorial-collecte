@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tci-giovanni-voice",
+    "url": "https://thecreativeindependent.com/people/nikki-giovanni-on-trusting-your-own-voice/",
+    "title": "Nikki Giovanni — Amy Rose Spiegel, The Creative Independent",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:39:32.651274Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1019view0",
+    "note": "Entretien initialement publié le 24 avril 2017, republié le 2 février 2024 ; le corps dit explicitement this is 2017."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-605e21371ac601e5f1adaf9a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-605e21371ac601e5f1adaf9a/text_witness",
+      "excerpt_sha256": "71f12c0618b896e72e32ed1cfe5d3269a7cb9a563e074f685d227b3331503283"
+    },
+    {
+      "candidate_id": "w2-2a97494ad9e9457cc3cb5c08",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a97494ad9e9457cc3cb5c08/text_witness",
+      "excerpt_sha256": "0ab4514f88b61dcdaf3ac3987f15e93e8f4315344500c8b589954b586ff519cb"
+    }
+  ]
+}

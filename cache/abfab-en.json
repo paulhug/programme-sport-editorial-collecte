@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "abfab-en",
+    "url": "https://en.wikiquote.org/wiki/Absolutely_Fabulous",
+    "title": "Wikiquote — Absolutely Fabulous",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:43:19.546117Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1023view0 / turn1023view2",
+    "note": "Liste communautaire organisée par saison et épisode ; ces classements restent secondaires."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7587bff2d686a72a838976c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7587bff2d686a72a838976c5/text_witness",
+      "excerpt_sha256": "a92d90c5b815aa1550ff345631b8d1f5eab0bd21bd5eedd2c60dde9e646680ff"
+    },
+    {
+      "candidate_id": "w2-24f5dc025424208021bbadcf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-24f5dc025424208021bbadcf/text_witness",
+      "excerpt_sha256": "add9fd067eb96e41b76d3ff099c0ad01f8467c1186d769f80d28181e68a88368"
+    }
+  ]
+}

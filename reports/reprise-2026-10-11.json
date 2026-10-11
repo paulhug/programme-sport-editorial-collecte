@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T02:36:32.893010+00:00",
+  "checked_at": "2026-10-11T02:43:21.205426+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1722,
-  "new_candidates": 754,
+  "candidates": 1745,
+  "new_candidates": 777,
   "lots_added": [
     "160",
     "161",
@@ -186,17 +186,23 @@
     "337",
     "338",
     "339",
-    "340"
+    "340",
+    "341",
+    "342",
+    "343",
+    "344",
+    "345",
+    "346"
   ],
-  "next_lot": "341",
-  "opened_text_proofs": 1720,
-  "opened_primary_text_proofs": 855,
-  "opened_secondary_text_proofs": 865,
-  "distinct_source_urls": 791,
+  "next_lot": "347",
+  "opened_text_proofs": 1743,
+  "opened_primary_text_proofs": 866,
+  "opened_secondary_text_proofs": 877,
+  "distinct_source_urls": 801,
   "rejected_duplicates": 42,
   "new_rejected_duplicates": 6,
   "verification_levels": {
-    "opened_text_match": 1720,
+    "opened_text_match": 1743,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -511,6 +517,12 @@
     {
       "url": "https://www.arc.unsw.edu.au/blitz/interviews/kitty-flanagan",
       "retrieval_ref": "turn997view0",
+      "status": "403",
+      "action": "no_retry_no_extract"
+    },
+    {
+      "url": "https://www.zeit.de/2006/12/oe_dorfer_interview",
+      "retrieval_ref": "turn1017view2",
       "status": "403",
       "action": "no_retry_no_extract"
     }

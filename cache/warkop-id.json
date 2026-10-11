@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "warkop-id",
+    "url": "https://id.wikiquote.org/wiki/Warkop",
+    "title": "Wikikutip — Warkop",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:43:05.553684Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1022view1",
+    "note": "Recueil communautaire ; distingue certains personnages de leurs interprètes, mais utilise ailleurs les noms du trio comme étiquettes."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-28fe8fee9692221d9a433ccf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28fe8fee9692221d9a433ccf/text_witness",
+      "excerpt_sha256": "75f0c449a53164fbc3fd2a268177eba5732130b2e389e6c88cd2c72568a835a2"
+    },
+    {
+      "candidate_id": "w2-36559705fcdb6f454d7da693",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36559705fcdb6f454d7da693/text_witness",
+      "excerpt_sha256": "ca0f28486b56b9d43c67393d611450d6c98277a5af4fdd815ef6d938ecaef885"
+    }
+  ]
+}

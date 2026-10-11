@@ -5798,5 +5798,78 @@
       "51e2206fede397e6880b666c73994fafeaff76de3cff8f5d8d55a111a2faa3dd",
       "55c5c29b8ff0461560ec8050f6c77c790eeb080c90f957a4e79370e1530ee102"
     ]
+  },
+  "wq-vizontele-tr": {
+    "quoted_words": 20,
+    "processed": [
+      "9a0835bda42d9d94afd598ceacd3cf699c9166c7a6934fd48f52cab9d35e8fa4",
+      "013d7bfb3dca1f657a51f8052356fbe456da76d03b1eb3310010ae25996372cb",
+      "1b1f415b3c86ba61b87d2ebcef7e021b1fe175b7d544cbcd13ce7483dcff4a40"
+    ]
+  },
+  "wq-gora-tr": {
+    "quoted_words": 17,
+    "processed": [
+      "44db5d3e76263657af960735f0dcc7cdffce89c0bd804c00f2b3bfe64843375b",
+      "5821917be767d5187b4ca11bea79e81080c87027840ec241fdac89dcf00f15ba",
+      "a006b13089eee1b3b1d593712677e45ac8069915d90ae10f7e6c3f4b1720c2bb"
+    ]
+  },
+  "liputan6-indro-2017": {
+    "quoted_words": 18,
+    "processed": [
+      "8d20fadce7aac06a368bc39871c6be94dec7dfb710cf98b4b463a3f5f85bf18c",
+      "926c0d7c32925237748f0853714f19056149f88c965da10c255133d767b98fba"
+    ]
+  },
+  "bcg-paul-foot-2011": {
+    "quoted_words": 21,
+    "processed": [
+      "fc3d2cf62fed957da16a6b8ecdf13317ba05bf73cdff740f9e5ee16b68f7fbd6",
+      "37139dcd3e1355240f9f8d4eb7c8c9e3c6d4b9023e6225f72df569b998f4a18b"
+    ]
+  },
+  "hyperbole-faemino-cansado-2012": {
+    "quoted_words": 22,
+    "processed": [
+      "e17a01e3e7a0bb9362cbbd30f5e0af9b19694ed34cbbe050ef8481699c05ad13",
+      "7f32be03da8582b441eb6caa2f86422533ca2f95c67c63f5fcebd7e6f2965e87",
+      "10f762e926925621809b44c8171389fedb1aedae2939ec4d8468da3334f4f9dc"
+    ]
+  },
+  "tci-giovanni-voice": {
+    "quoted_words": 24,
+    "processed": [
+      "f28356696faa00899cdc95632438e4c1e1e4d18189bb1702135828111b047f0e",
+      "0b7dd39e764801efc3355032d896c4c19a488e31e8c73650733d9dc5d664eda8"
+    ]
+  },
+  "nasa-apollo10-panel": {
+    "quoted_words": 16,
+    "processed": [
+      "3fa45a3d10dbf44f8cb79c87f8628b6492ed51192d944d20ffc1db6ed20516ec",
+      "55cfc18e3021bf716aa7cdf38fb652da7a1aca50143d46f75c631e48021000b6"
+    ]
+  },
+  "vizontele-tuuba-tr": {
+    "quoted_words": 16,
+    "processed": [
+      "2ec9428a540c23ae0a3920ddcdf9c35e06e077367870b67a7a91b82a24cd0856",
+      "7fee3672a0a45d18e19445eea80da94df40d11b8b454bc6eb191abe80fedbaaa"
+    ]
+  },
+  "warkop-id": {
+    "quoted_words": 13,
+    "processed": [
+      "dc06c88b6e5bbb7bd72a13f9daa4d4a81b1167cbec9916afe5ac1a6bf57fafc2",
+      "b98cf565f0f046f06a8a3f96342c03149b89b78d59ab928ff17ad32c55b7918b"
+    ]
+  },
+  "abfab-en": {
+    "quoted_words": 23,
+    "processed": [
+      "9ef8400ff189e37ea4bc132de3de193d37f043805ba0302145fcf599e4553002",
+      "b7b6fd7871fdcd0ea645ab13103c3091c658972d417cc17bc171c1b72b92fc5d"
+    ]
   }
 }

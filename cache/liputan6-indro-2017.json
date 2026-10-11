@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "liputan6-indro-2017",
+    "url": "https://www.liputan6.com/showbiz/read/3069791/terkuak-ini-fakta-di-balik-kutipan-legendaris-film-warkop-dki",
+    "title": "Indro Warkop — Ratnaning Asih, Liputan6, 24 août 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:38:23.794969Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1015view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7a1d160f92e5038d6bc330e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a1d160f92e5038d6bc330e0/text_witness",
+      "excerpt_sha256": "b969600c3b49cf1e3b9edffbb257de28c0e7fb7fcbfc4912fc9dae3a446ab81d"
+    },
+    {
+      "candidate_id": "w2-8e84c85361b2819a47573043",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e84c85361b2819a47573043/text_witness",
+      "excerpt_sha256": "15639db20a08b2fc32e497aa3aaeb19a0c20b9f5b7fb225ccf59ad6191bb34ec"
+    }
+  ]
+}

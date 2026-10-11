@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-vizontele-tr",
+    "url": "https://tr.wikiquote.org/wiki/Vizontele",
+    "title": "Vizontele — Vikisöz, révision 226617",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:38:23.794930Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1014view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-48ad28f73afd4a29208c5408",
+      "excerpt_pointer": "data/candidates.jsonl#w2-48ad28f73afd4a29208c5408/text_witness",
+      "excerpt_sha256": "98a9688186b5e1cfd02e7089e0733bd7ef278fe8b0e6fc047226c88ada342664"
+    },
+    {
+      "candidate_id": "w2-ba97eb1b5caa126b04b3d9b0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba97eb1b5caa126b04b3d9b0/text_witness",
+      "excerpt_sha256": "ae1dc3789f1d3c25ccda4d7bc922b820f4c31489c3db24e9d7e0f388bc074f15"
+    },
+    {
+      "candidate_id": "w2-b7774fe8ce4dfc2c427c1100",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b7774fe8ce4dfc2c427c1100/text_witness",
+      "excerpt_sha256": "d4c2389dd414d0e056bec22f2e1c570da645013481e21a3a3611ba23071d7a57"
+    }
+  ]
+}

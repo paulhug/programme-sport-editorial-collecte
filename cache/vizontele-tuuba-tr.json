@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "vizontele-tuuba-tr",
+    "url": "https://tr.wikiquote.org/wiki/Vizontele_Tuuba",
+    "title": "Vikisöz — Vizontele Tuuba",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:43:05.553654Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1022view0",
+    "note": "Liste communautaire ; scénario crédité à Yılmaz Erdoğan, production 2004 ; personnages non indiqués pour ces deux fragments."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f906c783c12031d77d5b0d6c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f906c783c12031d77d5b0d6c/text_witness",
+      "excerpt_sha256": "76904a811c3eefe120a335ed03e7e81d7c71be3380e75678ff312136c9a34803"
+    },
+    {
+      "candidate_id": "w2-20d2d6bd966c44aa798637d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-20d2d6bd966c44aa798637d7/text_witness",
+      "excerpt_sha256": "7b762a6952dcbe4f2890a3d3cef4e21a783838831131810fba96cbd6a1c0ad4d"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-gora-tr",
+    "url": "https://tr.wikiquote.org/wiki/G.O.R.A.",
+    "title": "G.O.R.A. — Vikisöz, révision 222246",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:38:23.794959Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1015view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7059946d4fa26c5417c8e2d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7059946d4fa26c5417c8e2d4/text_witness",
+      "excerpt_sha256": "8b3662ebb20154474cfc2d3cb35bfc941b307ed746bb6fa679c968b4b0fb9729"
+    },
+    {
+      "candidate_id": "w2-80115aa6403a129674e1b5a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80115aa6403a129674e1b5a3/text_witness",
+      "excerpt_sha256": "930f83b2688ce8eca952975f9a63284c6ef148b198483bd25d48dba3dcfba472"
+    },
+    {
+      "candidate_id": "w2-579af2a8ddeb4427954ff9c3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-579af2a8ddeb4427954ff9c3/text_witness",
+      "excerpt_sha256": "772647522a26d152695ff80f5a7956ea7e8f5fb35e745eb431827b04d73afb67"
+    }
+  ]
+}
