@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-es-oraculo-manual-y-arte-de-prudencia-aforismos-176-200-1285979",
+    "url": "https://es.wikisource.org/w/index.php?oldid=1285979",
+    "title": "Oráculo manual y arte de prudencia/Aforismos (176-200) — Wikisource (es), oldid 1285979",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 1285979",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-be21863ec1841333beb8caa9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-be21863ec1841333beb8caa9/text_witness",
+      "excerpt_sha256": "afbc9c08ee905ee7b649c0027e8c37ec1f0dcf491bab31f878a391cce7394a44"
+    }
+  ]
+}

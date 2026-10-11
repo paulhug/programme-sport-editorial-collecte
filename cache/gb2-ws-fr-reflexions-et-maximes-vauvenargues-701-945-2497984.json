@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-reflexions-et-maximes-vauvenargues-701-945-2497984",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=2497984",
+    "title": "Réflexions et Maximes (Vauvenargues)/701-945 — Wikisource (fr), oldid 2497984",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:55Z",
+    "revision": "oldid 2497984",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-efae9bda843e61ca44306243",
+      "excerpt_pointer": "data/candidates.jsonl#w2-efae9bda843e61ca44306243/text_witness",
+      "excerpt_sha256": "00d335729b2bb0680d069417bba333d5e27e79cedf64cf21acef646306f49a21"
+    }
+  ]
+}

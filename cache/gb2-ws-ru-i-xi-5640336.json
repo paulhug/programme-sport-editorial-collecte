@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-ru-i-xi-5640336",
+    "url": "https://ru.wikisource.org/w/index.php?oldid=5640336",
+    "title": "Мёртвые души (Гоголь)/Том I/Глава XI — Wikisource (ru), oldid 5640336",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:55Z",
+    "revision": "oldid 5640336",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7cc172594d88ccbfc5a0ddd9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7cc172594d88ccbfc5a0ddd9/text_witness",
+      "excerpt_sha256": "721715bc691839958b68403b101ce4acf1822623de9ff405d35037c50fd9375e"
+    }
+  ]
+}

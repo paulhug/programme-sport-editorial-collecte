@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-it-discorsi-sopra-la-prima-deca-di-tito-livio-1824-libro-primo--3685908",
+    "url": "https://it.wikisource.org/w/index.php?oldid=3685908",
+    "title": "Discorsi sopra la prima Deca di Tito Livio (1824)/Libro primo/Capitolo 58 — Wikisource (it), oldid 3685908",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 3685908",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-afaa87066562db4a8028493b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-afaa87066562db4a8028493b/text_witness",
+      "excerpt_sha256": "0c6f6470b910e5d6522492d6f2f77495278df65a0b97cc5051b05d257dd8b509"
+    }
+  ]
+}

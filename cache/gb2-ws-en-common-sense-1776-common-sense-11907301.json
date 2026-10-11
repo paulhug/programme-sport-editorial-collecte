@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-common-sense-1776-common-sense-11907301",
+    "url": "https://en.wikisource.org/w/index.php?oldid=11907301",
+    "title": "Common Sense (1776)/Common Sense — Wikisource (en), oldid 11907301",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:55Z",
+    "revision": "oldid 11907301",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6c161aef6d789915cd747c9c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c161aef6d789915cd747c9c/text_witness",
+      "excerpt_sha256": "f74c343c97725c8585531103dc2adfe4e38f40901f7a9ccb2d4baa5ab340b6bf"
+    }
+  ]
+}

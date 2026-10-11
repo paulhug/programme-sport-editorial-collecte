@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-personal-history-of-david-copperfield-1850-chapter-30-13657424",
+    "url": "https://en.wikisource.org/w/index.php?oldid=13657424",
+    "title": "Personal History of David Copperfield (1850)/Chapter 30 — Wikisource (en), oldid 13657424",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:55Z",
+    "revision": "oldid 13657424",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0ffdf1206d44cac20ef7b3d8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ffdf1206d44cac20ef7b3d8/text_witness",
+      "excerpt_sha256": "d4b2970172ee071717b870d1507e36011dc7426bf43e69a304cd9cfbfdf1ace4"
+    }
+  ]
+}

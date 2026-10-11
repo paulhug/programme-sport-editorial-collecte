@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-chronicles-of-clovis-the-match-maker-12955376",
+    "url": "https://en.wikisource.org/w/index.php?oldid=12955376",
+    "title": "The Chronicles of Clovis/The Match-Maker — Wikisource (en), oldid 12955376",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 12955376",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-46c7da54461405e607354e04",
+      "excerpt_pointer": "data/candidates.jsonl#w2-46c7da54461405e607354e04/text_witness",
+      "excerpt_sha256": "fae22d8374d6e9bd3ba1e6f640b5b369e919935683ca2076dacf9f88eb641a71"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-de-wilhelm-tell-erster-aufzug-2047699",
+    "url": "https://de.wikisource.org/w/index.php?oldid=2047699",
+    "title": "Wilhelm Tell/Erster Aufzug — Wikisource (de), oldid 2047699",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:55Z",
+    "revision": "oldid 2047699",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c50e5f081ff2602d25a50467",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c50e5f081ff2602d25a50467/text_witness",
+      "excerpt_sha256": "c2c8ba88f42a1d57557c45946dc845abc7632f949550f59291ebc33c53554544"
+    }
+  ]
+}

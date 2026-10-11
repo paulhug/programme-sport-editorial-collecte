@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-works-of-the-rev-jonathan-swift-volume-14-letter-swift-t-10241533",
+    "url": "https://en.wikisource.org/w/index.php?oldid=10241533",
+    "title": "The Works of the Rev. Jonathan Swift/Volume 14/Letter: Swift to St John - 1 — Wikisource (en), oldid 10241533",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 10241533",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1c396991c9f763a572777649",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c396991c9f763a572777649/text_witness",
+      "excerpt_sha256": "a501648c0521e3b7f04d3b1a2b6b57d7ae1a9bcf54999492107307c3ccdb3d1d"
+    }
+  ]
+}

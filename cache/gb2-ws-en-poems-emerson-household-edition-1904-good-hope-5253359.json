@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-poems-emerson-household-edition-1904-good-hope-5253359",
+    "url": "https://en.wikisource.org/w/index.php?oldid=5253359",
+    "title": "Poems (Emerson, Household Edition, 1904)/Good Hope — Wikisource (en), oldid 5253359",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 5253359",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f60abd289be5ff4009a3178e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f60abd289be5ff4009a3178e/text_witness",
+      "excerpt_sha256": "6f156532bad8c0d9d546154d689982e2f92c7c4928f1ef6be670c5943c916f8d"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-de-wilhelm-tell-dritter-aufzug-1197292",
+    "url": "https://de.wikisource.org/w/index.php?oldid=1197292",
+    "title": "Wilhelm Tell/Dritter Aufzug — Wikisource (de), oldid 1197292",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:55Z",
+    "revision": "oldid 1197292",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3988103543b0d54fd38b500f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3988103543b0d54fd38b500f/text_witness",
+      "excerpt_sha256": "715f40391205496e8d1f90a20742e18bf63603bf4b5914139f4855debd04795f"
+    }
+  ]
+}

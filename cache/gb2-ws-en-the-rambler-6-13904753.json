@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-rambler-6-13904753",
+    "url": "https://en.wikisource.org/w/index.php?oldid=13904753",
+    "title": "The Rambler/6 — Wikisource (en), oldid 13904753",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 13904753",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d45839741b460d2a8842eace",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d45839741b460d2a8842eace/text_witness",
+      "excerpt_sha256": "fe45b7031f4c3deb159f9d70eb8fbb8b94d7390f8bf8954df5a53f4e0459dd0b"
+    }
+  ]
+}

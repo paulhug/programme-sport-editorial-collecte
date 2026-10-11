@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-reginald-in-russia-and-other-sketches-a-young-turkish-catast-4319429",
+    "url": "https://en.wikisource.org/w/index.php?oldid=4319429",
+    "title": "Reginald in Russia and Other Sketches/A Young-Turkish Catastrophe — Wikisource (en), oldid 4319429",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 4319429",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fde35081a0981c2fbb331eff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fde35081a0981c2fbb331eff/text_witness",
+      "excerpt_sha256": "de0d35126418438b03d4ccfaa77cf98a7ec118e87d4da824fb52438d7c28fc76"
+    }
+  ]
+}

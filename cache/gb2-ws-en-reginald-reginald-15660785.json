@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-reginald-reginald-15660785",
+    "url": "https://en.wikisource.org/w/index.php?oldid=15660785",
+    "title": "Reginald/Reginald — Wikisource (en), oldid 15660785",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 15660785",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8002dbc423b05e1f47a8ccd6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8002dbc423b05e1f47a8ccd6/text_witness",
+      "excerpt_sha256": "37696bf5261b35ff9c9df07e97048b32a4a3b5862c6f2315c11288961395e23d"
+    }
+  ]
+}

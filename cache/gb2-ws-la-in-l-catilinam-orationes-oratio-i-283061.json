@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-la-in-l-catilinam-orationes-oratio-i-283061",
+    "url": "https://la.wikisource.org/w/index.php?oldid=283061",
+    "title": "In L. Catilinam orationes/Oratio I — Wikisource (la), oldid 283061",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:55Z",
+    "revision": "oldid 283061",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-60b4c9bc53eb5d6b1cb0f9dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-60b4c9bc53eb5d6b1cb0f9dc/text_witness",
+      "excerpt_sha256": "bb7c0bca5e6ffd2939d5d872905dc0dea2b9961166a400c7bc1782f4b8e9011f"
+    }
+  ]
+}

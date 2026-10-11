@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-tour-du-monde-en-quatre-vingts-jours-chapitre-19-11346582",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=11346582",
+    "title": "Le Tour du monde en quatre-vingts jours/Chapitre 19 — Wikisource (fr), oldid 11346582",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 11346582",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-525dcde072cb83028f093784",
+      "excerpt_pointer": "data/candidates.jsonl#w2-525dcde072cb83028f093784/text_witness",
+      "excerpt_sha256": "e309db30bc29032ce659c8c28015a2026e6f58d38502034c68a0400fdddb62c5"
+    }
+  ]
+}

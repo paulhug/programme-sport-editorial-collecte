@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-it-canti-leopardi-donati-iii-ad-angelo-mai-3796271",
+    "url": "https://it.wikisource.org/w/index.php?oldid=3796271",
+    "title": "Canti (Leopardi - Donati)/III. Ad Angelo Mai — Wikisource (it), oldid 3796271",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:46:52Z",
+    "revision": "oldid 3796271",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4f683ef3971d0e0c7b404469",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f683ef3971d0e0c7b404469/text_witness",
+      "excerpt_sha256": "bb933f2136eb1d053e4408c55da22019bead1ae62662901bebec127ad51bd1ad"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-essays-first-series-self-reliance-14119978",
+    "url": "https://en.wikisource.org/w/index.php?oldid=14119978",
+    "title": "Essays: First Series/Self-Reliance — Wikisource (en), oldid 14119978",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:55Z",
+    "revision": "oldid 14119978",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-06fac94c2e44b9642ca6693f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-06fac94c2e44b9642ca6693f/text_witness",
+      "excerpt_sha256": "0871e1cc734400ea450d81919e28e86b26213c8ba6035d97acc5ab8239f2cc12"
+    }
+  ]
+}

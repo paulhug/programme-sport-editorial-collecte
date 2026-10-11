@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-ws-ru--5658784",
+    "url": "https://ru.wikisource.org/w/index.php?oldid=5658784",
+    "title": "Плоды раздумья (Прутков) — Wikisource (ru), oldid 5658784",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:55Z",
+    "revision": "oldid 5658784",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9011"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7064aa8924c2e86903e981f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7064aa8924c2e86903e981f9/text_witness",
+      "excerpt_sha256": "31be1d310676105a7befdaa20a9075c92dbe8c188a34bf85a93505c88b6b17a1"
+    },
+    {
+      "candidate_id": "w2-a31ade8474b342e8bfddf04e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a31ade8474b342e8bfddf04e/text_witness",
+      "excerpt_sha256": "b95fbe5841d5eb6fff7a380e884cd8f77db2a7782c0c8b90785d442343519991"
+    },
+    {
+      "candidate_id": "w2-ecbc2372f9c34ad6ecda747c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ecbc2372f9c34ad6ecda747c/text_witness",
+      "excerpt_sha256": "dc5d90d04f938a03b9feea5c81c4ed1123c09e73633c84182a4afebdbd1ceb02"
+    }
+  ]
+}
