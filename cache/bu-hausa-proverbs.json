@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bu-hausa-proverbs",
+    "url": "https://www.bu.edu/africa/forstudents/alp/lang-teaching-resources/african-proverbs-project/hausa-proverbs/",
+    "title": "Hausa Proverbs — African Proverbs Project, Boston University",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:23:08.383335Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1480view1",
+    "note": "Source primaire d’attestation pédagogique contemporaine ; ne prouve ni auteur ni date d’origine historique des proverbes. Glossaires associés consultés séparément."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1aecfbd80c6cbeb796da5d50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1aecfbd80c6cbeb796da5d50/text_witness",
+      "excerpt_sha256": "e88aa0e0a8ffe1adefc629d98a2ea60dce841cab5db92372d1bc6085497c522a"
+    },
+    {
+      "candidate_id": "w2-101f81c90f1ad3e688d59a5d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-101f81c90f1ad3e688d59a5d/text_witness",
+      "excerpt_sha256": "95516748ed9a9acb0d158e8919e02d6482f8510e1d4cde62d458b13858227460"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "thepaper-jia-ling-2021",
+    "url": "https://www.thepaper.cn/newsDetail_forward_11387023",
+    "title": "专访贾玲：希望告诉大家，妈妈在成为妈妈之前，首先是她自己",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:24:56.340682Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1486view1",
+    "note": "Texte chinois relayant un entretien de CCTV News, publié le 19 février 2021 ; source d’origine CCTV non consultée, émission non visionnée. Budget des deux fragments : environ 22 mots équivalents anglais."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-44f2aa749012f63622edb95f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-44f2aa749012f63622edb95f/text_witness",
+      "excerpt_sha256": "76d9be49d4863dd632ae15502b5d252a064a5a72eeb19ead39b3cf7879d07938"
+    },
+    {
+      "candidate_id": "w2-3c10cff9730d3d9c4d707c41",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c10cff9730d3d9c4d707c41/text_witness",
+      "excerpt_sha256": "a62693bd4b9cc86caac24d5079233dceb953e1d0b69a5866fc55074ed85d2386"
+    }
+  ]
+}

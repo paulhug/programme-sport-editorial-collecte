@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "themusic-bakerboy-2025",
+    "url": "https://themusic.com.au/features/baker-boy-i-want-the-album-to-make-everyone-feel-how-my-grandmother-made-me-feel/9HxK5uno6-o/10-10-25",
+    "title": "Baker Boy: I Want The Album To Make Everyone Feel How My Grandmother Made Me Feel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:24:00.659514Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1484view0",
+    "note": "Entretien Zoom de Bryget Chrisfield publié le 10 octobre 2025 ; article accessible sans action sur le formulaire générique Backstage Pass. Citations de l’entretien, non paroles de chanson."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-edbf0742bc28b140f30a622b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-edbf0742bc28b140f30a622b/text_witness",
+      "excerpt_sha256": "382dfd81a5ef665c2cf9d8cb0c6e66d65f770c6ce9a5e079bf997ad8c2583a48"
+    },
+    {
+      "candidate_id": "w2-f92bae770c0657b62ea7e702",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f92bae770c0657b62ea7e702/text_witness",
+      "excerpt_sha256": "4e7bab262f29d3b6fb4e2da31334cbff61a979a821a5b1f3cbd395fb335fca79"
+    }
+  ]
+}

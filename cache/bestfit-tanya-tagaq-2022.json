@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bestfit-tanya-tagaq-2022",
+    "url": "https://www.thelineofbestfit.com/features/interviews/tanya-tagaq-justice-tip-tongue",
+    "title": "Tanya Tagaq has justice on the tip of her sharp tongue",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:22:23.692390Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1480view0",
+    "note": "Entretien d’Alan Pedder, 26 janvier 2022. Citations de l’entretien distinguées des paroles d’album et du livre."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d5a0d732b647e873d23d37ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d5a0d732b647e873d23d37ca/text_witness",
+      "excerpt_sha256": "c0d27e546b5d5d60f7caf47455f8993705b7c351496e76f2cb8e9391f2e635aa"
+    },
+    {
+      "candidate_id": "w2-091a542d0f8955bf83782a78",
+      "excerpt_pointer": "data/candidates.jsonl#w2-091a542d0f8955bf83782a78/text_witness",
+      "excerpt_sha256": "ea0e6053c6fa19e9638a7b64dfc742e8d0cc3135f5ebb185e94897a79d403fd6"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "discoverkl-harith-2017",
+    "url": "https://discoverkl.com/2017/04/26/dkl-gets-personal-harith-iskander-interview/",
+    "title": "Harith Iskander: M’sian Comedian, Golf Lover & Aspiring Guitarist",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:21:51.320693Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1478view0",
+    "note": "Questions-réponses d’Anna Lee, 26 avril 2017."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e352234f310343421d191fb5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e352234f310343421d191fb5/text_witness",
+      "excerpt_sha256": "9dc7303255d0d161c920fda99dda03cd582b2e3465540315ca85e9da02aaa570"
+    },
+    {
+      "candidate_id": "w2-a3cee09978d6d8499255dc6e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3cee09978d6d8499255dc6e/text_witness",
+      "excerpt_sha256": "27ea420b8d5c1dfc203320a4ae38cb25c845c9becdb57089b21fe093b88a64a5"
+    }
+  ]
+}

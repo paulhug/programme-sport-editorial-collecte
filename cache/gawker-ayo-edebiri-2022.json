@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "gawker-ayo-edebiri-2022",
+    "url": "https://www.gawkerarchives.com/culture/ayo-edebiri-the-bear-interview-big-mouth",
+    "title": "Ayo Edebiri’s Most Combative Interview to Date",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:21:14.723845Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1476view1",
+    "note": "Entretien comique d’Olivia Craighead avec son amie Ayo Edebiri, 5 décembre 2022 ; archive du média d’origine."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-99e61b4201a158e710c685bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-99e61b4201a158e710c685bd/text_witness",
+      "excerpt_sha256": "1971436df311664045ba368053cca913e695a0b64e9bfbc96e38776d55df32bc"
+    },
+    {
+      "candidate_id": "w2-34eb6698a20d9325e3fec7f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-34eb6698a20d9325e3fec7f7/text_witness",
+      "excerpt_sha256": "e4c660be10dfbbfb9a8c8861a61b1a3ae17a1da3f6b46272cd81b56be2cb3f6d"
+    },
+    {
+      "candidate_id": "w2-2370aa8ec1e053bad7044c5c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2370aa8ec1e053bad7044c5c/text_witness",
+      "excerpt_sha256": "a08c17f8763080c35c8096bea53d7b52142863e9f866b290bf63bea3bfd8514b"
+    }
+  ]
+}

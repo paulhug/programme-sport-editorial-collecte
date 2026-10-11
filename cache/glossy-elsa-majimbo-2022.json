@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "glossy-elsa-majimbo-2022",
+    "url": "https://www.glossy.co/pop/influencer-elsa-majimbo-on-securing-fashion-partnerships-and-making-money/",
+    "title": "Influencer Elsa Majimbo on securing fashion partnerships and making money",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:21:53.129899Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1478view1",
+    "note": "Entretien de Sara Spruch-Feiner, 12 décembre 2022. Article commercial accessible ; autres liens Member Exclusive non consultés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3af269546e808427f42b8409",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3af269546e808427f42b8409/text_witness",
+      "excerpt_sha256": "3946c2180fa0e2b765921fa7c0b3c3850dd4e575296390b0e6bae8c887470c2b"
+    },
+    {
+      "candidate_id": "w2-37a1657e1d4ea6efa42a349a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-37a1657e1d4ea6efa42a349a/text_witness",
+      "excerpt_sha256": "31c8614c98d9d6838f3e440e4f482c6b1c3a2866efaf81795f1f23213b67dda6"
+    },
+    {
+      "candidate_id": "w2-23b2d16f7315379a5332a1da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23b2d16f7315379a5332a1da/text_witness",
+      "excerpt_sha256": "6777d739ddd6bb7aaa8b7f535703e6fd4b284270d0e8857947a8907e294cdd3c"
+    }
+  ]
+}
