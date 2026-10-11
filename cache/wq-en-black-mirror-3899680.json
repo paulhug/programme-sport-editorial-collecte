@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-black-mirror-3899680",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3899680",
+    "title": "Black Mirror",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:45:00Z",
+    "revision": "oldid 3899680",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot779"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7d0104f93d2d3a0e086c907b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7d0104f93d2d3a0e086c907b/text_witness",
+      "excerpt_sha256": "aa15822474c6d53b95e7029f687b71f036bd99bb413461466845c7e082c3b431"
+    },
+    {
+      "candidate_id": "w2-656b71338eb49239c68d0cbd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-656b71338eb49239c68d0cbd/text_witness",
+      "excerpt_sha256": "8afe703feaa69b93ce679c611a179c433965ef2a8e738c93b7a032073a94739f"
+    }
+  ]
+}

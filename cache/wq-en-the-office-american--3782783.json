@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-the-office-american--3782783",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3782783",
+    "title": "The Office (American TV series)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:45:00Z",
+    "revision": "oldid 3782783",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot779"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f57e3600d36f34f25f569cfd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f57e3600d36f34f25f569cfd/text_witness",
+      "excerpt_sha256": "02a6f0edd892940b137c31c1c5e71691f2d0b6fc8758fc80fd7312fea1e20344"
+    }
+  ]
+}

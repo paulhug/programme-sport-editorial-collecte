@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-the-mandalorian-3967041",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3967041",
+    "title": "The Mandalorian",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:45:00Z",
+    "revision": "oldid 3967041",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot779"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67fd5e51da36120f8a09e7c4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67fd5e51da36120f8a09e7c4/text_witness",
+      "excerpt_sha256": "4f0ac18a8842b61027442fcb33d20463d8fbde95430405ee353170fd6846e740"
+    },
+    {
+      "candidate_id": "w2-307a40b21316d08a765674ec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-307a40b21316d08a765674ec/text_witness",
+      "excerpt_sha256": "16b1e9370b67559a390616f0585489b125b9d1688d8acffb6f5868fccf33bb6c"
+    },
+    {
+      "candidate_id": "w2-df563b97163bcf4052fd63a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df563b97163bcf4052fd63a8/text_witness",
+      "excerpt_sha256": "6acf2b36d6a95414993f9758d876fa6a093209a5c64f4e2a6040ce58341ed83e"
+    },
+    {
+      "candidate_id": "w2-54ee0ca0b6e9a97f62a0cf74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-54ee0ca0b6e9a97f62a0cf74/text_witness",
+      "excerpt_sha256": "b988b6dc1d3a80fcd8b8690d02571761aee394aa1cbeb9077c2d3b879c80813f"
+    }
+  ]
+}

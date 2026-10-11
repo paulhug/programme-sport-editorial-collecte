@@ -125,6 +125,9 @@ Lot 777 : 7 citations, 3 sources nouvelles, 0 rejet. *The Princess Bride* (24), 
 
 Lot 778 : 8 citations, 4 sources nouvelles, 0 rejet. *The Wire* (24), *BoJack Horseman* (8, le milieu du discours est déjà à l’index), *The West Wing* (16), *Sherlock* (21, auteur non nommé). « You come at the king » déjà à l’index. *Breaking Bad*, *Mad Men* et *The Simpsons* ouverts : pages-index, pas de répliques exploitables. Traductions de travail. `verify` : 3 110. Tests : 18, OK. Prochain lot : 779.
 
+Lot 779 : 9 citations, 4 sources nouvelles, 0 rejet. *Black Mirror* (22), *The Office* (4, légende, auteur non nommé), *The Mandalorian* (22, auteur non nommé), *The Last of Us* (16). « This is the Way » déjà à l’index. Traductions de travail. `verify` : 3 119. Tests : 18, OK. Prochain lot : 780.
+
+
 
 
 
