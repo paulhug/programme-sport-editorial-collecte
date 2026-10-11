@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-ru--4739517",
+    "url": "https://ru.wikisource.org/w/index.php?oldid=4739517",
+    "title": "Кот и Повар (Крылов) — Wikisource (ru), oldid 4739517",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:42:41Z",
+    "revision": "oldid 4739517",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eaa3456054950afe2aa33e06",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eaa3456054950afe2aa33e06/text_witness",
+      "excerpt_sha256": "9bb69816f95ed805f8961e4e40c72ba5af7c6eead057a8d04c0c881a0dfbba0c"
+    }
+  ]
+}

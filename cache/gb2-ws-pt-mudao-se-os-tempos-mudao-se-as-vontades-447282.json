@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-pt-mudao-se-os-tempos-mudao-se-as-vontades-447282",
+    "url": "https://pt.wikisource.org/w/index.php?oldid=447282",
+    "title": "Mudão-se os tempos, mudão-se as vontades — Wikisource (pt), oldid 447282",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:27Z",
+    "revision": "oldid 447282",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-43623c0ef0b313cd250fa7c8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-43623c0ef0b313cd250fa7c8/text_witness",
+      "excerpt_sha256": "870c1246888da51e3ec42b5c4fc1f82550f24f95a7eeb8ba908047f692721e04"
+    }
+  ]
+}

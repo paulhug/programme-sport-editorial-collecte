@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-mariage-de-figaro-acte-v-5009052",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=5009052",
+    "title": "Le Mariage de Figaro/Acte V — Wikisource (fr), oldid 5009052",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:54Z",
+    "revision": "oldid 5009052",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-55530c85952561c241bc9986",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55530c85952561c241bc9986/text_witness",
+      "excerpt_sha256": "ea36fdde860e85bd59afcb90538345be47aaab71705808c92cf806dd283c9b8d"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-la-carmina-horatius-liber-ii-carmen-xvi-86410",
+    "url": "https://la.wikisource.org/w/index.php?oldid=86410",
+    "title": "Carmina (Horatius)/Liber II/Carmen XVI — Wikisource (la), oldid 86410",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:42:41Z",
+    "revision": "oldid 86410",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1994fc450f766207a8c013a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1994fc450f766207a8c013a1/text_witness",
+      "excerpt_sha256": "60b0e6f166b9457936e8e8f01726730e757af5da709b691e4ecc736a9d9caa65"
+    }
+  ]
+}

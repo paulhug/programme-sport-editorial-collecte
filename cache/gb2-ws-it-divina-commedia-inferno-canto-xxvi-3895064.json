@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-it-divina-commedia-inferno-canto-xxvi-3895064",
+    "url": "https://it.wikisource.org/w/index.php?oldid=3895064",
+    "title": "Divina Commedia/Inferno/Canto XXVI — Wikisource (it), oldid 3895064",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:09Z",
+    "revision": "oldid 3895064",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3420c2d5a97019b99cabaf20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3420c2d5a97019b99cabaf20/text_witness",
+      "excerpt_sha256": "7bd5477936dfabd3062d73f40af101e85bdd4a586eae58058431a9a3361f21da"
+    }
+  ]
+}

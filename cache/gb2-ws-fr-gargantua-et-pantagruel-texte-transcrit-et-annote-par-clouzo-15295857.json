@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-gargantua-et-pantagruel-texte-transcrit-et-annote-par-clouzo-15295857",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=15295857",
+    "title": "Gargantua et Pantagruel (Texte transcrit et annoté par Clouzot)/P7 — Wikisource (fr), oldid 15295857",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:54Z",
+    "revision": "oldid 15295857",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea34e5358d06ad6ec5411b62",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea34e5358d06ad6ec5411b62/text_witness",
+      "excerpt_sha256": "1a7f45edb7be42b1bd28ff54a287325d3e9f29d1b56d339d519a963df910b035"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-du-contrat-social-edition-beaulavon-1903-livre-i-i-6719515",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=6719515",
+    "title": "Du contrat social (Édition Beaulavon 1903)/Livre I-I — Wikisource (fr), oldid 6719515",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:54Z",
+    "revision": "oldid 6719515",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7544263c830dc70f09d269ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7544263c830dc70f09d269ac/text_witness",
+      "excerpt_sha256": "a8f0eac3e88a2c37a2d82da740453cb36e096e77312022360e495071a18b142b"
+    }
+  ]
+}

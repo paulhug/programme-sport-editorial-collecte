@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-poesies-nouvelles-1836-1852-tristesse-9018125",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=9018125",
+    "title": "Poésies nouvelles (1836-1852)/Tristesse — Wikisource (fr), oldid 9018125",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:54Z",
+    "revision": "oldid 9018125",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a235851664f6750e3e13bbe8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a235851664f6750e3e13bbe8/text_witness",
+      "excerpt_sha256": "52c4a637620cb0e08ab321c207ddd41263d47751667c0a18f5b1636b17c0be42"
+    }
+  ]
+}

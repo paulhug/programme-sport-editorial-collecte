@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-fables-de-la-fontaine-ed-1874-le-lion-et-le-rat-13176486",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=13176486",
+    "title": "Fables de La Fontaine (éd. 1874)/Le Lion et le Rat — Wikisource (fr), oldid 13176486",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:54Z",
+    "revision": "oldid 13176486",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-89f30f1825fdf6ac27116b39",
+      "excerpt_pointer": "data/candidates.jsonl#w2-89f30f1825fdf6ac27116b39/text_witness",
+      "excerpt_sha256": "e321f9febc48b330439afbc02145e3154fd55d07e1947622d5c5da9118d4b77b"
+    }
+  ]
+}

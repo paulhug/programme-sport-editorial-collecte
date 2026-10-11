@@ -11073,9 +11073,10 @@
     ]
   },
   "gb2-ws-en-the-works-of-the-rev-jonathan-swift-volume-9-the-drapiers-le-10241449": {
-    "quoted_words": 13,
+    "quoted_words": 25,
     "processed": [
-      "85facf5f7449f7246573693fb20ee872b34c6d5371d1e03c227d8ff7bc1e33a9"
+      "85facf5f7449f7246573693fb20ee872b34c6d5371d1e03c227d8ff7bc1e33a9",
+      "2d5a8429a2ca26bfd75c2f083d6124d049cbb57c2466fea9397d80c67e44132c"
     ]
   },
   "gb2-ws-en-the-rambler-2-13904568": {
@@ -11166,6 +11167,165 @@
     "quoted_words": 12,
     "processed": [
       "a761abafee64cfcf6185deb74493a30b5b89ae06d375c191f28bc24c048311bf"
+    ]
+  },
+  "gb2-ws-la-epistulae-morales-ad-lucilium-liber-i-85364": {
+    "quoted_words": 12,
+    "processed": [
+      "fae4465d3aab91f6091c7103413397b6cda70c7c34111657677278d2dfc6b3bd",
+      "1ef2522e12899f05c12b512abb4e16f6b014ab11c431d63ca19ceb25ae27e527"
+    ]
+  },
+  "gb2-ws-la-carmina-catullus-ed-merrill-carmen-lxxxv-279839": {
+    "quoted_words": 3,
+    "processed": [
+      "fbf397a46ec1f1260348813234d77ef37de9c404a83d07b1ad629a71789597dc"
+    ]
+  },
+  "gb2-ws-la-carmina-horatius-liber-ii-carmen-xvi-86410": {
+    "quoted_words": 6,
+    "processed": [
+      "b9e672645234d736a66b3ab4255288d5950bf10a626eff2a602be14b460d4739"
+    ]
+  },
+  "gb2-ws-la-saturae-iuvenalis-bucheler-liber-ii-satura-vi-194653": {
+    "quoted_words": 4,
+    "processed": [
+      "31d6ba7a5e94c80e7c708e884bf5790e3cbde0d6e1cba4cbc6188f21be55986e"
+    ]
+  },
+  "gb2-ws-ru-1911-i-3986257": {
+    "quoted_words": 4,
+    "processed": [
+      "ca73d832cfd5f760254fdf9176701f4fa7d55878037cf1b0e60dc8ec85d42988"
+    ]
+  },
+  "gb2-ws-ru-v-5634112": {
+    "quoted_words": 5,
+    "processed": [
+      "e7b0fdb415b1a0210a7f0829d289a430a85fda5bdc952681e891e60193402028"
+    ]
+  },
+  "gb2-ws-ru--4739517": {
+    "quoted_words": 5,
+    "processed": [
+      "f6506d86531cfafd3b10c1bd57b0c4d58efb831c2ee7c3ffced98a4c86fadf02"
+    ]
+  },
+  "gb2-ws-pt-quincas-borba-vi-213371": {
+    "quoted_words": 4,
+    "processed": [
+      "552f77a32c1d306e6cd62d70a1eaa3dea7996b3f3e42c556b651441cd63a7b47"
+    ]
+  },
+  "gb2-ws-en-franklin-d-roosevelt-s-first-inaugural-address-14821171": {
+    "quoted_words": 10,
+    "processed": [
+      "0dac1b3895b7e85179502ea2711d23888f66fe46e936cdfe450507b46cf14bc1"
+    ]
+  },
+  "gb2-ws-en-john-f-kennedy-s-inaugural-address-15124799": {
+    "quoted_words": 9,
+    "processed": [
+      "491d1724154d72947afced9e3298a262abef3d22fb6b844d1b621cad5618b50f"
+    ]
+  },
+  "gb2-ws-it-divina-commedia-inferno-canto-xxvi-3895064": {
+    "quoted_words": 7,
+    "processed": [
+      "813c301d1e7acfb5eed78c1eb20b0efa4f8456028ac4d1d4454b022dd27d24c4"
+    ]
+  },
+  "gb2-ws-it-divina-commedia-inferno-canto-v-3686233": {
+    "quoted_words": 6,
+    "processed": [
+      "9b6ac5336cbe712f0f78baa997bc6a5fa95be1516b6a0325f36c24bea9540c89"
+    ]
+  },
+  "gb2-ws-de-faust-der-tragodie-erster-teil-3790310": {
+    "quoted_words": 8,
+    "processed": [
+      "038fc7c0b8056b08d7b0e2a27890505642985b18487fb24dfd08fae68079b5f7"
+    ]
+  },
+  "gb2-ws-zh--11118093": {
+    "quoted_words": 1,
+    "processed": [
+      "c26f0fb0e234fcf1967ffa4d24ac3fa1f12e5288017c1de75a95af25325ad682"
+    ]
+  },
+  "gb2-ws-ru-1977-1-5059920": {
+    "quoted_words": 7,
+    "processed": [
+      "944f794f8d59a4ad2776e0f48feafab98a2f5bbb3b9d0feda9167e7b40f98ea9"
+    ]
+  },
+  "gb2-ws-en-gettysburg-address-bliss-copy-11920247": {
+    "quoted_words": 16,
+    "processed": [
+      "413579f0873ec7bc58e44e0b4c0c8d6a6343f9552ac0a73c2197fe6bccd980e4"
+    ]
+  },
+  "gb2-ws-pt-mudao-se-os-tempos-mudao-se-as-vontades-447282": {
+    "quoted_words": 6,
+    "processed": [
+      "1b1d707104f8d9d2dbe9fc1b7e8bd559874471f4beb21954f5ea9982a64a3e00"
+    ]
+  },
+  "gb2-ws-fr-le-mariage-de-figaro-acte-v-5009052": {
+    "quoted_words": 25,
+    "processed": [
+      "58ab4b5ff93d00ec0b4681d75cde6f6c434529288d2c3f996ec44685d032a045",
+      "9f05f79680640487d60c7b9a8b9410de02e45d4fae07c9817c0b2563647ca388"
+    ]
+  },
+  "gb2-ws-fr-gargantua-et-pantagruel-texte-transcrit-et-annote-par-clouzo-15295857": {
+    "quoted_words": 8,
+    "processed": [
+      "8d3d035e28b6d035ac11a3ec3567866716a4494dd2fdd65521663f13b637b2f6"
+    ]
+  },
+  "gb2-ws-fr-du-contrat-social-edition-beaulavon-1903-livre-i-i-6719515": {
+    "quoted_words": 11,
+    "processed": [
+      "9697dd15517b7b5b5a4b6db25fd6a4de6c503860f8d09abffcf7fe07bfe6d4fb"
+    ]
+  },
+  "gb2-ws-fr-discours-de-la-methode-ed-cousin-premiere-partie-14905611": {
+    "quoted_words": 11,
+    "processed": [
+      "5d8a9ecca5675cb642cb5336fb1ee4bb78c43f5c06f6dba1ee2f1ec8f7aa1d79"
+    ]
+  },
+  "gb2-ws-fr-romances-sans-paroles-1891-il-pleure-dans-mon-cur-13177279": {
+    "quoted_words": 11,
+    "processed": [
+      "410bef32b33d12ef6ddb70188d6e73bc66efd063645a06ab4786d775506e1368"
+    ]
+  },
+  "gb2-ws-fr-poesies-nouvelles-1836-1852-tristesse-9018125": {
+    "quoted_words": 12,
+    "processed": [
+      "e1ba907d733efee9a7131563a75a9434bf2dfee6374788163de13fd4589be7b5"
+    ]
+  },
+  "gb2-ws-fr-poemes-saturniens-1866-chanson-dautomne-13177234": {
+    "quoted_words": 7,
+    "processed": [
+      "749b388d827cf719247f3971ab78cf3d78c08e01ec9d6a210003782209b42e1c"
+    ]
+  },
+  "gb2-ws-fr-fables-de-la-fontaine-ed-1874-les-femmes-et-le-secret-12789666": {
+    "quoted_words": 6,
+    "processed": [
+      "a8f29477d1c62f1799895f7097db9a1d72b594a76f6feb77edaa2858cb1835df"
+    ]
+  },
+  "gb2-ws-fr-fables-de-la-fontaine-ed-1874-le-lion-et-le-rat-13176486": {
+    "quoted_words": 21,
+    "processed": [
+      "dd647a9555b81f334f75c001ab7ab582bec6caa70018641e0833046e30a27a1c",
+      "e8eb2180ce8fc054a7e527c0bf69af23894bfe07086b8619f8b21fc80cf9c2c4"
     ]
   }
 }

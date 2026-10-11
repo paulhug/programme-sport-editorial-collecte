@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-ru-1911-i-3986257",
+    "url": "https://ru.wikisource.org/w/index.php?oldid=3986257",
+    "title": "Горе от ума (Грибоедов)/ПСС 1911 (ВТ)/Действие I — Wikisource (ru), oldid 3986257",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:42:41Z",
+    "revision": "oldid 3986257",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f38768e6641f1aec1cf74844",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f38768e6641f1aec1cf74844/text_witness",
+      "excerpt_sha256": "c9effd93b278aa43f5c6e56883cb0e38d0275b48796781dda39a600aa383036f"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-gettysburg-address-bliss-copy-11920247",
+    "url": "https://en.wikisource.org/w/index.php?oldid=11920247",
+    "title": "Gettysburg Address (Bliss copy) — Wikisource (en), oldid 11920247",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:09Z",
+    "revision": "oldid 11920247",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2515870d67cf8d907e26585e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2515870d67cf8d907e26585e/text_witness",
+      "excerpt_sha256": "750632428995618fc5207470a703a49f64ec14d76bc029746283669d5d3611d5"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-de-faust-der-tragodie-erster-teil-3790310",
+    "url": "https://de.wikisource.org/w/index.php?oldid=3790310",
+    "title": "Faust - Der Tragödie erster Teil — Wikisource (de), oldid 3790310",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:09Z",
+    "revision": "oldid 3790310",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0249495fa2f9ae0fc1bf73f8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0249495fa2f9ae0fc1bf73f8/text_witness",
+      "excerpt_sha256": "6a7648a0d64bdf63e6bd176404768fa18731c80f43fe8d39efbf0da6ac144e1e"
+    }
+  ]
+}

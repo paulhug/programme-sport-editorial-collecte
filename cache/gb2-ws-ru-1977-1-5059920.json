@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-ru-1977-1-5059920",
+    "url": "https://ru.wikisource.org/w/index.php?oldid=5059920",
+    "title": "Евгений Онегин (Пушкин)/ПСС 1977 (СО)/Глава 1 — Wikisource (ru), oldid 5059920",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:09Z",
+    "revision": "oldid 5059920",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cdaf65a4d205462ebcb75dff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cdaf65a4d205462ebcb75dff/text_witness",
+      "excerpt_sha256": "bddd350c65c8649808b03c80c151d3f715a43643c0a2636eee677817c608e6fd"
+    }
+  ]
+}

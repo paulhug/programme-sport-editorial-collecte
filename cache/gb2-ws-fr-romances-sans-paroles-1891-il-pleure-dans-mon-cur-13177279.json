@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-romances-sans-paroles-1891-il-pleure-dans-mon-cur-13177279",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=13177279",
+    "title": "Romances sans paroles (1891)/Il pleure dans mon cœur — Wikisource (fr), oldid 13177279",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:54Z",
+    "revision": "oldid 13177279",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8004d536dd58b62756a78328",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8004d536dd58b62756a78328/text_witness",
+      "excerpt_sha256": "3666ea9d9f0491d1cf50c6e6ae5a91abce6f24152d25f62c67d80ce25354717f"
+    }
+  ]
+}

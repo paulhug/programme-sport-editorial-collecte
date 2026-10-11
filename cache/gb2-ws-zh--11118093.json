@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-zh--11118093",
+    "url": "https://zh.wikisource.org/w/index.php?oldid=11118093",
+    "title": "論語/學而第一 — Wikisource (zh), oldid 11118093",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:43:09Z",
+    "revision": "oldid 11118093",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a6c1304a4f57612945881d1d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6c1304a4f57612945881d1d/text_witness",
+      "excerpt_sha256": "79509840f9f0a4e4c6de547264e9101b569fb7cbc8098beb0f6b255a8f56803a"
+    }
+  ]
+}

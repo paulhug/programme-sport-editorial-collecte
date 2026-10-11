@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-la-carmina-catullus-ed-merrill-carmen-lxxxv-279839",
+    "url": "https://la.wikisource.org/w/index.php?oldid=279839",
+    "title": "Carmina (Catullus, ed. Merrill)/Carmen LXXXV — Wikisource (la), oldid 279839",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:42:41Z",
+    "revision": "oldid 279839",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b4810b90586d96b3cf8b2d48",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4810b90586d96b3cf8b2d48/text_witness",
+      "excerpt_sha256": "b82ba09844d00561551a455f0ce0463f1b27ab224fb3a69cae6e37d853f486c5"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-ru-v-5634112",
+    "url": "https://ru.wikisource.org/w/index.php?oldid=5634112",
+    "title": "Ревизор (Гоголь)/Действие V — Wikisource (ru), oldid 5634112",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:42:41Z",
+    "revision": "oldid 5634112",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9009"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c56cae3ea316404c14bff7c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c56cae3ea316404c14bff7c6/text_witness",
+      "excerpt_sha256": "8dc5f9b405731ff8221417022a9e8ad892ef6e6f483716f5953d16d8c04301e3"
+    }
+  ]
+}
