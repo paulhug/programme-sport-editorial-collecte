@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-c0d5d4",
+    "url": "https://ar.wikisource.org/w/index.php?title=%D9%83%D9%84%D9%8A%D9%84%D8%A9%20%D9%88%D8%AF%D9%85%D9%86%D8%A9%20%28%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C%201937%29/%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%A3%D8%B3%D8%AF%20%D9%88%D8%A7%D9%84%D8%AB%D9%88%D8%B1&oldid=593507",
+    "title": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الأسد والثور » — ar.wikisource (révision 593507)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:57:45+02:00",
+    "revision": "oldid 593507",
+    "rights": "Texte du VIIIe siècle ; édition Bûlâq 1937 : texte ancien du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9034"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-38d10a5965cb932381ef9884",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38d10a5965cb932381ef9884/text_witness",
+      "excerpt_sha256": "f5e0103049bae3f1844064ace60b808806557a6fd39345b32263172583025161"
+    }
+  ]
+}

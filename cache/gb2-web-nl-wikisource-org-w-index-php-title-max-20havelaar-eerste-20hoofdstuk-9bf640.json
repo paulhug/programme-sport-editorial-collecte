@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-nl-wikisource-org-w-index-php-title-max-20havelaar-eerste-20hoofdstuk-9bf640",
+    "url": "https://nl.wikisource.org/w/index.php?title=Max%20Havelaar/EERSTE%20HOOFDSTUK&oldid=161608",
+    "title": "Multatuli (Eduard Douwes Dekker), « Max Havelaar/EERSTE HOOFDSTUK » — nl.wikisource (révision 161608)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:57:45+02:00",
+    "revision": "oldid 161608",
+    "rights": "Multatuli mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9034"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3716cb53f1dada65a7b1a7d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3716cb53f1dada65a7b1a7d/text_witness",
+      "excerpt_sha256": "a5648d2076cceefda6aa0cadba57ea486ccf4f774189edc7d79aefb798df1273"
+    },
+    {
+      "candidate_id": "w2-7e03b0af32f8f6e0a56447e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e03b0af32f8f6e0a56447e8/text_witness",
+      "excerpt_sha256": "865cf93b4b7c4511a66866ba4f194a68199ddfe848710bb9a17c16529cfc883d"
+    }
+  ]
+}

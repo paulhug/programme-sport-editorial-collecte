@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20xviii-old-71f1e5",
+    "url": "https://it.wikisource.org/w/index.php?title=Il%20Principe/Capitolo%20XVIII&oldid=3702267",
+    "title": "Niccolò Machiavelli, « Il Principe/Capitolo XVIII » — it.wikisource (révision 3702267)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:57:45+02:00",
+    "revision": "oldid 3702267",
+    "rights": "Machiavel mort en 1527 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9034"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6f772d1c1d1ae376e95048d0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6f772d1c1d1ae376e95048d0/text_witness",
+      "excerpt_sha256": "af463e4361ec196e540ca3f585e9ad99ec917d0f3d4386419e0173bf863f6464"
+    },
+    {
+      "candidate_id": "w2-dff11fc885e109738803cc0a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dff11fc885e109738803cc0a/text_witness",
+      "excerpt_sha256": "a64a5e5d02e6be4a936dd49ba467f5312d40b0800d0d96f01cb662ec2c81cea7"
+    }
+  ]
+}

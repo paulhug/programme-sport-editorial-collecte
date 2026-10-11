@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20xxv-oldid-3613d4",
+    "url": "https://it.wikisource.org/w/index.php?title=Il%20Principe/Capitolo%20XXV&oldid=3702273",
+    "title": "Niccolò Machiavelli, « Il Principe/Capitolo XXV » — it.wikisource (révision 3702273)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:57:45+02:00",
+    "revision": "oldid 3702273",
+    "rights": "Machiavel mort en 1527 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9034"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6dd4c70c7d08a225546ba9eb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6dd4c70c7d08a225546ba9eb/text_witness",
+      "excerpt_sha256": "7ffd37eacf72a2e5567bad4e22c3fa973d8b5d8afaacadf912042ad5a639a787"
+    }
+  ]
+}

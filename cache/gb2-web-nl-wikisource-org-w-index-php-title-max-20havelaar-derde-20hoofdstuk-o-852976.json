@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-nl-wikisource-org-w-index-php-title-max-20havelaar-derde-20hoofdstuk-o-852976",
+    "url": "https://nl.wikisource.org/w/index.php?title=Max%20Havelaar/DERDE%20HOOFDSTUK&oldid=161604",
+    "title": "Multatuli (Eduard Douwes Dekker), « Max Havelaar/DERDE HOOFDSTUK » — nl.wikisource (révision 161604)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:57:45+02:00",
+    "revision": "oldid 161604",
+    "rights": "Multatuli mort en 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9034"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cfd9be34895b2c4a41e47961",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfd9be34895b2c4a41e47961/text_witness",
+      "excerpt_sha256": "9f6f6c73d39e1d52674397075ed32dd2d90d11eb6669d41802be177ad0906a11"
+    }
+  ]
+}

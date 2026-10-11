@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-il-20principe-capitolo-20xvii-oldi-e49c2d",
+    "url": "https://it.wikisource.org/w/index.php?title=Il%20Principe/Capitolo%20XVII&oldid=3702266",
+    "title": "Niccolò Machiavelli, « Il Principe/Capitolo XVII » — it.wikisource (révision 3702266)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:57:45+02:00",
+    "revision": "oldid 3702266",
+    "rights": "Machiavel mort en 1527 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "gb2-p3-9034"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e180c7681ea1f8a8614338ad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e180c7681ea1f8a8614338ad/text_witness",
+      "excerpt_sha256": "f7a2c4c374a26f0c21bae1486f94c96fdc5bf4897d810f4c70d9b7ee61bd2e6c"
+    },
+    {
+      "candidate_id": "w2-4cab373f67960e7b6d5dbfd3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cab373f67960e7b6d5dbfd3/text_witness",
+      "excerpt_sha256": "d355bed160525aaea6eef121c42a9782ef6fc89d48532281e8a93b570bb488ba"
+    }
+  ]
+}
