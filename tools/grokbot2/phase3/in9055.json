@@ -1,0 +1,750 @@
+{
+ "lot": "9055",
+ "sources": [
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-4fc550",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/V&oldid=545858",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/V » — pt.wikisource (révision 545858)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 545858",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-6d198d",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXVII&oldid=296702",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXVII » — pt.wikisource (révision 296702)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 296702",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-4c54bf",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXXIV&oldid=296709",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXXIV » — pt.wikisource (révision 296709)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 296709",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-f5912d",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXII&oldid=296697",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXII » — pt.wikisource (révision 296697)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 296697",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-142767",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/LXIX&oldid=296744",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/LXIX » — pt.wikisource (révision 296744)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 296744",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-e37fc2",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/LVI&oldid=296731",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/LVI » — pt.wikisource (révision 296731)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 296731",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-a5c95a",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/CVIII&oldid=296632",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CVIII » — pt.wikisource (révision 296632)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 296632",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-fec612",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/IV&oldid=545857",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/IV » — pt.wikisource (révision 545857)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 545857",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-967122",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XCVIII&oldid=296773",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XCVIII » — pt.wikisource (révision 296773)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 296773",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-5a9c65",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/CLX&oldid=438516",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CLX » — pt.wikisource (révision 438516)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 438516",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-e38a92",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/CXXXI&oldid=296659",
+   "title": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CXXXI » — pt.wikisource (révision 296659)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:20:06+02:00",
+   "revision": "oldid 296659",
+   "rights": "Machado de Assis mort en 1908, édition 1881 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9055"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-4fc550",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/V » — pt | Assim corre a sorte dos homens.",
+   "text_witness": "Assim corre a sorte dos homens.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Ainsi va le sort des hommes.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. V",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/V » — pt.wikisource (révision 545858)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-4fc550",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/V » — pt | Tinha então 54 annos, era uma ruina, uma imponente",
+   "text_witness": "Tinha então 54 annos, era uma ruina, uma imponente ruina.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "J’avais alors 54 ans, j’étais une ruine, une imposante ruine.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. V",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/V » — pt.wikisource (révision 545858)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "SELF_DEPRECATING",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-6d198d",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXVII »  | a morte não me tornou rabugento, nem injusto.",
+   "text_witness": "a morte não me tornou rabugento, nem injusto.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "la mort ne m’a rendu ni grincheux ni injuste.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. XXVII",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXVII » — pt.wikisource (révision 296702)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "DARK",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-6d198d",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXVII »  | é uma errata pensante, isso sim.",
+   "text_witness": "é uma errata pensante, isso sim.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "c’est un erratum pensant, voilà tout.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. XXVII",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "Réponse à Pascal : l’homme n’est pas un roseau pensant.",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXVII » — pt.wikisource (révision 296702)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-4c54bf",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXXIV »  | Não, alma sensível, eu não sou cínico, eu fui home",
+   "text_witness": "Não, alma sensível, eu não sou cínico, eu fui homem",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Non, âme sensible, je ne suis pas cynique, j’ai été homme ;",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. XXXIV",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXXIV » — pt.wikisource (révision 296709)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-f5912d",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXII » — | Capítulos compridos quadram melhor a leitores pesa",
+   "text_witness": "Capítulos compridos quadram melhor a leitores pesadões",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Les longs chapitres conviennent mieux aux lecteurs lourdauds ;",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. XXII",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XXII » — pt.wikisource (révision 296697)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-142767",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/LXIX » — | O tartaro tem a virtude de fazer Tartaros.",
+   "text_witness": "O tartaro tem a virtude de fazer Tartaros.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Le tartre a la vertu de faire des Tartares.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. LXIX",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "À propos du fou Romualdo, qui se croit Tamerlan.",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/LXIX » — pt.wikisource (révision 296744)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-e37fc2",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/LVI » —  | Não ha amor possivel sem a opportunidade dos sujei",
+   "text_witness": "Não ha amor possivel sem a opportunidade dos sujeitos.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Il n’y a pas d’amour possible sans l’opportunité des sujets.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. LVI",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/LVI » — pt.wikisource (révision 296731)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-a5c95a",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CVIII »  | emfim, era amor sem amor, isto é, sem delirio",
+   "text_witness": "emfim, era amor sem amor, isto é, sem delirio",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "enfin, c’était de l’amour sans amour, c’est-à-dire sans délire ;",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. CVIII",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CVIII » — pt.wikisource (révision 296632)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-fec612",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/IV » — p | Deus te livre, leitor, de uma idéa fixa",
+   "text_witness": "Deus te livre, leitor, de uma idéa fixa",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Dieu te garde, lecteur, d’une idée fixe ;",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. IV",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/IV » — pt.wikisource (révision 545857)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-fec612",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/IV » — p | Deixemos a historia com os seus caprichos de dama ",
+   "text_witness": "Deixemos a historia com os seus caprichos de dama elegante.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Laissons l’histoire à ses caprices de dame élégante.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. IV",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/IV » — pt.wikisource (révision 545857)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-967122",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XCVIII » | Mas emfim eu escrevo as minhas memorias e não as t",
+   "text_witness": "Mas emfim eu escrevo as minhas memorias e não as tuas, leitor pacato.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Mais enfin, j’écris mes mémoires et non les tiennes, paisible lecteur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. XCVIII",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/XCVIII » — pt.wikisource (révision 296773)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "IRONIC",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-5a9c65",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CLX » —  | Este ultimo capitulo é todo de negativas.",
+   "text_witness": "Este ultimo capitulo é todo de negativas.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Ce dernier chapitre est tout en négations.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. CLX",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CLX » — pt.wikisource (révision 438516)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "DARK",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-e38a92",
+   "locator": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CXXXI »  | em amor, pelo menos, elas são um verdadeiro sepulc",
+   "text_witness": "em amor, pelo menos, elas são um verdadeiro sepulchro.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "en amour, du moins, elles sont un véritable tombeau.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memorias Posthumas de Braz Cubas (Typographia Nacional, Rio de Janeiro, 1881), chap. CXXXI",
+    "year": 1881,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "Machado de Assis, « Memórias Póstumas de Brás Cubas/CXXXI » — pt.wikisource (révision 296659)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription pt.wikisource de l’édition de référence 1881 (Typographia Nacional) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Paroles du narrateur-personnage Brás Cubas (« défunt auteur »), pas nécessairement l’opinion de Machado de Assis.",
+    "Graphie hétérogène selon les chapitres de la transcription (certains modernisés) ; reproduite telle quelle.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL",
+    "HUMOUR",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
