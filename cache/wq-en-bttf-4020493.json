@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-bttf-4020493",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4020493",
+    "title": "Back to the Future",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T14:22:10Z",
+    "revision": "oldid 4020493",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 21,
+    "retrieval_ref": "grok-classic-2026-10-11-lot756-bttf-ad-noel"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-923c3e3efbe083435dc707bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-923c3e3efbe083435dc707bc/text_witness",
+      "excerpt_sha256": "5e5fe027ddc3bbccae00705bbb1b0d9d7f76466bf849ad1deecc7d8168920fff"
+    },
+    {
+      "candidate_id": "w2-0849b90a83611b09f2c8cb66",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0849b90a83611b09f2c8cb66/text_witness",
+      "excerpt_sha256": "c1401f60d80f79aa663497b8eb7e9047474aabe89c90819711636913de7df053"
+    }
+  ]
+}

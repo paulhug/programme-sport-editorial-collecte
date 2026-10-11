@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-noel-ordure-443666",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=443666",
+    "title": "Le père Noël est une ordure",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T14:22:10Z",
+    "revision": "oldid 443666",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 16,
+    "retrieval_ref": "grok-classic-2026-10-11-lot756-bttf-ad-noel"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-669f47b67951f981cb193a1e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-669f47b67951f981cb193a1e/text_witness",
+      "excerpt_sha256": "b08ab5cbda91e21a89f61654e4605690b5e54d7626c15ae91cc2f8a1ea417160"
+    },
+    {
+      "candidate_id": "w2-d7d99ce4356bd1702b183745",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7d99ce4356bd1702b183745/text_witness",
+      "excerpt_sha256": "33b382728fd67574ebdb89455a2624271d38b7320fcec9d4d2362175bef6c0c6"
+    }
+  ]
+}

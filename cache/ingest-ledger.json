@@ -9415,5 +9415,28 @@
       "bf423b73b78ec28dbe749aa6b416a32ff8a4c880db97d71a14ae55720ca2930b",
       "1e438fd236f096617b4d172db86eeabe8f759f44d1596e6849e347b49c9c4bd0"
     ]
+  },
+  "wq-en-bttf-4020493": {
+    "quoted_words": 21,
+    "processed": [
+      "878d6bd748e519792bbddef569ce61a9eaf847c983681c35c6915612b00fbb27",
+      "7df4c8e6b06116ab38dda589dae579f7deba53d611c19b1ccdc62e032db37662"
+    ]
+  },
+  "wq-en-arrested-3721246": {
+    "quoted_words": 22,
+    "processed": [
+      "8689d813b8d4d2354c2011e120d16e9b6402539c3e88190d75f2cd485da808e0",
+      "d06dca8e708a2ffbe66f106020c6693a98c37f0d59fe0faf08ba9d3adf1cc72b",
+      "01a79715953ed61371fb550382433f686ed34d47b92dcb0b238ef80eb7a46154",
+      "c7a54c19cc8e9c8f29535ec00aeddffdf12ee3f7ed3b55349eab162147ec1589"
+    ]
+  },
+  "wq-fr-noel-ordure-443666": {
+    "quoted_words": 16,
+    "processed": [
+      "37d79e5345f80ad943d9a48d57dedeab5527a9241213c6c8652adbfd223eb16d",
+      "ba7b8030816fac1cc9cbad71ef5daef09d346f1ef36f72803e42367efcd0043b"
+    ]
   }
 }
