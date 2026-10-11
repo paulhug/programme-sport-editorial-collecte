@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-zootopia-4032881",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4032881",
+    "title": "Zootopia",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 4032881",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot767"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-49851ca63801e4dfcd7e54d1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-49851ca63801e4dfcd7e54d1/text_witness",
+      "excerpt_sha256": "16a472296dca29de682a8eb13d7fb26d50f8791f9752974ad4fcc21979675b4e"
+    },
+    {
+      "candidate_id": "w2-b45b104930bce563c6e7f32e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b45b104930bce563c6e7f32e/text_witness",
+      "excerpt_sha256": "d34ca65f63b6b76ca29b0c6ffd4e013f36c3c925286a20adf9eaf027677d8c9e"
+    },
+    {
+      "candidate_id": "w2-88c17d537a4cec6768d64ef8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-88c17d537a4cec6768d64ef8/text_witness",
+      "excerpt_sha256": "95381ff7a811dc5a89735b8ee16c6f372a6870a23a4836cce107e96456d6dcf0"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-budapest-4000031",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4000031",
+    "title": "The Grand Budapest Hotel",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 4000031",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot767"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aa278786a3a6ccb934f469e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa278786a3a6ccb934f469e5/text_witness",
+      "excerpt_sha256": "1a24f390649c0bdd45bc8f937e55f6f5b3b46b3bc249aa8394f7bf19a6380710"
+    },
+    {
+      "candidate_id": "w2-fc55a61e842568c203eeaf49",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc55a61e842568c203eeaf49/text_witness",
+      "excerpt_sha256": "e4beee5480419758318006d1479331378572cd032e6f91cd18a61e1221546a5a"
+    },
+    {
+      "candidate_id": "w2-24aa78b8ff51a88d639f93b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-24aa78b8ff51a88d639f93b5/text_witness",
+      "excerpt_sha256": "60a5841765265261aa53cebb48f8ddee94d30b89a8d149534bc0fa80500905fd"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-coraline-4026883",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4026883",
+    "title": "Coraline (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 4026883",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot767"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-86c1d38b33a727124ba1a6b0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86c1d38b33a727124ba1a6b0/text_witness",
+      "excerpt_sha256": "202dd557b08f6864d36bd7c385b85e52647a6c8d914fd9fcde0e2dc0dd13a8ac"
+    },
+    {
+      "candidate_id": "w2-793a2e13713051f4ba0d7523",
+      "excerpt_pointer": "data/candidates.jsonl#w2-793a2e13713051f4ba0d7523/text_witness",
+      "excerpt_sha256": "b7e0892d9f8a501c19035a1d83a3f8827bcbaa27e2f80f3bf2cf7b5e7546649f"
+    },
+    {
+      "candidate_id": "w2-22c6adc34e8337d42d1778a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22c6adc34e8337d42d1778a1/text_witness",
+      "excerpt_sha256": "ef41b928ae7a475550c7d3b54147fc729529028cee15ff3b41db4c9bd9f672f7"
+    }
+  ]
+}

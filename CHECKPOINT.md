@@ -101,3 +101,6 @@ Lot 765 : 7 citations, 3 sources nouvelles, 0 rejet. Pas de remplissage. *Inside
 
 Lot 766 : 26 citations, 13 sources nouvelles, 0 rejet. *Airplane!* (10), *Austin Powers* (7), *Wayne's World* (9), *Ghostbusters* (12), *The Wizard of Oz* (19, « dog » coupé par un lien), *Withnail and I* (23), *Trainspotting* (18), *The Shining* (13, la page écrit « make »), *Little Miss Sunshine* (15), *The Devil Wears Prada* (6), *Up* (4), *Kung Fu Panda* (6), *Princess Mononoke* (17, témoin anglais d’un film japonais). Traductions de travail. `verify` : 2 986. Tests : 18, OK. Prochain lot : 767.
 
+Lot 767 : 13 citations, 5 sources nouvelles, 0 rejet. *Fargo* (22), *The Grand Budapest Hotel* (25), *Zootopia* (24), *Coraline* (21), *Monty Python's Life of Brian* (16). « what have the Romans ever done for us? » déjà à l’index, non repris. Traductions de travail. `verify` : 2 999. Tests : 18, OK. Prochain lot : 768.
+
+

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-fargo-3968648",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3968648",
+    "title": "Fargo (1996 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 3968648",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot767"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2628fa5184f2f3514233741d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2628fa5184f2f3514233741d/text_witness",
+      "excerpt_sha256": "609bbd75061ea77fc99767dd42a63cb8433b91660fa5d43341e4afa5e2f93e63"
+    },
+    {
+      "candidate_id": "w2-1a42d9399d6f09a6b738cecd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a42d9399d6f09a6b738cecd/text_witness",
+      "excerpt_sha256": "9f20269175b1d32c46104fa087653e6c7178a449718a52a226dbbd9b175901a2"
+    }
+  ]
+}

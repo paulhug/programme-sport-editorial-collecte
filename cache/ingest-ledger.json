@@ -10109,5 +10109,43 @@
     "processed": [
       "dfa544c83e145bdd244a7f76aab6bc60a3c7cee43cd5be9b3725ff20c3cf0979"
     ]
+  },
+  "wq-en-fargo-3968648": {
+    "quoted_words": 22,
+    "processed": [
+      "14f63bd19d6ea587d2dbf841f5b85671303d3e6da0f2b3eff1e686674a36e3a6",
+      "7cedc2198e8d5614f30225adeebe52e6c413a312b97b97cae6846db7821ef32a"
+    ]
+  },
+  "wq-en-budapest-4000031": {
+    "quoted_words": 25,
+    "processed": [
+      "edf66601cce64e55f77873ce8432fe39f15daa07a1478ee4230b37f6dfb2221f",
+      "83c6d0c1b64ee9825978195cc6f8fccd7807292bcbf4ea90c1a5b2828bdb97f6",
+      "87d5baccf77df702d605b0880dd2beafb80bec4ea42c42b3dd8f80c91b2bbef5"
+    ]
+  },
+  "wq-en-zootopia-4032881": {
+    "quoted_words": 24,
+    "processed": [
+      "ee781eebc2ee346ceecac8b2d78cc83eab8b5dd954b186ff5204c78e6d25cbd1",
+      "1e75aec6e2932ba0ef2a98c470119db2c36c1424eb3c2af0121de90c17cd982a",
+      "1e277782f4e57dc1365f5a4a5a0ae5a631d4943a24b1197fde63b6530e53edf1"
+    ]
+  },
+  "wq-en-coraline-4026883": {
+    "quoted_words": 21,
+    "processed": [
+      "8a20cfbaf7421369a38fbc0dd5c0bf851de5b2a7f6175de4e635f04e9d277dcf",
+      "032cab3fefaa2a2296e266d701213f7c50241a21d9f1ff3905a5c3bce209b332",
+      "bda63974b03704cee927a0279d83bb9a9d9186bdc1e6ff2e4ce2f5dbaab4c656"
+    ]
+  },
+  "wq-en-brian-4000732": {
+    "quoted_words": 16,
+    "processed": [
+      "53062d03692b348ebb71ea02d4976217bba8eec9a569a855acdcb649d13e6b9d",
+      "13a6640ee7fcb0aa5866cbd9fdf027501cf4ce87a0faa1dc947dcd4afc4de45b"
+    ]
   }
 }

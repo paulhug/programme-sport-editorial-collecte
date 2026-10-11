@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-brian-4000732",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4000732",
+    "title": "Monty Python's Life of Brian",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:05:00Z",
+    "revision": "oldid 4000732",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot767"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cea703a29254657b2744f5cd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cea703a29254657b2744f5cd/text_witness",
+      "excerpt_sha256": "9ef8f21624074c211e754948e2793ed67045cf8dd9233c441ff432466763137c"
+    },
+    {
+      "candidate_id": "w2-e5eca398177232fcaf189675",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5eca398177232fcaf189675/text_witness",
+      "excerpt_sha256": "a445bef2d07275cc536fd524ba00dbe98e056bcfdef1589164bf4e7e93530b37"
+    }
+  ]
+}
