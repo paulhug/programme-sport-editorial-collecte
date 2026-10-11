@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20opere-20di-20galileo-20galile-2ce928",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20opere%20di%20Galileo%20Galilei%20-%20Vol.%20V/Scritture%20in%20difesa%20del%20sistema%20Copernicano/Lettera%20a%20madama%20Cristina%20di%20Lorena&oldid=3815114",
+    "title": "Galileo Galilei, « Le opere di Galileo Galilei - Vol. V/Scritture in difesa del sistema Copernicano/Lettera a madama Cristina di Lorena » — it.wikisource (révision 3815114)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 3815114",
+    "rights": "Galilée mort en 1642, édition Favaro (1895) : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-39be4d6c58dd047d68ac191b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-39be4d6c58dd047d68ac191b/text_witness",
+      "excerpt_sha256": "b7c8f33e71b2597f5ea2eeebbe8e19150b11838e88f1f9f77a03451da54c184c"
+    }
+  ]
+}

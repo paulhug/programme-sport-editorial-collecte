@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-george-20washington-27s-20farewell-a54fd2",
+    "url": "https://en.wikisource.org/w/index.php?title=George%20Washington%27s%20Farewell%20Address&oldid=14909868",
+    "title": "George Washington, « George Washington's Farewell Address » — en.wikisource (révision 14909868)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 14909868",
+    "rights": "Texte de 1796 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3b95b85b5c59bee5cd1564db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b95b85b5c59bee5cd1564db/text_witness",
+      "excerpt_sha256": "46b2285dbab644ecdc734f608d5ea728958897d6ec8986c18052806e2303a9a8"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-theodore-20roosevelt-27s-20inaugur-aa7d57",
+    "url": "https://en.wikisource.org/w/index.php?title=Theodore%20Roosevelt%27s%20Inaugural%20Address&oldid=14821108",
+    "title": "Theodore Roosevelt, « Theodore Roosevelt's Inaugural Address » — en.wikisource (révision 14821108)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 14821108",
+    "rights": "Texte d’un président des États-Unis prononcé dans l’exercice de ses fonctions : œuvre du gouvernement fédéral, domaine public aux États-Unis.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-77931e392a1ebaa7a7fc84bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-77931e392a1ebaa7a7fc84bf/text_witness",
+      "excerpt_sha256": "8a34de2e7188c4e4da996b292d2c1bdae0c5674da82ac360611d8c92f2eeab9f"
+    },
+    {
+      "candidate_id": "w2-753ce90115791f6ef7ee9d97",
+      "excerpt_pointer": "data/candidates.jsonl#w2-753ce90115791f6ef7ee9d97/text_witness",
+      "excerpt_sha256": "4ca831275c6029f4a9d893e4834f23c49e188b64c300891574a5209fe8830e9f"
+    }
+  ]
+}

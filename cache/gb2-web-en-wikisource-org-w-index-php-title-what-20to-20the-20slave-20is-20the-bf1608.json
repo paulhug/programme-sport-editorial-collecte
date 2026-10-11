@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-what-20to-20the-20slave-20is-20the-bf1608",
+    "url": "https://en.wikisource.org/w/index.php?title=What%20to%20the%20Slave%20Is%20the%20Fourth%20of%20July%3F&oldid=16296474",
+    "title": "Frederick Douglass, « What to the Slave Is the Fourth of July? » — en.wikisource (révision 16296474)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 16296474",
+    "rights": "Texte de 1852 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3e6545127b57d2943b2db65b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3e6545127b57d2943b2db65b/text_witness",
+      "excerpt_sha256": "893410dd0252d18859a2797f7758c4d53abd64d7d9b7380818d1f38f7ffdb811"
+    },
+    {
+      "candidate_id": "w2-0f592a94f0d2ff5bebdcf50b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f592a94f0d2ff5bebdcf50b/text_witness",
+      "excerpt_sha256": "d7f17b7925cb5d27229ffbf3252944e03ed63e4f3fe8c90e84a69d23f4c653df"
+    }
+  ]
+}

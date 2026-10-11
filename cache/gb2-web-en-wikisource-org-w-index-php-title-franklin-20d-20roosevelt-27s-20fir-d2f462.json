@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-franklin-20d-20roosevelt-27s-20fir-d2f462",
+    "url": "https://en.wikisource.org/w/index.php?title=Franklin%20D.%20Roosevelt%27s%20First%20Inaugural%20Address&oldid=14821171",
+    "title": "Franklin D. Roosevelt, « Franklin D. Roosevelt's First Inaugural Address » — en.wikisource (révision 14821171)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 14821171",
+    "rights": "Texte d’un président des États-Unis prononcé dans l’exercice de ses fonctions : œuvre du gouvernement fédéral, domaine public aux États-Unis.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b8ffd3a2665890c4848dcf40",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b8ffd3a2665890c4848dcf40/text_witness",
+      "excerpt_sha256": "458fda04bb00cba828d367ae93140e30f6d1bc17c676203f290cf5d8ae916239"
+    },
+    {
+      "candidate_id": "w2-04e2392ac9f5f72fb4e9aaa1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04e2392ac9f5f72fb4e9aaa1/text_witness",
+      "excerpt_sha256": "6365013e589d86d1eeda6c0b25d84bdcc2c6fe0a036381dc55241043f0d2b26a"
+    }
+  ]
+}

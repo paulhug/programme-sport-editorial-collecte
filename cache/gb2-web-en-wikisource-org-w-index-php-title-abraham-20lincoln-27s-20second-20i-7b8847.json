@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20second-20i-7b8847",
+    "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Second%20Inaugural%20Address&oldid=14253755",
+    "title": "Abraham Lincoln, « Abraham Lincoln's Second Inaugural Address » — en.wikisource (révision 14253755)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 14253755",
+    "rights": "Texte de 1865 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a1d4f9a2ae332371b6a07523",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a1d4f9a2ae332371b6a07523/text_witness",
+      "excerpt_sha256": "1145040d564c130263c621a9fcf3446ccd4a450f4faec5fffaf3ba4ba7eba496"
+    },
+    {
+      "candidate_id": "w2-7e567936a14938f4742f9dc8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e567936a14938f4742f9dc8/text_witness",
+      "excerpt_sha256": "0dc6ec3f2d4d59c248126dd478d337194e580dc05596605b376264501753bc1c"
+    }
+  ]
+}

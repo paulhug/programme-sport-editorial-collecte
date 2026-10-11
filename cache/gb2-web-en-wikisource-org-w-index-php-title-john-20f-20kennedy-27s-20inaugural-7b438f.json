@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-john-20f-20kennedy-27s-20inaugural-7b438f",
+    "url": "https://en.wikisource.org/w/index.php?title=John%20F.%20Kennedy%27s%20Inaugural%20Address&oldid=15124799",
+    "title": "John F. Kennedy, « John F. Kennedy's Inaugural Address » — en.wikisource (révision 15124799)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 15124799",
+    "rights": "Texte d’un président des États-Unis prononcé dans l’exercice de ses fonctions : œuvre du gouvernement fédéral, domaine public aux États-Unis.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e0adf2298640aa26b214a14d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e0adf2298640aa26b214a14d/text_witness",
+      "excerpt_sha256": "a1c6a9f59cbeb51ab256e3b9d4bbae002895a408aaf94430bbe21bec6120ffe7"
+    }
+  ]
+}

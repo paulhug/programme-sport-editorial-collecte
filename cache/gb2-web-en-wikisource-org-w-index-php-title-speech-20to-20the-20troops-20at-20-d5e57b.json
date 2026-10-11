@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-speech-20to-20the-20troops-20at-20-d5e57b",
+    "url": "https://en.wikisource.org/w/index.php?title=Speech%20to%20the%20Troops%20at%20Tilbury&oldid=13960347",
+    "title": "Élisabeth Ire d’Angleterre, « Speech to the Troops at Tilbury » — en.wikisource (révision 13960347)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 13960347",
+    "rights": "Texte de 1588 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-43ae34777259196d6ca3d498",
+      "excerpt_pointer": "data/candidates.jsonl#w2-43ae34777259196d6ca3d498/text_witness",
+      "excerpt_sha256": "8c6d886e3d1fc3354b69afd7af913b5d6b49b5c32b26b89b4eeb1ce079eafd49"
+    }
+  ]
+}

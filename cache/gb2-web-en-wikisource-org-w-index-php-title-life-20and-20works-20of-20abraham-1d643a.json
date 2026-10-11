@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-life-20and-20works-20of-20abraham-1d643a",
+    "url": "https://en.wikisource.org/w/index.php?title=Life%20and%20Works%20of%20Abraham%20Lincoln/Volume%204/A%20House%20Divided%20Against%20Itself%20Cannot%20Stand&oldid=15444262",
+    "title": "Abraham Lincoln, « Life and Works of Abraham Lincoln/Volume 4/A House Divided Against Itself Cannot Stand » — en.wikisource (révision 15444262)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 15444262",
+    "rights": "Texte de 1858, édition 1907 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5e2ef740803d4f684f401e87",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5e2ef740803d4f684f401e87/text_witness",
+      "excerpt_sha256": "cddb31f99ab6a278b4395856d65f4397af8b81b79c551fa9f118de702e6d6015"
+    }
+  ]
+}

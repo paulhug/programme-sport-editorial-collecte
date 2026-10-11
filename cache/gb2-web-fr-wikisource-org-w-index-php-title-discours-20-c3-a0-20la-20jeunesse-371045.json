@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-discours-20-c3-a0-20la-20jeunesse-371045",
+    "url": "https://fr.wikisource.org/w/index.php?title=Discours%20%C3%A0%20la%20jeunesse%20%281903%29&oldid=13740364",
+    "title": "Jean Jaurès, « Discours à la jeunesse (1903) » — fr.wikisource (révision 13740364)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 13740364",
+    "rights": "Jaurès mort en 1914 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f40c28165d251beb3d1785d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f40c28165d251beb3d1785d5/text_witness",
+      "excerpt_sha256": "6a4465eb0bec8ee81f87b52f0381c400fa6ab502ecd326a86b788a908e3949fd"
+    }
+  ]
+}

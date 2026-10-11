@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-j-e2-80-99accuse-e2-80-a6-21-oldid-bf29ab",
+    "url": "https://fr.wikisource.org/w/index.php?title=J%E2%80%99accuse%E2%80%A6%21&oldid=13208359",
+    "title": "Émile Zola, « J’accuse…! » — fr.wikisource (révision 13208359)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 13208359",
+    "rights": "Zola mort en 1902 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8363bd77536c283cf82b3dd7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8363bd77536c283cf82b3dd7/text_witness",
+      "excerpt_sha256": "8eb85c193a8fe9d4d03babadc25d3515e06a7a3fc6411feb0d28cac197d2084f"
+    },
+    {
+      "candidate_id": "w2-8e155d72fa9b8ef224438658",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e155d72fa9b8ef224438658/text_witness",
+      "excerpt_sha256": "3037c2ab371f711c0f7be85acaf8a654257e1d460a054131fdad4e890fe30ff7"
+    }
+  ]
+}

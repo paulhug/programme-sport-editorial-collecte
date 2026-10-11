@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-discours-20de-20l-c3-a9on-20gambet-d91a79",
+    "url": "https://fr.wikisource.org/w/index.php?title=Discours%20de%20L%C3%A9on%20Gambetta%20%C3%A0%20Bordeaux%20-%2026%20juin%201871&oldid=13423746",
+    "title": "Léon Gambetta, « Discours de Léon Gambetta à Bordeaux - 26 juin 1871 » — fr.wikisource (révision 13423746)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:09:00+02:00",
+    "revision": "oldid 13423746",
+    "rights": "Gambetta mort en 1882 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-749029c8f056f3236a5f42bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-749029c8f056f3236a5f42bc/text_witness",
+      "excerpt_sha256": "0dae56aac9ebc6b1ce7799692a091d0098f75d0b44cec2e41a7c7c2571322716"
+    }
+  ]
+}
