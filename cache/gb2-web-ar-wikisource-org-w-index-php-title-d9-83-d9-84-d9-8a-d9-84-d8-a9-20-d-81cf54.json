@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-81cf54",
+    "url": "https://ar.wikisource.org/w/index.php?title=%D9%83%D9%84%D9%8A%D9%84%D8%A9%20%D9%88%D8%AF%D9%85%D9%86%D8%A9%20%28%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C%201937%29/%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%86%D8%A7%D8%B3%D9%83%20%D9%88%D8%A7%D8%A8%D9%86%20%D8%B9%D8%B1%D8%B3&oldid=593513",
+    "title": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الناسك وابن عرس » — ar.wikisource (révision 593513)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:14:30+02:00",
+    "revision": "oldid 593513",
+    "rights": "Texte du VIIIe siècle ; édition Bûlâq 1937 : texte ancien du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9049"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b42a61c8d13bac2e238965d1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b42a61c8d13bac2e238965d1/text_witness",
+      "excerpt_sha256": "0477fe9ddad8012812ffaef31d2a9db67b1ab1d5d6bdff97d6425ce9521908c9"
+    }
+  ]
+}

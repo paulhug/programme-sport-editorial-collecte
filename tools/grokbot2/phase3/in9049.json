@@ -1,0 +1,512 @@
+{
+ "lot": "9049",
+ "sources": [
+  {
+   "id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-a162f3",
+   "url": "https://ar.wikisource.org/w/index.php?title=%D9%83%D9%84%D9%8A%D9%84%D8%A9%20%D9%88%D8%AF%D9%85%D9%86%D8%A9%20%28%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C%201937%29/%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%82%D8%B1%D8%AF%20%D9%88%D8%A7%D9%84%D8%BA%D9%8A%D9%84%D9%85&oldid=593515",
+   "title": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب القرد والغيلم » — ar.wikisource (révision 593515)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:14:30+02:00",
+   "revision": "oldid 593515",
+   "rights": "Texte du VIIIe siècle ; édition Bûlâq 1937 : texte ancien du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9049"
+  },
+  {
+   "id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-0d30ea",
+   "url": "https://ar.wikisource.org/w/index.php?title=%D9%83%D9%84%D9%8A%D9%84%D8%A9%20%D9%88%D8%AF%D9%85%D9%86%D8%A9%20%28%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C%201937%29/%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A6%D8%AD%20%D9%88%D8%A7%D9%84%D8%B5%D8%A7%D8%A6%D8%BA&oldid=593521",
+   "title": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب السائح والصائغ » — ar.wikisource (révision 593521)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:14:30+02:00",
+   "revision": "oldid 593521",
+   "rights": "Texte du VIIIe siècle ; édition Bûlâq 1937 : texte ancien du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9049"
+  },
+  {
+   "id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-dfedd5",
+   "url": "https://ar.wikisource.org/w/index.php?title=%D9%83%D9%84%D9%8A%D9%84%D8%A9%20%D9%88%D8%AF%D9%85%D9%86%D8%A9%20%28%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C%201937%29/%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%86%D8%A7%D8%B3%D9%83%20%D9%88%D8%A7%D9%84%D8%B6%D9%8A%D9%81&oldid=593537",
+   "title": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الناسك والضيف » — ar.wikisource (révision 593537)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:14:30+02:00",
+   "revision": "oldid 593537",
+   "rights": "Texte du VIIIe siècle ; édition Bûlâq 1937 : texte ancien du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9049"
+  },
+  {
+   "id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-85090b",
+   "url": "https://ar.wikisource.org/w/index.php?title=%D9%83%D9%84%D9%8A%D9%84%D8%A9%20%D9%88%D8%AF%D9%85%D9%86%D8%A9%20%28%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C%201937%29/%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%AC%D8%B1%D8%B0%20%D9%88%D8%A7%D9%84%D8%B3%D9%86%D9%88%D8%B1&oldid=593517",
+   "title": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الجرذ والسنور » — ar.wikisource (révision 593517)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:14:30+02:00",
+   "revision": "oldid 593517",
+   "rights": "Texte du VIIIe siècle ; édition Bûlâq 1937 : texte ancien du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9049"
+  },
+  {
+   "id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-81cf54",
+   "url": "https://ar.wikisource.org/w/index.php?title=%D9%83%D9%84%D9%8A%D9%84%D8%A9%20%D9%88%D8%AF%D9%85%D9%86%D8%A9%20%28%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C%201937%29/%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D9%86%D8%A7%D8%B3%D9%83%20%D9%88%D8%A7%D8%A8%D9%86%20%D8%B9%D8%B1%D8%B3&oldid=593513",
+   "title": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الناسك وابن عرس » — ar.wikisource (révision 593513)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:14:30+02:00",
+   "revision": "oldid 593513",
+   "rights": "Texte du VIIIe siècle ; édition Bûlâq 1937 : texte ancien du domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9049"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chemical-20history-20of-20a-4d8091",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chemical%20History%20of%20a%20Candle/Lecture%20IV&oldid=6096159",
+   "title": "Michael Faraday, « The Chemical History of a Candle/Lecture IV » — en.wikisource (révision 6096159)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:14:30+02:00",
+   "revision": "oldid 6096159",
+   "rights": "Faraday mort en 1867, édition 1861 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9049"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chemical-20history-20of-20a-6f143e",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chemical%20History%20of%20a%20Candle/Lecture%20V&oldid=6096160",
+   "title": "Michael Faraday, « The Chemical History of a Candle/Lecture V » — en.wikisource (révision 6096160)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:14:30+02:00",
+   "revision": "oldid 6096160",
+   "rights": "Faraday mort en 1867, édition 1861 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9049"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-a162f3",
+   "locator": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميري | إِنَّ الحكماء وَصَفُوا لِي قَلْبَ قِرْد",
+   "text_witness": "إِنَّ الحكماء وَصَفُوا لِي قَلْبَ قِرْد",
+   "witness_language": "ar",
+   "original_language": "ar",
+   "witness_is_original": true,
+   "translation_fr": "Les sages m’ont prescrit un cœur de singe.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "عبد الله بن المقفع (Ibn al-Muqaffaʿ)",
+   "character": null,
+   "work": {
+    "title": "كليلة ودمنة (Kalîla wa Dimna), éd. al-Amiriyya, Bûlâq, 1937",
+    "year": 750,
+    "medium": "livre"
+   },
+   "context_fr": "Ruse de l’épouse de la tortue, qui feint d’être malade pour obtenir le cœur du singe.",
+   "reference": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب القرد والغيلم » — ar.wikisource (révision 593515)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ar.wikisource de l’édition al-Amiriyya (Bûlâq, 1937), non relue : erreurs d’OCR visibles ailleurs sur la page ; passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Transcription ar.wikisource non relue (OCR) ; voyelles du témoin reproduites telles quelles.",
+    "Attribution : Ibn al-Muqaffaʿ est le traducteur-adaptateur arabe (d’après le Pañcatantra via le pehlevi).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "MONDE_ARABE"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-0d30ea",
+   "locator": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميري | فَإِنَّهُ لَيْسَ شَيْءٌ أَقَلَّ شُكراً مِنَ الْإِن",
+   "text_witness": "فَإِنَّهُ لَيْسَ شَيْءٌ أَقَلَّ شُكراً مِنَ الْإِنسَان",
+   "witness_language": "ar",
+   "original_language": "ar",
+   "witness_is_original": true,
+   "translation_fr": "Car il n’est rien de moins reconnaissant que l’homme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "عبد الله بن المقفع (Ibn al-Muqaffaʿ)",
+   "character": null,
+   "work": {
+    "title": "كليلة ودمنة (Kalîla wa Dimna), éd. al-Amiriyya, Bûlâq, 1937",
+    "year": 750,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب السائح والصائغ » — ar.wikisource (révision 593521)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ar.wikisource de l’édition al-Amiriyya (Bûlâq, 1937), non relue : erreurs d’OCR visibles ailleurs sur la page ; passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Transcription ar.wikisource non relue (OCR) ; voyelles du témoin reproduites telles quelles.",
+    "Attribution : Ibn al-Muqaffaʿ est le traducteur-adaptateur arabe (d’après le Pañcatantra via le pehlevi).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "MONDE_ARABE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-0d30ea",
+   "locator": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميري | إِنَّ الْقُرُودَ لَا يَمْلِكُونَ شَيْئًا",
+   "text_witness": "إِنَّ الْقُرُودَ لَا يَمْلِكُونَ شَيْئًا",
+   "witness_language": "ar",
+   "original_language": "ar",
+   "witness_is_original": true,
+   "translation_fr": "Les singes ne possèdent rien",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "عبد الله بن المقفع (Ibn al-Muqaffaʿ)",
+   "character": null,
+   "work": {
+    "title": "كليلة ودمنة (Kalîla wa Dimna), éd. al-Amiriyya, Bûlâq, 1937",
+    "year": 750,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب السائح والصائغ » — ar.wikisource (révision 593521)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ar.wikisource de l’édition al-Amiriyya (Bûlâq, 1937), non relue : erreurs d’OCR visibles ailleurs sur la page ; passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Transcription ar.wikisource non relue (OCR) ; voyelles du témoin reproduites telles quelles.",
+    "Attribution : Ibn al-Muqaffaʿ est le traducteur-adaptateur arabe (d’après le Pañcatantra via le pehlevi).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "MONDE_ARABE"
+   ],
+   "tones": [
+    "FUNNY",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-dfedd5",
+   "locator": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميري | إِنَّهُ لَا يُعد حَكِيمًا مَنْ طَلَبَ مَا لَا يَجِ",
+   "text_witness": "إِنَّهُ لَا يُعد حَكِيمًا مَنْ طَلَبَ مَا لَا يَجِد",
+   "witness_language": "ar",
+   "original_language": "ar",
+   "witness_is_original": true,
+   "translation_fr": "N’est pas tenu pour sage celui qui cherche ce qu’il ne trouve pas",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "عبد الله بن المقفع (Ibn al-Muqaffaʿ)",
+   "character": null,
+   "work": {
+    "title": "كليلة ودمنة (Kalîla wa Dimna), éd. al-Amiriyya, Bûlâq, 1937",
+    "year": 750,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الناسك والضيف » — ar.wikisource (révision 593537)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ar.wikisource de l’édition al-Amiriyya (Bûlâq, 1937), non relue : erreurs d’OCR visibles ailleurs sur la page ; passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Transcription ar.wikisource non relue (OCR) ; voyelles du témoin reproduites telles quelles.",
+    "Attribution : Ibn al-Muqaffaʿ est le traducteur-adaptateur arabe (d’après le Pañcatantra via le pehlevi).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "MONDE_ARABE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-dfedd5",
+   "locator": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميري | إِنَّهُ يُعَدُّ جَاهِلًا مَنْ تَكَلَّفَ مِنَ الْأُ",
+   "text_witness": "إِنَّهُ يُعَدُّ جَاهِلًا مَنْ تَكَلَّفَ مِنَ الْأُمُورِ مَا لَا يُشَاكِلُه",
+   "witness_language": "ar",
+   "original_language": "ar",
+   "witness_is_original": true,
+   "translation_fr": "Est tenu pour ignorant celui qui s’impose des choses qui ne lui conviennent pas",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "عبد الله بن المقفع (Ibn al-Muqaffaʿ)",
+   "character": null,
+   "work": {
+    "title": "كليلة ودمنة (Kalîla wa Dimna), éd. al-Amiriyya, Bûlâq, 1937",
+    "year": 750,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الناسك والضيف » — ar.wikisource (révision 593537)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ar.wikisource de l’édition al-Amiriyya (Bûlâq, 1937), non relue : erreurs d’OCR visibles ailleurs sur la page ; passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Transcription ar.wikisource non relue (OCR) ; voyelles du témoin reproduites telles quelles.",
+    "Attribution : Ibn al-Muqaffaʿ est le traducteur-adaptateur arabe (d’après le Pañcatantra via le pehlevi).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "MONDE_ARABE"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-85090b",
+   "locator": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميري | إِنَّ قَوْلَكَ هَذَا لَشَبِيهُ بِالحَق",
+   "text_witness": "إِنَّ قَوْلَكَ هَذَا لَشَبِيهُ بِالحَق",
+   "witness_language": "ar",
+   "original_language": "ar",
+   "witness_is_original": true,
+   "translation_fr": "Tes paroles ressemblent fort à la vérité",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "عبد الله بن المقفع (Ibn al-Muqaffaʿ)",
+   "character": null,
+   "work": {
+    "title": "كليلة ودمنة (Kalîla wa Dimna), éd. al-Amiriyya, Bûlâq, 1937",
+    "year": 750,
+    "medium": "livre"
+   },
+   "context_fr": "Le rat répond au chat qui lui promet son amitié.",
+   "reference": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الجرذ والسنور » — ar.wikisource (révision 593517)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ar.wikisource de l’édition al-Amiriyya (Bûlâq, 1937), non relue : erreurs d’OCR visibles ailleurs sur la page ; passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Transcription ar.wikisource non relue (OCR) ; voyelles du témoin reproduites telles quelles.",
+    "Attribution : Ibn al-Muqaffaʿ est le traducteur-adaptateur arabe (d’après le Pañcatantra via le pehlevi).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "MONDE_ARABE"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-85090b",
+   "locator": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميري | وَإِنَّمَا الْعَقْلُ شَبِيه بِالْبَحْرِ الَّذِي لَ",
+   "text_witness": "وَإِنَّمَا الْعَقْلُ شَبِيه بِالْبَحْرِ الَّذِي لَا يُدْرَكُ غَوره.",
+   "witness_language": "ar",
+   "original_language": "ar",
+   "witness_is_original": true,
+   "translation_fr": "L’intelligence ressemble à la mer dont on n’atteint pas le fond.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "عبد الله بن المقفع (Ibn al-Muqaffaʿ)",
+   "character": null,
+   "work": {
+    "title": "كليلة ودمنة (Kalîla wa Dimna), éd. al-Amiriyya, Bûlâq, 1937",
+    "year": 750,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الجرذ والسنور » — ar.wikisource (révision 593517)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ar.wikisource de l’édition al-Amiriyya (Bûlâq, 1937), non relue : erreurs d’OCR visibles ailleurs sur la page ; passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Transcription ar.wikisource non relue (OCR) ; voyelles du témoin reproduites telles quelles.",
+    "Attribution : Ibn al-Muqaffaʿ est le traducteur-adaptateur arabe (d’après le Pañcatantra via le pehlevi).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "MONDE_ARABE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ar-wikisource-org-w-index-php-title-d9-83-d9-84-d9-8a-d9-84-d8-a9-20-d-81cf54",
+   "locator": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميري | فَهَذَا مَثَلُ مَنْ لَا يَتَثَبَّتُ فِي أَمْرِه",
+   "text_witness": "فَهَذَا مَثَلُ مَنْ لَا يَتَثَبَّتُ فِي أَمْرِه",
+   "witness_language": "ar",
+   "original_language": "ar",
+   "witness_is_original": true,
+   "translation_fr": "Telle est la fable de celui qui n’agit pas avec réflexion",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "عبد الله بن المقفع (Ibn al-Muqaffaʿ)",
+   "character": null,
+   "work": {
+    "title": "كليلة ودمنة (Kalîla wa Dimna), éd. al-Amiriyya, Bûlâq, 1937",
+    "year": 750,
+    "medium": "livre"
+   },
+   "context_fr": "",
+   "reference": "عبد الله بن المقفع (Ibn al-Muqaffaʿ), « كليلة ودمنة (الأميرية، 1937)/باب الناسك وابن عرس » — ar.wikisource (révision 593513)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription ar.wikisource de l’édition al-Amiriyya (Bûlâq, 1937), non relue : erreurs d’OCR visibles ailleurs sur la page ; passage retenu vérifié lisible. Note Grok Bot 2 : A.",
+    "Transcription ar.wikisource non relue (OCR) ; voyelles du témoin reproduites telles quelles.",
+    "Attribution : Ibn al-Muqaffaʿ est le traducteur-adaptateur arabe (d’après le Pañcatantra via le pehlevi).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "MONDE_ARABE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chemical-20history-20of-20a-4d8091",
+   "locator": "Michael Faraday, « The Chemical History of a Candle/Lecture  | Now you will see the power.",
+   "text_witness": "Now you will see the power.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Maintenant, vous allez voir la puissance.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Michael Faraday",
+   "character": null,
+   "work": {
+    "title": "The Chemical History of a Candle (éd. W. Crookes, 1861), leçon IV",
+    "year": 1861,
+    "medium": "conférence"
+   },
+   "context_fr": "",
+   "reference": "Michael Faraday, « The Chemical History of a Candle/Lecture IV » — en.wikisource (révision 6096159)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription en.wikisource de l’édition de 1861 (texte recueilli par W. Crookes) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Conférences de Noël 1860 publiées d’après une transcription de W. Crookes : formulation éditée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCES",
+    "CHIMIE",
+    "VULGARISATION"
+   ],
+   "tones": [
+    "PLAYFUL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chemical-20history-20of-20a-6f143e",
+   "locator": "Michael Faraday, « The Chemical History of a Candle/Lecture  | Hydrogen, you know, comes from the candle, and oxy",
+   "text_witness": "Hydrogen, you know, comes from the candle, and oxygen, you believe, comes from the air.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "L’hydrogène, vous le savez, vient de la bougie, et l’oxygène, vous le croyez, vient de l’air.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Michael Faraday",
+   "character": null,
+   "work": {
+    "title": "The Chemical History of a Candle (éd. W. Crookes, 1861), leçon V",
+    "year": 1861,
+    "medium": "conférence"
+   },
+   "context_fr": "",
+   "reference": "Michael Faraday, « The Chemical History of a Candle/Lecture V » — en.wikisource (révision 6096160)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription en.wikisource de l’édition de 1861 (texte recueilli par W. Crookes) ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Conférences de Noël 1860 publiées d’après une transcription de W. Crookes : formulation éditée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "SCIENCES",
+    "CHIMIE",
+    "VULGARISATION"
+   ],
+   "tones": [
+    "PLAYFUL",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
