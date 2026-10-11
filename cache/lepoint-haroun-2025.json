@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "lepoint-haroun-2025",
+    "url": "https://www.lepoint.fr/culture/haroun-se-moquer-de-son-tortionnaire-c-est-faire-un-pas-vers-la-puissance-08-01-2025-2579501_3.php",
+    "title": "Haroun : « Se moquer de son tortionnaire, c’est faire un pas vers la puissance »",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:17:34Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn8view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b65e86adab54debafa1812be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b65e86adab54debafa1812be/text_witness",
+      "excerpt_sha256": "b5e8943655449adc70299d1d9d64b96e339862baccb2ba5da4593dfbe3df3c37"
+    }
+  ]
+}

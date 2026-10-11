@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "nintendo-tomodachi-life-dev-2026",
+    "url": "https://www.nintendo.com/fr-fr/News/2026/Avril/Les-developpeurs-ont-la-parole-Vol-21-Tomodachi-Life-Une-vie-de-reve-Chapitre-1-3063510.html",
+    "title": "Les développeurs ont la parole, Vol. 21 : Tomodachi Life : Une vie de rêve – Chapitre 1",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:17:34Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn8view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4effa82b1e911dcf8ddf5069",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4effa82b1e911dcf8ddf5069/text_witness",
+      "excerpt_sha256": "d1d5b8a932d5747c433b63622c1d001d7773c9f12629d70ce5467d54d31ef120"
+    }
+  ]
+}
