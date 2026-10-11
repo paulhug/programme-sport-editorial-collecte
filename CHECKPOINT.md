@@ -46,3 +46,5 @@ Lot **748** : 3 candidats acceptés, 0 rejet. Pothana, amorce du vers తెభ�
 Lot **749** : 1 candidat accepté, 0 rejet. Deux premières lignes de *ပျူဘွဲ့လင်္ကာ* (my oldid 7000). L’en-tête dit un poète ancien sans nom et renvoie à un livre, ရွှေကိုင်းသား, pages 9-10, sans année. Total : 2 702 + 1 = 2 703 candidats. Prochain lot : **750**.
 
 Lot **750** : 3 candidats acceptés, 0 rejet. Gadkari, quatrain entier de *केशवसुतांची कविता वाचून* (mr oldid 232062, page qui se dit libre de droits et sans source). Achyutananda Das, deux premières lignes d’*ଆରେ ଭଜ ମନ* lues sur le rendu du PDF (or oldid 23430, « XVe siècle » non converti en année). Kant, trois premières lignes d’*ઉદ્ગાર* lues sur le rendu du PDF (gu oldid 196716) : pas de licence sur la page, fiche marquée protégée. Total : 2 703 + 3 = 2 706 candidats. Prochain lot : **751**.
+
+Lot **751** : 2 candidats acceptés, 0 rejet. Fragments lyriques courts, pages sans licence, donc protégés. Glik, premier vers de *פּאַרטיזאַנער ליד* (yi oldid 18804, 9 mots). Agarwala, deux premiers vers de *মোৰ কবিতা শুনিবি* (as oldid 5672, 9 mots, note জ্যোতি সংগীত). Total : 2 706 + 2 = 2 708 candidats. Prochain lot : **752**.

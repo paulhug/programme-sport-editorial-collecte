@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-as-5672-agarwala-kabita",
+    "url": "https://as.wikisource.org/w/index.php?oldid=5672",
+    "title": "মোৰ কবিতা শুনিবি",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:24:37Z",
+    "revision": "oldid 5672, 2014-03-22T17:57:01Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription, pas un manuscrit comparé. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 9,
+    "retrieval_ref": "grok-classic-2026-10-11-lot751-yi-as"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f177789496592304e4b82aa0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f177789496592304e4b82aa0/text_witness",
+      "excerpt_sha256": "f8f52d233f8497dbaba4a03ea3d631fec60bdff8993f13f23c31c2b5f3082178"
+    }
+  ]
+}
