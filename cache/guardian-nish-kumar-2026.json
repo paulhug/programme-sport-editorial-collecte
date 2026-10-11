@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-nish-kumar-2026",
+    "url": "https://www.theguardian.com/stage/2026/may/29/nish-kumar-interview-comedy-angry-humour-nice-guy-tour-live",
+    "title": "‘I should not be allowed to do interviews’: Nish Kumar on courting controversy and clashing with comics",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:34:38.112Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn21view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-689f3ea811d1f345e6db326c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-689f3ea811d1f345e6db326c/text_witness",
+      "excerpt_sha256": "eea12a7f4f3ce4d6efb6bed469156c049b72fcdcca218884293317b654de3a64"
+    }
+  ]
+}

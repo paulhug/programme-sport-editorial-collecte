@@ -2,20 +2,20 @@
   "source": {
     "id": "guardian-juliet-stevenson-2026",
     "url": "https://www.theguardian.com/culture/2026/oct/11/juliet-stevenson-interview-10-chaotic-questions",
-    "title": "Juliet Stevenson: ‘Do I have a nemesis? Where do we start? Putin, Musk, Trump, Erdoğan, Modi, Netanyahu’",
+    "title": "Juliet Stevenson: ‘Do I have a nemesis? Where do we start?’",
     "nature": "primary",
     "access": "opened",
-    "checked_at": "2026-10-11T07:55:00Z",
+    "checked_at": "2026-10-11T08:34:38.112Z",
     "revision": null,
     "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
     "quote_budget_words": 25,
-    "retrieval_ref": "turn5view0"
+    "retrieval_ref": "turn19view0"
   },
   "receipts": [
     {
-      "candidate_id": "w2-23ff7af8a3a945119c1a0f5e",
-      "excerpt_pointer": "data/candidates.jsonl#w2-23ff7af8a3a945119c1a0f5e/text_witness",
-      "excerpt_sha256": "3826aa293d55a8f3b1b699a307fd9487419e77bf7c8768975709467ff40f49d8"
+      "candidate_id": "w2-17fd64b62d1ecd77bcf89a1e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-17fd64b62d1ecd77bcf89a1e/text_witness",
+      "excerpt_sha256": "47da2ba8678356a6fb6073f81bfce65b9ec7e59f970f87d94f3c106a1e3a67e9"
     }
   ]
 }

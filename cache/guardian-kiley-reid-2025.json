@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-kiley-reid-2025",
+    "url": "https://www.theguardian.com/books/2025/apr/19/novelist-kiley-reid-come-and-get-it-paperback-interview",
+    "title": "Novelist Kiley Reid: ‘Consumption cannot fix racism’",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:34:38.112Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn19view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0bc2695db52d172759de56ec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0bc2695db52d172759de56ec/text_witness",
+      "excerpt_sha256": "e2a0ea8f828292bfca23e64bfb598e133a125f1c2c7a7f5873a4480801baac1f"
+    }
+  ]
+}

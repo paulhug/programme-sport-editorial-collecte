@@ -8744,9 +8744,9 @@
     ]
   },
   "guardian-juliet-stevenson-2026": {
-    "quoted_words": 22,
+    "quoted_words": 5,
     "processed": [
-      "14fe0d4ad75fe889537d87f73e8bbb6ddbeb74c5d3d6130df42ea472684198dc"
+      "7ddd125e1abf1fb5508b46d5ba85cd15d4ce3574cbed5ef33b6fc722654873b3"
     ]
   },
   "guardian-dan-houser-2025": {
@@ -8850,6 +8850,24 @@
     "quoted_words": 8,
     "processed": [
       "40a54ecd260878cfda70677d99cbc2e0bbd9ea5b0a6cc95a03880cf488a9c158"
+    ]
+  },
+  "guardian-kiley-reid-2025": {
+    "quoted_words": 25,
+    "processed": [
+      "8a615c7f5e71b7d17a0afe8396ab04333d786a85b0dd8b9bb97083281655b1bd"
+    ]
+  },
+  "guardian-nish-kumar-2026": {
+    "quoted_words": 22,
+    "processed": [
+      "463ee8ffa4e8341671f8df60af889aebd0cf31322c47117a9e3110f1962f252b"
+    ]
+  },
+  "guardian-riz-ahmed-2026": {
+    "quoted_words": 19,
+    "processed": [
+      "508933da38e68b2e45be2972019cef92ee005725213dacce01094cf382eec246"
     ]
   }
 }
