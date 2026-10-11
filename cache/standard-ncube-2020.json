@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "standard-ncube-2020",
+    "url": "https://www.thestandard.co.zw/2020/03/08/carl-joshua-ncube-laughter-keeps-zimbabwe-going",
+    "title": "Carl Joshua Ncube: Laughter keeps Zimbabwe going — The Standard",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:19:32.455973Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn969view1",
+    "note": "Extraits transcrits d’In Conversation with Trevor ; vidéo non consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-182d8d87267cbad9e4644b21",
+      "excerpt_pointer": "data/candidates.jsonl#w2-182d8d87267cbad9e4644b21/text_witness",
+      "excerpt_sha256": "60c2574c248816f475782f723ce645941a2af4715106cd0fc32641f9d0b75a58"
+    },
+    {
+      "candidate_id": "w2-ebc67d00cca395ac30fe8bcb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ebc67d00cca395ac30fe8bcb/text_witness",
+      "excerpt_sha256": "1d386a639821f5b5ff51db4915fed4dcfc554544e6ad6cb6d82f4613d67efacf"
+    }
+  ]
+}

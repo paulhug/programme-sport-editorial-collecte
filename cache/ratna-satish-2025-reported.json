@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "ratna-satish-2025-reported",
+    "url": "https://indianexpress.com/article/opinion/columns/ratna-pathak-shah-goodbye-satish-thank-you-laughs-10334735/",
+    "title": "Paroles de Satish Shah rapportées par Ratna Pathak Shah",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:19:49.597871Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn970view0",
+    "note": "Même chronique ; preuve secondaire pour le propos attribué à Satish Shah."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cf23b235b93a04bc3e2246ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf23b235b93a04bc3e2246ac/text_witness",
+      "excerpt_sha256": "cfe9b5043efa128560852cb60dfbaf93bd41f547e47706784ecdd16f9847b441"
+    }
+  ]
+}

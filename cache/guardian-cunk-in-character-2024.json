@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "guardian-cunk-in-character-2024",
+    "url": "https://www.theguardian.com/culture/2024/sep/28/philomena-cunk-history-world-according-interview",
+    "title": "Philomena Cunk — entretien dans le personnage, Rich Pelley",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:20:23.349083Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn972view0",
+    "note": "Entretien satirique publié dans le personnage ; pas des déclarations factuelles de Diane Morgan."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-15738b5c39203fe8cacd1180",
+      "excerpt_pointer": "data/candidates.jsonl#w2-15738b5c39203fe8cacd1180/text_witness",
+      "excerpt_sha256": "a884f9e1ee46c2d85c7bd1e2083b345a601e7b789e99694f72ace3c2d1abd633"
+    },
+    {
+      "candidate_id": "w2-eb05a3cb752cd71418cdcab9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb05a3cb752cd71418cdcab9/text_witness",
+      "excerpt_sha256": "37947ff98691be2d13bd0b36b8d8eecd68a0d9469ee483d3908a491fcbd3f4e7"
+    }
+  ]
+}

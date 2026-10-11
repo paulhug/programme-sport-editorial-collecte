@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "africultures-dada-1998",
+    "url": "https://africultures.com/a-propos-des-aventures-de-dada-1er-530/",
+    "title": "À propos des Aventures de Dada 1er — entretien Sylvie Chalaye",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:19:06.428366Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn967view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-72d86299915bb3e587eaa8e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-72d86299915bb3e587eaa8e2/text_witness",
+      "excerpt_sha256": "927eb098b55d5e6db5ba10a1f42e520aa1dd5e1a320cd416c419b4604522a10c"
+    },
+    {
+      "candidate_id": "w2-18c7565123cc3ff4aecafed5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-18c7565123cc3ff4aecafed5/text_witness",
+      "excerpt_sha256": "9e08126f16c17e8722eac8d9ce1605b4a91a0f4b035fbbaf60e0c7331b01eea6"
+    }
+  ]
+}

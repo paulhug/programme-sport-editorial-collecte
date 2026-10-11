@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "standard-cunk-christmas-2016",
+    "url": "https://www.standard.co.uk/culture/tvfilm/cunk-on-christmas-15-hilarious-philomena-cunk-quotes-about-santa-jesus-and-eastenders-a3423966.html",
+    "title": "Cunk on Christmas — quinze répliques, Ben Travis",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:20:23.349111Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn972view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2677bf9b975a08ebefbf141a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2677bf9b975a08ebefbf141a/text_witness",
+      "excerpt_sha256": "1f6e5aa23cbfffa29a96b62c488c0a79bd3b4ccd0ea355b36b565151fd7c8f2a"
+    },
+    {
+      "candidate_id": "w2-c73765583b89597f740a8ebd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c73765583b89597f740a8ebd/text_witness",
+      "excerpt_sha256": "7c11ad50c94ad69deeb33a05243dc1504a0135769e37c0273718018441d9a320"
+    }
+  ]
+}

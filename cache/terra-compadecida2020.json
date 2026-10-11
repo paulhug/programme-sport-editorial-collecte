@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "terra-compadecida2020",
+    "url": "https://www.terra.com.br/diversao/entre-telas/20-anos-do-filme-o-auto-da-compadecida-relembre-os-personagens-da-obra,f58096762ebcf2ac3053df5241270acc5juyn6fe.html",
+    "title": "20 anos do filme O Auto da Compadecida — Ítalo Lo Re",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:16:32.119285Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn965view0",
+    "note": "Article Terra/Estadão du 10 septembre 2020 ; répliques du film de 2000, distinct de la minisérie de 1999 et du texte théâtral de 1955."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dc7fa60fc2c8a0f211b0ab6d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dc7fa60fc2c8a0f211b0ab6d/text_witness",
+      "excerpt_sha256": "7d8a88b1c51e2cf69a2ca81bcb75d8e20425ae15a0dccbc734784d7c96bdee0d"
+    }
+  ]
+}

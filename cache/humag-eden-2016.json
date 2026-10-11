@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "humag-eden-2016",
+    "url": "https://humag.co/article/1426/eden-robinson",
+    "title": "Eden Robinson — entretien Gerard Beirne, février 2016",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:19:06.428343Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn967view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5e5972af47606d7afc0f8248",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5e5972af47606d7afc0f8248/text_witness",
+      "excerpt_sha256": "d2a7a8df8eeb65a23d1bee81fc12c0ba12696e11417f2cb4442d8d649f5b2a8d"
+    }
+  ]
+}

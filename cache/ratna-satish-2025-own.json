@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ratna-satish-2025-own",
+    "url": "https://indianexpress.com/article/opinion/columns/ratna-pathak-shah-goodbye-satish-thank-you-laughs-10334735/",
+    "title": "Goodbye Satish, thank you for the laughs — Ratna Pathak Shah",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:19:49.597845Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn970view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3972fa75628cfd368c57b34a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3972fa75628cfd368c57b34a/text_witness",
+      "excerpt_sha256": "d111d33a6cc59944a285d543a4a890540318934a982dbc49a828d981d80ae610"
+    }
+  ]
+}

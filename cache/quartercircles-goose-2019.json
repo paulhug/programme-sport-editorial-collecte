@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "quartercircles-goose-2019",
+    "url": "https://quartercircles.wordpress.com/2019/09/18/untitled-goose-game-interview-lighting-round/",
+    "title": "Untitled Goose Game Interview (lighting round) — Brian Lord",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:20:53.318896Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn974view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-07c681d365522d676e5dc836",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07c681d365522d676e5dc836/text_witness",
+      "excerpt_sha256": "a1606595c762376fee4910cab807a608d3c83c6f71ef316b5d1b29124cbd55a2"
+    },
+    {
+      "candidate_id": "w2-e09eb096fa19b3a113837a42",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e09eb096fa19b3a113837a42/text_witness",
+      "excerpt_sha256": "4ca65c9de91940bbe4a2f45f5f387a22e11ba18f4a38da8e0d53b0e10aed6cc3"
+    }
+  ]
+}
