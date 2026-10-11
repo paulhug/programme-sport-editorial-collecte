@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "scroll-banu-mushtaq-2025",
+    "url": "https://scroll.in/article/1082084/the-inner-emotions-of-legal-practice-serve-as-raw-real-life-material-for-my-writing-banu-mushtaq",
+    "title": "‘The inner emotions of legal practice serve as raw, real-life material for my writing’: Banu Mushtaq",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:27:54Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn16view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-26d53d832d354b0a6b66e7ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-26d53d832d354b0a6b66e7ea/text_witness",
+      "excerpt_sha256": "036d3a85b5ec2db3c2e4ca677dbbbbfa57abf7ec8922ffd9dbcfa91a8753dc77"
+    },
+    {
+      "candidate_id": "w2-18a5e5d577fc52eae7dd5bfb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-18a5e5d577fc52eae7dd5bfb/text_witness",
+      "excerpt_sha256": "b7340fc44a2be166a32bd18b4f7aa4331f6190ec7e27ca40aac937852f4ddcdf"
+    }
+  ]
+}

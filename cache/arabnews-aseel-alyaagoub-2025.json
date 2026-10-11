@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "arabnews-aseel-alyaagoub-2025",
+    "url": "https://www.arabnews.com/art-culture/artist-aseel-al-yaagoub-my-goal-is-to-preserve-saudi-culture-2593441",
+    "title": "Artist Aseel Al-Yaagoub: ‘My goal is to preserve Saudi culture’",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:27:54Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn16view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8bc92e2975de56eacf0739ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8bc92e2975de56eacf0739ee/text_witness",
+      "excerpt_sha256": "9744ecb2eb55a007a26878b191db7a274cc7f81207981a30ac92b6e071efd922"
+    }
+  ]
+}

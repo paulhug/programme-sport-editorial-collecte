@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "worldathletics-anna-hall-2025",
+    "url": "https://worldathletics.org/women-in-athletics/news/road-to-tokyo-anna-hall",
+    "title": "Road to Tokyo – Anna Hall",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:27:54Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn17view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d7a015d8b9316cceb5662f25",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7a015d8b9316cceb5662f25/text_witness",
+      "excerpt_sha256": "3802d968b2ecf3ac7174e80e2e3be68c31c18e88ac78353b882778722ea30280"
+    }
+  ]
+}

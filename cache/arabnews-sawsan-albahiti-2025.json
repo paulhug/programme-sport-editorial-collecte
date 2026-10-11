@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "arabnews-sawsan-albahiti-2025",
+    "url": "https://www.arabnews.com/entertainment/saudi-opera-star-sawsan-albahiti-im-a-playful-person-i-love-to-have-fun-2625563",
+    "title": "Saudi opera star Sawsan Albahiti: ‘I’m a playful person, I love to have fun’",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T08:27:54Z",
+    "revision": null,
+    "rights": "Extrait documentaire bref ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn16view4"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-34f75d937fcbf806482e2156",
+      "excerpt_pointer": "data/candidates.jsonl#w2-34f75d937fcbf806482e2156/text_witness",
+      "excerpt_sha256": "6243cd2b955fa1538ea4277126d4c414089ee2e5975e6a17cfa3e7acc11bd18b"
+    },
+    {
+      "candidate_id": "w2-73969ded9df7ddf2151ae83f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73969ded9df7ddf2151ae83f/text_witness",
+      "excerpt_sha256": "bc36e9967ffe5fd007f3b38adea8b071a9c5dac1cee4ba6b83e5f630395b25bb"
+    }
+  ]
+}
