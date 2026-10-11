@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-almost-famous-3938158",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3938158",
+    "title": "Almost Famous",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T02:10:00Z",
+    "revision": "oldid 3938158",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot809"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-abb96a42410382099b358c40",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abb96a42410382099b358c40/text_witness",
+      "excerpt_sha256": "4da00abe2ce06cda4aaa688cbb9be9afb04dfec5e4c6aa93f1a17ad16ab8f633"
+    },
+    {
+      "candidate_id": "w2-3df6875c94720fa94f987fb8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3df6875c94720fa94f987fb8/text_witness",
+      "excerpt_sha256": "1562a2fc0e5bd94ae84746490ca6221a58edb2cfabb1da87dc9d5cd1cec3fc4c"
+    },
+    {
+      "candidate_id": "w2-1583ef3dc55a58381e037f42",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1583ef3dc55a58381e037f42/text_witness",
+      "excerpt_sha256": "819194896ad30e07ad275c1d9ea9bf244cfd14d7bfe629b3fdeee8d779c51516"
+    }
+  ]
+}

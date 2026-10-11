@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-oppenheimer-3977345",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3977345",
+    "title": "Oppenheimer (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T02:15:00Z",
+    "revision": "oldid 3977345",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot810"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f88dd358df955c3928d33fa8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f88dd358df955c3928d33fa8/text_witness",
+      "excerpt_sha256": "0534c2b9bda33abad8095b2fa4f611b3e3ad48f4e60209e0045968c3082a4f22"
+    },
+    {
+      "candidate_id": "w2-51f510484cf60af4811f5f18",
+      "excerpt_pointer": "data/candidates.jsonl#w2-51f510484cf60af4811f5f18/text_witness",
+      "excerpt_sha256": "93e14da82847d682c87117cebbb7ac35737950a606d6ed00caa98d93a2d3bff9"
+    },
+    {
+      "candidate_id": "w2-3a519d91108af492e9c184fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3a519d91108af492e9c184fc/text_witness",
+      "excerpt_sha256": "41a6ea9bca591a93e74e4e9870cebc53481ba63c66dd289e85b2b9fc3a59a4e7"
+    }
+  ]
+}

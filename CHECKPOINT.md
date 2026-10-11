@@ -187,6 +187,11 @@ Lot 807 : *12 Angry Men*, 2 citations, 24 mots, 0 rejet. Thème : le préjugé e
 
 Lot 808 : *The Exorcist*, 3 citations, 19 mots, 0 rejet. Thème : la foi contre la possession. William Peter Blatty. Père Merrin : « THE POWER OF CHRIST COMPELS YOU! » et « I cast you out, unclean spirit! » Regan, voix possédée : « What an excellent day for an exorcism. » *Le Goût des autres* est absent sous ce titre. Traductions de travail. `verify` : 3 219. Tests : 18, OK. Prochain lot : 809.
 
+Lot 809 : *Almost Famous*, 3 citations, 25 mots, 0 rejet. Thème : le rock et le journalisme. Cameron Crowe, 2000. Lester Bangs : « The only true currency in this bankrupt world is what we share with someone else when we're uncool. » et « Be honest, and unmerciful. » Elaine Miller : « Don't take drugs! » Traductions de travail. `verify` : 3 222. Prochain lot : 810.
+
+Lot 810 : *Oppenheimer*, 3 citations, 25 mots, 0 rejet. Thème : la science devenue pouvoir. Christopher Nolan. Répliques du film, pas des paroles historiques. Leo Szilard : « History will judge us, Robert. » Kitty : « The truly vindictive are as patient as saints. » Edward Teller : « You’re a politician now, Robert. You left physics behind many years ago. » « I am become Death » n'est pas sur la page. *The Menu*, *Les Tuche* et *Unforgiven* sont absents sous ces titres. Traductions de travail. `verify` : 3 225. Tests : 18, OK. Prochain lot : 811.
+
+
 
 
 
