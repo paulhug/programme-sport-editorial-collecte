@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wellington-hooter",
+    "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s02e03&tv-show=wellington-paranormal-2018",
+    "title": "Wellington Paranormal S02E03 — Mt Vic Hooters, transcription non officielle",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:55:41.076734Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn747view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f3e22079e5f1230e6c4936da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3e22079e5f1230e6c4936da/text_witness",
+      "excerpt_sha256": "5c11748f93c0d4e18e5b215110a5bd3adaa7b788404c6a89381b80b7c8473854"
+    },
+    {
+      "candidate_id": "w2-a8d05e11ab85723647416a2a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8d05e11ab85723647416a2a/text_witness",
+      "excerpt_sha256": "de3446df5ab3b1f8aa292392a19a40e60286c85f54c570338a554e7bc036c3e3"
+    }
+  ]
+}

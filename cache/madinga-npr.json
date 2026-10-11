@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "madinga-npr",
+    "url": "https://www.wgbh.org/news/2018-04-17/how-funny-is-the-new-africa-correspondent-for-trevor-noahs-daily-show",
+    "title": "Entretien NPR / GBH avec Loyiso Madinga",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:55:04.961784Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn744view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-508681d2836bb7f920434993",
+      "excerpt_pointer": "data/candidates.jsonl#w2-508681d2836bb7f920434993/text_witness",
+      "excerpt_sha256": "4299db098cb3f9e3e41549484636d3c4ffed48d716b62605598eac67a02fc417"
+    },
+    {
+      "candidate_id": "w2-881657dfaa31914d658b431c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-881657dfaa31914d658b431c/text_witness",
+      "excerpt_sha256": "f455417b9bd941dfbf63bf8bbc0dc917c1757198f762257c95ba45b085b8a776"
+    }
+  ]
+}

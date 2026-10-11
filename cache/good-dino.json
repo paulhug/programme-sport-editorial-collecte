@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "good-dino",
+    "url": "https://en.wikiquote.org/wiki/The_Good_Dinosaur",
+    "title": "The Good Dinosaur — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:55:41.076766Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn747view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f9958ea09b953e57fc5db257",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f9958ea09b953e57fc5db257/text_witness",
+      "excerpt_sha256": "562839319947cc191af431e6dadab390435a095822cad88590a0412702f45b05"
+    },
+    {
+      "candidate_id": "w2-3c83e6e8eba7276154f990e7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c83e6e8eba7276154f990e7/text_witness",
+      "excerpt_sha256": "a972e1660266b5a30830f282597ca416c209b2ece2bae74ca95cf383cfa8e459"
+    },
+    {
+      "candidate_id": "w2-0f5d7649b5b7b297712d477e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f5d7649b5b7b297712d477e/text_witness",
+      "excerpt_sha256": "92b00fa7ae12088ded3f727243ef52ea2f20c72af20bf3a4285f98ebe0b23165"
+    }
+  ]
+}

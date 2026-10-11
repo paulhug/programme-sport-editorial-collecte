@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "youssef-esquire-snaps",
+    "url": "https://www.esquireme.com/culture/interviews/bassem-youssef-i-talk-about-what-matters-with-humour-because-it-helps-people-relate-to-it",
+    "title": "Bassem Youssef — réponses Snapchat rapportées par Esquire Middle East",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:56:14.708388Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn750view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-621bd808a6851ae5bf39922e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-621bd808a6851ae5bf39922e/text_witness",
+      "excerpt_sha256": "2cd1d4fe6f613a5bb5c59f75d5d8b128340a8d7e8e33f4ef3943c68bc48e5aa2"
+    },
+    {
+      "candidate_id": "w2-ab36458a7df201a35a6359c2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab36458a7df201a35a6359c2/text_witness",
+      "excerpt_sha256": "02825d20181e19bfe9e920f7bdf7d96eaae840da7ec18930e84a564ae61f3106"
+    },
+    {
+      "candidate_id": "w2-0ed00827391b6d680a117ff0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ed00827391b6d680a117ff0/text_witness",
+      "excerpt_sha256": "4bbfb63f7e22f16dc8a04a3ab7439472f33ff74d7bad8c147473b45b7ee7af34"
+    }
+  ]
+}

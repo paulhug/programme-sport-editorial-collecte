@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "pirates-aardman",
+    "url": "https://en.wikiquote.org/wiki/The_Pirates!_In_an_Adventure_with_Scientists_(film)",
+    "title": "The Pirates! In an Adventure with Scientists! — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:56:44.882932Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn752view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6b5d166511ad93589b8e4296",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6b5d166511ad93589b8e4296/text_witness",
+      "excerpt_sha256": "b5d79658476ddc455492d2ade9be7145a76fa60ad1a11bff299fa51c30ae815d"
+    },
+    {
+      "candidate_id": "w2-ace1fd789242cb3a99011ff7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ace1fd789242cb3a99011ff7/text_witness",
+      "excerpt_sha256": "6d3d8936b6eaa49b629c42423152e7d205708ebd088ae697cfd07a6b18cc50b5"
+    },
+    {
+      "candidate_id": "w2-bdbb4aeae9f642b0c79d5d07",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bdbb4aeae9f642b0c79d5d07/text_witness",
+      "excerpt_sha256": "65821920073d4592192a57e96c93a977b490c511b5a5bb584d45153ed5c86079"
+    }
+  ]
+}

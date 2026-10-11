@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "kap-hs",
+    "url": "https://humorsapiens.com/dialocos-con-humoristas/entrevista-a-jaume-capdevila-espana",
+    "title": "Entretien de Pepe Pelayo avec Jaume Capdevila (Kap)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:54:34.271712Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn741view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e1b59807c0619e2634e358c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e1b59807c0619e2634e358c/text_witness",
+      "excerpt_sha256": "82566778f7dc8134ec742089987c6416210e27ceb0f47af9dd58ee500770cda6"
+    },
+    {
+      "candidate_id": "w2-b181dd7de1f0c0003681bc3d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b181dd7de1f0c0003681bc3d/text_witness",
+      "excerpt_sha256": "fb920e5d8abb0aff8c90fd5099b72a62501ad0afca9d4c037fdf6bb8e8136daf"
+    }
+  ]
+}

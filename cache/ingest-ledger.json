@@ -4394,5 +4394,104 @@
       "bf59f80972ae5ea416d9da14d4b0e86216208a9a6026b81485004a7dc89f55b5",
       "2915b050ee8e5182065b7f75de35564cc825e7fe6533a23fbbba78c293ecb604"
     ]
+  },
+  "kap-hs": {
+    "quoted_words": 17,
+    "processed": [
+      "0d13c3a8a823406d0ee66ab0c383b850aca142782e77bc79a12b18ca670774e0",
+      "37b28afe38511438751eca75777df388582fd1e5e13a53d19738fe55867a99d2"
+    ]
+  },
+  "adene-hs": {
+    "quoted_words": 20,
+    "processed": [
+      "ccf36db31e6855cf86802d8871871e5c73c200671b4e016907d18cfbba744583",
+      "9c9ba1df05c8bf85072ff0902ef3703c2c6779feadda680dd6e7538279c53218"
+    ]
+  },
+  "shah-sharma": {
+    "quoted_words": 18,
+    "processed": [
+      "64a77253d705b530a3cdd447f8ff7430c40bf79dd971ab3b51d14aaa468ef931",
+      "478ca42e523732766a7317310fc6cf8b8b63652c9c46db12bb0a9172dd7b0e7b",
+      "f05d37f7cf1f938eeef7d4d01031fb907c2ed3b401e7f3425da91b76e2923fa5"
+    ]
+  },
+  "giovanni-bullseye": {
+    "quoted_words": 21,
+    "processed": [
+      "0944a3895cd310fe6b24a7220318ad8cb06a3d27fc2c76b0f7646f96e03ebc43",
+      "03f20ee937c18f5910b1d3d38de30613b5ca16440be2e4f99be3420b99c27ca6",
+      "69141f8f8631b7010a08c077f05b74c52dc2ce6623e5b784d6eac01f5c227fc2"
+    ]
+  },
+  "madinga-npr": {
+    "quoted_words": 23,
+    "processed": [
+      "3fc774574d8cc3b2424bf1672c31c5040d1cb0b17c2347173c00a6e9d98b8eb6",
+      "17622a63e51d44f2beec09acd85515ba4571e343908ec58e1e74e9668815a9d8"
+    ]
+  },
+  "tawada-verdier": {
+    "quoted_words": 15,
+    "processed": [
+      "164c2887ac6b3ccf870ceaa12b7114c78ef176f04646ab3645d00f1893c5bcf0",
+      "76e72c8e5ba886f588f132cc008d7800ee95ce59c478b548e92619c7d2171b7f"
+    ]
+  },
+  "wellington-hooter": {
+    "quoted_words": 22,
+    "processed": [
+      "7f2c27460ad644fb82c16ed8f9e0917055fc558ec0046fd244d5f12f3c43571c",
+      "c753ca370eab6049063b93a6a7600a1c71f3ee8ae0d57759df00482edc2ede89"
+    ]
+  },
+  "good-dino": {
+    "quoted_words": 24,
+    "processed": [
+      "fe35fbb21a1a08764d0e4d3858613276b92a55ab6e1bbfb71b1ca1b9f00d2dba",
+      "0944f821aa44cf9358e5357bf7024217223f442d4bfa71ee882ba2e7414caf2d",
+      "8474412f9da5ffcdbb13953b795a664b32cad178742776967b68e64848c06a37"
+    ]
+  },
+  "youssef-esquire-snaps": {
+    "quoted_words": 23,
+    "processed": [
+      "4e2e5e5170f6d9bddf59906aa244b55827a648d76cdb64f7acdf6132892d8e1d",
+      "e921595d9ee5c074c778e5e739a55c65d6563a78aaca9de109d38ed2d7d3bc89",
+      "1e7a5059f138d1be9f964afa5c72e0b5d72e0485f8aac5746408b69be3b44def"
+    ]
+  },
+  "sakamoto-emio1": {
+    "quoted_words": 23,
+    "processed": [
+      "dc530e406d513e73cbc2feaf8d43a9d0b6c5d45d9d25b5c0873824c3f48a9391",
+      "a3ea3829a5a02652cf476d8a4cc762a4c43566bb71dac824c03f1b3a0de8f862",
+      "b695d4b5be54a7ef10957201d7b4a5970ad8b20d836f6af0aedd30e202212ae3"
+    ]
+  },
+  "ernest-film-wq": {
+    "quoted_words": 20,
+    "processed": [
+      "b1fec0cc61439bfdc70ed61b592215efb100f1a399818c13972ebde322f28500",
+      "d6277d6403b0834960f68165f126c676d8b83315459e31d1d4ecf32ebc2ba9ae",
+      "384edc9b6e4e3379d2da87883a8e2188353d44c199de7a34b2be8fe0251e2e76"
+    ]
+  },
+  "pirates-aardman": {
+    "quoted_words": 24,
+    "processed": [
+      "868266c37cf6e6f1df846abe99583a4dc7bb5e09fea37d38be68d93f7fbc26cf",
+      "0b62c5898e0c0adba4a3214c9a4fddd74dda146896828798ac1375b1a096c876",
+      "91b4db15d0bf62e7cdcc557fd2d67c88d4f2101f77260a337eac2c81e9b68c86"
+    ]
+  },
+  "rango-wq": {
+    "quoted_words": 22,
+    "processed": [
+      "7cec23704596115f7a77feb94f62d570ef496974b45e26ffea805d5f98e040af",
+      "5f0d661ba93c467f803b1757241ca6d051ce3ac30d2ea3b4e76b9016816d57f1",
+      "19a142b677b19299618e92b1f1a4e13daedeb05e82481d4c7980fc44dc03fa41"
+    ]
   }
 }

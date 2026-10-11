@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "giovanni-bullseye",
+    "url": "https://maximumfun.org/transcripts/bullseye-with-jesse-thorn/transcript-bullseye-with-jesse-thorn-nikki-giovanni/",
+    "title": "Bullseye with Jesse Thorn — Nikki Giovanni, transcription officielle",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:55:04.961755Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn743view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-15714f34a67470535cf47c1c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-15714f34a67470535cf47c1c/text_witness",
+      "excerpt_sha256": "cf091b80b97632042e1b7cfffab458e3605a4c19400786eb06cdff09fe5dc88f"
+    },
+    {
+      "candidate_id": "w2-a735288ab67f1a6bbbdc8e99",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a735288ab67f1a6bbbdc8e99/text_witness",
+      "excerpt_sha256": "2d1c4883b693678bcb67efcaa3a5d8a1eb36f5bc42cb4bc9763e6299edc5c038"
+    },
+    {
+      "candidate_id": "w2-f27bc4faa9b293d7c755a4a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f27bc4faa9b293d7c755a4a1/text_witness",
+      "excerpt_sha256": "d8079c991b22e4ffac9f2102d8d4035e93c3c639f141fc5d034a0fd1b273bedd"
+    }
+  ]
+}

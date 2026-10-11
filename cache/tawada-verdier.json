@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tawada-verdier",
+    "url": "https://editions-verdier.fr/2014/10/13/13618/",
+    "title": "L’Humanité, 15 septembre 2005 — Yoko Tawada ; republication Verdier",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:55:04.961793Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn744view1",
+    "note": "Propos recueillis par Alain Nicolas, Bernard Banoun crédité pour la traduction ; langue d’entretien non spécifiée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ce5e5fc31b5b26c73ac4e04f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce5e5fc31b5b26c73ac4e04f/text_witness",
+      "excerpt_sha256": "fc92fd95379052f74acd1d534c17fe12150d2b80a80c87d4618d4dd19ae83d6d"
+    },
+    {
+      "candidate_id": "w2-946f0bafb6bad1fcb9282e7d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-946f0bafb6bad1fcb9282e7d/text_witness",
+      "excerpt_sha256": "edba125d6236e94de785ceca0e420f7cb71d301e4842edcbf3a93e55c6c885f3"
+    }
+  ]
+}

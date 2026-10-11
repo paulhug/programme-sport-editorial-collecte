@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "adene-hs",
+    "url": "https://humorsapiens.com/dialocos-con-humoristas/entrevista-a-anne-derenne",
+    "title": "Entretien de Pepe Pelayo avec Anne Derenne",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:54:34.271744Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn742view0",
+    "note": "Le chapeau contient Anna Devenne, mais titre, lien officiel et réponses identifient Anne Derenne / ADENE."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-007825e2ca01f3e1b295e7a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-007825e2ca01f3e1b295e7a3/text_witness",
+      "excerpt_sha256": "ed1e928ddadb945d61893fe70f89026d3bf67f32070371909fe5172cd5b31664"
+    },
+    {
+      "candidate_id": "w2-42e58ca4c366d5bc37c62b11",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42e58ca4c366d5bc37c62b11/text_witness",
+      "excerpt_sha256": "fcc546922fa69f0d1c2191481e87b21054606fa33ca18e31b6acb21c66de53d8"
+    }
+  ]
+}

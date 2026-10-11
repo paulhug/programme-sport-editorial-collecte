@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "ernest-film-wq",
+    "url": "https://fr.wikiquote.org/wiki/Ernest_et_C%C3%A9lestine_(film)",
+    "title": "Ernest et Célestine (film) — Wikiquote français",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:56:44.882901Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn753view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-af23048f92054ecb1803ceb9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af23048f92054ecb1803ceb9/text_witness",
+      "excerpt_sha256": "a66679a34aa05ebe4555c645fad8a87a0dfe75b2d491b2d74c72aee14a4133ea"
+    },
+    {
+      "candidate_id": "w2-845ecf9c665a0502ee10655b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-845ecf9c665a0502ee10655b/text_witness",
+      "excerpt_sha256": "6adbf36b95d8e67fd6e950ce9ea640ce7de7bd95b9542bd794dae57e1b0f9843"
+    }
+  ]
+}

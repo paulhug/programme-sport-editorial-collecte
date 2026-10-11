@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "rango-wq",
+    "url": "https://en.wikiquote.org/wiki/Rango",
+    "title": "Rango (2011 film) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:56:44.882942Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn752view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7f0edf91c5cb3b36e5ddf10e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f0edf91c5cb3b36e5ddf10e/text_witness",
+      "excerpt_sha256": "67ec68fb3311368e343f449aca68eb921cc6ede8d1562d584f3cc48d29828a92"
+    },
+    {
+      "candidate_id": "w2-86fe046bfc6cbe35163fffee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86fe046bfc6cbe35163fffee/text_witness",
+      "excerpt_sha256": "22c115cdcc5f2128f8f7484bcc10d347d0cc544325b753dd629f81926b4c91aa"
+    },
+    {
+      "candidate_id": "w2-3fe30c492a0821e235ad069b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3fe30c492a0821e235ad069b/text_witness",
+      "excerpt_sha256": "b6f3c498cca0c602c64d356c95bd9056198e209ddf60e6458f00afe964e85075"
+    }
+  ]
+}
