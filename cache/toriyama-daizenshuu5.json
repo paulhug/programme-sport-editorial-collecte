@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "toriyama-daizenshuu5",
+    "url": "https://tsoj.manga.org/db/tori_bk5.html",
+    "title": "Toriyama Akira Super Interview — Daizenshuu 5, traduction anglaise non officielle",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:50:32.858515Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1152view0",
+    "note": "Page annonçant un entretien à domicile le 5 juin 1995 ; ouvrage japonais et traduction non consultés matériellement, traducteur non établi."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-df9bac1c4cca3932738708b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df9bac1c4cca3932738708b3/text_witness",
+      "excerpt_sha256": "bc235ec0674472cdc80438ff4ddaf1013ccb04775cef337d39eca69c9d0d230e"
+    },
+    {
+      "candidate_id": "w2-d09710467127d5997027709f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d09710467127d5997027709f/text_witness",
+      "excerpt_sha256": "938bd6e64a125a6b833bb8cb7c34d85fb624d49816d8e5d7a2fba0dba695944b"
+    },
+    {
+      "candidate_id": "w2-2d80a91d31807fe61ff1aba5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d80a91d31807fe61ff1aba5/text_witness",
+      "excerpt_sha256": "9a9ec0c0fcb46b8ad5fc2b04db16eeef0aa6e96b541f7ae13bcb4c8380659658"
+    }
+  ]
+}

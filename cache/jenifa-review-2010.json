@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "jenifa-review-2010",
+    "url": "https://intro2filmclass.blogspot.com/2010/10/jenifa-by-achimugu-atule-juliet.html",
+    "title": "JENIFA BY ACHIMUGU ATULE JULIET — Movie Evolution, 28 octobre 2010",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:50:51.733437Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1153view0",
+    "note": "Compte rendu de film sur un blog pédagogique ; attestation secondaire, sans accès au film."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e33343adf354bf6301c86a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e33343adf354bf6301c86a4/text_witness",
+      "excerpt_sha256": "19439630a83af27360ddadc047f82d2b20f72e5b74e3a47e012cbd1d4dade716"
+    },
+    {
+      "candidate_id": "w2-b9979fe66510e8362a53a1e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9979fe66510e8362a53a1e2/text_witness",
+      "excerpt_sha256": "34161b13627447406eafdd255594755c4d4f307e4c626d0a399ad169fe7ccf5b"
+    }
+  ]
+}

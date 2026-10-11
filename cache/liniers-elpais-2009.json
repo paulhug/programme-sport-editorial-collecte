@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "liniers-elpais-2009",
+    "url": "https://elpais.com/diario/2009/05/30/babelia/1243640353_850215.html",
+    "title": "Liniers, el historietista macanudo — Babelia, 30 mai 2009",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:49:44.767918Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1149view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6679684fb325d386cc4bf421",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6679684fb325d386cc4bf421/text_witness",
+      "excerpt_sha256": "5b9b74149bba7d05fdee7f72cd3c6bfa93aa770e258f66eca1936fabfab4086c"
+    },
+    {
+      "candidate_id": "w2-b044cd648bc7517f76893f61",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b044cd648bc7517f76893f61/text_witness",
+      "excerpt_sha256": "5ac9980dcd4114b72466c8d18f82319c3ba0c8283e08da949d614577fb1ba854"
+    },
+    {
+      "candidate_id": "w2-4f7102af1091e47515a6cfeb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f7102af1091e47515a6cfeb/text_witness",
+      "excerpt_sha256": "d0745914fff64301473b3a2ae1eef809f362b9b21996da48d11fd5203358fcaa"
+    }
+  ]
+}

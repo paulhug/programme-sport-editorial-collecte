@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "danas-filmquotes",
+    "url": "https://www.danas.rs/zivot/al-ga-je-opravio-svaka-mu-cast-citati-iz-domacih-filmova-koji-se-koriste-u-svakodnevnom-zivotu/",
+    "title": "Citati iz domaćih filmova — Željko Bošnjaković, Danas, 21 février 2023",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:48:58.197995Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1147view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea33dc9bfdc0ec7b5c4f53b4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea33dc9bfdc0ec7b5c4f53b4/text_witness",
+      "excerpt_sha256": "452fb025b62961e53f01a8b416d24d8ae84ba33daf10bef90ef91c624888d2a5"
+    },
+    {
+      "candidate_id": "w2-f770dd8d0ea1a5d431feccc6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f770dd8d0ea1a5d431feccc6/text_witness",
+      "excerpt_sha256": "440f77ec1486015520f4aa724265e532c080eca21e9b352e95179688d043edde"
+    },
+    {
+      "candidate_id": "w2-e262831500d3ec07245a64d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e262831500d3ec07245a64d6/text_witness",
+      "excerpt_sha256": "74c3db10c895c68d3a8139a68ead18984c637d7e35638ae551e3ce10c492ff27"
+    },
+    {
+      "candidate_id": "w2-b1a5087098803d6c6d7407e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b1a5087098803d6c6d7407e8/text_witness",
+      "excerpt_sha256": "7457b859d31f04d561e5ae7a01634b5b50d198c79c5118ca1346937559961828"
+    }
+  ]
+}

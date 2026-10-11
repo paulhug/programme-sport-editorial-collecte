@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "maratonci-bs",
+    "url": "https://bs.wikiquote.org/wiki/Maratonci_tr%C4%8De_po%C4%8Dasni_krug",
+    "title": "Maratonci trče počasni krug — Wikicitati bosnien, oldid 62371",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:48:58.197980Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1147view1",
+    "note": "Répliques serbes publiées en alphabet latin ; personnages non indiqués. Métadonnée scénario corroborée dans Danas du 21 février 2023."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-03a19b8ed1ae770fcbe2fd4c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03a19b8ed1ae770fcbe2fd4c/text_witness",
+      "excerpt_sha256": "973af1694c2c5b7d6929d934376082e93314ba335dcfb6fd932d3cc6987de4f5"
+    },
+    {
+      "candidate_id": "w2-3309804565a803f17b51049e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3309804565a803f17b51049e/text_witness",
+      "excerpt_sha256": "a2e3da89a8962690691df549273394ef6c63020c2b167656efbf250a8a06258f"
+    },
+    {
+      "candidate_id": "w2-e9a0fabc6c091122ad9581f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e9a0fabc6c091122ad9581f5/text_witness",
+      "excerpt_sha256": "405df66abc6b6f1f10d55ee63ec29339aa241f67aa732b738cd15c91c9db30e0"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "blackcat-moviemistakes",
+    "url": "https://www.moviemistakes.com/film10268/quotes",
+    "title": "Black Cat, White Cat (1998) quotes — Movie Mistakes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:48:56.760845Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1147view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9cfb3acca33f35fd86a12455",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cfb3acca33f35fd86a12455/text_witness",
+      "excerpt_sha256": "8fccb6229262cfcec1dc12b9fdb0b50d52a5c2ea8c11caef9a98882de647fae8"
+    }
+  ]
+}

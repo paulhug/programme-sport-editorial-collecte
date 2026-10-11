@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "robespierre-tci-2017",
+    "url": "https://thecreativeindependent.com/people/gillian-robespierre-on-getting-a-movie-made/",
+    "title": "Gillian Robespierre on getting a movie made — Brandon Stosuy, 2 février 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:49:47.854718Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1150view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fd1b26fce3de85ba644eea4c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fd1b26fce3de85ba644eea4c/text_witness",
+      "excerpt_sha256": "a5e63932a8a3955edf2bda8fb192004883f6b60fc5ead4cc3e9980ee4650709a"
+    },
+    {
+      "candidate_id": "w2-af04e79e09d3034864005d03",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af04e79e09d3034864005d03/text_witness",
+      "excerpt_sha256": "d7ff928f14441178d99809a4333ab50c3fd01235c2de72c43e11401622726574"
+    },
+    {
+      "candidate_id": "w2-d77a0261cad16e55924e1af9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d77a0261cad16e55924e1af9/text_witness",
+      "excerpt_sha256": "21fafa72e37192ef409b21e2106c6212ec56159761530133d6bb310f78f3ddcc"
+    }
+  ]
+}

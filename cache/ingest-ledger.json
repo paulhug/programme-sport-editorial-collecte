@@ -6581,5 +6581,98 @@
       "a713a615a1afd8c5171fc6641cf4c454bc28fdffb4bba49d69014db2cb964d80",
       "da839bc2a1c1f4d82353ee5036057535426390762371e2ea88a77d91a01a1449"
     ]
+  },
+  "nasa-landing-3": {
+    "quoted_words": 21,
+    "processed": [
+      "4f3efcc771b91978a2ec96347782fe75d7c8cae09a80e3400b2e29c85bf0215f",
+      "d7a80d3c206447bdc57ab23ff8ed0083ca711852df8528940a2e8dd2486f727c",
+      "99d743ba813b3fb32894dc08868b9cae669dc648b209c5388937b32ef1013428"
+    ]
+  },
+  "faemino-cansado-2014": {
+    "quoted_words": 18,
+    "processed": [
+      "eaa686862bf4924b7416cbfc4e57e38411bcc8dd5209e5ebd11c2bb0691ef008",
+      "7559e14c15900ff0b222d606586a8683080cf2e5b914f9f8e2f3dadea1d81920",
+      "d867d146b87c28b1317f1c4635a96033b6de314a118aa011d1f454cbc2b885aa"
+    ]
+  },
+  "blackcat-moviemistakes": {
+    "quoted_words": 20,
+    "processed": [
+      "599b4fbf93e38e58f9667c18a49f4ed0ef224a44f0b0ed871a1def4132a6ae9e"
+    ]
+  },
+  "maratonci-bs": {
+    "quoted_words": 18,
+    "processed": [
+      "cd0c6b5ec007d3ebf301097a2091dd07f0cf9f50c51916185618ab1274925084",
+      "6d4fea0a7cbde26493e776972512079bb2e9bb4ce408b4abf0ab3c2f3481cbd4",
+      "7df83dc5cbf724408d1829ed7550b4b0dc39cbea116367f8bc99562c92789bf3"
+    ]
+  },
+  "danas-filmquotes": {
+    "quoted_words": 24,
+    "processed": [
+      "be0fec7aea015783e8deca7b04b50abb1daabbb17898d2daa69579dce54a7048",
+      "60f9054f2bb07565b8ec70a21dd55f7b94d6a1dda790853a621ed2247522424f",
+      "1c1ecc6649546da92772935e5b646cf3761a94356fa7eca2a8ee51d327eca09d",
+      "ac05b27def4bf9b8139da522cd83bb382774c9bb3a8c69dc2178b7dc5f2e4214"
+    ]
+  },
+  "liniers-elpais-2009": {
+    "quoted_words": 22,
+    "processed": [
+      "27603c605e45b9d218c1d3691831e44e49ab1b70802316005d8df887573778e1",
+      "51674cee215e899d8f6c04cde0dd1bbe763da4559123e11f86aeb71e6c38545d",
+      "ae7179c23fb672f26fdcf2d1a185722ce85ceff7713f41f36c032da26be2ebf7"
+    ]
+  },
+  "maitena-punk-2015": {
+    "quoted_words": 17,
+    "processed": [
+      "725aa85ea9f935e8070981d1cc02f5cb2d07f513382360aa4e3b2c69df34c558",
+      "602d432e6839eb4a4a0b2e766520c8ca55db1be3583cd0cd9fd2a9678be8e0d1",
+      "65ec2c231eceecda19e852b5ebf775acfbc4757063e90824d2fe7ab69b925f22"
+    ]
+  },
+  "robespierre-tci-2017": {
+    "quoted_words": 22,
+    "processed": [
+      "e326e11f71359c0f1f74827d318f7f02ce8b6898a71b73e09de419983fdb8ee9",
+      "79708d96ffbcc1b3f1c711125b5b490376c8a1f471740bdac9d328fd98dd6d07",
+      "44a51892386cf2cdddd2091ee3fbe202e1934a8e89878214e58b9677f8480b29"
+    ]
+  },
+  "toriyama-daizenshuu5": {
+    "quoted_words": 23,
+    "processed": [
+      "82b4866ffdec1946806accae6c1fb9e2e88705345f36939fb9ecb7cd08a8d0fd",
+      "2bd894040d6bf1e12cd29d8ed88b557a90e4beec4ed47683fc0085235be0ebd9",
+      "632a3f2ebeb139c724a8be9be6118e710a9ee146d902035e0a5fb9ce1e79f9bb"
+    ]
+  },
+  "girls-cot-nr": {
+    "quoted_words": 16,
+    "processed": [
+      "475d59bde4180686c02a6fb2fbc786f9d165e93bfe320e1238cee59f7d0a45b3",
+      "7683c77658f4ce1d5354a8d8d7b38860b53c5aa672e091d8e5f567f9cbd27ad7"
+    ]
+  },
+  "jenifa-review-2010": {
+    "quoted_words": 6,
+    "processed": [
+      "5c522b1a4aa0c2c90bf74066db075fba399058788f327a7cb5bc1c6a037674cd",
+      "fa931387c8b1167d47cdbaabbe2fa93f77448c2caccfd1dff1b6a0bbe67a4af3"
+    ]
+  },
+  "teara-korero-nature": {
+    "quoted_words": 19,
+    "processed": [
+      "22ac69a0829628ee60b5a0f6d5cff52a3151d82fcceff130cfcc0496996acf93",
+      "7a412750fd17bc7ad656a1322a223760f7cf3f992d41ae29c10e0d22e2c9190f",
+      "573024de4eba37f7667b67fd4003bcff4e365b0967e152dcba81655aee2cf58a"
+    ]
   }
 }

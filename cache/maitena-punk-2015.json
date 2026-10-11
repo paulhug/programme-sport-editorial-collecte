@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "maitena-punk-2015",
+    "url": "https://elpais.com/elpais/2015/01/28/eps/1422448762_778734.html",
+    "title": "Maitena, la abuela punk — Raquel Garzón, 29 janvier 2015",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:49:46.312257Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1150view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-41cd331ea95e54437479e212",
+      "excerpt_pointer": "data/candidates.jsonl#w2-41cd331ea95e54437479e212/text_witness",
+      "excerpt_sha256": "dd1765f29fee2e11eae42543386310bd11f24e8e3b2d97358b0f57a562521f99"
+    },
+    {
+      "candidate_id": "w2-9e4c40064659f4811b6fb81a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9e4c40064659f4811b6fb81a/text_witness",
+      "excerpt_sha256": "7b923616d0d6ab62fb9d69eac2e9626170174dcf29a68ea0d194a0e4b73b84a1"
+    },
+    {
+      "candidate_id": "w2-b7d61cd46de84504c5865f21",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b7d61cd46de84504c5865f21/text_witness",
+      "excerpt_sha256": "bcfe5b4501dbe4623df4a96110b20b18fe359195a71dae3457a7b807d8d6a355"
+    }
+  ]
+}

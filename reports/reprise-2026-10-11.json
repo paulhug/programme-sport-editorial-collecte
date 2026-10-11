@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T03:46:20.402404+00:00",
+  "checked_at": "2026-10-11T03:51:21.181360+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1968,
-  "new_candidates": 1000,
+  "candidates": 2001,
+  "new_candidates": 1033,
   "lots_added": [
     "160",
     "161",
@@ -276,17 +276,28 @@
     "427",
     "428",
     "429",
-    "430"
+    "430",
+    "431",
+    "432",
+    "433",
+    "434",
+    "435",
+    "436",
+    "437",
+    "438",
+    "439",
+    "440",
+    "441"
   ],
-  "next_lot": "431",
-  "opened_text_proofs": 1966,
-  "opened_primary_text_proofs": 986,
-  "opened_secondary_text_proofs": 980,
-  "distinct_source_urls": 898,
+  "next_lot": "442",
+  "opened_text_proofs": 1999,
+  "opened_primary_text_proofs": 1001,
+  "opened_secondary_text_proofs": 998,
+  "distinct_source_urls": 910,
   "rejected_duplicates": 44,
   "new_rejected_duplicates": 8,
   "verification_levels": {
-    "opened_text_match": 1966,
+    "opened_text_match": 1999,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -707,6 +718,12 @@
       "retrieval_ref": "turn1134view1",
       "status": "Internal Error",
       "action": "Aucun candidat ; piste reportée."
+    },
+    {
+      "url": "https://blog.playstation.com/2019/09/24/wattam-coming-to-ps4-in-december-qa-with-creator-keita-takahashi/",
+      "retrieval_ref": "turn1155view0",
+      "status": "400 Timeout fetching",
+      "action": "Aucun candidat ; source reportée sans répétition."
     }
   ],
   "source_decisions": [

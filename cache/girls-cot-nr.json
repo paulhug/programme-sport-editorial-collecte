@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "girls-cot-nr",
+    "url": "https://nollywoodreinvented.com/2012/08/girls-cot-season-2.html",
+    "title": "Girl’s Cot (Season 2) — Nollywood Reinvented, 30 août 2012",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:50:50.278325Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1152view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-823e899d0223daa52aefa75b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-823e899d0223daa52aefa75b/text_witness",
+      "excerpt_sha256": "393293505b94af51018be869934f760f53641e30b5d94aeab4655f958d595719"
+    },
+    {
+      "candidate_id": "w2-ee954cf93a64b189e309502d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ee954cf93a64b189e309502d/text_witness",
+      "excerpt_sha256": "ce2877aea3868c15f6f77139c6d69b71255be7fd63bf01859a38c1a1b3fd2312"
+    }
+  ]
+}

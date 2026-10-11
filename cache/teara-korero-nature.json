@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "teara-korero-nature",
+    "url": "https://teara.govt.nz/en/korero-taiao/page-1",
+    "title": "Kōrero taiao — Sayings and proverbs from the natural world, Basil Keane, Te Ara, 22 septembre 2012",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:51:19.244874Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1155view1",
+    "note": "Attestation encyclopédique de formules māori ; licence de la page CC BY-NC 4.0, usages commerciaux à examiner."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5c060e3c1f4b0baaba499f60",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c060e3c1f4b0baaba499f60/text_witness",
+      "excerpt_sha256": "4fd7922e7391b2181e3f4976fef794a38c11f1982c681297cc562e077b34ae7e"
+    },
+    {
+      "candidate_id": "w2-3c8d60262510953c6959f29b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c8d60262510953c6959f29b/text_witness",
+      "excerpt_sha256": "560a124e7e974ca1899cda3bf698a91f8c2f2ee41b338ebad13510fe4c210d40"
+    },
+    {
+      "candidate_id": "w2-fc6227c0b927dae7f46189e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc6227c0b927dae7f46189e5/text_witness",
+      "excerpt_sha256": "719b4c2c062bd98c8dfe0f39d675670f2d3c8a4bd24cc58e3c27e2927bf2c646"
+    }
+  ]
+}

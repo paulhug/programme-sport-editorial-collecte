@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "faemino-cansado-2014",
+    "url": "https://elpais.com/cultura/2014/08/07/actualidad/1407437457_046187.html",
+    "title": "Empezamos infringiendo la ley de vagos y maleantes — Jesús Ruiz Mantilla, 7 août 2014",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:48:20.948565Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1145view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-568598dc2bbf106ff4fc0017",
+      "excerpt_pointer": "data/candidates.jsonl#w2-568598dc2bbf106ff4fc0017/text_witness",
+      "excerpt_sha256": "eb5339f290dcefcd463982b819be716bf76c29617f6c9d0950ce176438b7cc65"
+    },
+    {
+      "candidate_id": "w2-4c90b3f2a2244ff66a17b785",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c90b3f2a2244ff66a17b785/text_witness",
+      "excerpt_sha256": "a42738a641554a489924bc27b0c3539b455b27a1801348e27ec51996a2a732e6"
+    },
+    {
+      "candidate_id": "w2-2f08c51ce90d239e519f8904",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f08c51ce90d239e519f8904/text_witness",
+      "excerpt_sha256": "ccac1fa98a63a6af3f3a3484155be888e5e7cee3bfe59033ad6c7438c52fb1c9"
+    }
+  ]
+}
