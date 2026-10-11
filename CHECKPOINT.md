@@ -183,6 +183,11 @@ Lot 805 : *Inside*, Bo Burnham, 3 citations, 23 mots, 0 rejet. Légende : « Cou
 
 Lot 806 : *Good Omens*, roman, 2 citations, 23 mots, 0 rejet. Neil Gaiman et Terry Pratchett, 1990. Crowley, en parenthèse : « An Angel who did not so much Fall as Saunter Vaguely Downwards ». Dit à l'ange : « A demon can get into real trouble, doing the right thing. » La prophétie d'Agnes (14 mots) ne tenait plus. *The Sopranos* est un résumé vide. *Twin Peaks* n'a pas répondu. Traductions de travail. `verify` : 3 214. Tests : 18, OK. Prochain lot : 807.
 
+Lot 807 : *12 Angry Men*, 2 citations, 24 mots, 0 rejet. Thème : le préjugé et le courage d'être seul. Reginald Rose. Juré n°8 : « It’s very hard to keep personal prejudice out of a thing like this. » Juré n°9 : « It's not easy to stand alone against the ridicule of others. » Traductions de travail. `verify` : 3 216. Prochain lot : 808.
+
+Lot 808 : *The Exorcist*, 3 citations, 19 mots, 0 rejet. Thème : la foi contre la possession. William Peter Blatty. Père Merrin : « THE POWER OF CHRIST COMPELS YOU! » et « I cast you out, unclean spirit! » Regan, voix possédée : « What an excellent day for an exorcism. » *Le Goût des autres* est absent sous ce titre. Traductions de travail. `verify` : 3 219. Tests : 18, OK. Prochain lot : 809.
+
+
 
 
 

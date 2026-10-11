@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-12-angry-men-4024726",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4024726",
+    "title": "12 Angry Men (1957 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T02:00:00Z",
+    "revision": "oldid 4024726",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot807"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-36a34338311192e8d118241b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36a34338311192e8d118241b/text_witness",
+      "excerpt_sha256": "1bf1c1bf319e537b5ef94ec0693eead7af7e40f078d795c8ac240272c6e7041a"
+    },
+    {
+      "candidate_id": "w2-c441133bdf9ab8722dd31870",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c441133bdf9ab8722dd31870/text_witness",
+      "excerpt_sha256": "313ce1b1aace7ec0e854c0a060e4be2de19d2f3bd098eb2c4d61552dc4a1fcd6"
+    }
+  ]
+}

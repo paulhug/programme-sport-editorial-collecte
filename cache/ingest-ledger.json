@@ -10904,5 +10904,20 @@
       "406f89e864d2319872b01919da2f2e93e32a4b0b5dae6858124ab2b6085baa52",
       "27fa52c22dc9747ee7a3a85138f11d241d23c2ebba0dff72d4d5e8c2e43de1a2"
     ]
+  },
+  "wq-en-12-angry-men-4024726": {
+    "quoted_words": 24,
+    "processed": [
+      "78084477ef3dd47e4512e2317392fb461c2c314ebd8766aac395c295cd7994df",
+      "b3442c066a68c3e3c77dd466366eb32be4702e00a1ed74cd20e5730088b79d26"
+    ]
+  },
+  "wq-en-exorcist-3973091": {
+    "quoted_words": 19,
+    "processed": [
+      "2e877f3169c55c6b49d24e6109803b2e5313b21ab4a11cf72348005bef6a21f9",
+      "48f40571b5a4cfff5f2c54c11414887b57747dfa369be74c4f5bc8e5d2713b23",
+      "551a096ca89aec67a83aefee97f5551667d757a640ce76e2df8a9fa137602820"
+    ]
   }
 }

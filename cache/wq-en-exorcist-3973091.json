@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-exorcist-3973091",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3973091",
+    "title": "The Exorcist",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T02:00:00Z",
+    "revision": "oldid 3973091",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot808"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-69b243b448a2b221ba63f6de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69b243b448a2b221ba63f6de/text_witness",
+      "excerpt_sha256": "190ab644f44bba079eaea2629d8a83f873d15ce97f2179cfdfbe71087859a159"
+    },
+    {
+      "candidate_id": "w2-1dba033f87ae291582b3d8a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1dba033f87ae291582b3d8a4/text_witness",
+      "excerpt_sha256": "3037aba32d78a4bcf5f3f90947c40f400f27a0812b4ead1bfb5722d77370f9de"
+    },
+    {
+      "candidate_id": "w2-9eff612233f98328f551acce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9eff612233f98328f551acce/text_witness",
+      "excerpt_sha256": "870e405509b627b24ff8366e296dd9fc420dc8535759bb6c43edda8db21856e1"
+    }
+  ]
+}
