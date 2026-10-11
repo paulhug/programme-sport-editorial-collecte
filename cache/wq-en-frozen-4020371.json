@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-frozen-4020371",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4020371",
+    "title": "Frozen (2013 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4020371",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot764"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e6808de2bc4a06d2922e4248",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e6808de2bc4a06d2922e4248/text_witness",
+      "excerpt_sha256": "f64bd03bd1af736928c4cf72533fd9939a74864ab833a35a9e18049f4e46dbb6"
+    },
+    {
+      "candidate_id": "w2-a08229efcbb46c14d50123ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a08229efcbb46c14d50123ed/text_witness",
+      "excerpt_sha256": "8e91894eb615cebc85a99a7043937c68e0b623787f841fd34fcdb58b58e5bfc9"
+    }
+  ]
+}

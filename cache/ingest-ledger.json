@@ -9946,5 +9946,55 @@
       "4f1d462940c9e9217160f9aa23a4ce9443b83e336655db99334c3574504dc409",
       "942931dbb7f1191b2d250b1193291de4350887e853f48ff728744ad7955799e2"
     ]
+  },
+  "wq-en-anchorman-4001290": {
+    "quoted_words": 22,
+    "processed": [
+      "8cf707aa7bc2aaea69b773fb0b6235459967a99def84e5f4031578f20cf771c2",
+      "0a6da53cc8de5d54c12cc7a0d86e01b7d326ad086db8e5745f1a91b65a849561",
+      "979d3429a7eaa988c4e2b96a879fc88fcd95ef6fc4f016723b2fedacf9704205"
+    ]
+  },
+  "wq-en-clueless-3946656": {
+    "quoted_words": 14,
+    "processed": [
+      "7120a1a6231987869e77540f97b31d8dd2c714bcb4f81c268401183fa9fb6e30",
+      "051712877f2cef56bd6237ed8230fd671cd79f786e2ed474d6d7835e5349183d",
+      "f78f4cc2c42218368d8db30b7725102bcb5949fb0322e4587886269ae8596859"
+    ]
+  },
+  "wq-en-lionking-4001755": {
+    "quoted_words": 23,
+    "processed": [
+      "a7c2bcf8a3034013f1584ae55d4ba72ea33e257785357b21a264511d9093119c",
+      "06deed80ddfee607a868428ad93364a4f3f46be5507be24362c8e6dbc1cf0acb"
+    ]
+  },
+  "wq-en-hotfuzz-3957698": {
+    "quoted_words": 14,
+    "processed": [
+      "2801901bfa5a01e975ecfe55d7d1bd6d71e82c451a01099a6fa57abdd152e4bb",
+      "dfa7a62abfa2aebeadea3fb75ca22102587827a054f2eda64cc18804f5b31b09",
+      "dad34c52055a568c826b033aaa58a6b1f1865f1283aeadbddff788eb5165bc18"
+    ]
+  },
+  "wq-en-frozen-4020371": {
+    "quoted_words": 16,
+    "processed": [
+      "4a7f8ac32b03f5be55c6b2f35a3ec3404acfe389ef91621eeb3ffac6223ea4f4",
+      "9df754a8d8a246488e4fd213fe008d3bb6c1acff88b3f1ea18d47503bd4386b3"
+    ]
+  },
+  "wq-en-dune-3914593": {
+    "quoted_words": 16,
+    "processed": [
+      "6efb5b0cb9e052a8ed6376eedfd21eb3a136108fd3dc05e006c76932b8c9adc2"
+    ]
+  },
+  "wq-en-bloodborne-3719535": {
+    "quoted_words": 4,
+    "processed": [
+      "0dc6985ba4630ee2bfe94fccdaeeca3b5e09576fdbe28533e9705918913deeda"
+    ]
   }
 }

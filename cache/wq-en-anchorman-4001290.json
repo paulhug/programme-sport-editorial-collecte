@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-anchorman-4001290",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4001290",
+    "title": "Anchorman: The Legend of Ron Burgundy",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4001290",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot764"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-71aa1f5448c6dd1de245562e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71aa1f5448c6dd1de245562e/text_witness",
+      "excerpt_sha256": "5df949c7a06ca2d792b69375f669a2099f0deeb8e87fe0d207aac7ce8dd144a6"
+    },
+    {
+      "candidate_id": "w2-0422c267cffc2e8b553220e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0422c267cffc2e8b553220e1/text_witness",
+      "excerpt_sha256": "8a3d802c8883c1f85ab6cf45474eda4966412085dbfee55d3a1069d908a5f89a"
+    },
+    {
+      "candidate_id": "w2-8ee8ed96f659d2a91c941531",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ee8ed96f659d2a91c941531/text_witness",
+      "excerpt_sha256": "6d84de490db0a33af8786b2d21d1553189f46efc48496eb8efc176830514458a"
+    }
+  ]
+}

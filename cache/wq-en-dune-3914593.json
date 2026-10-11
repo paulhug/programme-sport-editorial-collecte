@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-dune-3914593",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3914593",
+    "title": "Dune",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 3914593",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot764"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e303d79410fef6b4e0c4ac9c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e303d79410fef6b4e0c4ac9c/text_witness",
+      "excerpt_sha256": "e83b9a62329a7e5b796b2d2282c17ea1ad98caaaee298115c6e9bb277792ff83"
+    }
+  ]
+}

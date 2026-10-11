@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-bloodborne-3719535",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3719535",
+    "title": "Bloodborne",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 3719535",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot764"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c77837d4560ce6ebca2283eb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c77837d4560ce6ebca2283eb/text_witness",
+      "excerpt_sha256": "9d314c8af7570f0842473839d8dce605ca19f550d712fac8d971089aece1b3d8"
+    }
+  ]
+}
