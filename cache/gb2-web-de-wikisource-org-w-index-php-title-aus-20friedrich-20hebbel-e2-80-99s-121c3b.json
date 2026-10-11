@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-de-wikisource-org-w-index-php-title-aus-20friedrich-20hebbel-e2-80-99s-121c3b",
+    "url": "https://de.wikisource.org/w/index.php?title=Aus%20Friedrich%20Hebbel%E2%80%99s%20Tageb%C3%BCchern&oldid=4221343",
+    "title": "Friedrich Hebbel, « Aus Friedrich Hebbel’s Tagebüchern » — de.wikisource (révision 4221343)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:09+02:00",
+    "revision": "oldid 4221343",
+    "rights": "Hebbel mort en 1863, revue de 1887 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e2d5121b3a93696b3d965d26",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e2d5121b3a93696b3d965d26/text_witness",
+      "excerpt_sha256": "dde8882e20f9e27d62b48418d878f2ad95df5c7593caa5499b71a4fc4d46f827"
+    },
+    {
+      "candidate_id": "w2-65d3d730334ad443acd055cd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-65d3d730334ad443acd055cd/text_witness",
+      "excerpt_sha256": "bdf83b20f8ee10fa41acbd86a0f7c61c050728e7d7f8a35c9148dcbb4e90af2a"
+    }
+  ]
+}

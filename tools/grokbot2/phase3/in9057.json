@@ -1,0 +1,667 @@
+{
+ "lot": "9057",
+ "sources": [
+  {
+   "id": "gb2-web-de-wikisource-org-w-index-php-title-schnipsel-20-28weltb-c3-bchne-2c-2-05fdc0",
+   "url": "https://de.wikisource.org/w/index.php?title=Schnipsel%20%28Weltb%C3%BChne%2C%201932%2C%20Nr.%2027%29&oldid=3157804",
+   "title": "Kurt Tucholsky (sous le pseudonyme Peter Panter), « Schnipsel (Weltbühne, 1932, Nr. 27) » — de.wikisource (révision 3157804)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:09+02:00",
+   "revision": "oldid 3157804",
+   "rights": "Tucholsky mort en 1935 : domaine public depuis 2006 (UE, 70 ans).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  {
+   "id": "gb2-web-de-wikisource-org-w-index-php-title-pro-20domo-20et-20mundo-20-28facke-d0d391",
+   "url": "https://de.wikisource.org/w/index.php?title=Pro%20domo%20et%20mundo%20%28Fackel%20333%29&oldid=4774566",
+   "title": "Karl Kraus, « Pro domo et mundo (Fackel 333) » — de.wikisource (révision 4774566)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:09+02:00",
+   "revision": "oldid 4774566",
+   "rights": "Kraus mort en 1936 : domaine public depuis 2007 (UE, 70 ans).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  {
+   "id": "gb2-web-de-wikisource-org-w-index-php-title-aphorismen-oldid-888325-0d5df4",
+   "url": "https://de.wikisource.org/w/index.php?title=Aphorismen&oldid=888325",
+   "title": "Erich Mühsam, « Aphorismen » — de.wikisource (révision 888325)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:09+02:00",
+   "revision": "oldid 888325",
+   "rights": "Mühsam mort en 1934 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  {
+   "id": "gb2-web-de-wikisource-org-w-index-php-title-aus-20friedrich-20hebbel-e2-80-99s-121c3b",
+   "url": "https://de.wikisource.org/w/index.php?title=Aus%20Friedrich%20Hebbel%E2%80%99s%20Tageb%C3%BCchern&oldid=4221343",
+   "title": "Friedrich Hebbel, « Aus Friedrich Hebbel’s Tagebüchern » — de.wikisource (révision 4221343)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:09+02:00",
+   "revision": "oldid 4221343",
+   "rights": "Hebbel mort en 1863, revue de 1887 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  {
+   "id": "gb2-web-de-wikisource-org-w-index-php-title-e2-80-9eer-e2-80-9c-oldid-2999821-dd56fa",
+   "url": "https://de.wikisource.org/w/index.php?title=%E2%80%9EEr%E2%80%9C&oldid=2999821",
+   "title": "Franz Kafka, « „Er“ » — de.wikisource (révision 2999821)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:09+02:00",
+   "revision": "oldid 2999821",
+   "rights": "Kafka mort en 1924 : texte du domaine public ; édition posthume 1931.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  {
+   "id": "gb2-web-de-wikisource-org-w-index-php-title-betrachtungen-20-c3-bcber-20s-c3-b-b439c8",
+   "url": "https://de.wikisource.org/w/index.php?title=Betrachtungen%20%C3%BCber%20S%C3%BCnde%2C%20Leid%2C%20Hoffnung%20und%20den%20wahren%20Weg&oldid=2999842",
+   "title": "Franz Kafka, « Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg » — de.wikisource (révision 2999842)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:21:09+02:00",
+   "revision": "oldid 2999842",
+   "rights": "Kafka mort en 1924 : texte du domaine public ; édition posthume 1931.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-schnipsel-20-28weltb-c3-bchne-2c-2-05fdc0",
+   "locator": "Kurt Tucholsky (sous le pseudonyme Peter Panter), « Schnipse | Die meisten Hotels verkaufen etwas, was sie gar ni",
+   "text_witness": "Die meisten Hotels verkaufen etwas, was sie gar nicht haben: Ruhe.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "La plupart des hôtels vendent quelque chose qu’ils n’ont pas du tout : le calme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Kurt Tucholsky (sous le pseudonyme Peter Panter)",
+   "character": null,
+   "work": {
+    "title": "« Schnipsel », Die Weltbühne, 28e année, n° 27, 5 juillet 1932, p. 21-23",
+    "year": 1932,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Kurt Tucholsky (sous le pseudonyme Peter Panter), « Schnipsel (Weltbühne, 1932, Nr. 27) » — de.wikisource (révision 3157804)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « korrigiert » (relue une fois sur le fac-similé Internet Archive par les contributeurs Wikisource) ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ALLEMAGNE",
+    "APHORISME"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-schnipsel-20-28weltb-c3-bchne-2c-2-05fdc0",
+   "locator": "Kurt Tucholsky (sous le pseudonyme Peter Panter), « Schnipse | Wirf den Bankier, wie du willst: er fällt immer au",
+   "text_witness": "Wirf den Bankier, wie du willst: er fällt immer auf dein Geld.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Jette le banquier comme tu veux : il retombe toujours sur ton argent.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Kurt Tucholsky (sous le pseudonyme Peter Panter)",
+   "character": null,
+   "work": {
+    "title": "« Schnipsel », Die Weltbühne, 28e année, n° 27, 5 juillet 1932, p. 21-23",
+    "year": 1932,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Kurt Tucholsky (sous le pseudonyme Peter Panter), « Schnipsel (Weltbühne, 1932, Nr. 27) » — de.wikisource (révision 3157804)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « korrigiert » (relue une fois sur le fac-similé Internet Archive par les contributeurs Wikisource) ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ALLEMAGNE",
+    "APHORISME"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-pro-20domo-20et-20mundo-20-28facke-d0d391",
+   "locator": "Karl Kraus, « Pro domo et mundo (Fackel 333) » — de.wikisour | Es ist die äußerste Undankbarkeit, wenn die Wurst ",
+   "text_witness": "Es ist die äußerste Undankbarkeit, wenn die Wurst das Schwein ein Schwein nennt.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "C’est le comble de l’ingratitude, quand la saucisse traite le cochon de cochon.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Karl Kraus",
+   "character": null,
+   "work": {
+    "title": "« Pro domo et mundo », Die Fackel n° 333, 14 octobre 1911, p. 1-13",
+    "year": 1911,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Karl Kraus, « Pro domo et mundo (Fackel 333) » — de.wikisource (révision 4774566)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "AUTRICHE",
+    "APHORISME"
+   ],
+   "tones": [
+    "ABSURD",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-pro-20domo-20et-20mundo-20-28facke-d0d391",
+   "locator": "Karl Kraus, « Pro domo et mundo (Fackel 333) » — de.wikisour | Wiewohl ich viele Leute gar nicht kenne, grüße ich",
+   "text_witness": "Wiewohl ich viele Leute gar nicht kenne, grüße ich sie nicht.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Bien que je ne connaisse pas du tout beaucoup de gens, je ne les salue pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Karl Kraus",
+   "character": null,
+   "work": {
+    "title": "« Pro domo et mundo », Die Fackel n° 333, 14 octobre 1911, p. 1-13",
+    "year": 1911,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Karl Kraus, « Pro domo et mundo (Fackel 333) » — de.wikisource (révision 4774566)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "AUTRICHE",
+    "APHORISME"
+   ],
+   "tones": [
+    "ABSURD",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-aphorismen-oldid-888325-0d5df4",
+   "locator": "Erich Mühsam, « Aphorismen » — de.wikisource (révision 88832 | Ein Aphorismus ist, wenn man kein Essay schreibt.",
+   "text_witness": "Ein Aphorismus ist, wenn man kein Essay schreibt.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Un aphorisme, c’est quand on n’écrit pas d’essai.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Erich Mühsam",
+   "character": null,
+   "work": {
+    "title": "« Aphorismen », Kampf, nouvelle série, 1904, n° 2 p. 45 et n° 3 p. 79",
+    "year": 1904,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Erich Mühsam, « Aphorismen » — de.wikisource (révision 888325)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ALLEMAGNE",
+    "APHORISME"
+   ],
+   "tones": [
+    "FUNNY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-aphorismen-oldid-888325-0d5df4",
+   "locator": "Erich Mühsam, « Aphorismen » — de.wikisource (révision 88832 | Die Erde ist ein möbliertes Zimmer ohne Bedienung.",
+   "text_witness": "Die Erde ist ein möbliertes Zimmer ohne Bedienung.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "La Terre est une chambre meublée sans service.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Erich Mühsam",
+   "character": null,
+   "work": {
+    "title": "« Aphorismen », Kampf, nouvelle série, 1904, n° 2 p. 45 et n° 3 p. 79",
+    "year": 1904,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Erich Mühsam, « Aphorismen » — de.wikisource (révision 888325)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ALLEMAGNE",
+    "APHORISME"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-aphorismen-oldid-888325-0d5df4",
+   "locator": "Erich Mühsam, « Aphorismen » — de.wikisource (révision 88832 | Magenknurren ist der Vordonner der Revolution.",
+   "text_witness": "Magenknurren ist der Vordonner der Revolution.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Le gargouillement d’estomac est le grondement avant-coureur de la révolution.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Erich Mühsam",
+   "character": null,
+   "work": {
+    "title": "« Aphorismen », Kampf, nouvelle série, 1904, n° 2 p. 45 et n° 3 p. 79",
+    "year": 1904,
+    "medium": "article"
+   },
+   "context_fr": "",
+   "reference": "Erich Mühsam, « Aphorismen » — de.wikisource (révision 888325)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "HUMOUR",
+    "ALLEMAGNE",
+    "APHORISME"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-aus-20friedrich-20hebbel-e2-80-99s-121c3b",
+   "locator": "Friedrich Hebbel, « Aus Friedrich Hebbel’s Tagebüchern » — d | Das Stammbuch der Feinde trägt der Student im Gesi",
+   "text_witness": "Das Stammbuch der Feinde trägt der Student im Gesicht.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "L’étudiant porte sur son visage l’album de ses ennemis.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Friedrich Hebbel",
+   "character": null,
+   "work": {
+    "title": "« Aus Friedrich Hebbel’s Tagebüchern », Die Gartenlaube, 1887, cahier 13, p. 216",
+    "year": 1887,
+    "medium": "journal"
+   },
+   "context_fr": "",
+   "reference": "Friedrich Hebbel, « Aus Friedrich Hebbel’s Tagebüchern » — de.wikisource (révision 4221343)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Extraits des journaux de Hebbel choisis par la rédaction de la Gartenlaube ; le manuscrit du journal n’a pas été consulté.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ALLEMAGNE",
+    "APHORISME"
+   ],
+   "tones": [
+    "WRY",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-aus-20friedrich-20hebbel-e2-80-99s-121c3b",
+   "locator": "Friedrich Hebbel, « Aus Friedrich Hebbel’s Tagebüchern » — d | Würdige Keinen des Hasses, den du nicht auch der L",
+   "text_witness": "Würdige Keinen des Hasses, den du nicht auch der Liebe würdigen könntest.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "N’honore de ta haine personne que tu ne pourrais aussi honorer de ton amour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Friedrich Hebbel",
+   "character": null,
+   "work": {
+    "title": "« Aus Friedrich Hebbel’s Tagebüchern », Die Gartenlaube, 1887, cahier 13, p. 216",
+    "year": 1887,
+    "medium": "journal"
+   },
+   "context_fr": "",
+   "reference": "Friedrich Hebbel, « Aus Friedrich Hebbel’s Tagebüchern » — de.wikisource (révision 4221343)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Extraits des journaux de Hebbel choisis par la rédaction de la Gartenlaube ; le manuscrit du journal n’a pas été consulté.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ALLEMAGNE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-e2-80-9eer-e2-80-9c-oldid-2999821-dd56fa",
+   "locator": "Franz Kafka, « „Er“ » — de.wikisource (révision 2999821) | Alle Tugenden sind individuell, alle Laster sozial",
+   "text_witness": "Alle Tugenden sind individuell, alle Laster sozial.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Toutes les vertus sont individuelles, tous les vices sociaux.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Franz Kafka",
+   "character": null,
+   "work": {
+    "title": "« „Er“ », dans Beim Bau der Chinesischen Mauer (éd. Max Brod et H. J. Schoeps, Kiepenheuer, Berlin, 1931)",
+    "year": 1918,
+    "medium": "aphorisme"
+   },
+   "context_fr": "",
+   "reference": "Franz Kafka, « „Er“ » — de.wikisource (révision 2999821)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Texte posthume publié par Max Brod (titre et sélection éditoriaux) ; date de rédaction approximative (1917-1920).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "TCHEQUIE",
+    "APHORISME"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-e2-80-9eer-e2-80-9c-oldid-2999821-dd56fa",
+   "locator": "Franz Kafka, « „Er“ » — de.wikisource (révision 2999821) | Er hat Durst und ist von der Quelle nur durch ein ",
+   "text_witness": "Er hat Durst und ist von der Quelle nur durch ein Gebüsch getrennt.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Il a soif et n’est séparé de la source que par un buisson.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Franz Kafka",
+   "character": null,
+   "work": {
+    "title": "« „Er“ », dans Beim Bau der Chinesischen Mauer (éd. Max Brod et H. J. Schoeps, Kiepenheuer, Berlin, 1931)",
+    "year": 1918,
+    "medium": "aphorisme"
+   },
+   "context_fr": "",
+   "reference": "Franz Kafka, « „Er“ » — de.wikisource (révision 2999821)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Texte posthume publié par Max Brod (titre et sélection éditoriaux) ; date de rédaction approximative (1917-1920).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "TCHEQUIE",
+    "APHORISME"
+   ],
+   "tones": [
+    "ABSURD",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-betrachtungen-20-c3-bcber-20s-c3-b-b439c8",
+   "locator": "Franz Kafka, « Betrachtungen über Sünde, Leid, Hoffnung und  | Ein Käfig ging einen Vogel suchen.",
+   "text_witness": "Ein Käfig ging einen Vogel suchen.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Une cage s’en alla chercher un oiseau.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Franz Kafka",
+   "character": null,
+   "work": {
+    "title": "« Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg », dans Beim Bau der Chinesischen Mauer (éd. Max Brod et H. J. Schoeps, Kiepenheuer, Berlin, 1931)",
+    "year": 1918,
+    "medium": "aphorisme"
+   },
+   "context_fr": "",
+   "reference": "Franz Kafka, « Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg » — de.wikisource (révision 2999842)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Texte posthume publié par Max Brod (titre et sélection éditoriaux) ; date de rédaction approximative (1917-1920).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "TCHEQUIE",
+    "APHORISME"
+   ],
+   "tones": [
+    "ABSURD",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-betrachtungen-20-c3-bcber-20s-c3-b-b439c8",
+   "locator": "Franz Kafka, « Betrachtungen über Sünde, Leid, Hoffnung und  | Vielleicht aber gibt es nur eine Hauptsünde: die U",
+   "text_witness": "Vielleicht aber gibt es nur eine Hauptsünde: die Ungeduld.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Mais peut-être n’y a-t-il qu’un seul péché capital : l’impatience.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Franz Kafka",
+   "character": null,
+   "work": {
+    "title": "« Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg », dans Beim Bau der Chinesischen Mauer (éd. Max Brod et H. J. Schoeps, Kiepenheuer, Berlin, 1931)",
+    "year": 1918,
+    "medium": "aphorisme"
+   },
+   "context_fr": "",
+   "reference": "Franz Kafka, « Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg » — de.wikisource (révision 2999842)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Texte posthume publié par Max Brod (titre et sélection éditoriaux) ; date de rédaction approximative (1917-1920).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "TCHEQUIE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-de-wikisource-org-w-index-php-title-betrachtungen-20-c3-bcber-20s-c3-b-b439c8",
+   "locator": "Franz Kafka, « Betrachtungen über Sünde, Leid, Hoffnung und  | Dieses Leben scheint unerträglich, ein anderes une",
+   "text_witness": "Dieses Leben scheint unerträglich, ein anderes unerreichbar.",
+   "witness_language": "de",
+   "original_language": "de",
+   "witness_is_original": true,
+   "translation_fr": "Cette vie semble insupportable, une autre inaccessible.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Franz Kafka",
+   "character": null,
+   "work": {
+    "title": "« Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg », dans Beim Bau der Chinesischen Mauer (éd. Max Brod et H. J. Schoeps, Kiepenheuer, Berlin, 1931)",
+    "year": 1918,
+    "medium": "aphorisme"
+   },
+   "context_fr": "",
+   "reference": "Franz Kafka, « Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg » — de.wikisource (révision 2999842)",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription de.wikisource « fertig » (relue deux fois sur le fac-similé par les contributeurs Wikisource, non par Grok Bot 2). Note Grok Bot 2 : A.",
+    "Texte posthume publié par Max Brod (titre et sélection éditoriaux) ; date de rédaction approximative (1917-1920).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PHILOSOPHIE",
+    "TCHEQUIE",
+    "APHORISME"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

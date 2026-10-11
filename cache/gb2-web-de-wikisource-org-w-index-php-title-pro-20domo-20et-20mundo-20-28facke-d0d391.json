@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-de-wikisource-org-w-index-php-title-pro-20domo-20et-20mundo-20-28facke-d0d391",
+    "url": "https://de.wikisource.org/w/index.php?title=Pro%20domo%20et%20mundo%20%28Fackel%20333%29&oldid=4774566",
+    "title": "Karl Kraus, « Pro domo et mundo (Fackel 333) » — de.wikisource (révision 4774566)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:09+02:00",
+    "revision": "oldid 4774566",
+    "rights": "Kraus mort en 1936 : domaine public depuis 2007 (UE, 70 ans).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c2f0c2914ca071a453cdbb19",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c2f0c2914ca071a453cdbb19/text_witness",
+      "excerpt_sha256": "0a0b3459b705dc3d6bada9b85b1eedaebba2a69995b0ea2502cafe7d6fe37a8a"
+    },
+    {
+      "candidate_id": "w2-82a17c09e7cd239da4840a6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-82a17c09e7cd239da4840a6b/text_witness",
+      "excerpt_sha256": "78ed2a7e975b368e2da447b3e53e14e2c8b55a70e1299400e968285e371c3f42"
+    }
+  ]
+}

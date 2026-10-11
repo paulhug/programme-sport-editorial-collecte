@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-de-wikisource-org-w-index-php-title-schnipsel-20-28weltb-c3-bchne-2c-2-05fdc0",
+    "url": "https://de.wikisource.org/w/index.php?title=Schnipsel%20%28Weltb%C3%BChne%2C%201932%2C%20Nr.%2027%29&oldid=3157804",
+    "title": "Kurt Tucholsky (sous le pseudonyme Peter Panter), « Schnipsel (Weltbühne, 1932, Nr. 27) » — de.wikisource (révision 3157804)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:09+02:00",
+    "revision": "oldid 3157804",
+    "rights": "Tucholsky mort en 1935 : domaine public depuis 2006 (UE, 70 ans).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8d4ec1494082e67c8b53193f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d4ec1494082e67c8b53193f/text_witness",
+      "excerpt_sha256": "4f6e9917f9dbfa225cc8b11db8dc6d0710a951419ab7d26d59881a6fcab1697a"
+    },
+    {
+      "candidate_id": "w2-135448649b2dd08cfc218df5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-135448649b2dd08cfc218df5/text_witness",
+      "excerpt_sha256": "8ee41a0f77f3d618ae83a0be7e2e144ef3d4aec4b27249a27687e120ad80d31e"
+    }
+  ]
+}

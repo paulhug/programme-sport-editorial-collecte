@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-de-wikisource-org-w-index-php-title-aphorismen-oldid-888325-0d5df4",
+    "url": "https://de.wikisource.org/w/index.php?title=Aphorismen&oldid=888325",
+    "title": "Erich Mühsam, « Aphorismen » — de.wikisource (révision 888325)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:09+02:00",
+    "revision": "oldid 888325",
+    "rights": "Mühsam mort en 1934 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-235a8037849ab4697049478e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-235a8037849ab4697049478e/text_witness",
+      "excerpt_sha256": "1e927a48b77fef757a06d2041a2c223ef266fa86ddb49195d3c4f25eb398a842"
+    },
+    {
+      "candidate_id": "w2-98f339b54288cf88a50f95af",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98f339b54288cf88a50f95af/text_witness",
+      "excerpt_sha256": "061653f0bb223e33e838a6bf948e07a551a63a07ce21b663ee6a19a85820d029"
+    },
+    {
+      "candidate_id": "w2-d40d4f7ee1dc38a85ae469d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d40d4f7ee1dc38a85ae469d7/text_witness",
+      "excerpt_sha256": "204908a21f8c3c63c6ff8304d1a96723734821311a771499d0751241b145c0c0"
+    }
+  ]
+}

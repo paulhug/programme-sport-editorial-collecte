@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-de-wikisource-org-w-index-php-title-e2-80-9eer-e2-80-9c-oldid-2999821-dd56fa",
+    "url": "https://de.wikisource.org/w/index.php?title=%E2%80%9EEr%E2%80%9C&oldid=2999821",
+    "title": "Franz Kafka, « „Er“ » — de.wikisource (révision 2999821)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:09+02:00",
+    "revision": "oldid 2999821",
+    "rights": "Kafka mort en 1924 : texte du domaine public ; édition posthume 1931.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-38224223bd2952afd6573850",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38224223bd2952afd6573850/text_witness",
+      "excerpt_sha256": "683658182be68df4457378d48f0106436d751e2f7f5b0f8a5d48d32ec4a2d058"
+    },
+    {
+      "candidate_id": "w2-73e0a76dcce4148b2f3dcef2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73e0a76dcce4148b2f3dcef2/text_witness",
+      "excerpt_sha256": "2b39902c26ce845825b3c0a0f4ed97aa97e5c27a84b689a155138c9ad7786932"
+    }
+  ]
+}

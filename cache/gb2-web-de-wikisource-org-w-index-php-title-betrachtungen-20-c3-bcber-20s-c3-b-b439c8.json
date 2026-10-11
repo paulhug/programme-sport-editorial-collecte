@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-de-wikisource-org-w-index-php-title-betrachtungen-20-c3-bcber-20s-c3-b-b439c8",
+    "url": "https://de.wikisource.org/w/index.php?title=Betrachtungen%20%C3%BCber%20S%C3%BCnde%2C%20Leid%2C%20Hoffnung%20und%20den%20wahren%20Weg&oldid=2999842",
+    "title": "Franz Kafka, « Betrachtungen über Sünde, Leid, Hoffnung und den wahren Weg » — de.wikisource (révision 2999842)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:21:09+02:00",
+    "revision": "oldid 2999842",
+    "rights": "Kafka mort en 1924 : texte du domaine public ; édition posthume 1931.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9057"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4faec2a464c7098ee6a1a38b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4faec2a464c7098ee6a1a38b/text_witness",
+      "excerpt_sha256": "8233fdae2ff68f8ce0e6992e746787d6ef6943857ee4a21e6aa64ecd8f8218dc"
+    },
+    {
+      "candidate_id": "w2-195298dd8027eef9622ddca8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-195298dd8027eef9622ddca8/text_witness",
+      "excerpt_sha256": "474244defca8ed96e41dd72dbbdae2dd43b8db4f73345f3db359065573c2d621"
+    },
+    {
+      "candidate_id": "w2-189b88fdf76f08d7d27ac790",
+      "excerpt_pointer": "data/candidates.jsonl#w2-189b88fdf76f08d7d27ac790/text_witness",
+      "excerpt_sha256": "1f83ec7f689d608b7121db56123a6b0112dc1cedad4e82ca44579f6d3fb5cc65"
+    }
+  ]
+}
