@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "freshair-brooks-2021",
+    "url": "https://freshairarchive.org/segments/mel-brooks-says-his-only-regret-comedian-jokes-he-didnt-tell",
+    "title": "Mel Brooks says his only regret as a comedian is the jokes he didn’t tell",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:27:34.091480Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn844view0",
+    "note": "Entretien Terry Gross, diffusé le 7 décembre 2021. Transcription officielle susceptible de révisions ; audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a48decd01b4c2eb7cf68a298",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a48decd01b4c2eb7cf68a298/text_witness",
+      "excerpt_sha256": "d659b4d99e449ccd4c2c0edc81136a3f9431ebd09528c0f9492c6638dbeaa4dc"
+    },
+    {
+      "candidate_id": "w2-b545f1776c8d21df4bdd7d3c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b545f1776c8d21df4bdd7d3c/text_witness",
+      "excerpt_sha256": "d906a2c4463d64338bbecec383047fde146884ab702668115a7b9e63e450bfde"
+    },
+    {
+      "candidate_id": "w2-e52dd8658c20f328b4dafe5d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e52dd8658c20f328b4dafe5d/text_witness",
+      "excerpt_sha256": "ca7db892a797389556f0e80dece956f8f34cb4ba88df1bfa0c5ca4339a875b56"
+    }
+  ]
+}

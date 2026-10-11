@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "olj-laferriere-2015",
+    "url": "https://www.lorientlejour.com/article/951073/comment-faire-une-interview-avec-un-academicien-sans-se-fatiguer.html",
+    "title": "Comment faire une interview avec un académicien sans se fatiguer",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:28:43.232156Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn849view0",
+    "note": "Maya Ghandour Hert, 24 octobre 2015 ; seuls courts extraits accessibles à l’ouverture conservés, sans accès authentifié ni contournement."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b4a9ac809099261153483266",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4a9ac809099261153483266/text_witness",
+      "excerpt_sha256": "51ef90228dea55911fae616bc9ea5e5d11c976f27893efd7da77d95d4117df80"
+    },
+    {
+      "candidate_id": "w2-375f1ef4532c9d0fc15c480b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-375f1ef4532c9d0fc15c480b/text_witness",
+      "excerpt_sha256": "2a79ebb76bff29b6c5c4ab7d8d982f0b58830d7718036d010359c58dc7190732"
+    },
+    {
+      "candidate_id": "w2-33ea7ea1ae648c940e1b6399",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33ea7ea1ae648c940e1b6399/text_witness",
+      "excerpt_sha256": "fdec5fd046ee86344bc2a77fe866568f2715b1929886ad80b35b056d4f794ad0"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "corto-home-fr",
+    "url": "https://cortomaltese.com/fr/",
+    "title": "Corto Maltese — Site officiel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:26:29.804252Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn839view1",
+    "note": "Phrase d’accueil attribuée à Corto ; album et page non précisés par ce témoin."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-763893399934a7a934f7fe1b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-763893399934a7a934f7fe1b/text_witness",
+      "excerpt_sha256": "020a8ceb5b39d7d92e8ae800e08c0c092f50007ffac7b0bcab500a51ad38860c"
+    }
+  ]
+}

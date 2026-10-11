@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tcj-barry-1989",
+    "url": "https://www.tcj.com/the-lynda-barry-interview/",
+    "title": "The Lynda Barry Interview",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:26:29.804227Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn839view0",
+    "note": "Thom Powers ; republication TCJ no 132, novembre 1989. La date technique du site janvier 1989 contredit la chronologie du texte ; année seule retenue."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c4553c4139c63fcca138f404",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c4553c4139c63fcca138f404/text_witness",
+      "excerpt_sha256": "2c6a101308977a3a94b6e2f86d632a0075fee682a3489a49fa98d1c4edffb393"
+    },
+    {
+      "candidate_id": "w2-f915a5cbd5c109150b1195bb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f915a5cbd5c109150b1195bb/text_witness",
+      "excerpt_sha256": "03cd8be61866f7fb5134a32665978f7ad2aef764b09ea624db951abda8b1974a"
+    }
+  ]
+}

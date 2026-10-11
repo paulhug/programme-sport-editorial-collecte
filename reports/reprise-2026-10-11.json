@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:25:04.672083+00:00",
+  "checked_at": "2026-10-11T01:28:45.061751+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1467,
-  "new_candidates": 499,
+  "candidates": 1486,
+  "new_candidates": 518,
   "lots_added": [
     "160",
     "161",
@@ -91,17 +91,22 @@
     "242",
     "243",
     "244",
-    "245"
+    "245",
+    "246",
+    "247",
+    "248",
+    "249",
+    "250"
   ],
-  "next_lot": "246",
-  "opened_text_proofs": 1465,
-  "opened_primary_text_proofs": 721,
-  "opened_secondary_text_proofs": 744,
-  "distinct_source_urls": 673,
+  "next_lot": "251",
+  "opened_text_proofs": 1484,
+  "opened_primary_text_proofs": 734,
+  "opened_secondary_text_proofs": 750,
+  "distinct_source_urls": 682,
   "rejected_duplicates": 39,
   "new_rejected_duplicates": 3,
   "verification_levels": {
-    "opened_text_match": 1465,
+    "opened_text_match": 1484,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -228,6 +233,12 @@
       "url": "https://worldathletics.org/news/diary/mutaz-essa-barshim-high-jump-work-rest-play",
       "retrieval_ref": "turn820view0",
       "reason": "403 Forbidden ; aucun extrait ingéré, aucun contournement."
+    },
+    {
+      "url": "https://www.comedy.co.uk/tv/stath_lets_flats/interview/jamie_demetriou_robert_popper_chat/",
+      "retrieval_ref": "turn843view1",
+      "status": "timeout",
+      "reason": "Ouverture non aboutie ; aucune citation confirmée, pas de nouvelle tentative."
     }
   ],
   "source_decisions": [
@@ -275,6 +286,12 @@
       "url": "https://en.wikiquote.org/wiki/Kubo_and_the_Two_Strings",
       "retrieval_ref": "turn816view0",
       "reason": "Passages suspects et incohérents, notamment L158 ; compilation écartée, aucun extrait ajouté. Témoins indépendants nécessaires."
+    },
+    {
+      "url": "https://www.vanityfair.com/video/watch/ayo-edebiri-settles-your-petty-disputes",
+      "retrieval_ref": "turn843view0",
+      "decision": "no_extract",
+      "reason": "L726 interdit reproduction, distribution, transmission et mise en cache sans permission écrite préalable ; aucun extrait conservé."
     }
   ]
 }

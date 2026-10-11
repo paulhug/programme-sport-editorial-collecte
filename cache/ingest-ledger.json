@@ -4940,5 +4940,69 @@
       "00d8f4d80be97dd85e5d276cd32c5e3368ef663865f15c24d89f1f2a9adcf8fb",
       "54ceff87843fe363474d69507c3f8c22a61dcf2622ecb6e58ab741d0b0278236"
     ]
+  },
+  "tcj-barry-1989": {
+    "quoted_words": 22,
+    "processed": [
+      "021afdb0ff09225c463987297586ccc05b13654b8841117cfbf12f6ff65e8b3c",
+      "81e74bedd3b1e4a3ccbd90ed2b9124540351bf042fc1bfb7b4940b71d25cfdc4"
+    ]
+  },
+  "corto-home-fr": {
+    "quoted_words": 12,
+    "processed": [
+      "bed7dd9be93a9a090c040bd9dd7a2e797cccde932ac87bb3f13360bd595825a0"
+    ]
+  },
+  "sky-okocha-kahn-2022": {
+    "quoted_words": 24,
+    "processed": [
+      "e65c3dd77f0fc88752064b3511f1dc27757f540b017a7a5db0821d683aa05d3a",
+      "d414d891cac3c7075dd1f4036b1e8c200b5a7f714ac3aeaac343aeb3cfe079b6",
+      "3c3fb5ae8bd8e3e4096da0c00c54cd143fee28a70dab39b0ae014d7af7d18135"
+    ]
+  },
+  "nba-jokic-tetrick-2024": {
+    "quoted_words": 16,
+    "processed": [
+      "2f7d93381d041bfd6a05070f6a56ba582cd72586c6dc8f7b46226c1c71abbd6a"
+    ]
+  },
+  "freshair-brooks-2021": {
+    "quoted_words": 20,
+    "processed": [
+      "45252b2f7b68b8dcab28e52df465b567963cd6d66b0f2ae943638c8d48014f9d",
+      "6c2f1cbd1954ea297b042ec2219d0d81a05e0f62c42cffee17d20874c66d9e18",
+      "b968f1d8e4ad6246da79fbbedabaed42a4c4160ca5929a5aa8ed8fba895724d0"
+    ]
+  },
+  "moviequotes-grand-budapest": {
+    "quoted_words": 17,
+    "processed": [
+      "d2b2f7fd1bf82dd20098704ea2decdcc2404758c27c3507d41b02b3cd481edc7",
+      "79746f7adb3d19979dcf16cfbd932b45c2bc7a9d343e5412c788e6720941bda0"
+    ]
+  },
+  "wq-bobs-burgers-5": {
+    "quoted_words": 24,
+    "processed": [
+      "806644b6e9db0d58586afc4252ec89e356a0cba4a608ee1fa53110fd3380b6e3",
+      "394d19f5100d5c1474fb46c6c50399552296645359a40b913cc3a82bbdb2aa93",
+      "91ae2176bb84704f013de8438f8ce0aeadffb0f317d5abc1adeae6ad11ea7fc2"
+    ]
+  },
+  "olj-laferriere-2015": {
+    "quoted_words": 23,
+    "processed": [
+      "f42158bf2df168d6a68ce66b25088e1eca702c51edb9ea605b6a024735a9df59",
+      "4a06d2bc620d4653daf901546fb212cc0dd6d5240cdcb678583adbcaf987d084",
+      "adea39949ed0d5399ccbe4e36233d4c70b5a04680b60500314ced135f4f5c60c"
+    ]
+  },
+  "nippon-yoshitake-2025": {
+    "quoted_words": 14,
+    "processed": [
+      "25120b6593077deb731d9925c867d42a4b075d52c0f5e31e7fe667ccae05e88b"
+    ]
   }
 }

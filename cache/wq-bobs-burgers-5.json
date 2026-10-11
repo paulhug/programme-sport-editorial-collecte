@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-bobs-burgers-5",
+    "url": "https://en.wikiquote.org/wiki/Bob's_Burgers_(season_5)",
+    "title": "Bob's Burgers (season 5) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:28:09.218005Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn847view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b5318787fa7d6eae28d1884c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b5318787fa7d6eae28d1884c/text_witness",
+      "excerpt_sha256": "f75ebea0249ec2bb6cd0ba659e42e039e9d32e629544166b520c0b82db2208e2"
+    },
+    {
+      "candidate_id": "w2-13bdf58bffc24aa3515f2046",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13bdf58bffc24aa3515f2046/text_witness",
+      "excerpt_sha256": "0991ad9bd7e20dfc91cfa6b7d2d58b6352708dc0ff2b99ddce4533772e5f413f"
+    },
+    {
+      "candidate_id": "w2-2a051607f9d8975954d65ffb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2a051607f9d8975954d65ffb/text_witness",
+      "excerpt_sha256": "22dd870513fbb7c32eaedc2f914e1fc5c50e5f2baff6b181a1dd4508ab98e480"
+    }
+  ]
+}

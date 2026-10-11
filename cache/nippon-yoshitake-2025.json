@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "nippon-yoshitake-2025",
+    "url": "https://www.nippon.com/fr/japan-topics/l00361/",
+    "title": "Dans la tête de Yoshitake Shinsuke",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:28:43.232189Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn850view0",
+    "note": "Compte rendu Nippon.com d’une conférence avant vernissage ; version française du 16 avril 2025. Original japonais non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f46794b98949072d7d7cdae9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f46794b98949072d7d7cdae9/text_witness",
+      "excerpt_sha256": "ddac84f4fd2aa5254280dac67f3b178fc4b515d8a2387ca1f838b917aff89ab0"
+    }
+  ]
+}

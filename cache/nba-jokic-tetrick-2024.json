@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "nba-jokic-tetrick-2024",
+    "url": "https://www.nba.com/news/nikola-jokic-hoops-and-horses",
+    "title": "When Nikola Jokic visits Philly, his love for horses and hoops collide",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:26:59.531056Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn841view1",
+    "note": "Shaun Powell, 16 janvier 2024 ; dialogue passé rapporté par Tim Tetrick. Paroles de Jokić non directement recueillies dans cet échange."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-865f8396c6d766cb380f8aef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-865f8396c6d766cb380f8aef/text_witness",
+      "excerpt_sha256": "319946c5628a97b63517bd13475123474f377e47429c2b8c3946b0a76820a325"
+    }
+  ]
+}

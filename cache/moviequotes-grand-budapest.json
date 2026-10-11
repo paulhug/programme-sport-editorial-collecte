@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "moviequotes-grand-budapest",
+    "url": "https://www.moviequotes.com/s-movie/the-grand-budapest-hotel/",
+    "title": "The Grand Budapest Hotel — MovieQuotes.com",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:28:09.217980Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn846view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-94eb9c6cf787d91c9ecca5d0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-94eb9c6cf787d91c9ecca5d0/text_witness",
+      "excerpt_sha256": "bf5530ce1c70d8b9cee4170c82d455c2ef90f6eed97bd89b6a3fa71d0505125b"
+    },
+    {
+      "candidate_id": "w2-0c14337a645f9c16ae7304fe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c14337a645f9c16ae7304fe/text_witness",
+      "excerpt_sha256": "ffcb3d14f67697f69b501746eadc29ddd2a3ad94ff467c4151fc9a04d7ff59c9"
+    }
+  ]
+}

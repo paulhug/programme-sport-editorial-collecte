@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "sky-okocha-kahn-2022",
+    "url": "https://www.skysports.com/football/news/12671255/jay-jay-okocha-interview-beating-oliver-kahn-to-score-what-jurgen-klopp-called-the-greatest-ever-bundesliga-goal",
+    "title": "Jay-Jay Okocha interview — Adam Bate",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:26:59.531021Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn841view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0938bfb1a4e367e72c4b2b10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0938bfb1a4e367e72c4b2b10/text_witness",
+      "excerpt_sha256": "d3c534cdbd3047a637a162df749366aa21e6a23a44ae8f93d7c674782faf853c"
+    },
+    {
+      "candidate_id": "w2-b4b36ccaa5f6225f07c4a914",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4b36ccaa5f6225f07c4a914/text_witness",
+      "excerpt_sha256": "04001be0cdb18694e088e2ba59c636c816d5b0835ebf74375372161a3910abae"
+    },
+    {
+      "candidate_id": "w2-55a6142d2c69360a2c6c5790",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55a6142d2c69360a2c6c5790/text_witness",
+      "excerpt_sha256": "843d0889e47b55e855f0223db247452cda7f172c5ee14045eeae678ca635301e"
+    }
+  ]
+}
