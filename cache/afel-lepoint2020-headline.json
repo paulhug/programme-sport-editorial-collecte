@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "afel-lepoint2020-headline",
+    "url": "https://www.lepoint.fr/afrique/afel-bocoum-la-musique-est-la-securite-sociale-de-notre-pays-01-10-2020-2394531_3826.php",
+    "title": "Le Point — Afel Bocoum, Astrid Krivian",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:48:47.947932Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1035view0",
+    "note": "Seuls titre, chapeau et métadonnées accessibles ; aucun corps d’entretien exploitable ni vidéo visionnée. Citation de titre attribuée à Afel Bocoum, preuve secondaire limitée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ecc591c4d7d1f82d471b8da1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ecc591c4d7d1f82d471b8da1/text_witness",
+      "excerpt_sha256": "90eaf1ac1ed4654476d45699514c871f73b67d2f8ea0521f37969e1638404044"
+    }
+  ]
+}

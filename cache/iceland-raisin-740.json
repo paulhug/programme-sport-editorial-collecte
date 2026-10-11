@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "iceland-raisin-740",
+    "url": "https://www.visindavefur.is/svar.php?id=740",
+    "title": "Vísindavefurinn — Guðrún Kvaran, expression du raisin",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:47:52.281078Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1033view0",
+    "note": "Commentaire linguistique universitaire du 8 août 2000 ; Guðrún Kvaran explique l’expression sans en être l’autrice."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-560f68b0ea850f2fcc13bda5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-560f68b0ea850f2fcc13bda5/text_witness",
+      "excerpt_sha256": "20194ccb5cac290749cdcb7fd0255292b26b0dcba78cd7c53d82ef31997c22b8"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "vieuxfarka-pam2022",
+    "url": "https://pan-african-music.com/vieuxfarkatoure-lesracines/",
+    "title": "PAM — Vieux Farka Touré, Elodie Maillot, Les Racines",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:48:47.947960Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1035view1",
+    "note": "Entretien publié le 21 juillet 2022 ; version française, langue de réalisation non indiquée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-618df3af62ecbe8eedeed6ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-618df3af62ecbe8eedeed6ee/text_witness",
+      "excerpt_sha256": "9d0879393c17ae9b35dea29b3cb908f52418c3d43c4b47adcb72a9fa55757ca0"
+    },
+    {
+      "candidate_id": "w2-d2f399c1c23d529e13162a0e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2f399c1c23d529e13162a0e/text_witness",
+      "excerpt_sha256": "eb34bd46f0312f32b3f11c1f0b4809be3ef7289938087cca87393c0e617b3dfe"
+    }
+  ]
+}

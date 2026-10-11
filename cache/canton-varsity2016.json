@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "canton-varsity2016",
+    "url": "https://varsity.com.cuhk.edu.hk/index.php/2016/12/cantonese-proverbs-idioms/2/",
+    "title": "Varsity, CUHK — A Proverb Speaks A Thousand Words, page 2",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:47:52.281099Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1033view1",
+    "note": "Article du 2 décembre 2016 et tableau de huit expressions ; références au dictionnaire de Guan Jiecai et aux illustrations d’Ah To, non consultés directement."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-91a0f575364b25e803c5c41c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-91a0f575364b25e803c5c41c/text_witness",
+      "excerpt_sha256": "219d9e8bbe9d67e6425575fc452ed5368f93ebf709d02fe815caf57f45edfa7c"
+    },
+    {
+      "candidate_id": "w2-e59e285c31dd95232237ceec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e59e285c31dd95232237ceec/text_witness",
+      "excerpt_sha256": "1094305fd5b90961acba6849200a92489f82e49393a875cfe58b92d893d793fd"
+    },
+    {
+      "candidate_id": "w2-0e221cf80ec11a7594d4de8e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e221cf80ec11a7594d4de8e/text_witness",
+      "excerpt_sha256": "852eed4c32431762034872ef7139bb2a5bdbf8d31f318702e8e479d8d6870443"
+    },
+    {
+      "candidate_id": "w2-2acffbd8c0fee688ca95136a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2acffbd8c0fee688ca95136a/text_witness",
+      "excerpt_sha256": "d08ab992a8bfcad649e4b6178598fe70540e49c66ae9b550d4bfe28d2f9197fd"
+    }
+  ]
+}

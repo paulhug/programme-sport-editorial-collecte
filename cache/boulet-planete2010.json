@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "boulet-planete2010",
+    "url": "https://planetebd.com/interview/boulet/182.html",
+    "title": "PlaneteBD — Boulet, Jean-Bernard Vanier",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:45:25.924733Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1026view0",
+    "note": "Festival d’Angoulême 2010 ; publication le 6 mai 2010."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-436cf9e370b859720668603e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-436cf9e370b859720668603e/text_witness",
+      "excerpt_sha256": "6c1dcce5766b3bb736a10fd64b7393129baf3bfe15262e35369ea8ebc8018538"
+    },
+    {
+      "candidate_id": "w2-a3a1e7c76d74d2646531331b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3a1e7c76d74d2646531331b/text_witness",
+      "excerpt_sha256": "c170fc8d0fcff6c2f4a860cea9cbb5cec073a08fceee11847d1c488e1ca61872"
+    }
+  ]
+}

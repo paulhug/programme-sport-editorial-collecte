@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "goodburger-en",
+    "url": "https://en.wikiquote.org/wiki/Good_Burger",
+    "title": "Wikiquote — Good Burger",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:46:31.536246Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1030view0",
+    "note": "Film 1997 et scénario Dan Schneider, Kevin Kopelow, Heath Seifert explicitement indiqués ; source communautaire secondaire."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-58efb0fd07d4e1a76c523d2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58efb0fd07d4e1a76c523d2d/text_witness",
+      "excerpt_sha256": "b6974b1f8a6af951dc589b4127001e5518c7f049e3ed63486e0fc2fa1919b9a0"
+    },
+    {
+      "candidate_id": "w2-07a7b3024134c8874151d57e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07a7b3024134c8874151d57e/text_witness",
+      "excerpt_sha256": "388a72fad0a2764bb7cdf80b88354ee6913af0750da66510a33a114c79f67b2c"
+    },
+    {
+      "candidate_id": "w2-71fb6866c4eaf74c031b7185",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71fb6866c4eaf74c031b7185/text_witness",
+      "excerpt_sha256": "3e6b2e06cddc09ff08d40927590aa1458de29f1954ac0f2a550af12f45c32a20"
+    }
+  ]
+}

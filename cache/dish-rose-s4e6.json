@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "dish-rose-s4e6",
+    "url": "https://waitrose-prod.adobecqms.net/content/dam/waitrosegroceriescms/ecomm/2023/campaigns/dish/season-4/transcripts/Rose%20Matafeo%20-%20Transcript%20Ep%206%20Season%204.docx.pdf",
+    "title": "Waitrose — Dish, saison 4 épisode 6, Rose Matafeo",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:45:25.924742Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1026view1",
+    "note": "Transcript hébergé par le producteur ; année non retenue faute de date explicite contrôlée dans le document."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fa6bdba23e2c56922f29eb50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fa6bdba23e2c56922f29eb50/text_witness",
+      "excerpt_sha256": "6fa40056821ade21965edd34a9a86c8099eccafc48e99f48b1d97f9585ce24b9"
+    },
+    {
+      "candidate_id": "w2-29519800303be28c9180bbad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-29519800303be28c9180bbad/text_witness",
+      "excerpt_sha256": "83c1d4d8601e8f626d01d95b4926f4da2eb836e5dc487877d86ae5e9dfa6081d"
+    }
+  ]
+}

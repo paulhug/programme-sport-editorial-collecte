@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "mongolia-arts-chest",
+    "url": "https://artsaccessible.com/unexpected-gems-in-t-enkhbolds-latest-exhibition/",
+    "title": "ArtsAccessible — Ariunaa Jargalsaikhan, exposition de T. Enkhbold",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:47:52.281112Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1033view2",
+    "note": "Article crédité à Ariunaa Jargalsaikhan et indiqué comme publié dans UB Post le 13 septembre 2021 ; réédition non comparée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e0016aaa587ab0b3c655d0b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e0016aaa587ab0b3c655d0b1/text_witness",
+      "excerpt_sha256": "6d314d5f2ac2d511f63c956db8fd7ab88a3d1b7b62527797ccb3e997e3a83218"
+    },
+    {
+      "candidate_id": "w2-a870a2788190b0822336dfc9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a870a2788190b0822336dfc9/text_witness",
+      "excerpt_sha256": "954044ca5fe1c1f82bbc914250f4edd376d37060d387ce977634ba47b35c0044"
+    }
+  ]
+}

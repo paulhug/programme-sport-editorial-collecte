@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "rose-chortle-food",
+    "url": "https://www.chortle.co.uk/features/2021/05/19/48464/rose_matafeo:_after_i_won_the_edinburgh_award,_i_bought_a_really_nice_frying_pan...",
+    "title": "Chortle — Rose Matafeo, Big Zuu’s Big Eats",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:45:25.924706Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1025view1",
+    "note": "Questions-réponses publiées ; le corps indique Published: 6 Jul 2021, le chemin URL porte 19/05/2021 ; origine promotionnelle exacte non établie."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9cd5311d1e028ec3b87025ae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cd5311d1e028ec3b87025ae/text_witness",
+      "excerpt_sha256": "bab2b62f10e3518614da893adba3fe37dc03a0eae9d863d2dfe6851e92239411"
+    },
+    {
+      "candidate_id": "w2-06ae30791463251b6a462491",
+      "excerpt_pointer": "data/candidates.jsonl#w2-06ae30791463251b6a462491/text_witness",
+      "excerpt_sha256": "a60dfea9cf4eba331dba62de895c15b003441524e06c0fd61ecee4db409d60d0"
+    }
+  ]
+}

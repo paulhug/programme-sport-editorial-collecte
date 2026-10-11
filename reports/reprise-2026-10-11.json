@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T02:43:21.205426+00:00",
+  "checked_at": "2026-10-11T02:48:49.796786+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1745,
-  "new_candidates": 777,
+  "candidates": 1772,
+  "new_candidates": 804,
   "lots_added": [
     "160",
     "161",
@@ -192,17 +192,23 @@
     "343",
     "344",
     "345",
-    "346"
+    "346",
+    "347",
+    "348",
+    "349",
+    "350",
+    "351",
+    "352"
   ],
-  "next_lot": "347",
-  "opened_text_proofs": 1743,
-  "opened_primary_text_proofs": 866,
-  "opened_secondary_text_proofs": 877,
-  "distinct_source_urls": 801,
+  "next_lot": "353",
+  "opened_text_proofs": 1770,
+  "opened_primary_text_proofs": 878,
+  "opened_secondary_text_proofs": 892,
+  "distinct_source_urls": 814,
   "rejected_duplicates": 42,
   "new_rejected_duplicates": 6,
   "verification_levels": {
-    "opened_text_match": 1743,
+    "opened_text_match": 1770,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -525,6 +531,30 @@
       "retrieval_ref": "turn1017view2",
       "status": "403",
       "action": "no_retry_no_extract"
+    },
+    {
+      "url": "https://www.nonfiction.fr/article-7430-bande-dessinee-le-mentir-vrai-de-boulet.htm",
+      "retrieval_ref": "turn1025view0",
+      "status": "DisabledError",
+      "action": "Aucun extrait ; autre entretien indépendant consulté."
+    },
+    {
+      "url": "https://www.kinoafisha.info/en/movies/8117169/quotes/",
+      "retrieval_ref": "turn1025view2",
+      "status": "403",
+      "action": "Aucun extrait ; source reportée sans contournement."
+    },
+    {
+      "url": "https://ahatintime.wiki.gg/wiki/The_Conductor",
+      "retrieval_ref": "turn1028view0",
+      "status": "403",
+      "action": "Aucun extrait ; source reportée sans contournement."
+    },
+    {
+      "url": "https://en.wikiquote.org/wiki/Hilda_(TV_series)",
+      "retrieval_ref": "turn1028view2",
+      "status": "Inaccessible",
+      "action": "Aucun extrait ; piste non vérifiée abandonnée pour ce lot."
     }
   ],
   "source_decisions": [
@@ -603,6 +633,11 @@
       "retrieval_ref": "turn1009view0",
       "decision": "no_extract",
       "reason": "Conditions de consultation personnelle ou éducative non commerciale et interdiction de republier les matériaux ; pas de transcription conservée ni vidéo téléchargée."
+    },
+    {
+      "url": "https://www.lepoint.fr/afrique/afel-bocoum-la-musique-est-la-securite-sociale-de-notre-pays-01-10-2020-2394531_3826.php",
+      "decision": "Citation de titre conservée avec preuve secondaire limitée explicitement signalée ; aucun accès au corps ou à la vidéo prétendu.",
+      "retrieval_ref": "turn1035view0"
     }
   ]
 }

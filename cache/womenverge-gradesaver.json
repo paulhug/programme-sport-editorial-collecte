@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "womenverge-gradesaver",
+    "url": "https://www.gradesaver.com/women-on-the-verge-of-a-nervous-breakdown/study-guide/quotes",
+    "title": "GradeSaver — Women on the Verge of a Nervous Breakdown, Quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:47:00.794816Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1030view1",
+    "note": "Notes communautaires anonymes publiées en 2021 ; version anglaise non créditée, original espagnol distinct."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-31fb40d808412d3ac9fe7483",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31fb40d808412d3ac9fe7483/text_witness",
+      "excerpt_sha256": "0435c74197a7d82d7d604a7f9cd04cd575e00a99e271a300997d3127be0d6c03"
+    },
+    {
+      "candidate_id": "w2-75ef7d5cf826125e7cd7d221",
+      "excerpt_pointer": "data/candidates.jsonl#w2-75ef7d5cf826125e7cd7d221/text_witness",
+      "excerpt_sha256": "d114a157e7213be5f96e714b176b2e59807673dac7370a3523a27e04fabf09a6"
+    }
+  ]
+}

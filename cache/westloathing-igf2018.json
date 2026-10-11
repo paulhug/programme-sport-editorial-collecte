@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "westloathing-igf2018",
+    "url": "https://www.gamedeveloper.com/business/road-to-the-igf-asymmetric-s-i-west-of-loathing-i-",
+    "title": "Game Developer/Gamasutra — Road to the IGF, Joel Couture",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:47:00.794772Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1031view0",
+    "note": "Entretien des développeurs d’Asymmetric publié le 12 mars 2018 ; pas de réplique du jeu."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8482abbe116a63adc5a6875e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8482abbe116a63adc5a6875e/text_witness",
+      "excerpt_sha256": "727e32a39a7d4b87db6ee282b07ceeef11b00ee22ff99f58be336dd8cd26b692"
+    },
+    {
+      "candidate_id": "w2-b925b45960fa8652e26e5ccb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b925b45960fa8652e26e5ccb/text_witness",
+      "excerpt_sha256": "79c21678f7ffaf15216dfceb321cc7df3f96e35a9f1731432a35222f67565f0b"
+    }
+  ]
+}
