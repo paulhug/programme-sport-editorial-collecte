@@ -1,0 +1,96 @@
+{
+ "total_phase3": 223,
+ "by_lot": {
+  "9012": 31,
+  "9013": 31,
+  "9014": 35,
+  "9015": 30,
+  "9016": 29,
+  "9017": 38,
+  "9018": 29
+ },
+ "grades": {
+  "A": 222,
+  "B": 1
+ },
+ "status": {
+  "prête_pour_usage_éventuel": 36,
+  "à_revoir (droits)": 187
+ },
+ "original_languages": {
+  "fr": 47,
+  "en": 131,
+  "it": 2,
+  "es": 3,
+  "pt": 1,
+  "de": 2,
+  "zh": 2,
+  "ru": 3,
+  "pl": 1,
+  "hu": 1,
+  "und": 27,
+  "ar": 1,
+  "ko": 1,
+  "fa": 1
+ },
+ "witness_languages": {
+  "fr": 41,
+  "en": 182
+ },
+ "kinds": {
+  "real_quote": 165,
+  "fiction_quote": 58
+ },
+ "protected": 187,
+ "working_translations": 182,
+ "distinct_sources": 209,
+ "primary_sources": 208,
+ "secondary_sources": 1,
+ "domains": {
+  "fr.wikisource.org": 1,
+  "archive.org": 1,
+  "www.nobelprize.org": 95,
+  "vangoghletters.org": 23,
+  "www.darwinproject.ac.uk": 7,
+  "www.bbc.co.uk": 58,
+  "www2.assemblee-nationale.fr": 38
+ },
+ "categories": {
+  "DISCOURS": 133,
+  "HISTOIRE": 82,
+  "POLITIQUE": 71,
+  "SERIE": 51,
+  "SCIENCE": 43,
+  "LITTERATURE": 31,
+  "CORRESPONDANCE": 30,
+  "ART": 23,
+  "HUMOUR": 22,
+  "POLICIER": 15,
+  "CINEMA": 7,
+  "SCIENCE-FICTION": 5,
+  "THRILLER": 5,
+  "DRAME": 3,
+  "PHILOSOPHIE": 1
+ },
+ "all_gb2": {
+  "total": 494,
+  "grades": {
+   "B": 14,
+   "C": 109,
+   "D": 1,
+   "A": 368,
+   "E": 2
+  },
+  "status": {
+   "à_revoir (droits)": 199,
+   "à_revoir (vérification)": 109,
+   "exclue": 3,
+   "prête_pour_usage_éventuel": 183
+  }
+ },
+ "corpus_total": 3517,
+ "rejected_phase3_ingest": {
+  "9013": 1,
+  "9016": 1
+ }
+}

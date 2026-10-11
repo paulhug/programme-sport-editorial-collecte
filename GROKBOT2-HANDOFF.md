@@ -66,3 +66,28 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 - **Outils et entrées :** `tools/grokbot2/phase2/`. `wsbuild.py` construit un lot à partir d’une spécification, `disc.py` sert au repérage, `recheck.py` à la revérification. On y trouve aussi les journaux `timing.log` et `recheck.json`.
 - **Reprise :** le prochain lot libre est le 9012. Il faut réutiliser l’entrée existante du manifeste quand une page source est déjà connue, sinon l’erreur « Source changed » apparaît. Il faut aussi vérifier le budget de 25 mots par page, y compris l’usage passé.
 - **Pas de phase 3 engagée.**
+
+---
+
+## Phase 3 — point de reprise (checkpoint 1, 11/10/2026 vers 23:20 heure de Paris)
+
+- Rapport : `reports/grokbot2/RAPPORT-PHASE3.md`. Statistiques : `reports/grokbot2/stats-phase3.json`. Statuts par fiche : `reports/grokbot2/status-registry.json`, à régénérer avec `python3 tools/grokbot2/phase3/registry.py .` après chaque lot.
+- Fiches D : décisions dans `reports/grokbot2/decisions-phase3-D.json` (2 en E, 1 reste D ; toutes exclues).
+- Audit : les 153 fiches de la phase 1 sont toutes auditées (`audit-phase2.json` pour 65, `audit-phase3.json` pour 88).
+- Lots publiés : 9012 à 9018, 223 fiches acceptées. **Prochain lot : 9019.**
+- Outils : `tools/grokbot2/phase3/webbuild.py`, constructeur générique pour les sources web, PDF et TXT, avec la note A–E et le niveau de témoin dans `uncertainties` ; `wsbuild.py` pour Wikisource ; `nobel.py` et `nobel_lec.py` ; `dlg.py` et `get.sh` pour les scénarios BBC ; `an/ok.json` pour les URL des discours de l’Assemblée nationale.
+- Procédure par lot :
+  1. écrire `l90NN.py` ;
+  2. `python3 webbuild.py l90NN.py 90NN <ref> <ISO> in90NN.json` ;
+  3. `python3 tools/grokbot2/dedup.py in90NN.json` ;
+  4. `python3 tools/collect.py ingest in90NN.json` ;
+  5. `verify` ;
+  6. `registry.py` ;
+  7. commit et push sur cette branche uniquement.
+- Pistes de collecte restantes :
+  - proverbes créoles (Gutenberg 44866, avec les gloses françaises de Hearn de 1885 : traduction attestée), en respectant le budget de 25 mots par URL ;
+  - autres scénarios BBC Writersroom (une URL PDF par épisode) ;
+  - discours de banquet Nobel de chimie et d’économie ;
+  - lettres du Darwin Correspondence Project ;
+  - textes de vie-publique.fr et elysee.fr (discours présidentiels).
+- Qualité restant à faire : contrôle sur fac-similé ou édition imprimée (aucun fait à ce jour) ; langue originale des 27 fiches `und`.
