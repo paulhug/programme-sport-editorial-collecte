@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nbc-kipchoge-africa-home-2026",
+    "url": "https://www.nbcsports.com/olympics/news/africa-is-home-eliud-kipchoge-from-kenya-to-the-world",
+    "title": "Africa is Home: Eliud Kipchoge, From Kenya to the World",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:58:16.495303Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn3view0",
+    "note": "Mary Omatiga, 28 août 2026 ; entretien édité pour longueur et clarté ; vidéo non visionnée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-280136feefdfb141157f2932",
+      "excerpt_pointer": "data/candidates.jsonl#w2-280136feefdfb141157f2932/text_witness",
+      "excerpt_sha256": "3ebc3b59f3b81fe4ee7f0f00a05ae4ac282ff695ac0c05dafbfc9654a714e233"
+    },
+    {
+      "candidate_id": "w2-cf75d40d4cf899c12844ded3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf75d40d4cf899c12844ded3/text_witness",
+      "excerpt_sha256": "e07ea3aebb29749e6bf1ca12ddd906a27227791c7ed20ae5a5d571831990e255"
+    }
+  ]
+}

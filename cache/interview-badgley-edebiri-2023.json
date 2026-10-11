@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "interview-badgley-edebiri-2023",
+    "url": "https://www.interviewmagazine.com/culture/penn-badgley-teaches-ayo-edebiri-how-to-make-a-murderer",
+    "title": "Penn Badgley Teaches Ayo Edebiri How to Make a Murderer",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:58:18.424903Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn3view1",
+    "note": "Ayo Edebiri, 8 février 2023 ; échange Zoom daté du 14 décembre 2022, enregistrement non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2ae3985a305c08779fea5e60",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ae3985a305c08779fea5e60/text_witness",
+      "excerpt_sha256": "09068d8d44bc0062a6cd8e0b0338e607821e08d21a4e3b01e8c4af4f437f5d4e"
+    },
+    {
+      "candidate_id": "w2-ab507c6d18ca880178a1fafb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab507c6d18ca880178a1fafb/text_witness",
+      "excerpt_sha256": "2b383b7f0a52911aa02da2ef999a1ba22b1b925857e3906c1342023758c6e3ad"
+    }
+  ]
+}

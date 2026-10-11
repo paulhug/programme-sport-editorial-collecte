@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "moviequotes-midnight-run",
+    "url": "https://www.moviequotes.com/s-movie/midnight-run/",
+    "title": "Midnight Run — Movie Quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:47:58.304079Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1532view0",
+    "note": "Compilation de répliques ; film non visionné, scénariste non contrôlé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-46c28ca3382532871116a833",
+      "excerpt_pointer": "data/candidates.jsonl#w2-46c28ca3382532871116a833/text_witness",
+      "excerpt_sha256": "e0f6cfac20cc311ab3d3137a8d54dba008b578468f6fa0041bcde43215b27f5b"
+    }
+  ]
+}

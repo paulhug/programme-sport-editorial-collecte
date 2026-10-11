@@ -8688,5 +8688,46 @@
       "959ea671a2b52ef53fb5e82d51ae153ebe6b88e8c4fa65d4b5b5c5d59588489c",
       "df107972cf816003f7e3b36df355f49354193c083596787ac02422d06e369523"
     ]
+  },
+  "moviequotes-midnight-run": {
+    "quoted_words": 22,
+    "processed": [
+      "bdfae8ea22e5c1205b96b2e0ad1f3b3aef81c26ab84f8bcfbf5c60e3b44ee972"
+    ]
+  },
+  "wq-hey-arnold-s1": {
+    "quoted_words": 22,
+    "processed": [
+      "b8509b16596c8f2d5f9ff77c53c1e6ccef9e9a62f3caf5297db37a8d71e8ab87",
+      "fcb15fe6c7230cebe791e67e7460b5dee6f3728fd495fec12e0c1167f455e553"
+    ]
+  },
+  "wq-gilda-film": {
+    "quoted_words": 17,
+    "processed": [
+      "bf381394966854df442e69c20d544b5c028582d4cff7cc3b30fa8f10cece5ef8",
+      "f9dc13c0e2d1cc391a8c774069b988551b3ae8d33acb098eb679bc71b179332e"
+    ]
+  },
+  "ssense-julio-torres-universe": {
+    "quoted_words": 15,
+    "processed": [
+      "a03eb5a2b18366d4caa38367087dc52a4c6327c78dde888a7fdaf08bb7cddafc",
+      "1b8f9155c2bda504f55f99b881919f8fcf69edb2ea0580766409f8cfa560ba92"
+    ]
+  },
+  "nbc-kipchoge-africa-home-2026": {
+    "quoted_words": 20,
+    "processed": [
+      "a2210d3011eeacd3987bad6b44b669cd23cabf6df3324961d797b736018a4a66",
+      "d952cd1160ae603c075e9c338e686f7c6cf9c25b1586e68f3f447cf9775dc204"
+    ]
+  },
+  "interview-badgley-edebiri-2023": {
+    "quoted_words": 24,
+    "processed": [
+      "4e431b6cd83895a8ff7fa343be59fedc6b4a9a7f55833a3406511570565f37cd",
+      "04ac70563df2f7091de1c5cc786eb2613555d8f65641df4bd4bab325bd01962f"
+    ]
   }
 }

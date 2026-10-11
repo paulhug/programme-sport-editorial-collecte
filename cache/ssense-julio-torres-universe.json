@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ssense-julio-torres-universe",
+    "url": "https://www.ssense.com/en-gb/editorial/culture/julio-torres-interview",
+    "title": "There Are No NPCs in Julio Torres’s Universe",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:57:39.435423Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1view1",
+    "note": "Entretien écrit de Jorge Cotte ; propos de Torres en anglais, vidéo non consultée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1490f3e46e7a347fa9af6e1f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1490f3e46e7a347fa9af6e1f/text_witness",
+      "excerpt_sha256": "43cfacfde835002beaf7e0229d74d3f748d398bed3948eed89591d7dc79d0f30"
+    },
+    {
+      "candidate_id": "w2-c57b6dd3a62f17887d8febb0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c57b6dd3a62f17887d8febb0/text_witness",
+      "excerpt_sha256": "aa09c44ed8f6d875960c20e8ecb58e951f4cc655e20811e18cbc817b2706bb3c"
+    }
+  ]
+}

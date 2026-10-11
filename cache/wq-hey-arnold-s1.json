@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wq-hey-arnold-s1",
+    "url": "https://en.wikiquote.org/wiki/Hey_Arnold!_(season_1)",
+    "title": "Hey Arnold! (season 1) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:48:00.210326Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1532view1",
+    "note": "Compilation communautaire ; épisode Downtown as Fruits/Eugene’s Bike [1.01] selon la page."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5d78e11cef5d6d497537a9f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5d78e11cef5d6d497537a9f5/text_witness",
+      "excerpt_sha256": "d2496bd2221c39519dfbe5f4d669f18c88115fbd94a02d849e65c14bf3cd1c6f"
+    },
+    {
+      "candidate_id": "w2-ed6003bae5575ce2417b098a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed6003bae5575ce2417b098a/text_witness",
+      "excerpt_sha256": "d2cc31034c6a06c51879f4bee2c7529724f3a226174ddcefd6a69e890ef8e13b"
+    }
+  ]
+}
