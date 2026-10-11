@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-chateau-des-carpathes-3-5256574",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=5256574",
+    "title": "Le Château des Carpathes/3 — Wikisource (fr), oldid 5256574",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 5256574",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-11052cba9a2f41e1382f6207",
+      "excerpt_pointer": "data/candidates.jsonl#w2-11052cba9a2f41e1382f6207/text_witness",
+      "excerpt_sha256": "496f7c1136c62ec359de2d5c744f15cd56242ca1826181b8b1d97bfe3b93ce49"
+    }
+  ]
+}

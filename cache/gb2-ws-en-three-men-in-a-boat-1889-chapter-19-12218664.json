@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-three-men-in-a-boat-1889-chapter-19-12218664",
+    "url": "https://en.wikisource.org/w/index.php?oldid=12218664",
+    "title": "Three Men in a Boat (1889)/Chapter 19 — Wikisource (en), oldid 12218664",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 12218664",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3df64e3ae3d7e2a29ece010f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3df64e3ae3d7e2a29ece010f/text_witness",
+      "excerpt_sha256": "47fa474267b7b5e3a587ce438764147bdea006d637a4dd8807f47c7c0cb8a0f7"
+    }
+  ]
+}

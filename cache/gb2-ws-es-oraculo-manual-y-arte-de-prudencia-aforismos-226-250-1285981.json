@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-es-oraculo-manual-y-arte-de-prudencia-aforismos-226-250-1285981",
+    "url": "https://es.wikisource.org/w/index.php?oldid=1285981",
+    "title": "Oráculo manual y arte de prudencia/Aforismos (226-250) — Wikisource (es), oldid 1285981",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 1285981",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fb1b28c6410ff6cc621bcf96",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb1b28c6410ff6cc621bcf96/text_witness",
+      "excerpt_sha256": "6ec758e5798652e47f96b42c741c840731f80ff9e2bc28cb161b445e5b23a9d3"
+    }
+  ]
+}

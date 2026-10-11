@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-it-discorsi-sopra-la-prima-deca-di-tito-livio-libro-primo-capit-3685746",
+    "url": "https://it.wikisource.org/w/index.php?oldid=3685746",
+    "title": "Discorsi sopra la prima Deca di Tito Livio/Libro primo/Capitolo 47 — Wikisource (it), oldid 3685746",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 3685746",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-32fa5fcd2c3c43240b2d2bed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32fa5fcd2c3c43240b2d2bed/text_witness",
+      "excerpt_sha256": "c12e59968cc03f47e1bbda739dab21a4c86094930684c3b62b3ebb1b3866b447"
+    }
+  ]
+}

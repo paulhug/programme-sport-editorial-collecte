@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-writings-of-henry-david-thoreau-1906-volume-7-chapter-4-13960972",
+    "url": "https://en.wikisource.org/w/index.php?oldid=13960972",
+    "title": "The Writings of Henry David Thoreau (1906)/Volume 7/Chapter 4 — Wikisource (en), oldid 13960972",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 13960972",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6dc5d63a71fa49eba66e3893",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6dc5d63a71fa49eba66e3893/text_witness",
+      "excerpt_sha256": "8a5dbc5ce8650da1d2ea4ef24e7abdb32c6023276eb5a4a6cb38bc7d884b5a34"
+    }
+  ]
+}

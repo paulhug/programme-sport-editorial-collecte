@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-twelve-types-tolstoy-and-the-cult-of-simplicity-10114307",
+    "url": "https://en.wikisource.org/w/index.php?oldid=10114307",
+    "title": "Twelve Types/Tolstoy and the Cult of Simplicity — Wikisource (en), oldid 10114307",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:22Z",
+    "revision": "oldid 10114307",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4a254879be31ff0944444362",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a254879be31ff0944444362/text_witness",
+      "excerpt_sha256": "71377f14ffc38137a8228071b1a8715371f3ce632ba3af293abd85b291a4be73"
+    }
+  ]
+}

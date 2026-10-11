@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-une-vie-vi-4495764",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=4495764",
+    "title": "Une vie/VI — Wikisource (fr), oldid 4495764",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 4495764",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-efd7a2c70c48d7757e4a8604",
+      "excerpt_pointer": "data/candidates.jsonl#w2-efd7a2c70c48d7757e4a8604/text_witness",
+      "excerpt_sha256": "debe3993254ec8dcbef66d452fc9782ff660f248bbbe079cb69c78d1ba8efc4d"
+    }
+  ]
+}

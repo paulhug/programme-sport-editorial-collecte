@@ -10891,9 +10891,10 @@
     ]
   },
   "gb2-ws-fr-la-peau-de-chagrin-le-talisman-10516481": {
-    "quoted_words": 12,
+    "quoted_words": 21,
     "processed": [
-      "c63c20bf91a806ab419b75c7bcf6405b83589a2d263dfe8b9134971318824075"
+      "c63c20bf91a806ab419b75c7bcf6405b83589a2d263dfe8b9134971318824075",
+      "68468c21d67c4ffd010a756c6e7b469fb12845ceb2ba183a8d9505e2add6acfa"
     ]
   },
   "gb2-ws-fr-la-peau-de-chagrin-1855-chapitre-1-14944417": {
@@ -10933,9 +10934,10 @@
     ]
   },
   "gb2-ws-fr-le-horla-recueil-ollendorff-1895-le-horla-7351458": {
-    "quoted_words": 9,
+    "quoted_words": 20,
     "processed": [
-      "6b1ae8ba423264132d2a768da49c7835def5d9827d06403c807f0d9bc0388738"
+      "6b1ae8ba423264132d2a768da49c7835def5d9827d06403c807f0d9bc0388738",
+      "7eb0f0f68d38640403dd74147e3f23cfcb31e67aba498d4a9df9a109ace289e3"
     ]
   },
   "gb2-ws-fr-clair-de-lune-recueil-1884-la-legende-du-mont-saint-michel-14812812": {
@@ -11146,9 +11148,10 @@
     ]
   },
   "gb2-ws-it-canti-leopardi-donati-ix-ultimo-canto-di-saffo-3796273": {
-    "quoted_words": 8,
+    "quoted_words": 17,
     "processed": [
-      "7e2c784652d25b8564c3ae4ba4d58b86d727f833f99262ae49a6420f98e288a3"
+      "7e2c784652d25b8564c3ae4ba4d58b86d727f833f99262ae49a6420f98e288a3",
+      "a2c5878ce06057a678bcfc02c76877165d11e7217e12f556ad5c41749f504975"
     ]
   },
   "gb2-ws-it-canti-leopardi-donati-xii-l-infinito-3796281": {
@@ -11326,6 +11329,140 @@
     "processed": [
       "dd647a9555b81f334f75c001ab7ab582bec6caa70018641e0833046e30a27a1c",
       "e8eb2180ce8fc054a7e527c0bf69af23894bfe07086b8619f8b21fc80cf9c2c4"
+    ]
+  },
+  "gb2-ws-es-el-criticon-tercera-parte-crisi-vi-1400107": {
+    "quoted_words": 8,
+    "processed": [
+      "b238e52dbd415a29a643ee07d9311453d2d258c2dfdb1c42ae99b3483364e4d1"
+    ]
+  },
+  "gb2-ws-es-oraculo-manual-y-arte-de-prudencia-aforismos-226-250-1285981": {
+    "quoted_words": 13,
+    "processed": [
+      "8a726187bc077a1d16dae394d7b877a4dd3be263e6e02b4394fcd4a7f615d56d"
+    ]
+  },
+  "gb2-ws-en-the-works-of-the-rev-jonathan-swift-volume-15-journal-to-ste-10241578": {
+    "quoted_words": 12,
+    "processed": [
+      "aeb125cf9b518ec2652d45bf76b9f4c840d25ab2b86a569646a74eea97bafe83"
+    ]
+  },
+  "gb2-ws-en-the-works-of-the-rev-jonathan-swift-volume-5-an-essay-on-the-10241423": {
+    "quoted_words": 16,
+    "processed": [
+      "cae05e22a3da3e4f455699db3b1aed8ed0f45c6ab63b561f7c19745411a7fc8e"
+    ]
+  },
+  "gb2-ws-en-three-men-in-a-boat-1889-chapter-19-12218664": {
+    "quoted_words": 6,
+    "processed": [
+      "b0eb4a4a16b98142ac146b3398a20ed913a9a3730766e7372069ce68f6f33627"
+    ]
+  },
+  "gb2-ws-en-the-writings-of-henry-david-thoreau-1906-volume-7-chapter-4-13960972": {
+    "quoted_words": 11,
+    "processed": [
+      "53e071b227f314d6ed435cda14a5d67f7924701021484eaf2497d768a3860728"
+    ]
+  },
+  "gb2-ws-it-discorsi-sopra-la-prima-deca-di-tito-livio-libro-primo-capit-3685746": {
+    "quoted_words": 11,
+    "processed": [
+      "b7228006be9519e948dfe4fa977e8e7e1d91493da68df8f8ddffc31b61b3ffe5"
+    ]
+  },
+  "gb2-ws-it-canti-leopardi-donati-xiii-la-sera-del-di-di-festa-3796282": {
+    "quoted_words": 9,
+    "processed": [
+      "db84f0c50d13a6b98b4f79b1b07bb0a39fe46a877d2a1a2e83589755b6a4af0d"
+    ]
+  },
+  "gb2-ws-fr-la-henriade-chant-5-10420684": {
+    "quoted_words": 10,
+    "processed": [
+      "3e325bd4961f4c7f795d1ee768a27e2be8165d3511965f5e6e2b261d90ab1798"
+    ]
+  },
+  "gb2-ws-fr-une-vie-vi-4495764": {
+    "quoted_words": 9,
+    "processed": [
+      "1c689d8eaeff22a4c400d82bf55cb163c6cbb5c56ac74851bf2a3fdbd7ee424b"
+    ]
+  },
+  "gb2-ws-fr-bel-ami-edition-ollendorff-1901-deuxieme-partie-v-5641053": {
+    "quoted_words": 16,
+    "processed": [
+      "834000aea783d94e46d2898a8859eae020852895919dba53235ff349a3ccbfec"
+    ]
+  },
+  "gb2-ws-fr-la-maison-nucingen-14983596": {
+    "quoted_words": 18,
+    "processed": [
+      "80b08782c472ca9320902f37b5c29bd3587f427cec4a49b1dceb0d77d61c1065"
+    ]
+  },
+  "gb2-ws-fr-le-rouge-et-le-noir-chapitre-xxxv-2260656": {
+    "quoted_words": 18,
+    "processed": [
+      "396d023916811dd19699cde670a556079c2eaf1aefc427eaba9e0924f18d686f"
+    ]
+  },
+  "gb2-ws-fr-le-chateau-des-carpathes-3-5256574": {
+    "quoted_words": 7,
+    "processed": [
+      "04d3d12d60fc882eec7392bec3a62d76c56e6ea6fc36dfdf4a04d75b9c0ab775"
+    ]
+  },
+  "gb2-ws-fr-les-tribulations-dun-chinois-en-chine-chapitre-3-2816505": {
+    "quoted_words": 11,
+    "processed": [
+      "b0bdaee5092e43906ad3893ff788d623d9bdbdb8c1c03a1602ee2e11bb2cfaef"
+    ]
+  },
+  "gb2-ws-en-reginald-reginald-on-the-academy-12062057": {
+    "quoted_words": 25,
+    "processed": [
+      "2644f13ac74d28f4d196327d78e771c1db7e61c08b618dbcb10cac98173a9870",
+      "491b03508f9bfe6f7a50c9b48b27d41b9c1ddd21c86236d28a464def7af932ac"
+    ]
+  },
+  "gb2-ws-en-reginald-reginald-s-choir-treat-12062056": {
+    "quoted_words": 8,
+    "processed": [
+      "f3a02740effe2b830b9a0ac0461990dbd86bc82af1f8e770b744cec9efa8e0ef"
+    ]
+  },
+  "gb2-ws-en-reginald-reginald-on-besetting-sins-12062062": {
+    "quoted_words": 24,
+    "processed": [
+      "ac122c683e9ac6679f71de931901d5c00aef06d009823c182d81a95b0059dcbd",
+      "81ac1cf59ab75604a938198a2cda5ddcb4eab8365fdcea373b936040183c1bb7"
+    ]
+  },
+  "gb2-ws-en-reginald-reginald-at-the-carlton-12062064": {
+    "quoted_words": 14,
+    "processed": [
+      "ace2f513a53676a4c5fff8ebe32e9d84e1782729965ac86999fde41c3f6f76ac"
+    ]
+  },
+  "gb2-ws-en-the-chronicles-of-clovis-esme-6130788": {
+    "quoted_words": 9,
+    "processed": [
+      "6381de8bab25fe0226bfead95920ae055bf22889143aad7cdaba6b11467ca72a"
+    ]
+  },
+  "gb2-ws-en-the-chronicles-of-clovis-the-jesting-of-arlington-stringham-6130837": {
+    "quoted_words": 13,
+    "processed": [
+      "4118657fd321900d07457e5343ff5bc91d5d88505916d9a0f69eee7244b81a3b"
+    ]
+  },
+  "gb2-ws-en-twelve-types-tolstoy-and-the-cult-of-simplicity-10114307": {
+    "quoted_words": 7,
+    "processed": [
+      "62536dccc6b1fcfe997f038b738c846db9e9ab1c6d22ac537abf5e533059ba3c"
     ]
   }
 }

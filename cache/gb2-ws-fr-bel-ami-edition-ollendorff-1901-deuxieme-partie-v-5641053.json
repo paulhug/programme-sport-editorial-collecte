@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-bel-ami-edition-ollendorff-1901-deuxieme-partie-v-5641053",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=5641053",
+    "title": "Bel-Ami/Édition Ollendorff, 1901/Deuxième Partie/V — Wikisource (fr), oldid 5641053",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 5641053",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f4401e1c3dcd1f6978a26b25",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f4401e1c3dcd1f6978a26b25/text_witness",
+      "excerpt_sha256": "c41936fbcb728882989d0046347f2196fca951ceae377a10839df214a2151143"
+    }
+  ]
+}

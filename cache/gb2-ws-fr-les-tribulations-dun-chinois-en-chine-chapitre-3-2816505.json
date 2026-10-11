@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-les-tribulations-dun-chinois-en-chine-chapitre-3-2816505",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=2816505",
+    "title": "Les Tribulations d’un Chinois en Chine/Chapitre 3 — Wikisource (fr), oldid 2816505",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 2816505",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-76f9c6c6ba433c2dd97c9497",
+      "excerpt_pointer": "data/candidates.jsonl#w2-76f9c6c6ba433c2dd97c9497/text_witness",
+      "excerpt_sha256": "fd799c97b15b53766ea73595e5574ec25e5b81d968751c76e582d5a5da025aeb"
+    }
+  ]
+}

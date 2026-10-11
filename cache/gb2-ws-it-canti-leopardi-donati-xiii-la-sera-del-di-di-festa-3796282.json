@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-it-canti-leopardi-donati-xiii-la-sera-del-di-di-festa-3796282",
+    "url": "https://it.wikisource.org/w/index.php?oldid=3796282",
+    "title": "Canti (Leopardi - Donati)/XIII. La sera del dì di festa — Wikisource (it), oldid 3796282",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 3796282",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-53aaf1b21cf33b500b54e939",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53aaf1b21cf33b500b54e939/text_witness",
+      "excerpt_sha256": "e362792367b3025f1206e903beadb1fca51468831920b0f39e02d8c9b02445a6"
+    }
+  ]
+}

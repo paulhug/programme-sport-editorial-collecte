@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-reginald-reginald-at-the-carlton-12062064",
+    "url": "https://en.wikisource.org/w/index.php?oldid=12062064",
+    "title": "Reginald/Reginald at the Carlton — Wikisource (en), oldid 12062064",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:22Z",
+    "revision": "oldid 12062064",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-57eff073b63f408a9959e9db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-57eff073b63f408a9959e9db/text_witness",
+      "excerpt_sha256": "d7b0a944626f5191e485673e6063c1348801c62b7678ea40799ffaa343e143ba"
+    }
+  ]
+}

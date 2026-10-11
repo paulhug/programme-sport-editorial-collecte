@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-chronicles-of-clovis-the-jesting-of-arlington-stringham-6130837",
+    "url": "https://en.wikisource.org/w/index.php?oldid=6130837",
+    "title": "The Chronicles of Clovis/The Jesting of Arlington Stringham — Wikisource (en), oldid 6130837",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:22Z",
+    "revision": "oldid 6130837",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cca46c68d931c9d8ad2592ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cca46c68d931c9d8ad2592ee/text_witness",
+      "excerpt_sha256": "b6ff445ca2efa3f19b8912f197780369be3b5c2f19444410602f68b954a57f29"
+    }
+  ]
+}

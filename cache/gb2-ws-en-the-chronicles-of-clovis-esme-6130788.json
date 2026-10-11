@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-the-chronicles-of-clovis-esme-6130788",
+    "url": "https://en.wikisource.org/w/index.php?oldid=6130788",
+    "title": "The Chronicles of Clovis/Esmé — Wikisource (en), oldid 6130788",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:22Z",
+    "revision": "oldid 6130788",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4d8237f5994b899c220edee5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d8237f5994b899c220edee5/text_witness",
+      "excerpt_sha256": "3033a2e7f4af1f3c0ffa8b96d3ec7322da3f873521d1e534b46929f1a924451e"
+    }
+  ]
+}

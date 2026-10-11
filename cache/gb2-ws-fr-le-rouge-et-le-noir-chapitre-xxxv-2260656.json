@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-le-rouge-et-le-noir-chapitre-xxxv-2260656",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=2260656",
+    "title": "Le Rouge et le Noir/Chapitre XXXV — Wikisource (fr), oldid 2260656",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 2260656",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-17ee9cdfd78a0ad424d41a91",
+      "excerpt_pointer": "data/candidates.jsonl#w2-17ee9cdfd78a0ad424d41a91/text_witness",
+      "excerpt_sha256": "54dc5df17efa2d0f332fcf4015e9697f6ddb9a9092ea079686fe49424b259278"
+    }
+  ]
+}

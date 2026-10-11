@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-ws-en-reginald-reginald-on-besetting-sins-12062062",
+    "url": "https://en.wikisource.org/w/index.php?oldid=12062062",
+    "title": "Reginald/Reginald on Besetting Sins — Wikisource (en), oldid 12062062",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:22Z",
+    "revision": "oldid 12062062",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8a3db07cb413fbbe6278b6cc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8a3db07cb413fbbe6278b6cc/text_witness",
+      "excerpt_sha256": "1a5ccad61bad7685147d6a2fb2b3117386482453e39108db928b483a06a43196"
+    },
+    {
+      "candidate_id": "w2-177d1bcaaecd7a7ea64be590",
+      "excerpt_pointer": "data/candidates.jsonl#w2-177d1bcaaecd7a7ea64be590/text_witness",
+      "excerpt_sha256": "33a959dba3aa871e1dd6a54096d0f6d48a0ebd6782cc63066485462b94e6685d"
+    }
+  ]
+}

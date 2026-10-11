@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-en-reginald-reginald-s-choir-treat-12062056",
+    "url": "https://en.wikisource.org/w/index.php?oldid=12062056",
+    "title": "Reginald/Reginald's Choir Treat — Wikisource (en), oldid 12062056",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:22Z",
+    "revision": "oldid 12062056",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aa4d68de95faa46c4c547c3d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aa4d68de95faa46c4c547c3d/text_witness",
+      "excerpt_sha256": "4faba5a6e4a69a634117f02514a52ebc1499b3cd5fba516b9a844608c8679f91"
+    }
+  ]
+}

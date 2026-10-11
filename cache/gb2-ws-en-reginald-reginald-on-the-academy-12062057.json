@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-ws-en-reginald-reginald-on-the-academy-12062057",
+    "url": "https://en.wikisource.org/w/index.php?oldid=12062057",
+    "title": "Reginald/Reginald on the Academy — Wikisource (en), oldid 12062057",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:22Z",
+    "revision": "oldid 12062057",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d1617ffdd7de63fa270e59fb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1617ffdd7de63fa270e59fb/text_witness",
+      "excerpt_sha256": "7a36ec20c45052934f83567ae93812f78318b04d716bb2be949589eaedef25c8"
+    },
+    {
+      "candidate_id": "w2-224e48c409035893be12ceee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-224e48c409035893be12ceee/text_witness",
+      "excerpt_sha256": "76d2bd132bd09dfdedd2519efaccbbff876c6a6341865eb93d9ecaa5dff29a4b"
+    }
+  ]
+}

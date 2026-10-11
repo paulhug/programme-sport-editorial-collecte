@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-la-maison-nucingen-14983596",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=14983596",
+    "title": "La Maison Nucingen — Wikisource (fr), oldid 14983596",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 14983596",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-803168a34b63386463105622",
+      "excerpt_pointer": "data/candidates.jsonl#w2-803168a34b63386463105622/text_witness",
+      "excerpt_sha256": "aa09ea8d7f0c556f170fc88430c502c8b0132ddf1e44f786cfd63633437a93d8"
+    }
+  ]
+}

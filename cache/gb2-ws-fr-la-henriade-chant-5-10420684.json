@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-ws-fr-la-henriade-chant-5-10420684",
+    "url": "https://fr.wikisource.org/w/index.php?oldid=10420684",
+    "title": "La Henriade/Chant 5 — Wikisource (fr), oldid 10420684",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:44:46Z",
+    "revision": "oldid 10420684",
+    "rights": "Texte du domaine public transcrit sur Wikisource (édition indiquée par le titre de la page). Témoin primaire du texte ; transcription communautaire, fac-similé non contrôlé page à page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9010"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d7d797cbb3fa0411e0d16042",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7d797cbb3fa0411e0d16042/text_witness",
+      "excerpt_sha256": "b9830296f17948e2493f921511af7c13bf29d2402d791f2efc31c6af848611d8"
+    }
+  ]
+}
