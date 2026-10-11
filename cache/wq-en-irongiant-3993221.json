@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-irongiant-3993221",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3993221",
+    "title": "The Iron Giant",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 3993221",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4fd0af44019a7772ca0c5de9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4fd0af44019a7772ca0c5de9/text_witness",
+      "excerpt_sha256": "21aab74e3ca7d023c4c1e2aa0807a45a070cecd41f0dfb1a20e8818fbd36bdd7"
+    },
+    {
+      "candidate_id": "w2-049e2df63fb630611d22e550",
+      "excerpt_pointer": "data/candidates.jsonl#w2-049e2df63fb630611d22e550/text_witness",
+      "excerpt_sha256": "44f416172b8b2bb6f603475bf33e19ba7deed0445f9990f429ded93853cb36b7"
+    },
+    {
+      "candidate_id": "w2-d449367ba6f96a5a5033441f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d449367ba6f96a5a5033441f/text_witness",
+      "excerpt_sha256": "83f0029a2c7a8eacf3b60e6cba7b4ec4f2f76b936eb9a5a2485bc862f18ef31a"
+    }
+  ]
+}

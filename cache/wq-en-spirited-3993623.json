@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-spirited-3993623",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3993623",
+    "title": "Spirited Away",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 3993623",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8ab82241ebe23a1d66cbcb20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ab82241ebe23a1d66cbcb20/text_witness",
+      "excerpt_sha256": "4e79ca410404fa7ee597285cc2ee988d8986262c2f4aa76cc8135daa89840e5b"
+    },
+    {
+      "candidate_id": "w2-ce515cca25ed8575d62084c3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce515cca25ed8575d62084c3/text_witness",
+      "excerpt_sha256": "b55ab6b57b61d4c674abc93866c353c81fe2e32ca92fc4dbed59c5c12a9331ea"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-godfather-4028495",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4028495",
+    "title": "The Godfather",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 4028495",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dbc4e603c2e691d7c5ef7a63",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dbc4e603c2e691d7c5ef7a63/text_witness",
+      "excerpt_sha256": "42be163df98e2f93edba163808949278c3ee8bbb41ee379fd3d3d42532037c7f"
+    },
+    {
+      "candidate_id": "w2-c2dcee49cbaf2c64edd08a7a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c2dcee49cbaf2c64edd08a7a/text_witness",
+      "excerpt_sha256": "dd4bc5ebfff584829c25fd646feedccd3efdcd3ad13e95d49cab8078642e26cc"
+    },
+    {
+      "candidate_id": "w2-9b106e623b16b145c5b41099",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b106e623b16b145c5b41099/text_witness",
+      "excerpt_sha256": "25d89f418e524067f4b430797d317fafd0e3a5484da210c3007372c27b0e5e72"
+    }
+  ]
+}

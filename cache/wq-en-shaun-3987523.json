@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-shaun-3987523",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3987523",
+    "title": "Shaun of the Dead",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 3987523",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-69a3697b6f2a1cc303e3d811",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69a3697b6f2a1cc303e3d811/text_witness",
+      "excerpt_sha256": "4a52014d818d8c3b17feaf50b93fa8434abec9a0d5fd41ca8602408b0cadc441"
+    },
+    {
+      "candidate_id": "w2-e3db6f88ee268801c036b40f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3db6f88ee268801c036b40f/text_witness",
+      "excerpt_sha256": "c54ee0f0c478ca4ea878bc82185697d962743509371679ea59ce4d79630ba247"
+    },
+    {
+      "candidate_id": "w2-ec28f7cfb69c6645e4a91088",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec28f7cfb69c6645e4a91088/text_witness",
+      "excerpt_sha256": "6255242705794c1561885055f2532f69e7ce18137adf7bd64e88f14436465e9b"
+    }
+  ]
+}

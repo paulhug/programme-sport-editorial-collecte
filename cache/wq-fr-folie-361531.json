@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-folie-361531",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=361531",
+    "title": "La Folie des grandeurs",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 361531",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-11575e83cf32634f92470144",
+      "excerpt_pointer": "data/candidates.jsonl#w2-11575e83cf32634f92470144/text_witness",
+      "excerpt_sha256": "a2920d7ce4387f20516c38ad422c7f22ad832660e3be003669bcfd70dfaeb25d"
+    },
+    {
+      "candidate_id": "w2-efb994daba20d3571d507c24",
+      "excerpt_pointer": "data/candidates.jsonl#w2-efb994daba20d3571d507c24/text_witness",
+      "excerpt_sha256": "7006f26b80d6f8d9c6f94820511cb87bb1461e4e66fafb6a6df3d4200d25c48a"
+    }
+  ]
+}

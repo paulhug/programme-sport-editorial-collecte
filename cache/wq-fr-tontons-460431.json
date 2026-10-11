@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-fr-tontons-460431",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=460431",
+    "title": "Les Tontons flingueurs",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 460431",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f267a2a3727690634b33804e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f267a2a3727690634b33804e/text_witness",
+      "excerpt_sha256": "3dc377ba0cbbcf4439b42a9ad97b6403b670b5ad500e4303fb1703fd776d48db"
+    },
+    {
+      "candidate_id": "w2-072b0b59911a72b9f2281497",
+      "excerpt_pointer": "data/candidates.jsonl#w2-072b0b59911a72b9f2281497/text_witness",
+      "excerpt_sha256": "e8ab10504a94b37f971dd5d6c5f39a980932290d7873118de84979bacc28471c"
+    },
+    {
+      "candidate_id": "w2-328fed39ea03267376d1b568",
+      "excerpt_pointer": "data/candidates.jsonl#w2-328fed39ea03267376d1b568/text_witness",
+      "excerpt_sha256": "9ba823929bbd88dd9ff2455b8711683c163972adc011b798724098dd91fb0c34"
+    }
+  ]
+}

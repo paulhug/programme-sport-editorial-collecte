@@ -9785,5 +9785,96 @@
       "b21beed1400d25719c2ce90e5049497417754c43e6f1acdcd9bb1ed8c1fe41b0",
       "3eb9f3ca29449371a8db0ca2a353350dcdfd66aae09abc5506293c37d65d7159"
     ]
+  },
+  "wq-en-godfather-4028495": {
+    "quoted_words": 25,
+    "processed": [
+      "45e45e4938ab2e662c584aa7fa085629e690b8cdc63690314a6acdcf62c79810",
+      "a58e81364cf4e8ae3c59dd3dd526db562e32e5f89b4f6c5424b2acde3a383345",
+      "c3336df46fcbe88e2e5c18994a33b9d1dc7d29b2ee32a4286a540e8a94236ecb"
+    ]
+  },
+  "wq-en-pulp-3994923": {
+    "quoted_words": 15,
+    "processed": [
+      "707bee17ff32bd8ac07b4895157b711dfcd1079bfe6d713e60b60005f5612b1f",
+      "79fde939a5ad10c45d9300bff7b88ce9566ac8f0dec5c87d2810b34be55139b1",
+      "a2742c069c7ddecb7dead23cf7281a2696d7db70d1d16452c2247aa02e418316"
+    ]
+  },
+  "wq-en-shaun-3987523": {
+    "quoted_words": 18,
+    "processed": [
+      "c5646cdbc10591a32325748401178da1563a6da26bcc97c74e0884d5ff16fbda",
+      "45aa8ab60a52a543770554b738914ae7969d029477a333f62c53607c2d716843",
+      "c0b9e70da1e98fa3b542e8234502af6d50396b77e495aba8aa0c506078abd74f"
+    ]
+  },
+  "wq-en-bruges-4030634": {
+    "quoted_words": 23,
+    "processed": [
+      "9cd5bf826d30e912917f264748578f3a3182b952630de34ca950a11f926027ae",
+      "ceacf26f9391c2599952fc591ecaedf0a2608f2927ed863565e4c67d0a9d2d92",
+      "2a8feae8c03ba7fb5178a8dbcfc0e1adee76170e8e5dd140d032b4247e9dc53f"
+    ]
+  },
+  "wq-en-social-3931641": {
+    "quoted_words": 20,
+    "processed": [
+      "a6bc41e3bba8600df189ab914aacb29fda9acfc21fae9a34cbc10ac707e2cf92",
+      "a44014e3500fa5492f90d9dc592169e10cb514fb589208afe01fa951a2168030"
+    ]
+  },
+  "wq-en-irongiant-3993221": {
+    "quoted_words": 18,
+    "processed": [
+      "6b6d3d8a949211564a9015a2d19feba54e8020611b88441333e6d608aacbda95",
+      "38d04cdfaa93b29ac6b49b1e89829225568a3afeadec2788cf911dee6600a8e5",
+      "2cc5a1e409e2da47d93160c7536d16be1a39988f5f73f8f915c8443c231b4f93"
+    ]
+  },
+  "wq-en-darksouls-3717808": {
+    "quoted_words": 20,
+    "processed": [
+      "0f32d685035f30180d5b6882d9e877cda371de623c38b8d6a765cc6bd96ab37c",
+      "98aa10681b5ca24261f5b577051ba2962b3d5bfcc110cd382f22ee7e9e195d18"
+    ]
+  },
+  "wq-en-spirited-3993623": {
+    "quoted_words": 13,
+    "processed": [
+      "85bca3c0f0c2c90ae56bcdbabd5c15a1d5d51464fc43fa42a637b5c8a17ca8c1",
+      "3e66337ec2ea4f244b4c891b0b23be50a98208e9c1996e408b71b649625602f9"
+    ]
+  },
+  "wq-en-gow2018-4028042": {
+    "quoted_words": 16,
+    "processed": [
+      "af1367fe32b7670ead190c9c01db2af41089789651c4f6a03efa4076e8ad6dca",
+      "1479a5fb44da23b7bd86c4bd1cd8b3271528d2681791cd004ebe66782f7f3080",
+      "f9535c9bc43e2a323b8ff9b66610453e810485cd96255c272eb0fcc8df66e7ba"
+    ]
+  },
+  "wq-en-lastofus-3941760": {
+    "quoted_words": 21,
+    "processed": [
+      "3295d03295d13a849cfb84014c5479b05b56c9fb4ff2d60ca2f19c8dac7ac595",
+      "5d3138e6cec3e2abb1831464e64a3183c90b3c9b7e6177dab795c2ac9374e80f"
+    ]
+  },
+  "wq-fr-tontons-460431": {
+    "quoted_words": 23,
+    "processed": [
+      "e72e8ca5ae90ed69894975d51ad89055cc97210012eea8005d90ec42e7e2df0f",
+      "6ed7e7b5157f819be3af065e5a2fb05636ffb5542175178fe358c2624f2200f3",
+      "dadc2c92620e1a9398c9d950f42855f849f2cc87a57c92635baa1dbe34136639"
+    ]
+  },
+  "wq-fr-folie-361531": {
+    "quoted_words": 20,
+    "processed": [
+      "21daad8b4f57e2bb0f629bc728c8d252fb1ed398fbf67971bb64bcf798e0b25f",
+      "6bc8e3682932c4367c376969bd315694f8f25a9d28c292ece0c570784030aa1c"
+    ]
   }
 }

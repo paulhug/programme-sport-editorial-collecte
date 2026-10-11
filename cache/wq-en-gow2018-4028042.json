@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-gow2018-4028042",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4028042",
+    "title": "God of War (2018 video game)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 4028042",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2d361b2cd4ae4f2a493801e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d361b2cd4ae4f2a493801e0/text_witness",
+      "excerpt_sha256": "685f34522ef546b98d0f079492a3a591f16800db2895ea50df26e167f44d660e"
+    },
+    {
+      "candidate_id": "w2-1f23489901eb3965e6061e08",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f23489901eb3965e6061e08/text_witness",
+      "excerpt_sha256": "2f9465c03cd569e98f218007dbdca623ae42ddb98878f6d70a14c569fbbae881"
+    },
+    {
+      "candidate_id": "w2-6817fa3ab97ca670b783713a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6817fa3ab97ca670b783713a/text_witness",
+      "excerpt_sha256": "db85d070394eefaf0fc131502d2b97fbbeeb2d19084281ab071e2038da61e79d"
+    }
+  ]
+}

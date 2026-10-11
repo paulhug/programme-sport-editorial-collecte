@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-pulp-3994923",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3994923",
+    "title": "Pulp Fiction",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 3994923",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-02f79326422ab51540bf547b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-02f79326422ab51540bf547b/text_witness",
+      "excerpt_sha256": "6177a9af82180af0bb5d58235be8409fbd13784b844d88e1ac92b279d62df9ac"
+    },
+    {
+      "candidate_id": "w2-8d5b1384cac30e32d5bb247a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d5b1384cac30e32d5bb247a/text_witness",
+      "excerpt_sha256": "b2aae9572129f1405fdbc5e05386120bcb64a1b4d646c6db42446d90fdc9e7ab"
+    },
+    {
+      "candidate_id": "w2-4c2bf02f4ffe63cd034173a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c2bf02f4ffe63cd034173a4/text_witness",
+      "excerpt_sha256": "1b13bf9ddc5b2cc1f6e79a6cffb43d37a2b35df3485b12bb4fe0d252c9d97840"
+    }
+  ]
+}

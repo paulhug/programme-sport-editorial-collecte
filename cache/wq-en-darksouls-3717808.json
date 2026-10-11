@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-darksouls-3717808",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3717808",
+    "title": "Dark Souls",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 3717808",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-03977912afce49881c852ec5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03977912afce49881c852ec5/text_witness",
+      "excerpt_sha256": "9f08d95af575ab619ff5177eba93fcf43fc176a78ce867c4479793d14ee62979"
+    },
+    {
+      "candidate_id": "w2-b74a1f7c9346dbc0b6071440",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b74a1f7c9346dbc0b6071440/text_witness",
+      "excerpt_sha256": "1ce2a638ad996bf507ade852566dfad2994ba349d02daa32ac604ea30d9d7e5e"
+    }
+  ]
+}

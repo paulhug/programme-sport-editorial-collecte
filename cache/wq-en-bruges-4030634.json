@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-bruges-4030634",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4030634",
+    "title": "In Bruges",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 4030634",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cd442a37be7e088eb913c388",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cd442a37be7e088eb913c388/text_witness",
+      "excerpt_sha256": "3f3c460bb0480749913d71111b7b2c0c2067ff57ca41088e6f6be99ca5a22c2e"
+    },
+    {
+      "candidate_id": "w2-1b59ba71c01f116e2b4b78fe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1b59ba71c01f116e2b4b78fe/text_witness",
+      "excerpt_sha256": "639687c9b1622a0da7be7bdbc2461d2476b11b09c3b730c307225f95c72789ca"
+    },
+    {
+      "candidate_id": "w2-d4e58f7acbf80c0d0c327501",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4e58f7acbf80c0d0c327501/text_witness",
+      "excerpt_sha256": "fffcc48f26eb9f136b855dbf5ec4544dbb910db22b8ba4c1be30bfd01831585a"
+    }
+  ]
+}

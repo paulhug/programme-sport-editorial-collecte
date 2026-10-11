@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-social-3931641",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3931641",
+    "title": "The Social Network",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T19:40:00Z",
+    "revision": "oldid 3931641",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot762"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c35f7c18acc8b96b2e526812",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c35f7c18acc8b96b2e526812/text_witness",
+      "excerpt_sha256": "9e6cf2b924bcd89b890e90ce49ab05e8636c9ba851839a1e5668a1e5114b37db"
+    },
+    {
+      "candidate_id": "w2-a6193c8216e7123474b63b25",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6193c8216e7123474b63b25/text_witness",
+      "excerpt_sha256": "1e3b1dc381e41eeb0f34d64c15bd8bb75a8cc7943d7bbdec3b425f07301c5501"
+    }
+  ]
+}
