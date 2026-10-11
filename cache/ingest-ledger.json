@@ -5460,5 +5460,48 @@
       "a1eae6320f4d0bd2912e905a53da5b501c1157485767bc98b27ac903d83a378b",
       "d4ba74e5b25ec13e20f0ada6f64c72bcad80819ca1d7ec8c12ce0e62932d2c3a"
     ]
+  },
+  "xtra-highway2022": {
+    "quoted_words": 20,
+    "processed": [
+      "4c54449b49c6dbefcfdbca65eca53e19222d3ac186d119bf4e1d7829ce4b8b17",
+      "d213b3a34d6acd8d2b0d4f01981271c8674a04cf1c5a2b99a9b3d126d819fa9c"
+    ]
+  },
+  "embjapan-yoshimoto2015": {
+    "quoted_words": 19,
+    "processed": [
+      "667520193cb8beef42f4d4d284489fb5781d542b3f8a043948eb0f472c40a15a",
+      "581c7806277658c5d5e8f96e03f85c46c4cebc1fd5c018ee28695039ebeb5a28",
+      "21b0a2c3a92f5109a31785b8f1ddcab6a4de722776ab38f30b738a16fdbd1b0a"
+    ]
+  },
+  "frwq-fleuve-tranquille": {
+    "quoted_words": 24,
+    "processed": [
+      "1492333df2da7eabea3ac092cf1a149ab1454e2f56171d105daa8df683a8014b",
+      "e38b917129fb4d83c94036502e943f2b591de6473c6007b9261f4a4e4ce386c6",
+      "7ca5dadbfc085a8eb60419f44e0381d6aee2349df2d976c874cd14009240c317"
+    ]
+  },
+  "luthiers-loas135": {
+    "quoted_words": 10,
+    "processed": [
+      "435c9c8729eb16e810d173444427944bed0b2ae0a3ba459f86f01c4236f276c7"
+    ]
+  },
+  "nasa-spacefood2017": {
+    "quoted_words": 19,
+    "processed": [
+      "e47a002943c0753cac7dcb23d4e4abe569add56b83a486ab87bd31820e607661",
+      "402720be5b7e2f9b73753a5830a3d42b957a98d77cfa66c91ef5d2b0d0bca510"
+    ]
+  },
+  "nasa-bobdoug2020": {
+    "quoted_words": 18,
+    "processed": [
+      "0906fde51843af59b364e36ad3bfcbea6bb1dc077df036fb8440e5f48aafd359",
+      "923978e0fce2489739100b9d0406b6d8b1104877fa9683dadfb524b69913c01d"
+    ]
   }
 }

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nasa-bobdoug2020",
+    "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/welcome-home-bob-and-doug/",
+    "title": "Houston We Have a Podcast 159 — Welcome Home, Bob and Doug",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:11:36.215564Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn951view1",
+    "note": "Transcription officielle reprenant la conférence après le retour Demo-2, août 2020."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dd91eaf7438f746e1c6b9d5a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd91eaf7438f746e1c6b9d5a/text_witness",
+      "excerpt_sha256": "b5e1b72786b53101f3a3717d86ecbd12cfae2cc7becf2abb727759967e3d43a3"
+    },
+    {
+      "candidate_id": "w2-3f16678e48d9f7e61fbea398",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f16678e48d9f7e61fbea398/text_witness",
+      "excerpt_sha256": "49af51f3c8ebad17c96af0383ac5e14ce3ad0c62f6547e6082a6769bdcc11732"
+    }
+  ]
+}

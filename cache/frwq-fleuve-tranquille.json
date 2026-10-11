@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "frwq-fleuve-tranquille",
+    "url": "https://fr.wikiquote.org/wiki/La_vie_est_un_long_fleuve_tranquille",
+    "title": "La vie est un long fleuve tranquille — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:10:39.156481Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn948view0",
+    "note": "Compilation française ; attributions et scénaristes indiqués, film non visionné. La ligne de chanson comporte une attribution d’interprète incohérente et n’est pas ingérée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c5de2bc68a0fe0c1168a0597",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5de2bc68a0fe0c1168a0597/text_witness",
+      "excerpt_sha256": "f11873877affaf001b0d6944ba7e1ff6f39771e199c6ced8f4153e4fcab45520"
+    },
+    {
+      "candidate_id": "w2-2b18cb4bdca4043f6dc8cad3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2b18cb4bdca4043f6dc8cad3/text_witness",
+      "excerpt_sha256": "15f8106be46a416728b294fcf9fdb47189f8dcf7298c3b5cd390918e8ab6eee9"
+    },
+    {
+      "candidate_id": "w2-6cd17083ecc891da03e93b28",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6cd17083ecc891da03e93b28/text_witness",
+      "excerpt_sha256": "23225170e5b1ee832ba6933571aeb4a22c79262ecf742725892e2e809083da2f"
+    }
+  ]
+}

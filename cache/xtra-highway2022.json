@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "xtra-highway2022",
+    "url": "https://xtramagazine.com/culture/music/tomson-highway-cree-country-223323",
+    "title": "Tomson Highway invites listeners to Cree Country — Jesse Locke",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:10:12.558877Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn946view0",
+    "note": "Entretien original Xtra, 20 mai 2022. Réponses de Highway et propos de Patricia Cano recueillis par Zoom distingués."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0d9820a08876ee42200bc856",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d9820a08876ee42200bc856/text_witness",
+      "excerpt_sha256": "965a2a7db65a12feeb4773b73c3acb6eb93d564ff0a5195a011331be1df3b948"
+    },
+    {
+      "candidate_id": "w2-3b47baa244bdcfd9434be421",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b47baa244bdcfd9434be421/text_witness",
+      "excerpt_sha256": "5a7a06ad923a75f09ef8fc093e1673b8af0dac1df1db7b64147043eaaa0fcb9f"
+    }
+  ]
+}

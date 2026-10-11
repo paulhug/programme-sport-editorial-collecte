@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "luthiers-loas135",
+    "url": "https://www.lesluthiers.org/verversion.php?ID=135",
+    "title": "Loas al cuarto de baño — version Todo por que rías",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:10:58.113710Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn949view0",
+    "note": "Transcription et fiche de version sur site de fans Los Luthiers de la Web, pas site officiel du groupe. Date annoncée 8 juillet 2000 ; vidéo non visionnée. Extrait chanté : dix mots maximum."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-40f454c007a617ba80989cdb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40f454c007a617ba80989cdb/text_witness",
+      "excerpt_sha256": "78dbbb18d93a573e27db57c84cad5c0d3af9f292b4cde8b64fc77e25a25a863a"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nasa-spacefood2017",
+    "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/space-food/",
+    "title": "Houston We Have a Podcast 4 — Space Food",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:11:34.833989Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn951view0",
+    "note": "Transcription officielle NASA, épisode enregistré le 5 juillet 2017 et publié le 28 juillet."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-532f370937fefc5e00959bd0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-532f370937fefc5e00959bd0/text_witness",
+      "excerpt_sha256": "3a58a8e9898f65aa5e1d6d1b7098df9ce9741a3a8d6c8da1053c73587357d6e8"
+    },
+    {
+      "candidate_id": "w2-3bf952c569318cc19a28398f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3bf952c569318cc19a28398f/text_witness",
+      "excerpt_sha256": "9e1bb9136873a676cb3ddbfdba56cace9df9da65c8f63dfe4ce780d6e798810b"
+    }
+  ]
+}
