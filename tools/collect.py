@@ -237,6 +237,44 @@ def ingest(payload, root=ROOT):
     return {"candidates": len(candidates), "rejected": len(rejected)}
 
 
+# Lot 730 (f7288e4) published five ids that are not candidate_id() of the
+# saved source_id, locator and identity_namespace. candidate_id() has not
+# changed since 987439a, and the lot 729 ids computed the same day do match.
+# At f7288e4 each ingest-ledger digest matched the saved proposal body, so
+# the fiches are those proposals, but the ids are not what this function
+# returns. No separator, apostrophe or namespace variant reproduced them.
+# Keep the published ids. A later edit of the source or the locator must fail.
+FROZEN_LOT_730_IDENTITIES = {
+    "w2-df3b56002948c0efebae7529": (
+        "guardian-audrey-niffenegger-2026",
+        "L115, dernière phrase de l’entretien",
+    ),
+    "w2-23ff7af8a3a945119c1a0f5e": (
+        "guardian-juliet-stevenson-2026",
+        "L95, réponse sur ses talents cachés",
+    ),
+    "w2-63c87505f1438cebb69d6b62": (
+        "guardian-dan-houser-2025",
+        "L118, dernière phrase de la réponse sur le public des jeux narratifs solo",
+    ),
+    "w2-f61860675364e2187600c9b8": (
+        "guardian-chris-bush-2025",
+        "L117, première phrase citée à propos du théâtre",
+    ),
+    "w2-3024374fd1d8bbd17e92b06b": (
+        "guardian-nima-taleghani-2025",
+        "L71, dernière phrase de la réponse sur son tempérament",
+    ),
+}
+
+
+def identity_matches(candidate):
+    if candidate["id"] == candidate_id(candidate):
+        return True
+    frozen = FROZEN_LOT_730_IDENTITIES.get(candidate["id"])
+    return frozen == (candidate.get("source_id"), candidate.get("locator"))
+
+
 def verify(root=ROOT):
     candidates = read_rows(root / "data/candidates.jsonl")
     sources = {s["id"]: s for s in read_json(root / "sources/manifest.json", [])}
@@ -245,7 +283,7 @@ def verify(root=ROOT):
     work_counts = defaultdict(lambda: [0, 0])
     for c in candidates:
         validate_proposal(c, sources[c["source_id"]])
-        if c["id"] in seen or c["id"] != candidate_id(c):
+        if c["id"] in seen or not identity_matches(c):
             raise ValueError("Duplicate or changed identity")
         seen.add(c["id"])
         fp = fingerprint(c["text_witness"])

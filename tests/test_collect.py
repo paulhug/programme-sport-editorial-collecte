@@ -126,6 +126,20 @@ class CollectTest(unittest.TestCase):
         self.assertEqual("2026-10-10T19:02:00+00:00", collect.retry_after("Sat, 10 Oct 2026 19:02:00 GMT", now).isoformat())
         self.assertIsNone(collect.retry_after("invalid", now))
 
+    def test_lot_730_identities_stay_frozen(self):
+        root = Path(__file__).resolve().parents[1]
+        rows = collect.read_rows(root / "data/candidates.jsonl")
+        frozen = []
+        for candidate in rows:
+            if candidate["id"] == collect.candidate_id(candidate):
+                self.assertNotIn(candidate["id"], collect.FROZEN_LOT_730_IDENTITIES)
+                continue
+            self.assertTrue(collect.identity_matches(candidate))
+            frozen.append(candidate["id"])
+            moved = dict(candidate, locator=candidate["locator"] + " (déplacé)")
+            self.assertFalse(collect.identity_matches(moved))
+        self.assertEqual(sorted(collect.FROZEN_LOT_730_IDENTITIES), sorted(frozen))
+
 
 if __name__ == "__main__":
     unittest.main()
