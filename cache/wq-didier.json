@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-didier",
+    "url": "https://fr.wikiquote.org/wiki/Didier_(film)",
+    "title": "Didier — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:47:41.507757Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn903view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f3fe19f921b207ede439b273",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3fe19f921b207ede439b273/text_witness",
+      "excerpt_sha256": "f60e0416bbf5721d1bc83436c16f30195a57185559353a00fd9ee04ba7275387"
+    },
+    {
+      "candidate_id": "w2-ce0154b26a4fc09547c15264",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce0154b26a4fc09547c15264/text_witness",
+      "excerpt_sha256": "98e4874a98df596a5d703ae7089f2883b1660451d6d1cae4220dd5b6171c42ff"
+    }
+  ]
+}

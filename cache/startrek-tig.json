@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "startrek-tig",
+    "url": "https://www.startrek.com/news/four-minutes-tig-notaro-interview",
+    "title": "Four Minutes with Star Trek: Discovery’s Tig Notaro",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:46:56.038145Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn900view1",
+    "note": "Page republiée le 2 juin 2023, première publication explicitement datée du 19 janvier 2019 en L92."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-57cd563e9e25ace50358fd20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-57cd563e9e25ace50358fd20/text_witness",
+      "excerpt_sha256": "9254e839ecfd57e118d995d80ff5c20f7ecbfa70d118ee59480079690d16483b"
+    },
+    {
+      "candidate_id": "w2-4b6e434a3076d35a2544d8ad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b6e434a3076d35a2544d8ad/text_witness",
+      "excerpt_sha256": "2fbf06a49e328ba592e1585716e4f72d3756f7b712fc0676e399004d1868f99e"
+    }
+  ]
+}

@@ -5207,5 +5207,41 @@
     "processed": [
       "c6320bbbd0fe36268b2ef9fb09f6158115127da1e988be78b5c7349bc4614b78"
     ]
+  },
+  "startrek-tig": {
+    "quoted_words": 21,
+    "processed": [
+      "756db98dd76990bab4fa39091bd3e7e9b8c3b8e71360b666b44825103958ecea",
+      "4b7c993352adef04a807c8e4700d8ed0c7f17ac1f75cb8a8b7dca8372477a1f2"
+    ]
+  },
+  "rochester-strickland": {
+    "quoted_words": 24,
+    "processed": [
+      "772af23697c9ff243f519f74a0f64ef6a1a783995bfb9cddffafa4b449212d6b",
+      "21b79fab2db8df860e0e6d1e5305ae15ebca7d5e29615c94aa0ade15694043f7",
+      "71752d06f6e1bd56cc6a3bec636b44b7fb8c0842f437845da7329fd8d0b91a84"
+    ]
+  },
+  "wq-didier": {
+    "quoted_words": 23,
+    "processed": [
+      "e8f6af16ec694266e35744a47d3b997e442ca1f3d44cf214c4bfeb81090c9289",
+      "6b415e326a9601d913adbeb32393f760db7fcacef0334d065a5518dbd3207349"
+    ]
+  },
+  "bcg-henning": {
+    "quoted_words": 21,
+    "processed": [
+      "72957aa795db4b220d61119eba60e9455377689ce7d03c6f76fee470eb69d1c3",
+      "209392c275d4848d09e2e4277a68a8c40e0e3fc0b7430eec8dc155ea9a63113b"
+    ]
+  },
+  "elpais-forges2006": {
+    "quoted_words": 23,
+    "processed": [
+      "0b581dee7b0d8a6175249d1016276a150f7a681bd541668bc0823127b356befa",
+      "ad3df3b4378f5708020bdcd8af550cd6208348e5a97139207587b4bbfdc8d241"
+    ]
   }
 }

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bcg-henning",
+    "url": "https://www.comedy.co.uk/tv/an_immigrants_guide_to/interviews/henning_wehn/",
+    "title": "Henning Wehn interview — British Comedy Guide",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:48:07.645671Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn904view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-027ec80a4704d14b9896e3d8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-027ec80a4704d14b9896e3d8/text_witness",
+      "excerpt_sha256": "8c4f7681902d6ca7b59eed977a4d4051a09139ec4270b5a32fa053df1aaa56b6"
+    },
+    {
+      "candidate_id": "w2-0f8359bb5e46e67d2f26a989",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f8359bb5e46e67d2f26a989/text_witness",
+      "excerpt_sha256": "9c1ba06e93afd909affea4f47eb9e13e30e7a7c398bd0a545baf118293403f36"
+    }
+  ]
+}

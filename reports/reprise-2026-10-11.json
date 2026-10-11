@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:45:20.115539+00:00",
+  "checked_at": "2026-10-11T01:48:11.057357+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1548,
-  "new_candidates": 580,
+  "candidates": 1559,
+  "new_candidates": 591,
   "lots_added": [
     "160",
     "161",
@@ -116,17 +116,22 @@
     "267",
     "268",
     "269",
-    "270"
+    "270",
+    "271",
+    "272",
+    "273",
+    "274",
+    "275"
   ],
-  "next_lot": "271",
-  "opened_text_proofs": 1546,
-  "opened_primary_text_proofs": 763,
-  "opened_secondary_text_proofs": 783,
-  "distinct_source_urls": 710,
+  "next_lot": "276",
+  "opened_text_proofs": 1557,
+  "opened_primary_text_proofs": 769,
+  "opened_secondary_text_proofs": 788,
+  "distinct_source_urls": 715,
   "rejected_duplicates": 40,
   "new_rejected_duplicates": 4,
   "verification_levels": {
-    "opened_text_match": 1546,
+    "opened_text_match": 1557,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -340,6 +345,14 @@
       "observed": "2026-10-11",
       "retrieval_ref": "turn895view0",
       "reason": "Source reportée sans nouvelle tentative ; aucun candidat ni preuve confirmée sur cette URL.",
+      "retry_after": null
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/physics/2018/strickland/speech/",
+      "status": "403",
+      "observed": "2026-10-11",
+      "retrieval_ref": "turn900view0",
+      "reason": "Discours inaccessible ; aucune confirmation primaire acquise, pas de nouvelle tentative. Les citations de Rochester gardent le statut secondaire.",
       "retry_after": null
     }
   ],

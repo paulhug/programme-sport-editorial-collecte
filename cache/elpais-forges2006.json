@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "elpais-forges2006",
+    "url": "https://elpais.com/cultura/2006/06/05/actualidad/1149523200_1149525386.html",
+    "title": "Entrevista con Antonio Fraguas Forges — El País",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:48:09.308537Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn904view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-87ff8c68641f5552ac06e6e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-87ff8c68641f5552ac06e6e9/text_witness",
+      "excerpt_sha256": "860b2d4245c9c53eddebfaa845fa3de417f0d1a01bfc027ea54efa52228b531e"
+    },
+    {
+      "candidate_id": "w2-3cebdd36a0749d9a56aac578",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3cebdd36a0749d9a56aac578/text_witness",
+      "excerpt_sha256": "2f84cde3859637aad8c3e2aded3944d21ec4b2b4613fb5df470e1faca2c51e01"
+    }
+  ]
+}
