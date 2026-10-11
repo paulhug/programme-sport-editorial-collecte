@@ -1,0 +1,309 @@
+{
+ "date": "2026-10-12",
+ "auteur": "Grok Bot 2 (session 5)",
+ "reaudit_live": {
+  "echantillon": 40,
+  "graine": 202610125,
+  "perimetre": "lots 9012-9080, hors échantillon de la session 4",
+  "methode": "rechargement live de l'URL de preuve (révision figée ou PDF), recherche du témoin mot à mot (même normalisation que la collecte)",
+  "resultat": "40/40 retrouvées ; 34 au premier passage, 6 au second (4 s d’intervalle) : échecs transitoires sur nobelprize.org (5) et assemblee-nationale.fr (1, HTTP 503 au premier passage), pas d’erreur de témoin",
+  "detail": [
+   [
+    "w2-0748e4bc6255b1c7ffe68109",
+    "9013",
+    "https://www.nobelprize.org/prizes/medicine/1972/edelman/speech/",
+    "OK (2e essai)"
+   ],
+   [
+    "w2-fb353fefde08edf8a50e0359",
+    "9029",
+    "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A2%D0%BE%D1%80%D0%BE%D0%B2%D0%B0%D1%82%D0%BE%D1%81%D1%82%D1%8C%20%E2%80%94%20%D0%A1%D0%BA%D1%83%D0%BF%D0%BE%D1%81%D1%82%D1%8C&oldid=2239290",
+    "OK"
+   ],
+   [
+    "w2-a51b2764c1890def4be6fa6a",
+    "9041",
+    "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20144&oldid=6155266",
+    "OK"
+   ],
+   [
+    "w2-cddeb8ecf67b33cc29bf7065",
+    "9066",
+    "https://zh.wikisource.org/w/index.php?title=%E7%AB%AF%E5%8D%88%E7%AF%80&oldid=2673910",
+    "OK"
+   ],
+   [
+    "w2-7f5ee44bb113edf10d6232ea",
+    "9048",
+    "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/VI&oldid=3821358",
+    "OK"
+   ],
+   [
+    "w2-6ec301cc26391b00d981fa97",
+    "9013",
+    "https://www.nobelprize.org/prizes/physics/2004/gross/speech/",
+    "OK (2e essai)"
+   ],
+   [
+    "w2-a07633a1e1dc55854f17bf14",
+    "9021",
+    "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%AF%D0%B7%D1%8B%D0%BA%20%E2%80%94%20%D0%A0%D0%B5%D1%87%D1%8C&oldid=2239298",
+    "OK"
+   ],
+   [
+    "w2-d24631d40b873ccdf9bacd29",
+    "9015",
+    "https://vangoghletters.org/vg/letters/let863/letter.html",
+    "OK"
+   ],
+   [
+    "w2-1d120985d285c79db2670247",
+    "9077",
+    "https://ru.wikisource.org/w/index.php?title=%D0%94%D0%B0%D0%BC%D0%B0%20%D1%81%20%D1%81%D0%BE%D0%B1%D0%B0%D1%87%D0%BA%D0%BE%D0%B9%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5736015",
+    "OK"
+   ],
+   [
+    "w2-3e50e2656134b7845652db4c",
+    "9070",
+    "https://pl.wikisource.org/w/index.php?title=Bajki%20i%20przypowie%C5%9Bci%20%281856%29/Jagni%C4%99%20i%20wilki&oldid=3247647",
+    "OK"
+   ],
+   [
+    "w2-a8ef4557eb315de08f3d061a",
+    "9014",
+    "https://www.nobelprize.org/prizes/peace/1993/mandela/lecture/",
+    "OK"
+   ],
+   [
+    "w2-a3b35447ce2f67893611887c",
+    "9021",
+    "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A3%D1%87%D0%B5%D0%BD%D1%8C%D0%B5%20%E2%80%94%20%D0%9D%D0%B0%D1%83%D0%BA%D0%B0&oldid=3905927",
+    "OK"
+   ],
+   [
+    "w2-f716a9558853ea4543e62861",
+    "9068",
+    "https://fr.wikisource.org/w/index.php?title=La%20Science%20et%20l%E2%80%99Hypoth%C3%A8se/Chapitre%209&oldid=4689450",
+    "OK"
+   ],
+   [
+    "w2-ea9c136599600ebce60149d1",
+    "9054",
+    "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%209&oldid=3720694",
+    "OK"
+   ],
+   [
+    "w2-816e9be8341979cade68933a",
+    "9019",
+    "https://www.nobelprize.org/prizes/economic-sciences/2017/thaler/speech/",
+    "OK (2e essai)"
+   ],
+   [
+    "w2-3b675ec312b6e50ad6e975fd",
+    "9015",
+    "https://vangoghletters.org/vg/letters/let193/letter.html",
+    "OK"
+   ],
+   [
+    "w2-5510a4afae06d524aa320eb6",
+    "9028",
+    "https://www.nobelprize.org/prizes/literature/2015/alexievich/25414-svetlana-aleksievitch-nobel-lecture-in-russian/",
+    "OK (2e essai)"
+   ],
+   [
+    "w2-757a3bba480144d5eea85502",
+    "9023",
+    "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Stycze%C5%84&oldid=2856999",
+    "OK"
+   ],
+   [
+    "w2-0631bdf278a09c13b56d7b89",
+    "9019",
+    "https://www.elysee.fr/jacques-chirac/1995/07/16/allocution-de-m-jacques-chirac-president-de-la-republique-sur-la-responsabilite-de-letat-francais-dans-la-deportation-des-juifs-durant-la-deuxieme-guerre-mondiale-et-sur-les-valeurs-de-liberte-de-justice-et-de-tolerance-qui-fondent-lidentite-franca",
+    "OK"
+   ],
+   [
+    "w2-7525a98f7fe942d8d39a6388",
+    "9027",
+    "https://www.darwinproject.ac.uk/letter/DCP-LETT-13754.xml",
+    "OK"
+   ],
+   [
+    "w2-6c13bc967ae95453aa680149",
+    "9024",
+    "https://www.sonyclassics.com/assets/screenplays/imstillhere/imstillhere-screenplay.pdf",
+    "OK"
+   ],
+   [
+    "w2-a6998eb11e0a34ef2f492794",
+    "9024",
+    "https://deadline.com/wp-content/uploads/2023/01/Triangle-Of-Sadness-Read-The-Screenplay.pdf",
+    "OK"
+   ],
+   [
+    "w2-32f3e863d34922b02e5e4229",
+    "9028",
+    "https://www.nobelprize.org/prizes/literature/1988/mahfouz/lecture/",
+    "OK (2e essai)"
+   ],
+   [
+    "w2-e21ddcfd866342748d0524ab",
+    "9040",
+    "https://es.wikisource.org/w/index.php?title=Or%C3%A1culo%20manual%20y%20arte%20de%20prudencia/Aforismos%20%28201-225%29&oldid=1285980",
+    "OK"
+   ],
+   [
+    "w2-1dd18c13ed16b5a2683d8dc2",
+    "9078",
+    "https://www.sonyclassics.com/assets/screenplays/theson/theson-screenplay.pdf",
+    "OK"
+   ],
+   [
+    "w2-21bc5930fa5868c7b98e5ee7",
+    "9026",
+    "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Libert%C3%A0%2C%20servit%C3%B9&oldid=3749528",
+    "OK"
+   ],
+   [
+    "w2-3e6e2b1cf2dcaf1b544ac63f",
+    "9022",
+    "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20espagnols&oldid=10819205",
+    "OK"
+   ],
+   [
+    "w2-75bb0182e8e34ddea3a4b31d",
+    "9027",
+    "https://pl.wikisource.org/w/index.php?title=Przys%C5%82owia%20i%20zwyczaje%20gospodarskie/Czerwiec&oldid=2857012",
+    "OK"
+   ],
+   [
+    "w2-c15a5bc5788261470a7929a2",
+    "9041",
+    "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2056&oldid=9312408",
+    "OK"
+   ],
+   [
+    "w2-7880dabb5eacbef446958568",
+    "9073",
+    "https://ru.wikisource.org/w/index.php?title=%D0%93%D0%BB%D1%83%D0%BF%D1%8B%D0%B9%20%D1%84%D1%80%D0%B0%D0%BD%D1%86%D1%83%D0%B7%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5321041",
+    "OK"
+   ],
+   [
+    "w2-fddeda5d4f5c17aaf0b72d27",
+    "9052",
+    "https://es.wikisource.org/w/index.php?title=El%20castellano%20viejo&oldid=1393275",
+    "OK"
+   ],
+   [
+    "w2-ac7ec22394199b8cf4a20def",
+    "9021",
+    "https://www.gutenberg.org/cache/epub/51631/pg51631.txt",
+    "OK"
+   ],
+   [
+    "w2-b632c2f821de433181a73fc3",
+    "9017",
+    "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/dominique-arago-16-mai-1840",
+    "OK (2e essai)"
+   ],
+   [
+    "w2-2d3310295850ef305af84582",
+    "9066",
+    "https://zh.wikisource.org/w/index.php?title=%E9%A2%A8%E6%B3%A2&oldid=2629202",
+    "OK"
+   ],
+   [
+    "w2-9caa8de1b47392e6dca2b4fb",
+    "9012",
+    "https://www.nobelprize.org/prizes/literature/2022/ernaux/speech/",
+    "OK"
+   ],
+   [
+    "w2-130681e303c51a46ab090301",
+    "9046",
+    "https://www.bbc.co.uk/writers/documents/bodyguard-s1-ep4-jed-mercurio.pdf",
+    "OK"
+   ],
+   [
+    "w2-abaf4321d1f63b71cda6baa9",
+    "9046",
+    "https://www.bbc.co.uk/writers/documents/the-night-manager-ep4-final.pdf",
+    "OK"
+   ],
+   [
+    "w2-314dfd70fd1921e90d9514db",
+    "9012",
+    "https://fr.wikisource.org/w/index.php?oldid=14242508",
+    "OK"
+   ],
+   [
+    "w2-f0437d36e96a2cac863b08a8",
+    "9030",
+    "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9F%D1%80%D0%B8%D1%87%D1%83%D0%B4%D0%B0&oldid=2239236",
+    "OK"
+   ],
+   [
+    "w2-4b91f847d0ff3e06edbcdb4e",
+    "9036",
+    "https://www.nobelprize.org/prizes/literature/1990/paz/25350-octavio-paz-nobel-lecture-1990/",
+    "OK"
+   ]
+  ]
+ },
+ "controle_fac_simile": {
+  "fiches_controlees": 8,
+  "conformes": 8,
+  "methode": "image de la page DjVu « Ignacy Krasicki-Bajki i przypowieści.djvu » (Wikimedia Commons, pages 14, 19, 21, 61) lue visuellement et comparée au témoin",
+  "detail": [
+   {
+    "oeuvre": "Krasicki, « Księgi »",
+    "page": "djvu p. 19",
+    "lot": "9074",
+    "resultat": "conforme"
+   },
+   {
+    "oeuvre": "Krasicki, « Hipokryt »",
+    "page": "djvu p. 19",
+    "lot": "9074",
+    "resultat": "conforme"
+   },
+   {
+    "oeuvre": "Krasicki, « Małżeństwo »",
+    "page": "djvu p. 14",
+    "lot": "9074",
+    "resultat": "conforme"
+   },
+   {
+    "oeuvre": "Krasicki, « Lis i wilk »",
+    "page": "djvu p. 21",
+    "lot": "9074",
+    "resultat": "conforme"
+   },
+   {
+    "oeuvre": "Krasicki, « Wino i woda »",
+    "page": "djvu p. 21",
+    "lot": "9074",
+    "resultat": "conforme"
+   },
+   {
+    "oeuvre": "Krasicki, « Kruk i lis »",
+    "page": "djvu p. 61",
+    "lot": "9074",
+    "resultat": "conforme (y compris la coquille d’imprimerie « Jch » hors témoin)"
+   },
+   {
+    "oeuvre": "Krasicki, « Pan i pies »",
+    "page": "djvu p. 21",
+    "lot": "9070",
+    "resultat": "conforme"
+   },
+   {
+    "oeuvre": "Krasicki, « Wół minister »",
+    "page": "djvu p. 21",
+    "lot": "9070",
+    "resultat": "conforme"
+   }
+  ],
+  "portee": "Les 8 fiches peuvent être décrites comme « transcription vérifiée contre le fac-similé de l’édition de 1856 ». Les autres fiches gardent le niveau « fac-similé non contrôlé »."
+ }
+}
