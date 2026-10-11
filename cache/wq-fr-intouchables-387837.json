@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-intouchables-387837",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=387837",
+    "title": "Intouchables",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:57:10Z",
+    "revision": "oldid 387837",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 13,
+    "retrieval_ref": "grok-classic-2026-10-11-lot752-fr-films"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c71d90d0a340b7d0b39bdeab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c71d90d0a340b7d0b39bdeab/text_witness",
+      "excerpt_sha256": "727872ac1ac988fb451c86656690a160208822d7dc2988db84afc11f1caa2582"
+    },
+    {
+      "candidate_id": "w2-281ca24430c0296fedf85819",
+      "excerpt_pointer": "data/candidates.jsonl#w2-281ca24430c0296fedf85819/text_witness",
+      "excerpt_sha256": "bcd77a3bfc72e9fe30952b2cedaaabfe339e2a77b8502d5b6653ab854d8c78f2"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-visiteurs-385111",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=385111",
+    "title": "Les Visiteurs",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T13:57:10Z",
+    "revision": "oldid 385111",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le film n’a pas été visionné. Extrait bref, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 22,
+    "retrieval_ref": "grok-classic-2026-10-11-lot752-fr-films"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6496890b6b2524e2f3c45f23",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6496890b6b2524e2f3c45f23/text_witness",
+      "excerpt_sha256": "de062cf159a1dd479e3217646c18297da78a942283a7a19cbb89a6b4dbe0e3df"
+    },
+    {
+      "candidate_id": "w2-b4b7b7009f4837276d9d2ad2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4b7b7009f4837276d9d2ad2/text_witness",
+      "excerpt_sha256": "db65da0437b327a2a7934e52efadae21408074947a21833302c95eb371c895dd"
+    }
+  ]
+}
