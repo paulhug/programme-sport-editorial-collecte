@@ -147,6 +147,9 @@ Lot 787 : plafond de *The Social Network* (`oldid` 3931641) porté de 25 à 48 m
 
 Lot 788 : *Easy A*, 2 citations, 24 mots, 0 rejet. Nina : « Perhaps you should embroider a red "A" on your wardrobe, you abominable tramp. » Marianne : « There's a higher power that will judge you for your indecency. » Bert V. Royal. Non reprises : la réplique d'Olive sur la garde-robe est coupée par des italiques ; « You've made your bed… » fait 13 mots et ne tient plus avec le « A » rouge. Traductions de travail. `verify` : 3 168. Tests : 18, OK. Prochain lot : 789.
 
+Lot 789 : *John Wick*, 2 citations, 24 mots, 0 rejet. Derek Kolstad. John : « People keep asking if I'm back and I haven't really had an answer. But now, yeah, I'm thinkin' I'm back. » La page écrit « thinkin' », pas « thinking ». Viggo : « Be seeing you, John. » Non reprises : le crayon est coupé par des italiques ; « killed his dog » fait 14 mots et ne tient plus. Traductions de travail. `verify` : 3 170. Tests : 18, OK. Prochain lot : 790.
+
+
 
 
 

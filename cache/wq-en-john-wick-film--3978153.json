@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-john-wick-film--3978153",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3978153",
+    "title": "John Wick (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:35:00Z",
+    "revision": "oldid 3978153",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot789"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ccc37ea385450d2d785ccc1f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ccc37ea385450d2d785ccc1f/text_witness",
+      "excerpt_sha256": "6b85d2bc8941634074a20f80b019a2015431ca6b441102e57b178d88f1b0bedd"
+    },
+    {
+      "candidate_id": "w2-a597d12d9c0a0c886222689e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a597d12d9c0a0c886222689e/text_witness",
+      "excerpt_sha256": "f7262e29ac98c1d9050a03a320604dfb204bd1c21d61cc8d9fdceb20a8b482e7"
+    }
+  ]
+}
