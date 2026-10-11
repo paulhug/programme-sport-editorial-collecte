@@ -1,0 +1,22 @@
+[
+ {
+  "id": "w2-f38768e6641f1aec1cf74844",
+  "lot": "9009",
+  "grade_before": "A",
+  "grade_after": "A",
+  "witness_before": "ru.wikisource oldid 3986257 (éd. 1911)",
+  "corroboration": "https://ru.wikisource.org/w/index.php?title=%D0%93%D0%BE%D1%80%D0%B5_%D0%BE%D1%82_%D1%83%D0%BC%D0%B0_(%D0%93%D1%80%D0%B8%D0%B1%D0%BE%D0%B5%D0%B4%D0%BE%D0%B2)/%D0%92%D0%B5%D1%80%D1%81%D0%B8%D1%8F_2&oldid=5657836",
+  "check": "« Счастливые часов не наблюдают. » retrouvé à l’identique, réplique de Sofia (София), acte I, dans « Горе от ума (Грибоедов)/Версия 2 » (oldid 5657836), consulté le 12/10/2026.",
+  "decision": "Le HANDOFF (checkpoint 6) présentait cette fiche comme « phase 1, note C » : c’est inexact. Elle appartient au lot 9009 (phase 2) et était déjà classée A sur une autre transcription Wikisource. Aucun reclassement nécessaire ; corroboration par un second témoin documentée ici. Texte, personnage et note inchangés."
+ },
+ {
+  "id": "w2-e1f6cd35230a752004dd515b",
+  "lot": "9011",
+  "grade_before": "A",
+  "grade_after": "A",
+  "witness_before": "ru.wikisource oldid 1265229 (éd. 1911)",
+  "corroboration": "même page Версия 2, oldid 5657836",
+  "check": "« Служить бы рад, прислуживаться тошно. » retrouvé à l’identique, réplique de Tchatski (Чацкий), acte II, consulté le 12/10/2026.",
+  "decision": "Même constat : fiche du lot 9011 (phase 2) déjà classée A, et non C de phase 1. Corroboration documentée, fiche inchangée."
+ }
+]

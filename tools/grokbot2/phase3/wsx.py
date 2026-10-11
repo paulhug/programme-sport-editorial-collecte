@@ -14,5 +14,5 @@ if __name__=="__main__":
         raw=re.sub(r"<(script|style)[^>]*>.*?</\1>"," ",raw,flags=re.S)
         raw=re.sub(r"</(p|div|li|dd|h\d)>|<br\s*/?>","\n",raw)
         t=html.unescape(re.sub(r"<[^>]+>","",raw)); t="\n".join(" ".join(l.split()) for l in t.split("\n") if l.strip())
-        fn="wsx/"+re.sub(r"\W+","_",lang+"_"+T)[:80]+".txt"; os.makedirs("wsx",exist_ok=True); open(fn,"w").write(f"{T}\t{r}\n"+t)
+        import hashlib; fn="wsx/"+re.sub(r"\W+","_",lang+"_"+T)[:70]+"_"+hashlib.md5(T.encode()).hexdigest()[:6]+".txt"; os.makedirs("wsx",exist_ok=True); open(fn,"w").write(f"{T}\t{r}\n"+t)
         print(fn,r,len(t))
