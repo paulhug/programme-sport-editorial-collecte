@@ -1,0 +1,327 @@
+{
+ "date": "2026-10-12",
+ "auteur": "Grok Bot 2",
+ "reaudit_live": {
+  "echantillon": 45,
+  "graine": 20261012,
+  "perimetre": "lots 9012-9063",
+  "methode": "rechargement live de l'URL de preuve (révision figée), recherche du témoin mot à mot ; PDF : téléchargement live + pdftotext",
+  "resultat": "45/45 retrouvées (37 pages HTML du premier coup, 7 PDF BBC après extraction, 1 faux négatif du script — Kong Yiji, balises HTML insérant un espace dans le texte chinois — confirmé présent au second contrôle)",
+  "detail": [
+   [
+    "w2-fb2436dad1b009ad17bdfcd2",
+    "9042",
+    "https://fr.wikisource.org/w/index.php?title=Lettres%20de%20Madame%20de%20S%C3%A9vign%C3%A9/%C3%89dition%20Monmerqu%C3%A9/Volume%207/Texte%20entier&oldid=15538608",
+    "OK"
+   ],
+   [
+    "w2-3e9631c56ebc66f151de0bef",
+    "9012",
+    "https://www.nobelprize.org/prizes/literature/1991/gordimer/speech/",
+    "OK"
+   ],
+   [
+    "w2-e11d7b70eb94d978a84a02e2",
+    "9015",
+    "https://vangoghletters.org/vg/letters/let537/letter.html",
+    "OK"
+   ],
+   [
+    "w2-f0d3c04a85c4673791420994",
+    "9012",
+    "https://www.nobelprize.org/prizes/literature/1954/hemingway/speech/",
+    "OK"
+   ],
+   [
+    "w2-16b9b8cc74c47cb6fe37815e",
+    "9014",
+    "https://www.nobelprize.org/prizes/peace/2007/gore/lecture/",
+    "OK"
+   ],
+   [
+    "w2-677e74e91b8771ef63966516",
+    "9062",
+    "https://en.wikisource.org/w/index.php?title=Journal%20of%20researches%20into%20the%20natural%20history%20and%20geology%20of%20the%20countries%20visited%20during%20the%20voyage%20of%20H.M.S.%20Beagle%20round%20the%20world/Chapter%2019&oldid=9108863",
+    "OK"
+   ],
+   [
+    "w2-ed501ae1391fceda6d2c7d19",
+    "9056",
+    "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXXIII&oldid=296708",
+    "OK"
+   ],
+   [
+    "w2-75bb1c3a7eae18613d597061",
+    "9016",
+    "https://www.bbc.co.uk/writers/documents/years-and-years-ep1.pdf",
+    "OK (PDF live, pdftotext)"
+   ],
+   [
+    "w2-244afdc698579b4305318b06",
+    "9025",
+    "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%A1%D0%BE%D0%BD&oldid=2239271",
+    "OK"
+   ],
+   [
+    "w2-ed6e6e12e4d93cd236589bca",
+    "9041",
+    "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%20100&oldid=9546626",
+    "OK"
+   ],
+   [
+    "w2-66de25769ea490b20ed6d492",
+    "9015",
+    "https://vangoghletters.org/vg/letters/let400/letter.html",
+    "OK"
+   ],
+   [
+    "w2-20cbdd191225ef230f68d872",
+    "9022",
+    "https://fr.wikisource.org/w/index.php?title=Quelque%20six%20mille%20proverbes/Proverbes%20juifs&oldid=10819197",
+    "OK"
+   ],
+   [
+    "w2-8d5ca0f560000b7c32aaf550",
+    "9026",
+    "https://www.nobelprize.org/prizes/literature/2014/modiano/25249-conference-nobel/",
+    "OK"
+   ],
+   [
+    "w2-e33782dc1b1ecbea3a8ed3b0",
+    "9061",
+    "https://fr.wikisource.org/w/index.php?title=Discours%20%C3%A0%20l%E2%80%99Assembl%C3%A9e%20l%C3%A9gislative%201849-1851%20LA%20LIBERT%C3%89%20DE%20L%27ENSEIGNEMENT&oldid=16088950",
+    "OK"
+   ],
+   [
+    "w2-9eb4ec791b3204e41f929deb",
+    "9062",
+    "https://en.wikisource.org/w/index.php?title=Journal%20of%20researches%20into%20the%20natural%20history%20and%20geology%20of%20the%20countries%20visited%20during%20the%20voyage%20of%20H.M.S.%20Beagle%20round%20the%20world/Chapter%207&oldid=7464211",
+    "OK"
+   ],
+   [
+    "w2-c42a269c03d90f6ee5c6ac0d",
+    "9026",
+    "https://www.nobelprize.org/prizes/literature/2006/pamuk/25307-orhan-pamuk-nobel-konusmasi/",
+    "OK"
+   ],
+   [
+    "w2-10299c59f9027fefe2956be0",
+    "9016",
+    "https://www.bbc.co.uk/writers/documents/sherlock-s1-ep3-the-great-game-final-shooting-script.pdf",
+    "OK (PDF live, pdftotext)"
+   ],
+   [
+    "w2-fcc6cbfaee59383717ca4b6f",
+    "9058",
+    "https://zh.wikisource.org/w/index.php?title=%E5%AD%94%E4%B9%99%E5%B7%B1&oldid=2605389",
+    "OK (recontrôle sans insertion d’espaces aux balises : présent)"
+   ],
+   [
+    "w2-523e9a332e63a8245fe709ea",
+    "9032",
+    "https://zh.wikisource.org/w/index.php?title=%E8%AB%96%E8%AA%9E/%E9%87%8C%E4%BB%81%E7%AC%AC%E5%9B%9B&oldid=2177314",
+    "OK"
+   ],
+   [
+    "w2-71433df27a1dc08af0422a50",
+    "9045",
+    "https://www.bbc.co.uk/writers/documents/people-just-do-nothing-s1-ep3-steve-stamp-allan-mustafa.pdf",
+    "OK (PDF live, pdftotext)"
+   ],
+   [
+    "w2-1a4f24b3ec77b033f6f155e8",
+    "9019",
+    "https://www.elysee.fr/emmanuel-macron/2018/07/01/hommage-solennel-de-la-nation-simone-veil-pantheon",
+    "OK"
+   ],
+   [
+    "w2-82a17c09e7cd239da4840a6b",
+    "9057",
+    "https://de.wikisource.org/w/index.php?title=Pro%20domo%20et%20mundo%20%28Fackel%20333%29&oldid=4774566",
+    "OK"
+   ],
+   [
+    "w2-3da8caaa1f4dcb515b624ceb",
+    "9020",
+    "https://www.nobelprize.org/prizes/chemistry/1967/eigen/speech/",
+    "OK"
+   ],
+   [
+    "w2-8d817e4b9ef59757d9597782",
+    "9017",
+    "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/general-de-gaulle-1er-juin-1958",
+    "OK"
+   ],
+   [
+    "w2-078f113fb8c766dd2c84625e",
+    "9035",
+    "https://la.wikisource.org/w/index.php?title=Epigrammata%20%28Martialis%29/Liber%20II&oldid=270245",
+    "OK"
+   ],
+   [
+    "w2-5b1a28b915614e0d8826c4ac",
+    "9029",
+    "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%9D%D0%B5%D0%BF%D1%80%D0%B0%D0%B2%D0%B4%D0%B0%20%E2%80%94%20%D0%9B%D0%BE%D0%B6%D1%8C&oldid=2239202",
+    "OK"
+   ],
+   [
+    "w2-3a7c4bf02060840184edde61",
+    "9046",
+    "https://www.bbc.co.uk/writers/documents/normal-people-ep3-goldenrod-revisions-10.07.19.pdf",
+    "OK (PDF live, pdftotext)"
+   ],
+   [
+    "w2-e3e8aba0307d531246f330a0",
+    "9016",
+    "https://www.bbc.co.uk/writers/documents/ashes-to-ashes-s1-ep1-matthew-graham.pdf",
+    "OK (PDF live, pdftotext)"
+   ],
+   [
+    "w2-ae51104c9c24b0f9f77aa41d",
+    "9030",
+    "https://www.nobelprize.org/prizes/literature/2021/gurnah/lecture/",
+    "OK"
+   ],
+   [
+    "w2-49e30889b819e8ba5af766b2",
+    "9018",
+    "https://www.bbc.co.uk/writers/documents/happy-valley-s1-ep3-sally-wainwright.pdf",
+    "OK (PDF live, pdftotext)"
+   ],
+   [
+    "w2-106f8c2f7df2c6a87d479de2",
+    "9017",
+    "https://www2.assemblee-nationale.fr/decouvrir-l-assemblee/histoire/grands-discours-parlementaires/pierre-henri-teitgen-11-avril-1952",
+    "OK"
+   ],
+   [
+    "w2-482aca6163a6fa0af99fbbd3",
+    "9041",
+    "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2059&oldid=9312458",
+    "OK"
+   ],
+   [
+    "w2-8447f53613ca8338ff8d4b0f",
+    "9047",
+    "https://fr.wikisource.org/w/index.php?title=Lettres%20persanes/Lettre%2022&oldid=12303012",
+    "OK"
+   ],
+   [
+    "w2-ff6fd3809f85b36f8bcca922",
+    "9058",
+    "https://ro.wikisource.org/w/index.php?title=Un%20pedagog%20de%20%C8%99coal%C4%83%20nou%C4%83&oldid=141859",
+    "OK"
+   ],
+   [
+    "w2-6f772d1c1d1ae376e95048d0",
+    "9034",
+    "https://it.wikisource.org/w/index.php?title=Il%20Principe/Capitolo%20XVIII&oldid=3702267",
+    "OK"
+   ],
+   [
+    "w2-ff38be033276cebadbbc4655",
+    "9016",
+    "https://www.bbc.co.uk/writers/documents/an-education-nick-hornby.pdf",
+    "OK (PDF live, pdftotext)"
+   ],
+   [
+    "w2-559b3ff6bd14efd5be576858",
+    "9030",
+    "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%93%D0%BE%D1%80%D0%B5%20%E2%80%94%20%D0%91%D0%B5%D0%B4%D0%B0&oldid=2239103",
+    "OK"
+   ],
+   [
+    "w2-d7ddc69894ae798b38b03aa5",
+    "9014",
+    "https://www.nobelprize.org/prizes/peace/1975/sakharov/lecture/",
+    "OK"
+   ],
+   [
+    "w2-828ef969fd9ae9f945c8f249",
+    "9012",
+    "https://www.nobelprize.org/prizes/literature/1978/singer/speech/",
+    "OK"
+   ],
+   [
+    "w2-57b77e7221eb8d0c992aca37",
+    "9020",
+    "https://www.nobelprize.org/prizes/chemistry/1956/semenov/speech/",
+    "OK"
+   ],
+   [
+    "w2-77cced317e383ebfc0ed690a",
+    "9042",
+    "https://fr.wikisource.org/w/index.php?title=Lettres%20de%20Madame%20de%20S%C3%A9vign%C3%A9/%C3%89dition%20Monmerqu%C3%A9/Volume%205/Texte%20entier&oldid=15538601",
+    "OK"
+   ],
+   [
+    "w2-610bbf5c712b3bd2c121e5a7",
+    "9033",
+    "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/F&oldid=3742376",
+    "OK"
+   ],
+   [
+    "w2-3e521a4116e95b0a6aa43529",
+    "9055",
+    "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/IV&oldid=545857",
+    "OK"
+   ],
+   [
+    "w2-1fed7990d66b9e600a333f47",
+    "9021",
+    "https://ru.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%86%D1%8B%20%D1%80%D1%83%D1%81%D1%81%D0%BA%D0%BE%D0%B3%D0%BE%20%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%B0%20%28%D0%94%D0%B0%D0%BB%D1%8C%29/%D0%AF%D0%B7%D1%8B%D0%BA%20%E2%80%94%20%D0%A0%D0%B5%D1%87%D1%8C&oldid=2239298",
+    "OK"
+   ],
+   [
+    "w2-5e2ef740803d4f684f401e87",
+    "9043",
+    "https://en.wikisource.org/w/index.php?title=Life%20and%20Works%20of%20Abraham%20Lincoln/Volume%204/A%20House%20Divided%20Against%20Itself%20Cannot%20Stand&oldid=15444262",
+    "OK"
+   ]
+  ]
+ },
+ "controle_fac_simile": {
+  "fiches_controlees": 8,
+  "conformes": 8,
+  "methode": "image de la page DjVu (Wikimedia Commons) lue visuellement par Grok Bot 2 et comparée au témoin",
+  "portee": "Échantillon minime ; le niveau des autres fiches reste « transcription consultée, fac-similé non contrôlé ».",
+  "detail": [
+   {
+    "oeuvre": "Machado de Assis, Brás Cubas, chap. XXXVI",
+    "fac_simile": "Memórias Pósthumas de Braz Cubas.djvu, page 125 (p. 121 imprimée, éd. 1881)",
+    "temoin": "Em verdade vos digo que toda a sabedoria humana não vale um par de botas curtas.",
+    "resultat": "conforme mot pour mot (lot 9065)"
+   },
+   {
+    "oeuvre": "Machado de Assis, Brás Cubas, chap. V",
+    "fac_simile": "djvu page 25 (p. 21 imprimée)",
+    "temoin": "Assim corre a sorte dos homens. / Tinha então 54 annos, era uma ruina, uma imponente ruina.",
+    "resultat": "2 fiches conformes (lot 9055)"
+   },
+   {
+    "oeuvre": "Krasicki, « Malarze »",
+    "fac_simile": "Ignacy Krasicki-Bajki i przypowieści.djvu, p. 75 (éd. 1856)",
+    "temoin": "Piotr malował podobne, Jan piękniejsze twarze.",
+    "resultat": "conforme (lot 9063)"
+   },
+   {
+    "oeuvre": "Krasicki, « Komar i mucha », « Słowik i szczygieł »",
+    "fac_simile": "même djvu, p. 17",
+    "temoin": "Gdy to mówił, wpadł w świecę i w ogniu się spalił. / A ja tego, rzekł słowik, który mnie osądził.",
+    "resultat": "2 fiches conformes (lot 9063)"
+   },
+   {
+    "oeuvre": "Collodi, Pinocchio, chap. 1",
+    "fac_simile": "Le avventure di Pinocchio.djvu, page 9 (éd. 1883)",
+    "temoin": "C’era una volta un pezzo di legno.",
+    "resultat": "conforme (lot 9051)"
+   },
+   {
+    "oeuvre": "Darwin, The Descent of Man, chap. XXI",
+    "fac_simile": "Descent of Man 1875.djvu, page 635 (p. 619 imprimée)",
+    "temoin": "Man may be excused for feeling some pride at having risen, …",
+    "resultat": "conforme ; fiche nouvelle (lot 9069). ANOMALIE relevée : la transcription validée porte « indedible » là où le fac-similé imprime « indelible » (phrase voisine, non retenue)."
+   }
+  ]
+ }
+}

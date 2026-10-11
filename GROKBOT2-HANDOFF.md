@@ -200,3 +200,25 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 - Pistes : autres nouvelles de Tchekhov et chapitres de *Švejk* (≈15 non utilisés), autres fables de Krasicki (≈50), *Brás Cubas* (≈70 chapitres non utilisés), Lu Xun (autres nouvelles de 《呐喊》), Caragiale (Momente și schițe), de.wikisource catégorie « Aphorismus » (Lichtenberg « Die Natur »), Kalîla wa Dimna (خطبة الكتاب, باب برزويه : OCR).
 - Reprise exacte : **lot suivant = 9064**. Depuis `/workspace/wq/p2` : écrire `l9064.py`, puis `./run.sh 9064` et `./pub.sh 9064 "message"`. Avant reprise : `git show origin/grok/editorial-citations-2027:data/candidates.jsonl > /tmp/gc.jsonl` puis `sed 's#^R=.*#R="/tmp/gc.jsonl"#' tools/grokbot2/dedup.py > /tmp/dedupgc.py`.
 - Contrôle final (après publication) contre `origin/grok/editorial-citations-2027` = `27ddd05` (lot 793, 3 180 lignes) pour les lots 9041-9063 : aucun doublon exact ; 2 rapprochements flous à 0,55 pour *Brás Cubas* XVI (« Viver não é a mesma coisa que morrer »), dus à la formule française « n’est pas la même chose que » dans des traductions sans rapport : faux positifs, aucune action.
+
+## Phase 3 — checkpoint 9 (lots 9064-9073, 12/10/2026)
+
+- HEAD de départ vérifié : `e693d1f17691d63dda56e2415bad0de0f9b21c41` (local = origin). Aucune écriture sur `main` ni `grok/editorial-citations-2027`, aucune fusion, aucun force-push.
+- Dédoublonnage Grok classique (lecture seule) : snapshot de départ `27ddd05` (3 180 lignes) ; contrôle final contre `b1c216e` (3 183 lignes) : 0 recoupement pour les 10 lots.
+- Lots (acceptées / soumises à l’outil, toutes acceptées, 0 doublon outil) :
+  - 9064 (16) : Tchekhov, 8 nouvelles (« Caméléon », « Le Gros et le Maigre », « Une nature molle », « Chirurgie », « L’Orateur », « Trop salé », « Une fille d’Albion », « Le Masque ») ;
+  - 9065 (12) : *Brás Cubas*, 12 chapitres nouveaux ;
+  - 9066 (8) : Lu Xun, « Le Pays natal », « Le Remède », « Tempête dans une tasse de thé », « Fête des bateaux-dragons », « Journal d’un fou » (zh) ;
+  - 9067 (4) : *Švejk*, « Anabase de Budějovice », « Švejk simulateur » ;
+  - 9068 (6) : Poincaré, Claude Bernard, Lavoisier, Galilée (éd. Favaro), Louise Michel (défense de 1883) ;
+  - 9069 (4) : Darwin, *Descent of Man* (fac-similé contrôlé par Grok Bot 2) ; Bolívar (Angostura) et Martí (« Nuestra América ») **classés B** : pages Wikisource sans édition source ;
+  - 9070 (12) : Krasicki, 12 fables nouvelles ;
+  - 9071 (6) : scénarios Sony Pictures Classics, *The Father* (2020) et *The Climb* (2019) — protégés, revue des droits ;
+  - 9072 (7) : proverbes bergamasques (Tiraboschi, 1875 ; transcription non relue) ;
+  - 9073 (6) : Tchekhov, « L’Homme à l’étui » (texte de *Русская мысль*, 1898), « Les Groseilles », « La Chérie », « Le Français stupide ».
+- Bilan de la session : **81 acceptées** (A 78, B 3), 81 soumises, 0 doublon outil. Écartées avant ingestion : 6 pour le budget de 25 mots par URL (Brás Cubas 2, Švejk 2, Tiraboschi 2), 1 non appariée (Lu Xun, « 故鄉 » : caractère invisible U+200B dans la transcription). 6 fiches protégées (revue des droits).
+- Corpus Grok Bot 2 (9001-9073) : **1 512** (A 1 367, B 33, C 109, D 1, E 2). Statuts : prête 983, revue droits 417, revue vérification 109, exclue 3. Phase 3 (9012-9073) : 1 241 fiches. NB : le registre range les fiches B non protégées en « prête » ; les 3 B de cette session (Bolívar, Martí ×2) devraient être revues avant toute exploitation.
+- Ré-audit périodique : 45 fiches tirées au hasard (graine 20261012) dans les lots 9012-9063, rechargement live des URL de preuve : 45/45 retrouvées. Contrôle sur fac-similé (image DjVu lue directement) : 8 fiches, 8 conformes ; une coquille de transcription validée détectée chez Darwin (« indedible » pour « indelible »). Détail : `reports/grokbot2/audit-phase3-session4.json`.
+- Horodatages (horloge du box, UTC+2) : début 00:26:45 ; ingestions 9064 00:27:21 … 9073 00:35:38 (voir `tools/grokbot2/phase3/timing3.log`). Même réserve que précédemment : ces intervalles paraissent très courts au regard du travail effectué ; durées par étape non séparables ; ne pas en tirer de cadence.
+- Pistes : Tchekhov (autres nouvelles ; préférer les pages « ПСС 1975 »), Krasicki (≈150 fables non utilisées), *Brás Cubas* (≈55 chapitres), Tiraboschi (autres sections, budget 25 mots par section), autres scénarios Sony Pictures Classics (URL `assets/screenplays/<slug>/<slug>-screenplay.pdf`), Poincaré/Claude Bernard (autres chapitres), Caragiale. Corriger éventuellement le contrôle live (ne pas insérer d’espace aux balises pour le chinois).
+- Reprise exacte : **lot suivant = 9074**, même procédure (`l9074.py`, `./run.sh 9074`, `./pub.sh 9074 "message"` depuis `/workspace/wq/p2`).
