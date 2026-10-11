@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "malcolm-wq-203",
+    "url": "https://en.wikiquote.org/wiki/Malcolm_in_the_Middle",
+    "title": "Malcolm in the Middle — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:43:48.179498Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn718view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-800dd63aac83240d3e0d9ac1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-800dd63aac83240d3e0d9ac1/text_witness",
+      "excerpt_sha256": "4b5f3ae8ad058a2fd99332d3bc8ea36db0005630b345ffefceb7da8a5129596f"
+    },
+    {
+      "candidate_id": "w2-7f175debc2f5c040d99bb3ea",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f175debc2f5c040d99bb3ea/text_witness",
+      "excerpt_sha256": "32fc3dabe915a6640028ca2f464383d624d0b228918b109e1683c234267fee76"
+    },
+    {
+      "candidate_id": "w2-4634a01d9847b8519778c0d4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4634a01d9847b8519778c0d4/text_witness",
+      "excerpt_sha256": "4ee8949cb0f7fd8bebe646c431413dbdec20dcf36c4ea99c377add80295a7a6c"
+    }
+  ]
+}

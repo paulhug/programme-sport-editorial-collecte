@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "takahashi-lpp-201",
+    "url": "https://www.lowpolypigeons.com/blog/keita-takahashi-interview-transcript",
+    "title": "Keita Takahashi — entretien James Tocchio, mai 2025, Low Poly Pigeons",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:43:02.689706Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn714view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-42547ffbce46e5b2630d06fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-42547ffbce46e5b2630d06fa/text_witness",
+      "excerpt_sha256": "c232014633fb6468605415ae7180453a429e18c37713b575bdbebaa2739b7b70"
+    },
+    {
+      "candidate_id": "w2-053d8553ad187bed7cc22be6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-053d8553ad187bed7cc22be6/text_witness",
+      "excerpt_sha256": "6106a00e368f7fc0f8d503114e52cc021f43e49c62e715d9605ca76822549cf0"
+    },
+    {
+      "candidate_id": "w2-c817c7128dd217543f0b4a10",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c817c7128dd217543f0b4a10/text_witness",
+      "excerpt_sha256": "625d3e3b3ec1cb495181d49a64aae6ef6e9dd2c66ec5095b91e39711034de2cc"
+    }
+  ]
+}

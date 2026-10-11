@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "cooke-natgeo-205",
+    "url": "https://www.nationalgeographic.com/animals/article/what-you-think-you-know-about-animals--probably-not-true",
+    "title": "Lucy Cooke — entretien Simon Worrall, National Geographic, 26 mai 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:45:28.229558Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn725view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-86bd424b2bcb85d5d656e225",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86bd424b2bcb85d5d656e225/text_witness",
+      "excerpt_sha256": "931a3c6a6f4e92cd693e8d88dee740201800cf679c549f65f6536e5a7c827adc"
+    },
+    {
+      "candidate_id": "w2-5b3f200acafa8d32c7f39468",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b3f200acafa8d32c7f39468/text_witness",
+      "excerpt_sha256": "50b810b7a5745802aa9e3a71e3d96c74172164a4fdf7faacf48462c614ba6948"
+    }
+  ]
+}

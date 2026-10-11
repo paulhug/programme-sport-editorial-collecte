@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "srk-week-205",
+    "url": "https://www.theweek.in/news/entertainment/2025/11/01/the-week-archives-the-child-in-me-is-alive-shah-rukh-khan-in-1994-interview.html",
+    "title": "Shah Rukh Khan — entretien B. Krishnakumar, The Week, 16 janvier 1994 ; republication 2 novembre 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:45:28.229517Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn724view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8ac79564abed4b192f65eff4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ac79564abed4b192f65eff4/text_witness",
+      "excerpt_sha256": "c8f532a8f1cf2fe089fd52f628205325d4d0ba8140e4b38021a119d77bd865e3"
+    },
+    {
+      "candidate_id": "w2-dcdbefcd938de4ce474cd767",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dcdbefcd938de4ce474cd767/text_witness",
+      "excerpt_sha256": "42df53713aa96af8f64c2ac3c79c11ebf410c8b4bf56b80bbf744b61720f221e"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "akindele-sun-204",
+    "url": "https://thesun.ng/i-get-inspiration-in-the-bathroom-funke-akindele/",
+    "title": "Funke Akindele — entretien Rita Okoye, The Sun Nigeria, 14 décembre 2019",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:44:45.089608Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn721view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c2faa823c6dc7e0fc80c4db7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c2faa823c6dc7e0fc80c4db7/text_witness",
+      "excerpt_sha256": "b36bd3bf8fa33651035ec4eb848279d65e0221ce44ca3ecec264f629499a0e69"
+    },
+    {
+      "candidate_id": "w2-cd77b91e29b1ab1ccf3ecd25",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cd77b91e29b1ab1ccf3ecd25/text_witness",
+      "excerpt_sha256": "7cf1e73e861b8b58ef44c10ac0c4e5903ec61201ef254ddb479ddaf66fb4c365"
+    }
+  ]
+}

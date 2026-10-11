@@ -4186,5 +4186,95 @@
       "53ab85e4e6bf90d2ad1e539cd75d9221b2222e323d3f13bbdf6b8786151230ec",
       "c5aea93a5f3e6ef822874b802a6f966d7d3876eb7be1f1d0e656344ca31a5db4"
     ]
+  },
+  "takahashi-lpp-201": {
+    "quoted_words": 22,
+    "processed": [
+      "a7263ef984bc00734b10165e97ec541c657b2cdd653ccf5b257de8b568a253c3",
+      "c905fa265ac4db68aa9b8fe20aa996d910e872d29775338db42a18ac99781f9b",
+      "42286a2b69b24eefe54d2f774a17b1bdf693a34bac328f1dd3a536ebeb85592f"
+    ]
+  },
+  "takahashi-gd-201": {
+    "quoted_words": 21,
+    "processed": [
+      "1d00a2775e9ccc23b9f46a143a989f25b9a2a249d1f4e2bf6d9aff28f58cc61d",
+      "3c4e260cbc872bb3714d0a4e4d73e7c9a9472c5c02140cf70833030957e4f6cb",
+      "d4a947173b2aa607e4d28ed9f6d8fd6ca227bce41973699f25e8bf343544e50b"
+    ]
+  },
+  "gintama-wq-202": {
+    "quoted_words": 17,
+    "processed": [
+      "b00d217b74c699ceb44f55bdf5c6f927276f02bb622f13c5c86844673b443c1f",
+      "44be14df95bbf0d2b8867bb981a1c85b462142e9437fb6a3d33987e13deb4cc9",
+      "ce31105e2cf060da97851c83027ba99a937359174ef422ee2f677998894ad842"
+    ]
+  },
+  "gintama-nijin-202": {
+    "quoted_words": 1,
+    "processed": [
+      "c9e0c81da5e058c1aa19ba21df0fa3f84bd2b459a890a0a347a8953feb482162"
+    ]
+  },
+  "legobatman-wq-203": {
+    "quoted_words": 16,
+    "processed": [
+      "e6f30f11af218168f1d0f66f5877c57d465bd85d3b406d78709fa32dfab34ff7",
+      "e90c0c1ca3fb7c6fa13cc4f78e3308156ff1bf1b2ca02f8b333f5c3ea53adcb8",
+      "3d4f877b0d9317633ead92eb7184d5fd015a970e15a36a17d64f59861f30f88f",
+      "1124851196068445d59a9be94f53400889531cbe18766372bb1749672ea56a5b"
+    ]
+  },
+  "malcolm-wq-203": {
+    "quoted_words": 21,
+    "processed": [
+      "d31333243ba3b6c1db4aecbce3f977f9ead5fd7ec0f265e0d0936cb3a296b1fe",
+      "22483d68400969b412139d60b71782105cd523921e317259e0fb8f879a78d454",
+      "421967c6146008ab669d71e304b09c2ee1e0ba04614c014f4b2519f32e8cfd9b"
+    ]
+  },
+  "akindele-sun-204": {
+    "quoted_words": 17,
+    "processed": [
+      "201375b4ab9407e249d0c6ff0314dc04c303ed30332d966182fe34ae32bf733d",
+      "6c007136803db90a1e14581b518eb7e6ffcf2addca65f8435635a695606865fd"
+    ]
+  },
+  "shah-mint-204": {
+    "quoted_words": 23,
+    "processed": [
+      "559b9ec3a2ceb611cedb8383d6e527e44dcdfb8f0d98bbd5904dcdc2bc29acfa",
+      "563ab4894eb3bdbae9507d3052d4b13368b27da51076dd53c3460d9214ae9c85"
+    ]
+  },
+  "torres-globo-204": {
+    "quoted_words": 19,
+    "processed": [
+      "c0ee661d1e11c7693b747bccb87f7a90d0fb52c168959f9b77c902ab18c3d872",
+      "9c2271d67b6242e6143f0e9dc15509d0d3428b204d677db1df41e72f1e032624",
+      "b613a03d43f3b7042ef795498cacddf8227469919e84a38a99518a46762819f2"
+    ]
+  },
+  "srk-week-205": {
+    "quoted_words": 22,
+    "processed": [
+      "acc9e5fb6305f7ec93000ee2cf04091468025228d2357ede4bc66e64b3ad5ba5",
+      "8e70ed376fecb5ffd471d5f5fdffcea2b960a098af298128a0da56c72bb2eda7"
+    ]
+  },
+  "bacon-calq-205": {
+    "quoted_words": 22,
+    "processed": [
+      "9a077570f97c3a491f7567ef858402182c56ae2ddbd4e5a2373941da7731d9ba",
+      "094f305bdef0eb9b70c72ce505868c6f55a8ac0bc78c375ac874623cb3493458"
+    ]
+  },
+  "cooke-natgeo-205": {
+    "quoted_words": 19,
+    "processed": [
+      "fb3ecc026ebcae2623dda4551462c4869427586fd4650c31267e24f4b71bcca4",
+      "47a2870fb8b9191464d0a0075510e1cb5cae647972b7c97e3040f944cff79434"
+    ]
   }
 }

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "shah-mint-204",
+    "url": "https://www.livemint.com/Leisure/xH2FWbGIJzWzrUgLDxyecM/What-I-learnt-Naseeruddin-Shah.html",
+    "title": "Naseeruddin Shah — The Scenes We Made, extrait autorisé publié par Mint le 14 août 2015",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:44:45.089642Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn721view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e1e0642d598b7a8975e70c76",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e1e0642d598b7a8975e70c76/text_witness",
+      "excerpt_sha256": "08326fc3bc5c0c5acc54d9f00f1d4fbc0d4a1e4256ec8687437033cf80439816"
+    },
+    {
+      "candidate_id": "w2-cf78ef282557214ab718c370",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cf78ef282557214ab718c370/text_witness",
+      "excerpt_sha256": "e4912f5b3ba1920e869936e90d96e23951b88716af78c39841dd3717099c4b80"
+    }
+  ]
+}

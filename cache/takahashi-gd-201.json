@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "takahashi-gd-201",
+    "url": "https://www.gamedeveloper.com/design/interview-namco-s-keita-takahashi-on-playgrounds-haircuts-and-space-aliens",
+    "title": "Keita Takahashi — entretien Brandon Sheffield, Gamasutra/Game Developer, 25 mai 2006",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:43:02.689738Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn715view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f7351002d86eea0f6883fa38",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f7351002d86eea0f6883fa38/text_witness",
+      "excerpt_sha256": "66e4fe245927d5b71bf1ef1002cd3d9f2347fecacb40c6c551fdca27274ea8d1"
+    },
+    {
+      "candidate_id": "w2-a2c40e068f5a13bf13a04b65",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a2c40e068f5a13bf13a04b65/text_witness",
+      "excerpt_sha256": "c5a7d969850a3cd0809b02695ada6089641ae2f0c7c9144d8b5784ef708a0ce9"
+    },
+    {
+      "candidate_id": "w2-d85d4582a63b27f3858805c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d85d4582a63b27f3858805c7/text_witness",
+      "excerpt_sha256": "6cfb1d1ce17854e565c9080fd40c7d14e940fa265324c4f8b93cd78ec2e46c88"
+    }
+  ]
+}

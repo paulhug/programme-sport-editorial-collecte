@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gintama-wq-202",
+    "url": "https://en.wikiquote.org/wiki/Gin_Tama",
+    "title": "Gin Tama — Wikiquote, répliques de l’animation",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:43:46.705939Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn717view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-211950e4c74b2b712ef77c7a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-211950e4c74b2b712ef77c7a/text_witness",
+      "excerpt_sha256": "3e4b5702e0f73740ff4d7fdb79cc8a27f354b3d78fcd52374d2616b1998da578"
+    },
+    {
+      "candidate_id": "w2-1595cc3425abd57826e71a68",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1595cc3425abd57826e71a68/text_witness",
+      "excerpt_sha256": "87b73268f5c8dd87d969a6ed8cde0ce09c64f80e93f013f5877e93547196de2f"
+    },
+    {
+      "candidate_id": "w2-7110517afd076a43336b4de6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7110517afd076a43336b4de6/text_witness",
+      "excerpt_sha256": "3ad8c0f943a9cd2c6c692b3b9cb34abd0c8b5d522c0602c5b55b4f938a94c6ce"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "legobatman-wq-203",
+    "url": "https://en.wikiquote.org/wiki/The_Lego_Batman_Movie",
+    "title": "The Lego Batman Movie (2017) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:43:48.179469Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn718view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-593c6baf112c9cd0d22542c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-593c6baf112c9cd0d22542c1/text_witness",
+      "excerpt_sha256": "fec8305d6d0b1019d506c23fa17347b9f51565cf4c0eefcd21f449e19c1adb23"
+    },
+    {
+      "candidate_id": "w2-45d9471620524dcb3be7eabb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-45d9471620524dcb3be7eabb/text_witness",
+      "excerpt_sha256": "ef5647a77c01f3c4f423e7d2d465de9f8068c9a3a60ea3843c30ad03e1d39190"
+    },
+    {
+      "candidate_id": "w2-6138aa8b3bd3a62b54f7d74e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6138aa8b3bd3a62b54f7d74e/text_witness",
+      "excerpt_sha256": "e84211ecb7551baf760e4eedac3fae867f057521adfac40a6f80ba13ba2e15f2"
+    },
+    {
+      "candidate_id": "w2-472f38fc108c5c87c755ff6f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-472f38fc108c5c87c755ff6f/text_witness",
+      "excerpt_sha256": "6ff9ec696eccf435a8d7bd51467a5b879128ee6f7cc9d1aa572adcfed16d1542"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bacon-calq-205",
+    "url": "https://www.calq.gouv.qc.ca/en/actualites-et-publications/balados/episodes/josephine-bacon",
+    "title": "Joséphine Bacon et Marie-Andrée Gill — Dialogues, CALQ, rencontre de 2019",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:45:28.229548Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn725view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1293874657feef0c12b6a31a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1293874657feef0c12b6a31a/text_witness",
+      "excerpt_sha256": "24acedc9e3f17a46a14e49485cfe629e3353e7b130db0f0fe87b596e7cb216d3"
+    },
+    {
+      "candidate_id": "w2-b9a74f22633141f6fc869963",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9a74f22633141f6fc869963/text_witness",
+      "excerpt_sha256": "e51c6a1213692a600d3bdb3b75447b6adc9e53e53d2af02f48b28d32b01b9c3a"
+    }
+  ]
+}

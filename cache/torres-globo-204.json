@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "torres-globo-204",
+    "url": "https://redeglobo.globo.com/novidades/entrevistas/noticia/2010/03/entrevista-fernanda-torres-diz-que-historico-de-humor-na-tv-foi-acaso.html",
+    "title": "Fernanda Torres — entretien Rede Globo, 7 mars 2010, actualisé 10 février 2012",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:44:45.089653Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn722view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-696b0b6265e07c5160966954",
+      "excerpt_pointer": "data/candidates.jsonl#w2-696b0b6265e07c5160966954/text_witness",
+      "excerpt_sha256": "3507895d645d1a17e116498d3e6959cf0c68d4d0c9ad50c5429c9cff1d8960e8"
+    },
+    {
+      "candidate_id": "w2-f853a11fc58722cff3896f73",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f853a11fc58722cff3896f73/text_witness",
+      "excerpt_sha256": "45597242b827c2085e57964b4d618af55f7fdf02c0265bc6e8bd3f56c7e330dc"
+    },
+    {
+      "candidate_id": "w2-ffc34648b8cd5895694b01c8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffc34648b8cd5895694b01c8/text_witness",
+      "excerpt_sha256": "395c750a2f72ff2150aad0e866e3ada8677f69f6835075d3a5410e40d0d0a18a"
+    }
+  ]
+}
