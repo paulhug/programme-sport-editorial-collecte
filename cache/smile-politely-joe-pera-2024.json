@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "smile-politely-joe-pera-2024",
+    "url": "https://www.smilepolitely.com/culture/joe-pera-talks-tomatoes-tv-and-touring-ahead-of-pygmalion/",
+    "title": "Joe Pera talks tomatoes, TV, and touring ahead of PYGMALION",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:00:19.968164Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1170view0",
+    "note": "Entretien Amy Penne, 16 septembre 2024 ; édité pour longueur et clarté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e65726894b826690b0aa14d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e65726894b826690b0aa14d/text_witness",
+      "excerpt_sha256": "407689c333e158dc9cab9163d77051cb70bd0c26225448feafa1853c5149bdb4"
+    },
+    {
+      "candidate_id": "w2-a4e33243753bd2c8d96ecc98",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4e33243753bd2c8d96ecc98/text_witness",
+      "excerpt_sha256": "9e871dc3a6f1b8cf9950d26da5078204a3fb118d156d14f0593c7bc4d607d960"
+    },
+    {
+      "candidate_id": "w2-e14d3451fe49ca78ec2f0293",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e14d3451fe49ca78ec2f0293/text_witness",
+      "excerpt_sha256": "21abda1e2090884fbc15f27226b74114688cce7abfb501f8b7a953615604597b"
+    }
+  ]
+}

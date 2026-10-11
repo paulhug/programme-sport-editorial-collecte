@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "a24-slate-kroll-2022",
+    "url": "https://a24films.com/notes/2022/04/light-on-my-feet-with-jenny-slate-nick-kroll",
+    "title": "Light On My Feet with Jenny Slate & Nick Kroll",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:02:01.895373Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1178view0",
+    "note": "Transcription officielle A24 Podcast, 20 avril 2022 ; audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5299b4f871095d94dadf0891",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5299b4f871095d94dadf0891/text_witness",
+      "excerpt_sha256": "f3ab56dde956565b1f1cbbe9d9f7a96b4d8d9c0da83f179b56f207cdbd7fc244"
+    },
+    {
+      "candidate_id": "w2-d4e72a80aaaa8e3436a55c58",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4e72a80aaaa8e3436a55c58/text_witness",
+      "excerpt_sha256": "88d84d188bbcee95a41392fdf85aea94969f41fe209aa373e4dd7aa5828cf29c"
+    }
+  ]
+}

@@ -6743,5 +6743,76 @@
       "aad10cf76d15a315a6dc455df1940d2bbae708243fb5226ca77e63433c139a26",
       "e9e4c3b59fb3c65b2a94d9d51678a57ce9adc2152969abbf25e890f7807062e9"
     ]
+  },
+  "bcg-rovers-wilkinson-earl-2016": {
+    "quoted_words": 20,
+    "processed": [
+      "c99746102515694a8e3acdf858a014f3c95cefdab2627d7613600745e793c349",
+      "a899fdd201daba8de75793d9dbd26987327ae2634412840bd73f5490608fb586"
+    ]
+  },
+  "smile-politely-joe-pera-2024": {
+    "quoted_words": 20,
+    "processed": [
+      "2be880f6bb7a7cbd1df40c4e7c5fe76178e3c95c7678c21110a9862217edf690",
+      "d8c24c685748b141b5e4beb950402bf3066893a3a33cc3afd90ed2855d3bc412",
+      "c769c37931a910c998b6780a0f4719e283b8bc237467326401201d938ade3758"
+    ]
+  },
+  "timeout-bill-bailey-2013": {
+    "quoted_words": 17,
+    "processed": [
+      "6f9ded9b580b017109de1d6ae25565f927484d95898d380fbce9aaebdc0bfaa2",
+      "c16bbaef50d6454f5032926ede75920efa205dee673f245f91be9dc33dbb1db9"
+    ]
+  },
+  "playstation-wattam-nov2019": {
+    "quoted_words": 15,
+    "processed": [
+      "f60cd43e336699604cabc11536a756ec1b83069a91922811a5c2ce32cf2ad2d3",
+      "7f8d8a5ea8c24f1cda3fc3d036936e47e579e3e633d245f71cf48efa8616290e"
+    ]
+  },
+  "timeout-sam-simmons-2015": {
+    "quoted_words": 21,
+    "processed": [
+      "5662178a0984b651b198a397bebb1c18719119252fca9522e6098c4ad63c3066",
+      "145d6a34b637778229cc19d4f2432d01546e6f0e208a4cffc45d0831dc476cf9"
+    ]
+  },
+  "guardian-ramy-youssef-2020": {
+    "quoted_words": 8,
+    "processed": [
+      "bd6416ee42aed198e5c238c4bf16215dd59e1dc0e4730eaf6fde18d0b6420405"
+    ]
+  },
+  "a24-slate-kroll-2022": {
+    "quoted_words": 15,
+    "processed": [
+      "d50865ac734834fa1fca356fd34659dbcf242f4cc1e6b51d74685fb97ceec583",
+      "e4a5598a3ea3a2ca03b409ac5498e08583e52d487674de6a7fde36a54d04ba62"
+    ]
+  },
+  "lesluthiers-sali-baba-version120": {
+    "quoted_words": 17,
+    "processed": [
+      "0c8369ae64abfb4cc5d440ace1ae8260328d046f3b62575f018052598d26f750",
+      "489affc2f5f93464fb6ac7d16abf881e63707cd1a6a373abe710c9b825ef0fcf"
+    ]
+  },
+  "frwq-amelie-318592": {
+    "quoted_words": 22,
+    "processed": [
+      "2501843de56bc204036e9efd446200a8a19db124b3433281facaa735f09c431d",
+      "30ab17dcf4d5eb9a468f80b2d85f5d0fd1bf8667e4cefa78840b3d21e5cee013"
+    ]
+  },
+  "zonesons-delicatessen-6438": {
+    "quoted_words": 18,
+    "processed": [
+      "db5e84d08db23da69a3cd4023ff417932b21952e946ce46c2c4f6818d807a1d5",
+      "81b358f03aab38c8065ee9b093e7d7483ebc3aeff927a438de1b804d73f49498",
+      "5ed6b69334f5c5a79002864c2ded69c60320d89d80fdfe32f45ede37bcea44ae"
+    ]
   }
 }

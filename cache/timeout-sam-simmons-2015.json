@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "timeout-sam-simmons-2015",
+    "url": "https://www.timeout.com/london/comedy/sam-simmons-interview-2015",
+    "title": "Sam Simmons on his award-winning show, getting personal and lazy absurdism",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:01:26.173207Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1175view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e568a04183953144c146b9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e568a04183953144c146b9b/text_witness",
+      "excerpt_sha256": "fd2fd7fe07c793be7281ca45f1f5d4c346ec4333e3ecf9ca0395f6eb8ec02e71"
+    },
+    {
+      "candidate_id": "w2-0f1cbd8b58ac3d6d707089e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f1cbd8b58ac3d6d707089e8/text_witness",
+      "excerpt_sha256": "2841309dc775d0d5992f253de2821d64d6492fa1d885c667072d90c1770cd6a1"
+    }
+  ]
+}

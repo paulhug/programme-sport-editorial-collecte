@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "playstation-wattam-nov2019",
+    "url": "https://blog.playstation.com/?p=218498",
+    "title": "Wattam Out December 17, Q&A With Creator Keita Takahashi",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:01:01.054879Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1173view0",
+    "note": "Entretien distinct du Q&A de septembre 2019, qui reste reporté après échec de récupération."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b6712b66eadfe5a321bba730",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6712b66eadfe5a321bba730/text_witness",
+      "excerpt_sha256": "869a63817576936858066bab9193fd220adc6a75a6360c347890174e3d3acbf1"
+    },
+    {
+      "candidate_id": "w2-5223ce764d55afe0b077e10c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5223ce764d55afe0b077e10c/text_witness",
+      "excerpt_sha256": "79b3235fa896fefc04dfc7b5fa408e5ec503bb9bf4d0c682eadb30aca0f2c8de"
+    }
+  ]
+}

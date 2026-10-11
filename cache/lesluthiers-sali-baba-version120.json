@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "lesluthiers-sali-baba-version120",
+    "url": "https://lesluthiers.org/verversion.php?ID=120",
+    "title": "Así hablaba Sali Baba — versión vídeo Unen canto con humor",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:02:33.978176Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1180view0",
+    "note": "Transcription documentaire secondaire Los Luthiers de la Web ; fiche œuvre ID=122 consultée, turn1180view2 : première 9 juin 1994, texte attribué à Marcos Mundstock, signature collective Les Luthiers."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cfc8e49b0767317dd0ec8a74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfc8e49b0767317dd0ec8a74/text_witness",
+      "excerpt_sha256": "1de16fc3add4359f9048704eb2961a1a5392964d751f5d8a47ade1b58fd3ea76"
+    },
+    {
+      "candidate_id": "w2-0984df075e6289a78aeffbfb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0984df075e6289a78aeffbfb/text_witness",
+      "excerpt_sha256": "81b8dde4d06acbae6af4928574d5614cac3e5914cf1141dc40e15fd5e90f26a0"
+    }
+  ]
+}

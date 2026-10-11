@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bcg-rovers-wilkinson-earl-2016",
+    "url": "https://www.comedy.co.uk/tv/rovers/interviews/joe_wilkinson_david_earl/",
+    "title": "Joe Wilkinson & David Earl interview — Rovers",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:00:18.496698Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1169view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-595bba3d463e058545d2b26c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-595bba3d463e058545d2b26c/text_witness",
+      "excerpt_sha256": "d4b8b08f6a81bbed61729e4d7477230598afa2987f5b68bccabaa34c9ff8c21a"
+    },
+    {
+      "candidate_id": "w2-43fa9d1a4cd3f7b6bc07c9cd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-43fa9d1a4cd3f7b6bc07c9cd/text_witness",
+      "excerpt_sha256": "a628fb124f4f2f4c091f3710b6aa9b3ac7efe68e2a71941f651904617aac0bfa"
+    }
+  ]
+}

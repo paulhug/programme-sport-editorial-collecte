@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "guardian-ramy-youssef-2020",
+    "url": "https://www.theguardian.com/tv-and-radio/2020/jul/28/ramy-youssef-ricky-gervais-talks-about-god-so-much-he-might-be-muslim",
+    "title": "Ramy Youssef — entretien Iman Amrani",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:01:27.598736Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1175view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d9aa3da1334e0e2e09daa8c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d9aa3da1334e0e2e09daa8c5/text_witness",
+      "excerpt_sha256": "40ac8c4f66fc74f4da59f4e076fc44d93806d19dfd35a718f3235b2859ba30ba"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "timeout-bill-bailey-2013",
+    "url": "https://www.timeout.com/london/comedy/bill-bailey-interview-were-all-just-shuffling-towards-oblivion-so-we-might-as-well-enjoy-ourselves",
+    "title": "Bill Bailey — Time Out interview",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:00:45.233624Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1171view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-481ad2272569d6c7af609a37",
+      "excerpt_pointer": "data/candidates.jsonl#w2-481ad2272569d6c7af609a37/text_witness",
+      "excerpt_sha256": "670151a46ba64670776d6bab91f5ca62d47de7454f200b1bdfca847c422536ab"
+    },
+    {
+      "candidate_id": "w2-621ed080a5b8b24791e1ff62",
+      "excerpt_pointer": "data/candidates.jsonl#w2-621ed080a5b8b24791e1ff62/text_witness",
+      "excerpt_sha256": "f875e019e25983c56766027554a81f2ff82ef5bb5b8d37c9516e6be930b4b329"
+    }
+  ]
+}
