@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-27a44b",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%204&oldid=3720689",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 4 » — it.wikisource (révision 3720689)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:17+02:00",
+    "revision": "oldid 3720689",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9050"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3fbad2e84d8e9dff44b74a0b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3fbad2e84d8e9dff44b74a0b/text_witness",
+      "excerpt_sha256": "a6dff64e1c329c0b0cde5c907e924201deaf92b3032c356b9675cc0d10d2c022"
+    },
+    {
+      "candidate_id": "w2-a50fed321adcae74c26998f1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a50fed321adcae74c26998f1/text_witness",
+      "excerpt_sha256": "defc742c3b02b66e11988e2a1d0fff2d7fe48625ac6229e6eaabb20554279fa4"
+    }
+  ]
+}

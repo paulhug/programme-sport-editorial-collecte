@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20autobiography-20of-20benjami-d60f44",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Autobiography%20of%20Benjamin%20Franklin/Section%20Eighteen&oldid=3792529",
+    "title": "Benjamin Franklin, « The Autobiography of Benjamin Franklin/Section Eighteen » — en.wikisource (révision 3792529)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:17+02:00",
+    "revision": "oldid 3792529",
+    "rights": "Franklin mort en 1790 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9050"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c75ec19e8d75cb6548b0c3f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c75ec19e8d75cb6548b0c3f7/text_witness",
+      "excerpt_sha256": "c939b80f1972bf435bd654f7e6730fad6f295a417da4bdaeda09dbaa7904e90f"
+    },
+    {
+      "candidate_id": "w2-7ad64c9783a6a258ee7181ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ad64c9783a6a258ee7181ef/text_witness",
+      "excerpt_sha256": "32e928984fe1efe3f29370a1c40429dda184cd7c179e9cd07b0276b58e2316b8"
+    }
+  ]
+}

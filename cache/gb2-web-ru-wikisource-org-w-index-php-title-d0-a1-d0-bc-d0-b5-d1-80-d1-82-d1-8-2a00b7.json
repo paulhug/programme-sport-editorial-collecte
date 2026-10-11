@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a1-d0-bc-d0-b5-d1-80-d1-82-d1-8-2a00b7",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D1%8C%20%D1%87%D0%B8%D0%BD%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5617610",
+    "title": "Антон Чехов (Anton Tchekhov), « Смерть чиновника (Чехов) » — ru.wikisource (révision 5617610)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:17+02:00",
+    "revision": "oldid 5617610",
+    "rights": "Tchekhov mort en 1904 : texte du domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9050"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1e981023a731c5365f6894f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1e981023a731c5365f6894f0/text_witness",
+      "excerpt_sha256": "b680c5a41c4a203a0966b1e7d35e00e900d758e3aaacfdb9686a4dedb9c32181"
+    },
+    {
+      "candidate_id": "w2-d2b2d3deeae313dd287a77d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2b2d3deeae313dd287a77d3/text_witness",
+      "excerpt_sha256": "c1012541831b81278daacbbd9807b2e94384fdadf7b6d6745b945e6f8e68f239"
+    },
+    {
+      "candidate_id": "w2-427dd0caf1c6386ad247154e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-427dd0caf1c6386ad247154e/text_witness",
+      "excerpt_sha256": "230e90c39b547ffd8453d79a9c844d7f7d774af1eb3ea19caeb56c8e4097afa5"
+    }
+  ]
+}

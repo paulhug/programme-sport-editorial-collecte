@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-on-20the-20origin-20of-20species-2-5843ec",
+    "url": "https://en.wikisource.org/w/index.php?title=On%20the%20Origin%20of%20Species%20%281859%29/Chapter%20XII&oldid=9427133",
+    "title": "Charles Darwin, « On the Origin of Species (1859)/Chapter XII » — en.wikisource (révision 9427133)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:17+02:00",
+    "revision": "oldid 9427133",
+    "rights": "Darwin mort en 1882, édition 1859 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9050"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0aacecdb243611bec3b86936",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0aacecdb243611bec3b86936/text_witness",
+      "excerpt_sha256": "c443017064e5b2000e6e5c33ab9b8d5e76f1522409afb4e28ac0fd817e3891cd"
+    }
+  ]
+}

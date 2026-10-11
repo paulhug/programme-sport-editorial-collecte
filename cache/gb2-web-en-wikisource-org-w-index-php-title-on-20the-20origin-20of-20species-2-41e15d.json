@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-on-20the-20origin-20of-20species-2-41e15d",
+    "url": "https://en.wikisource.org/w/index.php?title=On%20the%20Origin%20of%20Species%20%281859%29/Chapter%20XIII&oldid=9427125",
+    "title": "Charles Darwin, « On the Origin of Species (1859)/Chapter XIII » — en.wikisource (révision 9427125)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:17+02:00",
+    "revision": "oldid 9427125",
+    "rights": "Darwin mort en 1882, édition 1859 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9050"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e408e7815e514ded1961bce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e408e7815e514ded1961bce/text_witness",
+      "excerpt_sha256": "6657b876c2696cd99d10eb301fe5860776a025ece2dc5ad53a21767178fc06f1"
+    }
+  ]
+}

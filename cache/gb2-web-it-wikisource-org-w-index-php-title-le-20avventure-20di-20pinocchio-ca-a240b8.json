@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-le-20avventure-20di-20pinocchio-ca-a240b8",
+    "url": "https://it.wikisource.org/w/index.php?title=Le%20avventure%20di%20Pinocchio/Capitolo%2016&oldid=3720666",
+    "title": "Carlo Collodi, « Le avventure di Pinocchio/Capitolo 16 » — it.wikisource (révision 3720666)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:17+02:00",
+    "revision": "oldid 3720666",
+    "rights": "Collodi mort en 1890, édition 1883 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9050"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9ba44f384d41ead9d265bd0b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ba44f384d41ead9d265bd0b/text_witness",
+      "excerpt_sha256": "6c0b21b02084f9df6fb5338b3d51c8046a88a30c90ff39344e6c0a102380c668"
+    }
+  ]
+}

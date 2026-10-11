@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20autobiography-20of-20benjami-48f023",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Autobiography%20of%20Benjamin%20Franklin/Section%20Seventeen&oldid=3792531",
+    "title": "Benjamin Franklin, « The Autobiography of Benjamin Franklin/Section Seventeen » — en.wikisource (révision 3792531)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:16:17+02:00",
+    "revision": "oldid 3792531",
+    "rights": "Franklin mort en 1790 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9050"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3ae99f114e58642169dcc1a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3ae99f114e58642169dcc1a3/text_witness",
+      "excerpt_sha256": "e10ed1d1a5bb7b57703102c15259fe40cff74e213bd322e2e1e71cf174f77a11"
+    }
+  ]
+}
