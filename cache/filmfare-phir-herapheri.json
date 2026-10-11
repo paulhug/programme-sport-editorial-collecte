@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "filmfare-phir-herapheri",
+    "url": "https://www.filmfare.com/features/17-years-of-phir-hera-pheri-iconic-dialogue-from-akshay-kumar-suneil-shetty-paresh-rawal-starrer-59074.amp",
+    "title": "18 Years of Phir Hera Pheri: Iconic dialogue",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:32:15.210731Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1245view0",
+    "note": "Compilation Filmfare, mise à jour 16 juillet 2024 ; translittération conservée sans correction."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-924065ae2444d8747cd15860",
+      "excerpt_pointer": "data/candidates.jsonl#w2-924065ae2444d8747cd15860/text_witness",
+      "excerpt_sha256": "7d3eb538f06e30648a1b5548902517b7c82cd9591742f5331a233cb01bca1a8a"
+    },
+    {
+      "candidate_id": "w2-dae24d8e24d496d395883013",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dae24d8e24d496d395883013/text_witness",
+      "excerpt_sha256": "0c6418a52b28b41476d95f34c9b6610c02e5b3c19d8cba5ab0d3257d890e0c27"
+    }
+  ]
+}

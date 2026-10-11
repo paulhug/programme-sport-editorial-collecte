@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T04:22:51.684591+00:00",
+  "checked_at": "2026-10-11T04:32:31.573289+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2120,
-  "new_candidates": 1152,
+  "candidates": 2156,
+  "new_candidates": 1188,
   "lots_added": [
     "160",
     "161",
@@ -338,17 +338,32 @@
     "490",
     "491",
     "492",
-    "493"
+    "493",
+    "494",
+    "495",
+    "496",
+    "497",
+    "498",
+    "499",
+    "500",
+    "501",
+    "502",
+    "503",
+    "504",
+    "505",
+    "506",
+    "507",
+    "508"
   ],
-  "next_lot": "494",
-  "opened_text_proofs": 2118,
-  "opened_primary_text_proofs": 1057,
-  "opened_secondary_text_proofs": 1061,
-  "distinct_source_urls": 961,
+  "next_lot": "509",
+  "opened_text_proofs": 2154,
+  "opened_primary_text_proofs": 1071,
+  "opened_secondary_text_proofs": 1083,
+  "distinct_source_urls": 976,
   "rejected_duplicates": 47,
   "new_rejected_duplicates": 11,
   "verification_levels": {
-    "opened_text_match": 2118,
+    "opened_text_match": 2154,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -841,6 +856,12 @@
       "retrieval_ref": "turn1224view2",
       "result": "Internal Error ; aucun extrait ingéré.",
       "candidates": 0
+    },
+    {
+      "url": "https://iwataasks.nintendo.com/interviews/ds/rhythm-heaven/0/4/",
+      "retrieval_ref": "turn1236view1",
+      "result": "502 Bad Gateway",
+      "action": "Source différée, aucune citation ingérée ; pas de tentative de contournement."
     }
   ],
   "source_decisions": [
@@ -983,6 +1004,18 @@
       "source_url": "https://shapes.inc/fandom/spiritfarer/quotes",
       "retrieval_ref": "turn1214search0",
       "decision": "Piste non retenue : page de personnages IA présentant une formule thématique comme parole d’une protagoniste muette ; aucune preuve de dialogue original.",
+      "candidates": 0
+    },
+    {
+      "source_url": "https://www.theeastafrican.co.ke/tea/magazine/churchill-why-i-love-my-own-company-5346970",
+      "retrieval_ref": "turn1231view1",
+      "decision": "Article Prime et message de chargement/adblock ; aucun extrait ingéré, source reportée.",
+      "candidates": 0
+    },
+    {
+      "source_url": "https://indianexpress.com/article/india/stand-up-comic-zakir-khan-at-adda-my-career-isnt-about-what-i-have-done-its-about-what-i-dodged-in-life-10476698/lite/",
+      "retrieval_ref": "turn1231view2",
+      "decision": "Notice explicite requires a subscription L20 ; aucun extrait ingéré, aucun contournement.",
       "candidates": 0
     }
   ]

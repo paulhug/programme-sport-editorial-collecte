@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "jbr-hermanoteu-2015",
+    "url": "https://jornaldebrasilia.com.br/viva/os-melhores-do-mundo-comemora-duas-decadas-de-riso/",
+    "title": "Os Melhores do Mundo comemora duas décadas de riso",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:31:25.244260Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1241view1",
+    "note": "João Rodrigues, 11 avril 2015 ; article avec citations directes et extrait de spectacle."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-73708af6f09c07e7d082f9e2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-73708af6f09c07e7d082f9e2/text_witness",
+      "excerpt_sha256": "c92b7fa0e9400801874cd9a32bc33391e8e152813da3c83d6a4e1c4e850d2869"
+    },
+    {
+      "candidate_id": "w2-9fde8567e17cf60aaa38f498",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9fde8567e17cf60aaa38f498/text_witness",
+      "excerpt_sha256": "cde7df561b12926abeb11208c14c2749ec2f51f88c9bd084fd4bffa296f8011b"
+    }
+  ]
+}

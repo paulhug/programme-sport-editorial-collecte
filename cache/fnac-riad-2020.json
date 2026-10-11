@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "fnac-riad-2020",
+    "url": "https://leclaireur.fnac.com/article/cp47011-interview-la-bedetheque-ideale-de-riad-sattouf/",
+    "title": "Interview : La bédéthèque idéale de Riad Sattouf",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:29:38.374225Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1234view0",
+    "note": "9 janvier 2020, Anastasia."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d53dcb0ff1c9d6cb14d697aa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d53dcb0ff1c9d6cb14d697aa/text_witness",
+      "excerpt_sha256": "7c93a79b85eb48d5bf9aa81fa126835f6f2e055a589ed4a0a76ea25190558cc5"
+    },
+    {
+      "candidate_id": "w2-e904521210b1ffb3d6981653",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e904521210b1ffb3d6981653/text_witness",
+      "excerpt_sha256": "9d455848a448c32d5c3a1722148b8134d7c8cdb740f09dade07faf560ea98f23"
+    }
+  ]
+}

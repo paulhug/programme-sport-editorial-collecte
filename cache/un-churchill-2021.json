@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "un-churchill-2021",
+    "url": "https://africarenewal.un.org/en/magazine/using-comedy-tell-african-story",
+    "title": "Using comedy to tell the African story",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:29:35.212231Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1232view0",
+    "note": "Entretien écrit de Raphael Obonyo, Africa Renewal, 29 décembre 2021 ; langue de réalisation non attestée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a980200e71f3f4b6a3472201",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a980200e71f3f4b6a3472201/text_witness",
+      "excerpt_sha256": "17a8e387e5829c2e470d76504d62378ef1c5e902c2c2f266efb3706387986a15"
+    },
+    {
+      "candidate_id": "w2-e409f5c064c69609404088f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e409f5c064c69609404088f0/text_witness",
+      "excerpt_sha256": "d3caea23369164ffd54f41db4cade3d3156645ecd970655a6f80eab2e70a6a48"
+    }
+  ]
+}

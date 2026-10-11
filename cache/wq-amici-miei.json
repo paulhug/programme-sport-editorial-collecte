@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wq-amici-miei",
+    "url": "https://it.wikiquote.org/wiki/Amici_miei",
+    "title": "Amici miei — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:31:55.200496Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1244view0",
+    "note": "Révision 1387116."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fa32952e1c525fdd5b115e32",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fa32952e1c525fdd5b115e32/text_witness",
+      "excerpt_sha256": "e3753477cdf2e85cfdf489561dffaa6e84551927504b295d1bff3c288ebdab6e"
+    },
+    {
+      "candidate_id": "w2-001205c2a6f4aa9005caa238",
+      "excerpt_pointer": "data/candidates.jsonl#w2-001205c2a6f4aa9005caa238/text_witness",
+      "excerpt_sha256": "1bc3cf07cfe2eb8bd63cf34bc51f262fac4db25e7b3665dc9c8815fe4fc52f96"
+    }
+  ]
+}

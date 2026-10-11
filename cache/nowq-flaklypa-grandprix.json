@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "nowq-flaklypa-grandprix",
+    "url": "https://no.wikiquote.org/wiki/Fl%C3%A5klypa_Grand_Prix",
+    "title": "Flåklypa Grand Prix — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:25:08.542850Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1229view2",
+    "note": "Révision 28424. Une ligne étrangère au texte apparaît L200 : fiabilité de la page limitée, aucun extrait de ce passage retenu. Contrôle audiovisuel différé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5ca7e87aabbb33adccbbc613",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ca7e87aabbb33adccbbc613/text_witness",
+      "excerpt_sha256": "7c43ae8adce3c333bafe496a9091b3fb195ce9fe9e2d43af5d758e144966dc7a"
+    },
+    {
+      "candidate_id": "w2-09a3a9e66251a5b92a2c7ab0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-09a3a9e66251a5b92a2c7ab0/text_witness",
+      "excerpt_sha256": "2f92904b1778dc0e9f439cb4649d731a2adccc34dc6b7d69ab09b581b92c94f2"
+    },
+    {
+      "candidate_id": "w2-1c6ea0606adef65bbc72db3e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c6ea0606adef65bbc72db3e/text_witness",
+      "excerpt_sha256": "3cb97602cad0bddeb4f4035b5dcf3ed1ca4a0b863c5fd98407b4a8804b5dc087"
+    }
+  ]
+}

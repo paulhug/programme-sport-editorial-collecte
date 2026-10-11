@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "list-maisie-2026",
+    "url": "https://list.co.uk/news/the-qa-maisie-adam-49201",
+    "title": "The Q&A: Maisie Adam",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:32:16.753354Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1245view1",
+    "note": "Q&A écrit signé Maisie Adam, 18 septembre 2026. Une note éditoriale sur Dolly Parton n’est pas retenue ni vérifiée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6517536aa35ed52f8f470fd0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6517536aa35ed52f8f470fd0/text_witness",
+      "excerpt_sha256": "a3d11f867112564a27c9f1563a007040abe8dd91a143e6a74cd67e52e38ab67a"
+    },
+    {
+      "candidate_id": "w2-f3e5f7f06bcacbc3061de388",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3e5f7f06bcacbc3061de388/text_witness",
+      "excerpt_sha256": "09becdd8ec72600de555bf8e42967f4e7d327e9a0c90e9c8c554c370b7daaba3"
+    }
+  ]
+}

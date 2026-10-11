@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ventilo-waly-2023",
+    "url": "https://www.journalventilo.fr/?p=39906",
+    "title": "Waly Dia — entretien Ventilo",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:29:36.787082Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1233view0",
+    "note": "Cynthia Cucchi, Ventilo 479, 29 mars 2023."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ca8e1460212ed6735cf17cb3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca8e1460212ed6735cf17cb3/text_witness",
+      "excerpt_sha256": "f54cb8344fc042d302856ff6a6fbbf412e79d5cb0b8559e07809a9805f641a67"
+    },
+    {
+      "candidate_id": "w2-bc9ac1532e45ff35f20cd153",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bc9ac1532e45ff35f20cd153/text_witness",
+      "excerpt_sha256": "3c4c762ab175cd3ce1f330c4c58c561baa082fd299f9a2a893ce17d1b94a8c33"
+    }
+  ]
+}

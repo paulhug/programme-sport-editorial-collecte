@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nowq-flaklypa-tidende",
+    "url": "https://no.wikiquote.org/wiki/Fl%C3%A5klypa_Tidende",
+    "title": "Flåklypa Tidende — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:25:06.568108Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1229view1",
+    "note": "Révision 7056 ; série de livres humoristiques, édition, tome et page non donnés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-76d78cfd538a7709271f9142",
+      "excerpt_pointer": "data/candidates.jsonl#w2-76d78cfd538a7709271f9142/text_witness",
+      "excerpt_sha256": "db23d3771339af01b7b2195166a45ec4837af79f905b2082838e0acb741730e4"
+    },
+    {
+      "candidate_id": "w2-235a51b69616b1c83b39ca12",
+      "excerpt_pointer": "data/candidates.jsonl#w2-235a51b69616b1c83b39ca12/text_witness",
+      "excerpt_sha256": "bb6cc81e9b3ea14890bf1db7408d70ba299057c199af055bf1af796a885f3942"
+    }
+  ]
+}
