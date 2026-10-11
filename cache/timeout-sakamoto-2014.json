@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "timeout-sakamoto-2014",
+    "url": "https://www.timeout.com/tokyo/music/interview-shintaro-sakamoto",
+    "title": "Interview: Shintaro Sakamoto — Sei Harada",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:32:35.833090Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn862view1",
+    "note": "Entretien publié le 25 août 2014 en anglais ; langue des échanges non précisée, version anglaise non tenue pour original."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ba629d95fe0d384a2c018fca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba629d95fe0d384a2c018fca/text_witness",
+      "excerpt_sha256": "31f69ab1942f04ce8c721b86479c8d1705de51b3964110d6a3047eac5a2f0573"
+    },
+    {
+      "candidate_id": "w2-eda15148ed9f73122f0bd75a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eda15148ed9f73122f0bd75a/text_witness",
+      "excerpt_sha256": "acd99a76883af3892f86653f38fde43987dbd62f6d00ecb0f9264482d684cbea"
+    }
+  ]
+}

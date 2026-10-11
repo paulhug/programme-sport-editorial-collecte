@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "bamada-gohou-2017",
+    "url": "https://bamada.net/entretien-avec-michel-gohou-il-faut-briser-les-frontieres-et-supprimer-les-visas-entre-les-pays-africains",
+    "title": "Entretien avec Michel Gohou — Bamada / Beninwebtv",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:32:07.129638Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn860view0",
+    "note": "Republication créditant Beninwebtv, Josaphat Finogbe et la transcription Flore Nobime ; original non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1c505d84fa4c1c74e5100f51",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c505d84fa4c1c74e5100f51/text_witness",
+      "excerpt_sha256": "d5f6a22b059cc4f38ab7e9cb6d6dd19ececf9d84a0c936559b284ef3425c7687"
+    },
+    {
+      "candidate_id": "w2-cb9471b21626412cd0fbd327",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb9471b21626412cd0fbd327/text_witness",
+      "excerpt_sha256": "0e34ef74ba2caebc0edf90300307b376b32df8ea9a702a60ce015978de2e15b0"
+    },
+    {
+      "candidate_id": "w2-8a627a322fc85acf3749897b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8a627a322fc85acf3749897b/text_witness",
+      "excerpt_sha256": "266c3335a443f5a8d9a158a4dabfdf5fc22df3451276fa888d0fa6a475d81bfb"
+    }
+  ]
+}

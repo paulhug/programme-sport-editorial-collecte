@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "cultmtl-waititi-2015",
+    "url": "https://cultmtl.com/2015/02/taika-waititi-interview/",
+    "title": "Interview with the vampire — Alex Rose",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:30:28.280504Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn852view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-654d74f2faa9386705ca8828",
+      "excerpt_pointer": "data/candidates.jsonl#w2-654d74f2faa9386705ca8828/text_witness",
+      "excerpt_sha256": "b0a7913457489e771b675433c344e3571b88d6806b50fb2d4600a5186f89b081"
+    },
+    {
+      "candidate_id": "w2-84cfc70ac2a387b2226c7ddb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-84cfc70ac2a387b2226c7ddb/text_witness",
+      "excerpt_sha256": "ee07ff7c36233e1ce2cce24fc607c0336a587462a503f6ace1049323fe720860"
+    }
+  ]
+}

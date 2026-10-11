@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "fmod-goose-sound-2019",
+    "url": "https://fmod.com/blog/untitled-goose-game-interview",
+    "title": "Interview: The sound of Untitled Goose Game",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:31:04.971289Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn855view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-966232160d66a8559f9360ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-966232160d66a8559f9360ff/text_witness",
+      "excerpt_sha256": "7296f5103d71f3e4e5ca0f45537b3b375bade36bf084158bc1ba9f7b30f1a5cb"
+    },
+    {
+      "candidate_id": "w2-a7bb5fb67a44f3542a4b4068",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a7bb5fb67a44f3542a4b4068/text_witness",
+      "excerpt_sha256": "65513b1e90bf5ce4e33738efaf994b1fbf047d37bab70fdc83d30f2fd90f2538"
+    }
+  ]
+}

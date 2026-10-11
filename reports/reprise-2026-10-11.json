@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:28:45.061751+00:00",
+  "checked_at": "2026-10-11T01:32:37.795339+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1486,
-  "new_candidates": 518,
+  "candidates": 1503,
+  "new_candidates": 535,
   "lots_added": [
     "160",
     "161",
@@ -96,17 +96,22 @@
     "247",
     "248",
     "249",
-    "250"
+    "250",
+    "251",
+    "252",
+    "253",
+    "254",
+    "255"
   ],
-  "next_lot": "251",
-  "opened_text_proofs": 1484,
-  "opened_primary_text_proofs": 734,
-  "opened_secondary_text_proofs": 750,
-  "distinct_source_urls": 682,
+  "next_lot": "256",
+  "opened_text_proofs": 1501,
+  "opened_primary_text_proofs": 745,
+  "opened_secondary_text_proofs": 756,
+  "distinct_source_urls": 690,
   "rejected_duplicates": 39,
   "new_rejected_duplicates": 3,
   "verification_levels": {
-    "opened_text_match": 1484,
+    "opened_text_match": 1501,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -239,6 +244,24 @@
       "retrieval_ref": "turn843view1",
       "status": "timeout",
       "reason": "Ouverture non aboutie ; aucune citation confirmée, pas de nouvelle tentative."
+    },
+    {
+      "url": "https://www.hyperlocrian.com/post/helge-schneider-interview-the-last-jazz-vol-2-deutsche-version",
+      "status": "404",
+      "retrieval_ref": "turn853view0",
+      "reason": "Lien vers original allemand indisponible ; version anglaise consultée explicitement distinguée, aucune tentative supplémentaire."
+    },
+    {
+      "url": "https://hades.fandom.com/wiki/Zagreus/Quotes",
+      "status": "402",
+      "retrieval_ref": "turn855view0",
+      "reason": "Payment Required à l’ouverture ; aucun extrait confirmé, aucune tentative de contournement."
+    },
+    {
+      "url": "https://consolidatedpower.co/~donald/zero/index.php?%2FDrive-in_Theater=&mobileaction=toggle_view_mobile&title=Drive-in_Theater",
+      "status": "404",
+      "retrieval_ref": "turn857view0",
+      "reason": "Page issue du résultat non disponible ; aucun fragment ingéré, autre famille de sources poursuivie."
     }
   ],
   "source_decisions": [
@@ -292,6 +315,14 @@
       "retrieval_ref": "turn843view0",
       "decision": "no_extract",
       "reason": "L726 interdit reproduction, distribution, transmission et mise en cache sans permission écrite préalable ; aucun extrait conservé."
+    },
+    {
+      "url": "https://www.filmfare.com/interviews/exclusive-johnny-lever-talks-about-abruptly-losing-work-his-sons-cancer-battle-and-more-82042.html",
+      "retrieval_ref": "turn859view0",
+      "policy_ref": "turn860view1",
+      "policy_url": "https://www.filmfare.com/copyright-and-content-usage-policy",
+      "decision": "no_extract",
+      "reason": "Politique spécifique : autorisation écrite préalable pour tout usage et dérivation IA même partielle ; aucun texte d’entretien conservé."
     }
   ]
 }

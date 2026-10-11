@@ -5004,5 +5004,62 @@
     "processed": [
       "25120b6593077deb731d9925c867d42a4b075d52c0f5e31e7fe667ccae05e88b"
     ]
+  },
+  "rtve-gila-telephone-2024": {
+    "quoted_words": 18,
+    "processed": [
+      "6b3818faa5a6b8f8c08e88c4f1c097d14711aa2cc29d782e8b8069e6b39944ee"
+    ]
+  },
+  "cultmtl-waititi-2015": {
+    "quoted_words": 16,
+    "processed": [
+      "edd56d4ea47aec02e5ea2df5725b14807f2662b5837c5df448228cbb36a49238",
+      "8b815f0ab9dda6a5690abfe84936f1355ebba3d438679da31e9604390049646a"
+    ]
+  },
+  "hyperlocrian-schneider-2021-en": {
+    "quoted_words": 21,
+    "processed": [
+      "2652022ab8facf61911e0ec685a7272eb013f1ccf91b050c4f66bab7bcb30ecf",
+      "e74569d5aa912f166fe09a816700e22bd2695ee85ef472e06d59f0c6f3a3c895",
+      "d133c2b4b5a6684efea7c59721db23aeb447b21c389e814055d299bed6bd2425"
+    ]
+  },
+  "fmod-goose-sound-2019": {
+    "quoted_words": 22,
+    "processed": [
+      "3c59ad3ee2b4f864227c1b4ac56570705afad497ba438725e308935a558ac9d0",
+      "eb9a50605c43434b88a15b13dd5f65d01dabfa1934e3bd74e78b84d78cb36864"
+    ]
+  },
+  "cano-outer-wilds-2022": {
+    "quoted_words": 21,
+    "processed": [
+      "9674e070e0139767ccd2a611d2af6d49d7867bf50152c5c9df1b2b4afb179808",
+      "ad6b07303a4a35ca04cb73ac215591367ea8695a3a68f054b9aa020e7dca9a8d"
+    ]
+  },
+  "bamada-gohou-2017": {
+    "quoted_words": 23,
+    "processed": [
+      "b6b5cad939700772ed650946c3580e574b1d938b8c2768dde19c4e6c790f3861",
+      "9f52f9d72eef4c621075ca254e374c2f0642ed5cf65536117412d69aaa9d315a",
+      "f199b28cdb37eb5b7e66e337dcba120ea237502a1e05d8bc6e767e3a5244beca"
+    ]
+  },
+  "rtl-sattouf-varietes-2025": {
+    "quoted_words": 17,
+    "processed": [
+      "d3c75e6f5501250a4c7e8570734e5f94af3a3fdb49f01aa1103c915ea37499e4",
+      "4e4be2b84bd67a6892a5d394bc85b6d2af5069b0e54fe36c15e4c6fcc5c11eb7"
+    ]
+  },
+  "timeout-sakamoto-2014": {
+    "quoted_words": 20,
+    "processed": [
+      "000487fa1deb695004f0fa426aed50a957d6b5c0ee55b4e0b9c3986d60e86b50",
+      "ce577c258247f281b00e84b76119bdbcb8cc202120ab1ad2b565ba29b9127ca1"
+    ]
   }
 }

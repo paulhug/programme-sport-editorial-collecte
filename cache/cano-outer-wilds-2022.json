@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "cano-outer-wilds-2022",
+    "url": "https://dalgoleo0.wixsite.com/diegocanogomez/post/outer-wilds-life-death-and-selfless-utopias",
+    "title": "Outer Wilds: life, death and selfless Utopias — Diego Cano Gómez",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:31:30.207866Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn857view1",
+    "note": "Essai personnel daté 20 novembre 2022 ; phrases attribuées au jeu, pas preuve tirée du fichier de dialogue. Pistes explicites pour vérification ultérieure."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5d5ca2567fb628aafe57351f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5d5ca2567fb628aafe57351f/text_witness",
+      "excerpt_sha256": "a63be08b8829376f4f09c52502930d6a63f976afc6e01b38f3016c8c57efc2b3"
+    },
+    {
+      "candidate_id": "w2-6cb26fe65218bcff12371f6c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6cb26fe65218bcff12371f6c/text_witness",
+      "excerpt_sha256": "5203f0599b6d0b982347590f120dfd2934216dca7ad6ea2f411a1bd22840e82a"
+    }
+  ]
+}

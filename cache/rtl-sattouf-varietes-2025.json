@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "rtl-sattouf-varietes-2025",
+    "url": "https://www.rtl.fr/culture/arts-spectacles/mais-t-as-vu-il-a-dessine-pompidou-sur-rtl-riad-sattouf-raconte-comment-sa-grand-mere-a-influence-sa-carriere-7900577601",
+    "title": "Riad Sattouf raconte l’influence de sa grand-mère — RTL",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:32:35.833064Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn862view0",
+    "note": "Compte rendu par le diffuseur de son émission Variétés du 13 décembre 2025 ; podcast non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-97cec3612dd3b197ccd53a12",
+      "excerpt_pointer": "data/candidates.jsonl#w2-97cec3612dd3b197ccd53a12/text_witness",
+      "excerpt_sha256": "c77160cc0c02d60f7d57f029ac1ba1092c390195f03683a06126ba92da37e693"
+    },
+    {
+      "candidate_id": "w2-f9fce8bed00b55d30933769f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f9fce8bed00b55d30933769f/text_witness",
+      "excerpt_sha256": "c7d17d5562d7d2a4544bdb44eb6cb89e3dee608790ee20c587c4078f008ee19c"
+    }
+  ]
+}
