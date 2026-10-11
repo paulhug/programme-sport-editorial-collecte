@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-arrival-film--3920493",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3920493",
+    "title": "Arrival (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3920493",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot775"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1f5e5823bd97356e94459004",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f5e5823bd97356e94459004/text_witness",
+      "excerpt_sha256": "1cda28836bf54f79301d78a660d102bcedfa8f173c11708883c5e21d751909bb"
+    },
+    {
+      "candidate_id": "w2-20ca5adf8848354fbfcbdb99",
+      "excerpt_pointer": "data/candidates.jsonl#w2-20ca5adf8848354fbfcbdb99/text_witness",
+      "excerpt_sha256": "acae5328e94b3bc2cb7df30845765252f217af5e84e7a61b2772955d18306efe"
+    },
+    {
+      "candidate_id": "w2-5e6af10ef518fb0411adbfb3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5e6af10ef518fb0411adbfb3/text_witness",
+      "excerpt_sha256": "993a835e446b7438067e17a8a207e5fe6908de66c01387071b0c1a377e645d21"
+    }
+  ]
+}

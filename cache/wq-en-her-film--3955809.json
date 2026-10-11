@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-her-film--3955809",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3955809",
+    "title": "Her (film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3955809",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot775"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f6cfc7f43b5b5f923540bf0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f6cfc7f43b5b5f923540bf0/text_witness",
+      "excerpt_sha256": "2c8ee2cb4b6ab423fbd3bf24a599b550436b786ee29b5364ae74037676901cba"
+    },
+    {
+      "candidate_id": "w2-930407c368e4daf70f1e5518",
+      "excerpt_pointer": "data/candidates.jsonl#w2-930407c368e4daf70f1e5518/text_witness",
+      "excerpt_sha256": "67855ee9c62d4dd8217f180663c8e2d2946688cebbb90274e9f50e65ae8eda4b"
+    },
+    {
+      "candidate_id": "w2-1c797c0fb451093b9e3ac430",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c797c0fb451093b9e3ac430/text_witness",
+      "excerpt_sha256": "40ea49a9431a4ffaa7d91b6dd437aa150f4cd130d88581c4acfca19c1570b080"
+    }
+  ]
+}

@@ -10085,10 +10085,12 @@
     ]
   },
   "wq-en-prada-3993502": {
-    "quoted_words": 6,
+    "quoted_words": 25,
     "processed": [
       "c58813ab0dbce97a942a71969c31146dc05d7547bb7f7d7afe5ac7bac186e21a",
-      "d41d27959d7da6111f4c732c8bcc087c54483a49e3be560a9d6707b3f411daaa"
+      "d41d27959d7da6111f4c732c8bcc087c54483a49e3be560a9d6707b3f411daaa",
+      "ed4d1e28e1b174b2599796aee114850a26bca4487e53f1931fb7dee4252352ed",
+      "af0145140f9d98a13d7d94be229477d64c7117f2a2a9c722ed578fb48a11cee8"
     ]
   },
   "wq-en-up-3982261": {
@@ -10442,6 +10444,35 @@
     "processed": [
       "8a6df4a01a36923430ce023e48f40bfb0d94cced4f9125a1014510b87678a2de",
       "1c51ab6574b8350e9ec067182ca3269b3ad84b71a8cf9fb151aa06ba50c00155"
+    ]
+  },
+  "wq-en-her-film--3955809": {
+    "quoted_words": 23,
+    "processed": [
+      "381598405f52ca24da68ff0d06269ac4aeae8dcc3b277b0cf5016c971e45e74d",
+      "65bfb693b7db9374ddf86d7cd509c36e97cb11bfc8479cf88e0a3fe98179565f",
+      "5d61f285dadb7e6818df0a6fc4321c893ba3b5560db8a46e150f5037eabbc9f9"
+    ]
+  },
+  "wq-en-arrival-film--3920493": {
+    "quoted_words": 23,
+    "processed": [
+      "6acf51d68026e17d1601fe2266712ea873a06ba868100736030433b7f7a59896",
+      "fc6aa3f0e8f1c86683994678adcf18c7a4cec0d007bd18dc7711371afb5bc6b7",
+      "e30af07344cb2ec85e9d9842fcec91e8d0e996cfbb82efdaee69e052687f7bea"
+    ]
+  },
+  "wq-en-napoleon-dynamite-4032044": {
+    "quoted_words": 13,
+    "processed": [
+      "f12bcaa8e856d711e9a1b7ae48dd09a5c14c943bb830d41c50cb150ff07cfcc8",
+      "8e733c48f0d09026e6bcc89624da1c4e16be10cc3bf845a0a3c35a44e800ffb9"
+    ]
+  },
+  "wq-en-superbad-3965452": {
+    "quoted_words": 7,
+    "processed": [
+      "092f944ef7a9da2f1152992f32aa748048ef2be043a4c59af7b25b1eb773eab2"
     ]
   }
 }

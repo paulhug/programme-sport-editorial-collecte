@@ -117,6 +117,9 @@ Lot 773 : 12 citations, 7 sources nouvelles, 1 rejet de réserve. *Spider-Man* (
 
 Lot 774 : 9 citations, 5 sources nouvelles, 0 rejet. *The Dark Knight* (18), *The Fellowship of the Ring* (18), *Peep Show* (21), *Legally Blonde* (14), *Zoolander* (12). « watch the world burn », « die a hero » et « the smallest person » déjà à l’index. Auteurs de *Peep Show* non nommés. Traductions de travail. `verify` : 3 073. Tests : 18, OK. Prochain lot : 775.
 
+Lot 775 : 11 citations, 4 sources nouvelles, 0 rejet. *The Devil Wears Prada* (19 mots de plus sur la page déjà ouverte, budget tenu), *Her* (23), *Arrival* (23), *Napoleon Dynamite* (13), *Superbad* (7). « I am McLovin! » déjà dans le corpus. Traductions de travail. `verify` : 3 084. Tests : 18, OK. Prochain lot : 776.
+
+
 
 
 

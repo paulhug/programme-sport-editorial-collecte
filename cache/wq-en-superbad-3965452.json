@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-superbad-3965452",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3965452",
+    "title": "Superbad",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 3965452",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot775"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0bb15c8469ca8329a14b169b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0bb15c8469ca8329a14b169b/text_witness",
+      "excerpt_sha256": "d81d1cca9332b833dbae47ecd3679b5112cc4e54936cfb91a9013a70d2febd41"
+    }
+  ]
+}

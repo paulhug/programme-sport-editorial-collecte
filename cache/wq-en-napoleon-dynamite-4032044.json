@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-napoleon-dynamite-4032044",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4032044",
+    "title": "Napoleon Dynamite",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:00:00Z",
+    "revision": "oldid 4032044",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot775"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bd203e6500b80d6c1a6472af",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bd203e6500b80d6c1a6472af/text_witness",
+      "excerpt_sha256": "007bb637485848ff582247853f35cfeab896b5571beaf2202b6e4fac36874c2b"
+    },
+    {
+      "candidate_id": "w2-99916014023b14463e7f8596",
+      "excerpt_pointer": "data/candidates.jsonl#w2-99916014023b14463e7f8596/text_witness",
+      "excerpt_sha256": "242d295318c96c50808490314c668356b7bd2e98462a34f14f8d2c65f7c36355"
+    }
+  ]
+}
