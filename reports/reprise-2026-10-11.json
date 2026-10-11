@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T04:03:00.594511+00:00",
+  "checked_at": "2026-10-11T04:07:44.413641+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2044,
-  "new_candidates": 1076,
+  "candidates": 2066,
+  "new_candidates": 1098,
   "lots_added": [
     "160",
     "161",
@@ -305,17 +305,28 @@
     "456",
     "457",
     "458",
-    "460"
+    "460",
+    "461",
+    "462",
+    "463",
+    "464",
+    "465",
+    "466",
+    "467",
+    "468",
+    "469",
+    "470",
+    "471"
   ],
-  "next_lot": "461",
-  "opened_text_proofs": 2042,
-  "opened_primary_text_proofs": 1029,
-  "opened_secondary_text_proofs": 1013,
-  "distinct_source_urls": 928,
+  "next_lot": "472",
+  "opened_text_proofs": 2064,
+  "opened_primary_text_proofs": 1034,
+  "opened_secondary_text_proofs": 1030,
+  "distinct_source_urls": 939,
   "rejected_duplicates": 46,
   "new_rejected_duplicates": 10,
   "verification_levels": {
-    "opened_text_match": 2042,
+    "opened_text_match": 2064,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -760,6 +771,18 @@
       "retrieval_ref": "turn1182view0",
       "status": "403 Forbidden",
       "action": "Aucun candidat ; source Perfect Days reportée sans nouvelle tentative."
+    },
+    {
+      "url": "https://transcripts.simpleremix.com/script.php/pee-mak-2013-BeFk",
+      "retrieval_ref": "turn1187view0",
+      "status": "400 Timeout fetching",
+      "action": "Aucun candidat ; piste Pee Mak reportée sans nouvelle tentative."
+    },
+    {
+      "url": "https://www.geledes.org.br/o-pai-o-2-avanca-em-15-anos-os-temas-que-atravessam-a-populacao-negra-brasileira/",
+      "retrieval_ref": "turn1187view1",
+      "status": "403 Forbidden",
+      "action": "Aucun candidat ; entretien reporté sans nouvelle tentative."
     }
   ],
   "source_decisions": [

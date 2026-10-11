@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "eswq-segura-490929",
+    "url": "https://es.wikiquote.org/wiki/Santiago_Segura",
+    "title": "Santiago Segura — Wikiquote ES",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:05:23.854559Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1186view0",
+    "note": "Révision 490929 ; page signalée à réviser. Attribution secondaire du dialogue à El día de la Bestia."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e6c404a4ddcaedfd076380cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e6c404a4ddcaedfd076380cb/text_witness",
+      "excerpt_sha256": "f5718b48f750953e64270aa98adfda3b0d809c7c5330f46cbdb281361b090b7a"
+    }
+  ]
+}

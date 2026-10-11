@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "tci-cole-kush-2020",
+    "url": "https://thecreativeindependent.com/people/animator-and-director-cole-kush-on-trusting-your-own-sensibilities/",
+    "title": "Cole Kush — On trusting your own sensibilities",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:07:24.285534Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1194view0",
+    "note": "Entretien Max Mertens, 21 mai 2020."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4bc7c331e49ce4aaa9dc004a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4bc7c331e49ce4aaa9dc004a/text_witness",
+      "excerpt_sha256": "95768b5aa1e91a6a9b0b4096913f59cdfda51dee51364cd55e19cb13e89e2f94"
+    }
+  ]
+}

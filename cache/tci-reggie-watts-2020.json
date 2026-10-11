@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tci-reggie-watts-2020",
+    "url": "https://thecreativeindependent.com/people/musician-reggie-watts-on-making-whatever-you-want-whenever-you-want/",
+    "title": "Reggie Watts — On making whatever you want, whenever you want",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:07:25.736300Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1194view1",
+    "note": "Kailee McGee ; première publication 30 mars 2020, republication 29 juin 2022."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-062d4eddc7d7b1417dfbeb7a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-062d4eddc7d7b1417dfbeb7a/text_witness",
+      "excerpt_sha256": "f89008aa32082fa98299b48effb2fa58757097886625ecd6258c2568c89f37e9"
+    },
+    {
+      "candidate_id": "w2-2fa9a13f76faa36768287709",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2fa9a13f76faa36768287709/text_witness",
+      "excerpt_sha256": "6a19d7dc85be5b4c927978c23d6617539a518083f0355f4a5961be94695bf515"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "frwq-air-famille-462368",
+    "url": "https://fr.wikiquote.org/wiki/Un_air_de_famille",
+    "title": "Un air de famille — Wikiquote FR",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:04:43.847027Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1184view1",
+    "note": "Révision 462368 ; film de 1996, distinct de la pièce originale."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ba6cf05e7c78c6e926aa09d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba6cf05e7c78c6e926aa09d2/text_witness",
+      "excerpt_sha256": "3122be4bc5cb97cca2bb95dd2234b1de860adaf1504b4871155679f0ee357ccb"
+    },
+    {
+      "candidate_id": "w2-86ade60749ff6882beec674d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-86ade60749ff6882beec674d/text_witness",
+      "excerpt_sha256": "6728525451193197cfd139f2d3fd68c3e269e234d15250b53e2ee65ed6c2c342"
+    }
+  ]
+}

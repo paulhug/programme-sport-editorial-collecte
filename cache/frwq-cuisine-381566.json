@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "frwq-cuisine-381566",
+    "url": "https://fr.wikiquote.org/wiki/Cuisine_et_d%C3%A9pendances",
+    "title": "Cuisine et dépendances — Wikiquote FR",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:04:42.360476Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1184view0",
+    "note": "Révision 381566 ; film de 1993, distinct de la pièce originale."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fb7d3ca4082bfe7880137ae2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb7d3ca4082bfe7880137ae2/text_witness",
+      "excerpt_sha256": "785f909a3071e0a90bda0f381faac2ac965ac7248894f3a06fd33b6715991695"
+    },
+    {
+      "candidate_id": "w2-4be0a52e75b2cb367b4572a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4be0a52e75b2cb367b4572a6/text_witness",
+      "excerpt_sha256": "f6889d66812d380d3126e8640a88ec3157a058002e5fa3c7a16c62db2e051ef5"
+    }
+  ]
+}

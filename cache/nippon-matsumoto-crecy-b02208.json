@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "nippon-matsumoto-crecy-b02208",
+    "url": "https://www.nippon.com/fr/views/b02208/",
+    "title": "Matsumoto Taiyô et Nicolas de Crécy — la Rencontre",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:06:54.019077Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1192view1",
+    "note": "Compte rendu en français publié le 14 novembre 2014 ; rencontre 20 octobre 2013. Langue originale des interventions et interprète non établis."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f615dc3b7dcb608acd1d001e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f615dc3b7dcb608acd1d001e/text_witness",
+      "excerpt_sha256": "2346a29b13575eaf4635aabc37c9667221cedce190a05984db6ba716339e350d"
+    },
+    {
+      "candidate_id": "w2-7557c9fcb926cf3677140c84",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7557c9fcb926cf3677140c84/text_witness",
+      "excerpt_sha256": "f7b553a744bfd0899d84ecb32bd676cd3cc6a43a688a4fc9c82bfbba4206e84c"
+    },
+    {
+      "candidate_id": "w2-b3ec3014e83d511298886e94",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3ec3014e83d511298886e94/text_witness",
+      "excerpt_sha256": "ba1aaeadc54aa0223bfd69260f673d0401c0e4ce6bea54a71fe079f44e28a2b5"
+    }
+  ]
+}

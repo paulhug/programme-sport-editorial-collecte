@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tci-nana-kwame-2022",
+    "url": "https://thecreativeindependent.com/people/writer-nana-kwame-adjei-brenyah-on-protecting-the-magic-of-your-creative-work/",
+    "title": "Nana Kwame Adjei-Brenyah — On protecting the magic of your creative work",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:07:42.452335Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1195view0",
+    "note": "Sammy Maine ; première publication 18 juillet 2022, republication 10 août 2023."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-65a4b757fed049cbc7bad3be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-65a4b757fed049cbc7bad3be/text_witness",
+      "excerpt_sha256": "afa203b315216635705d34bf730f818de38e2206a4734213e516f24d0ae8b3de"
+    },
+    {
+      "candidate_id": "w2-22b09b1632464e90bfc68e56",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22b09b1632464e90bfc68e56/text_witness",
+      "excerpt_sha256": "646c906c73c01a57885eeeb8ccba3a1051f4cfdafd8ecd69b8316e29408bcb86"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "frwq-beaux-gosses-318530",
+    "url": "https://fr.wikiquote.org/wiki/Les_Beaux_Gosses",
+    "title": "Les Beaux Gosses — Wikiquote FR",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:05:54.206614Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1189view1",
+    "note": "Révision 318530."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-14a4a967639b455cbb037b5a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-14a4a967639b455cbb037b5a/text_witness",
+      "excerpt_sha256": "2dccae20624e66b83ad7ee5e10e42699c21735468057bc1c3547020829dd467b"
+    }
+  ]
+}

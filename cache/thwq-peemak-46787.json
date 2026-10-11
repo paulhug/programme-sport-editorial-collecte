@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "thwq-peemak-46787",
+    "url": "https://th.wikiquote.org/wiki/%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B2%E0%B8%81..%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%82%E0%B8%82%E0%B8%99%E0%B8%87",
+    "title": "พี่มาก..พระโขนง — Wikiquote TH",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:06:52.416736Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1192view0",
+    "note": "Révision 46787 ; attestation thaïlandaise indépendante. Aucun accès au script anglais précédemment reporté. Deux courts extraits (~18 mots en glose), malgré comptage par espaces inadapté au thaï."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-47a08fec60479b1d100f2198",
+      "excerpt_pointer": "data/candidates.jsonl#w2-47a08fec60479b1d100f2198/text_witness",
+      "excerpt_sha256": "bd507ed59984ebb61652445f136d92a41b90c59adf567b05b7008824a6458d46"
+    },
+    {
+      "candidate_id": "w2-e5d4da18c0591044a2e6fe94",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5d4da18c0591044a2e6fe94/text_witness",
+      "excerpt_sha256": "8737d257731d364eb88fa4609ddc7dd73990771fa2ba912215761d2028830788"
+    }
+  ]
+}

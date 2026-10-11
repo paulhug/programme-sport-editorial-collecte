@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "frwq-jacky-318712",
+    "url": "https://fr.wikiquote.org/wiki/Jacky_au_royaume_des_filles",
+    "title": "Jacky au royaume des filles — Wikiquote FR",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:06:08.988799Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1190view0",
+    "note": "Révision 318712 ; néologismes de l’univers satirique conservés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b588b3e4db9ce98741de07ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b588b3e4db9ce98741de07ee/text_witness",
+      "excerpt_sha256": "18707e8fecb4a60c0fec87608c37fd58a02dda47cfc68a64673f0c56bfd3ee36"
+    },
+    {
+      "candidate_id": "w2-7b5ef73eacc9e62fbdfc0c2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b5ef73eacc9e62fbdfc0c2d/text_witness",
+      "excerpt_sha256": "5466d6275acceeea88628372ada04f55cc2b4a5cb3b00c98b41f53860fa7850f"
+    },
+    {
+      "candidate_id": "w2-67edd6ffb9b24ee98f58b963",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67edd6ffb9b24ee98f58b963/text_witness",
+      "excerpt_sha256": "1fbdacc0018ceb873df187e8b5115dd49d9ccacb89323fe120257ac48a133eac"
+    }
+  ]
+}
