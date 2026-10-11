@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "dubai-jabeur-2019",
+    "url": "https://dubaidutyfreetennischampionships.com/ons-jabeur-press-conference/",
+    "title": "Ons Jabeur — Press Conference",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:12:48.207777Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1463view0",
+    "note": "Transcription publiée par le tournoi, 18 février 2019, après le premier tour contre Donna Vekic ; citations retenues dans les questions anglophones, pas dans la question signalée en arabe."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-79bce3c9bdf97f2ba0825910",
+      "excerpt_pointer": "data/candidates.jsonl#w2-79bce3c9bdf97f2ba0825910/text_witness",
+      "excerpt_sha256": "30ca2040e0ec867428d3cb7691bb7b591346761c5e5d05ebd436e4c543f675b1"
+    },
+    {
+      "candidate_id": "w2-8cc57e8c2fda5bcb37f21cbc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8cc57e8c2fda5bcb37f21cbc/text_witness",
+      "excerpt_sha256": "87fab9771413d53e8fd108e15a3b97b424f5f9f9ff226b975be3d68f8b9092ba"
+    },
+    {
+      "candidate_id": "w2-7619d1b98f993531860efe1d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7619d1b98f993531860efe1d/text_witness",
+      "excerpt_sha256": "ff9fb62ab875e91fd0062429bd70eb1e85eeefa9997853db4ccbdd1950e18b2e"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "backstage-buteau-2021",
+    "url": "https://www.backstage.com/magazine/article/michelle-buteau-netflix-standup-comedy-advice-73560/",
+    "title": "Michelle Buteau Talks Emmys, Standup Comedy + the Secret to Doing it All",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:11:36.536322Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1460view1",
+    "note": "Rebecca Aizin, 25 juin 2021 ; extraits écrits de l’entretien The Slate avec Benjamin Lindsay. Vidéos intégrées non visionnées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9bc499770c5c361d48ff2683",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9bc499770c5c361d48ff2683/text_witness",
+      "excerpt_sha256": "a635d22bdac6dc0b8009d03ef6b32dfdcdde6264e40a5682340f5ebd9327b6d2"
+    },
+    {
+      "candidate_id": "w2-abd3b71ef7934181bb2ad7b0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abd3b71ef7934181bb2ad7b0/text_witness",
+      "excerpt_sha256": "fae3edced3ad7b2ef85566d98aa48961332a11ba6360f489ac4944c9e486374c"
+    }
+  ]
+}

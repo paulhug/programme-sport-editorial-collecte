@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tidal-buteau-2019",
+    "url": "https://tidal-mag.com/issue-12-michelle-buteau",
+    "title": "The Best Medicine — Michelle Buteau / Antoni Porowski",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:11:34.751749Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1460view0",
+    "note": "Tidal, numéro 12, automne/hiver 2019 ; conversation conduite par Antoni Porowski, interlocuteurs Michelle / Antoni explicitement distingués."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-25cda065d5d069659ed240ae",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25cda065d5d069659ed240ae/text_witness",
+      "excerpt_sha256": "7be4b94d5a29ffe55244fbcd58a523ba2579b9b69f4a8025f1942d2a2e4c7932"
+    },
+    {
+      "candidate_id": "w2-49575fb16bccd5fabd9013c1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-49575fb16bccd5fabd9013c1/text_witness",
+      "excerpt_sha256": "4c96ab0c61954fd12a60a319013be12f601251e58b9170ecb691e7fd50ed166a"
+    }
+  ]
+}

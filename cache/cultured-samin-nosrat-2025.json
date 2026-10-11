@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "cultured-samin-nosrat-2025",
+    "url": "https://www.culturedmag.com/article/2025/11/25/food-samin-nosrat-thanksgiving-tips-recipe/",
+    "title": "Samin Nosrat Reveals How to Cook for a Crowd Without Losing Your Cool—or Emptying Your Bank Account",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:17:59.393623Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1472view1",
+    "note": "Entretien de Mina Stone, 25 novembre 2025. Texte accessible ; aucun audio écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3da2b900d9ed6a0bb005b0d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3da2b900d9ed6a0bb005b0d6/text_witness",
+      "excerpt_sha256": "cebb687b34d55c31a7a338b052465ce2a85fa7f673f37647692102cbe4cc7f43"
+    },
+    {
+      "candidate_id": "w2-c7d171da17be90b74ac143eb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c7d171da17be90b74ac143eb/text_witness",
+      "excerpt_sha256": "639ae85e2ed54cc2a23a56f3a902efe7808ba2e76ebd19462da92f38152ff6be"
+    }
+  ]
+}

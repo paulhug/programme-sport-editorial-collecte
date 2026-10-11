@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "aol-ylvis-2023",
+    "url": "https://www.aol.com/3-questions-ylvis-norwegian-duo-150000375.html",
+    "title": "3 questions for Ylvis, the Norwegian duo that dared ask, What Does the Fox Say? 10 years ago",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:18:48.546776Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1474view1",
+    "note": "Entretien signé Kevin Polowy, publié le 10 octobre 2023. Aucun morceau écouté pour cette collecte."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-98b0edcceca957323b18a081",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98b0edcceca957323b18a081/text_witness",
+      "excerpt_sha256": "818e9406c4db0478d3e0ba566348dbd6a4a4c823d5e2b3ae4400d4b4ea1c62c8"
+    },
+    {
+      "candidate_id": "w2-4d74541c192c8bf4665e33b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d74541c192c8bf4665e33b5/text_witness",
+      "excerpt_sha256": "0ba20d0060f095ed71272749568c02291c71345da57e9a69605aea8324a301dd"
+    }
+  ]
+}

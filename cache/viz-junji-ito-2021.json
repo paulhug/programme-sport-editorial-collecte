@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "viz-junji-ito-2021",
+    "url": "https://www.viz.com/blog/posts/enter-the-mind-of-junji-ito",
+    "title": "Enter the Mind of Junji Ito",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:18:46.691448Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1474view0",
+    "note": "Questions-réponses publiées par VIZ Media le 17 août 2021 ; témoin anglais éditorial. Langue de l’échange original non explicitée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-024709d277daf51e0a7092ab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-024709d277daf51e0a7092ab/text_witness",
+      "excerpt_sha256": "a20e40fdacfc399ad4aece07fb870f8720a41644d72142a6fdaa69bf130f3227"
+    },
+    {
+      "candidate_id": "w2-e14e2e6a4db2f7c3f4af1db5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e14e2e6a4db2f7c3f4af1db5/text_witness",
+      "excerpt_sha256": "fe7635b2a74ac29fd6ce6d70b4505505ad5912ddb7dcf1c25cb41679de990727"
+    }
+  ]
+}

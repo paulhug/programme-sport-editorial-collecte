@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "universohq-otto-guerra-2019",
+    "url": "https://universohq.com/entrevistas/otto-guerra-levando-laerte-ao-cinema/",
+    "title": "Otto Guerra: levando Laerte ao cinema",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:17:57.468541Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1472view0",
+    "note": "Entretien de Renato Félix, 6 novembre 2019."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1cbce0a589c3b1b9d067d339",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1cbce0a589c3b1b9d067d339/text_witness",
+      "excerpt_sha256": "64b71b6d31ffa187c066ad44b263d18998992411375d3e37fccaaba56e8018ac"
+    },
+    {
+      "candidate_id": "w2-b095e23c6d4d34c18ebc3060",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b095e23c6d4d34c18ebc3060/text_witness",
+      "excerpt_sha256": "53dcb3456caa4ee40cca179921aa6bcf0eb6591ee5b6bc0dd6a0596dfc1510b9"
+    }
+  ]
+}

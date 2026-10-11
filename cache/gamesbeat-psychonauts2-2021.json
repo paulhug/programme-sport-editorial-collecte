@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "gamesbeat-psychonauts2-2021",
+    "url": "https://gamesbeat.com/psychonauts-2-interview-double-fine-nears-the-finish-line/",
+    "title": "Psychonauts 2 interview — Double Fine nears the finish line",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:16:47.477464Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1469view0",
+    "note": "Entretien de Mike Minotti publié le 6 août 2021 ; transcription éditée. Aucun jeu parcouru."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-03c3ddba37c9990cc2af0dba",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03c3ddba37c9990cc2af0dba/text_witness",
+      "excerpt_sha256": "796ae62f887a02a8ce43e216e31ba9f19298d2263962ba885099f0bf613684a5"
+    },
+    {
+      "candidate_id": "w2-ff2b1242b1606ed1bad12e9a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff2b1242b1606ed1bad12e9a/text_witness",
+      "excerpt_sha256": "91145d72e0b8bf5dd877d3a20f014e9169b18cc7ae794ed45e6eb4c163d045c1"
+    }
+  ]
+}

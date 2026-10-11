@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "cvgs-shorthike-2021",
+    "url": "https://criticalvideogamestudies.com/youve-got-a-friend-in-me-gamification-of-friendship-in-a-short-hike-and-animal-crossing-new-horizons/",
+    "title": "You’ve Got a Friend In Me: Gamification of Friendship in A Short Hike and Animal Crossing New Horizons",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:13:33.208693Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1466view0",
+    "note": "Analyse signée allisongentry, 6 novembre 2021 / 19 septembre 2022 ; cite deux répliques et affiche des captures. Texte contrôlé, captures et vidéo de parcours non contrôlées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cfe3608787dd26432f566801",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cfe3608787dd26432f566801/text_witness",
+      "excerpt_sha256": "01a3c5c22aeb99730e2a5112f2fb8d3fa8fd6f33d61dc8add109265bdcdfb8b1"
+    }
+  ]
+}

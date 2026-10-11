@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "nasa-bear-2020",
+    "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/be-a-nasa-astronaut/",
+    "title": "Be a NASA Astronaut — Houston We Have a Podcast, épisode 136",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:12:50.048221Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1463view1; turn1464view0; turn1464view1",
+    "note": "Transcription NASA : rencontre en direct le 6 mars 2020, publication le 20 mars 2020 ; épisode 136. Seul le texte a été consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-196355cc50e36862beb828c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-196355cc50e36862beb828c5/text_witness",
+      "excerpt_sha256": "ef57d9818d328ffb63332380485388704c019050cd6e92db34d895bfc6f624c2"
+    },
+    {
+      "candidate_id": "w2-0f285b6485487f2d2e1f769f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f285b6485487f2d2e1f769f/text_witness",
+      "excerpt_sha256": "3787c6cc2ddf99b9d84ec095cc8d26cadcde653bfc03c54d7d86d08d3d4ae62e"
+    }
+  ]
+}

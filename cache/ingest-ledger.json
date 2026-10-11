@@ -8350,5 +8350,89 @@
       "217d0457efb4244278e7ba430499deb30b3de71fb7c0105f2c7dd278667f514d",
       "8806d61995b1db68721af7f6dee43ae53b39946b18f8f18dc293c8a15e9c2d58"
     ]
+  },
+  "tidal-buteau-2019": {
+    "quoted_words": 22,
+    "processed": [
+      "b3534feb8b98bd036dc6467b71c12760da31d7b2d558ddac3b2ad4f46a1ccbdb",
+      "aa0d0abfe06732ec07f8a1b96eb95d7aaed25846ae7355e7fe850f7dd2d1d751"
+    ]
+  },
+  "backstage-buteau-2021": {
+    "quoted_words": 20,
+    "processed": [
+      "2a45936edb1fdad24366a6264e33fbb1571a09d769b2bae66e0a3e30e9c8bda5",
+      "c676cc254d9cbf043be86560bde67275eb565bbacb18f886fd60e6f61590c05c"
+    ]
+  },
+  "dubai-jabeur-2019": {
+    "quoted_words": 24,
+    "processed": [
+      "309bca733995ea19e2b442bda3eb4e198cc8640ae9b584cdce51e3651ccef2e3",
+      "ff3ca4d9cd760ab621b9cebda9cefebba7d27c30e78a665d29cf648969e93978",
+      "c1bb0998a214f029c48528af1f5686fa3931d3f6cb6e71cbc99747d15edf5411"
+    ]
+  },
+  "nasa-bear-2020": {
+    "quoted_words": 17,
+    "processed": [
+      "3520532708c6f23c0dad5e1c9f61b32015ab428cdbe453b2680407d7d95cb924",
+      "17f307fe8912bc8d44f1e465c24338f88a310c8d24d1067e3e39e259584055bb"
+    ]
+  },
+  "cvgs-shorthike-2021": {
+    "quoted_words": 11,
+    "processed": [
+      "c55a87a40e01ecad5a8e321f644e3da1a3af98632217f5949607a5ece008afa0"
+    ]
+  },
+  "gamesbeat-psychonauts2-2021": {
+    "quoted_words": 22,
+    "processed": [
+      "cff2bde527a0fff23753cc41a02e415e4d94db62e9b2de28c7160a9845ddc9be",
+      "7f8b004115711437e732bbb13568d28e5ab28fc840dc9a41b08965a682e5f689"
+    ]
+  },
+  "wikiquote-30rock-season4": {
+    "quoted_words": 25,
+    "processed": [
+      "7646f5fe0575c037ec9d4a2fa761b1e8adc72abe2e53ff011dfba370710b6259",
+      "61e07b1bd28a959a9d4d61940dfe88368169ee876571a8b0a9fb26618c0783c7"
+    ]
+  },
+  "wikiquote-golden-girls-season1": {
+    "quoted_words": 22,
+    "processed": [
+      "41e7209c5502551bfe2da8f0c523c9f845947c09c506cdc0dcd16a69508ade06",
+      "3b328676d65d23777bc338fb29f4e4858a0911c00b1623d5bc26a34bf223d1b6"
+    ]
+  },
+  "universohq-otto-guerra-2019": {
+    "quoted_words": 21,
+    "processed": [
+      "a0e516be5a34bdf8e25808361d2c45dd00b3b5a0c3d9939b6181a0cbd0ef7816",
+      "2318b121fe0b3aae610d6f788230a8c246d95f90b45b34f2d9981a365540ac85"
+    ]
+  },
+  "cultured-samin-nosrat-2025": {
+    "quoted_words": 22,
+    "processed": [
+      "003b8d52ac275251c3dbbcc3c54f3ffd76757c6eb9b158cc6e0d80e7160cd88b",
+      "55e2f230e268e7b0522fd3d674b257e2caa59b6a405772e54ae2e3fa865741ad"
+    ]
+  },
+  "viz-junji-ito-2021": {
+    "quoted_words": 22,
+    "processed": [
+      "e8a7513ad994754e7cb5bf7e64765f9fe082c78738fc5961080ff92c04ac916c",
+      "71b1f36c4e51b0e79a36cac1eb7627b4888ab7930f4db14af48b9ca79ea1f578"
+    ]
+  },
+  "aol-ylvis-2023": {
+    "quoted_words": 21,
+    "processed": [
+      "1def99a164a59e199f7e74fd24db90e11a6e3c60af6ba187a70b59c84ae06d82",
+      "3ff1eafa978d4269dfb4f3cefc82a4a4239bc2b81c06b12e936466e79320cfce"
+    ]
   }
 }

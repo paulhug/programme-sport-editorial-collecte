@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T06:08:59.722836+00:00",
+  "checked_at": "2026-10-11T06:18:51.679918+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2502,
-  "new_candidates": 1534,
+  "candidates": 2526,
+  "new_candidates": 1558,
   "lots_added": [
     "160",
     "161",
@@ -518,17 +518,29 @@
     "670",
     "671",
     "672",
-    "673"
+    "673",
+    "674",
+    "675",
+    "676",
+    "677",
+    "678",
+    "679",
+    "680",
+    "681",
+    "682",
+    "683",
+    "684",
+    "685"
   ],
-  "next_lot": "674",
-  "opened_text_proofs": 2500,
-  "opened_primary_text_proofs": 1320,
-  "opened_secondary_text_proofs": 1180,
-  "distinct_source_urls": 1141,
+  "next_lot": "686",
+  "opened_text_proofs": 2524,
+  "opened_primary_text_proofs": 1339,
+  "opened_secondary_text_proofs": 1185,
+  "distinct_source_urls": 1153,
   "rejected_duplicates": 49,
   "new_rejected_duplicates": 13,
   "verification_levels": {
-    "opened_text_match": 2500,
+    "opened_text_match": 2524,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -1139,6 +1151,24 @@
       "retrieval_ref": "turn1444view0",
       "status": "400 timeout",
       "action": "Source différée ; aucun extrait enregistré ; pas de nouvelle tentative."
+    },
+    {
+      "url": "https://iwataasks.nintendo.com/interviews/ds/zelda/1/0/",
+      "retrieval_ref": "turn1459view0",
+      "status": "502",
+      "action": "Différé sans contournement ni extrait."
+    },
+    {
+      "url": "https://thecomicscomic.com/2013/05/13/meet-me-in-new-york-michelle-buteau/",
+      "retrieval_ref": "turn1459view1",
+      "status": "400 timeout",
+      "action": "Différé sans extrait ; autre entretien indépendant recherché."
+    },
+    {
+      "url": "https://octodad.fandom.com/wiki/Stacy",
+      "retrieval_ref": "turn1466view1",
+      "status": "402",
+      "action": "Aucun extrait ; source différée sans contournement."
     }
   ],
   "source_decisions": [
