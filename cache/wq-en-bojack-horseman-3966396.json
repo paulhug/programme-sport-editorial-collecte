@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-bojack-horseman-3966396",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3966396",
+    "title": "BoJack Horseman",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3966396",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot778"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7ff798507f9f852e7127a337",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ff798507f9f852e7127a337/text_witness",
+      "excerpt_sha256": "dae669be2644ad631ae74f06077ddf4230c653dc45e6784d4f8df370506caa9e"
+    },
+    {
+      "candidate_id": "w2-7845dc1dba2d46ea4c140cf0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7845dc1dba2d46ea4c140cf0/text_witness",
+      "excerpt_sha256": "979af4f833c17ddce1d50192339a209aa7a8b69a459c3e43ffdac860748d2527"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-the-west-wing-3954416",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3954416",
+    "title": "The West Wing",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3954416",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot778"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f685769f7861930db7bce28c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f685769f7861930db7bce28c/text_witness",
+      "excerpt_sha256": "0bfa59256a5c84b1db54977a99a1d87835fa360d0f7575f7d4c98228d0583c85"
+    }
+  ]
+}

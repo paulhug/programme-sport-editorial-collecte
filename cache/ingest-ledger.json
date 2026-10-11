@@ -10537,5 +10537,33 @@
       "99f997cc0939559233681b8bc0d80988bda24e71018e86a53a2c116c908fe987",
       "5b942f898e0620dfbec233f0bdd7bb9f24d9647373aaf20f4d739f5c23d8bc80"
     ]
+  },
+  "wq-en-the-wire-3930294": {
+    "quoted_words": 24,
+    "processed": [
+      "ec5bfc7d986ff40e48d0a96c1679ca53138a2bb7baaaeff812660505f54c4bce",
+      "66807eb68efdd0fb50186fd43938a0f84e8295de05e99a655d138fe20a149637",
+      "2eb742380bb8750590fc9b9b8a94da707995b191b97b7f7503554d098f006cea"
+    ]
+  },
+  "wq-en-bojack-horseman-3966396": {
+    "quoted_words": 8,
+    "processed": [
+      "5eac69b6e20d664306250206dbc99c0a8fcad759fe37fefbc7b4e6ec4fcc8038",
+      "1124bf011a136749f3f2477704372fa9be9e2f34ddfd4b480291cd903fbca565"
+    ]
+  },
+  "wq-en-the-west-wing-3954416": {
+    "quoted_words": 16,
+    "processed": [
+      "39715b401a4ac131b7855f23666a04658635f6594b1344ab3e435983ee4d71fc"
+    ]
+  },
+  "wq-en-sherlock-tv-series--3956547": {
+    "quoted_words": 21,
+    "processed": [
+      "c2dc7c11b62f4784e796302b94f02ea3e43dbe6a7166b69a2a6470d4b52bdcd0",
+      "443e055330900e518511d9081993f7fba051a86e64f116f27489ab0e34029749"
+    ]
   }
 }

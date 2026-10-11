@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-the-wire-3930294",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3930294",
+    "title": "The Wire",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:30:00Z",
+    "revision": "oldid 3930294",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot778"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cb2545ba7be73d0fe7e10e1b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb2545ba7be73d0fe7e10e1b/text_witness",
+      "excerpt_sha256": "ce7b1b9051ef255fd249535fc263596314b1552aa6cd359bffc1931be5ad37cd"
+    },
+    {
+      "candidate_id": "w2-c846f226776774621c612757",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c846f226776774621c612757/text_witness",
+      "excerpt_sha256": "04069439867fb31492bfdf6db0afe09be51d04388a42de12319ebfde2613c9c9"
+    },
+    {
+      "candidate_id": "w2-9bcdf91d0538ab9f247ff594",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9bcdf91d0538ab9f247ff594/text_witness",
+      "excerpt_sha256": "fb416211ba1564119ac37716f0f81905b686730898504f7d10eb2c69e7c0effb"
+    }
+  ]
+}

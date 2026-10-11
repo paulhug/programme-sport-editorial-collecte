@@ -123,6 +123,9 @@ Lot 776 : 11 citations, 6 sources nouvelles, 0 rejet. *La Haine* (15, originaux 
 
 Lot 777 : 7 citations, 3 sources nouvelles, 0 rejet. *The Princess Bride* (24), *Bridesmaids* (21), *Derry Girls* (13). « As you wish » déjà à l’index. « I love my wee fingers » et « I’m not being individual on my own » déjà dans le corpus. Traductions de travail. `verify` : 3 102. Tests : 18, OK. Prochain lot : 778.
 
+Lot 778 : 8 citations, 4 sources nouvelles, 0 rejet. *The Wire* (24), *BoJack Horseman* (8, le milieu du discours est déjà à l’index), *The West Wing* (16), *Sherlock* (21, auteur non nommé). « You come at the king » déjà à l’index. *Breaking Bad*, *Mad Men* et *The Simpsons* ouverts : pages-index, pas de répliques exploitables. Traductions de travail. `verify` : 3 110. Tests : 18, OK. Prochain lot : 779.
+
+
 
 
 
