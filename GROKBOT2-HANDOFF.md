@@ -174,3 +174,28 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 - Outils : `run.sh LOT` (construction + dédoublonnage interne et Grok classique), `pub.sh LOT "message"` (vérification HEAD = origin, ingestion, verify, tests, registre, commit, push), `dl.py` (extraction des répliques d’un scénario BBC), `hdr.py` (en-tête de lettre Sévigné), `pick.py`, `srch.py`. `wsx.py` corrigé : les noms de fichiers incluent un hachage du titre (les longs titres se télescopaient).
 - Pistes restantes : scénarios BBC non encore exploités (inside-no9 s1e2 et s3e2, still-game s7e1, men-behaving-badly s6e1, power-of-the-dog : format PDF non extrait par `dl.py`, à lire autrement) ; Sévigné vol. 11-14 (titres Wikisource à retrouver, l’API renvoie une erreur) ; Darwin *Origin* XII-XIII et *Beagle* autres chapitres ; Franklin sections 17+ ; Kalîla wa Dimna (autres chapitres, OCR) ; PDF Nobel (Gao, Oe, Soljenitsyne, Mo Yan) ; discours de Hugo (page « LA MISÈRE » ne contient pas le discours de 1849 attendu).
 - Reprise exacte : **lot suivant = 9050**. Depuis `/workspace/wq/p2` : écrire `l9050.py`, puis `./run.sh 9050` et `./pub.sh 9050 "message"`.
+
+## Phase 3 — checkpoint 8 (lots 9050-9063, 12/10/2026)
+
+- HEAD de départ vérifié : `9934fd658856faa9ef99f5e25bf7b192193ef927` (local = origin).
+- Dédoublonnage Grok classique rafraîchi (lecture seule) : `origin/grok/editorial-citations-2027` = `f2ce19c` (lot 792, 3 176 lignes dans `data/candidates.jsonl`). Recontrôle des lots 9041-9049 (216 propositions) contre ce snapshot : **0 recoupement** (exact ou flou, `dedup.py`). Lots 9050-9063 : 0 recoupement avec Grok classique.
+- Lots ajoutés (acceptées / soumises à l’outil) :
+  - 9050 (11/11) : Darwin, *Origin* XII-XIII ; Franklin, *Autobiographie* sections 17-18 ; Collodi, *Pinocchio* (ch. 4, 16) ; Tchekhov, « La Mort d’un fonctionnaire » ;
+  - 9051 (17/17) : *Pinocchio* (ch. 1, 5, 17, 18) ; Tchekhov (« Le Malfaiteur », « Un nom de cheval », « Le Registre des réclamations », « Le Sous-officier Prichibéïev ») ;
+  - 9052 (10/10) : Hašek, *Švejk* (éd. 1983) ; Larra, « Vuelva usted mañana », « El castellano viejo » ;
+  - 9053 (11/11) : *Švejk*, 8 autres chapitres (locuteur vérifié dans le contexte ; répliques d’attribution incertaine écartées) ;
+  - 9054 (19/19) : *Pinocchio*, 17 autres chapitres (« riletto e controllato ») ;
+  - 9055 (14/14) et 9056 (15/15) : Machado de Assis, *Memórias Póstumas de Brás Cubas* (éd. 1881) ;
+  - 9057 (14/14) : Tucholsky (*Weltbühne* 1932), Kraus (*Fackel* 1911), Mühsam (1904), Hebbel (*Gartenlaube* 1887), Kafka (éd. Brod 1931) ;
+  - 9058 (9/9) : Lu Xun (« Ah Q », « Kong Yiji ») en chinois ; Caragiale en roumain (pages OCR non relues, passages lisibles) ;
+  - 9059 (6/6) : scénarios BBC Writersroom restants (Men Behaving Badly s6e1, Inside No. 9 s3e2, Still Game s7e1) — `protected=true` ; nouveau parseur `dl2.py` (format « NOM: ») ;
+  - 9060 (4/5) : conférences Nobel en PDF original, Mo Yan (chinois) et Han Kang (coréen) — `protected=true` ; 1 doublon de réserve rejeté par l’outil (Han Kang) ;
+  - 9061 (5/5) : Hugo, discours « Détruire la misère » (1849, page d’extraits sans édition source : signalé) et « Liberté de l’enseignement » (1850, *Actes et paroles*, Hetzel) ;
+  - 9062 (11/11) : Kalîla wa Dimna (3 chapitres nouveaux, OCR) ; Darwin, *Beagle* (7 chapitres nouveaux) ;
+  - 9063 (9/9) : Krasicki, *Bajki i przypowieści* (éd. Sanok 1856), en polonais.
+- Bilan de la session : **155 acceptées** (toutes A), 156 soumises, 1 doublon outil. Écartées avant ingestion : 6 pour le budget de 25 mots par URL (9050 : 4 ; 9052 : 1 ; 9058 : 1), 1 phrase non appariée (Mo Yan : phrase coupée par un saut de ligne du PDF). 109 URL sources nouvelles (toutes primaires), 0 secondaire, 22 auteurs, 107 œuvres/chapitres/épisodes. Langues : it 30, pt 29, en 18, cs 17, de 14, ru 12, pl 9, zh 7, fr 5, es 4, ro 4, ar 4, ko 3 ; 151 traductions françaises de travail (non officielles). 10 fiches protégées en revue des droits ; 145 prêtes pour un usage éventuel.
+- **Phase 3 (lots 9012-9063) : 1 160 fiches acceptées.** Corpus Grok Bot 2 (9001-9063) : 1 431 (A 1 289, B 30, C 109, D 1, E 2). Statuts : prête 908, revue droits 411, revue vérification 109, exclue 3.
+- Horodatages (horloge du box, UTC+2) : début 00:15:37 ; ingestions 9050 00:16:24, 9051 00:17:01, 9052 00:17:40, 9053 00:18:15, 9054 00:19:07, 9055 00:20:14, 9056 00:20:29, 9057 00:21:18, 9058 00:22:03, 9059 00:22:58, 9060 00:23:56, 9061 00:24:30, 9062 00:25:09, 9063 00:25:46. Même réserve qu’au checkpoint 7 : ces intervalles paraissent courts au regard des opérations ; durées par étape non séparables.
+- Limites : aucune vérification sur fac-similé par Grok Bot 2 (le niveau « relu » cité est celui des contributeurs Wikisource) ; Caragiale et Kalîla wa Dimna = OCR non relu ; Oe (PDF japonais) et Gao (PDF chinois) non extractibles (texte image) ; Soljenitsyne : PDF partiel (OCR, césures) écarté ; Inside No. 9 « Silent Night » quasi sans dialogue ; scénarios BBC désormais épuisés (toutes les URL de `bbc/l_*.txt` utilisées).
+- Pistes : autres nouvelles de Tchekhov et chapitres de *Švejk* (≈15 non utilisés), autres fables de Krasicki (≈50), *Brás Cubas* (≈70 chapitres non utilisés), Lu Xun (autres nouvelles de 《呐喊》), Caragiale (Momente și schițe), de.wikisource catégorie « Aphorismus » (Lichtenberg « Die Natur »), Kalîla wa Dimna (خطبة الكتاب, باب برزويه : OCR).
+- Reprise exacte : **lot suivant = 9064**. Depuis `/workspace/wq/p2` : écrire `l9064.py`, puis `./run.sh 9064` et `./pub.sh 9064 "message"`. Avant reprise : `git show origin/grok/editorial-citations-2027:data/candidates.jsonl > /tmp/gc.jsonl` puis `sed 's#^R=.*#R="/tmp/gc.jsonl"#' tools/grokbot2/dedup.py > /tmp/dedupgc.py`.
