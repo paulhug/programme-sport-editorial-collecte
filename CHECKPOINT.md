@@ -157,6 +157,9 @@ Lot 792 : *Goodfellas*, 2 citations, 24 mots, 0 rejet. Nicholas Pileggi et Marti
 
 Lot 793 : *Heathers*, 4 citations, 25 mots, 0 rejet. Daniel Waters. Heather Chandler : « Fuck me gently with a chainsaw. » et « Did you have a brain tumor for breakfast? » Veronica : « What is your damage, Heather?! » Le père de Kurt : « I love my dead gay son. » Non reprises, plafond plein : « LICK IT UP, BABY! » et « How very. » Traductions de travail. `verify` : 3 180. Tests : 18, OK. Prochain lot : 794.
 
+Lot 794 : *Scarface* (1983), 3 citations, 24 mots, 0 rejet. Oliver Stone. Elvira Hancock : « Lesson number two: Don't get high on your own supply. » La page lui donne la réplique ; Frank Lopez la répète ensuite. Tony Montana : « SAY HELLO TO MY LITTLE FRIEND! » et « So say good night to the bad guy! » Non repris, trop long pour le reste : « All I have in this world is my balls and my word… » (20 mots). Traductions de travail. `verify` : 3 183. Tests : 18, OK. Prochain lot : 795.
+
+
 
 
 

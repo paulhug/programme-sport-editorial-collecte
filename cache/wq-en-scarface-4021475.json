@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-scarface-4021475",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4021475",
+    "title": "Scarface (1983 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:30:00Z",
+    "revision": "oldid 4021475",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot794"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e762656e3d172b6c1bc181d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e762656e3d172b6c1bc181d9/text_witness",
+      "excerpt_sha256": "82c73ce812f9a6629ef6f20506839ec6a7d85d90fc90cfe80dfd351e5de5dd33"
+    },
+    {
+      "candidate_id": "w2-a4ef01d240a83d62bee3fa2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4ef01d240a83d62bee3fa2d/text_witness",
+      "excerpt_sha256": "19167bd2ff6ba521443fb3a6d90a4069086387a0e99f272cb62a654cf7a07e21"
+    },
+    {
+      "candidate_id": "w2-4046cd33298a0f6bb3d47ba9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4046cd33298a0f6bb3d47ba9/text_witness",
+      "excerpt_sha256": "6666b619616bb992a86575a217b318dd8e4d1e052d5d982c92f3333c362bf8b9"
+    }
+  ]
+}
