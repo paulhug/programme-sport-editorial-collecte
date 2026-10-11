@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "tom-gauld-npr-wunc-2020",
+    "url": "https://www.wunc.org/2020-04-19/scientists-are-human-too-questions-for-cartoonist-tom-gauld",
+    "title": "Petra Mayer — entretien par courriel Tom Gauld, NPR/WUNC, 19 avril 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:48:09.019506Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1285view0",
+    "note": "Entretien NPR par courriel repris par WUNC ; date d’article 2020, pied Copyright 2023 distinct."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-51bd8004d404b6e253e43e5f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-51bd8004d404b6e253e43e5f/text_witness",
+      "excerpt_sha256": "4a198fdaadc5930b00f4fbfaf806ed031b001a22a52bcdbba2b26464f6add658"
+    }
+  ]
+}

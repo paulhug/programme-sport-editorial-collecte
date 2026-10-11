@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "itoi-orangepage-2025",
+    "url": "https://www.orangepage.net/life-style/series-life-style/interview/134350",
+    "title": "Shigesato Itoi — entretien Orange Page net, 13 juillet 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:49:46.490813Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1291view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-be712e1a3afc0d0b6177771b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-be712e1a3afc0d0b6177771b/text_witness",
+      "excerpt_sha256": "e028f8e70459aa041386ffac365e1676a99dc475f14a699fb03b31c9cc8c0950"
+    }
+  ]
+}

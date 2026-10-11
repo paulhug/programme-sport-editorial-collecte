@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "moonrise-kingdom-enwq",
+    "url": "https://en.wikiquote.org/wiki/Moonrise_Kingdom",
+    "title": "Moonrise Kingdom — Wikiquote anglais, révision 4000033",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:50:37.716842Z",
+    "revision": "4000033",
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1293view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a84c32f907660901b26d5900",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a84c32f907660901b26d5900/text_witness",
+      "excerpt_sha256": "1b0816bd1dcf7762628a7eeed2fed241672fad57962ec9f72a61b7307f44ceea"
+    },
+    {
+      "candidate_id": "w2-3dbd958acba082fba0c37850",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3dbd958acba082fba0c37850/text_witness",
+      "excerpt_sha256": "d68e7519fdd6959b57dc3e199ae28f1dc2f14e13ba0019cd73d62c9afee3c107"
+    }
+  ]
+}

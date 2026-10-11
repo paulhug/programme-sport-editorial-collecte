@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "bovi-africainterviews-2015",
+    "url": "https://www.africainterviews.com/bovi/",
+    "title": "Sam Umukoro — Bovi, Africa Interviews, 5 janvier 2015",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:50:36.021086Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1293view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-45bbbbbbf7dd8322d4fbff99",
+      "excerpt_pointer": "data/candidates.jsonl#w2-45bbbbbbf7dd8322d4fbff99/text_witness",
+      "excerpt_sha256": "2b6497c0eaee6dec4d946971bc413450399491dc543da0c083a762a524318bbf"
+    }
+  ]
+}

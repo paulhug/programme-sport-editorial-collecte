@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "kirikou-sorciere-frwq",
+    "url": "https://fr.wikiquote.org/wiki/Kirikou_et_la_Sorci%C3%A8re",
+    "title": "Kirikou et la Sorcière — Wikiquote français, révision 318716",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:47:30.818321Z",
+    "revision": "318716",
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1282view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a7aef4dafd970ebfad4c29ec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a7aef4dafd970ebfad4c29ec/text_witness",
+      "excerpt_sha256": "f91ad868490549d06e5930a1322b8653335c7b68bcc0bf7659eb4eeabd084ff4"
+    },
+    {
+      "candidate_id": "w2-08eca1f01fbbf24cc8829f30",
+      "excerpt_pointer": "data/candidates.jsonl#w2-08eca1f01fbbf24cc8829f30/text_witness",
+      "excerpt_sha256": "4966b91da9531f5b5395cbd4ea74d311e6b8e61992ec38e1ed53cdc539f54dcc"
+    }
+  ]
+}

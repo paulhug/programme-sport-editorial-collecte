@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "watanabe-animecorner-2026",
+    "url": "https://animecorner.me/interview-shinichiro-watanabe-on-creation-process-flamenco-idea-lazarus-more/",
+    "title": "Jorge Manuel Sanchez Moreno Cardenas — Shinichiro Watanabe, Anime Corner, 26 mai 2026",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:49:00.126355Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1287view1",
+    "note": "Entretien avec interprète, légèrement édité pour clarté ; réalisé à Manga Barcelona 2025, publié 2026. Langue orale non explicitement précisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e1e94ceaae81a0d487de351",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e1e94ceaae81a0d487de351/text_witness",
+      "excerpt_sha256": "296bedc9875f3c001de83cf7a8a95e24b05189340dd808c4812fc844cb4bd090"
+    }
+  ]
+}

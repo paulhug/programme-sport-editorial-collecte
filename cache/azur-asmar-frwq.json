@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "azur-asmar-frwq",
+    "url": "https://fr.wikiquote.org/wiki/Azur_et_Asmar",
+    "title": "Azur et Asmar — Wikiquote français, révision 363719",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:48:05.336581Z",
+    "revision": "363719",
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1284view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9b4f2e8f6b55a973db50aced",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b4f2e8f6b55a973db50aced/text_witness",
+      "excerpt_sha256": "0d1f6600e5b8f40396bc4ed1acde73c2ffbcaa4dd6bc6fd1c4740ee30c2af91f"
+    }
+  ]
+}

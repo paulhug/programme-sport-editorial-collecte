@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "kitano-bfi-kubi-2025",
+    "url": "https://www.bfi.org.uk/interviews/takeshi-kitano-kubi",
+    "title": "Blake Simons — Takeshi Kitano, entretien BFI, 9 juin 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:46:39.416732Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1278view0",
+    "note": "Entretien traduit avec remerciement à Kanako Fujita ; langue orale d’origine non précisée explicitement dans la page."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea55e78c2ec30af02fa987dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea55e78c2ec30af02fa987dd/text_witness",
+      "excerpt_sha256": "d0b7c7044d6107916130d56646c03034a525ed334df548ed11c18b7251b1a474"
+    }
+  ]
+}

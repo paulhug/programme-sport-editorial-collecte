@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "lee-ridley-voice-2022",
+    "url": "https://www.voicemag.uk/interview/11340/interview-with-lee-ridley-aka-lost-voice-guy",
+    "title": "Tom Inniss — entretien Lee Ridley, Voice Magazine, 24 juillet 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:46:41.017999Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1278view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8676061a5b7dc7572cdb081f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8676061a5b7dc7572cdb081f/text_witness",
+      "excerpt_sha256": "0e8fb9b2cfc63bb4ec81b11fdaff6565ac871064fe43638501126502cbf04c23"
+    },
+    {
+      "candidate_id": "w2-5f6dcc9cdcd0291bf2ca969b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f6dcc9cdcd0291bf2ca969b/text_witness",
+      "excerpt_sha256": "4aedca2b36db864ac34ab25013e82e2974a10b60b75f9d78b44d01504a928728"
+    }
+  ]
+}

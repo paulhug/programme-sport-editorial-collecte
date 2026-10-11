@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "nabil-bcg-firstgig-2022",
+    "url": "https://www.comedy.co.uk/live/fgwg/nabil-abdulrashid/",
+    "title": "Si Hawkins — Nabil Abdulrashid, First Gig Worst Gig, 25 février 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:48:07.157071Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1284view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-44272a7857b1c02b520baab9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-44272a7857b1c02b520baab9/text_witness",
+      "excerpt_sha256": "bb68946919ac4ea7d89caed7c12586ec2e76fd142a540f9139d4ac660512c69a"
+    }
+  ]
+}

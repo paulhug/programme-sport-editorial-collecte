@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "mehreen-karim-tci-2026",
+    "url": "https://thecreativeindependent.com/people/chef-mehreen-karim-on-keeping-the-playful-part-of-you-alive/",
+    "title": "Jun Chou — Mehreen Karim, The Creative Independent, 2 octobre 2026",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:49:44.676077Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1291view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f8943a6d39f63318add4c000",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f8943a6d39f63318add4c000/text_witness",
+      "excerpt_sha256": "7dbd7a8b40c1a3cae542b09e838a32e130d856a4f862eca9f76437de7079bb3c"
+    },
+    {
+      "candidate_id": "w2-79d274e3a942550abdd98ced",
+      "excerpt_pointer": "data/candidates.jsonl#w2-79d274e3a942550abdd98ced/text_witness",
+      "excerpt_sha256": "4b7ab44d0a343da84a0c88a79e3989c8c527392ed358ce45407d898ca877556d"
+    }
+  ]
+}

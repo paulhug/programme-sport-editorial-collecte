@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "loyiso-gola-btj-2017",
+    "url": "https://www.beyondthejoke.co.uk/content/4217/interview-rarely-asked-questions-loyiso-gola",
+    "title": "Bruce Dessau — Loyiso Gola, Rarely Asked Questions, 15 juillet 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:46:42.786509Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1278view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3f95a271736300e6dca5788d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f95a271736300e6dca5788d/text_witness",
+      "excerpt_sha256": "39d1d70424461976f93e1eec3fe861d4533b13d7332cc12aa5da476dc9fb09ce"
+    },
+    {
+      "candidate_id": "w2-5f40fafeba29c32bbab3b458",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f40fafeba29c32bbab3b458/text_witness",
+      "excerpt_sha256": "9025f6e81833b0b958e8abf7c7ef8b356da4b07940b1a9d1e8a66373e1efad83"
+    }
+  ]
+}

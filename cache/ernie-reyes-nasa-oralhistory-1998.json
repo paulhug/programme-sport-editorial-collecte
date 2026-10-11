@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ernie-reyes-nasa-oralhistory-1998",
+    "url": "https://www.nasa.gov/wp-content/uploads/2025/08/reyesre-9-1-98.pdf?emrc=898924",
+    "title": "Raul E. Ernie Reyes — histoire orale JSC, entretien Carol Butler, 1 septembre 1998",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:49:01.829693Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1287view2",
+    "note": "PDF officiel de 134 pages ; transcription écrite consultée, pas d’écoute. Passage sur les dessins Snoopy également contrôlé via turn1288view1."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-76eeb5be2286b991a7bc1b77",
+      "excerpt_pointer": "data/candidates.jsonl#w2-76eeb5be2286b991a7bc1b77/text_witness",
+      "excerpt_sha256": "7c9ff49f373af929dd15bf9b0d2231301e2e34989e3051356781f802181ef98c"
+    },
+    {
+      "candidate_id": "w2-00ce549ded08ff1547391643",
+      "excerpt_pointer": "data/candidates.jsonl#w2-00ce549ded08ff1547391643/text_witness",
+      "excerpt_sha256": "fac993883ae0885731a3e359ac2881545a48acf6d8d99b24db1ab7a41ff15b4e"
+    }
+  ]
+}

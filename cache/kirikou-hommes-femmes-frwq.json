@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "kirikou-hommes-femmes-frwq",
+    "url": "https://fr.wikiquote.org/wiki/Kirikou_et_les_Hommes_et_les_Femmes",
+    "title": "Kirikou et les Hommes et les Femmes — Wikiquote français, révision 318718",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T04:47:32.445039Z",
+    "revision": "318718",
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1282view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6c75747382d380c591d75568",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c75747382d380c591d75568/text_witness",
+      "excerpt_sha256": "05b10f163c41c01d0bba0aba935b6452dabc8d94dace3fb3d4706a46390c3e95"
+    },
+    {
+      "candidate_id": "w2-0c72dc59089e11fd4dca2cf7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c72dc59089e11fd4dca2cf7/text_witness",
+      "excerpt_sha256": "8df701dd688ad5589ef137f2b971fef9006380cdcedefae699921de9d8bd8299"
+    }
+  ]
+}

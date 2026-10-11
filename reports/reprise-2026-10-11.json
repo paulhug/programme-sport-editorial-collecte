@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T04:44:15.196305+00:00",
+  "checked_at": "2026-10-11T04:50:41.810532+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2195,
-  "new_candidates": 1227,
+  "candidates": 2217,
+  "new_candidates": 1249,
   "lots_added": [
     "160",
     "161",
@@ -371,17 +371,32 @@
     "523",
     "524",
     "525",
-    "526"
+    "526",
+    "527",
+    "528",
+    "529",
+    "530",
+    "531",
+    "532",
+    "533",
+    "534",
+    "535",
+    "536",
+    "537",
+    "538",
+    "539",
+    "540",
+    "541"
   ],
-  "next_lot": "527",
-  "opened_text_proofs": 2193,
-  "opened_primary_text_proofs": 1107,
-  "opened_secondary_text_proofs": 1086,
-  "distinct_source_urls": 994,
+  "next_lot": "542",
+  "opened_text_proofs": 2215,
+  "opened_primary_text_proofs": 1122,
+  "opened_secondary_text_proofs": 1093,
+  "distinct_source_urls": 1009,
   "rejected_duplicates": 47,
   "new_rejected_duplicates": 11,
   "verification_levels": {
-    "opened_text_match": 2193,
+    "opened_text_match": 2215,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -904,6 +919,12 @@
       "retrieval_ref": "turn1263view0",
       "result": "403 Forbidden",
       "action": "Piste différée sans citation ingérée."
+    },
+    {
+      "url": "https://www.imdb.com/title/tt2262227/quotes/?item=qt2539401",
+      "retrieval_ref": "turn1280view0",
+      "status": "403 Forbidden",
+      "decision": "Aucun candidat ingéré ; source abandonnée sans contournement ni essai de miroir."
     }
   ],
   "source_decisions": [
@@ -1059,6 +1080,11 @@
       "retrieval_ref": "turn1231view2",
       "decision": "Notice explicite requires a subscription L20 ; aucun extrait ingéré, aucun contournement.",
       "candidates": 0
+    },
+    {
+      "url": "https://pitchfork.com/features/moodboard/mdou-moctar-afrique-victime-interview/",
+      "retrieval_ref": "turn1287view0",
+      "decision": "Aucun extrait ingéré : pied de page interdit expressément reproduction, distribution, transmission et cache sans autorisation écrite préalable de Condé Nast. Aucun miroir recherché."
     }
   ]
 }
