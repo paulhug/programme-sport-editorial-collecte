@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "dikkenek-wq",
+    "url": "https://fr.wikiquote.org/wiki/Dikkenek",
+    "title": "Dikkenek — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:10:15.205782Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn794view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-abf2b08a33491c82750c71ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abf2b08a33491c82750c71ff/text_witness",
+      "excerpt_sha256": "9e99f7b3cbdc3502e3c18629a3110669b9c20a5389e24064d41849f849123511"
+    },
+    {
+      "candidate_id": "w2-2d8403f295f91e060e134442",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2d8403f295f91e060e134442/text_witness",
+      "excerpt_sha256": "6a5b244cd18db3f10b442b0b02302bd30e7e15f527c24c644fd47db1809e43c4"
+    }
+  ]
+}

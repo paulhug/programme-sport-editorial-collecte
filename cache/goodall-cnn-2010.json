@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "goodall-cnn-2010",
+    "url": "https://transcripts.cnn.com/show/ctw/date/2010-02-02/segment/01",
+    "title": "Connect the World — Jane Goodall, CNN, 2 février 2010",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:09:49.755142Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn791view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4ee12f8cac6dde73ac15645f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ee12f8cac6dde73ac15645f/text_witness",
+      "excerpt_sha256": "d944101eba04055b5cb44ca4f23c702d90cbbf84dc72256a9dd6ad27a9858fba"
+    },
+    {
+      "candidate_id": "w2-5ca23d09e374b257ecd35416",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ca23d09e374b257ecd35416/text_witness",
+      "excerpt_sha256": "5f203d6c4ee8befe5eb1fdc2f3bf3541d2e610a2e8bcadb93a59157747beef4d"
+    }
+  ]
+}

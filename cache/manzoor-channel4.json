@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "manzoor-channel4",
+    "url": "https://www.channel4.com/press/news/interview-nida-manzoor-creator-writer-director-and-executive-producer",
+    "title": "Interview with Nida Manzoor — Channel 4, 28 mai 2024",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:08:52.910429Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn787view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-53f421ba89cb155f0dcfe7fd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53f421ba89cb155f0dcfe7fd/text_witness",
+      "excerpt_sha256": "6068bf2f9e8ae08433d9ba7fa4cce30895914d2df7b51bd63715c3dac576e88a"
+    },
+    {
+      "candidate_id": "w2-acb35a76a87a4d863f69f924",
+      "excerpt_pointer": "data/candidates.jsonl#w2-acb35a76a87a4d863f69f924/text_witness",
+      "excerpt_sha256": "7e84d1d2fb0923a525b4803456fbb5364fdbddf7c6a7dc26fe8a09e722102569"
+    }
+  ]
+}

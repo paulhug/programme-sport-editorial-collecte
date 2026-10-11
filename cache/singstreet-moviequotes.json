@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "singstreet-moviequotes",
+    "url": "https://www.moviequotes.com/s-movie/sing-street/",
+    "title": "Sing Street — MovieQuotes.com",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:10:15.205757Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn794view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6a43de403f1f0907e671b3d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a43de403f1f0907e671b3d3/text_witness",
+      "excerpt_sha256": "28ce22b6e7404f15d771e69154e53abdab1744e9840a3997078d627c977c7f7e"
+    },
+    {
+      "candidate_id": "w2-67a56e8d400d233ec1e7c921",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67a56e8d400d233ec1e7c921/text_witness",
+      "excerpt_sha256": "ef27371d5e90ac2d959a9c8aa3353a4eb2d3f8d09f3d51cc257370f5ccb3b593"
+    }
+  ]
+}

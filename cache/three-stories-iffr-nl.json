@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "three-stories-iffr-nl",
+    "url": "https://iffr.com/nl/iffr/1998/films/three-stories",
+    "title": "Three Stories — catalogue IFFR 1998, néerlandais",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:10:43.710176Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn796view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f9438467576789edd34f14b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f9438467576789edd34f14b7/text_witness",
+      "excerpt_sha256": "3544cb0c3e8f15a0d0718804257ed55c0e339bcaf501ae54bb5bfd7c24d207fc"
+    }
+  ]
+}

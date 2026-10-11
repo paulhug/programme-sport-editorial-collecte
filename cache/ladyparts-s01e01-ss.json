@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "ladyparts-s01e01-ss",
+    "url": "https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e01&tv-show=we-are-lady-parts-2021",
+    "title": "We Are Lady Parts — 1x01 Play Something, Springfield! Springfield!",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:08:52.910400Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn785view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-adafb78cb423b613e3bf04f5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-adafb78cb423b613e3bf04f5/text_witness",
+      "excerpt_sha256": "b22967cc9dc50041256b8ac08391bf271ba3bbeead2a62946830b4e9e498882c"
+    },
+    {
+      "candidate_id": "w2-0c449c2e99e9485edf5c9e67",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c449c2e99e9485edf5c9e67/text_witness",
+      "excerpt_sha256": "1b02ec09a25f9f2599fb8a7235b2074dc83263befda7d5975d6a16ce0e17f809"
+    }
+  ]
+}

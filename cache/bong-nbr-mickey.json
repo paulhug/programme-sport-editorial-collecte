@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "bong-nbr-mickey",
+    "url": "https://nationalboardofreview.org/2025/03/qa-with-bong-joon-ho/",
+    "title": "Mickey 17 — Q&A with Bong Joon Ho, NBR, 7 mars 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:10:43.710149Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn796view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ffce6335df48e9194503795b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffce6335df48e9194503795b/text_witness",
+      "excerpt_sha256": "64d789af1c64de7c8d5959cfe3c5491427506c422a2c5e2d56c2289d7c5068c1"
+    },
+    {
+      "candidate_id": "w2-58173788f2721e785db1c583",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58173788f2721e785db1c583/text_witness",
+      "excerpt_sha256": "82befe337f42608d5cc98e4f643005baf780170e39cf2335b1df4ef63703cd32"
+    }
+  ]
+}

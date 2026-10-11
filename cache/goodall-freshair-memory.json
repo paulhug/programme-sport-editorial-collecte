@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "goodall-freshair-memory",
+    "url": "https://freshairarchive.org/segments/remembering-primate-expert-and-conservationist-jane-goodall",
+    "title": "Remembering Jane Goodall — Fresh Air Archive",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:09:49.755178Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn791view1",
+    "note": "Émission rétrospective citant des entretiens de 1993 et 1999 ; les deux fragments retenus sont explicitement dans l’entretien de 1999."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-224f24e5ba0b1ac1a0948b57",
+      "excerpt_pointer": "data/candidates.jsonl#w2-224f24e5ba0b1ac1a0948b57/text_witness",
+      "excerpt_sha256": "c159a6e55b80dbb6e9d72aee072d01bc92a02e29419c309f3ed06bbc147970de"
+    },
+    {
+      "candidate_id": "w2-5d95db9f2b91988ea8cba68d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5d95db9f2b91988ea8cba68d/text_witness",
+      "excerpt_sha256": "6324e38529c936c672d93ea539df395bf9fc4f8b1f77ee262047d9f665e473d3"
+    }
+  ]
+}

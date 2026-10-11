@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "abrahams-abc-improbable",
+    "url": "https://www.abc.net.au/listen/programs/scienceshow/the-improbable-research-show-part-1/105024996",
+    "title": "The Improbable Research Show — part 1, ABC listen, 8 mars 2025",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:09:22.595109Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn789view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-470777446b3765b570667143",
+      "excerpt_pointer": "data/candidates.jsonl#w2-470777446b3765b570667143/text_witness",
+      "excerpt_sha256": "7780c0d9cce4057b0c2342ff0571073490db47cfbe763adb28b73bed29f4279d"
+    },
+    {
+      "candidate_id": "w2-afd7134665c5fd8b02bed46a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-afd7134665c5fd8b02bed46a/text_witness",
+      "excerpt_sha256": "fc9d6ea935b9f94f72bd50ef6a88de0f35b49287724c5db05084294221a0baca"
+    }
+  ]
+}

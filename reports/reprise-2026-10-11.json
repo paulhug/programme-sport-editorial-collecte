@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:07:10.509386+00:00",
+  "checked_at": "2026-10-11T01:10:45.264084+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1391,
-  "new_candidates": 423,
+  "candidates": 1408,
+  "new_candidates": 440,
   "lots_added": [
     "160",
     "161",
@@ -71,17 +71,22 @@
     "222",
     "223",
     "224",
-    "225"
+    "225",
+    "226",
+    "227",
+    "228",
+    "229",
+    "230"
   ],
-  "next_lot": "226",
-  "opened_text_proofs": 1389,
-  "opened_primary_text_proofs": 673,
-  "opened_secondary_text_proofs": 716,
-  "distinct_source_urls": 636,
+  "next_lot": "231",
+  "opened_text_proofs": 1406,
+  "opened_primary_text_proofs": 683,
+  "opened_secondary_text_proofs": 723,
+  "distinct_source_urls": 645,
   "rejected_duplicates": 39,
   "new_rejected_duplicates": 3,
   "verification_levels": {
-    "opened_text_match": 1389,
+    "opened_text_match": 1406,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -193,6 +198,11 @@
       "url": "https://thecreativeindependent.com/people/kim-gordon-and-bill-nace-on-collaboration/",
       "retrieval_ref": "turn783view0",
       "reason": "403 Forbidden ; pas de contournement, aucun extrait ingéré."
+    },
+    {
+      "url": "https://www.nobelprize.org/prizes/physics/2010/geim/169941-2010-physics-laureates-interview-transcript/",
+      "retrieval_ref": "turn789view0",
+      "reason": "403 Forbidden ; aucun extrait ingéré, pas de contournement."
     }
   ],
   "source_decisions": [

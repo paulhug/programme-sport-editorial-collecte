@@ -4679,5 +4679,67 @@
       "f5738fa455f61f663b9aede85adca73f574d0638beacb265e7cb710f0fe57355",
       "7953efdadd390632478b74c8f67ae4cfff478be062a1a058e780bfc5cbbbd631"
     ]
+  },
+  "ladyparts-s01e01-ss": {
+    "quoted_words": 20,
+    "processed": [
+      "f15b6e9fed009139344ed326d548b1f83a38a10b6132b7159ad08fd579710f71",
+      "95276df368046dd6314c9840cde617427ae44df6f2fff9d62fab32577412cfb3"
+    ]
+  },
+  "manzoor-channel4": {
+    "quoted_words": 20,
+    "processed": [
+      "3bafcc5bc9f4e2af35a59ff4939a48708dc6af05834fe2d3bcd38bee021ccbbf",
+      "96e6c93d4f16c35885521a8053add0d54d7ebeca30abd4d3a360832fc0d500c4"
+    ]
+  },
+  "abrahams-abc-improbable": {
+    "quoted_words": 15,
+    "processed": [
+      "f8c4979dd0d912d43e45ff3578b71ac5770c58e63d7f717a3a8c20067583798d",
+      "ec264ff4fc30b6c1d5b06c3504e1ee7807e49990c39150377636db0384794d57"
+    ]
+  },
+  "goodall-cnn-2010": {
+    "quoted_words": 17,
+    "processed": [
+      "0daec5923d7f6cd1cdfcc5360e89d74c7ec1492a8b57913eefda0e6d9f18f3cd",
+      "fb464a2ba1a5be68f696bfb45e93a82e94e5d99e3ccb87f52d2f72f00b39ce60"
+    ]
+  },
+  "goodall-freshair-memory": {
+    "quoted_words": 22,
+    "processed": [
+      "b5529d9bc3e12ee595cb5c156f36bee6b8696b2a734865a6bd12b206393a91d6",
+      "672524cc87d7cfb59656b410b5ad17e001a8654cfb3a892ffb54997563a625a5"
+    ]
+  },
+  "singstreet-moviequotes": {
+    "quoted_words": 23,
+    "processed": [
+      "072adb70b177b7eed55c0988b74dd41ea7a1000af2326d1d57baf5fb42388681",
+      "57218d6adcd8bc0759040fdd6ad3b4fce29fce7ce7d745c67f3d14befc8fd142"
+    ]
+  },
+  "dikkenek-wq": {
+    "quoted_words": 21,
+    "processed": [
+      "c52cc8d492d58f0d1f7f197c42abd4c72951f0377e35a0936f2be424fa1467df",
+      "952336b697db9c08fa6d59d23e525b09d72bfa853a9a46e765ee530d0ce33d25"
+    ]
+  },
+  "bong-nbr-mickey": {
+    "quoted_words": 21,
+    "processed": [
+      "a684361bbd0eaecf838fa96b069861249409d0cf8f7de8143b7d0eda721470c4",
+      "f2036998ab9e3d6a82268e1b9657afac71628db3951a743ce2ca03df6ecd70bc"
+    ]
+  },
+  "three-stories-iffr-nl": {
+    "quoted_words": 8,
+    "processed": [
+      "02005d3dd03631910c3b92a6a7e14767ff23843aa5db0f006ef76fab6f04fb0d"
+    ]
   }
 }
