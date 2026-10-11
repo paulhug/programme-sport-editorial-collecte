@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-19-14618-html-847842",
+    "url": "https://www.aozora.gr.jp/cards/000879/files/19_14618.html",
+    "title": "芥川龍之介 (Akutagawa Ryūnosuke), 或阿呆の一生 (Vie d’un idiot, 1927) — Aozora Bunko, 底本 : 現代日本文学大系43 芥川龍之介集（筑摩書房, 1968）",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:44:36+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Akutagawa mort en 1927 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9080"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-95400721961762a6231ed61f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-95400721961762a6231ed61f/text_witness",
+      "excerpt_sha256": "1a214ff5031bf4d74c9a09d04bf879102dd4e862fb9bdd41517bb37ca53dc8c7"
+    }
+  ]
+}

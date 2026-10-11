@@ -1,0 +1,253 @@
+{
+ "lot": "9080",
+ "sources": [
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-158-15132-html-c2cf6f",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/158_15132.html",
+   "title": "芥川龍之介 (Akutagawa Ryūnosuke), 侏儒の言葉 (Paroles d’un pygmée, 1923-1927) — Aozora Bunko, 底本 : 昭和文学全集 第1巻（小学館, 1987）",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:44:36+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Akutagawa mort en 1927 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9080"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-19-14618-html-847842",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/19_14618.html",
+   "title": "芥川龍之介 (Akutagawa Ryūnosuke), 或阿呆の一生 (Vie d’un idiot, 1927) — Aozora Bunko, 底本 : 現代日本文学大系43 芥川龍之介集（筑摩書房, 1968）",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:44:36+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Akutagawa mort en 1927 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9080"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-92-14545-html-084582",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/92_14545.html",
+   "title": "芥川龍之介 (Akutagawa Ryūnosuke), 蜘蛛の糸 (Le Fil de l’araignée, 1918) — Aozora Bunko, 底本 : 芥川龍之介全集2（ちくま文庫, 筑摩書房, 1986）",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:44:36+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Akutagawa mort en 1927 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9080"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-158-15132-html-c2cf6f",
+   "locator": "芥川龍之介 (Akutagawa Ryūnosuke), 侏儒の言葉 (Paroles d’un pygmée, 192 | 道徳は常に古着である",
+   "text_witness": "道徳は常に古着である",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "La morale est toujours un vêtement d’occasion.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介 (Akutagawa Ryūnosuke)",
+   "character": null,
+   "work": {
+    "title": "侏儒の言葉 (Paroles d’un pygmée, 1923-1927)",
+    "year": 1923,
+    "medium": "aphorismes"
+   },
+   "context_fr": "Section « 修身 » (Morale).",
+   "reference": "芥川龍之介 (Akutagawa Ryūnosuke), 侏儒の言葉 (Paroles d’un pygmée, 1923-1927) — Aozora Bunko, 底本 : 昭和文学全集 第1巻（小学館, 1987）",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 昭和文学全集 第1巻（小学館, 1987）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "CYNICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-158-15132-html-c2cf6f",
+   "locator": "芥川龍之介 (Akutagawa Ryūnosuke), 侏儒の言葉 (Paroles d’un pygmée, 192 | 人生は落丁の多い書物に似ている",
+   "text_witness": "人生は落丁の多い書物に似ている",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "La vie ressemble à un livre auquel il manque beaucoup de pages.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介 (Akutagawa Ryūnosuke)",
+   "character": null,
+   "work": {
+    "title": "侏儒の言葉 (Paroles d’un pygmée, 1923-1927)",
+    "year": 1923,
+    "medium": "aphorismes"
+   },
+   "context_fr": "",
+   "reference": "芥川龍之介 (Akutagawa Ryūnosuke), 侏儒の言葉 (Paroles d’un pygmée, 1923-1927) — Aozora Bunko, 底本 : 昭和文学全集 第1巻（小学館, 1987）",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 昭和文学全集 第1巻（小学館, 1987）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-158-15132-html-c2cf6f",
+   "locator": "芥川龍之介 (Akutagawa Ryūnosuke), 侏儒の言葉 (Paroles d’un pygmée, 192 | 阿呆はいつも彼以外の人人を悉く阿呆と考えている",
+   "text_witness": "阿呆はいつも彼以外の人人を悉く阿呆と考えている",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "L’imbécile pense toujours que tous les autres que lui sont des imbéciles.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介 (Akutagawa Ryūnosuke)",
+   "character": null,
+   "work": {
+    "title": "侏儒の言葉 (Paroles d’un pygmée, 1923-1927)",
+    "year": 1923,
+    "medium": "aphorismes"
+   },
+   "context_fr": "Section « 阿呆 » (L’imbécile).",
+   "reference": "芥川龍之介 (Akutagawa Ryūnosuke), 侏儒の言葉 (Paroles d’un pygmée, 1923-1927) — Aozora Bunko, 底本 : 昭和文学全集 第1巻（小学館, 1987）",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 昭和文学全集 第1巻（小学館, 1987）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "CYNICAL",
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-19-14618-html-847842",
+   "locator": "芥川龍之介 (Akutagawa Ryūnosuke), 或阿呆の一生 (Vie d’un idiot, 1927) — | 人生は一行のボオドレエルにも若かない",
+   "text_witness": "人生は一行のボオドレエルにも若かない",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "La vie ne vaut pas une seule ligne de Baudelaire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介 (Akutagawa Ryūnosuke)",
+   "character": "« il », double autobiographique de l’auteur",
+   "work": {
+    "title": "或阿呆の一生 (Vie d’un idiot, 1927)",
+    "year": 1927,
+    "medium": "récit autobiographique"
+   },
+   "context_fr": "Pensée du jeune homme en haut de l’échelle d’une librairie, regardant les clients.",
+   "reference": "芥川龍之介 (Akutagawa Ryūnosuke), 或阿呆の一生 (Vie d’un idiot, 1927) — Aozora Bunko, 底本 : 現代日本文学大系43 芥川龍之介集（筑摩書房, 1968）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 現代日本文学大系43 芥川龍之介集（筑摩書房, 1968）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Orthographe ancienne (歴史的仮名遣) conservée par l’édition de base.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "DARK",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-92-14545-html-084582",
+   "locator": "芥川龍之介 (Akutagawa Ryūnosuke), 蜘蛛の糸 (Le Fil de l’araignée, 191 | こら、罪人ども。この蜘蛛の糸は己のものだぞ",
+   "text_witness": "こら、罪人ども。この蜘蛛の糸は己のものだぞ",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Hé, vous autres damnés ! Ce fil d’araignée est à moi !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介 (Akutagawa Ryūnosuke)",
+   "character": "Kandata, le brigand damné",
+   "work": {
+    "title": "蜘蛛の糸 (Le Fil de l’araignée, 1918)",
+    "year": 1918,
+    "medium": "conte"
+   },
+   "context_fr": "Juste avant que le fil ne se rompe.",
+   "reference": "芥川龍之介 (Akutagawa Ryūnosuke), 蜘蛛の糸 (Le Fil de l’araignée, 1918) — Aozora Bunko, 底本 : 芥川龍之介全集2（ちくま文庫, 筑摩書房, 1986）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 芥川龍之介全集2（ちくま文庫, 筑摩書房, 1986）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON",
+    "PHILOSOPHIE"
+   ],
+   "tones": [
+    "DARK",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

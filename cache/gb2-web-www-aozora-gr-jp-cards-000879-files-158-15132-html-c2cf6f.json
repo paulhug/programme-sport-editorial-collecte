@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-158-15132-html-c2cf6f",
+    "url": "https://www.aozora.gr.jp/cards/000879/files/158_15132.html",
+    "title": "芥川龍之介 (Akutagawa Ryūnosuke), 侏儒の言葉 (Paroles d’un pygmée, 1923-1927) — Aozora Bunko, 底本 : 昭和文学全集 第1巻（小学館, 1987）",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:44:36+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Akutagawa mort en 1927 : domaine public.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9080"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bb86d9ba819652e274b7e089",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb86d9ba819652e274b7e089/text_witness",
+      "excerpt_sha256": "9b2e5f962a4032545de969c4f0105188e8e56c6de7bd0dfb7b6a777b6ccef806"
+    },
+    {
+      "candidate_id": "w2-71be4d181d026642b80b88c0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71be4d181d026642b80b88c0/text_witness",
+      "excerpt_sha256": "04128d3f20b6a254fa7251e901f086f197221012b75c431df6e436e634c8f4fd"
+    },
+    {
+      "candidate_id": "w2-0a6cb73fa6e3fd9884d671d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0a6cb73fa6e3fd9884d671d2/text_witness",
+      "excerpt_sha256": "a6658d9c7ee6ea9ec1c0fdd0a3ff46070853a8760dbc8d8ab0314416832cd298"
+    }
+  ]
+}
