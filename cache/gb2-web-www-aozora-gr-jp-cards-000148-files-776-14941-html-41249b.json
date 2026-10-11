@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-776-14941-html-41249b",
+    "url": "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+    "title": "夏目漱石 (Natsume Sōseki), 草枕 (Oreiller d’herbes, 1906) — Aozora Bunko, 底本 : 夏目漱石全集3（ちくま文庫, 筑摩書房, 1987）",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:51:20+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Auteur mort en 1916 : domaine public au Japon et dans l’UE.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9082"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-074773b2ddc3703ff596dd34",
+      "excerpt_pointer": "data/candidates.jsonl#w2-074773b2ddc3703ff596dd34/text_witness",
+      "excerpt_sha256": "6d70bec285778ab702b905405b9536c61c489e2b4ce172969b16c42e0f698cab"
+    },
+    {
+      "candidate_id": "w2-34f867a8d2972d7b0880e952",
+      "excerpt_pointer": "data/candidates.jsonl#w2-34f867a8d2972d7b0880e952/text_witness",
+      "excerpt_sha256": "44a753ce1491bc6ae2c4210b5dd3ad6e402238fa3105f7960062cc55314e8b21"
+    },
+    {
+      "candidate_id": "w2-1fff6f82cc04b6614a7c0ff5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1fff6f82cc04b6614a7c0ff5/text_witness",
+      "excerpt_sha256": "84f3f2c43b9594468df16dbf5b237cf9f3ba42e04ea7c6aea64bf1e7e0683f26"
+    }
+  ]
+}

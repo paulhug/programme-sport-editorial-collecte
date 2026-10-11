@@ -1,0 +1,326 @@
+{
+ "lot": "9082",
+ "sources": [
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-776-14941-html-41249b",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+   "title": "夏目漱石 (Natsume Sōseki), 草枕 (Oreiller d’herbes, 1906) — Aozora Bunko, 底本 : 夏目漱石全集3（ちくま文庫, 筑摩書房, 1987）",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:51:20+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Auteur mort en 1916 : domaine public au Japon et dans l’UE.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9082"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000035-files-301-14912-html-13e207",
+   "url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+   "title": "太宰治 (Dazai Osamu), 人間失格 (La Déchéance d’un homme, 1948) — Aozora Bunko, 底本 : 人間失格（新潮文庫, 新潮社, 1952 ; 改版 1985）",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:51:20+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Auteur mort en 1948 : domaine public au Japon et dans l’UE.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9082"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000035-files-1567-14913-html-434ca9",
+   "url": "https://www.aozora.gr.jp/cards/000035/files/1567_14913.html",
+   "title": "太宰治 (Dazai Osamu), 走れメロス (Cours, Melos !, 1940) — Aozora Bunko, 底本 : 太宰治全集3（ちくま文庫, 筑摩書房, 1988）",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:51:20+02:00",
+   "revision": "page consultée le 2026-10-12",
+   "rights": "Auteur mort en 1948 : domaine public au Japon et dans l’UE.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9082"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-776-14941-html-41249b",
+   "locator": "夏目漱石 (Natsume Sōseki), 草枕 (Oreiller d’herbes, 1906) — Aozora | 智に働けば角が立つ。情に棹させば流される。意地を通せば窮屈だ",
+   "text_witness": "智に働けば角が立つ。情に棹させば流される。意地を通せば窮屈だ",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Agir par l’intellect, c’est se heurter ; se laisser porter par le sentiment, c’est être emporté ; s’obstiner, c’est être à l’étroit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石 (Natsume Sōseki)",
+   "character": "le peintre narrateur",
+   "work": {
+    "title": "草枕 (Oreiller d’herbes, 1906)",
+    "year": 1906,
+    "medium": "roman"
+   },
+   "context_fr": "Incipit : méditation du peintre-narrateur sur un chemin de montagne.",
+   "reference": "夏目漱石 (Natsume Sōseki), 草枕 (Oreiller d’herbes, 1906) — Aozora Bunko, 底本 : 夏目漱石全集3（ちくま文庫, 筑摩書房, 1987）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 夏目漱石全集3（ちくま文庫, 筑摩書房, 1987）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-776-14941-html-41249b",
+   "locator": "夏目漱石 (Natsume Sōseki), 草枕 (Oreiller d’herbes, 1906) — Aozora | とかくに人の世は住みにくい",
+   "text_witness": "とかくに人の世は住みにくい",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Quoi qu’on fasse, le monde des hommes est difficile à habiter.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石 (Natsume Sōseki)",
+   "character": "le peintre narrateur",
+   "work": {
+    "title": "草枕 (Oreiller d’herbes, 1906)",
+    "year": 1906,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "夏目漱石 (Natsume Sōseki), 草枕 (Oreiller d’herbes, 1906) — Aozora Bunko, 底本 : 夏目漱石全集3（ちくま文庫, 筑摩書房, 1987）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 夏目漱石全集3（ちくま文庫, 筑摩書房, 1987）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-776-14941-html-41249b",
+   "locator": "夏目漱石 (Natsume Sōseki), 草枕 (Oreiller d’herbes, 1906) — Aozora | どこへ越しても住みにくいと悟った時、詩が生れて、画が出来る",
+   "text_witness": "どこへ越しても住みにくいと悟った時、詩が生れて、画が出来る",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Quand on comprend que, où qu’on aille, il est difficile d’y vivre, alors naît la poésie et se fait la peinture.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石 (Natsume Sōseki)",
+   "character": "le peintre narrateur",
+   "work": {
+    "title": "草枕 (Oreiller d’herbes, 1906)",
+    "year": 1906,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "夏目漱石 (Natsume Sōseki), 草枕 (Oreiller d’herbes, 1906) — Aozora Bunko, 底本 : 夏目漱石全集3（ちくま文庫, 筑摩書房, 1987）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 夏目漱石全集3（ちくま文庫, 筑摩書房, 1987）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000035-files-301-14912-html-13e207",
+   "locator": "太宰治 (Dazai Osamu), 人間失格 (La Déchéance d’un homme, 1948) — Ao | 恥の多い生涯を送って来ました",
+   "text_witness": "恥の多い生涯を送って来ました",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "J’ai mené une vie pleine de honte.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "太宰治 (Dazai Osamu)",
+   "character": "Ōba Yōzō, auteur fictif des cahiers",
+   "work": {
+    "title": "人間失格 (La Déchéance d’un homme, 1948)",
+    "year": 1948,
+    "medium": "roman"
+   },
+   "context_fr": "Première phrase du « premier cahier ».",
+   "reference": "太宰治 (Dazai Osamu), 人間失格 (La Déchéance d’un homme, 1948) — Aozora Bunko, 底本 : 人間失格（新潮文庫, 新潮社, 1952 ; 改版 1985）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 人間失格（新潮文庫, 新潮社, 1952 ; 改版 1985）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000035-files-301-14912-html-13e207",
+   "locator": "太宰治 (Dazai Osamu), 人間失格 (La Déchéance d’un homme, 1948) — Ao | 世間とは、いったい、何の事でしょう。人間の複数でしょうか",
+   "text_witness": "世間とは、いったい、何の事でしょう。人間の複数でしょうか",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Le « monde », qu’est-ce que c’est, au juste ? Le pluriel d’être humain ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "太宰治 (Dazai Osamu)",
+   "character": "Ōba Yōzō",
+   "work": {
+    "title": "人間失格 (La Déchéance d’un homme, 1948)",
+    "year": 1948,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "太宰治 (Dazai Osamu), 人間失格 (La Déchéance d’un homme, 1948) — Aozora Bunko, 底本 : 人間失格（新潮文庫, 新潮社, 1952 ; 改版 1985）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 人間失格（新潮文庫, 新潮社, 1952 ; 改版 1985）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "CYNICAL",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000035-files-301-14912-html-13e207",
+   "locator": "太宰治 (Dazai Osamu), 人間失格 (La Déchéance d’un homme, 1948) — Ao | いまは自分には、幸福も不幸もありません",
+   "text_witness": "いまは自分には、幸福も不幸もありません",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "À présent, il n’y a pour moi ni bonheur ni malheur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "太宰治 (Dazai Osamu)",
+   "character": "Ōba Yōzō",
+   "work": {
+    "title": "人間失格 (La Déchéance d’un homme, 1948)",
+    "year": 1948,
+    "medium": "roman"
+   },
+   "context_fr": "",
+   "reference": "太宰治 (Dazai Osamu), 人間失格 (La Déchéance d’un homme, 1948) — Aozora Bunko, 底本 : 人間失格（新潮文庫, 新潮社, 1952 ; 改版 1985）",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 人間失格（新潮文庫, 新潮社, 1952 ; 改版 1985）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000035-files-1567-14913-html-434ca9",
+   "locator": "太宰治 (Dazai Osamu), 走れメロス (Cours, Melos !, 1940) — Aozora Bun | メロスには政治がわからぬ",
+   "text_witness": "メロスには政治がわからぬ",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Melos ne comprenait rien à la politique.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "太宰治 (Dazai Osamu)",
+   "character": null,
+   "work": {
+    "title": "走れメロス (Cours, Melos !, 1940)",
+    "year": 1940,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Juste après « Melos était furieux » (incipit).",
+   "reference": "太宰治 (Dazai Osamu), 走れメロス (Cours, Melos !, 1940) — Aozora Bunko, 底本 : 太宰治全集3（ちくま文庫, 筑摩書房, 1988）",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Aozora Bunko avec édition de base identifiée (底本 : 太宰治全集3（ちくま文庫, 筑摩書房, 1988）), saisie et relecture bénévoles ; édition imprimée non contrôlée. Note Grok Bot 2 : A.",
+    "Texte japonais : budget de mots de l’outil inopérant ; limité volontairement à 3 phrases courtes par source.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "WRY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

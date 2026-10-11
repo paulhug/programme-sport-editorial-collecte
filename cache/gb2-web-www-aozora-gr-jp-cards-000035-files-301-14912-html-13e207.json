@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000035-files-301-14912-html-13e207",
+    "url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+    "title": "太宰治 (Dazai Osamu), 人間失格 (La Déchéance d’un homme, 1948) — Aozora Bunko, 底本 : 人間失格（新潮文庫, 新潮社, 1952 ; 改版 1985）",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:51:20+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Auteur mort en 1948 : domaine public au Japon et dans l’UE.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9082"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-225a7799f20c9640bebf6dd1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-225a7799f20c9640bebf6dd1/text_witness",
+      "excerpt_sha256": "4160b31ef6093ca984fe8fa7c02a384556341ac554d04fae604839f130b0348a"
+    },
+    {
+      "candidate_id": "w2-871096b9af35025fdf74586b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-871096b9af35025fdf74586b/text_witness",
+      "excerpt_sha256": "6e47367ecdc1f480b9d18e1a9b9f3f1b459e9b30d372b42c4b9323cc03f0c41f"
+    },
+    {
+      "candidate_id": "w2-b4d8fe4c4759488ebe28f7f2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4d8fe4c4759488ebe28f7f2/text_witness",
+      "excerpt_sha256": "e3baec3505d2b7338bf5ac223af49475f40c4880246616b6bf8a10d6c7c26ce8"
+    }
+  ]
+}

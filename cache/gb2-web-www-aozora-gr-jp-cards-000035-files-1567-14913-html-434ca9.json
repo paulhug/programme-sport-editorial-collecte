@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000035-files-1567-14913-html-434ca9",
+    "url": "https://www.aozora.gr.jp/cards/000035/files/1567_14913.html",
+    "title": "太宰治 (Dazai Osamu), 走れメロス (Cours, Melos !, 1940) — Aozora Bunko, 底本 : 太宰治全集3（ちくま文庫, 筑摩書房, 1988）",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:51:20+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Auteur mort en 1948 : domaine public au Japon et dans l’UE.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9082"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-72b2882d414493d59975ba67",
+      "excerpt_pointer": "data/candidates.jsonl#w2-72b2882d414493d59975ba67/text_witness",
+      "excerpt_sha256": "f54a4d0129ff5055d843502deddf93406ceace4fc565595e4c501f7743dcdf12"
+    }
+  ]
+}
