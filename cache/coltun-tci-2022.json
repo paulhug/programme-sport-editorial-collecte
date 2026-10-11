@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "coltun-tci-2022",
+    "url": "https://thecreativeindependent.com/people/musician-mikey-coltun-on-starting-before-youre-ready/",
+    "title": "Mikey Coltun on starting before you’re ready — Jefferey Silverstein, 30 mars 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:53:33.887798Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1157view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2c0b6a3caacfcb05888b9fb4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2c0b6a3caacfcb05888b9fb4/text_witness",
+      "excerpt_sha256": "f18e159ed491b6c9e4c02c6a057d16585ee399f1427ef428ee2e4d1938d08018"
+    },
+    {
+      "candidate_id": "w2-1ea03b1e6bc67c11ea6afa01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ea03b1e6bc67c11ea6afa01/text_witness",
+      "excerpt_sha256": "6126f758434c03f100016f46b70c42143a466be5def2e3fcbe1f3f7d019885ce"
+    },
+    {
+      "candidate_id": "w2-a98d5f6b51f9569a153c9740",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a98d5f6b51f9569a153c9740/text_witness",
+      "excerpt_sha256": "be0c278068f6d1cc225560a773390bd759034da093ceee85238ea93008afc633"
+    }
+  ]
+}

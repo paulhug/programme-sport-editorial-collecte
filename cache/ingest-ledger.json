@@ -6674,5 +6674,74 @@
       "7a412750fd17bc7ad656a1322a223760f7cf3f992d41ae29c10e0d22e2c9190f",
       "573024de4eba37f7667b67fd4003bcff4e365b0967e152dcba81655aee2cf58a"
     ]
+  },
+  "ayoade-guardian-2014": {
+    "quoted_words": 21,
+    "processed": [
+      "60715a80d0cfda436e2ce0f5bc2ad826fb32c01599c389e10cb121af493e8c15",
+      "704af0753f52e63af1ab2037ec449acdebcf6918ae5ba3208bf0f89d2fc47454"
+    ]
+  },
+  "coltun-tci-2022": {
+    "quoted_words": 22,
+    "processed": [
+      "2dbbf3b1869a67ceed1c19f1c2d5b6b2f10ed707e83ee36f0ab78d4c7ce31604",
+      "2a4af7a27dc1aed890e8fd453ea84ee1e004c5de1af350864a77149207ecef43",
+      "ebf08f17d99ee5df37d9e01915a2a4c6842757d45e8fe8c7f7a8fa99d4ded77f"
+    ]
+  },
+  "bfi-digital-2022": {
+    "quoted_words": 21,
+    "processed": [
+      "3d86e854f51b8033e17d461c2bfd47c5ab6370b63a9531cf947775a909a82e9e",
+      "13a8102b254383974aa68b911135e1be0c93a9e0d1f7cfa3672508c4fe2ff065",
+      "5c64714b813573b5be4a54c45835ecd30160c384f0f17c9d01e1796fef9cde8f",
+      "2bf2e7c800fd044838094c05368f0b91f8907755fb1a508a8bbc2c8abf9abe72"
+    ]
+  },
+  "okocha-fifa-2017": {
+    "quoted_words": 21,
+    "processed": [
+      "31d10c9f5d8a462686f68deddc6678bd11849f45fe6da3884c7dd47e45d651d7",
+      "4a0e44a550a0418753c5f1958526bf2f1dfba273cec2c60a00f47db48009e874"
+    ]
+  },
+  "400coups-frwq": {
+    "quoted_words": 20,
+    "processed": [
+      "9fb44be1f52df31db82c6cd415e152112a0e06f749a52aa34b350b54468dc5a4",
+      "658f3ce746b488f490de880d9b84d63b8888a323457f79f31167b6afdb0031d7"
+    ]
+  },
+  "nightopera-enwq": {
+    "quoted_words": 22,
+    "processed": [
+      "2cc7faf1c9cf803dd2f4f7427f2c6cd1588616f0f7e863bed6875fe9d44eeaaf",
+      "fc8817ef4a42b11efdfd6a1b6866fa15f9799fcf53913d8bfb2d6de655d11864",
+      "a6cb9dd5b4e69b86ba6a5ff2828f9f3e192451b4f96a6a09e78861ad8d31a4aa"
+    ]
+  },
+  "general-enwq": {
+    "quoted_words": 8,
+    "processed": [
+      "1d10fc9fa525b31de928b3d290ad4907399a9593f8866ba47c4dca8df1c428c9"
+    ]
+  },
+  "morgan-rovers-2016": {
+    "quoted_words": 22,
+    "processed": [
+      "a0384774a30befa127f2a024c39e70259c004d044f05309e177ae21428b4b041",
+      "3876205e2163fd634f6503da93296c1e9694225a8a7798400cf7786671f913e9",
+      "83cc0fab4117981f7a3bf2f25c7a0e08745eaf416b975dcb5696f006e779424d"
+    ]
+  },
+  "grapevine-proverbs-2026": {
+    "quoted_words": 25,
+    "processed": [
+      "6405789039ad1d679da007601e2a463cc0bf421d3a78f87c8c1f37542bb36772",
+      "48efc551c48bebd06efed17bfa9f90d1725953d86e949ec535c36b105faf4ea2",
+      "aad10cf76d15a315a6dc455df1940d2bbae708243fb5226ca77e63433c139a26",
+      "e9e4c3b59fb3c65b2a94d9d51678a57ce9adc2152969abbf25e890f7807062e9"
+    ]
   }
 }

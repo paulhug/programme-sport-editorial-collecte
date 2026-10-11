@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T03:51:21.181360+00:00",
+  "checked_at": "2026-10-11T03:56:10.237790+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2001,
-  "new_candidates": 1033,
+  "candidates": 2025,
+  "new_candidates": 1057,
   "lots_added": [
     "160",
     "161",
@@ -287,17 +287,26 @@
     "438",
     "439",
     "440",
-    "441"
+    "441",
+    "442",
+    "443",
+    "444",
+    "445",
+    "446",
+    "447",
+    "448",
+    "449",
+    "450"
   ],
-  "next_lot": "442",
-  "opened_text_proofs": 1999,
-  "opened_primary_text_proofs": 1001,
-  "opened_secondary_text_proofs": 998,
-  "distinct_source_urls": 910,
+  "next_lot": "451",
+  "opened_text_proofs": 2023,
+  "opened_primary_text_proofs": 1015,
+  "opened_secondary_text_proofs": 1008,
+  "distinct_source_urls": 919,
   "rejected_duplicates": 44,
   "new_rejected_duplicates": 8,
   "verification_levels": {
-    "opened_text_match": 1999,
+    "opened_text_match": 2023,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -724,6 +733,18 @@
       "retrieval_ref": "turn1155view0",
       "status": "400 Timeout fetching",
       "action": "Aucun candidat ; source reportée sans répétition."
+    },
+    {
+      "url": "https://www.yoshimotobanana.com/question_e/",
+      "retrieval_ref": "turn1157view0",
+      "status": "400 Timeout fetching",
+      "action": "Aucun candidat ; FAQ reportée."
+    },
+    {
+      "url": "https://www.nitrateville.com/viewtopic.php?t=33920",
+      "retrieval_ref": "turn1159view0",
+      "status": "403 Forbidden",
+      "action": "Aucun candidat ni nouvelle tentative ; entretien reporté."
     }
   ],
   "source_decisions": [

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "okocha-fifa-2017",
+    "url": "https://inside.fifa.com/news/okocha-my-style-was-closest-to-that-of-neymar-2902850",
+    "title": "Okocha: My style was closest to that of Neymar — FIFA, 7 août 2017",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:54:21.505800Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1160view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-acffcacf85926100a8983e4e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-acffcacf85926100a8983e4e/text_witness",
+      "excerpt_sha256": "0848c9183f6c29f0d003c5764394608eb1fa5b543ec924577bd8ddc980fe1f7b"
+    },
+    {
+      "candidate_id": "w2-6152f3db4a7e99683954f3fe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6152f3db4a7e99683954f3fe/text_witness",
+      "excerpt_sha256": "be281866591f4f7e607a7809962f43f8318dc2936878121215cc86636f376a79"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "source": {
+    "id": "bfi-digital-2022",
+    "url": "https://www.bfi.org.uk/sight-and-sound/features/attack-zeros-ones-early-years-digital-cinema-told-david-lynch-miranda-july-michael-mann-more",
+    "title": "Attack of the zeros and ones — Sam Wigley, Sight and Sound, 25 novembre 2022",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:54:19.976473Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1159view1",
+    "note": "Entretiens recueillis par Sam Wigley ; distinguer les réponses nouvelles des citations historiques également présentes dans cet article."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a3d5f995c1e8ee95ebfcba5c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3d5f995c1e8ee95ebfcba5c/text_witness",
+      "excerpt_sha256": "425c594868dacf8886cc8db0e3be6fa360fd9a9957dc7781ad5328d2ed4355d3"
+    },
+    {
+      "candidate_id": "w2-b3528288e639a54ffd08328e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b3528288e639a54ffd08328e/text_witness",
+      "excerpt_sha256": "e46f39a400ae06a9ac98937569718e1c74eb7dd1a34bd8676325e216619afe11"
+    },
+    {
+      "candidate_id": "w2-4384cb8b4e197d54d8b3a481",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4384cb8b4e197d54d8b3a481/text_witness",
+      "excerpt_sha256": "cc8e839ab0d0c0c560ca126a4891b875b70b036495db490d044026022b64c5fa"
+    },
+    {
+      "candidate_id": "w2-8114457bab9ac1c2d636dddd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8114457bab9ac1c2d636dddd/text_witness",
+      "excerpt_sha256": "3d05cfe326195cf0251404d09f7ac40c4e43e79d833bfb3d3a23feafa69da278"
+    }
+  ]
+}

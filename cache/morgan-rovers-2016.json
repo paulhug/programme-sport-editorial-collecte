@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "morgan-rovers-2016",
+    "url": "https://www.comedy.co.uk/tv/rovers/interviews/diane_morgan_is_mandy/",
+    "title": "Diane Morgan interview — Rovers, British Comedy Guide, 22 mai 2016",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:56:06.930454Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1167view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c082041943f3251de806ed01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c082041943f3251de806ed01/text_witness",
+      "excerpt_sha256": "6db21f44017db17cb6005291a60e589052a795abc2010120f982503a175f1bba"
+    },
+    {
+      "candidate_id": "w2-ce40eb81ee524e64d99747c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce40eb81ee524e64d99747c6/text_witness",
+      "excerpt_sha256": "0d57a1bdc8e916a3c2fd0df83e85fba4e27ca2155d4ca8b71d326204d818b64a"
+    },
+    {
+      "candidate_id": "w2-bc9927c4b943aad260afe428",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bc9927c4b943aad260afe428/text_witness",
+      "excerpt_sha256": "831198625e137aa04a48cb91ecf0ccf34aedb4c9465d49e9304b62e2b0360f73"
+    }
+  ]
+}

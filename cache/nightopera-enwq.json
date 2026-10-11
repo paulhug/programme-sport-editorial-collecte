@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "nightopera-enwq",
+    "url": "https://en.wikiquote.org/wiki/A_Night_at_the_Opera_(film)",
+    "title": "A Night at the Opera — Wikiquote anglais, oldid 3973902",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:55:18.882085Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1164view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6135dae345623387d6182943",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6135dae345623387d6182943/text_witness",
+      "excerpt_sha256": "7a5998aefbce1cf9142037c5107e6a634fa3b98aa0b8c40f10adf7ab33b05507"
+    },
+    {
+      "candidate_id": "w2-4ae6dd1868e3c0a229beca33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ae6dd1868e3c0a229beca33/text_witness",
+      "excerpt_sha256": "4f19f7173b4d9f96e30cb7bbfbcf25cd4ca607e99cb79e732713ebfb05e1f866"
+    },
+    {
+      "candidate_id": "w2-8941f3568a74455c9d151302",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8941f3568a74455c9d151302/text_witness",
+      "excerpt_sha256": "9500bbe295b1b1ccf349e5fde2f8ab9bc97b557333ed901856e63a687447b2e8"
+    }
+  ]
+}

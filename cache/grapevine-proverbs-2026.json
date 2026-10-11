@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "grapevine-proverbs-2026",
+    "url": "https://grapevine.is/feature/2026/03/11/message-in-a-vessel-words-of-wisdom-in-times-of-chocolate/",
+    "title": "Message In A Vessel — Eiríkur Örn Norðdahl, Reykjavík Grapevine, 11 mars 2026",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:56:08.406487Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1167view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-57e08ee92faa812958bd68c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-57e08ee92faa812958bd68c6/text_witness",
+      "excerpt_sha256": "8504b56bbc7d987e759c014d676dfc436d376a0470cd1a253d288426d0af0c07"
+    },
+    {
+      "candidate_id": "w2-b11dfd45cd8f21d5fbaa6ce5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b11dfd45cd8f21d5fbaa6ce5/text_witness",
+      "excerpt_sha256": "6fe4d1bbf2e97e5c033e6627eb47e796d20181be526741587c684c580238f422"
+    },
+    {
+      "candidate_id": "w2-36a63dd2349a9c44cc4ae2ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-36a63dd2349a9c44cc4ae2ee/text_witness",
+      "excerpt_sha256": "d1eae0b6215900c51bec455880d1374d919bac11c88bec474c0dfbb055d09fef"
+    },
+    {
+      "candidate_id": "w2-a35cf653592153e1420e3567",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a35cf653592153e1420e3567/text_witness",
+      "excerpt_sha256": "e35a19be3b455cb876754b25dad57302c9c617e887480a6107c3d391d722233e"
+    }
+  ]
+}

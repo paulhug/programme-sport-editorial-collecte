@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "400coups-frwq",
+    "url": "https://fr.wikiquote.org/wiki/Les_Quatre_Cents_Coups",
+    "title": "Les Quatre Cents Coups — Wikiquote français, oldid 318779",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T03:55:00.035556Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1162view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f5a98904d85cebf388b1f13e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f5a98904d85cebf388b1f13e/text_witness",
+      "excerpt_sha256": "f74a0df2cfc46748b5a884e8479b1f859eee554fdcb97dd2d2a1e1a8c11250ec"
+    },
+    {
+      "candidate_id": "w2-9fee3b7b18ca5efdac0d0658",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9fee3b7b18ca5efdac0d0658/text_witness",
+      "excerpt_sha256": "53999518721d56ff39f2f58c23699d404fec112dcd985d4d8410704862ec2baf"
+    }
+  ]
+}
