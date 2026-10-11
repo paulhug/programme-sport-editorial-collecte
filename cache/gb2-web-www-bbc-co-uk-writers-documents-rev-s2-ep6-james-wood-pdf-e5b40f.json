@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-rev-s2-ep6-james-wood-pdf-e5b40f",
+    "url": "https://www.bbc.co.uk/writers/documents/rev-s2-ep6-james-wood.pdf",
+    "title": "Rev. (série 2, épisode 6) — scénario publié par BBC Writersroom (rev-s2-ep6-james-wood)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:06+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9045"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3142431c882415093df0be94",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3142431c882415093df0be94/text_witness",
+      "excerpt_sha256": "4871485b7cfe252b5fcf9c05d445d3ec4de775976b926fc832d75f17e3647641"
+    },
+    {
+      "candidate_id": "w2-2eb1789e03c0fb29231647d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2eb1789e03c0fb29231647d7/text_witness",
+      "excerpt_sha256": "914eaba01550aa1b113a984107b3831978a7717aa686badb9494b6941f2c6c77"
+    }
+  ]
+}

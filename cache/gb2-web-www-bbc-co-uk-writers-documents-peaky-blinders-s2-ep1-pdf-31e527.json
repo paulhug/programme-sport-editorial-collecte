@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-peaky-blinders-s2-ep1-pdf-31e527",
+    "url": "https://www.bbc.co.uk/writers/documents/peaky-blinders-s2-ep1.pdf",
+    "title": "Peaky Blinders (série 2, épisode 1) — scénario publié par BBC Writersroom (peaky-blinders-s2-ep1)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:06+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9045"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-84cae74378f41c4ae9ef6e8e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-84cae74378f41c4ae9ef6e8e/text_witness",
+      "excerpt_sha256": "9aec4055fe22ed44d5bb02fb449f204fc442abaddb0cb56fb8c27bddf8064449"
+    },
+    {
+      "candidate_id": "w2-69a23d5ec1af53080e2fe983",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69a23d5ec1af53080e2fe983/text_witness",
+      "excerpt_sha256": "cb47cb14eaa478b419a64062984bd93bb297f0d07b1ab6e1cb533b06f7f9723e"
+    },
+    {
+      "candidate_id": "w2-e7d07951ece32af04b0e9993",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e7d07951ece32af04b0e9993/text_witness",
+      "excerpt_sha256": "7b286a612a711f0efe79df50cffe1f89e10311f0ba85a74450b04a8d060e4201"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-people-just-do-nothing-s1-ep3-steve-st-c187e3",
+    "url": "https://www.bbc.co.uk/writers/documents/people-just-do-nothing-s1-ep3-steve-stamp-allan-mustafa.pdf",
+    "title": "People Just Do Nothing (série 1, épisode 3) — scénario publié par BBC Writersroom (people-just-do-nothing-s1-ep3-steve-stamp-allan-mustafa)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:06+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9045"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-71433df27a1dc08af0422a50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71433df27a1dc08af0422a50/text_witness",
+      "excerpt_sha256": "16b520e6438c32504c691962a5b83fa664a9ac43483b331c1635d4235386e1f9"
+    },
+    {
+      "candidate_id": "w2-3676e5e34ac138dd2c39c5de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3676e5e34ac138dd2c39c5de/text_witness",
+      "excerpt_sha256": "2085cb653192e0ad4defe01fb10d263ea555b4c1a50ea90cf37b7ea8e8e922f4"
+    },
+    {
+      "candidate_id": "w2-1f40cc64ad245e84953e93db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f40cc64ad245e84953e93db/text_witness",
+      "excerpt_sha256": "b0ad721c6527d9c44effb51514ad0370008da583580b55394e5d0daacc880d28"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-spooks-s6-ep1-pdf-e5fdcb",
+    "url": "https://www.bbc.co.uk/writers/documents/spooks-s6-ep1.pdf",
+    "title": "Spooks (série 6, épisode 1) — scénario publié par BBC Writersroom (spooks-s6-ep1)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:06+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9045"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a47885d4633bdb8fc90fa2d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a47885d4633bdb8fc90fa2d5/text_witness",
+      "excerpt_sha256": "3d78d5f38fc9d81f54f2d0e64ed415d9eaa23ad373225200117c00cf5c2364aa"
+    },
+    {
+      "candidate_id": "w2-4398ead1ea02a0a889f65d9b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4398ead1ea02a0a889f65d9b/text_witness",
+      "excerpt_sha256": "0bf48f9a1db398e33af21a098e2b517629ff2f95418469c2a151016bdcc54626"
+    }
+  ]
+}

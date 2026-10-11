@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-made-in-dagenham-william-ivory-pdf-461c2c",
+    "url": "https://www.bbc.co.uk/writers/documents/made-in-dagenham-william-ivory.pdf",
+    "title": "Made in Dagenham — scénario publié par BBC Writersroom (made-in-dagenham-william-ivory)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:06+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9045"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fdf081a41c5b46a4aadcad20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fdf081a41c5b46a4aadcad20/text_witness",
+      "excerpt_sha256": "226349e9c6456bb9d2d5760e33597d91b9cae3ec64e19767b3bc2c96226022a6"
+    },
+    {
+      "candidate_id": "w2-4cf6fd3ae693d5bd36fe1de7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cf6fd3ae693d5bd36fe1de7/text_witness",
+      "excerpt_sha256": "c2696673e6c6b517eea9e1bd80f63dd207696f729fdd7d6c7ff664f04145e429"
+    }
+  ]
+}

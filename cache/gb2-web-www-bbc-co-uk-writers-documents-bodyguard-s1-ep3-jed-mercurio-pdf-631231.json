@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-bodyguard-s1-ep3-jed-mercurio-pdf-631231",
+    "url": "https://www.bbc.co.uk/writers/documents/bodyguard-s1-ep3-jed-mercurio.pdf",
+    "title": "Bodyguard (série 1, épisode 3) — scénario publié par BBC Writersroom (bodyguard-s1-ep3-jed-mercurio)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:06+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9045"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d1db96ecd5d3c277b7e89459",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1db96ecd5d3c277b7e89459/text_witness",
+      "excerpt_sha256": "1094d6055a2fab3807289102eb2fc8466c8d5e309d16034f1937ee95a802cc4f"
+    },
+    {
+      "candidate_id": "w2-2b55342db9e798b121005db0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2b55342db9e798b121005db0/text_witness",
+      "excerpt_sha256": "758178853e086c764c444a6175687c77fc820554d5e3aba9d0c66cab200741e1"
+    }
+  ]
+}

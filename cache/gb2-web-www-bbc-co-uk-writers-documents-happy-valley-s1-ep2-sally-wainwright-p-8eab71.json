@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-happy-valley-s1-ep2-sally-wainwright-p-8eab71",
+    "url": "https://www.bbc.co.uk/writers/documents/happy-valley-s1-ep2-sally-wainwright.pdf",
+    "title": "Happy Valley (série 1, épisode 2) — scénario publié par BBC Writersroom (happy-valley-s1-ep2-sally-wainwright)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:06+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9045"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f04efc3e3627a4b452896a1a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f04efc3e3627a4b452896a1a/text_witness",
+      "excerpt_sha256": "1ed64c9b95f18a1ea36b767572d23a1451d9e7a887840cd17fce65d066f90a07"
+    },
+    {
+      "candidate_id": "w2-6dc65bb3ca06758bf68eeff2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6dc65bb3ca06758bf68eeff2/text_witness",
+      "excerpt_sha256": "6e17e83c1567524b433eef2656d408c88810c625fcb7df65a46f095894b13668"
+    },
+    {
+      "candidate_id": "w2-1ba07513f4c5992ddb3739d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ba07513f4c5992ddb3739d9/text_witness",
+      "excerpt_sha256": "f2f92b1b54a2838ef19805d7ea2b0df071a5ec750a9775df5804ac5ce86b1a99"
+    }
+  ]
+}

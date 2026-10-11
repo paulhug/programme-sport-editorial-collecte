@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-life-on-mars-s1-ep4-pdf-1495c2",
+    "url": "https://www.bbc.co.uk/writers/documents/life-on-mars-s1-ep4.pdf",
+    "title": "Life on Mars (série 1, épisode 4) — scénario publié par BBC Writersroom (life-on-mars-s1-ep4)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:06+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9045"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2193df75767bc96c2f8c3061",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2193df75767bc96c2f8c3061/text_witness",
+      "excerpt_sha256": "6fc8c8a4f494ac504c329dba4228844667bb3d84f9f676d740b412187b89bb1c"
+    },
+    {
+      "candidate_id": "w2-a8ad0925827433d1d2540131",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8ad0925827433d1d2540131/text_witness",
+      "excerpt_sha256": "36351ba30d6743fc2de67398f23f6b9641b237a1a22137ccc15a98a3caeec79d"
+    },
+    {
+      "candidate_id": "w2-a067d52c03a9ea7cccf839e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a067d52c03a9ea7cccf839e3/text_witness",
+      "excerpt_sha256": "991ca12c2151bde10624d194ee3cdade2c99ea6c216d28e0a0f5e8f6a7276b28"
+    }
+  ]
+}

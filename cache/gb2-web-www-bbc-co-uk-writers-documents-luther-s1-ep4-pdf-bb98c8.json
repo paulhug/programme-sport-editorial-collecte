@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bbc-co-uk-writers-documents-luther-s1-ep4-pdf-bb98c8",
+    "url": "https://www.bbc.co.uk/writers/documents/luther-s1-ep4.pdf",
+    "title": "Luther (série 1, épisode 4) — scénario publié par BBC Writersroom (luther-s1-ep4)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:11:06+02:00",
+    "revision": "page consultée le 2026-10-12",
+    "rights": "Œuvre protégée ; scénario mis à disposition par la BBC (Writersroom) pour lecture. Extrait très court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-12-lot9045"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7cb92fb5bfaf0bad71c3d7d7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7cb92fb5bfaf0bad71c3d7d7/text_witness",
+      "excerpt_sha256": "1c4256a87a1d58f382f548041cb2ab64969af516a08077fa26006f59113e75e6"
+    },
+    {
+      "candidate_id": "w2-1f4091bad5e105ad8880c438",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f4091bad5e105ad8880c438/text_witness",
+      "excerpt_sha256": "4856d57b28d00b65321d4241d9a2172a00f715c74a4c4670e9681d0316f24fda"
+    }
+  ]
+}
