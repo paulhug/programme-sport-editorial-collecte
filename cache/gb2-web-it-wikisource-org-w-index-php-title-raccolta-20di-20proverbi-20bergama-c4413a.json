@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-c4413a",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Giovent%C3%B9%2C%20vecchiezza&oldid=3749519",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Gioventù, vecchiezza » — it.wikisource (révision 3749519)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "oldid 3749519",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-30c1ffd80e1d20b40cd66fb5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-30c1ffd80e1d20b40cd66fb5/text_witness",
+      "excerpt_sha256": "fa3a6f32d33515ef12f02121cdf67b537efb50d60918a68cb522ac63fb075340"
+    },
+    {
+      "candidate_id": "w2-f82653161ce6daac365e3b2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f82653161ce6daac365e3b2d/text_witness",
+      "excerpt_sha256": "d4d3f4bdb1140d96bef25820689cc08e620a25e10b1325c8e19953964bfd816d"
+    }
+  ]
+}

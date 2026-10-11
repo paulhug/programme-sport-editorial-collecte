@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2004-jelinek-25215-elfriede-jelin-432217",
+    "url": "https://www.nobelprize.org/prizes/literature/2004/jelinek/25215-elfriede-jelinek-nobelvorlesung/",
+    "title": "Elfriede Jelinek — Conférence Nobel de littérature 2004, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-20144f8b22fad2d11d10d2e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-20144f8b22fad2d11d10d2e5/text_witness",
+      "excerpt_sha256": "c4d0a855dca292c68573c42e685e08200bdec7a809680359f6f20344dc558426"
+    },
+    {
+      "candidate_id": "w2-e44a5bfdd56d0cf866c16523",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e44a5bfdd56d0cf866c16523/text_witness",
+      "excerpt_sha256": "105cf2c16a3bdcd5873ef06b6a0f17469b83350c17c9fe8d3d76f4079d4f72f5"
+    }
+  ]
+}

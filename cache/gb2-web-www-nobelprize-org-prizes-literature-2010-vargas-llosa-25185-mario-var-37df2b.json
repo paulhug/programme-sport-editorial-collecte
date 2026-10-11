@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2010-vargas-llosa-25185-mario-var-37df2b",
+    "url": "https://www.nobelprize.org/prizes/literature/2010/vargas_llosa/25185-mario-vargas-llosa-discurso-nobel/",
+    "title": "Mario Vargas Llosa — Conférence Nobel de littérature 2010, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5b672c0d528a377ff3cd6ff7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b672c0d528a377ff3cd6ff7/text_witness",
+      "excerpt_sha256": "9f8cf970bd6deb77950473ec6ddc78d8c7fe24a016bb4246f089fabe0d7e47fc"
+    },
+    {
+      "candidate_id": "w2-3aacd8a4f1b49f22293b3bd8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3aacd8a4f1b49f22293b3bd8/text_witness",
+      "excerpt_sha256": "14dc00200a2c4a1a0cf850a669c8dfca41b498f86a9a2d094b6ac2ffceea7368"
+    }
+  ]
+}

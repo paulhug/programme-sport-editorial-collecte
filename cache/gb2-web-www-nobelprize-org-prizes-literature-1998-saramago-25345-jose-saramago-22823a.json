@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1998-saramago-25345-jose-saramago-22823a",
+    "url": "https://www.nobelprize.org/prizes/literature/1998/saramago/25345-jose-saramago-nobel-lecture-1998/",
+    "title": "José Saramago — Conférence Nobel de littérature 1998, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f4e39b0212a3b432dedf3a1c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f4e39b0212a3b432dedf3a1c/text_witness",
+      "excerpt_sha256": "d7e22e5f62de815bd45ec1b8df751427b74cb0577f99d89d753efd45c67b51b9"
+    },
+    {
+      "candidate_id": "w2-0d027de6227d0e24e74fe483",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d027de6227d0e24e74fe483/text_witness",
+      "excerpt_sha256": "004fa2108007cb7cdd0356f6a0b8ba3a8b0ce8713adedef3cc01961562de79a1"
+    }
+  ]
+}

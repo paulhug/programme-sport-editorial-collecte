@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2019-handke-105007-peter-handke-l-58b116",
+    "url": "https://www.nobelprize.org/prizes/literature/2019/handke/105007-peter-handke-lecture-german/",
+    "title": "Peter Handke — Conférence Nobel de littérature 2019, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b50fa69262ef569aac080951",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b50fa69262ef569aac080951/text_witness",
+      "excerpt_sha256": "daecc424d99c2405708b55f783aad913dbc93c6357050c83bbd0f50c1d9f3c6e"
+    },
+    {
+      "candidate_id": "w2-e3c798004d4e1a4c96edf4f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3c798004d4e1a4c96edf4f9/text_witness",
+      "excerpt_sha256": "3d5cd75382413d53c496c928e1afc6f85323f5ab9b147d4ed4cc2cb26448fd5f"
+    }
+  ]
+}

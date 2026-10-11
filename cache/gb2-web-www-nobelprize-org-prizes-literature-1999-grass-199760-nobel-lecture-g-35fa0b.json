@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1999-grass-199760-nobel-lecture-g-35fa0b",
+    "url": "https://www.nobelprize.org/prizes/literature/1999/grass/199760-nobel-lecture-german/",
+    "title": "Günter Grass — Conférence Nobel de littérature 1999, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e3d4c90838bdb0f711c16b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e3d4c90838bdb0f711c16b1/text_witness",
+      "excerpt_sha256": "027ec452d1465d1eda3abec3305953d93594cc4e54ad3571c85c71b804be8bd3"
+    },
+    {
+      "candidate_id": "w2-25e0cfa300f847287189cc27",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25e0cfa300f847287189cc27/text_witness",
+      "excerpt_sha256": "b23a7e0df4155efb2795fbd330253d5088fa35918ca489f7e27c7e321007c81c"
+    }
+  ]
+}

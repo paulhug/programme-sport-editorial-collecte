@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2022-ernaux-201000-nobel-lecture-06fee1",
+    "url": "https://www.nobelprize.org/prizes/literature/2022/ernaux/201000-nobel-lecture-french/",
+    "title": "Annie Ernaux — Conférence Nobel de littérature 2022, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1780238402a4bc732e0ae333",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1780238402a4bc732e0ae333/text_witness",
+      "excerpt_sha256": "9f4b97580edb6bd28006c84ad0f869541eee3c4b509c52cf491a1f586c3877c2"
+    },
+    {
+      "candidate_id": "w2-3c990ce1a10feb4f82efeec4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3c990ce1a10feb4f82efeec4/text_witness",
+      "excerpt_sha256": "743845c45d920a848953842835e9ff1a832f8a967b983ff7ae1b8aea6ac22dff"
+    },
+    {
+      "candidate_id": "w2-8129d2e565d05e7f66bd38b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8129d2e565d05e7f66bd38b3/text_witness",
+      "excerpt_sha256": "5292ad87bab4fc8d1cf30be59fe086a6bf37863ef1642581effc802e976dd841"
+    }
+  ]
+}

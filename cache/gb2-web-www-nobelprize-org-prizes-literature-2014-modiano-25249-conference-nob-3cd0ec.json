@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2014-modiano-25249-conference-nob-3cd0ec",
+    "url": "https://www.nobelprize.org/prizes/literature/2014/modiano/25249-conference-nobel/",
+    "title": "Patrick Modiano — Conférence Nobel de littérature 2014, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8d5ca0f560000b7c32aaf550",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d5ca0f560000b7c32aaf550/text_witness",
+      "excerpt_sha256": "dd63ce3cf06063f51493a3e76cb20ecc798ee37ce60a263fb0df138f0afe1286"
+    },
+    {
+      "candidate_id": "w2-5efa1420ca5b69871e39e5df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5efa1420ca5b69871e39e5df/text_witness",
+      "excerpt_sha256": "19f161d4ab25e506737ed9938c5581741897c21b43767a8490e111d44c4932b0"
+    }
+  ]
+}

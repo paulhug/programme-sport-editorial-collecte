@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-84a3c8",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Guadagno%2C%20mercedi&oldid=3823967",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Guadagno, mercedi » — it.wikisource (révision 3823967)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "oldid 3823967",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2109187cff515cdc6f2fa414",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2109187cff515cdc6f2fa414/text_witness",
+      "excerpt_sha256": "44eac57f53366401351952b283bb69558240a8277f18e7130e1bc86c61b385af"
+    },
+    {
+      "candidate_id": "w2-a3b3d0adc7b0381dbb3f10a5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3b3d0adc7b0381dbb3f10a5/text_witness",
+      "excerpt_sha256": "03a47258bb71d07ace4e708c42dfa2445f6f8287a555906d64d2cd266cca1c89"
+    }
+  ]
+}

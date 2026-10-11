@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-1982-marquez-25603-gabriel-garcia-769142",
+    "url": "https://www.nobelprize.org/prizes/literature/1982/marquez/25603-gabriel-garcia-marquez-nobel-lecture-spanish/",
+    "title": "Gabriel García Márquez — Conférence Nobel de littérature 1982, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33636608449a7e6575af7c34",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33636608449a7e6575af7c34/text_witness",
+      "excerpt_sha256": "9dcfb6bcc8d4a05f549930d5e5e900b134473dbb58c57441075a3b26c413f4e4"
+    },
+    {
+      "candidate_id": "w2-d91334abf140724d554bf5cf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d91334abf140724d554bf5cf/text_witness",
+      "excerpt_sha256": "a738b76164bc6e93eb5cc2e53c65877093e6a60bf3f5afa1ad93c289cf2366da"
+    }
+  ]
+}

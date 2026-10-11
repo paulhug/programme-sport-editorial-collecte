@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-86a4fb",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Libert%C3%A0%2C%20servit%C3%B9&oldid=3749528",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Libertà, servitù » — it.wikisource (révision 3749528)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "oldid 3749528",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-21bc5930fa5868c7b98e5ee7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-21bc5930fa5868c7b98e5ee7/text_witness",
+      "excerpt_sha256": "78ab4cbe9b9059e0da898cb24c43933784ffecc81ecdf88af1cf76649ac40f7e"
+    },
+    {
+      "candidate_id": "w2-1c69fd916279795f4178f4ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c69fd916279795f4178f4ff/text_witness",
+      "excerpt_sha256": "0b70214b279b5c2871ead5cd9419cc481a4ab5c9731d92cd476e68fa310f8e0d"
+    }
+  ]
+}

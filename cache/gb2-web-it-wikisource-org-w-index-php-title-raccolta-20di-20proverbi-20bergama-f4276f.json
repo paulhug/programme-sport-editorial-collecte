@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-raccolta-20di-20proverbi-20bergama-f4276f",
+    "url": "https://it.wikisource.org/w/index.php?title=Raccolta%20di%20proverbi%20bergamaschi/Fiducia%2C%20diffidenza&oldid=3749515",
+    "title": "Antonio Tiraboschi, « Raccolta di proverbi bergamaschi » (Bergame, 1875), section « Fiducia, diffidenza » — it.wikisource (révision 3749515)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "oldid 3749515",
+    "rights": "Ouvrage de 1875, domaine public (transcription Wikisource sous CC BY-SA).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cdc32c04494e81bdcc00c166",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cdc32c04494e81bdcc00c166/text_witness",
+      "excerpt_sha256": "21d3136c35c665aa81a6cb5bc2b64efb3539c78ebac918b46a8168002285933e"
+    },
+    {
+      "candidate_id": "w2-74f3664ab5b9da3030f571bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-74f3664ab5b9da3030f571bf/text_witness",
+      "excerpt_sha256": "388c8d18755b2d2d771cac376beed644eafada99d6a10ee9e0d94755fd43e54f"
+    }
+  ]
+}

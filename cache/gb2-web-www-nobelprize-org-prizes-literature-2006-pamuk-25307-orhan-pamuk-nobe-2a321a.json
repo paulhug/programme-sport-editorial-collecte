@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-literature-2006-pamuk-25307-orhan-pamuk-nobe-2a321a",
+    "url": "https://www.nobelprize.org/prizes/literature/2006/pamuk/25307-orhan-pamuk-nobel-konusmasi/",
+    "title": "Orhan Pamuk — Conférence Nobel de littérature 2006, version originale (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:43:47Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Conférence du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9026"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c42a269c03d90f6ee5c6ac0d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c42a269c03d90f6ee5c6ac0d/text_witness",
+      "excerpt_sha256": "749d56e942acdee30b96dcd0ef1b6dd59a8003f22e6faf2decf03c85b914b1af"
+    },
+    {
+      "candidate_id": "w2-0362810befa5bea20127aedd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0362810befa5bea20127aedd/text_witness",
+      "excerpt_sha256": "0088466d655b247e69141859c1131cb611eff334eabfa0703ed81e71ab1d1907"
+    }
+  ]
+}
