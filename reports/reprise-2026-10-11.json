@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T01:59:46.827482+00:00",
+  "checked_at": "2026-10-11T02:02:54.702872+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1602,
-  "new_candidates": 634,
+  "candidates": 1612,
+  "new_candidates": 644,
   "lots_added": [
     "160",
     "161",
@@ -140,17 +140,22 @@
     "291",
     "292",
     "293",
-    "294"
+    "294",
+    "295",
+    "296",
+    "297",
+    "298",
+    "299"
   ],
-  "next_lot": "295",
-  "opened_text_proofs": 1600,
-  "opened_primary_text_proofs": 794,
-  "opened_secondary_text_proofs": 806,
-  "distinct_source_urls": 734,
+  "next_lot": "300",
+  "opened_text_proofs": 1610,
+  "opened_primary_text_proofs": 801,
+  "opened_secondary_text_proofs": 809,
+  "distinct_source_urls": 739,
   "rejected_duplicates": 40,
   "new_rejected_duplicates": 4,
   "verification_levels": {
-    "opened_text_match": 1600,
+    "opened_text_match": 1610,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -391,6 +396,18 @@
       "retrieval_ref": "turn919view2",
       "status": "internal_error",
       "decision": "Pas de texte consultable retourné ; extrait de recherche non ingéré."
+    },
+    {
+      "url": "https://www.au-senegal.com/Interview-Cesaria-Evora-une-douce.html",
+      "retrieval_ref": "turn930view0",
+      "status": "timeout",
+      "decision": "Export PDF public consulté une fois avec succès ; pas de reprise répétée du HTML."
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=TyA-oz7lSrc",
+      "retrieval_ref": "turn932view1",
+      "status": "metadata_only",
+      "decision": "Paroles présentes uniquement dans le résultat de recherche ; aucune ingestion et aucune écoute prétendue."
     }
   ],
   "source_decisions": [

@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "space-massimino-spaceman",
+    "url": "https://www.space.com/34272-mike-massimino-spaceman-astronaut-book-interview.html",
+    "title": "Talk to a Spaceman: Q&A with Astronaut Mike Massimino — Space.com",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:01:40.384553Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn928view1",
+    "note": "Questions et réponses recueillies par Space.com autour du livre Spaceman (2016). Date de l’entretien non explicitement contrôlée ; livre non consulté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7a20758e81d2548c5d794a31",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a20758e81d2548c5d794a31/text_witness",
+      "excerpt_sha256": "b1e07ccf0eeeef7e909c1394c617a25028787d95cf15d812f7d48434136ca9d7"
+    },
+    {
+      "candidate_id": "w2-5b31c6a1bbd50b6f8d03df68",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b31c6a1bbd50b6f8d03df68/text_witness",
+      "excerpt_sha256": "6c36db5b1714737791583919f0a1bd3ff17b3d1e9c21d01f52f97e5b91d51a5b"
+    }
+  ]
+}

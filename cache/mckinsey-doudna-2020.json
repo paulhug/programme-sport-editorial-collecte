@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "mckinsey-doudna-2020",
+    "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/programming-life-an-interview-with-jennifer-doudna",
+    "title": "Programming life: An interview with Jennifer Doudna — Michael Chui",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:01:41.867615Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn928view3",
+    "note": "Enregistré mi-avril 2020, publié le 4 juin 2020 ; transcription éditée pour clarté et lisibilité, d’après la page. Aucun audio écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-148d41f445a312e0f09018a9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-148d41f445a312e0f09018a9/text_witness",
+      "excerpt_sha256": "08fcf3da721ee63ab260f2914b543ed2a9f186d49006c3bb3274972fe053162e"
+    },
+    {
+      "candidate_id": "w2-4978fe92759c2c78e8880bf0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4978fe92759c2c78e8880bf0/text_witness",
+      "excerpt_sha256": "6bba3266ea83dedb2ef1462b178e245e38c0cc9e55d194f16736f9b4ed1b5aef"
+    }
+  ]
+}

@@ -5381,5 +5381,40 @@
       "aeaf63dc4c7c174185fe0f522060bdb045ac6aa275160dc793ed99daecc355a9",
       "fcd5aed02ae2988b2560a91de0a9408b46f67b1a79ed111575698de358f05a81"
     ]
+  },
+  "nasa-pettit-hwhap350": {
+    "quoted_words": 18,
+    "processed": [
+      "9a02a1080e6fe7f4283155aeb88b2889eae270eeddf3da95d1687e04413087b5",
+      "8d07dd6a0a4a8f5d7dd80814e395d00300ef322f35bffd981ffaa382f1419369",
+      "5e952d9762375d7e820eedb1735d6189b3873952d6e43cb95d8b5c0eb82b078b"
+    ]
+  },
+  "space-massimino-spaceman": {
+    "quoted_words": 21,
+    "processed": [
+      "206dae082158e8205bee9ae5897a873f2392a8865e3c3c88c9fe2dbb53ae4017",
+      "2a7cb965187c5532a69d9b33f63213625ad183375797e6460f01c7fe02b9a1a2"
+    ]
+  },
+  "mckinsey-doudna-2020": {
+    "quoted_words": 21,
+    "processed": [
+      "313c1928db3a91225f519202b457dee2cf0b57c4b4cbfa79cb1414e8cd0a7b32",
+      "df813b102a5115b132a28e0d2e8c2b564a1644e74df9950eb044cb2e92759066"
+    ]
+  },
+  "rockol-caparezza-tunnel": {
+    "quoted_words": 10,
+    "processed": [
+      "cd94ffd7a9ec12886f8ba642e63848db45ae92e197a9786336d6d923850dad84"
+    ]
+  },
+  "ausenegal-evora-221-pdf": {
+    "quoted_words": 9,
+    "processed": [
+      "060e097ffc00fc2ebb1ac13a08da8f785c6173e6a9c86323565b69d657be6bfb",
+      "321639d15f02cc94d109585efa26dbff47d20c22bd1481c692b59d49e9809173"
+    ]
   }
 }

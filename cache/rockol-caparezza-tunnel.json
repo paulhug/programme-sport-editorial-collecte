@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "rockol-caparezza-tunnel",
+    "url": "https://testicanzoni.rockol.it/testi/fuori-dal-tunnel-caparezza-ctid-3023866",
+    "title": "Fuori Dal Tunnel — Rockol, paroles fournies par Musixmatch",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:02:50.619091Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn932view0",
+    "note": "Crédit Writer(s): Michele Salvemini. Extrait limité à dix mots pour cette chanson et cette source. Album et année 2003 contrôlés séparément sur https://www.caparezza.com/v2017/releases/verita-supposte/ (turn930view2). Aucun audio écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1ae6aca7873741f2cb98c7f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1ae6aca7873741f2cb98c7f9/text_witness",
+      "excerpt_sha256": "4ce86dbe95861e5c6f2484893ba3e7bc6b069c9ac5ce84d95fbbe252acab6a39"
+    }
+  ]
+}

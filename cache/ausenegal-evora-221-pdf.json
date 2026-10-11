@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ausenegal-evora-221-pdf",
+    "url": "https://www.au-senegal.com/IMG/article_PDF/Interview-Cesaria-Evora-une-douce.pdf",
+    "title": "Interview Cesaria Evora — Au Sénégal, entretien du 221",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:02:52.224469Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn932view2",
+    "note": "Export PDF de la republication Au Sénégal, mis en ligne le 16 janvier 2007. Entretien daté explicitement du 15 décembre 2006 ; post-scriptum Mady Kane. Témoin français ; langue de l’entretien non précisée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-45c4574a4188b23ee9590105",
+      "excerpt_pointer": "data/candidates.jsonl#w2-45c4574a4188b23ee9590105/text_witness",
+      "excerpt_sha256": "9e1e2b36b9f20fd9cffd81a70ae033e6f305dbda8d3415f9fc2e59c33f13f8ea"
+    },
+    {
+      "candidate_id": "w2-aaa6947d3d83a0f1d589557c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aaa6947d3d83a0f1d589557c/text_witness",
+      "excerpt_sha256": "3a4147c68608f1cdaaf1bd4a7cfc3efc44adc11556cbcaf25a38ce506ba58e8a"
+    }
+  ]
+}

@@ -9260,5 +9260,70 @@
     "quote_budget_words": 25,
     "retrieval_ref": "turn925view1",
     "note": "Page communautaire secondaire, film non visionné. Doublage français non contrôlé."
+  },
+  {
+    "id": "nasa-pettit-hwhap350",
+    "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/the-non-stop-scientist/",
+    "title": "The Non-Stop Scientist — Houston We Have a Podcast, épisode 350",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:01:38.812143Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn928view0",
+    "note": "Transcription NASA ; enregistré le 17 juillet 2024, publié le 23 août 2024. Aucune écoute."
+  },
+  {
+    "id": "space-massimino-spaceman",
+    "url": "https://www.space.com/34272-mike-massimino-spaceman-astronaut-book-interview.html",
+    "title": "Talk to a Spaceman: Q&A with Astronaut Mike Massimino — Space.com",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:01:40.384553Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn928view1",
+    "note": "Questions et réponses recueillies par Space.com autour du livre Spaceman (2016). Date de l’entretien non explicitement contrôlée ; livre non consulté."
+  },
+  {
+    "id": "mckinsey-doudna-2020",
+    "url": "https://www.mckinsey.com/industries/life-sciences/our-insights/programming-life-an-interview-with-jennifer-doudna",
+    "title": "Programming life: An interview with Jennifer Doudna — Michael Chui",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:01:41.867615Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn928view3",
+    "note": "Enregistré mi-avril 2020, publié le 4 juin 2020 ; transcription éditée pour clarté et lisibilité, d’après la page. Aucun audio écouté."
+  },
+  {
+    "id": "rockol-caparezza-tunnel",
+    "url": "https://testicanzoni.rockol.it/testi/fuori-dal-tunnel-caparezza-ctid-3023866",
+    "title": "Fuori Dal Tunnel — Rockol, paroles fournies par Musixmatch",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:02:50.619091Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn932view0",
+    "note": "Crédit Writer(s): Michele Salvemini. Extrait limité à dix mots pour cette chanson et cette source. Album et année 2003 contrôlés séparément sur https://www.caparezza.com/v2017/releases/verita-supposte/ (turn930view2). Aucun audio écouté."
+  },
+  {
+    "id": "ausenegal-evora-221-pdf",
+    "url": "https://www.au-senegal.com/IMG/article_PDF/Interview-Cesaria-Evora-une-douce.pdf",
+    "title": "Interview Cesaria Evora — Au Sénégal, entretien du 221",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T02:02:52.224469Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn932view2",
+    "note": "Export PDF de la republication Au Sénégal, mis en ligne le 16 janvier 2007. Entretien daté explicitement du 15 décembre 2006 ; post-scriptum Mady Kane. Témoin français ; langue de l’entretien non précisée."
   }
 ]
