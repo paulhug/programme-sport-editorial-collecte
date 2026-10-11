@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-seven-samurai-4013528",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4013528",
+    "title": "Seven Samurai — Wikiquote (en), oldid 4013528",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4013528",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9d6d23f1d9ffe2f10adda4ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9d6d23f1d9ffe2f10adda4ee/text_witness",
+      "excerpt_sha256": "a3de03830a68ff487cf903efd511b32058e29b09c5ead2bcf91a010bc9ec336c"
+    },
+    {
+      "candidate_id": "w2-e290d69bf24f5b2c1131417d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e290d69bf24f5b2c1131417d/text_witness",
+      "excerpt_sha256": "255524a2ed7cb1e5f031afedc7491f433ccb6ba02cc1b87c625c720925ea9aab"
+    }
+  ]
+}

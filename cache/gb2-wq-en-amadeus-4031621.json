@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-amadeus-4031621",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4031621",
+    "title": "Amadeus — Wikiquote (en), oldid 4031621",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4031621",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-da66debdef4b2d1401db82a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-da66debdef4b2d1401db82a3/text_witness",
+      "excerpt_sha256": "1c0e7ddc42d265ab3ef5e953469b14477563053549f45310f78fdf7c08459980"
+    },
+    {
+      "candidate_id": "w2-e79edc01000da2bdfdb4afd1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e79edc01000da2bdfdb4afd1/text_witness",
+      "excerpt_sha256": "6d68caaf95d74cf7c6c7544926107bcfa07062dc11ebab0a7c21e9381c42f421"
+    }
+  ]
+}

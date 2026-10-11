@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-apocalypse-now-4005912",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4005912",
+    "title": "Apocalypse Now — Wikiquote (en), oldid 4005912",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4005912",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2e55e9d48ec7a90d71c372dc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2e55e9d48ec7a90d71c372dc/text_witness",
+      "excerpt_sha256": "e1decb350a95202c54feea81bea57f14b7de8d6a1eee7ba485ecccf91ed98ed9"
+    },
+    {
+      "candidate_id": "w2-0fa8d517fc051dbad64c44ad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0fa8d517fc051dbad64c44ad/text_witness",
+      "excerpt_sha256": "fdf505c8f8895095a4f3ed4eb97642488952be251a0ca93a04f72a4c93197318"
+    }
+  ]
+}

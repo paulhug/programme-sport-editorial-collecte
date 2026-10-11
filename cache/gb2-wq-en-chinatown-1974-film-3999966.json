@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-chinatown-1974-film-3999966",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3999966",
+    "title": "Chinatown (1974 film) — Wikiquote (en), oldid 3999966",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 3999966",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bfd075b816c91579ec57cc42",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bfd075b816c91579ec57cc42/text_witness",
+      "excerpt_sha256": "a6869b00b633ad0647c16fc7a16b4bcea004691e6e0f6d54a00acdf63bd6c039"
+    },
+    {
+      "candidate_id": "w2-a774bb8da38fcb798578d2ac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a774bb8da38fcb798578d2ac/text_witness",
+      "excerpt_sha256": "ebe1d5ae86625a9272b276e3b70cf7bf9b425c821065db5fa0e9fbd2e4a1c81e"
+    }
+  ]
+}

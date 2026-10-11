@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-taxi-driver-4001318",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4001318",
+    "title": "Taxi Driver — Wikiquote (en), oldid 4001318",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4001318",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5848dac15c9531f776f2269c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5848dac15c9531f776f2269c/text_witness",
+      "excerpt_sha256": "c3a05e623a8fe5394325abfc56de164be268346fcd314ea3c57af85f4d7c21af"
+    },
+    {
+      "candidate_id": "w2-717a7a74dcfdb889fb1975da",
+      "excerpt_pointer": "data/candidates.jsonl#w2-717a7a74dcfdb889fb1975da/text_witness",
+      "excerpt_sha256": "c99765d27b696fde8f8299c167513bba39f520155c8d7adf9002510388c17519"
+    }
+  ]
+}

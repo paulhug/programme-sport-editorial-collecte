@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-the-third-man-4011712",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4011712",
+    "title": "The Third Man — Wikiquote (en), oldid 4011712",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4011712",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-97ce8dc5b39dc26e751a1144",
+      "excerpt_pointer": "data/candidates.jsonl#w2-97ce8dc5b39dc26e751a1144/text_witness",
+      "excerpt_sha256": "7be445cce33876b17b44e72bcc8a70503fbb50c9363ac72e3e1c356f12f3f923"
+    },
+    {
+      "candidate_id": "w2-3406c4336b4040a32e4efeb4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3406c4336b4040a32e4efeb4/text_witness",
+      "excerpt_sha256": "21479f66fa89b4849aecf2b0dd04ab81994787e81cf0f5d9b1df083883cc34b2"
+    }
+  ]
+}

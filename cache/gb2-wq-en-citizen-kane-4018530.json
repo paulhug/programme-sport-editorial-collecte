@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-citizen-kane-4018530",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4018530",
+    "title": "Citizen Kane — Wikiquote (en), oldid 4018530",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4018530",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d4a3d1fb43a2f0b17d9598b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d4a3d1fb43a2f0b17d9598b7/text_witness",
+      "excerpt_sha256": "e29212ea2c4550840c952d0b55ad20f1122e998845bf5c0df1ae1599438b76ed"
+    },
+    {
+      "candidate_id": "w2-8023c440454096891a658d4d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8023c440454096891a658d4d/text_witness",
+      "excerpt_sha256": "dec0f9920cf5411546044c7dc869939facd6a0b8e7b14ca964fe2b15c25d620d"
+    }
+  ]
+}

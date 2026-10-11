@@ -10232,5 +10232,116 @@
     "processed": [
       "a8206e15c8e2ecede033f725750966ba2265912ef7f9c8babc6e666a594ea4e1"
     ]
+  },
+  "gb2-wq-en-amadeus-4031621": {
+    "quoted_words": 17,
+    "processed": [
+      "6c3548d82238afd23ab02d953b24787974503c7c6d54c2d424bbf5c446985cbb",
+      "f848d90a2d31bb0e04e427b619b7b7c5722f0393d730f43082c86aedcf147b16"
+    ]
+  },
+  "gb2-wq-en-blade-runner-3994526": {
+    "quoted_words": 24,
+    "processed": [
+      "3d3db36d8e57327e4e81441f8ec6488ec3a4cf33a883205f24184f76520e057f",
+      "d9bbdc828646a7875a731445182f696eb7734aec43a8ac69898c538a1ad4e822"
+    ]
+  },
+  "gb2-wq-en-chinatown-1974-film-3999966": {
+    "quoted_words": 20,
+    "processed": [
+      "17ff65ace5c3e98b3cb14ba1e270b921da5ac72a95e01562e2b3d64013543fa7",
+      "3cc8ed07b2ed84ff763568f842cd61a6ab2f4960e70841f2192324444170b235"
+    ]
+  },
+  "gb2-wq-en-some-like-it-hot-3973514": {
+    "quoted_words": 16,
+    "processed": [
+      "3507e769fa87904770bba9c293a0127dbde918226bbd87503bdb8b64b7d9c227",
+      "5f9c0c6bdf473be0dc79ddbb98c1ce9ecfac7af1240589e790ad6a08b478a4be"
+    ]
+  },
+  "gb2-wq-en-the-terminator-3973062": {
+    "quoted_words": 15,
+    "processed": [
+      "91ec4ee18ce673c34f98dd6da3944c5924912884397159fdfe8961bddfa7a792",
+      "35c4320ad2393b46284f775960d7538c3c331744dc321c28e867fd77f530f208"
+    ]
+  },
+  "gb2-wq-en-the-third-man-4011712": {
+    "quoted_words": 25,
+    "processed": [
+      "56cba54db62cdf133a1cd33a551fd3ae5aa4bc5b4270ebcb08b969ba722ab3f7",
+      "3daf864370fd6f9016b0da2367f70a737c1577c5431a262d59699d8f483ac1a1"
+    ]
+  },
+  "gb2-wq-en-jaws-film-4029917": {
+    "quoted_words": 23,
+    "processed": [
+      "c42ef70a5ccb8a1b12eac5f83324346083840d2a73e8425eea53a488f425eacd",
+      "6f6b9d8588925add2058926fd8690d27fe396cc4fd275fd5649b7a4b3adf5ff1"
+    ]
+  },
+  "gb2-wq-en-sunset-boulevard-film-4022570": {
+    "quoted_words": 18,
+    "processed": [
+      "e73170997554a28c6275753d4ee665a7c93fa504cee86720dc35f30df4c2d769",
+      "814fbab39ab061a99ddd5188a33f6e1f267d4f9a4a9d1e1973fff8ca8bb21d1e"
+    ]
+  },
+  "gb2-wq-en-all-about-eve-4022549": {
+    "quoted_words": 24,
+    "processed": [
+      "fc99dc743434e919757b1cf6b51ec3843a60ff4f706a85b47739dba2affe0f93",
+      "1f396a2e90284047244160e24a0116cbcdcc59b2b31554bb6c64b13f2cd26b01"
+    ]
+  },
+  "gb2-wq-en-taxi-driver-4001318": {
+    "quoted_words": 24,
+    "processed": [
+      "60f7e12dfecf8d9486d98143cfcea9c2402b86c88b1ae425f9b3ef4a18fc6d49",
+      "8a316a9f19228302a6212e81aa44d21ef474b3b56f30c19ad9a9eb3001970517"
+    ]
+  },
+  "gb2-wq-en-apocalypse-now-4005912": {
+    "quoted_words": 25,
+    "processed": [
+      "c9ae3ca071afbfac7a08e1df0ee545296b17b8a3dfc1b4ac55394b24f1015800",
+      "0bdcbcf6bc9b64031583627efc32973a6242863662208b738556b3491e61da7a"
+    ]
+  },
+  "gb2-wq-en-lawrence-of-arabia-film-3558531": {
+    "quoted_words": 15,
+    "processed": [
+      "7c783580e317dd0e1de616ef049b8bab96daa571ea187fb5269d2911d3723758",
+      "c6078d59146aef5d7e6def4b7ede0f341822e3358b37a47eced1d87953403aa7"
+    ]
+  },
+  "gb2-wq-en-citizen-kane-4018530": {
+    "quoted_words": 19,
+    "processed": [
+      "073e1a4c56699bcbab00527710e1a7b7c80ecccdcd7736c8c5cbe5efe85557ae",
+      "d9a193f72712794edb4abab24abdc719f5e24c98cc75b6a3509b36fe613c6139"
+    ]
+  },
+  "gb2-wq-en-seven-samurai-4013528": {
+    "quoted_words": 23,
+    "processed": [
+      "f8a0b072fc30bb28e9b407d322de8a95fb185b5e4e9ed5b1c32fa37683bceb9c",
+      "697a6f8925abed4d7e70de9eba56533da49d51d0ae7b8ed102420679b049ab8a"
+    ]
+  },
+  "gb2-wq-en-rashomon-4012411": {
+    "quoted_words": 13,
+    "processed": [
+      "846d1b4bc98be358f1cb6e96a803610d82736e3ad463e3ea681d6116ff3bcf69"
+    ]
+  },
+  "gb2-wq-en-gladiator-2000-film-4006273": {
+    "quoted_words": 15,
+    "processed": [
+      "d6f779a63766494953c45a77d8372f165804450c116a87870f45d6f08d601107",
+      "f9cb359184cf9792d3f4f2e4dd22efdc51c5d4b9a7befe4364eaee4d0cbd5f8a"
+    ]
   }
 }

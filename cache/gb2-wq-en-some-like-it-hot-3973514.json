@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-some-like-it-hot-3973514",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3973514",
+    "title": "Some Like It Hot — Wikiquote (en), oldid 3973514",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 3973514",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6f094c8116f91cfee5a81cdb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6f094c8116f91cfee5a81cdb/text_witness",
+      "excerpt_sha256": "167bd277df4a379eec609a13f032add77cef0478a6425f8d77c7b2d4a75e12b6"
+    },
+    {
+      "candidate_id": "w2-e442270fd9f8f861d6eb4744",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e442270fd9f8f861d6eb4744/text_witness",
+      "excerpt_sha256": "8279ef8ddcf2db4cfe888f237338436f8c86dfac62f29974134eb1e0980caf96"
+    }
+  ]
+}

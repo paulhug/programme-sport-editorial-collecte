@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-wq-en-lawrence-of-arabia-film-3558531",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3558531",
+    "title": "Lawrence of Arabia (film) — Wikiquote (en), oldid 3558531",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 3558531",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d11f450b5ff0e3d23401f9e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d11f450b5ff0e3d23401f9e9/text_witness",
+      "excerpt_sha256": "45ba668d3288cdfff214a1765233a1ff9d7fd459887eb227f05c0436bb409e1b"
+    }
+  ]
+}

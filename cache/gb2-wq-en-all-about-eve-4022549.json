@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-all-about-eve-4022549",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4022549",
+    "title": "All About Eve — Wikiquote (en), oldid 4022549",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4022549",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-099ae19f888c48120eb73830",
+      "excerpt_pointer": "data/candidates.jsonl#w2-099ae19f888c48120eb73830/text_witness",
+      "excerpt_sha256": "0eee33eb83041a27e489e4de9aea81e06f4f75bcbbc82b75823257ea078f82f4"
+    },
+    {
+      "candidate_id": "w2-5bae340c9e3daf822bb568f8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5bae340c9e3daf822bb568f8/text_witness",
+      "excerpt_sha256": "ba6c894c89e5faf563a28ac2e59b801efa1de4503f83b888b5c220a839f22dab"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-the-terminator-3973062",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3973062",
+    "title": "The Terminator — Wikiquote (en), oldid 3973062",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 3973062",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-734a8b2e4c1918a1db01caed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-734a8b2e4c1918a1db01caed/text_witness",
+      "excerpt_sha256": "a66359882102a1fd911527c63b2b63a33e24a3c1431d9b3c0767de182c274988"
+    },
+    {
+      "candidate_id": "w2-fa698f5f8ca8f48215b346d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fa698f5f8ca8f48215b346d6/text_witness",
+      "excerpt_sha256": "20aace9589362985902a94a3378b76534e1276383828e56823b9735813d1f93f"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-wq-en-gladiator-2000-film-4006273",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4006273",
+    "title": "Gladiator (2000 film) — Wikiquote (en), oldid 4006273",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:30:00Z",
+    "revision": "oldid 4006273",
+    "rights": "Page Wikiquote ouverte à la révision citée (API parse). Témoin secondaire : œuvre non visionnée/non relue. Extraits brefs ; aucune autorisation de publication déduite.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9001"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8236e44e5a5c8ed71fea95d1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8236e44e5a5c8ed71fea95d1/text_witness",
+      "excerpt_sha256": "89cdd1c4f01017a843a734ac5e261ecb71dd4899accfa325f4786925a195efee"
+    },
+    {
+      "candidate_id": "w2-8b1fe812a6d2a3a28ed22621",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8b1fe812a6d2a3a28ed22621/text_witness",
+      "excerpt_sha256": "9d2f3e01c3eb1eec44b1b1c1f561fe7e7fd76413c64ef8232a4f20d8c3fb1ee7"
+    }
+  ]
+}
