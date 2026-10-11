@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "wq-en-hobbit-3674093",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3674093",
+    "title": "The Hobbit",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3674093",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot765"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e798705f9ac696864ccfe210",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e798705f9ac696864ccfe210/text_witness",
+      "excerpt_sha256": "38a76005681abd4a4f50a364d472016436f17e79778577ee5825580f06997202"
+    }
+  ]
+}

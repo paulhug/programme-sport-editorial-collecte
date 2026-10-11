@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-insideout-4032537",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=4032537",
+    "title": "Inside Out (2015 film)",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 4032537",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot765"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bedae4150a24e594898986e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bedae4150a24e594898986e1/text_witness",
+      "excerpt_sha256": "71e737eb7bf879d5ab86772da64aa5e23c49480033db7135d6cdef47899113c2"
+    },
+    {
+      "candidate_id": "w2-a6d9e1a6abdab6435713a414",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a6d9e1a6abdab6435713a414/text_witness",
+      "excerpt_sha256": "a7c03f62c51f273fa6ab879b1d2a3985219965a0509ac30d231b829feaf8a596"
+    },
+    {
+      "candidate_id": "w2-e256220cb3480bb21ac9e922",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e256220cb3480bb21ac9e922/text_witness",
+      "excerpt_sha256": "f152ec4a9e5f2c6c8f3f0dc93dfefac558836a0deb182acd237e8d334c2f5f18"
+    },
+    {
+      "candidate_id": "w2-b576241a6eaa1c7cf52502bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b576241a6eaa1c7cf52502bc/text_witness",
+      "excerpt_sha256": "c800202f7862f7c052552a52061a8a40bb2487c515b3ec2c201b8917647526f8"
+    }
+  ]
+}

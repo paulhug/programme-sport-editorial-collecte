@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-spiderverse-3924865",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3924865",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T20:45:00Z",
+    "revision": "oldid 3924865",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot765"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a9e349bf15b102ce2d8d1072",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a9e349bf15b102ce2d8d1072/text_witness",
+      "excerpt_sha256": "b30221da7ed5eb8117068d45729a43c497c0a931be199586798d7d487d674539"
+    },
+    {
+      "candidate_id": "w2-4d31841dd3bcbcb1608fb7e6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4d31841dd3bcbcb1608fb7e6/text_witness",
+      "excerpt_sha256": "5f79288286fce20b56ee7dcc219d720a21c0d32e079dea8125163eff9b7c5931"
+    }
+  ]
+}
