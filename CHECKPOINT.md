@@ -191,6 +191,11 @@ Lot 809 : *Almost Famous*, 3 citations, 25 mots, 0 rejet. Thème : le rock et le
 
 Lot 810 : *Oppenheimer*, 3 citations, 25 mots, 0 rejet. Thème : la science devenue pouvoir. Christopher Nolan. Répliques du film, pas des paroles historiques. Leo Szilard : « History will judge us, Robert. » Kitty : « The truly vindictive are as patient as saints. » Edward Teller : « You’re a politician now, Robert. You left physics behind many years ago. » « I am become Death » n'est pas sur la page. *The Menu*, *Les Tuche* et *Unforgiven* sont absents sous ces titres. Traductions de travail. `verify` : 3 225. Tests : 18, OK. Prochain lot : 811.
 
+Lot 811 : *Hamlet*, pièce, 3 citations, 24 mots, 0 rejet. William Shakespeare. Hamlet : « To be, or not to be, — that is the question. » et « Frailty, thy name is woman! » Marcellus : « Something is rotten in the state of Denmark. » Traductions de travail, pas une traduction littéraire nommée. `verify` : 3 228. Prochain lot : 812.
+
+Lot 812 : *L'Étranger*, roman, 2 citations, 23 mots, 0 rejet. Albert Camus, 1942. Déjà en français. Incipit : « Aujourd'hui, maman est morte. Ou peut-être hier, je ne sais pas. » « Du moment qu'on meurt, comment et quand, cela n'importe pas, c'était évident. » La phrase sur la vie qui ne vaut pas la peine (15 mots) ne tenait plus. Témoins pris dans la section du roman, sur la page Albert Camus. Locuteur non nommé. *Hades* est absent. `verify` : 3 230. Tests : 18, OK. Prochain lot : 813.
+
+
 
 
 

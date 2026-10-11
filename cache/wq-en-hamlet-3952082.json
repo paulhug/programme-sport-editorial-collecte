@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "wq-en-hamlet-3952082",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3952082",
+    "title": "Hamlet",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T02:20:00Z",
+    "revision": "oldid 3952082",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l'œuvre n'a pas été relue. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot811"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0dda87090ac9143840309c4e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0dda87090ac9143840309c4e/text_witness",
+      "excerpt_sha256": "e3283c903781f4c46aa1a979a55df1122a926ad3caf040e8886b17626fa0df85"
+    },
+    {
+      "candidate_id": "w2-a8cad45055a09288a7855c7a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8cad45055a09288a7855c7a/text_witness",
+      "excerpt_sha256": "46d2b42feceeafbdc94c72abddcc7b63f586f9d541471f0706bc9933c1b11626"
+    },
+    {
+      "candidate_id": "w2-a3724cd531424193fe110669",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3724cd531424193fe110669/text_witness",
+      "excerpt_sha256": "d0dbed087d557644ec251416972dfc701ebe9d98cfd1b65ba3c51bc78dd2b277"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-fr-camus-etranger-455615",
+    "url": "https://fr.wikiquote.org/w/index.php?oldid=455615",
+    "title": "L'Étranger",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T02:25:00Z",
+    "revision": "oldid 455615",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : le livre n'a pas été relu. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot812"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-977232334bf44626202c8c0a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-977232334bf44626202c8c0a/text_witness",
+      "excerpt_sha256": "3879afa38ef64715171cd1f930fde1cf344e7e1c5e2138492212cb8d96036875"
+    },
+    {
+      "candidate_id": "w2-23f888b050e8ed123766919e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23f888b050e8ed123766919e/text_witness",
+      "excerpt_sha256": "05946b3fed51afaf4965a012d9e3e9024df46f35b3dffb0ab48a53e04b8edbfc"
+    }
+  ]
+}
