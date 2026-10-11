@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "wq-en-john-wick-chapter-2-3759346",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3759346",
+    "title": "John Wick: Chapter 2",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T23:45:00Z",
+    "revision": "oldid 3759346",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-11-lot790"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-66940c6f8636cee85f752945",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66940c6f8636cee85f752945/text_witness",
+      "excerpt_sha256": "8ea3e7f2ab9161bf6fe211b74ca47ab8a3b42164580f91548d8745d30fb6be9c"
+    },
+    {
+      "candidate_id": "w2-906cf0426a83a7f54b7a281b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-906cf0426a83a7f54b7a281b/text_witness",
+      "excerpt_sha256": "da88cb04024963a327d835a91eb0981950546c87c6bd8361276cebd4971cd8ed"
+    }
+  ]
+}

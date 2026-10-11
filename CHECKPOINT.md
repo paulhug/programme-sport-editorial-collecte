@@ -149,6 +149,9 @@ Lot 788 : *Easy A*, 2 citations, 24 mots, 0 rejet. Nina : « Perhaps you should 
 
 Lot 789 : *John Wick*, 2 citations, 24 mots, 0 rejet. Derek Kolstad. John : « People keep asking if I'm back and I haven't really had an answer. But now, yeah, I'm thinkin' I'm back. » La page écrit « thinkin' », pas « thinking ». Viggo : « Be seeing you, John. » Non reprises : le crayon est coupé par des italiques ; « killed his dog » fait 14 mots et ne tient plus. Traductions de travail. `verify` : 3 170. Tests : 18, OK. Prochain lot : 790.
 
+Lot 790 : *John Wick: Chapter 2*, 2 citations, 24 mots, 0 rejet. Derek Kolstad. John : « You wanted me back... I'm back! » Winston : « Two rules that cannot be broken, Jonathan: No blood on Continental grounds, and every marker must be honored. » Non reprise, faute de place : Santino, « If you don't do this, you know the consequences. » « Marker » non vérifié en VF. Traductions de travail. `verify` : 3 172. Tests : 18, OK. Prochain lot : 791.
+
+
 
 
 
