@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-2018-arnold-speech-55f1d5",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2018/arnold/speech/",
+    "title": "Frances H. Arnold — Banquet speech, Nobel Prize in Chemistry 2018 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-679d0bf43ef46550a72a503a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-679d0bf43ef46550a72a503a/text_witness",
+      "excerpt_sha256": "8a6d5c1c0d16b5e5deb90712ff0969da1f07afb45c812be589418ae6ca7b60c1"
+    }
+  ]
+}

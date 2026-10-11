@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-biblioteca-camera-it-application-xmanager-projects-biblioteca-attachme-332efe",
+    "url": "https://biblioteca.camera.it/application/xmanager/projects/biblioteca/attachments/documentazione/pdfs/000/000/009/DDS18005_online_prot.pdf",
+    "title": "Camera dei deputati, Biblioteca — « I discorsi di insediamento dei Presidenti della Repubblica italiana » (PDF)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours de chef d’État ; auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-60d1d1ba9a2b45322cf54fd7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-60d1d1ba9a2b45322cf54fd7/text_witness",
+      "excerpt_sha256": "0fe2384824066ed39aa507825336d5ef18c2636b6393e45a8913be2488d0d850"
+    }
+  ]
+}

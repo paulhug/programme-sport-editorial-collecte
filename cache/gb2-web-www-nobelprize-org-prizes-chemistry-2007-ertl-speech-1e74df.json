@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-2007-ertl-speech-1e74df",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2007/ertl/speech/",
+    "title": "Gerhard Ertl — Banquet speech, Nobel Prize in Chemistry 2007 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5a5286c7642600c7ba4c2784",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a5286c7642600c7ba4c2784/text_witness",
+      "excerpt_sha256": "eccf0d6833bb0f668ed5df5d329bebd81ede0c4377cabf4651647656f1ebbf36"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-charles-de-gaulle-1958-06-04-je-vous-ai-compris-discours-906f87",
+    "url": "https://www.elysee.fr/charles-de-gaulle/1958/06/04/je-vous-ai-compris-discours-prononce-par-le-general-de-gaulle-president-du-conseil-au-forum-dalger-algerie-4-juin-1958",
+    "title": "« Je vous ai compris ! », discours au forum d’Alger, 4 juin 1958 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fe429ac6fa061ddf0a182252",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fe429ac6fa061ddf0a182252/text_witness",
+      "excerpt_sha256": "44b563081b40fb3c254676c6b28f58eb6e612a0a639f5fbe676a19be63bb16e9"
+    },
+    {
+      "candidate_id": "w2-282a81b81d67a08b2893f471",
+      "excerpt_pointer": "data/candidates.jsonl#w2-282a81b81d67a08b2893f471/text_witness",
+      "excerpt_sha256": "a4ad49d690280c74d4138dcf578e52de7e773b47c972174cfbe2f351d5c61cd7"
+    }
+  ]
+}

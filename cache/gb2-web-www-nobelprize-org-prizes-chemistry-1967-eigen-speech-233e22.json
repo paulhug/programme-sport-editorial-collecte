@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1967-eigen-speech-233e22",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1967/eigen/speech/",
+    "title": "Manfred Eigen — Banquet speech, Nobel Prize in Chemistry 1967 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3da8caaa1f4dcb515b624ceb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3da8caaa1f4dcb515b624ceb/text_witness",
+      "excerpt_sha256": "7ccc3c4a8190bcc0449887244edaaae3fba9e2c9f4fa4ebcb17eb78e3cbb8ace"
+    }
+  ]
+}

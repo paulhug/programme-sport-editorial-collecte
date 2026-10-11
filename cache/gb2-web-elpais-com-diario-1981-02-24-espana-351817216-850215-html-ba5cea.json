@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-elpais-com-diario-1981-02-24-espana-351817216-850215-html-ba5cea",
+    "url": "https://elpais.com/diario/1981/02/24/espana/351817216_850215.html",
+    "title": "El País, 24 février 1981, « El Rey ordena el mantenimiento del orden constitucional votado por el pueblo español »",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours de chef d’État ; auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e6086a17161bafa12c48f94",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e6086a17161bafa12c48f94/text_witness",
+      "excerpt_sha256": "bdbb000ed2c7fd948030e9991b939a11224ce58b1dbba56c6ad038cf13ea66c1"
+    }
+  ]
+}

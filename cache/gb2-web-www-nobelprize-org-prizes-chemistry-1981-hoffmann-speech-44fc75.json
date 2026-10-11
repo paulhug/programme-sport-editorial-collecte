@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1981-hoffmann-speech-44fc75",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1981/hoffmann/speech/",
+    "title": "Roald Hoffmann — Banquet speech, Nobel Prize in Chemistry 1981 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7d0809067544b60d9bb96dda",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7d0809067544b60d9bb96dda/text_witness",
+      "excerpt_sha256": "f4c91054624b6f1bb24ac53cca39ca52a415892224103a53823782905b012ddc"
+    }
+  ]
+}

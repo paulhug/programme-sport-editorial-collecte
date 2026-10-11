@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-2014-hell-speech-70eca4",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2014/hell/speech/",
+    "title": "Stefan W. Hell — Banquet speech, Nobel Prize in Chemistry 2014 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2986a6b6480ac5f37a721fb4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2986a6b6480ac5f37a721fb4/text_witness",
+      "excerpt_sha256": "bdb88ecd5716711d05abeb1e6ebb9a7af015cfd9baafd86165bef7863f0959d9"
+    }
+  ]
+}

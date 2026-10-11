@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1970-leloir-speech-24f608",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1970/leloir/speech/",
+    "title": "Luis F. Leloir — Banquet speech, Nobel Prize in Chemistry 1970 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2dbafd391bf8ef1322db269c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2dbafd391bf8ef1322db269c/text_witness",
+      "excerpt_sha256": "2dd8e8beccc3d88b8678adc23ab4d178ce857d40b997af4857d41503ce760af8"
+    }
+  ]
+}

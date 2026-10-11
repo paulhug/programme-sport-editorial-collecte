@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-bundespraesident-de-shareddocs-reden-de-roman-herzog-reden-1997-04-63c472",
+    "url": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Roman-Herzog/Reden/1997/04/19970426_Rede.html",
+    "title": "Roman Herzog, Berliner Rede 1997 « Aufbruch ins 21. Jahrhundert » — bundespraesident.de",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours de chef d’État ; auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f3dbcb13f742213ddcc1db3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f3dbcb13f742213ddcc1db3/text_witness",
+      "excerpt_sha256": "204c23e15a306fc28da4b1997f587e6ac772bb5a6f100ca1b0913b13ba813f87"
+    }
+  ]
+}

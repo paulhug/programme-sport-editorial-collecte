@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-valery-giscard-d-estaing-1981-05-19-allocution-de-m-vale-8d67a9",
+    "url": "https://www.elysee.fr/valery-giscard-d-estaing/1981/05/19/allocution-de-m-valery-giscard-destaing-a-la-television-pour-un-message-dadieu-aux-francais-apres-lelection-presidentielle-paris-palais-de-lelysee-mardi-19-mai-1981",
+    "title": "Allocution télévisée d’adieu, 19 mai 1981 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c5be3ed508daad39541efd25",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5be3ed508daad39541efd25/text_witness",
+      "excerpt_sha256": "986be49ef32f5d15e05b044bcc20426d1964155e1c6669f67aea06e8c0b6401b"
+    }
+  ]
+}

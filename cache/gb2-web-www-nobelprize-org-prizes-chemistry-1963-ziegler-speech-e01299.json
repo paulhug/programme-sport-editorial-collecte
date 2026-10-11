@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1963-ziegler-speech-e01299",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1963/ziegler/speech/",
+    "title": "Karl Ziegler — Banquet speech, Nobel Prize in Chemistry 1963 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-64a35bc4dd790f789164127a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-64a35bc4dd790f789164127a/text_witness",
+      "excerpt_sha256": "2375abc2330ed228ab2f5089e8a10598909cd021a8b35efd6167a88018d8aabb"
+    }
+  ]
+}

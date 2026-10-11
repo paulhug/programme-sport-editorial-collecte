@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-la-presidence-l-investiture-de-francois-mitterrand-b91f02",
+    "url": "https://www.elysee.fr/la-presidence/l-investiture-de-francois-mitterrand",
+    "title": "Allocution d’investiture, 21 mai 1981 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-87e4c905cfd18c0cecb89ce5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-87e4c905cfd18c0cecb89ce5/text_witness",
+      "excerpt_sha256": "e61bbb9eca3b7e6f809210112b201eee58289e14b45a2de1e2f3b2f6edf63959"
+    }
+  ]
+}

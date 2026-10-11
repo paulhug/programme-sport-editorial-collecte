@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1952-synge-speech-826830",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1952/synge/speech/",
+    "title": "Richard L. M. Synge — Banquet speech, Nobel Prize in Chemistry 1952 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4abb7f53210fb93559a77bd2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4abb7f53210fb93559a77bd2/text_witness",
+      "excerpt_sha256": "ae94f109d16c70ee4a8e28e16a34f6de447a98f871e9c6e4c01143f91ec223f4"
+    }
+  ]
+}

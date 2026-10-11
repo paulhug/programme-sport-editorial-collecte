@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-elysee-fr-emmanuel-macron-2019-04-16-adresse-du-president-de-la-re-e94628",
+    "url": "https://www.elysee.fr/emmanuel-macron/2019/04/16/adresse-du-president-de-la-republique-a-la-nation",
+    "title": "Adresse à la Nation après l’incendie de Notre-Dame, 16 avril 2019 — site officiel de la présidence de la République (elysee.fr)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f73a1972a1a2c6c4ab94cb63",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f73a1972a1a2c6c4ab94cb63/text_witness",
+      "excerpt_sha256": "18e8df89fb43bd8daee86e31f6c9baaf43f6ac25398bc5255004cb5871abc0d1"
+    }
+  ]
+}

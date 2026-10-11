@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-2023-bawendi-speech-cd1c61",
+    "url": "https://www.nobelprize.org/prizes/chemistry/2023/bawendi/speech/",
+    "title": "Moungi G. Bawendi — Banquet speech, Nobel Prize in Chemistry 2023 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fc5654f847d28091a193385f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fc5654f847d28091a193385f/text_witness",
+      "excerpt_sha256": "12f938f09dc4d32070a5949facf88238d77c261eed12bd1ad2d420c3cc7c1eb7"
+    }
+  ]
+}

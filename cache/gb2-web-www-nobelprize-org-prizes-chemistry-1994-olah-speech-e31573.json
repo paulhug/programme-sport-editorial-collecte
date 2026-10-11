@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1994-olah-speech-e31573",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1994/olah/speech/",
+    "title": "George A. Olah — Banquet speech, Nobel Prize in Chemistry 1994 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-41e811b4fae195d269fdb12a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-41e811b4fae195d269fdb12a/text_witness",
+      "excerpt_sha256": "caefec78a0b70b5ae3a8c0d8bd222b024e9ac3ca3b2e765fa2ab44e63067d48f"
+    }
+  ]
+}

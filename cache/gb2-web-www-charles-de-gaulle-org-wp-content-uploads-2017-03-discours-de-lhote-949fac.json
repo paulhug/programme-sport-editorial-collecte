@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-charles-de-gaulle-org-wp-content-uploads-2017-03-discours-de-lhote-949fac",
+    "url": "https://www.charles-de-gaulle.org/wp-content/uploads/2017/03/Discours-de-lHotel-de-Ville-de-Paris.pdf",
+    "title": "Discours de l’Hôtel de Ville de Paris, 25 août 1944 — Fondation Charles de Gaulle (charles-de-gaulle.org, PDF)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours présidentiel ; texte publié par la présidence de la République. Auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-69a736bd9f0d3aa95150062d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69a736bd9f0d3aa95150062d/text_witness",
+      "excerpt_sha256": "a9bb38464602752e76288ed6d9a51ca5c0fb811e6b463692d383e1e7a157c8d1"
+    }
+  ]
+}

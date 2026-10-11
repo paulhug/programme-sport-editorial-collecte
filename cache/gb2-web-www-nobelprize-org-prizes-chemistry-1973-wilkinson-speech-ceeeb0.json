@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1973-wilkinson-speech-ceeeb0",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1973/wilkinson/speech/",
+    "title": "Geoffrey Wilkinson — Banquet speech, Nobel Prize in Chemistry 1973 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-484268c0eebec1901a777269",
+      "excerpt_pointer": "data/candidates.jsonl#w2-484268c0eebec1901a777269/text_witness",
+      "excerpt_sha256": "2b4f7a4d4fa2175ade7620874a1eeaf70c256cba98cc98b44a92c1cccbb181e5"
+    }
+  ]
+}

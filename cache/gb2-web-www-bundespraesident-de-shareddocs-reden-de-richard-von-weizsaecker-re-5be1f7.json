@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-www-bundespraesident-de-shareddocs-reden-de-richard-von-weizsaecker-re-5be1f7",
+    "url": "https://www.bundespraesident.de/SharedDocs/Reden/DE/Richard-von-Weizsaecker/Reden/1985/05/19850508_Rede.html",
+    "title": "Richard von Weizsäcker, discours du 8 mai 1985 au Bundestag — bundespraesident.de",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours de chef d’État ; auteur mort depuis moins de 70 ans ou vivant : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-27376d7b382a61941e9dcb86",
+      "excerpt_pointer": "data/candidates.jsonl#w2-27376d7b382a61941e9dcb86/text_witness",
+      "excerpt_sha256": "ad434f6e41f3e8e496a9639e61377628aa2b07144c6e555b1cf9dd7be010e141"
+    },
+    {
+      "candidate_id": "w2-71fcd4bccb796fe3cc284f53",
+      "excerpt_pointer": "data/candidates.jsonl#w2-71fcd4bccb796fe3cc284f53/text_witness",
+      "excerpt_sha256": "14d0ae0b89f9ad6cd972aedd847b764660e957ae96d26fac7abba75863562bb9"
+    }
+  ]
+}

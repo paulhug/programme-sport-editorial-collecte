@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1991-ernst-speech-8346b1",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1991/ernst/speech/",
+    "title": "Richard R. Ernst — Banquet speech, Nobel Prize in Chemistry 1991 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c83984ae4098f3bb6d3a2e65",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c83984ae4098f3bb6d3a2e65/text_witness",
+      "excerpt_sha256": "73aa16e88eb3892b88c0cf5e0859b9b96a060b6c48864c97c5517d35fbca1be1"
+    }
+  ]
+}

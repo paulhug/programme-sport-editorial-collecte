@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1956-hinshelwood-speech-7e2c92",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1956/hinshelwood/speech/",
+    "title": "Cyril N. Hinshelwood — Banquet speech, Nobel Prize in Chemistry 1956 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c5fce634319231451be9a147",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5fce634319231451be9a147/text_witness",
+      "excerpt_sha256": "2bafe11cfba760796b9220535eec86b900ff51d40a2a100a20e6f3b1c344a554"
+    }
+  ]
+}

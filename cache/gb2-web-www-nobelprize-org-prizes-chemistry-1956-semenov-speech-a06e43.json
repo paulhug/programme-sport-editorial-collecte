@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-nobelprize-org-prizes-chemistry-1956-semenov-speech-a06e43",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1956/semenov/speech/",
+    "title": "Nikolaï Semenov — Banquet speech, Nobel Prize in Chemistry 1956 (NobelPrize.org)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:29:38Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Discours du lauréat ; © The Nobel Foundation. Extrait court ; revue juridique requise avant toute diffusion.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9020"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-57b77e7221eb8d0c992aca37",
+      "excerpt_pointer": "data/candidates.jsonl#w2-57b77e7221eb8d0c992aca37/text_witness",
+      "excerpt_sha256": "e8ea821ebb114cc4a7993cea720b5f623534aadf9ba6499605d256bd51f1c3c1"
+    }
+  ]
+}
