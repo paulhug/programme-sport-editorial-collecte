@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let450-letter-html-233ed2",
+    "url": "https://vangoghletters.org/vg/letters/let450/letter.html",
+    "title": "Vincent van Gogh, lettre 450 (453, 371): To Theo van Gogh. Nuenen, mid-June 1884. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f1a572281fbeeb6268c0f98a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f1a572281fbeeb6268c0f98a/text_witness",
+      "excerpt_sha256": "f7d7908e1bb041a578917f2a0104a509d8a062e75ea58990dccb8ca647041444"
+    }
+  ]
+}

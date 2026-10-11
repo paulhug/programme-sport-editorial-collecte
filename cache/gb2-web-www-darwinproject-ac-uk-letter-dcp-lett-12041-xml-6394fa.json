@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-12041-xml-6394fa",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-12041.xml",
+    "title": "Charles Darwin à John Fordyce, 1879 — Darwin Correspondence Project, DCP-LETT-12041",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Darwin (mort en 1882) dans le domaine public ; transcription © Darwin Correspondence Project : extrait court.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-261145f177cb78b1ca7a0231",
+      "excerpt_pointer": "data/candidates.jsonl#w2-261145f177cb78b1ca7a0231/text_witness",
+      "excerpt_sha256": "8f60d15a6b84ca37ea695bb7881c8860f8675e2238502ab639f95469a6cd082d"
+    }
+  ]
+}

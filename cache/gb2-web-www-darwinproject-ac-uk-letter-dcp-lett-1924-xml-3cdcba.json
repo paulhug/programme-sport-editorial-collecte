@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-1924-xml-3cdcba",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-1924.xml",
+    "title": "Charles Darwin à J. D. Hooker, 1856 — Darwin Correspondence Project, DCP-LETT-1924",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Darwin (mort en 1882) dans le domaine public ; transcription © Darwin Correspondence Project : extrait court.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9615e3099b753571b45d6fac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9615e3099b753571b45d6fac/text_witness",
+      "excerpt_sha256": "48302e3a249865bf30df8784a0d1f9080981645102e3a71dbdd360ed35b8e5c5"
+    }
+  ]
+}

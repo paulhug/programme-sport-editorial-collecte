@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let863-letter-html-e8597c",
+    "url": "https://vangoghletters.org/vg/letters/let863/letter.html",
+    "title": "Vincent van Gogh, lettre 863 (864, 629): To Theo van Gogh. Saint-Rémy-de-Provence, Tuesday, 29 April 1890. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d24631d40b873ccdf9bacd29",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d24631d40b873ccdf9bacd29/text_witness",
+      "excerpt_sha256": "7d6f3cdee19b0227c0e67eb22522595c184e9a955890e55a0bba4ba261ea1ce3"
+    }
+  ]
+}

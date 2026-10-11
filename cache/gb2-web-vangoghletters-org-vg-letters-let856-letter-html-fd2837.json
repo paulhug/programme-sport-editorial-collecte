@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let856-letter-html-fd2837",
+    "url": "https://vangoghletters.org/vg/letters/let856/letter.html",
+    "title": "Vincent van Gogh, lettre 856 (857, W20): To Willemien van Gogh. Saint-Rémy-de-Provence, Wednesday, 19 February 1890 — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-82314af4fbf7b6065a3a7aac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-82314af4fbf7b6065a3a7aac/text_witness",
+      "excerpt_sha256": "c660cc715d3ed1ef3ddaa5187da8d395fabaeb39f3fb0e89318f9f9a31882d90"
+    }
+  ]
+}

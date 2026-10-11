@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let164-letter-html-42c75d",
+    "url": "https://vangoghletters.org/vg/letters/let164/letter.html",
+    "title": "Vincent van Gogh, lettre 164 (163, 142): To Theo van Gogh. Brussels, Saturday, 2 April 1881. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0cc8e395ae8c3ee6f82cdb3a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0cc8e395ae8c3ee6f82cdb3a/text_witness",
+      "excerpt_sha256": "ee4ef8d7d0b98cf6c6457ef0be28b72ddcb12681796f4b8f71e08a90ebf5e399"
+    }
+  ]
+}

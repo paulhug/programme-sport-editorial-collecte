@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let274-letter-html-26b193",
+    "url": "https://vangoghletters.org/vg/letters/let274/letter.html",
+    "title": "Vincent van Gogh, lettre 274 (274, 237): To Theo van Gogh. The Hague, Sunday, 22 October 1882. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b497b76ecafbd17a2f79211a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b497b76ecafbd17a2f79211a/text_witness",
+      "excerpt_sha256": "a6389166ac17c188fc34fa0e623e2198c9bcb0215280d1aea7edacee718a5610"
+    }
+  ]
+}

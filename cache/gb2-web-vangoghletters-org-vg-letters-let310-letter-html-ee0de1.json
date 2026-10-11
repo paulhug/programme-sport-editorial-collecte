@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let310-letter-html-ee0de1",
+    "url": "https://vangoghletters.org/vg/letters/let310/letter.html",
+    "title": "Vincent van Gogh, lettre 310 (312, 265): To Theo van Gogh. The Hague, Thursday, 8 February 1883. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d47639465b115fb2bd23e573",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d47639465b115fb2bd23e573/text_witness",
+      "excerpt_sha256": "469bcfffee55b2481910dc2eccad1f734a971925c29fc81c5199f91758087439"
+    }
+  ]
+}

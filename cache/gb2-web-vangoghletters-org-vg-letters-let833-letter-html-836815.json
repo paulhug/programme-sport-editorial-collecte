@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let833-letter-html-836815",
+    "url": "https://vangoghletters.org/vg/letters/let833/letter.html",
+    "title": "Vincent van Gogh, lettre 833 (835, 620): To Theo van Gogh. Saint-Rémy-de-Provence, Tuesday, 31 December 1889 or Wed — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f84de46c45ac36ea33848aa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f84de46c45ac36ea33848aa/text_witness",
+      "excerpt_sha256": "3c82c520133dd7ecd7e044b2ff14f78596dc2d627648ba38ee38680d5abe9f58"
+    }
+  ]
+}

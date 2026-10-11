@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let695-letter-html-da93ce",
+    "url": "https://vangoghletters.org/vg/letters/let695/letter.html",
+    "title": "Vincent van Gogh, lettre 695 (699, 553a): To Paul Gauguin. Arles, Wednesday, 3 October 1888. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3df8652a27b6da4ec4391910",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3df8652a27b6da4ec4391910/text_witness",
+      "excerpt_sha256": "bc83b82c7bc0ab31608a8bb88a5c43f2ac590a827892f35fcc86907dca01789f"
+    }
+  ]
+}

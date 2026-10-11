@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let776-letter-html-a9dad6",
+    "url": "https://vangoghletters.org/vg/letters/let776/letter.html",
+    "title": "Vincent van Gogh, lettre 776 (778, 592): To Theo van Gogh. Saint-Rémy-de-Provence, on or about Thursday, 23 May 188 — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4c4e158b3731272020db8f4b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c4e158b3731272020db8f4b/text_witness",
+      "excerpt_sha256": "6881ac70e79e2d3a3c09d3d6131bf447cf551d8988f1cd0aba8343857f9db7be"
+    }
+  ]
+}

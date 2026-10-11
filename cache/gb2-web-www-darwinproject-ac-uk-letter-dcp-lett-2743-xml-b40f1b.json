@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2743-xml-b40f1b",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-2743.xml",
+    "title": "Charles Darwin à Asa Gray, 1860 — Darwin Correspondence Project, DCP-LETT-2743",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Darwin (mort en 1882) dans le domaine public ; transcription © Darwin Correspondence Project : extrait court.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5b5cfe7c0c0c5b14d16b6521",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b5cfe7c0c0c5b14d16b6521/text_witness",
+      "excerpt_sha256": "24e4e399091aae69f900d6b2c66500e916fb0222d39b4bd2835a31567cf29333"
+    }
+  ]
+}

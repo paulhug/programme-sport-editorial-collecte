@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-darwinproject-ac-uk-letter-dcp-lett-2285-xml-dc8742",
+    "url": "https://www.darwinproject.ac.uk/letter/DCP-LETT-2285.xml",
+    "title": "Charles Darwin à Charles Lyell, 1858 — Darwin Correspondence Project, DCP-LETT-2285",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Darwin (mort en 1882) dans le domaine public ; transcription © Darwin Correspondence Project : extrait court.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e2dc236c0658fcdfaaad97b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e2dc236c0658fcdfaaad97b/text_witness",
+      "excerpt_sha256": "57dc0712bf4d6b2485285367bcd7ac68701a8c97a4840241d574b5f835458169"
+    }
+  ]
+}

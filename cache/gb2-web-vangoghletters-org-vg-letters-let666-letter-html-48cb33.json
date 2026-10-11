@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let666-letter-html-48cb33",
+    "url": "https://vangoghletters.org/vg/letters/let666/letter.html",
+    "title": "Vincent van Gogh, lettre 666 (670, 526): To Theo van Gogh. Arles, Tuesday, 21 or Wednesday, 22 August 1888. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e6595ba9e7307624d8f8519",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e6595ba9e7307624d8f8519/text_witness",
+      "excerpt_sha256": "2a913e3732b783204d681a7a5b2f8a5f8e333f042959bf6a5dde1a99ce5e929f"
+    }
+  ]
+}

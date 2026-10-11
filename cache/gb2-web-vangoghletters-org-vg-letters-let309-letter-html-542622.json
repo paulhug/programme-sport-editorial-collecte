@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let309-letter-html-542622",
+    "url": "https://vangoghletters.org/vg/letters/let309/letter.html",
+    "title": "Vincent van Gogh, lettre 309 (311, R21): To Anthon van Rappard. The Hague, on or about Thursday, 8 February 1883. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6e51f8cbfc0ead4492200bee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6e51f8cbfc0ead4492200bee/text_witness",
+      "excerpt_sha256": "10de426634128a8402b80b3d0436cb389e20cdef0c3664068cb45d051626f905"
+    }
+  ]
+}

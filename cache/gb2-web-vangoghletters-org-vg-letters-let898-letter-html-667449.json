@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let898-letter-html-667449",
+    "url": "https://vangoghletters.org/vg/letters/let898/letter.html",
+    "title": "Vincent van Gogh, lettre 898 (903, 649): To Theo van Gogh and Jo van Gogh-Bonger. Auvers-sur-Oise, on or about Thur — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6ea982c082f19e74982b055c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ea982c082f19e74982b055c/text_witness",
+      "excerpt_sha256": "6af3cd4e41392a94d819137be28b9724d00f5ab90e3656e7369448d2018b8a57"
+    }
+  ]
+}

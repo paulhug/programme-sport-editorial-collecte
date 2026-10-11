@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let873-letter-html-efcf9b",
+    "url": "https://vangoghletters.org/vg/letters/let873/letter.html",
+    "title": "Vincent van Gogh, lettre 873 (874, 635): To Theo van Gogh and Jo van Gogh-Bonger. Auvers-sur-Oise, Tuesday, 20 May  — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-53b8539bdd88ecdca91c4c71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-53b8539bdd88ecdca91c4c71/text_witness",
+      "excerpt_sha256": "3c41d1aad0f7d5b87de256c2330d59487f8ac3a6170856178b56ffe3551685fc"
+    }
+  ]
+}

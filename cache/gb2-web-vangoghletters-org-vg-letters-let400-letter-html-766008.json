@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let400-letter-html-766008",
+    "url": "https://vangoghletters.org/vg/letters/let400/letter.html",
+    "title": "Vincent van Gogh, lettre 400 (401, 336): To Theo van Gogh. Nieuw-Amsterdam, Sunday, 28 October 1883. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-66de25769ea490b20ed6d492",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66de25769ea490b20ed6d492/text_witness",
+      "excerpt_sha256": "eb0ebb5b3c72a1b69bf2d2de4be94499adf9c2103500ae0774f737110252f445"
+    }
+  ]
+}

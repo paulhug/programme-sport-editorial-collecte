@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-vangoghletters-org-vg-letters-let712-letter-html-4c7382",
+    "url": "https://vangoghletters.org/vg/letters/let712/letter.html",
+    "title": "Vincent van Gogh, lettre 712 (717, 557): To Theo van Gogh. Arles, on or about Thursday, 25 October 1888. — Vincent van Gogh: The Letters (Van Gogh Museum & Huygens ING), traduction anglaise de l’édition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T21:08:58Z",
+    "revision": "page consultée le 2026-10-11",
+    "rights": "Texte de Van Gogh (mort en 1890) dans le domaine public ; traduction anglaise de l’édition Van Gogh Museum/Huygens ING (2009) protégée : extrait court, revue juridique requise.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-10-11-lot9015"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b4f326631a47d28c84ee669c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4f326631a47d28c84ee669c/text_witness",
+      "excerpt_sha256": "f278ff1387a9c01183cd90ed4fc9be3f3cc0adca22dede89ce408f902fb8c5d6"
+    }
+  ]
+}
