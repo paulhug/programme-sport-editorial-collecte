@@ -1,0 +1,36 @@
+{
+  "source": {
+    "id": "wq-en-heathers-3938211",
+    "url": "https://en.wikiquote.org/w/index.php?oldid=3938211",
+    "title": "Heathers",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-12T00:25:00Z",
+    "revision": "oldid 3938211",
+    "rights": "Page Wikiquote ouverte à la révision citée. Témoin secondaire : l’œuvre n’a pas été visionnée. Extraits brefs, œuvre protégée, aucune autorisation de publication.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grok-classic-2026-10-12-lot793"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ceb3c452d49356dc207d77cd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ceb3c452d49356dc207d77cd/text_witness",
+      "excerpt_sha256": "4dcdf4f5430cb96759779700be15812f0c362716446be4a00af43793664158ef"
+    },
+    {
+      "candidate_id": "w2-bf56754c7ef74e53ac095a9f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bf56754c7ef74e53ac095a9f/text_witness",
+      "excerpt_sha256": "62d4d934105c2a3a6d95735ffc04738cf11044a358882b38f2d6d06816bd8580"
+    },
+    {
+      "candidate_id": "w2-233ceea42fd8c7bea4f6f289",
+      "excerpt_pointer": "data/candidates.jsonl#w2-233ceea42fd8c7bea4f6f289/text_witness",
+      "excerpt_sha256": "c99315da03136964011bc0302e48b028ebfb35dd5719c308a061bb8ee8e61780"
+    },
+    {
+      "candidate_id": "w2-65f00581ec6fe1cd0024d14e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-65f00581ec6fe1cd0024d14e/text_witness",
+      "excerpt_sha256": "20db27e827911451a2871123b411afc617dcc597b032a905d9f246006669e7c9"
+    }
+  ]
+}

@@ -155,6 +155,9 @@ Lot 791 : *When Harry Met Sally...*, 2 citations, 20 mots, 0 rejet. Nora Ephron.
 
 Lot 792 : *Goodfellas*, 2 citations, 24 mots, 0 rejet. Nicholas Pileggi et Martin Scorsese. Henry Hill : « As far back as I can remember, I always wanted to be a gangster. » Tommy : « I'm funny how? I mean funny like I'm a clown? » La suite « I amuse you » est coupée par des italiques. Non repris, faute de place : Jimmy, « Never rat on your friends, and ALWAYS keep your mouth shut. » Traductions de travail. `verify` : 3 176. Tests : 18, OK. Prochain lot : 793.
 
+Lot 793 : *Heathers*, 4 citations, 25 mots, 0 rejet. Daniel Waters. Heather Chandler : « Fuck me gently with a chainsaw. » et « Did you have a brain tumor for breakfast? » Veronica : « What is your damage, Heather?! » Le père de Kurt : « I love my dead gay son. » Non reprises, plafond plein : « LICK IT UP, BABY! » et « How very. » Traductions de travail. `verify` : 3 180. Tests : 18, OK. Prochain lot : 794.
+
+
 
 
 
