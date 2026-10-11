@@ -5351,5 +5351,35 @@
       "d0c5608af28befd3ef93c1d5cf1586dbfbecbde109a88a8a031f7e1b178bd1f5",
       "6bd803b06969eaa42d468e4eafbcc0f2bc59818ba845b66eb8f4e733571d12a1"
     ]
+  },
+  "nlj-jamaican-proverbs": {
+    "quoted_words": 22,
+    "processed": [
+      "9357aaf50dd51c64692f6e1618d08f60fc724507c3aeebb7b480b1f829d87851",
+      "045044154abe3c1fcac460c82943d395277f540fe6b4b8ebcd1d44b3d8705ff5",
+      "d7f027c2f83c896034a8fc64e46a7ea022236c3c50dbec8de2b780fc69adb607"
+    ]
+  },
+  "dsl-muckle": {
+    "quoted_words": 12,
+    "processed": [
+      "585f9e7f04b87e3048bf3654c20649d3a99b87e77773ef3ac141147578bd7374",
+      "780b1467b07f849225abf6a8cced18208cf15530d78cd309bd0e2b78fdb65f8f"
+    ]
+  },
+  "wq-caddyshack": {
+    "quoted_words": 21,
+    "processed": [
+      "47de92f36133ebebf1fdfdac3b14760b799bcb459ece2a5a9ab365e5be72203c",
+      "61e798f8b59e56c76b85c954c0638f7498c5530dbcf78ba9b6d4dc951c858b3a",
+      "d23aebee33c11e0097175c91d889c72e1272c80e09ade3a8772eada3e6c211c6"
+    ]
+  },
+  "wq-ace-ventura-pet": {
+    "quoted_words": 22,
+    "processed": [
+      "aeaf63dc4c7c174185fe0f522060bdb045ac6aa275160dc793ed99daecc355a9",
+      "fcd5aed02ae2988b2560a91de0a9408b46f67b1a79ed111575698de358f05a81"
+    ]
   }
 }

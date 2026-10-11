@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wq-ace-ventura-pet",
+    "url": "https://en.wikiquote.org/wiki/Ace_Ventura:_Pet_Detective",
+    "title": "Ace Ventura: Pet Detective — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:59:45.342121Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn925view1",
+    "note": "Page communautaire secondaire, film non visionné. Doublage français non contrôlé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bf9454057e5d26bf16e82efa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bf9454057e5d26bf16e82efa/text_witness",
+      "excerpt_sha256": "66286043dc172a9cba5956c3fc39ffac6b3f2798d5e1acb942c8343aff84d594"
+    },
+    {
+      "candidate_id": "w2-2f16f15fb222ff2b011d1dce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f16f15fb222ff2b011d1dce/text_witness",
+      "excerpt_sha256": "3f2bb942bbb44f6b53308be37644ad39fa3ef1a40d99ba01e6913e37a772055e"
+    }
+  ]
+}

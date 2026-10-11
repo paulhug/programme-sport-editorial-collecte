@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "dsl-muckle",
+    "url": "https://dsl.ac.uk/entry/snd/muckle",
+    "title": "Scottish National Dictionary — muckle, Dictionaries of the Scots Language",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:59:07.975153Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn923view0",
+    "note": "Entrée lexicographique avec attestations bibliographiques. Deux proverbes donnés comme attestés dans J. Kelly, Proverbs, 1721 ; recueil ancien non consulté directement."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-683f20519cffc047e25de68e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-683f20519cffc047e25de68e/text_witness",
+      "excerpt_sha256": "824e0880d3a76df3b072472720964f0d1f2f916b35789b9c5144f0dca6f632e1"
+    },
+    {
+      "candidate_id": "w2-150aa157270aac085d9f2d77",
+      "excerpt_pointer": "data/candidates.jsonl#w2-150aa157270aac085d9f2d77/text_witness",
+      "excerpt_sha256": "377dc134ab793c08e6210758948da752797823e5ca2e6543040482169eaef153"
+    }
+  ]
+}

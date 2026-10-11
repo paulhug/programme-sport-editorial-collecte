@@ -1,0 +1,32 @@
+{
+  "source": {
+    "id": "nlj-jamaican-proverbs",
+    "url": "https://nlj.gov.jm/jamaican-proverbs-2/",
+    "title": "Jamaican Proverbs — National Library of Jamaica",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T01:59:06.384622Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn922view0",
+    "note": "Compilation institutionnelle avec traductions anglaises et explications. Transmission orale ; auteurs individuels et dates d’origine inconnus. Aucun collecteur n’est désigné comme auteur."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-763a7c9123a951cf412add2f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-763a7c9123a951cf412add2f/text_witness",
+      "excerpt_sha256": "c94662eda95c87d876d4fbd0c67a4b497f17695e0a4985c345c3cd63a841640a"
+    },
+    {
+      "candidate_id": "w2-918f66ec0485818af43e0a79",
+      "excerpt_pointer": "data/candidates.jsonl#w2-918f66ec0485818af43e0a79/text_witness",
+      "excerpt_sha256": "09c353a5f91b1d99d298564cc4c4e831acc54a098c86203b360f96d41aea5dcb"
+    },
+    {
+      "candidate_id": "w2-e9d04819a7b1db64a9ba3df6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e9d04819a7b1db64a9ba3df6/text_witness",
+      "excerpt_sha256": "ebd5775b341f4437b7e795aff0c441c5648790fa8bc7f9accfddaa6fcb1b7206"
+    }
+  ]
+}
