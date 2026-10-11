@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ministerio-rtve-reglas-188",
+    "url": "https://www.rtve.es/play/noticias/20200603/ministerio-del-tiempo-cinco-momentos-salta-reglas-cambia-pasado-futuro/2015416.shtml",
+    "title": "El Ministerio del Tiempo — RTVE, article sur les règles, 3 juin 2020",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:27:07.302104Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn676view0",
+    "note": "Site du diffuseur, mais citations dans un article récapitulatif, pas scénario ni consultation vidéo."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-72f61f797d153c99ec53ec26",
+      "excerpt_pointer": "data/candidates.jsonl#w2-72f61f797d153c99ec53ec26/text_witness",
+      "excerpt_sha256": "26b0511ca021d2d18e1024ad5950ca3640c7abb6dd0a576d4f17e1b7b60da9e1"
+    },
+    {
+      "candidate_id": "w2-5419749bb837eb58b5f7029f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5419749bb837eb58b5f7029f/text_witness",
+      "excerpt_sha256": "fef907ec58792a827dfc67a09563d6961d32ddc8d058f58c5e6d8857e287f70e"
+    }
+  ]
+}

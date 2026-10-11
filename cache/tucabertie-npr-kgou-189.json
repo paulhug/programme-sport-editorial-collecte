@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "tucabertie-npr-kgou-189",
+    "url": "https://www.kgou.org/arts-and-entertainment/2019-07-29/lisa-hanawalt-on-tuca-bertie-bojack-horseman-and-channeling-anxiety-into-art",
+    "title": "Tuca & Bertie — extraits transcrits dans Fresh Air, Sam Briger, 29 juillet 2019",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:27:56.347774Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn678view1",
+    "note": "Transcription NPR d’extraits diffusés dans l’émission ; audio et série non consultés."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-074cf918a06d9a740d99a2cc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-074cf918a06d9a740d99a2cc/text_witness",
+      "excerpt_sha256": "9b67cf4ddf50d9fcf432706e47ecd22d9f348d11cfc55861af41f52b6889a18f"
+    }
+  ]
+}

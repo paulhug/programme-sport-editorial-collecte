@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "tokarczuk-pen-2018-187",
+    "url": "https://pentransmissions.com/2018/05/17/olga-tokarczuk-2/",
+    "title": "Olga Tokarczuk — Theodora Danek, PEN Transmissions, 17 mai 2018",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:26:34.540847Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn674view2",
+    "note": "Antonia Lloyd-Jones remerciée pour avoir facilité l’entretien ; langue parlée et éventuelle traduction non précisées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f744bd0aea48a32d70a4e562",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f744bd0aea48a32d70a4e562/text_witness",
+      "excerpt_sha256": "f5ce6eaac43950dfedf3e3b2ebd408065e1a51cb36b805c1dcfa81814bdf9997"
+    },
+    {
+      "candidate_id": "w2-b289ac5565d979783cfcd1b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b289ac5565d979783cfcd1b6/text_witness",
+      "excerpt_sha256": "31cea651c2ce55f7f6cfda495b12b15c940e5ddc3f9ac74124df15df77ffa685"
+    }
+  ]
+}

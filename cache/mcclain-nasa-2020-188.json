@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "mcclain-nasa-2020-188",
+    "url": "https://www.nasa.gov/image-article/astronaut-anne-mcclain/",
+    "title": "Anne McClain — Thalia Patrinos, NASA, 25 février 2020",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:27:07.302136Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn676view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-17cef454ef9e8cafefc98143",
+      "excerpt_pointer": "data/candidates.jsonl#w2-17cef454ef9e8cafefc98143/text_witness",
+      "excerpt_sha256": "3f7da08aa005a5bc530004fdada85595b2d0f58f75abf76c0efbad15096ae4e2"
+    },
+    {
+      "candidate_id": "w2-347dc6aba4bdf2e08bdb334f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-347dc6aba4bdf2e08bdb334f/text_witness",
+      "excerpt_sha256": "cfa44b5379b72e4339c9c6d62097026c6c5a0ed53a1beafbb03b8ee3f3dee28f"
+    }
+  ]
+}

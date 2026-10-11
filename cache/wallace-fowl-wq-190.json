@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wallace-fowl-wq-190",
+    "url": "https://en.wikiquote.org/wiki/Wallace_&_Gromit:_Vengeance_Most_Fowl",
+    "title": "Wallace & Gromit: Vengeance Most Fowl — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:28:41.964015Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn680view1",
+    "note": "Les noms de certains policiers dans la section dialogue divergent du tableau de distribution ; cette section n’est pas retenue ici."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1c0eabf6c8876eb05b452315",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c0eabf6c8876eb05b452315/text_witness",
+      "excerpt_sha256": "2c9c5fa6dcdd03b05217fa57e1336c313679e9b15b1896cdac755c849e88cf32"
+    },
+    {
+      "candidate_id": "w2-1cdb655e073503f2e50e741d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1cdb655e073503f2e50e741d/text_witness",
+      "excerpt_sha256": "0f77231c8c5a73549a73a45bf043411e548fd4ad0e0ed4aa3502cd5b0b3e55ae"
+    }
+  ]
+}

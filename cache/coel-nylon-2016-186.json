@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "coel-nylon-2016-186",
+    "url": "https://www.nylon.com/articles/michaela-coel-chewing-gum-interview",
+    "title": "Michaela Coel — Taylor Bryant, Nylon, 28 novembre 2016",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:25:54.306632Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn672view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-03e29d2a31908ca66d4aab1c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-03e29d2a31908ca66d4aab1c/text_witness",
+      "excerpt_sha256": "62ded9e6a1adbd93f250a0c9557eee4c4afc7786f19a3a4d92ab097d0e1151c1"
+    },
+    {
+      "candidate_id": "w2-7b2b5763d9c1d927cf854e87",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b2b5763d9c1d927cf854e87/text_witness",
+      "excerpt_sha256": "6a6ac4eea22cd881f37daf7219ea8a08d64e989786525a13d3e9b5a272556ba3"
+    },
+    {
+      "candidate_id": "w2-a591af2cea031236510d399f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a591af2cea031236510d399f/text_witness",
+      "excerpt_sha256": "1c1699fb35415fa8be0d96c387ae0df9b9dfea796c580624d96e343ffa2073e4"
+    }
+  ]
+}

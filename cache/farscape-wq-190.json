@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "farscape-wq-190",
+    "url": "https://en.wikiquote.org/wiki/Farscape",
+    "title": "Farscape — Wikiquote, Premiere et I, ET",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:28:41.963990Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn680view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8c53f46ed1da37863553216e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8c53f46ed1da37863553216e/text_witness",
+      "excerpt_sha256": "2ed51db3fd9d118a2e69c29c9025b1cdcadb3918020134dbe2c66dcf797047f6"
+    },
+    {
+      "candidate_id": "w2-a3345295c93624929ae61e08",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3345295c93624929ae61e08/text_witness",
+      "excerpt_sha256": "8546da7a81f546dd559f2739962070a8caf621a0f60ef523eadcf96be7c80126"
+    },
+    {
+      "candidate_id": "w2-b70acc4d2926e1747c563abf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b70acc4d2926e1747c563abf/text_witness",
+      "excerpt_sha256": "5408964c3ec3f18c601af3d86780d4cc7dd666b7ed202fd55eafec39994ade59"
+    }
+  ]
+}

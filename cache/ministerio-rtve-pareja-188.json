@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "ministerio-rtve-pareja-188",
+    "url": "https://amp.rtve.es/play/noticias/20200629/ministerio-tiempo-pacino-lola-pareja-historia-amor-final-feliz-cuarta-temporada/2022805.shtml",
+    "title": "El Ministerio del Tiempo — RTVE, Pacino et Lola, 29 juin 2020",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:27:07.302128Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn676view1",
+    "note": "Article du diffuseur avec citations, traité comme témoin secondaire de la fiction."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-99d6db868a9e5ec1762d51e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-99d6db868a9e5ec1762d51e4/text_witness",
+      "excerpt_sha256": "a15114c32e93a55176129c63e9c3c18bd110a693b7c7d04526df95b021927ce5"
+    },
+    {
+      "candidate_id": "w2-3e71da600a63b5212cd34274",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3e71da600a63b5212cd34274/text_witness",
+      "excerpt_sha256": "7c464edfc3129a366b592fecd710e60cf90625725e111ee59a1f2b77259d7b57"
+    }
+  ]
+}

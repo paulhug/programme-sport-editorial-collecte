@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "berry-bcg-2012-190",
+    "url": "https://www.comedy.co.uk/tv/toast_of_london/interviews/matt_berry_2012/",
+    "title": "Matt Berry — entretien téléphonique British Comedy Guide, 20 août 2012",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:28:41.964022Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn680view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-646d43a74311c58e1342c5fd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-646d43a74311c58e1342c5fd/text_witness",
+      "excerpt_sha256": "b63dcbaa3345b719e6de11e2858b80f214aa16054909b8e801844bcef9a0313b"
+    },
+    {
+      "candidate_id": "w2-2cd5bbc5363686c5100ada82",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2cd5bbc5363686c5100ada82/text_witness",
+      "excerpt_sha256": "f977dd9207dfbca05c2e27ee85fd647c41f1c27fd015e201d021755b0d4bb968"
+    }
+  ]
+}

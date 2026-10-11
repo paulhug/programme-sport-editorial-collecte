@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "delhibelly-filmyquotes-186",
+    "url": "https://www.filmyquotes.com/movies/177",
+    "title": "Delhi Belly — Filmy Quotes, entrée 3",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:25:54.306652Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn672view2"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3b9701bc00c16a7bfcf07245",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b9701bc00c16a7bfcf07245/text_witness",
+      "excerpt_sha256": "e06cc7e2a523aad15ab0b39ca27cd22a63334545cf810c003b5e833834014071"
+    }
+  ]
+}

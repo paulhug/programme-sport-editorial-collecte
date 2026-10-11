@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "schweblin-artezeta-187",
+    "url": "https://artezeta.com.ar/samanta-schweblin-entrevista/",
+    "title": "Samanta Schweblin — Joel Vargas et Pablo Díaz Marenghi, ArteZeta",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:26:34.540838Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn674view1"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e206da3094e28da050f21d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e206da3094e28da050f21d3/text_witness",
+      "excerpt_sha256": "dffcc282dd224e9a2c63076e0348e7b70ea8c9a88e4be58f61eecbedecd62da0"
+    },
+    {
+      "candidate_id": "w2-a241c2458e86987186ac1870",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a241c2458e86987186ac1870/text_witness",
+      "excerpt_sha256": "1e78c5a807373bb5891b998d81c32c31472fb89bb57546a1892ae82f7a163fc7"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gumball-wq-s2-186",
+    "url": "https://en.wikiquote.org/wiki/The_Amazing_World_of_Gumball_(season_2)",
+    "title": "The Amazing World of Gumball — saison 2, Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T00:25:54.306599Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn670view0"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3087c34c66117d678ac7dc3f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3087c34c66117d678ac7dc3f/text_witness",
+      "excerpt_sha256": "238ded824195ef5259ffc248724fd866db6040ab83b320884d5d25b0e5c73e7b"
+    },
+    {
+      "candidate_id": "w2-1788fe4c5bd56a152058391b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1788fe4c5bd56a152058391b/text_witness",
+      "excerpt_sha256": "828385e326976476ad0892e1d6fc6dcf3c1959dfbc2367f528362ed3b2595ddc"
+    },
+    {
+      "candidate_id": "w2-210dd904bc9e94d389d52e1e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-210dd904bc9e94d389d52e1e/text_witness",
+      "excerpt_sha256": "991a69db60287e0cefec139fb2050827e322ca3ba81425166770573b5b92af93"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T00:24:12.684443+00:00",
+  "checked_at": "2026-10-11T00:28:43.280787+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 1129,
-  "new_candidates": 161,
+  "candidates": 1160,
+  "new_candidates": 192,
   "lots_added": [
     "160",
     "161",
@@ -31,17 +31,22 @@
     "182",
     "183",
     "184",
-    "185"
+    "185",
+    "186",
+    "187",
+    "188",
+    "189",
+    "190"
   ],
-  "next_lot": "186",
-  "opened_text_proofs": 1127,
-  "opened_primary_text_proofs": 527,
-  "opened_secondary_text_proofs": 600,
-  "distinct_source_urls": 531,
-  "rejected_duplicates": 36,
-  "new_rejected_duplicates": 0,
+  "next_lot": "191",
+  "opened_text_proofs": 1158,
+  "opened_primary_text_proofs": 538,
+  "opened_secondary_text_proofs": 620,
+  "distinct_source_urls": 545,
+  "rejected_duplicates": 38,
+  "new_rejected_duplicates": 2,
   "verification_levels": {
-    "opened_text_match": 1127,
+    "opened_text_match": 1158,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -105,6 +110,12 @@
       "retrieval_ref": "turn668view1",
       "status": "400 Timeout fetching",
       "decision": "Source reportée ; aucun extrait ingéré."
+    },
+    {
+      "url": "https://www.atptour.com/en/news/bublik-nomadic-life-august-2021",
+      "retrieval_ref": "turn672view0",
+      "status": "403 Forbidden",
+      "decision": "Source reportée ; aucun extrait ingéré ni contournement."
     }
   ],
   "source_decisions": [
