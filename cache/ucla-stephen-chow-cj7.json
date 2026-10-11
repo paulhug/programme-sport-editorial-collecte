@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "ucla-stephen-chow-cj7",
+    "url": "https://international.ucla.edu/institute/article/88308",
+    "title": "Reign and Tears: An Interview with Stephen Chow",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:40:35.149639Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1513view1",
+    "note": "Brian Hu ; traductions Michael Berry et Brian Hu. Date d’entretien affichée 20 février 2007, publication 7 mars 2008 : décalage conservé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6477d5fdbde1e18f7eaaba27",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6477d5fdbde1e18f7eaaba27/text_witness",
+      "excerpt_sha256": "40787b9d723b29724cdc3480a0734011cdc8819837fbff511dfe1247945d35a2"
+    }
+  ]
+}

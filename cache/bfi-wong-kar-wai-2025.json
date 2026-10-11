@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "bfi-wong-kar-wai-2025",
+    "url": "https://www.bfi.org.uk/sight-and-sound/interviews/wong-kar-wai-mood-love-25?pubDate=20250710",
+    "title": "Wong Kar Wai on In the Mood for Love at 25 — interview",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:41:19.495811Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1516view0",
+    "note": "Sam Wigley, 20 mai 2025 ; discussion complète publiée en anglais ; langue de l’échange non indiquée."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-661bf869db36be3236d942a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-661bf869db36be3236d942a8/text_witness",
+      "excerpt_sha256": "434cd59f4f0f5d67f5d1ffc66db3f7f66c62039d668a6e21cdf6c1efdd4aaea2"
+    },
+    {
+      "candidate_id": "w2-5089042b870c27573a1dc697",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5089042b870c27573a1dc697/text_witness",
+      "excerpt_sha256": "1d21e5aaa0c8cc54cf8a1eabedfc3cfdd8cfdab85c65a1051d23a7e777590a37"
+    }
+  ]
+}

@@ -1,10 +1,10 @@
 {
   "status": "ACTIVE_CHECKPOINT",
-  "checked_at": "2026-10-11T06:38:30.643360+00:00",
+  "checked_at": "2026-10-11T06:43:03.973925+00:00",
   "baseline_head": "24a7d8144b703b51351b9c521bf64232a8abb66e",
   "baseline_candidates": 968,
-  "candidates": 2573,
-  "new_candidates": 1605,
+  "candidates": 2586,
+  "new_candidates": 1618,
   "lots_added": [
     "160",
     "161",
@@ -554,17 +554,25 @@
     "707",
     "708",
     "709",
-    "710"
+    "710",
+    "711",
+    "712",
+    "713",
+    "714",
+    "715",
+    "716",
+    "717",
+    "718"
   ],
-  "next_lot": "711",
-  "opened_text_proofs": 2571,
-  "opened_primary_text_proofs": 1368,
-  "opened_secondary_text_proofs": 1203,
-  "distinct_source_urls": 1177,
+  "next_lot": "719",
+  "opened_text_proofs": 2584,
+  "opened_primary_text_proofs": 1375,
+  "opened_secondary_text_proofs": 1209,
+  "distinct_source_urls": 1185,
   "rejected_duplicates": 52,
   "new_rejected_duplicates": 16,
   "verification_levels": {
-    "opened_text_match": 2571,
+    "opened_text_match": 2584,
     "opened_metadata_only": 1,
     "search_snippet_only": 1
   },
@@ -1223,6 +1231,12 @@
       "status": "internal_error",
       "retrieval_ref": "turn1505view0",
       "reason": "Aucun extrait extrait ; source reportée sans nouvelle tentative."
+    },
+    {
+      "url": "https://www.movingimagesource.us/files/dialogues/3/71112_programs_transcript_html_303.htm",
+      "status": "400_timeout",
+      "retrieval_ref": "turn1515view0",
+      "reason": "Source reportée sans nouvelle tentative ; aucune extraction."
     }
   ],
   "source_decisions": [

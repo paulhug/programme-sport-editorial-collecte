@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "nasa-cosmic-perspectives-437",
+    "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/cosmic-perspectives-with-neil-degrasse-tyson/",
+    "title": "Cosmic Perspectives with Neil deGrasse Tyson",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:43:01.093882Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1524view0",
+    "note": "Transcription officielle NASA ; épisode 437 publié le 18 septembre 2026, enregistré le 1 septembre 2026 ; audio non écouté."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fcabe5624bcec9d046e4b5f6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fcabe5624bcec9d046e4b5f6/text_witness",
+      "excerpt_sha256": "0066e8f508bfd2ebfd138c30c5c079e3333e304d957c435db4b3fd807b3625c4"
+    }
+  ]
+}

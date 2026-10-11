@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "wq-metal-gear-solid-1998-en",
+    "url": "https://en.wikiquote.org/wiki/Metal_Gear_Solid_(1998_video_game)",
+    "title": "Metal Gear Solid (1998 video game) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:41:21.384364Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1516view1",
+    "note": "Compilation communautaire ; version du jeu et localisation non contrôlées."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-69ac6cc36ae6390389d1aa4b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69ac6cc36ae6390389d1aa4b/text_witness",
+      "excerpt_sha256": "5b6d25f26fd1bf8055502fdc609b5ed9f39e73ad1c90811c76ac08790c09e5da"
+    }
+  ]
+}

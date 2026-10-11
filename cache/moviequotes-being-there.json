@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "moviequotes-being-there",
+    "url": "https://www.moviequotes.com/s-movie/being-there/",
+    "title": "Being There — Movie Quotes",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:42:59.129978Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1523view0",
+    "note": "Compilation de répliques ; acteurs et personnages explicitement distingués ; auteur du scénario non contrôlé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fb5d78203319aad71e6bd864",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb5d78203319aad71e6bd864/text_witness",
+      "excerpt_sha256": "8829a262505c27e4a0141ed3dc6b41568de0601fcb8a70ebc28134aa4778f4a8"
+    },
+    {
+      "candidate_id": "w2-24472c0b0dc011aa9fe0c502",
+      "excerpt_pointer": "data/candidates.jsonl#w2-24472c0b0dc011aa9fe0c502/text_witness",
+      "excerpt_sha256": "9ed35febb5fee38c97b4ba1ed737e8ee760d08288ee21ed4aa497e76998bb4c1"
+    }
+  ]
+}

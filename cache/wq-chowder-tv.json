@@ -1,0 +1,27 @@
+{
+  "source": {
+    "id": "wq-chowder-tv",
+    "url": "https://en.wikiquote.org/wiki/Chowder_(TV_series)",
+    "title": "Chowder (TV series) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:42:22.010255Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1521view1",
+    "note": "Compilation communautaire ; noms et numérotation d’épisodes non confrontés à la diffusion."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-77c074533bc76aa0b4a8c1e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-77c074533bc76aa0b4a8c1e9/text_witness",
+      "excerpt_sha256": "7603872cd860a8283fe6b3f79add8e52d063d327dd09f729322606d037b42789"
+    },
+    {
+      "candidate_id": "w2-c02b04f846a2ddfcb724bd69",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c02b04f846a2ddfcb724bd69/text_witness",
+      "excerpt_sha256": "39baa47748cb312a131c599901b122119934f586410f076b20e7df761c0694e4"
+    }
+  ]
+}

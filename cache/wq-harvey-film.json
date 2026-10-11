@@ -1,0 +1,22 @@
+{
+  "source": {
+    "id": "wq-harvey-film",
+    "url": "https://en.wikiquote.org/wiki/Harvey_(film)",
+    "title": "Harvey (film) — Wikiquote",
+    "nature": "secondary",
+    "access": "opened",
+    "checked_at": "2026-10-11T06:42:20.004175Z",
+    "revision": null,
+    "rights": "Court extrait documentaire ; droits de l’œuvre conservés ; publication non autorisée par cette collecte.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "turn1520view0",
+    "note": "Compilation communautaire ; crédit scénariste Mary Chase affiché sur la page, générique non contrôlé."
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-78f6fccbbf637fbc897b7c22",
+      "excerpt_pointer": "data/candidates.jsonl#w2-78f6fccbbf637fbc897b7c22/text_witness",
+      "excerpt_sha256": "b29973d4a9edf5e5b05da0ede59b9135bdfa18ce15e49292bbe1559428f8d037"
+    }
+  ]
+}
