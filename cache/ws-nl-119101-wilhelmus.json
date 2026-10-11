@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-nl-119101-wilhelmus",
+    "url": "https://nl.wikisource.org/w/index.php?oldid=119101",
+    "title": "Het Wilhelmus",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:45:18Z",
+    "revision": "oldid 119101, 2022-01-16T11:15:43Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 8,
+    "retrieval_ref": "grok-classic-2026-10-11-lot743-europe-centrale-asie"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-04f09057f7a60e22f97f74fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-04f09057f7a60e22f97f74fc/text_witness",
+      "excerpt_sha256": "b450fac35611719cf33b6e659b8d91758f4bef2baa737d7863537eb6f1148129"
+    }
+  ]
+}

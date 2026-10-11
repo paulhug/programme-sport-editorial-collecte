@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-cs-229411-macha-maj-1",
+    "url": "https://cs.wikisource.org/w/index.php?oldid=229411",
+    "title": "Máj (Mácha)/1",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:45:18Z",
+    "revision": "oldid 229411, 2019-12-29T20:47:57Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 13,
+    "retrieval_ref": "grok-classic-2026-10-11-lot743-europe-centrale-asie"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3b6c235dface3d244c7b1ed0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3b6c235dface3d244c7b1ed0/text_witness",
+      "excerpt_sha256": "8f2a280e97000a58a06217ceef23281066e148f67eab271a1a7c8a1a8bed0625"
+    }
+  ]
+}

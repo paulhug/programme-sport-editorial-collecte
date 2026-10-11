@@ -9124,5 +9124,29 @@
     "processed": [
       "78c93ec21e5447e17e3e0c40c94b70cba294b9d70990b08231530175694e6985"
     ]
+  },
+  "ws-hu-100381-petofi-nemzeti": {
+    "quoted_words": 20,
+    "processed": [
+      "ee4d1ae1994e039fa47bf898c2bd883ebe00efd62950a12b95a476efd5a7472d"
+    ]
+  },
+  "ws-nl-119101-wilhelmus": {
+    "quoted_words": 8,
+    "processed": [
+      "4c3542bfaf718e3b8f6a6a50bbcaa68a6aa4d1718eea2c69be665773dec41609"
+    ]
+  },
+  "ws-vi-205132-nguyen-du-kieu": {
+    "quoted_words": 14,
+    "processed": [
+      "065b4499d3aa354bda5fb221966a9a8b917ff5c5d73b62000a92d629453a0b10"
+    ]
+  },
+  "ws-cs-229411-macha-maj-1": {
+    "quoted_words": 13,
+    "processed": [
+      "a637d7bdef3a5e09332aceeb74357369758f5e7e8029107ba9acb33a850f51c6"
+    ]
   }
 }

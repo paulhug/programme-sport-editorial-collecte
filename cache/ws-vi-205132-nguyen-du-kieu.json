@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-vi-205132-nguyen-du-kieu",
+    "url": "https://vi.wikisource.org/w/index.php?oldid=205132",
+    "title": "Truyện Kiều",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:45:18Z",
+    "revision": "oldid 205132, 2026-05-06T04:49:24Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 14,
+    "retrieval_ref": "grok-classic-2026-10-11-lot743-europe-centrale-asie"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5486a8b2fe13fa5ce6d02469",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5486a8b2fe13fa5ce6d02469/text_witness",
+      "excerpt_sha256": "ec1413c955f8e662a7c22ba4673b517b77160e4dcd7599571ef0852dc779125f"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "ws-hu-100381-petofi-nemzeti",
+    "url": "https://hu.wikisource.org/w/index.php?oldid=100381",
+    "title": "Nemzeti dal",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-10-11T12:45:18Z",
+    "revision": "oldid 100381, 2023-02-20T05:05:45Z",
+    "rights": "Page Wikisource ouverte à l’identifiant de révision cité. Transcription collaborative, pas un autographe. Aucune autorisation de publication pour Programme Sport.",
+    "quote_budget_words": 20,
+    "retrieval_ref": "grok-classic-2026-10-11-lot743-europe-centrale-asie"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7f126f7647fb2fb0ae34e9c4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f126f7647fb2fb0ae34e9c4/text_witness",
+      "excerpt_sha256": "9f718c0c4c9ec4d7ffb483e0b196b088407757f72002849764ecb171b7718a14"
+    }
+  ]
+}
