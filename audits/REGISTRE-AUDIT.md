@@ -34,3 +34,12 @@ Rapport complet : `MISTRAL-AUDIT-CYCLE2-2026-10-12.md` · Transmission : `HANDOF
 | app Work (mandat clos) | 66f0d04/ca4105a | passation vérifiée, aucune action | — |
 | app Cursor PR#6 | 32ea87b | conforme en méthode, non rejoué | MA-07 (P2 conflit potentiel lot 5) |
 | app Claude famille 12 | c4415e1 | conforme en méthode, statique | MA-06 (P2 arbitrage périmètre) |
+
+## Entrée 4 — Cycle 3 (2026-10-12) : audit croisé Mistral Lab UI (325a322) & kit Claude v1.1 (637c6d5)
+
+Rapports : `MISTRAL-AUDIT-CYCLE3-2026-10-12.md` (5 rapports distincts A-F) · Messages par destinataire : `MESSAGES-CYCLE3-2026-10-12.md`.
+
+- **Mistral Lab PR #6 @ 325a322 : BLOQUÉ** — incompilable (18 erreurs : 10 héritées + 8 nouvelles UI, dont noms de tests `:` illégaux) ; après correctifs locaux de l'audit : 1 399 tests/30 échecs (6 nouveaux UI dont hrZones troncature, + 24 hérités 7-13). Couverture 11/11 exacte côté fichiers ; conformité kit v1.1 bonne ; identifiants cooper_720/leger_20m corrects (clôture anomalie historique).
+- **Kit Claude v1.1 @ 637c6d5 : CONFORME** — aucun défaut bloquant ; P2/P3 mineurs (RV-12, autonomie issue #7) ; revue passage 1 méthodiquement saine avec preuves.
+- Décisions Claude D1/D2/D4/D5 : dossier d'arbitrage publié (Rapport 5) — blocages légitimes, aucun contournement constaté.
+- Anomalies ouvertes : MA3-01…11 (4×P1 lab, P2/P3 nommage Cursor↔lab, F décisions Claude).
