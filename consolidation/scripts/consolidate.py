@@ -605,10 +605,10 @@ Pour Cursor, plus tard. Ne pas intégrer dans l'application à partir de ce seul
 ## Décisions encore ouvertes
 
 - Les 13 fiches Claude de niveau D n'ont pas de preuve rattachée à l'œuvre. Le texte est gardé, non authentifié.
-- *Jaws* : le scénario cité donne une réplique voisine à Hooper. Le personnage Brody n'est pas corrigé.
+- *Jaws* : le personnage importé Brody est invalidé. Hooper est le locuteur retenu. Le texte n'est pas remplacé. La fiche reste de niveau D.
 - Montaigne : la formulation condensée reste en E. Le texte Michaud 1907 est une autre fiche, reliée comme variante.
 - Shackleton : la formulation courte n'est pas attestée. Aucun nouveau texte n'est inventé.
-- « Got to. This America, man. » : David Simon d'un côté, aucun auteur de l'autre.
+- « Got to. This America, man. » : le locuteur est le personnage. David Simon n'est pas l'interprète. Les deux fiches restent.
 - Aucune fiche n'est `PUBLIC_DOMAIN_CONFIRMED`.
 
 ## Hors périmètre
@@ -617,9 +617,44 @@ Branches sources non modifiées. Pas de merge vers `main`. Pas d'APK. Pas de pub
 """
 
 
+def located(value: str) -> Path:
+    raw = Path(value)
+    found = raw if raw.is_absolute() else (ROOT / raw)
+    if not found.exists():
+        raise SystemExit(f"Chemin introuvable : {value}. Les sources se lisent dans le dépôt, pas dans un dossier /tmp.")
+    return found.resolve()
+
+
+def apply_ma09(citations: list[dict]) -> None:
+    """Décisions d'audit déjà documentées. Le texte n'est pas réécrit."""
+    jaws = "Décision MA-09 : le personnage importé Martin Brody est invalidé. Hooper est le locuteur retenu. Le texte n'est pas remplacé. La fiche reste de niveau D."
+    wire = "Décision MA-09 : le locuteur est le personnage. David Simon est le scénariste, pas l'interprète. Les deux fiches restent."
+    for row in citations:
+        notes = row.setdefault("uncertainties", [])
+        if row["consolidation_id"] == "cons-grok_bot-w2-1e37b9ba36c95ff564ed8193" and row.get("character") == "Martin Brody":
+            row["character"] = "Hooper"
+            if jaws not in notes:
+                notes.append(jaws)
+        if row["consolidation_id"] in ("cons-grok_classique-w2-c846f226776774621c612757", "cons-grok_bot-w2-a41ee64a7b0beed6314ad9a7"):
+            if row.get("author") == "David Simon":
+                row["author"] = None
+            if wire not in notes:
+                notes.append(wire)
+
+
+def contest_claim(row: dict) -> str:
+    if row["consolidation_id"] == "cons-grok_bot-w2-1e37b9ba36c95ff564ed8193":
+        return "Attribution : Brody est invalidé. Le locuteur retenu est Hooper. La formulation n'est pas remplacée."
+    if row["documentary_grade"] == "E":
+        return "Formulation : le texte court n'est pas attesté dans la source citée. Aucun remplacement."
+    if row["collector"] == "claude":
+        return "Preuve : la page citée ne rattache pas la phrase à l'œuvre déclarée. Le texte n'est pas déclaré faux."
+    return "Attribution ou formulation contestée. Le texte original est conservé."
+
+
 def main() -> None:
     config = json.loads((ROOT / "consolidation/scripts/sources.json").read_text())
-    repo = Path(config["collecte_repo"])
+    repo = located(config["collecte_repo"])
     previous = load_previous(ROOT / "consolidation/catalogue/citations-consolidees.jsonl")
     owned = {
         "work_2": set(),
@@ -654,7 +689,7 @@ def main() -> None:
     # The loop's bot branch uses `row['id'] in owned` only when collector is bot via the continue.
     # work_2 always builds. classique builds only owned. bot builds only new. Good.
     claude_meta = config["claude"]
-    claude_dir = Path(claude_meta["dir"])
+    claude_dir = located(claude_meta["dir"])
     proofs = {}
     for line in (claude_dir / claude_meta["verified"]).read_text().splitlines():
         if line.strip():
@@ -672,6 +707,7 @@ def main() -> None:
             rows_by_id[built["consolidation_id"]] = built
             claude_count += 1
     citations = [apply_previous(rows_by_id[key], previous) for key in sorted(rows_by_id)]
+    apply_ma09(citations)
     # Stable order for duplicate anchors: collector order then id.
     rank = {name: index for index, name in enumerate(ORDER)}
     citations.sort(key=lambda row: (rank[row["collector"]], row["source_candidate_id"] or ""))
@@ -681,7 +717,7 @@ def main() -> None:
         {
             "record_type": "contestation",
             "consolidation_id": row["consolidation_id"],
-            "claim": "Niveau documentaire D ou E.",
+            "claim": contest_claim(row),
             "status": "open",
         }
         for row in citations

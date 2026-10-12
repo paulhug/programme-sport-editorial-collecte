@@ -99,7 +99,16 @@ def qualifications(citations: list[dict]) -> list[dict]:
             sibling = by_id.get(related[0]) if related else None
             if sibling and grade == "E":
                 proposed = sibling.get("text_witness")
-        if grade == "E" and proposed:
+        if row["consolidation_id"] == "cons-grok_bot-w2-1e37b9ba36c95ff564ed8193":
+            reason = "Le personnage importé était Martin Brody. Il est invalidé : les sources concordantes donnent Hooper. Le texte n'est pas remplacé et la fiche reste de niveau D."
+        elif row["consolidation_id"] in ("cons-grok_classique-w2-c846f226776774621c612757", "cons-grok_bot-w2-a41ee64a7b0beed6314ad9a7"):
+            reason = "Le locuteur est le personnage. David Simon est le scénariste, pas l'interprète. Les deux fiches restent. Aucun texte n'est fusionné."
+            related = [
+                item["consolidation_id"]
+                for item in citations
+                if item.get("text_witness") == row.get("text_witness") and item["consolidation_id"] != row["consolidation_id"]
+            ]
+        elif grade == "E" and proposed:
             reason = "Formulation condensée non attestée. Le texte d'édition déjà importé est une proposition, pas un remplacement."
         elif grade == "E":
             reason = "Formulation non attestée dans la source citée par Grok Bot 2. Aucun remplacement inventé."
@@ -117,8 +126,8 @@ def qualifications(citations: list[dict]) -> list[dict]:
         rows.append({
             "consolidation_id": row["consolidation_id"],
             "original_text": row.get("text_witness"),
-            "original_author": row.get("author"),
-            "original_character": row.get("character"),
+            "original_author": "David Simon" if row["consolidation_id"] == "cons-grok_classique-w2-c846f226776774621c612757" else row.get("author"),
+            "original_character": "Martin Brody" if row["consolidation_id"] == "cons-grok_bot-w2-1e37b9ba36c95ff564ed8193" else row.get("character"),
             "documentary_grade": grade,
             "proposed_text": proposed,
             "proposed_author": None,

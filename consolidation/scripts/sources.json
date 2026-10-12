@@ -1,5 +1,5 @@
 {
-  "collecte_repo": "/tmp/collecte",
+  "collecte_repo": ".",
   "commits": {
     "work_2": {
       "repo": "paulhug/programme-sport-editorial-collecte",
@@ -27,7 +27,7 @@
     "repo": "paulhug/programme-sport",
     "branch": "claude/v2-specialized-systems",
     "commit": "023b59080614570f4e13e55ec57191ec62b5cd80",
-    "dir": "/tmp/claude-ed",
+    "dir": "consolidation/reference/claude-editorial",
     "audit": "AUDIT-SOURCED.md",
     "verified": "verified.jsonl"
   },
