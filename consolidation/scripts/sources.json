@@ -1,0 +1,66 @@
+{
+  "collecte_repo": "/tmp/collecte",
+  "commits": {
+    "work_2": {
+      "repo": "paulhug/programme-sport-editorial-collecte",
+      "branch": "main",
+      "commit": "c03a2f4c180f003f3ce3b644af7a26e9eadd879b",
+      "path": "data/candidates.jsonl",
+      "manifest": "sources/manifest.json"
+    },
+    "grok_classique": {
+      "repo": "paulhug/programme-sport-editorial-collecte",
+      "branch": "grok/editorial-citations-2027",
+      "commit": "95dbfcfc9de6d9313d0ef123ddc74cdcd2c9ebb2",
+      "path": "data/candidates.jsonl",
+      "manifest": "sources/manifest.json"
+    },
+    "grok_bot": {
+      "repo": "paulhug/programme-sport-editorial-collecte",
+      "branch": "grokbot/editorial-citations-2027",
+      "commit": "d10412ef9ea989c09026e421c78a89f134d28f5d",
+      "path": "data/candidates.jsonl",
+      "manifest": "sources/manifest.json"
+    }
+  },
+  "claude": {
+    "repo": "paulhug/programme-sport",
+    "branch": "claude/v2-specialized-systems",
+    "commit": "023b59080614570f4e13e55ec57191ec62b5cd80",
+    "dir": "/tmp/claude-ed",
+    "audit": "AUDIT-SOURCED.md",
+    "verified": "verified.jsonl"
+  },
+  "excluded": [
+    {
+      "repo": "paulhug/programme-sport",
+      "branch": "claude/dreamy-ride-lzuhsy",
+      "commit": "1d3aa88e6368e0edb909d3e94b4e4da26441785f",
+      "reason": "Pas de dossier editorial-2027/src/main/resources/editorial."
+    },
+    {
+      "repo": "paulhug/programme-sport",
+      "branch": "claude/programme-sport-handoff-jjr9go",
+      "commit": "ea6f0028eb18de3d89ec02586fe5c7b92f05df38",
+      "reason": "Pas de dossier editorial-2027/src/main/resources/editorial."
+    },
+    {
+      "repo": "paulhug/programme-sport",
+      "branch": "main",
+      "commit": "b468ff3edd1947f2838dcbdac5544bd78143cb71",
+      "reason": "Le corpus éditorial n'est pas sur main de l'application."
+    },
+    {
+      "repo": "paulhug/programme-sport-lab",
+      "branch": "grok/outdoor-2027",
+      "commit": "0a588e9df14ab3cabaedb0c4d843ce137796f4f9",
+      "reason": "Dépôt outdoor. content/ est un module d'application, pas un registre de citations."
+    },
+    {
+      "repo": "paulhug/programme-sport-lab",
+      "branch": "mistral/sport-2027",
+      "commit": "881530f13a49f7563c0cc949b82688b51b01a980",
+      "reason": "Dépôt sport, autre département. Pas de registre de citations culturelles à la racine de content/."
+    }
+  ]
+}

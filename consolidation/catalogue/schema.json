@@ -307,6 +307,26 @@
           "items": {
             "type": "string"
           }
+        },
+        "documentary_grade": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            "E",
+            null
+          ]
+        },
+        "kind": {
+          "type": [
+            "string",
+            "null"
+          ]
         }
       }
     },
