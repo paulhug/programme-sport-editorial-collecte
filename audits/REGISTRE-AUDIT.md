@@ -21,3 +21,16 @@ Conditions de reproductibilité : chaque entrée indique dépôt, branche, SHA, 
 ## Règle de non-régression pour prochains audits
 
 Les bancs déjà exécutés et documentés (Vibe, 2026-10-11 : lab PR#4 1 396 verts ; PR#3 1 438 tests/1 rouge environnement ; app main 373+72+359 ; branche Work 13 471/11) ne sont pas rejoués intégralement : les prochains audits sont incrémentaux (diff de SHA + tests ciblés + rejeu du banc concerné si code moteur touché).
+
+## Entrée 3 — Cycle transversal n°2 (2026-10-12, Session 2)
+
+Rapport complet : `MISTRAL-AUDIT-CYCLE2-2026-10-12.md` · Transmission : `HANDOFF-TO-CURSOR-2026-10-12.md` · Messages développeurs : `MESSAGE-TO-MISTRAL-SPORT-2026-10-12.md`
+
+| Composant | SHA contrôlé | Verdict | Anomalies |
+|---|---|---|---|
+| lab mistral/sport-extended-2027 + hardening | ba1fc85, ee64333, 48e6215 | **BLOQUÉ** (incompilable + 17/25 échecs réels) | MA-01/02/03/04/08 (P1-P2, Mistral Sport) |
+| lab grok/outdoor-2027 delta | 0a588e9 | conforme (preuves TCG vérifiées) | MA-05 (P2, rejeu avec Cursor), MA-10 (P3) |
+| éditorial grok/citation-engine-2027 | 5f205d2 | **CONFORME** (14/14 + intégration réelle) | — |
+| app Work (mandat clos) | 66f0d04/ca4105a | passation vérifiée, aucune action | — |
+| app Cursor PR#6 | 32ea87b | conforme en méthode, non rejoué | MA-07 (P2 conflit potentiel lot 5) |
+| app Claude famille 12 | c4415e1 | conforme en méthode, statique | MA-06 (P2 arbitrage périmètre) |
