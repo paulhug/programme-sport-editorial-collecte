@@ -114,3 +114,7 @@ PR #30 (branche `handoff/audit-cycle8-verdicts`, HEAD canonique `341761f`) : L-M
 - **Priorité 1** : mapping Santé @7568295 correct (limited→TooDense l.25/44, stamp→Refused, annulation ensureActive, aucun partiel-complet, optimisation 717 requêtes intacte) — **réserve cycle 11 LEVÉE pour le raccordement L-CL-12** (HealthHistoryPlatform 8/8). Aucune validation Galaxy.
 - **Priorité 2** : L-CL-13 conforme (CL-16 vérifiés : compteur semaine isCompleted, Terminée/Arrêtée distinctes, badge corrected) ; M1-M6 correctement séparés UX/moteur ; écran R23 confirmé absent du produit (à adapter par Mistral Lab).
 - **24/24 tests exécutés sur copie de contrôle.** Cursor conserve son assemblage. Audit prêt pour L-ML-11 (reproduction rouge avant correction exigée).
+
+## Entrée 17 — Cycle 16 (12 octobre 2026) : L-ML-11 qualifié
+
+**PR #45** (branche `handoff/audit-cycle16-verdicts`) : L-ML-11 @8701049 **PRÊT À INTÉGRER**. Défaut M1 **reproduit en rouge par contre-épreuve indépendante** (AuditM1ReproTest de l'audit : expected 1 but was 2 @525746d) puis **vert** sur 8701049. Les 4 compteurs corrigés (isCompleted), partialSessions rétro-compatible (défaut 0, modèle inchangé, compatible 7568295), faits PARTIAL conservés, ABANDONED sans rien. Candidat R23 conforme M3-M6 (statut candidat d'interface). Exécuté : 3/3 contre-épreuve + 7/7 lot + 38/38 non-régressions. Portée précisée : ne révoque pas le constat cycle 15 (défaut non exposé produit) — prépare le raccord propre des moteurs lab. Audit disponible pour la contre-épreuve de l'assemblage suivant.
