@@ -94,3 +94,7 @@ PR #30 (branche `handoff/audit-cycle8-verdicts`, HEAD canonique `341761f`) : L-M
 - **L-CL-12 @ 6284765b : CORRECTION DEMANDÉE** — lot Claude conforme (13/13 exécutés, TooDense sans impasse, périodes incomplètes, écart sans invention, 8 défauts CL-15 corrigés) MAIS **le raccord manque** : `HealthHistoryHost2027` de Cursor renvoie encore `Refused` sur `limited` au lieu de `HistoryRead.TooDense` — adaptation de contrat exigée avant report (diff à relire par l'audit) ; l'optimisation 33 264→717 requêtes est conservée, compatible.
 - Ordre de raccordement : L-CL-11 + FirstUseMemory → adaptation Host TooDense → report L-CL-12 → captures assemblage.
 - Suite autonome engagée : cycle 12 Outdoor (L-GK-14/15/16, fiches #33/#34).
+
+## Entrée 13 — Cycle 12 (12 octobre 2026) : Outdoor L-GK-14/15/16
+
+**PR #39** (branche `handoff/audit-cycle12-verdicts`) : les trois lots Outdoor qualifiés PRÊT À INTÉGRER — L-GK-14 @5bafb27 (préférence sentier/chemin sans substitution, RouteNetworkRankTest 7/7), L-GK-15 @5510c2d (rayon annoncé ≠ exactitude, aucun point inventé, map-v2 36/36), L-GK-16 @1adc3c2 (continuité, le détour n'avance pas le tour attendu, TrackAlignment 12/12 + LiveGuidance 14/14). **91/91 ciblés exécutés indépendamment.** SHA d'adoption lab Outdoor : **`1adc3c2`/tip `6c0b0a2`** (remplace 2e4f60e). JVM uniquement. File d'audit vide : tous les lots livrés à ce jour sont qualifiés.
