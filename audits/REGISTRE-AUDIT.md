@@ -82,3 +82,7 @@ PR #30 (branche `handoff/audit-cycle8-verdicts`, HEAD canonique `341761f`) : L-M
 - **L-CL-10 / CL-13 @ 89524b4d : PRÊT À INTÉGRER** — reproduction 2/2 sur base produit ; revue passage 3 vérifiée, RV-13→16 levés.
 - **Adaptation editorial_shown Cursor @ 63759c0 : validée** — 21/21, toutes assertions de sécurité conservées.
 - **Matrice de convergence** : 14 lots qualifiés, 2 intégrés (ne pas réintégrer), ordre Cursor en 6 étapes, travaux à ne pas répéter listés. Publication : **PR #36** (branche `handoff/audit-cycle9-verdicts`).
+
+## Entrée 11 — Cycle 10 (12 octobre 2026) : journal sportif L-ML-08/09/10
+
+**PR #37** (branche `handoff/audit-cycle10-verdicts`) : les trois lots sportifs qualifiés PRÊT À INTÉGRER — L-ML-08 @68316e9 (progression 21-42 km, 26/26), L-ML-09 @321195f (7 états, séance abandonnée jamais comptée réussie — corrigé à la racine, JSON legacy rétrocompatible, 71/71 avec consommateurs), L-ML-10 @525746d (réception journal 6/6 + parcours hebdo 4/4). **78/78 tests discriminants exécutés indépendamment.** SHA d'adoption lab Mistral : **`525746d`** (remplace f6b78da). Niveau : JVM uniquement — les contre-tests « réception Android » de la fiche sont des tests modèle, contre-tests sur matériel à Cursor. File suivante : L-CL-11/12, L-GK-14-16 (cycle 11 si livrées).
