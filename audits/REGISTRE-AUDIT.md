@@ -43,3 +43,11 @@ Rapports : `MISTRAL-AUDIT-CYCLE3-2026-10-12.md` (5 rapports distincts A-F) · Me
 - **Kit Claude v1.1 @ 637c6d5 : CONFORME** — aucun défaut bloquant ; P2/P3 mineurs (RV-12, autonomie issue #7) ; revue passage 1 méthodiquement saine avec preuves.
 - Décisions Claude D1/D2/D4/D5 : dossier d'arbitrage publié (Rapport 5) — blocages légitimes, aucun contournement constaté.
 - Anomalies ouvertes : MA3-01…11 (4×P1 lab, P2/P3 nommage Cursor↔lab, F décisions Claude).
+
+## Entrée 5 — Cycle 4 (2026-10-12) : contrôle intégral du périmètre Grok
+
+Rapport : `MISTRAL-AUDIT-GROK-CYCLE4-2026-10-12.md`.
+
+- **lab PR #7 `grok/outdoor-finalisation-2027` @ 31be421 : CONFORME AVEC RÉSERVES** — OutingTest 15/15 confirmé ; sécurité SEC-01 vérifiée dans le code (journal tronqué, positions masquées, symlink) ; banc complet exécuté par l'audit (osm-topology-lab 263/1 — rouge MapStyleTest MA4-01 en retard depuis cycle 2 ; engine-core 1 067/0 ; outdoor-probe 24/24). Aucune régression vs base 0a588e9.
+- **app PR #10 `grok/ui-2027-outdoor-cursor` @ c25aff0 : CONFORME, INTÉGRABLE** — première livraison UI du projet à preuves 100 % reproductibles : 37/37 scènes + 110/110 Robolectric + compileDebugAndroidTestKotlin, tous rejoués par l'audit. Kit v1.1 conforme ; exception RV-06 (NativeMap) justifiée et testée ; PR #9 proprement supersédée.
+- Réserves : MapStyleTest (P2), rendus 360dp/sombre (E, à produire), 10 instrumentés à exécuter par Cursor (E), anomalies éditoriales MA-09 toujours ouvertes.
