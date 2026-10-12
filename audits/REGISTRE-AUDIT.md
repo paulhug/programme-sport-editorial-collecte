@@ -51,3 +51,7 @@ Rapport : `MISTRAL-AUDIT-GROK-CYCLE4-2026-10-12.md`.
 - **lab PR #7 `grok/outdoor-finalisation-2027` @ 31be421 : CONFORME AVEC RÉSERVES** — OutingTest 15/15 confirmé ; sécurité SEC-01 vérifiée dans le code (journal tronqué, positions masquées, symlink) ; banc complet exécuté par l'audit (osm-topology-lab 263/1 — rouge MapStyleTest MA4-01 en retard depuis cycle 2 ; engine-core 1 067/0 ; outdoor-probe 24/24). Aucune régression vs base 0a588e9.
 - **app PR #10 `grok/ui-2027-outdoor-cursor` @ c25aff0 : CONFORME, INTÉGRABLE** — première livraison UI du projet à preuves 100 % reproductibles : 37/37 scènes + 110/110 Robolectric + compileDebugAndroidTestKotlin, tous rejoués par l'audit. Kit v1.1 conforme ; exception RV-06 (NativeMap) justifiée et testée ; PR #9 proprement supersédée.
 - Réserves : MapStyleTest (P2), rendus 360dp/sombre (E, à produire), 10 instrumentés à exécuter par Cursor (E), anomalies éditoriales MA-09 toujours ouvertes.
+
+## Entrée 6 — Cycle 5 (2026-10-13) : réaudit prioritaire + passage au protocole commun de livraison
+
+Verdicts officiels publiés dans `handoff/experience-2027` (PR documentaire #19, branche `handoff/audit-verdicts-20261013`) : **L-ML-04 PRÊT À INTÉGRER** (2e6cba8, 1 566 tests indépendants, SPORT-S-01/02 clôturés) · **L-GK-02 PRÊT À INTÉGRER** (50c70cf, MA4-01/MA4-03/GEO-S-01 clôturés) · **L-GK-05 PRÊT À INTÉGRER** (5df238e, MA-09-1/2/3 clôturés) · **L-CL-04→08 EN ATTENTE DE PREUVES** (ListRow 2dbbe2a0 validé, aucun conflit Mistral Sport). Rapport : `MISTRAL-AUDIT-CYCLE5-2026-10-13.md`.
