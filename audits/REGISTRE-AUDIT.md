@@ -73,3 +73,12 @@ Verdicts officiels publiés dans `handoff/experience-2027` (PR documentaire #19,
 ## Entrée 9 — Cycle 8 (12 octobre 2026) : L-ML-06, L-GK-12, L-CL-09
 
 PR #30 (branche `handoff/audit-cycle8-verdicts`, HEAD canonique `341761f`) : L-ML-06 @1a3c230 PRÊT (banc, 13/13+1428/0) · L-GK-12 @05a4076 PRÊT (antiméridien 10/10, aucune emprise mondiale) · L-CL-09 @102f828 PRÊT (compilation Android reproduite ; 4 échecs journal = adaptation editorial_shown à Cursor sans retirer les assertions de sécurité ; 55 parcours obsolètes branche Claude). Références : lab Mistral `1a3c230`, Outdoor `05a4076`. Rapport : `MISTRAL-AUDIT-CYCLE8-2026-10-12.md`.
+
+## Entrée 10 — Cycle 9 (12 octobre 2026) : déblocage Gradle + L-ML-07/L-GK-13/L-CL-10 + matrice de convergence
+
+- **Déblocage** : boucle d'attente interrompue par diagnostic (journal figé, worker mort — crash mémoire daemon, documenté) ; reprise par tests **discriminants** uniquement.
+- **L-ML-07 @ f6b78da : PRÊT À INTÉGRER** — LongRunProgressionTest 9/9 + Grip 10/10 + Running 6/6, code vérifié (cap 150 min, grip attempt=null canonique). Référence lab Mistral.
+- **L-GK-13 @ 2e4f60e : PRÊT À INTÉGRER** — 82/82 place/chaîne ; lac=AREA non confirmable, aucune étape sans placement. Référence lab Outdoor.
+- **L-CL-10 / CL-13 @ 89524b4d : PRÊT À INTÉGRER** — reproduction 2/2 sur base produit ; revue passage 3 vérifiée, RV-13→16 levés.
+- **Adaptation editorial_shown Cursor @ 63759c0 : validée** — 21/21, toutes assertions de sécurité conservées.
+- **Matrice de convergence** : 14 lots qualifiés, 2 intégrés (ne pas réintégrer), ordre Cursor en 6 étapes, travaux à ne pas répéter listés. Publication : **PR #36** (branche `handoff/audit-cycle9-verdicts`).
