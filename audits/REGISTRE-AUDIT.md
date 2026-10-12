@@ -69,3 +69,7 @@ Verdicts officiels publiés dans `handoff/experience-2027` (PR documentaire #19,
 - **L-ML-05 @ de18852 : PRÊT À INTÉGRER** — MA-08 clôturé (fixture auto-contenue, PROVENANCE/droits IGN, tests différentiels propres 35/35) ; condition de L-ML-04 levée, référence lab = `de18852`.
 - **L-GK-11 @ e13251b : PRÊT À INTÉGRER sous conditions** — LocationIntake 5/5 exécutés, ProbeLocationService (premier plan) compilé ; exécution instrumentée à Cursor.
 - Dates réconciliées par les horodatages Git (tous les contrôles : 12/10) ; décompte corrigé : cinq puis sept lots qualifiés.
+
+## Entrée 9 — Cycle 8 (12 octobre 2026) : L-ML-06, L-GK-12, L-CL-09
+
+PR #30 (branche `handoff/audit-cycle8-verdicts`, HEAD canonique `341761f`) : L-ML-06 @1a3c230 PRÊT (banc, 13/13+1428/0) · L-GK-12 @05a4076 PRÊT (antiméridien 10/10, aucune emprise mondiale) · L-CL-09 @102f828 PRÊT (compilation Android reproduite ; 4 échecs journal = adaptation editorial_shown à Cursor sans retirer les assertions de sécurité ; 55 parcours obsolètes branche Claude). Références : lab Mistral `1a3c230`, Outdoor `05a4076`. Rapport : `MISTRAL-AUDIT-CYCLE8-2026-10-12.md`.
