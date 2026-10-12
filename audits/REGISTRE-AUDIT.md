@@ -86,3 +86,11 @@ PR #30 (branche `handoff/audit-cycle8-verdicts`, HEAD canonique `341761f`) : L-M
 ## Entrée 11 — Cycle 10 (12 octobre 2026) : journal sportif L-ML-08/09/10
 
 **PR #37** (branche `handoff/audit-cycle10-verdicts`) : les trois lots sportifs qualifiés PRÊT À INTÉGRER — L-ML-08 @68316e9 (progression 21-42 km, 26/26), L-ML-09 @321195f (7 états, séance abandonnée jamais comptée réussie — corrigé à la racine, JSON legacy rétrocompatible, 71/71 avec consommateurs), L-ML-10 @525746d (réception journal 6/6 + parcours hebdo 4/4). **78/78 tests discriminants exécutés indépendamment.** SHA d'adoption lab Mistral : **`525746d`** (remplace f6b78da). Niveau : JVM uniquement — les contre-tests « réception Android » de la fiche sont des tests modèle, contre-tests sur matériel à Cursor. File suivante : L-CL-11/12, L-GK-14-16 (cycle 11 si livrées).
+
+## Entrée 12 — Cycle 11 (12 octobre 2026) : Experience et Santé (L-CL-11, L-CL-12)
+
+**PR #38** (branche `handoff/audit-cycle11-verdicts`) :
+- **L-CL-11 @ ae7b4e7 : PRÊT À INTÉGRER sous conditions** — 12/12 exécutés (FirstUseTest 7/7, Journey 5/5) ; les 8 comportements vérifiés au code ; persistance des indications = capacité hôte (interface + adaptateur candidat fournis), raccord à Cursor.
+- **L-CL-12 @ 6284765b : CORRECTION DEMANDÉE** — lot Claude conforme (13/13 exécutés, TooDense sans impasse, périodes incomplètes, écart sans invention, 8 défauts CL-15 corrigés) MAIS **le raccord manque** : `HealthHistoryHost2027` de Cursor renvoie encore `Refused` sur `limited` au lieu de `HistoryRead.TooDense` — adaptation de contrat exigée avant report (diff à relire par l'audit) ; l'optimisation 33 264→717 requêtes est conservée, compatible.
+- Ordre de raccordement : L-CL-11 + FirstUseMemory → adaptation Host TooDense → report L-CL-12 → captures assemblage.
+- Suite autonome engagée : cycle 12 Outdoor (L-GK-14/15/16, fiches #33/#34).
