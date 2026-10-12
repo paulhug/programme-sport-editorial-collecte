@@ -13,7 +13,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "tools"))
+sys.path.insert(0, str(ROOT / "consolidation/scripts"))
 import collect  # noqa: E402
+import qualify  # noqa: E402
 
 PRESERVE_STATUS = {"ready_for_review", "rejected", "rights_blocked"}
 ORDER = ("work_2", "grok_classique", "grok_bot", "claude")
@@ -39,19 +41,20 @@ def load_manifest(repo: Path, rev: str, path: str) -> dict:
 
 
 def grade_from_uncertainties(text: str, default: str) -> str:
-    """Only explicit audit marks count. A name like 'E. Flammarion' is not a grade."""
-    marks = re.findall(
-        r"(?:Décision Grok Bot 2 phase 3\s*:\s*note|Note Grok Bot 2\s*:|Note d'audit\s*:)\s*([ABCDE])\b",
-        text or "",
-        re.I,
-    )
-    if "E" in marks:
+    """Notes explicites seulement. « E. Flammarion » n'est pas une note."""
+    blob = text or ""
+    decision = [item.upper() for item in re.findall(r"Décision Grok Bot 2 phase 3\s*:\s*note\s*([ABCDE])\b", blob, re.I)]
+    if "E" in decision:
         return "E"
-    if "D" in marks:
+    if "D" in decision:
         return "D"
+    audit = re.findall(r"Audit Grok Bot 2 phase \d+[^:\n]{0,80}:\s*note\s*([ABCDE])\b", blob, re.I)
+    if audit:
+        return audit[-1].upper()
+    marks = re.findall(r"(?:Note Grok Bot 2\s*:|Note d'audit\s*:)\s*([ABCDE])\b", blob, re.I)
     if marks:
         return marks[-1].upper()
-    if re.search(r"erreur démontrée", text or "", re.I):
+    if re.search(r"erreur démontrée", blob, re.I):
         return "E"
     return default
 
@@ -395,8 +398,12 @@ def validate(citations: list[dict], sources: list[dict]) -> None:
             raise SystemExit(f"provenance absente {row['consolidation_id']}")
         if row.get("documentary_grade") not in grades:
             raise SystemExit(f"niveau absent {row['consolidation_id']}")
-        if not row.get("source_candidate_id"):
-            raise SystemExit(f"identifiant source absent {row['consolidation_id']}")
+        if not row.get("cluster_id") or not row.get("personal_use_status"):
+            raise SystemExit(f"qualification absente {row['consolidation_id']}")
+        if row["public_distribution_status"] != "PUBLIC_DISTRIBUTION_REVIEW_REQUIRED":
+            raise SystemExit(f"distribution publique inattendue {row['consolidation_id']}")
+        if row["personal_use_status"] == "PUBLIC_DOMAIN_CONFIRMED":
+            raise SystemExit(f"domaine public non démontré {row['consolidation_id']}")
     if len({row["source_id"] for row in sources}) != len(sources):
         raise SystemExit("sources en double")
 
@@ -404,7 +411,22 @@ def validate(citations: list[dict], sources: list[dict]) -> None:
 def dashboard(citations, duplicates, variants, rejected_counts, contested_rows) -> str:
     raw = len(citations)
     exact = sum(1 for row in duplicates if row["relation"] == "exact")
-    unique = raw - exact
+    unique = len({row["cluster_id"] for row in citations})
+    verified = sum(
+        1
+        for row in citations
+        if row["documentary_grade"] == "A"
+        and row.get("verification") == "opened_text_match"
+        and (row.get("author") or row.get("character"))
+    )
+    usable = sum(1 for row in citations if row.get("personal_use_status") == "PRIVATE_USE_REVIEWED")
+    blocked = sum(1 for row in citations if row.get("personal_use_status") == "SOURCE_OR_RIGHTS_BLOCKED")
+    uncertain = sum(1 for row in citations if row.get("personal_use_status") == "RIGHTS_UNCERTAIN")
+    primary_sources = len({
+        (row.get("source") or {}).get("url")
+        for row in citations
+        if (row.get("source") or {}).get("nature") == "primary" and (row.get("source") or {}).get("url")
+    })
     by_collector = Counter(row["collector"] for row in citations)
     by_grade = Counter(row["documentary_grade"] for row in citations)
     by_lang = Counter(row.get("witness_language") or "inconnue" for row in citations)
@@ -426,16 +448,20 @@ Consolidation du 2026-10-12. Les fiches restent séparées : un doublon exact n'
 | Indicateur | Valeur |
 |---|---|
 | Contributions brutes importées | {raw} |
-| Entrées uniques (texte normalisé) | {unique} |
+| Entrées uniques (grappes, fiches conservées) | {unique} |
+| Vérifiées (niveau A, témoin ouvert, auteur ou personnage) | {verified} |
+| Exploitables pour l'usage personnel, sans licence | {usable} |
+| Incertaines | {uncertain} |
+| Bloquées (erreur de formulation démontrée) | {blocked} |
 | Doublons exacts (liens, fiches conservées) | {exact} |
 | Variantes non fusionnées | {len(variants)} |
 | Sources distinctes | {sources} |
-| Contestées (niveaux D ou E, ou attributions contradictoires) | {len(contested_rows)} |
-| Marquées réexamen de droits | {review} |
-| Marquées par le fichier source, sans avis juridique | {noted} |
-| Libres de droits au sens juridique | 0 |
+| Sources primaires distinctes (URL) | {primary_sources} |
+| Contestées | {len(contested_rows)} |
+| Domaine public confirmé | 0 |
+| Distribution publique | examen requis pour toutes |
 
-Aucune fiche n'est déclarée libre de droits. `noted` signifie seulement que le fichier d'origine porte `PUBLIC_DOMAIN` ou `OWN`.
+Aucune fiche n'est déclarée libre de droits, y compris pour l'usage personnel. `PRIVATE_USE_REVIEWED` signifie seulement : témoin ouvert de niveau A ou B, fiche non contestée, envisageable dans l'application privée d'un seul propriétaire. La distribution publique reste à examiner pour toutes. `PUBLIC_DOMAIN_CONFIRMED` n'est pas utilisé : le marquage `PUBLIC_DOMAIN` d'un fichier Claude n'a pas été vérifié.
 
 ## Par collecteur
 
@@ -507,6 +533,90 @@ def coverage(config, counts, rejected_counts) -> str:
     return "\n".join(lines)
 
 
+EXPORT_SCHEMA = """# Export citations v1
+
+Fichier : `consolidation/export/citations.jsonl`. UTF-8, une fiche JSON par ligne.
+Destiné à une lecture locale ultérieure. Ce n'est pas un import Android et ce n'est pas un APK.
+
+| Champ | Sens |
+|---|---|
+| `id` | Identifiant stable `cons-{collecteur}-{id source}` |
+| `cluster_id` | Grappe. Plusieurs fiches peuvent partager une grappe. Aucune n'est supprimée. |
+| `text_witness` | Texte lu. Non réécrit même si une qualification propose autre chose. |
+| `text_original` | Original lorsqu'il est distinct du témoin. Sinon null. |
+| `translation_fr` | Traduction française de travail, ou null. |
+| `translation_status` | `none`, `working`, `official` ou `unknown` |
+| `author`, `character` | Peuvent rester null. |
+| `work_title`, `work_year`, `medium` | Œuvre telle que la source l'a donnée. |
+| `original_language`, `witness_language` | Langue de l'œuvre et langue du témoin. |
+| `source_url`, `source_revision`, `source_nature` | Preuve. `primary` n'est pas une URL quelconque. |
+| `documentary_grade` | A à E. |
+| `verification` | `opened_text_match` seulement si le fragment a été lu. |
+| `personal_use_status` | Usage privé examiné, incertain, ou bloqué. Jamais une licence. |
+| `public_distribution_status` | Toujours `PUBLIC_DISTRIBUTION_REVIEW_REQUIRED` dans cette version. |
+| `collector`, `source_branch`, `source_commit`, `source_candidate_id` | Provenance. |
+
+Relancer `python3 consolidation/scripts/consolidate.py` reconstruit ce fichier. Les identifiants ne changent pas si les commits sources ne changent pas.
+"""
+
+
+def handoff_text(citations, duplicates, variants, contested_rows) -> str:
+    grades = Counter(row["documentary_grade"] for row in citations)
+    uses = Counter(row["personal_use_status"] for row in citations)
+    verified = sum(
+        1
+        for row in citations
+        if row["documentary_grade"] == "A"
+        and row.get("verification") == "opened_text_match"
+        and (row.get("author") or row.get("character"))
+    )
+    primary = len({
+        (row.get("source") or {}).get("url")
+        for row in citations
+        if (row.get("source") or {}).get("nature") == "primary" and (row.get("source") or {}).get("url")
+    })
+    return f"""# HANDOFF — consolidation éditoriale
+
+Pour Cursor, plus tard. Ne pas intégrer dans l'application à partir de ce seul document. Aucun APK.
+
+## État
+
+- Branche : `grok/consolidation-editoriale-2027`
+- Collectées : {len(citations)}
+- Uniques (grappes) : {len({row['cluster_id'] for row in citations})}
+- Vérifiées (A, témoin ouvert, auteur ou personnage) : {verified}
+- Exploitables pour l'usage personnel, sans être libres de droits : {uses['PRIVATE_USE_REVIEWED']}
+- Incertaines : {uses['RIGHTS_UNCERTAIN']}
+- Bloquées : {uses['SOURCE_OR_RIGHTS_BLOCKED']}
+- Domaine public confirmé : 0
+- Sources primaires distinctes : {primary}
+- Niveaux : A {grades['A']}, B {grades['B']}, C {grades['C']}, D {grades['D']}, E {grades['E']}
+- Doublons exacts : {len(duplicates)}. Variantes : {len(variants)}. Contestations ouvertes : {len(contested_rows)}.
+
+## Fichiers
+
+- `consolidation/export/citations.jsonl` : format de lecture.
+- `consolidation/export/SCHEMA.md` : champs.
+- `consolidation/catalogue/citations-consolidees.jsonl` : catalogue complet.
+- `consolidation/audits/qualifications.jsonl` : originaux conservés et propositions, pour les fiches D, E et l'attribution contradictoire.
+- `consolidation/audits/citations-contestees.jsonl` : registre distinct.
+- `consolidation/scripts/sources.json` : commits des collecteurs. Aucun n'avait bougé au contrôle du 2026-10-12.
+
+## Décisions encore ouvertes
+
+- Les 13 fiches Claude de niveau D n'ont pas de preuve rattachée à l'œuvre. Le texte est gardé, non authentifié.
+- *Jaws* : le scénario cité donne une réplique voisine à Hooper. Le personnage Brody n'est pas corrigé.
+- Montaigne : la formulation condensée reste en E. Le texte Michaud 1907 est une autre fiche, reliée comme variante.
+- Shackleton : la formulation courte n'est pas attestée. Aucun nouveau texte n'est inventé.
+- « Got to. This America, man. » : David Simon d'un côté, aucun auteur de l'autre.
+- Aucune fiche n'est `PUBLIC_DOMAIN_CONFIRMED`.
+
+## Hors périmètre
+
+Branches sources non modifiées. Pas de merge vers `main`. Pas d'APK. Pas de publication du catalogue.
+"""
+
+
 def main() -> None:
     config = json.loads((ROOT / "consolidation/scripts/sources.json").read_text())
     repo = Path(config["collecte_repo"])
@@ -567,7 +677,6 @@ def main() -> None:
     citations.sort(key=lambda row: (rank[row["collector"]], row["source_candidate_id"] or ""))
     duplicates, variants, _groups = exact_and_variants(citations)
     citations.sort(key=lambda row: row["consolidation_id"])
-    sources = source_rows(citations)
     contested_rows = [
         {
             "record_type": "contestation",
@@ -590,15 +699,27 @@ def main() -> None:
                         "status": "open",
                     })
                     contested_ids.add(cid)
+    qualify.documented_choux_link(citations, variants)
+    qualify.assign_clusters(citations, duplicates + variants)
+    conflict_ids = {
+        cid
+        for link in duplicates
+        if link.get("note") and "attributions" in link["note"]
+        for cid in (link["left_id"], link["right_id"])
+    }
+    qualify.apply_personal_use(citations, conflict_ids)
+    sources = source_rows(citations)
+    qualification_rows = qualify.qualifications(citations)
+    exported = qualify.export_rows(citations)
     rights_rows = [
         {
             "record_type": "rights",
             "consolidation_id": row["consolidation_id"],
             "reuse_status": row["rights"]["reuse_status"],
+            "personal_use_status": row["personal_use_status"],
             "note": row["rights"].get("note"),
         }
         for row in citations
-        if row["rights"]["reuse_status"] in ("review_required", "blocked", "noted")
     ]
     validate(citations, sources)
     out = ROOT / "consolidation"
@@ -607,12 +728,17 @@ def main() -> None:
     write_jsonl(out / "audits/doublons-variantes.jsonl", duplicates + variants)
     write_jsonl(out / "audits/citations-contestees.jsonl", contested_rows)
     write_jsonl(out / "audits/droits-reutilisation.jsonl", rights_rows)
+    write_jsonl(out / "audits/qualifications.jsonl", qualification_rows)
+    (out / "export").mkdir(exist_ok=True)
+    write_jsonl(out / "export/citations.jsonl", exported)
     counts = Counter(row["collector"] for row in citations)
     (out / "rapports/tableau-de-bord.md").write_text(dashboard(citations, duplicates, variants, rejected_counts, contested_rows))
     (out / "rapports/couverture-collecteurs.md").write_text(coverage(config, counts, rejected_counts))
+    (out / "export/SCHEMA.md").write_text(EXPORT_SCHEMA)
+    (out / "HANDOFF.md").write_text(handoff_text(citations, duplicates, variants, contested_rows))
     print(json.dumps({
         "raw": len(citations),
-        "unique": len(citations) - len(duplicates),
+        "unique_clusters": len({row["cluster_id"] for row in citations}),
         "exact_duplicates": len(duplicates),
         "variants": len(variants),
         "contested": len(contested_rows),

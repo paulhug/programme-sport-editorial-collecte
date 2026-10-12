@@ -126,7 +126,10 @@
       "required": [
         "consolidation_id",
         "collector",
-        "consolidation_status"
+        "consolidation_status",
+        "personal_use_status",
+        "public_distribution_status",
+        "cluster_id"
       ],
       "properties": {
         "record_type": {
@@ -327,6 +330,25 @@
             "string",
             "null"
           ]
+        },
+        "personal_use_status": {
+          "type": "string",
+          "enum": [
+            "PUBLIC_DOMAIN_CONFIRMED",
+            "PRIVATE_USE_REVIEWED",
+            "RIGHTS_UNCERTAIN",
+            "PUBLIC_DISTRIBUTION_REVIEW_REQUIRED",
+            "SOURCE_OR_RIGHTS_BLOCKED"
+          ]
+        },
+        "public_distribution_status": {
+          "type": "string",
+          "enum": [
+            "PUBLIC_DISTRIBUTION_REVIEW_REQUIRED"
+          ]
+        },
+        "cluster_id": {
+          "type": "string"
         }
       }
     },
@@ -488,6 +510,16 @@
           "type": [
             "string",
             "null"
+          ]
+        },
+        "personal_use_status": {
+          "type": "string",
+          "enum": [
+            "PUBLIC_DOMAIN_CONFIRMED",
+            "PRIVATE_USE_REVIEWED",
+            "RIGHTS_UNCERTAIN",
+            "PUBLIC_DISTRIBUTION_REVIEW_REQUIRED",
+            "SOURCE_OR_RIGHTS_BLOCKED"
           ]
         }
       }

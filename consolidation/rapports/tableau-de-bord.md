@@ -5,16 +5,20 @@ Consolidation du 2026-10-12. Les fiches restent séparées : un doublon exact n'
 | Indicateur | Valeur |
 |---|---|
 | Contributions brutes importées | 8443 |
-| Entrées uniques (texte normalisé) | 8441 |
+| Entrées uniques (grappes, fiches conservées) | 8436 |
+| Vérifiées (niveau A, témoin ouvert, auteur ou personnage) | 2823 |
+| Exploitables pour l'usage personnel, sans licence | 7545 |
+| Incertaines | 896 |
+| Bloquées (erreur de formulation démontrée) | 2 |
 | Doublons exacts (liens, fiches conservées) | 2 |
-| Variantes non fusionnées | 4 |
+| Variantes non fusionnées | 5 |
 | Sources distinctes | 6216 |
-| Contestées (niveaux D ou E, ou attributions contradictoires) | 18 |
-| Marquées réexamen de droits | 5480 |
-| Marquées par le fichier source, sans avis juridique | 1871 |
-| Libres de droits au sens juridique | 0 |
+| Sources primaires distinctes (URL) | 1872 |
+| Contestées | 18 |
+| Domaine public confirmé | 0 |
+| Distribution publique | examen requis pour toutes |
 
-Aucune fiche n'est déclarée libre de droits. `noted` signifie seulement que le fichier d'origine porte `PUBLIC_DOMAIN` ou `OWN`.
+Aucune fiche n'est déclarée libre de droits, y compris pour l'usage personnel. `PRIVATE_USE_REVIEWED` signifie seulement : témoin ouvert de niveau A ou B, fiche non contestée, envisageable dans l'application privée d'un seul propriétaire. La distribution publique reste à examiner pour toutes. `PUBLIC_DOMAIN_CONFIRMED` n'est pas utilisé : le marquage `PUBLIC_DOMAIN` d'un fichier Claude n'a pas été vérifié.
 
 ## Par collecteur
 
@@ -29,9 +33,9 @@ Aucune fiche n'est déclarée libre de droits. `noted` signifie seulement que le
 
 | Niveau | Sens | Fiches |
 |---|---|---|
-| A | source primaire identifiée | 3133 |
-| B | source secondaire ouverte | 4522 |
-| C | vérification insuffisante | 772 |
+| A | source primaire identifiée | 3161 |
+| B | source secondaire ouverte | 4385 |
+| C | vérification insuffisante | 881 |
 | D | formulation ou attribution contestée | 14 |
 | E | erreur démontrée | 2 |
 
