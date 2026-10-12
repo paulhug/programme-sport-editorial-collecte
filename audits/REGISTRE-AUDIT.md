@@ -62,3 +62,10 @@ Verdicts officiels publiés dans `handoff/experience-2027` (PR documentaire #19,
 - **L-CL-07 @ 2dbbe2a0 : PRÊT À INTÉGRER autonome** — intégration simulée par l'audit sur la base produit (86f00ba) : compilation + DesignSystemJourneyTest 1/1 verts. Constat documenté : la branche Claude ne compile pas à l'hôte (MainActivity LiveSessionBar `open`), défaut hors lot, chemin de report fichier par fichier validé.
 - L-GK-05 confirmé présent dans la PR #19 (le rapport cycle 5 était exact). Note de rectification de dates publiée (contrôles du 13/10, commits sources du 12/10 — aucun résultat altéré).
 - PR #19 mise à jour (db565d4) : 6 fiches de validation + note. Rapport : `MISTRAL-AUDIT-CYCLE6-2026-10-13.md`.
+
+## Entrée 8 — Cycle 7 (12 octobre 2026) : publication corrigée + L-ML-05 / L-GK-11 qualifiés
+
+- **PR #22** (branche `handoff/audit-cycle6-verdicts`, HEAD canonique `e8970c6`) : republication des verdicts cycles 6-7 (L-GK-10, L-CL-07, L-ML-05, L-GK-11, NOTE-DATES) — la PR #19 avait été fusionnée avant le commit `db565d4`.
+- **L-ML-05 @ de18852 : PRÊT À INTÉGRER** — MA-08 clôturé (fixture auto-contenue, PROVENANCE/droits IGN, tests différentiels propres 35/35) ; condition de L-ML-04 levée, référence lab = `de18852`.
+- **L-GK-11 @ e13251b : PRÊT À INTÉGRER sous conditions** — LocationIntake 5/5 exécutés, ProbeLocationService (premier plan) compilé ; exécution instrumentée à Cursor.
+- Dates réconciliées par les horodatages Git (tous les contrôles : 12/10) ; décompte corrigé : cinq puis sept lots qualifiés.
