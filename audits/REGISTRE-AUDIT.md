@@ -55,3 +55,10 @@ Rapport : `MISTRAL-AUDIT-GROK-CYCLE4-2026-10-12.md`.
 ## Entrée 6 — Cycle 5 (2026-10-13) : réaudit prioritaire + passage au protocole commun de livraison
 
 Verdicts officiels publiés dans `handoff/experience-2027` (PR documentaire #19, branche `handoff/audit-verdicts-20261013`) : **L-ML-04 PRÊT À INTÉGRER** (2e6cba8, 1 566 tests indépendants, SPORT-S-01/02 clôturés) · **L-GK-02 PRÊT À INTÉGRER** (50c70cf, MA4-01/MA4-03/GEO-S-01 clôturés) · **L-GK-05 PRÊT À INTÉGRER** (5df238e, MA-09-1/2/3 clôturés) · **L-CL-04→08 EN ATTENTE DE PREUVES** (ListRow 2dbbe2a0 validé, aucun conflit Mistral Sport). Rapport : `MISTRAL-AUDIT-CYCLE5-2026-10-13.md`.
+
+## Entrée 7 — Cycle 6 (2026-10-13) : L-GK-10 et L-CL-07 qualifiés
+
+- **L-GK-10 @ 5720ba9 : PRÊT À INTÉGRER** — RV-13/15/16 corrigés et vérifiés par exécution indépendante (scènes 37/37, Journey 12/12 dont test de hauteur réel) ; ListRow non modifié ; RV-14 report chez Cursor confirmé.
+- **L-CL-07 @ 2dbbe2a0 : PRÊT À INTÉGRER autonome** — intégration simulée par l'audit sur la base produit (86f00ba) : compilation + DesignSystemJourneyTest 1/1 verts. Constat documenté : la branche Claude ne compile pas à l'hôte (MainActivity LiveSessionBar `open`), défaut hors lot, chemin de report fichier par fichier validé.
+- L-GK-05 confirmé présent dans la PR #19 (le rapport cycle 5 était exact). Note de rectification de dates publiée (contrôles du 13/10, commits sources du 12/10 — aucun résultat altéré).
+- PR #19 mise à jour (db565d4) : 6 fiches de validation + note. Rapport : `MISTRAL-AUDIT-CYCLE6-2026-10-13.md`.
