@@ -136,3 +136,12 @@ PR #30 (branche `handoff/audit-cycle8-verdicts`, HEAD canonique `341761f`) : L-M
 - **Anomalie démontrée** : c77fa26 supprime les 2 exceptions secret-fixtures (blob 3f016544 ≠ Samsung f17a5ab31) contrairement à l'annonce PR #48 — tests inchangés avec phrase synthétique → risque de rejet du secret-scanner au prochain gate. **À corriger avant le gate (rétablir les exceptions ou retirer les phrases).**
 - **Réserves** : HealthSessionJourneyTest jamais exécuté (AAR Samsung absent — réserve CI, pas une preuve verte) ; variantes [34]/[35] au gate ; aucun instrumenté/Galaxy.
 - **Verdict : PRÊT POUR NOUVEAU GATE CI SOUS RÉSERVE de la correction secret-fixtures.**
+
+## Entrée 21 — Cycle 20 (13 octobre 2026) : correctif PR #50 @478e23e — PRÊT POUR INTÉGRATION ET GATE CI
+
+**PR #51** (branche `handoff/audit-cycle20-verdicts`) : revue différentielle des 6 fichiers (base `bf6baddc`, 4 échecs du gate 38371177766).
+- **Priorité absolue (liaison tardive `ClaudeExplorerComposeBridge`)** : séquence hybride worker-apply/Main-dispose analysée contre les piles CI réelles — non atteignable dans aucun environnement observé (test unconfiné = les deux postés → FIFO ; production = bind/unbind synchrones sur Main). **Risque théorique, réserve NON bloquante** : garde de disposition (AtomicBoolean, correctif minimal 2 lignes) recommandée pour un prochain cycle. Contrôle de thread LifecycleRegistry respecté.
+- Citation (correction produit : feuille entière + cap hauteur + actions au-dessus), GPX (correction test uniquement, moteur inchangé, WALK, aucune activité canonique), progression (4 tests distincts, lecture/erreur/vide, valeurs verrouillées) : **conformes, aucune assertion métier supprimée** (assertDisplayed appelle assertIsDisplayed).
+- secret-fixtures **cohérents cette fois** (blob Cursor 13 + annonce explicite du rétablissement du blob Samsung f17a5ab31 à l'intégration).
+- Contre-test indépendant : `ExplorerConvergencePlatformTest` **4/4** (unique, timeout borné) ; les 15 tests revendiqués = preuves du développeur. Campagne complète non tentée (règle 2 crashs daemon), aucun sleep long.
+- **Verdict : PRÊT POUR INTÉGRATION ET GATE CI** — avec garde de disposition recommandée (prochain cycle) et rappel du rétablissement des fixtures Samsung à l'intégration.
