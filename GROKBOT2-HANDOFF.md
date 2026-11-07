@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9089**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `8f82952ee4dc51075436daa7701f064426f73440`
 - Parent avant le lot : `39b328d1cffb04a0b5211ea2946d35db6d4c8ce8`
 - Phrases prêtes dans le fichier d'entrée : 26 ; langues : en ; mots témoins : 192
 - Œuvres du lot : The Devil's Dictionary
@@ -251,6 +251,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Prochain : autre langue que le français et l’anglais déjà couverts ici. Gracián n’offre qu’une douzaine d’URL. Lichtenberg et Goethe Maximen ne sont pas en sous-pages. Outil : `tools/grokbot2/phase3/maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
