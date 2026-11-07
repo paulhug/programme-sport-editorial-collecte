@@ -1,5 +1,5 @@
 {
- "next_lot": 9106,
+ "next_lot": 9107,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9105",
-  "ready": 14,
-  "sha": "3044eca082b92c815e8b93dc3de72cab054b2345",
-  "parent": "6a13378e013f42d2c2457d8b91e25965c760e915",
+  "lot": "9106",
+  "ready": 13,
+  "sha": null,
+  "parent": "1b7f985bd09dc56477388881c6f1f2584ac88fac",
   "works": [
-   "The Conduct of Life"
+   "Essays: Second Series"
   ],
   "langs": [
    "en"
   ],
-  "words": 159
+  "words": 157
  },
  "leads": [
   "fr:L’Éducation sentimentale",

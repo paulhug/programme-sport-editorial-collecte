@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20second-20series-experi-49647a",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20Second%20Series/Experience&oldid=5236218",
+    "title": "Ralph Waldo Emerson, Essays: Second Series — Essays: Second Series/Experience",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:42Z",
+    "revision": "oldid 5236218",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9106"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-35a7782d225995969af474df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-35a7782d225995969af474df/text_witness",
+      "excerpt_sha256": "ee8715869cfc1a38bd99464d80f5e9cb462a843ac65484cb0e083fab450b59f3"
+    },
+    {
+      "candidate_id": "w2-f2469ed692f58ff94b267d53",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f2469ed692f58ff94b267d53/text_witness",
+      "excerpt_sha256": "40c15a06cfc13b94067d1820056a910387bf33684bb227e02942e599baf101b9"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20second-20series-politi-e51dc7",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20Second%20Series/Politics&oldid=10138938",
+    "title": "Ralph Waldo Emerson, Essays: Second Series — Essays: Second Series/Politics",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:42Z",
+    "revision": "oldid 10138938",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9106"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d1669b5832a23e0e064ac6dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1669b5832a23e0e064ac6dd/text_witness",
+      "excerpt_sha256": "13554dc66b53ab909f291e8d04da94481b3eaf5e0cd1e5a1305f5512e8ce39c0"
+    },
+    {
+      "candidate_id": "w2-2f4baf5fe409fbf9ab85249c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f4baf5fe409fbf9ab85249c/text_witness",
+      "excerpt_sha256": "56e2cf7d91712875e15b23348f3d84f3da853d78ff16adfcf34abfe5456cd5c6"
+    }
+  ]
+}

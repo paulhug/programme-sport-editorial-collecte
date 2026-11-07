@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20second-20series-manner-4e5e9d",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20Second%20Series/Manners&oldid=3739981",
+    "title": "Ralph Waldo Emerson, Essays: Second Series — Essays: Second Series/Manners",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:42Z",
+    "revision": "oldid 3739981",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9106"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f066c64648c98ba38f82d0f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f066c64648c98ba38f82d0f4/text_witness",
+      "excerpt_sha256": "753a9a5210241a34677f90ac6ff33020f71d99b417d067edceebebaa653c1f26"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20second-20series-nomina-f8d124",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20Second%20Series/Nominalist%20and%20Realist&oldid=3739986",
+    "title": "Ralph Waldo Emerson, Essays: Second Series — Essays: Second Series/Nominalist and Realist",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:42Z",
+    "revision": "oldid 3739986",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9106"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d1eb844c56a9fd38423f62a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1eb844c56a9fd38423f62a6/text_witness",
+      "excerpt_sha256": "b35867b6089343546f3bf6c44edaf22bc5e84bb6ecfb7e6b06e682b404412f4d"
+    }
+  ]
+}
