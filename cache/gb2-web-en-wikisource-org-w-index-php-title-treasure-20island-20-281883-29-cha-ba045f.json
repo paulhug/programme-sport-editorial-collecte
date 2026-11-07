@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-ba045f",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2029&oldid=3483534",
+    "title": "Stevenson, Treasure Island — Chapter 29",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:40:00Z",
+    "revision": "oldid 3483534",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9132"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bfefac662c1f961410ea133d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bfefac662c1f961410ea133d/text_witness",
+      "excerpt_sha256": "06ae58e690f5973e1ff6d0a832d1044f43c3933dcbf7f79e17e7846ed9882f90"
+    }
+  ]
+}

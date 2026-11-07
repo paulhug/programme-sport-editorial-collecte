@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-1f6cbf",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2012&oldid=3483498",
+    "title": "Stevenson, Treasure Island — Chapter 12",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:40:00Z",
+    "revision": "oldid 3483498",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9132"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-df3dc829aea005fd74c4e755",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df3dc829aea005fd74c4e755/text_witness",
+      "excerpt_sha256": "b18b3937b8aef5ffc0165a32d9da46a7e1aac97a3b87cbb2c925498fb6d98a41"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-0446f3",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2022&oldid=3483520",
+    "title": "Stevenson, Treasure Island — Chapter 22",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:40:00Z",
+    "revision": "oldid 3483520",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9132"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-10d2fe890b4890bb1c1656bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-10d2fe890b4890bb1c1656bf/text_witness",
+      "excerpt_sha256": "56f26bfc0621f56f60b3cdb5b935c04aab81d95797dbf465d390e906a2cea421"
+    }
+  ]
+}

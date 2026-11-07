@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-f45aaf",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%205&oldid=3483550",
+    "title": "Stevenson, Treasure Island — Chapter 5",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:40:00Z",
+    "revision": "oldid 3483550",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9132"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3586cb1403ec97cb02d842e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3586cb1403ec97cb02d842e8/text_witness",
+      "excerpt_sha256": "9b1413573ef713d5b7ecd62e96d687dac842225397d390a987660daa5f6c14bd"
+    }
+  ]
+}

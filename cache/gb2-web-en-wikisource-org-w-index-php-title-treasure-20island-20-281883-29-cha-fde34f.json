@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-fde34f",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2033&oldid=3483544",
+    "title": "Stevenson, Treasure Island — Chapter 33",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:40:00Z",
+    "revision": "oldid 3483544",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9132"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5bcd6bfed7005a8e7807201e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5bcd6bfed7005a8e7807201e/text_witness",
+      "excerpt_sha256": "16d08d97224a4958af91f5b33fb39bc9b566448b8ea4c7ba3c96e319f2c3a04d"
+    }
+  ]
+}

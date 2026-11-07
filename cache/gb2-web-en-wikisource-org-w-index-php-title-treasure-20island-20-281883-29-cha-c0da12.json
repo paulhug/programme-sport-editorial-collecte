@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-c0da12",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%206&oldid=3483552",
+    "title": "Stevenson, Treasure Island — Chapter 6",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:40:00Z",
+    "revision": "oldid 3483552",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9132"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e8b89ac78a27c12d41c0eda4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e8b89ac78a27c12d41c0eda4/text_witness",
+      "excerpt_sha256": "8b4e00f65faf264578fdd0cb96d0099cf6f153a715df40de95fd0543995c7d87"
+    }
+  ]
+}

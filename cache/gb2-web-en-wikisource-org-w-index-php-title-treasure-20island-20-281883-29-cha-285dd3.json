@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-285dd3",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2011&oldid=3483496",
+    "title": "Stevenson, Treasure Island — Chapter 11",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:40:00Z",
+    "revision": "oldid 3483496",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9132"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4ebd488dbc2ee2579a488dac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ebd488dbc2ee2579a488dac/text_witness",
+      "excerpt_sha256": "b51c38e2385ef151abbab9e7fc1c3bcf5123ca560a15b8b8dd46f6842f53cf6f"
+    }
+  ]
+}

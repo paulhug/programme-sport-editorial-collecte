@@ -1,5 +1,5 @@
 {
- "next_lot": 9132,
+ "next_lot": 9133,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9131",
-  "ready": 12,
-  "sha": "465428dea2b14037a0c45d4c58be8909b04c77c0",
-  "parent": "e87b7ce04f5f3ba6f1d0397785923cc2ccdf9aab",
+  "lot": "9132",
+  "ready": 14,
+  "sha": null,
+  "parent": "6299b883557e3a12633dbbe66b85edc64c59121b",
   "works": [
-   "A Tale of Two Cities"
+   "Treasure Island"
   ],
   "langs": [
    "en"
   ],
-  "words": 147
+  "words": 149
  },
  "leads": [
   "fr:L’Éducation sentimentale",
