@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-942f55",
+    "url": "https://la.wikisource.org/w/index.php?title=Epistulae%20morales%20ad%20Lucilium/Liber%20XVI&oldid=285785",
+    "title": "Sénèque, Epistulae morales — XVI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:50:00Z",
+    "revision": "oldid 285785",
+    "rights": "Sénèque, mort en 65 : domaine public. Latin lu sur la.wikisource (The Latin Library), oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9092"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e2eba6bc141db91d296f3fec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e2eba6bc141db91d296f3fec/text_witness",
+      "excerpt_sha256": "b10905a02cd6492928086fa452e9199fa027ba94cdc9f8b8d7a49b7f3a43d125"
+    }
+  ]
+}

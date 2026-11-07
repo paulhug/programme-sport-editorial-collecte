@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9091**
-- SHA de ce lot : `d1e073e7295b98191e107d718550254136038d89`
-- Parent avant le lot : `0903d8745353cc2a80403387d8c8bdb3eed28005`
-- Phrases prêtes dans le fichier d'entrée : 27 ; langues : fr ; mots témoins : 333
-- Œuvres du lot : Les Caractères, Maximes, pensées, caractères et anecdotes, Réflexions et maximes
-- Prochain lot : **9092**
+- Dernier lot publié : **9092**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `de488dd7733e954ae5f48abffc61307c8412e3cc`
+- Phrases prêtes dans le fichier d'entrée : 25 ; langues : la ; mots témoins : 161
+- Œuvres du lot : Epistulae morales ad Lucilium
+- Prochain lot : **9093**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -253,6 +253,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

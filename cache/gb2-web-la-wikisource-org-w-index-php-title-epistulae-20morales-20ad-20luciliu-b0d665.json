@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-b0d665",
+    "url": "https://la.wikisource.org/w/index.php?title=Epistulae%20morales%20ad%20Lucilium/Liber%20IV&oldid=285788",
+    "title": "Sénèque, Epistulae morales — IV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:50:00Z",
+    "revision": "oldid 285788",
+    "rights": "Sénèque, mort en 65 : domaine public. Latin lu sur la.wikisource (The Latin Library), oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9092"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ae0102280c3bd2dea75161d1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ae0102280c3bd2dea75161d1/text_witness",
+      "excerpt_sha256": "b33d04c9c9f80d490f31b30f1e45bdad25782980cfd45a23525c5e7b65abe50a"
+    },
+    {
+      "candidate_id": "w2-0d4f5bbcea0c37dfb00388c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d4f5bbcea0c37dfb00388c7/text_witness",
+      "excerpt_sha256": "85c8d27505a9e74fc0b5434aeb9d9e72180a036e8817952b977370ddce5f9a2c"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-la-wikisource-org-w-index-php-title-epistulae-20morales-20ad-20luciliu-77d312",
+    "url": "https://la.wikisource.org/w/index.php?title=Epistulae%20morales%20ad%20Lucilium/Liber%20VIII&oldid=285787",
+    "title": "Sénèque, Epistulae morales — VIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:50:00Z",
+    "revision": "oldid 285787",
+    "rights": "Sénèque, mort en 65 : domaine public. Latin lu sur la.wikisource (The Latin Library), oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9092"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c83aa85798e14775056ab71d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c83aa85798e14775056ab71d/text_witness",
+      "excerpt_sha256": "765d65bbc5f5e24da07a19f1212311de47850af4574b3e0682a8bd8bc33ad83c"
+    },
+    {
+      "candidate_id": "w2-d630b0e73f142f0ac5279a95",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d630b0e73f142f0ac5279a95/text_witness",
+      "excerpt_sha256": "febcf90409fad7817cfa9407a871d935df7924109da3796fc9cf0cbdb5102478"
+    }
+  ]
+}

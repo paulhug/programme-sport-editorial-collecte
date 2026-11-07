@@ -1,5 +1,5 @@
 {
- "next_lot": 9092,
+ "next_lot": 9093,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -200,19 +200,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9091",
-  "ready": 27,
-  "sha": "d1e073e7295b98191e107d718550254136038d89",
-  "parent": "0903d8745353cc2a80403387d8c8bdb3eed28005",
+  "lot": "9092",
+  "ready": 25,
+  "sha": null,
+  "parent": "de488dd7733e954ae5f48abffc61307c8412e3cc",
   "works": [
-   "Les Caractères",
-   "Maximes, pensées, caractères et anecdotes",
-   "Réflexions et maximes"
+   "Epistulae morales ad Lucilium"
   ],
   "langs": [
-   "fr"
+   "la"
   ],
-  "words": 333
+  "words": 161
  },
  "leads": [
   "fr:L’Éducation sentimentale",
