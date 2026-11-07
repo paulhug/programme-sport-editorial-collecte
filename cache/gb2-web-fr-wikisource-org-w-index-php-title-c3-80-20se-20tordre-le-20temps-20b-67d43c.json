@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-le-20temps-20b-67d43c",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Le%20Temps%20bien%20employ%C3%A9&oldid=11839877",
+    "title": "Allais, À se tordre — Le Temps bien employé",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839877",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-16700bd2c97215084eaf525a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16700bd2c97215084eaf525a/text_witness",
+      "excerpt_sha256": "cd67d00b29c84a5759eacda87555190d591cecbdcf676f96e6ab1e261f0d2f9c"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-un-20moyen-20c-baf2fe",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Un%20moyen%20comme%20un%20autre&oldid=11839745",
+    "title": "Allais, À se tordre — Un moyen comme un autre",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839745",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-905969397f311726ffbc2a6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-905969397f311726ffbc2a6b/text_witness",
+      "excerpt_sha256": "7dba56904602d970d63915b26bb50b0d17e7dc1797bc994b7ae60e38b684f5cd"
+    }
+  ]
+}

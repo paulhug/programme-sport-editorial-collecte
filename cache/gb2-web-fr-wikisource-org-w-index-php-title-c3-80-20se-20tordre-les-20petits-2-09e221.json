@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-les-20petits-2-09e221",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Les%20Petits%20Cochons&oldid=11839749",
+    "title": "Allais, À se tordre — Les Petits Cochons",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839749",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cb14c531f090d778370e6726",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb14c531f090d778370e6726/text_witness",
+      "excerpt_sha256": "32a3f1a67883d83a355cdd4b1b6e664198e2c2c27dc5c4881d4c6d8f8e07cf6f"
+    }
+  ]
+}

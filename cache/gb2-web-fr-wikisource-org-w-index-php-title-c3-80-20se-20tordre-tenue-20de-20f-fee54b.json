@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-tenue-20de-20f-fee54b",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Tenue%20de%20fantaisie&oldid=11839823",
+    "title": "Allais, À se tordre — Tenue de fantaisie",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839823",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b9e822734c087716e0fd90ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9e822734c087716e0fd90ee/text_witness",
+      "excerpt_sha256": "a06fda1ce972bb0cbb2a66b58b0189bb4b33d68b06ec1f1db90daa79c93b8d7e"
+    }
+  ]
+}

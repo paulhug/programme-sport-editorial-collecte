@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-un-20philosoph-5d3eb2",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Un%20philosophe&oldid=11839445",
+    "title": "Allais, À se tordre — Un philosophe",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839445",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-80c0e6d44b154bbc94f0a86b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80c0e6d44b154bbc94f0a86b/text_witness",
+      "excerpt_sha256": "f5ff887a8541dd30899a40c9f008c417c43a605c23f23986253fda119df0acaa"
+    }
+  ]
+}

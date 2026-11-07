@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-une-20inventio-7c56ae",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Une%20invention&oldid=11839876",
+    "title": "Allais, À se tordre — Une invention",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839876",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-63c2ad4d275025973ae93c32",
+      "excerpt_pointer": "data/candidates.jsonl#w2-63c2ad4d275025973ae93c32/text_witness",
+      "excerpt_sha256": "63afcdd54d5ce55ab6e4d63425945c7fc78df06fa6f3bcf5ded90bea85be1ba5"
+    }
+  ]
+}

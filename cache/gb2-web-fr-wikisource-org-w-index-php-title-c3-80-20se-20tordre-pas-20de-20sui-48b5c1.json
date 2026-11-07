@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-pas-20de-20sui-48b5c1",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Pas%20de%20suite%20dans%20les%20id%C3%A9es&oldid=11839710",
+    "title": "Allais, À se tordre — Pas de suite dans les idées",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839710",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b99c1006db954626abc7f623",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b99c1006db954626abc7f623/text_witness",
+      "excerpt_sha256": "ab858bdd9610dd00b517e124b6bbaa147be0797491d35474cb92f2c457097e64"
+    }
+  ]
+}

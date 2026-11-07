@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-boisflambard-o-127370",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Boisflambard&oldid=11839712",
+    "title": "Allais, À se tordre — Boisflambard",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839712",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-753f83b4b386c48e7a613e60",
+      "excerpt_pointer": "data/candidates.jsonl#w2-753f83b4b386c48e7a613e60/text_witness",
+      "excerpt_sha256": "4c976fbf11284bd84f5a57e2740611f441d3eb80d21154c17f7304d3fc8657df"
+    }
+  ]
+}

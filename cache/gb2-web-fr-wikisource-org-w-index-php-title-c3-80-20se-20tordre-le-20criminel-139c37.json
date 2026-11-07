@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-le-20criminel-139c37",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Le%20Criminel%20pr%C3%A9cautionneux&oldid=11839762",
+    "title": "Allais, À se tordre — Le Criminel précautionneux",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839762",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dd40b235759c3db5ec350033",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd40b235759c3db5ec350033/text_witness",
+      "excerpt_sha256": "5553254f5cdc84d2e70c6b1ca1af5ee61ada92cb9d07710412dd2fbe6641d7a4"
+    }
+  ]
+}

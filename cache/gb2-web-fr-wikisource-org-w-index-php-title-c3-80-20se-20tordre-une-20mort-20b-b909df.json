@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-une-20mort-20b-b909df",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Une%20mort%20bizarre&oldid=11839832",
+    "title": "Allais, À se tordre — Une mort bizarre",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839832",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-27479e2ea4d5849b411eaf9d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-27479e2ea4d5849b411eaf9d/text_witness",
+      "excerpt_sha256": "ceef8a2f3a3c3f7b8d735e27379bde26b0cd939acf9ff2f029dd33341be8d690"
+    }
+  ]
+}

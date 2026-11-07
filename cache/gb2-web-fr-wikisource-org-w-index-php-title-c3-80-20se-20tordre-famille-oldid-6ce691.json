@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-famille-oldid-6ce691",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Famille&oldid=11839880",
+    "title": "Allais, À se tordre — Famille",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:45:00Z",
+    "revision": "oldid 11839880",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9144"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7f3317f8939a2c8014f9cde2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7f3317f8939a2c8014f9cde2/text_witness",
+      "excerpt_sha256": "ef36de55cf01939f0156d4eec25636b4934cc0dea58a8b91ecec9f0f04d5c42e"
+    }
+  ]
+}
