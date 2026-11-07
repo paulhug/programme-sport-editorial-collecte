@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-a4-96-e7-89-a-9e9dfd",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%A4%96%E7%89%A9&oldid=11117714",
+    "title": "莊子 — 外物",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:00:00Z",
+    "revision": "oldid 11117714",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6d27dfc9400463da812253f2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6d27dfc9400463da812253f2/text_witness",
+      "excerpt_sha256": "7b29d6510091eb144076a908e289c7a91257878ebb7f668b7778fac7bd96e622"
+    }
+  ]
+}

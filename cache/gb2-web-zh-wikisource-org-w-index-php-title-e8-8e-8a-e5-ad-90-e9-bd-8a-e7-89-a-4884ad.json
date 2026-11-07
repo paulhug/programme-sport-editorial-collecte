@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-bd-8a-e7-89-a-4884ad",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%BD%8A%E7%89%A9%E8%AB%96&oldid=11117685",
+    "title": "莊子 — 齊物論",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:00:00Z",
+    "revision": "oldid 11117685",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-98f6957d3e47752a66e6918f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98f6957d3e47752a66e6918f/text_witness",
+      "excerpt_sha256": "20c712c2228ef5b91e020ba7953f4aa99bdc6b881dc73aa83c9bddc175ef1b6f"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-a6-ac-e8-b9-8-4ed47f",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%A6%AC%E8%B9%84&oldid=11117692",
+    "title": "莊子 — 馬蹄",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:00:00Z",
+    "revision": "oldid 11117692",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-31258f640951624782ab9c84",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31258f640951624782ab9c84/text_witness",
+      "excerpt_sha256": "fa9c069096e7704aaee02f8bb9bceff57e4c49cd24be7bad42a72e003e2d53f0"
+    }
+  ]
+}

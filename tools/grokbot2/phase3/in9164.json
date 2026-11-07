@@ -1,0 +1,749 @@
+{
+ "lot": "9164",
+ "sources": [
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-a4-8a-e7-94-9-875004",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%A4%8A%E7%94%9F%E4%B8%BB&oldid=11117686",
+   "title": "莊子 — 養生主",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117686",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-be-90-e7-84-a-b6be28",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%BE%90%E7%84%A1%E9%AC%BC&oldid=11117712",
+   "title": "莊子 — 徐無鬼",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117712",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-a4-a9-e9-81-8-801267",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%A4%A9%E9%81%8B&oldid=11117700",
+   "title": "莊子 — 天運",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117700",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-b1-b1-e6-9c-a-af4bd9",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%B1%B1%E6%9C%A8&oldid=11117707",
+   "title": "莊子 — 山木",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117707",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-a4-96-e7-89-a-9e9dfd",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%A4%96%E7%89%A9&oldid=11117714",
+   "title": "莊子 — 外物",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117714",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-94-b0-e5-ad-9-36b3a2",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E7%94%B0%E5%AD%90%E6%96%B9&oldid=11117709",
+   "title": "莊子 — 田子方",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117709",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-a7-8b-e6-b0-b-d078ab",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E7%A7%8B%E6%B0%B4&oldid=11117703",
+   "title": "莊子 — 秋水",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117703",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-a4-a9-e9-81-9-1cd0c1",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%A4%A9%E9%81%93&oldid=11117699",
+   "title": "莊子 — 天道",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117699",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-a6-ac-e8-b9-8-4ed47f",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%A6%AC%E8%B9%84&oldid=11117692",
+   "title": "莊子 — 馬蹄",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117692",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-bd-8a-e7-89-a-4884ad",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%BD%8A%E7%89%A9%E8%AB%96&oldid=11117685",
+   "title": "莊子 — 齊物論",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117685",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e4-ba-ba-e9-96-9-002fb4",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E4%BA%BA%E9%96%93%E4%B8%96&oldid=11117687",
+   "title": "莊子 — 人間世",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117687",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-9f-a5-e5-8c-9-bc6433",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E7%9F%A5%E5%8C%97%E9%81%8A&oldid=11117710",
+   "title": "莊子 — 知北遊",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117710",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-ae-93-e7-8e-8-87b893",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E8%AE%93%E7%8E%8B&oldid=11117716",
+   "title": "莊子 — 讓王",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117716",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-81-94-e7-94-9-7795ea",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%81%94%E7%94%9F&oldid=11117705",
+   "title": "莊子 — 達生",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:00:00Z",
+   "revision": "oldid 11117705",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-a4-8a-e7-94-9-875004",
+   "locator": "莊子/養生主 | 澤雉十步一啄，百步一飲，",
+   "text_witness": "澤雉十步一啄，百步一飲，不蘄畜乎樊中，神雖王，不善也。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Le faisan des marais picore à dix pas et boit à cent pas ; il ne demande pas à vivre en cage. Même roi en esprit, il n’y est pas bien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·養生主",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 養生主 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 養生主, zh.wikisource oldid 11117686.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-be-90-e7-84-a-b6be28",
+   "locator": "莊子/徐無鬼 | 匠石運斤成風，聽而斲之，",
+   "text_witness": "匠石運斤成風，聽而斲之，盡堊而鼻不傷，郢人立不失容。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Le charpentier Shi faisait tournoyer sa hache en vent, et enlevait le plâtre sans blesser le nez. L’homme de Ying restait impassible.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·徐無鬼",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 徐無鬼 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 徐無鬼, zh.wikisource oldid 11117712.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-a4-a9-e9-81-8-801267",
+   "locator": "莊子/天運 | 今取猨狙而衣以周公之服，",
+   "text_witness": "今取猨狙而衣以周公之服，彼必齕齧挽裂，盡去而後慊。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Si l’on habille un singe des robes du duc de Zhou, il les mordra et les déchirera, et ne sera content qu’une fois nu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·天運",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 天運 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 天運, zh.wikisource oldid 11117700.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-b1-b1-e6-9c-a-af4bd9",
+   "locator": "莊子/山木 | 昔吾聞之大成之人曰：『自",
+   "text_witness": "昔吾聞之大成之人曰：『自伐者无功，功成者墮，名成者虧。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "J’ai entendu dire aux hommes accomplis : qui se vante n’a pas de mérite ; le mérite accompli tombe ; le nom accompli se perd.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·山木",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 山木 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 山木, zh.wikisource oldid 11117707.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-a4-96-e7-89-a-9e9dfd",
+   "locator": "莊子/外物 | 人親莫不欲其子之孝，而孝",
+   "text_witness": "人親莫不欲其子之孝，而孝未必愛，故孝己憂而曾參悲。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Tout parent veut la piété de son fils, et la piété n’est pas forcément l’amour. Aussi Xiaoji s’inquiéta et Zengzi fut triste.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·外物",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 外物 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 外物, zh.wikisource oldid 11117714.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-94-b0-e5-ad-9-36b3a2",
+   "locator": "莊子/田子方 | 君子有其道者未必爲其服也",
+   "text_witness": "君子有其道者未必爲其服也，爲其服者未必知其道也。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Qui a la voie n’en porte pas forcément l’habit, et qui porte l’habit n’en connaît pas forcément la voie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·田子方",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 田子方 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 田子方, zh.wikisource oldid 11117709.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-a7-8b-e6-b0-b-d078ab",
+   "locator": "莊子/秋水 | 夫不爲頃久推移，不以多少",
+   "text_witness": "夫不爲頃久推移，不以多少進退者，此亦東海之大樂也。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Ne pas se déplacer selon le bref ou le long, ne pas avancer ou reculer selon le peu ou le beaucoup : c’est aussi la grande joie de la mer de l’Est.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·秋水",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 秋水 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 秋水, zh.wikisource oldid 11117703.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-a4-a9-e9-81-9-1cd0c1",
+   "locator": "莊子/天道 | 上必无爲而用天下，下必有",
+   "text_witness": "上必无爲而用天下，下必有爲爲天下用，此不易之道也。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "En haut, il faut ne pas agir et user du monde ; en bas, il faut agir pour servir le monde. C’est une voie qui ne change pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·天道",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 天道 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 天道, zh.wikisource oldid 11117699.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-a6-ac-e8-b9-8-4ed47f",
+   "locator": "莊子/馬蹄 | 彼民有常性，織而衣，耕而",
+   "text_witness": "彼民有常性，織而衣，耕而食，是謂同德；一而不黨，命曰天放。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Le peuple a une nature constante : tisser pour se vêtir, labourer pour manger. Cela s’appelle la vertu commune. Être un et sans parti, cela s’appelle le laisser-aller du ciel.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·馬蹄",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 馬蹄 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 馬蹄, zh.wikisource oldid 11117692.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 23, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-bd-8a-e7-89-a-4884ad",
+   "locator": "莊子/齊物論 | 注焉而不滿，酌焉而不竭，",
+   "text_witness": "注焉而不滿，酌焉而不竭，而不知其所由來，此之謂葆光。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "On y verse sans qu’il se remplisse, on y puise sans qu’il s’épuise, et l’on ne sait d’où cela vient. Cela s’appelle la lumière gardée.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·齊物論",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 齊物論 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 齊物論, zh.wikisource oldid 11117685.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e4-ba-ba-e9-96-9-002fb4",
+   "locator": "莊子/人間世 | 凡事亦然，始乎諒，常卒乎",
+   "text_witness": "凡事亦然，始乎諒，常卒乎鄙；其作始也簡，其將畢也必巨。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Toute chose est ainsi : elle commence dans la confiance et finit souvent dans la bassesse. Le début est simple ; la fin est forcément énorme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·人間世",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 人間世 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 人間世, zh.wikisource oldid 11117687.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-9f-a5-e5-8c-9-bc6433",
+   "locator": "莊子/知北遊 | 光曜曰：「至矣，其孰能至",
+   "text_witness": "光曜曰：「至矣，其孰能至此乎？予能有无矣，而未能无无也。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Guangyao dit : c’est le sommet, qui peut y arriver ? Je peux avoir le rien, et je ne peux pas encore n’avoir pas le rien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·知北遊",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 知北遊 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 知北遊, zh.wikisource oldid 11117710.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-ae-93-e7-8e-8-87b893",
+   "locator": "莊子/讓王 | 由此觀之，帝王之功，聖人",
+   "text_witness": "由此觀之，帝王之功，聖人之餘事也，非所以完身養生也。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "À voir cela, l’œuvre des rois est le reste des affaires du sage, et non ce par quoi l’on achève le corps et nourrit la vie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·讓王",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 讓王 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 讓王, zh.wikisource oldid 11117716.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-81-94-e7-94-9-7795ea",
+   "locator": "莊子/達生 | 復讎者不折鏌、干，雖有忮",
+   "text_witness": "復讎者不折鏌、干，雖有忮心者，不怨飄瓦，是以天下平均。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Qui se venge ne brise pas l’épée Mo ni le bouclier. Même l’homme envieux n’en veut pas à une tuile que le vent a jetée. Ainsi le monde est égal.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·達生",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 達生 ». Chinois classique, phrase continue dans le HTML.",
+   "reference": "莊子, 達生, zh.wikisource oldid 11117705.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle du Zhuangzi. La page du chapitre ne signe pas un manuscrit.",
+    "Caractères utiles (hors ponctuation) : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

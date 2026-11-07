@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-be-90-e7-84-a-b6be28",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%BE%90%E7%84%A1%E9%AC%BC&oldid=11117712",
+    "title": "莊子 — 徐無鬼",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:00:00Z",
+    "revision": "oldid 11117712",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c3c913c9f7263f1f6a665c2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c3c913c9f7263f1f6a665c2d/text_witness",
+      "excerpt_sha256": "2d1e37cdc2ed6bc6db0fe6c2dab96ad2272874ef8a0d9e290a9ce9a575e41551"
+    }
+  ]
+}

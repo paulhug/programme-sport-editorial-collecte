@@ -1,5 +1,5 @@
 {
- "next_lot": 9164,
+ "next_lot": 9165,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9163",
+  "lot": "9164",
   "ready": 14,
-  "sha": "5dd5bfca6286977e62db939587e93763970875c1",
-  "parent": "4c9623dba3cdaadf6dbfa229bb221c62f2cf6ea9",
+  "sha": null,
+  "parent": "e98eaf1b0e3cddd812c7e2242cb2d2cab9006bf7",
   "works": [
-   "Grimm's Goblins"
+   "莊子"
   ],
   "langs": [
-   "en"
+   "zh"
   ],
-  "words": 179
+  "words": 14
  },
  "leads": [
   "fr:L’Éducation sentimentale",

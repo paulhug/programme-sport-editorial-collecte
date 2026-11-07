@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-81-94-e7-94-9-7795ea",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%81%94%E7%94%9F&oldid=11117705",
+    "title": "莊子 — 達生",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:00:00Z",
+    "revision": "oldid 11117705",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource, oldid figé. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9164"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f5066d9db1324a62c79a92cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f5066d9db1324a62c79a92cb/text_witness",
+      "excerpt_sha256": "619225f607416213b941e7e14ced63bf412dd190596a78d3c9525b0835da66cd"
+    }
+  ]
+}
