@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9088**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `7e426f4e63267227a53f3ce5d792360604904f2c`
 - Parent avant le lot : `3e3834d8b3428982dfdcd7468d13148819328ae8`
 - Phrases prêtes dans le fichier d'entrée : 25 ; langues : fr ; mots témoins : 287
 - Œuvres du lot : Pensées
@@ -251,6 +251,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Prochain : autre langue que le français et l’anglais déjà couverts ici. Gracián n’offre qu’une douzaine d’URL. Lichtenberg et Goethe Maximen ne sont pas en sous-pages. Outil : `tools/grokbot2/phase3/maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
