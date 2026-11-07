@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-three-20men-20in-20a-20boat-20-281-c73424",
+    "url": "https://en.wikisource.org/w/index.php?title=Three%20Men%20in%20a%20Boat%20%281889%29/Chapter%2014&oldid=12218659",
+    "title": "Jerome, Three Men in a Boat — Chapter 14",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:50:00Z",
+    "revision": "oldid 12218659",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais de l’édition 1889 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9139"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-859556fa9c6f0bdd492bb4ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-859556fa9c6f0bdd492bb4ef/text_witness",
+      "excerpt_sha256": "ed0b4d8524c564ed607e856fa2bebc85ca2fce16ee394d5f33dd30a783e0c365"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-three-20men-20in-20a-20boat-20-281-fb11d2",
+    "url": "https://en.wikisource.org/w/index.php?title=Three%20Men%20in%20a%20Boat%20%281889%29/Chapter%207&oldid=12218670",
+    "title": "Jerome, Three Men in a Boat — Chapter 7",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:50:00Z",
+    "revision": "oldid 12218670",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais de l’édition 1889 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9139"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0b7d42209018c31e0644a5e0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b7d42209018c31e0644a5e0/text_witness",
+      "excerpt_sha256": "a63630d3e8cd7e0dfa958fc9546a55fd11c8a7966f2cc8294f270e1a9c908cb5"
+    }
+  ]
+}

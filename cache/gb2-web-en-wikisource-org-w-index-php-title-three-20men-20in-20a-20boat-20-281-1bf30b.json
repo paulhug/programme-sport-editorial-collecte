@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-three-20men-20in-20a-20boat-20-281-1bf30b",
+    "url": "https://en.wikisource.org/w/index.php?title=Three%20Men%20in%20a%20Boat%20%281889%29/Chapter%201&oldid=12218654",
+    "title": "Jerome, Three Men in a Boat — Chapter 1",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:50:00Z",
+    "revision": "oldid 12218654",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais de l’édition 1889 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9139"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c55ea775d0cc1fcfc125ad65",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c55ea775d0cc1fcfc125ad65/text_witness",
+      "excerpt_sha256": "1f38650d18b9ece5bb248cd4a40a25db283d20567ed2b390979a9c27c683ef83"
+    }
+  ]
+}

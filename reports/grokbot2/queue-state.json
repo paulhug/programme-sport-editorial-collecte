@@ -1,5 +1,5 @@
 {
- "next_lot": 9139,
+ "next_lot": 9140,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9138",
+  "lot": "9139",
   "ready": 14,
-  "sha": "93972abd305eac1d54cbed0f61b6455b8f64073f",
-  "parent": "4a37d74661a3d7754052d62c8f72d482ad8c1f4d",
+  "sha": null,
+  "parent": "bcc7d783ee076028c2c5b3dd579d84b498dc4ddc",
   "works": [
-   "À se tordre"
+   "Three Men in a Boat"
   ],
   "langs": [
-   "fr"
+   "en"
   ],
-  "words": 156
+  "words": 147
  },
  "leads": [
   "fr:L’Éducation sentimentale",

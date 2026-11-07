@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-three-20men-20in-20a-20boat-20-281-d1966a",
+    "url": "https://en.wikisource.org/w/index.php?title=Three%20Men%20in%20a%20Boat%20%281889%29/Chapter%2012&oldid=12218657",
+    "title": "Jerome, Three Men in a Boat — Chapter 12",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:50:00Z",
+    "revision": "oldid 12218657",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais de l’édition 1889 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9139"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67cc55ddaec9c82d07699044",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67cc55ddaec9c82d07699044/text_witness",
+      "excerpt_sha256": "3a570d3948554dc9c8c87427bd4b8f2a2d30b78892b42cd43fa61a6a33932c1d"
+    }
+  ]
+}
