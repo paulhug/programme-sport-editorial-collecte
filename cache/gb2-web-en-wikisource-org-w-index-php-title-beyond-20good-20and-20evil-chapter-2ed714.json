@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-beyond-20good-20and-20evil-chapter-2ed714",
+    "url": "https://en.wikisource.org/w/index.php?title=Beyond%20Good%20and%20Evil/Chapter%20I&oldid=16297719",
+    "title": "Friedrich Nietzsche, Beyond Good and Evil — Beyond Good and Evil/Chapter I",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:46:55Z",
+    "revision": "oldid 16297719",
+    "rights": "Friedrich Nietzsche, mort en 1900 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9095"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33c20de83d28d1f9d9295fca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33c20de83d28d1f9d9295fca/text_witness",
+      "excerpt_sha256": "314965df9246b1e6a769929db593c2176f1f6250453c3c71c8bbee9d923aeff7"
+    },
+    {
+      "candidate_id": "w2-4ccf5387e59ae97c54985dca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ccf5387e59ae97c54985dca/text_witness",
+      "excerpt_sha256": "c9db41b9d1d06bddb71d2a201e9e48c31cc2f576b4bef7c02a5adb17f66d13c0"
+    }
+  ]
+}

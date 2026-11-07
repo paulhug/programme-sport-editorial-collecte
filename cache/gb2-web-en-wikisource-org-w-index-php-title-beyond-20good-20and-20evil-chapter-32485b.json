@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-beyond-20good-20and-20evil-chapter-32485b",
+    "url": "https://en.wikisource.org/w/index.php?title=Beyond%20Good%20and%20Evil/Chapter%20VII&oldid=16305436",
+    "title": "Friedrich Nietzsche, Beyond Good and Evil — Beyond Good and Evil/Chapter VII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:46:55Z",
+    "revision": "oldid 16305436",
+    "rights": "Friedrich Nietzsche, mort en 1900 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9095"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bc1f8d3203343791d711b4ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bc1f8d3203343791d711b4ed/text_witness",
+      "excerpt_sha256": "798a4b8983dd9e1cfd2b378b86363db4741d075a541c8c78a963de4a32081dd3"
+    },
+    {
+      "candidate_id": "w2-505f785555b66e95b237c208",
+      "excerpt_pointer": "data/candidates.jsonl#w2-505f785555b66e95b237c208/text_witness",
+      "excerpt_sha256": "77eb25122daf3bd3c62446b73a53dc76f990461369caca4dc3233b945354ecdc"
+    }
+  ]
+}

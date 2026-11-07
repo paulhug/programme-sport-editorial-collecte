@@ -1,5 +1,5 @@
 {
- "next_lot": 9095,
+ "next_lot": 9096,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -137,7 +137,8 @@
   "Essais/Livre II/Chapitre 9",
   "Essais/Livre II/Chapitre 18",
   "Essais/Livre II/Chapitre 25",
-  "Essais/Livre II/Chapitre 29"
+  "Essais/Livre II/Chapitre 29",
+  "Beyond Good and Evil/Chapter VI"
  ],
  "dup_skipped": [
   "Dictionnaire philosophique/Garnier (1878)/Égalité",
@@ -212,17 +213,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9094",
-  "ready": 24,
-  "sha": "a2392071169648745a733aaaae3f039399863bf6",
-  "parent": "902d2f8e5c9d0f7537cf264806339bdbc16c6a58",
+  "lot": "9095",
+  "ready": 13,
+  "sha": null,
+  "parent": "6a3dd02a435cca391c89da23c6a62b3c0639cbf4",
   "works": [
-   "Essais"
+   "Beyond Good and Evil"
   ],
   "langs": [
-   "fr"
+   "en"
   ],
-  "words": 286
+  "words": 159
  },
  "leads": [
   "fr:L’Éducation sentimentale",

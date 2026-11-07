@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-beyond-20good-20and-20evil-chapter-2f8078",
+    "url": "https://en.wikisource.org/w/index.php?title=Beyond%20Good%20and%20Evil/Chapter%20II&oldid=16298327",
+    "title": "Friedrich Nietzsche, Beyond Good and Evil — Beyond Good and Evil/Chapter II",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:46:55Z",
+    "revision": "oldid 16298327",
+    "rights": "Friedrich Nietzsche, mort en 1900 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9095"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8114b75f2ae2f9a4539df2b5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8114b75f2ae2f9a4539df2b5/text_witness",
+      "excerpt_sha256": "6e72e1e48a9145612ceebdac41a3c846224abe3ea76c1dda3faa686d1ca7ada9"
+    },
+    {
+      "candidate_id": "w2-0aa12c83523ef5322ee93a47",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0aa12c83523ef5322ee93a47/text_witness",
+      "excerpt_sha256": "1ffb16a84fe471166cf8553adc5f27ddc14399b8fbbdef7cb4900950be63c201"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-beyond-20good-20and-20evil-chapter-9cdd27",
+    "url": "https://en.wikisource.org/w/index.php?title=Beyond%20Good%20and%20Evil/Chapter%20V&oldid=16298514",
+    "title": "Friedrich Nietzsche, Beyond Good and Evil — Beyond Good and Evil/Chapter V",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:46:55Z",
+    "revision": "oldid 16298514",
+    "rights": "Friedrich Nietzsche, mort en 1900 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9095"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-19290dd32178a63d433a1453",
+      "excerpt_pointer": "data/candidates.jsonl#w2-19290dd32178a63d433a1453/text_witness",
+      "excerpt_sha256": "45ba064c4bc7512a55edb70a48cb9196af515b0fdda5a5feb32d8c8d0764e905"
+    },
+    {
+      "candidate_id": "w2-0d7cf91f9f6a8213171a4a1f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d7cf91f9f6a8213171a4a1f/text_witness",
+      "excerpt_sha256": "7e6b7ec082a4f584fe6cc1400dc0554622b28efb59eb29042a89359a47a6bbab"
+    }
+  ]
+}
