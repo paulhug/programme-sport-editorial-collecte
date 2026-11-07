@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-050f0c",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%201/Chapter%206&oldid=14266563",
+    "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 6",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:53:52Z",
+    "revision": "oldid 14266563",
+    "rights": "Épictète, mort vers 135 : domaine public. Les Entretiens sont la mise par écrit d’Arrien. Témoin ouvert : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9099"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fa4091be1f8328e3a8b2da82",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fa4091be1f8328e3a8b2da82/text_witness",
+      "excerpt_sha256": "a1b708395e047e8638348af10f691f3d9a8c8e07626dc0a5e4332264318dbb33"
+    },
+    {
+      "candidate_id": "w2-eb52542b53e11c6ec4ef426c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eb52542b53e11c6ec4ef426c/text_witness",
+      "excerpt_sha256": "3700082890d805903ab2ab7d147ddfc869dad07218ed64ccec8b1f173abe9bf4"
+    }
+  ]
+}

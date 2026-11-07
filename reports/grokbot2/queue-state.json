@@ -1,5 +1,5 @@
 {
- "next_lot": 9099,
+ "next_lot": 9100,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -139,7 +139,20 @@
   "Essais/Livre II/Chapitre 25",
   "Essais/Livre II/Chapitre 29",
   "Beyond Good and Evil/Chapter VI",
-  "The Thoughts of the Emperor Marcus Aurelius Antoninus/Book I"
+  "The Thoughts of the Emperor Marcus Aurelius Antoninus/Book I",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 3",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 8",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 13",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 14",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 21",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 23",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 2",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 5",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 7",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 10",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 15",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 16",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 1/Chapter 24"
  ],
  "dup_skipped": [
   "Dictionnaire philosophique/Garnier (1878)/Égalité",
@@ -214,20 +227,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9098",
-  "ready": 17,
-  "sha": "91430c85beb56443aa2d9bb2c9a09720025b2615",
-  "parent": "410e51750b358a5e51ff102fbc372e20c48714ba",
+  "lot": "9099",
+  "ready": 16,
+  "sha": null,
+  "parent": "5b17b303f7b26533458f691c57cfc0df1028df7b",
   "works": [
-   "The Importance of Being Earnest",
-   "Lady Windermere's Fan",
-   "An Ideal Husband",
-   "A Woman of No Importance"
+   "Discourses"
   ],
   "langs": [
    "en"
   ],
-  "words": 169
+  "words": 197
  },
  "leads": [
   "fr:L’Éducation sentimentale",

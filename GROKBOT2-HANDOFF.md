@@ -229,16 +229,16 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9098**
-- SHA de ce lot : `91430c85beb56443aa2d9bb2c9a09720025b2615`
-- Parent avant le lot : `410e51750b358a5e51ff102fbc372e20c48714ba`
-- Phrases prêtes dans le fichier d'entrée : 17 ; langues : en ; mots témoins : 169
-- Œuvres du lot : The Importance of Being Earnest, Lady Windermere's Fan, An Ideal Husband, A Woman of No Importance
-- Prochain lot : **9099**
+- Dernier lot publié : **9099**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `5b17b303f7b26533458f691c57cfc0df1028df7b`
+- Phrases prêtes dans le fichier d'entrée : 16 ; langues : en ; mots témoins : 197
+- Œuvres du lot : Discourses
+- Prochain lot : **9100**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
-- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 138
+- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 151
 - Prochaines pistes : fr:L’Éducation sentimentale; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; fr:Germinal; fr:L’Assommoir; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
@@ -253,6 +253,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
