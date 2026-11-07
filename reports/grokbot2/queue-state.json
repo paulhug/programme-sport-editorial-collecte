@@ -1,5 +1,5 @@
 {
- "next_lot": 9140,
+ "next_lot": 9141,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9139",
+  "lot": "9140",
   "ready": 14,
-  "sha": "eb5c65139a549bc01a2bc65a0f7fa2cff7fff8d1",
-  "parent": "bcc7d783ee076028c2c5b3dd579d84b498dc4ddc",
+  "sha": null,
+  "parent": "b38b3aab05dab034dfc1533499205513cbb1bad3",
   "works": [
-   "Three Men in a Boat"
+   "The Innocents Abroad"
   ],
   "langs": [
    "en"
   ],
-  "words": 147
+  "words": 157
  },
  "leads": [
   "fr:L’Éducation sentimentale",

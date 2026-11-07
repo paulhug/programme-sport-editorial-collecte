@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-60ca77",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2022&oldid=13354892",
+    "title": "Twain, The Innocents Abroad — Chapter 22",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:00:00Z",
+    "revision": "oldid 13354892",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5c9846c29d1119462a58ece5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c9846c29d1119462a58ece5/text_witness",
+      "excerpt_sha256": "0719d2519a84a8d0dfb38b63d77fb76288f12849f6a037439128cb89a04bbce0"
+    }
+  ]
+}

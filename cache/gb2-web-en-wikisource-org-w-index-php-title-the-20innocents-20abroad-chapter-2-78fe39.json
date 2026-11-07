@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-78fe39",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2012&oldid=13347631",
+    "title": "Twain, The Innocents Abroad — Chapter 12",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:00:00Z",
+    "revision": "oldid 13347631",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a149b400a3dc744419e33f05",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a149b400a3dc744419e33f05/text_witness",
+      "excerpt_sha256": "53ef93a294d9165f77362ead2144f0e327921c6ac57774e189f582023d2b8f6e"
+    }
+  ]
+}

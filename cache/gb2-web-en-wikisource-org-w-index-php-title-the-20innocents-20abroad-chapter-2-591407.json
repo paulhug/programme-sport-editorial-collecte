@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-591407",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%207&oldid=13347626",
+    "title": "Twain, The Innocents Abroad — Chapter 7",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:00:00Z",
+    "revision": "oldid 13347626",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-16335edd3f7c6c9e3e3c1638",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16335edd3f7c6c9e3e3c1638/text_witness",
+      "excerpt_sha256": "59e8298b1e07e503ea5edaa97123f552a0eabbeedb8647177329d17bf5e0f511"
+    }
+  ]
+}

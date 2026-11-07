@@ -1,0 +1,763 @@
+{
+ "lot": "9140",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-0ac752",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%204&oldid=13347623",
+   "title": "Twain, The Innocents Abroad — Chapter 4",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347623",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-fda60d",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%205&oldid=13347624",
+   "title": "Twain, The Innocents Abroad — Chapter 5",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347624",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-de6652",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%206&oldid=13347625",
+   "title": "Twain, The Innocents Abroad — Chapter 6",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347625",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-591407",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%207&oldid=13347626",
+   "title": "Twain, The Innocents Abroad — Chapter 7",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347626",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-ac9380",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%209&oldid=13347628",
+   "title": "Twain, The Innocents Abroad — Chapter 9",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347628",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-3a3eeb",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2010&oldid=13347629",
+   "title": "Twain, The Innocents Abroad — Chapter 10",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347629",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-80eccd",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2011&oldid=13347630",
+   "title": "Twain, The Innocents Abroad — Chapter 11",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347630",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-78fe39",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2012&oldid=13347631",
+   "title": "Twain, The Innocents Abroad — Chapter 12",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347631",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-7a43f7",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2015&oldid=13347634",
+   "title": "Twain, The Innocents Abroad — Chapter 15",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347634",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-f99442",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2017&oldid=13347636",
+   "title": "Twain, The Innocents Abroad — Chapter 17",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13347636",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-c1f775",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2019&oldid=13351384",
+   "title": "Twain, The Innocents Abroad — Chapter 19",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13351384",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-6611e1",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2020&oldid=13351811",
+   "title": "Twain, The Innocents Abroad — Chapter 20",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13351811",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-b7ad0e",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2021&oldid=13353225",
+   "title": "Twain, The Innocents Abroad — Chapter 21",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13353225",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-60ca77",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2022&oldid=13354892",
+   "title": "Twain, The Innocents Abroad — Chapter 22",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:00:00Z",
+   "revision": "oldid 13354892",
+   "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-0ac752",
+   "locator": "The Innocents Abroad, ch. 4 | The like of that picture was",
+   "text_witness": "The like of that picture was never seen in a ship before.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "On n’avait jamais vu pareil tableau sur un navire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 4.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 4, en.wikisource oldid 13347623.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-fda60d",
+   "locator": "The Innocents Abroad, ch. 5 | It was as if every soul had ",
+   "text_witness": "It was as if every soul had been ​stricken dumb.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "C’était comme si chaque âme avait été frappée de mutisme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 5.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 5, en.wikisource oldid 13347624.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-de6652",
+   "locator": "The Innocents Abroad, ch. 6 | Blucher could do nothing at ",
+   "text_witness": "Blucher could do nothing at all with his donkey.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Blucher ne pouvait absolument rien faire de son âne.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 6.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 6, en.wikisource oldid 13347625.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-591407",
+   "locator": "The Innocents Abroad, ch. 7 | She came speeding over the s",
+   "text_witness": "She came speeding over the sea like a great bird.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Elle arrivait sur la mer, rapide comme un grand oiseau.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 7.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 7, en.wikisource oldid 13347626.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-ac9380",
+   "locator": "The Innocents Abroad, ch. 9 | They have literally nothing ",
+   "text_witness": "They have literally nothing whatever to talk about.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Ils n’ont littéralement rien de quoi parler.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 9.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 9, en.wikisource oldid 13347628.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-3a3eeb",
+   "locator": "The Innocents Abroad, ch. 10 | Dan don’t never stand any ch",
+   "text_witness": "Dan don’t never stand any chance in an argument with me.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Dan n’a jamais la moindre chance dans une discussion avec moi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 10.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 10, en.wikisource oldid 13347629.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-80eccd",
+   "locator": "The Innocents Abroad, ch. 11 | With the one, time flew some",
+   "text_witness": "With the one, time flew sometimes; with the other, never—it crawled always.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Avec l’un, le temps volait parfois ; avec l’autre, jamais — il rampait toujours.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 11.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 11, en.wikisource oldid 13347630.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-78fe39",
+   "locator": "The Innocents Abroad, ch. 12 | We love to hear them prate a",
+   "text_witness": "We love to hear them prate and drivel and lie.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nous aimons les entendre bavarder, radoter et mentir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 12.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 12, en.wikisource oldid 13347631.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-7a43f7",
+   "locator": "The Innocents Abroad, ch. 15 | Heloise entered a convent an",
+   "text_witness": "Heloise entered a convent and gave good-bye to the world and its pleasures for all time.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Héloïse entra au couvent et dit adieu au monde et à ses plaisirs pour toujours.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 15.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 15, en.wikisource oldid 13347634.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-f99442",
+   "locator": "The Innocents Abroad, ch. 17 | At least the angels in pictu",
+   "text_witness": "At least the angels in pictures are not—they wear nothing but wings.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Du moins les anges des tableaux ne le sont pas — ils ne portent que des ailes.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 17.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 17, en.wikisource oldid 13347636.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-c1f775",
+   "locator": "The Innocents Abroad, ch. 19 | These are the people that ma",
+   "text_witness": "These are the people that make life a burthen to the tourist.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Ce sont ces gens-là qui font de la vie un fardeau pour le touriste.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 19.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 19, en.wikisource oldid 13351384.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-6611e1",
+   "locator": "The Innocents Abroad, ch. 20 | We had left the cholera far ",
+   "text_witness": "We had left the cholera far behind us all the time.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nous avions laissé le choléra loin derrière nous tout le temps.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 20.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 20, en.wikisource oldid 13351811.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-b7ad0e",
+   "locator": "The Innocents Abroad, ch. 21 | At least I never saw a man w",
+   "text_witness": "At least I never saw a man who was more sociable on a short acquaintance.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Du moins je n’ai jamais vu d’homme plus sociable sur une courte connaissance.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 21.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 21, en.wikisource oldid 13353225.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-60ca77",
+   "locator": "The Innocents Abroad, ch. 22 | However, that has nothing to",
+   "text_witness": "However, that has nothing to do with my legend.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Toutefois, cela n’a rien à voir avec ma légende.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Mark Twain",
+   "character": null,
+   "work": {
+    "title": "The Innocents Abroad",
+    "year": null,
+    "medium": "récit de voyage"
+   },
+   "context_fr": "Chapitre 22.",
+   "reference": "Mark Twain, The Innocents Abroad, chapitre 22, en.wikisource oldid 13354892.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Mark Twain » : le nom (Twain ou Clemens) est sur la page ouverte.",
+    "Année non lue chapitre par chapitre : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "HUMOUR",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

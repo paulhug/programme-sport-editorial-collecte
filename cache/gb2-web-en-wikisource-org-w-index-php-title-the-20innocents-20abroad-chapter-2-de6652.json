@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-de6652",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%206&oldid=13347625",
+    "title": "Twain, The Innocents Abroad — Chapter 6",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:00:00Z",
+    "revision": "oldid 13347625",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-28ddd3365ffcb28530207e0c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28ddd3365ffcb28530207e0c/text_witness",
+      "excerpt_sha256": "235f27dca1a0de62b9f7a6b683d0d7d1fd30f9d894ed27f8eae2131efd005953"
+    }
+  ]
+}

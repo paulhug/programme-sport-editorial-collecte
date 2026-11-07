@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-b7ad0e",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2021&oldid=13353225",
+    "title": "Twain, The Innocents Abroad — Chapter 21",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:00:00Z",
+    "revision": "oldid 13353225",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a904e61cfce56d99b631e63c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a904e61cfce56d99b631e63c/text_witness",
+      "excerpt_sha256": "57cc7a3cf4edc63a60ac164b79ee241edc66db27004f0774cf939aaf9706202d"
+    }
+  ]
+}

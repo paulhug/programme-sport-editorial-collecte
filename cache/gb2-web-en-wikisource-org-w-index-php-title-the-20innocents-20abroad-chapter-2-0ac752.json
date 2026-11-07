@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-0ac752",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%204&oldid=13347623",
+    "title": "Twain, The Innocents Abroad — Chapter 4",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:00:00Z",
+    "revision": "oldid 13347623",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e8c64ca9c3a3c97fd3561f6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e8c64ca9c3a3c97fd3561f6b/text_witness",
+      "excerpt_sha256": "3c3ea3b22133d83d2057a287e65c853debcc77973fb6f39d8d8b765d14f0b428"
+    }
+  ]
+}

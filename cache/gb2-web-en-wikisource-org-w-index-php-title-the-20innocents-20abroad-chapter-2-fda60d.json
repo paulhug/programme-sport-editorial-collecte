@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-fda60d",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%205&oldid=13347624",
+    "title": "Twain, The Innocents Abroad — Chapter 5",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:00:00Z",
+    "revision": "oldid 13347624",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9140"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ab01a568f04af9796d409b6a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab01a568f04af9796d409b6a/text_witness",
+      "excerpt_sha256": "d2dba0717bef58e726c325c592267cfd4b855742d248e870d8151acd47ce6873"
+    }
+  ]
+}
