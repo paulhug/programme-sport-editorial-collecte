@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20della-aee997",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20della%20Moda%20e%20della%20Morte&oldid=3736110",
+    "title": "Leopardi, Operette morali — Dialogo della Moda e della Morte",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:50:00Z",
+    "revision": "oldid 3736110",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9157"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9da28c082ebe838b9068e1ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9da28c082ebe838b9068e1ff/text_witness",
+      "excerpt_sha256": "58c904803942e83d7965cd458013eb32962a5e8496d41b34f9c45378b155d22a"
+    }
+  ]
+}

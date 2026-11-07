@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20d-27er-a7e141",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20d%27Ercole%20e%20di%20Atlante&oldid=3736109",
+    "title": "Leopardi, Operette morali — Dialogo d'Ercole e di Atlante",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:50:00Z",
+    "revision": "oldid 3736109",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9157"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-661f9ec2d3b2486fb8d8bc4c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-661f9ec2d3b2486fb8d8bc4c/text_witness",
+      "excerpt_sha256": "78541deae3df3a79e832a4e657b007be091be9377f7413be83cc229f5c00ed6c"
+    }
+  ]
+}

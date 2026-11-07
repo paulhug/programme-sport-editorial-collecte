@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-detti-20memorabi-2d5a46",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Detti%20memorabili%20di%20Filippo%20Ottonieri/Capitolo%20settimo&oldid=3736105",
+    "title": "Leopardi, Operette morali — Detti memorabili di Filippo Ottonieri/Ca",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:50:00Z",
+    "revision": "oldid 3736105",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9157"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f19c8e0b0fe666f0b3039faf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f19c8e0b0fe666f0b3039faf/text_witness",
+      "excerpt_sha256": "6ae2ad9ba84c7e69ca9dcbe30e49e8d713cdc84b11127e96fdf29844e5245a53"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20di-20f-46b1b8",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20di%20Federico%20Ruysch%20e%20delle%20sue%20mummie&oldid=3736115",
+    "title": "Leopardi, Operette morali — Dialogo di Federico Ruysch e delle sue m",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:50:00Z",
+    "revision": "oldid 3736115",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9157"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4b5ca3908ecdf434f86ef50a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4b5ca3908ecdf434f86ef50a/text_witness",
+      "excerpt_sha256": "313ad58a75a58bf7051d79ba08d2359f9072f7750f007742adfe9e6d896e5d7d"
+    }
+  ]
+}

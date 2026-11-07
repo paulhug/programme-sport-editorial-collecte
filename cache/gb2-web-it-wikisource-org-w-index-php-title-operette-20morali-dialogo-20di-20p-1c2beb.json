@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20di-20p-1c2beb",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20di%20Plotino%20e%20di%20Porfirio&oldid=3736117",
+    "title": "Leopardi, Operette morali — Dialogo di Plotino e di Porfirio",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:50:00Z",
+    "revision": "oldid 3736117",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9157"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-72d4f0b050e28be0020f648a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-72d4f0b050e28be0020f648a/text_witness",
+      "excerpt_sha256": "8ed14f2dbc77a28374710f120f832407231f20f1d61ab44c1b09720a970e6457"
+    }
+  ]
+}

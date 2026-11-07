@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-cantico-20del-20-814b50",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Cantico%20del%20gallo%20silvestre&oldid=3736098",
+    "title": "Leopardi, Operette morali — Cantico del gallo silvestre",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:50:00Z",
+    "revision": "oldid 3736098",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9157"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7de0484284938661d71ec319",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7de0484284938661d71ec319/text_witness",
+      "excerpt_sha256": "09380ad3408b228c1164739b057554a0ce9669ca6320fb04ddbdc1320348e8d8"
+    }
+  ]
+}

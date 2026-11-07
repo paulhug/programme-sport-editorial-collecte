@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-detti-20memorabi-922a1d",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Detti%20memorabili%20di%20Filippo%20Ottonieri/Capitolo%20primo&oldid=3736100",
+    "title": "Leopardi, Operette morali — Detti memorabili di Filippo Ottonieri/Ca",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:50:00Z",
+    "revision": "oldid 3736100",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9157"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0ad117cfb101171baef60a1e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ad117cfb101171baef60a1e/text_witness",
+      "excerpt_sha256": "248d4131400e720d8919fc39f9e129f36a824a2998c5d38f49e2cec04880f2ec"
+    }
+  ]
+}

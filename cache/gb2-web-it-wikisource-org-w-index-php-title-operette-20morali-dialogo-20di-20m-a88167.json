@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20di-20m-a88167",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20di%20Malambruno%20e%20di%20Farfarello&oldid=3736116",
+    "title": "Leopardi, Operette morali — Dialogo di Malambruno e di Farfarello",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:50:00Z",
+    "revision": "oldid 3736116",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9157"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-25928489f2bcbd889cc9b4e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25928489f2bcbd889cc9b4e8/text_witness",
+      "excerpt_sha256": "0ce787c48db1e0818a69b4ee36db2f8ba2c791174bdcf1f69da61ef5666cd842"
+    }
+  ]
+}

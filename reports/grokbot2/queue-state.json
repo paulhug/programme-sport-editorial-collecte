@@ -1,5 +1,5 @@
 {
- "next_lot": 9157,
+ "next_lot": 9158,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9156",
-  "ready": 12,
-  "sha": "b753891572f71d2372ae2261be2b7753f25eb786",
-  "parent": "b37b1de461a9eed0260eeeb223b02e00426879b1",
+  "lot": "9157",
+  "ready": 14,
+  "sha": null,
+  "parent": "2f5ce1980bf61e2cb5271882699c7edbf273d329",
   "works": [
-   "Rimas"
+   "Operette morali"
   ],
   "langs": [
-   "es"
+   "it"
   ],
-  "words": 113
+  "words": 190
  },
  "leads": [
   "fr:L’Éducation sentimentale",

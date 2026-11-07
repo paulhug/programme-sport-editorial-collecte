@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-comparazione-20d-6d27be",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Comparazione%20delle%20sentenze%20di%20Bruto%20Minore%20e%20di%20Teofrasto%20vicini%20a%20morte&oldid=3736099",
+    "title": "Leopardi, Operette morali — Comparazione delle sentenze di Bruto Min",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:50:00Z",
+    "revision": "oldid 3736099",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9157"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a24933e54c44ab91223816a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a24933e54c44ab91223816a1/text_witness",
+      "excerpt_sha256": "f8d19b15b81b8366ed643baf67f6e4eb5afa31a5b16c4f2a67e5dac57ce6a43f"
+    }
+  ]
+}
