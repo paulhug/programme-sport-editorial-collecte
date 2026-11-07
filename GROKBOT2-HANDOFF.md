@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9153**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `10344fba0bb7f8e9951445ce48c205d56dd370ad`
 - Parent avant le lot : `b4ab56b653f23e16154ce9d336ae0cb995f8dcd1`
 - Phrases prêtes dans le fichier d'entrée : 12 ; langues : ja ; mots témoins : 12
 - Œuvres du lot : 夏目漱石
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9146–9153 : Aozora Akutagawa 14 `76ed919` ; Leopardi Pensieri 11 `0fd8d09` ; Courteline 14 `371ab7f` ; Bécquer 14 `e8e2a36` ; Tchekhov 10 `e20163c` ; Miller Center 12 `3977606` ; Miyazawa 10 `f6c1381` ; Sōseki suite, SHA du lot 9153. Renard Journal, Kafka, Rilke, Machado : pas de découpage propre. Intertitres muets non ouverts. Prochain lot 9154.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
