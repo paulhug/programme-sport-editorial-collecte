@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9122**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `acd6164714ba8057ae6e7a009ba28b866ea42df7`
 - Parent avant le lot : `ae98034eced5e5fd21695cfe285dbbb11da04bcd`
 - Phrases prêtes dans le fichier d'entrée : 12 ; langues : fr ; mots témoins : 145
 - Œuvres du lot : Candide
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9114–9121 : Moby 82-135 14 `5dfe088` ; Fortunata 14 `3564b3f` ; Eyre suite 13 `8904ba3` ; Austen suite 12 `097ec04` ; Promessi suite 12 `3ff819f` ; Dostoïevski I-II `ac4957b`, III-IV `7815ed5`, V-VI `081442a`, 12 chacun. Le nom est dans le titre de page, pas dans le corps. Épilogue sans phrase courte. Prochain lot 9122.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
