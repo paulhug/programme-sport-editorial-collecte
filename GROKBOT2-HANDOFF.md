@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9111**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `bbfac8a3a2682840cb081a84d76592de2db7c172`
 - Parent avant le lot : `c6c1e2ed16267215ace22bf486a79740b5881951`
 - Phrases prêtes dans le fichier d'entrée : 13 ; langues : en ; mots témoins : 143
 - Œuvres du lot : Moby-Dick
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9102–9107 : Épictète IV 13 `2c5f6d6` ; Cid + Encheiridion `1b1e1e0` (deux vers du Cid déjà officiels) ; Emerson First 19 `ca7027a`, Conduct 14 `3044eca`, Second 13 `004d6cb` ; Phèdre Didot 12 `efcf344`. Encheiridion = une page. Dhammapada, Tao (Legge), Proverbes/Ecclésiaste, Walden : pas de chapitres séparés. Prochain lot 9108.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
