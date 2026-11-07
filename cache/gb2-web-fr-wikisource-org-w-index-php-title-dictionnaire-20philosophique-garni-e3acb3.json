@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-e3acb3",
+    "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Vertu&oldid=3505801",
+    "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Vertu",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:30:01Z",
+    "revision": "oldid 3505801",
+    "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8d0db1ee97e38ad4ceb16423",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d0db1ee97e38ad4ceb16423/text_witness",
+      "excerpt_sha256": "8ae4ea204e7e078d7f8c82e66dc47e171f7ecd584ac8aca11b680a82e350b8ac"
+    }
+  ]
+}

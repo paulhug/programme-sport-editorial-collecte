@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-a63ac4",
+    "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Miracles&oldid=3166629",
+    "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Miracles",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:30:01Z",
+    "revision": "oldid 3166629",
+    "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b4a60ccbe310ba38d7ed51a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b4a60ccbe310ba38d7ed51a4/text_witness",
+      "excerpt_sha256": "4f4989af79c500c597c5ed95f031184d09fca9086e3de464fc96998eb9b4af2a"
+    }
+  ]
+}

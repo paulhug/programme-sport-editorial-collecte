@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-dde58a",
+    "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Tyran&oldid=11047916",
+    "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Tyran",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:30:01Z",
+    "revision": "oldid 11047916",
+    "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cc013201d0d8f5b44a3e7f78",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc013201d0d8f5b44a3e7f78/text_witness",
+      "excerpt_sha256": "cb31b1555fbd679c86cbfed401ad80df529547f4dca0c86240bb9df35d64739b"
+    }
+  ]
+}

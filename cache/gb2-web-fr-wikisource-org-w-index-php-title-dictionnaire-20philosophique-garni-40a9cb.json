@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-40a9cb",
+    "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Superstition&oldid=3453408",
+    "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Superstition",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:30:01Z",
+    "revision": "oldid 3453408",
+    "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6a93757b157dc988f60eaef2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a93757b157dc988f60eaef2/text_witness",
+      "excerpt_sha256": "f55a3835e8ce36067cb9f6a7531a63c35a0fc4a4d9dbd0922c4783031c9e904b"
+    }
+  ]
+}

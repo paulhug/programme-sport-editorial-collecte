@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-a86499",
+    "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/V%C3%A9rit%C3%A9&oldid=3503666",
+    "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Vérité",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:30:01Z",
+    "revision": "oldid 3503666",
+    "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e9f11e569be8803a3cf47ba",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e9f11e569be8803a3cf47ba/text_witness",
+      "excerpt_sha256": "ebccc7cd44aedef4b6ca5f4b37d56a2b8d371a5297076077f75ae75377b2c5fb"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-c696d0",
+    "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Bien%20souverain%20bien&oldid=2919355",
+    "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Bien souverain bien",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:30:01Z",
+    "revision": "oldid 2919355",
+    "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1c8a43e5b521203a67aff68b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c8a43e5b521203a67aff68b/text_witness",
+      "excerpt_sha256": "37b8dd63e837b5441c488089f3cf815d021626e01f3c04e7dce1668c551b96ce"
+    }
+  ]
+}

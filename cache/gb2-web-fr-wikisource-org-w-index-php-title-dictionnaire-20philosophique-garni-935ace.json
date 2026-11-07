@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-935ace",
+    "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Foi%20ou%20foy&oldid=2919669",
+    "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Foi ou foy",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:30:01Z",
+    "revision": "oldid 2919669",
+    "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e4c30796099724c1b7c9b794",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e4c30796099724c1b7c9b794/text_witness",
+      "excerpt_sha256": "f4d83207360f7dabc94c6bf3c8dfe8d1aba3227f77978cca29c6a7ff15438d70"
+    }
+  ]
+}

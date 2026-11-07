@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-d14652",
+    "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Bien%20tout%20est%20bien&oldid=2919357",
+    "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Bien tout est bien",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:30:01Z",
+    "revision": "oldid 2919357",
+    "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b5a76e522a384537b8730b13",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b5a76e522a384537b8730b13/text_witness",
+      "excerpt_sha256": "c9bb7ceeed573d9781cd4b5a7ef0552a9a84e0615c1150360a1c21ad10bfda83"
+    }
+  ]
+}

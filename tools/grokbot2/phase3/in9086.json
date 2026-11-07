@@ -1,0 +1,2225 @@
+{
+ "lot": "9086",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-2b80d7",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Amiti%C3%A9&oldid=15549947",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Amitié",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 15549947",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-efb5cc",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Amour&oldid=15551534",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Amour",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 15551534",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-220b67",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Amour%20de%20Dieu&oldid=15557333",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Amour de Dieu",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 15557333",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-72043d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Ath%C3%A9e&oldid=2919281",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Athée",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919281",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-c696d0",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Bien%20souverain%20bien&oldid=2919355",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Bien souverain bien",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919355",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-d14652",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Bien%20tout%20est%20bien&oldid=2919357",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Bien tout est bien",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919357",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-f27f9c",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Caract%C3%A8re&oldid=15255257",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Caractère",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 15255257",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-86f544",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Conscience&oldid=2919461",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Conscience",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919461",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-f0f375",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Critique&oldid=2919493",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Critique",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919493",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-b95221",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Destin&oldid=2919527",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Destin",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919527",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-240145",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Dieu%20dieux&oldid=2919531",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Dieu dieux",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919531",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-28cd4f",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Dogmes&oldid=2919545",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Dogmes",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919545",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-6dbe54",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/%C3%89galit%C3%A9&oldid=2919909",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Égalité",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919909",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-5e77c8",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Enfer&oldid=2919583",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Enfer",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919583",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-560691",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Enthousiasme&oldid=2919589",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Enthousiasme",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919589",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-c6698d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Fanatisme&oldid=5455604",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Fanatisme",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 5455604",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-935ace",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Foi%20ou%20foy&oldid=2919669",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Foi ou foy",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919669",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-56c111",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Folie&oldid=15400059",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Folie",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 15400059",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-7ffba4",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Fraude&oldid=2919693",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Fraude",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919693",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-3ed04f",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Guerre&oldid=2919741",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Guerre",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919741",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-cf0806",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Histoire&oldid=2919771",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Histoire",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919771",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-ce27ca",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Id%C3%A9e&oldid=2919795",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Idée",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919795",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-80cba0",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Ignorance&oldid=2919799",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Ignorance",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919799",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-69fbd7",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Libert%C3%A9%20de%20penser&oldid=2973321",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Liberté de penser",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2973321",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-518319",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Lois&oldid=3004548",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Lois",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3004548",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-5b6f63",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Luxe&oldid=3036793",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Luxe",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3036793",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-a63ac4",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Miracles&oldid=3166629",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Miracles",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3166629",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-591a78",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/M%C3%A9chant&oldid=3102443",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Méchant",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3102443",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-ab4661",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Passions&oldid=3254339",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Passions",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3254339",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-be450a",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Patrie&oldid=3264782",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Patrie",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3264782",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-ed3219",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Philosophe&oldid=3270228",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Philosophe",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3270228",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-b65174",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Pr%C3%A9jug%C3%A9s&oldid=3307279",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Préjugés",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3307279",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-ed463d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Secte&oldid=3433256",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Secte",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3433256",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-40a9cb",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Superstition&oldid=3453408",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Superstition",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3453408",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-99b425",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Th%C3%A9iste&oldid=3485782",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Théiste",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3485782",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-e83eba",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Tol%C3%A9rance&oldid=3493922",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Tolérance",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3493922",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-dde58a",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Tyran&oldid=11047916",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Tyran",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 11047916",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-8f7089",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Tyrannie&oldid=11038700",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Tyrannie",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 11038700",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-e3acb3",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Vertu&oldid=3505801",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Vertu",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3505801",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-a86499",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/V%C3%A9rit%C3%A9&oldid=3503666",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Vérité",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 3503666",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-f3cb8d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/%C3%89tats%2C%20gouvernements&oldid=2919931",
+   "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/États, gouvernements",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:30:01Z",
+   "revision": "oldid 2919931",
+   "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-2b80d7",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | On sait que l’amitié ne se commande pas plus que l",
+   "text_witness": "On sait que l’amitié ne se commande pas plus que l’amour et l’estime.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Amitié » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Amitié », fr.wikisource oldid 15549947.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 15549947, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 15549947).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-efb5cc",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Il y a tant de sortes d’amour qu’on ne sait à qui ",
+   "text_witness": "Il y a tant de sortes d’amour qu’on ne sait à qui s’adresser pour le définir.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Amour » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Amour », fr.wikisource oldid 15551534.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 15551534, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 15551534).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-220b67",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Nous ne pouvons comparer les choses divines aux te",
+   "text_witness": "Nous ne pouvons comparer les choses divines aux terrestres, l’amour de Dieu à un autre amour.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Amour de Dieu » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Amour de Dieu », fr.wikisource oldid 15557333.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 15557333, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 15557333).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-72043d",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | La vertu du ciel n’est ici que la vertu de la natu",
+   "text_witness": "La vertu du ciel n’est ici que la vertu de la nature.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Athée » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Athée », fr.wikisource oldid 2919281.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919281, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919281).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-c696d0",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Le bonheur est une idée abstraite composée de quel",
+   "text_witness": "Le bonheur est une idée abstraite composée de quelques sensations de plaisir.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Bien souverain bien » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Bien souverain bien », fr.wikisource oldid 2919355.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919355, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919355).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-d14652",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Si nous étions insensibles, il n’y aurait rien à d",
+   "text_witness": "Si nous étions insensibles, il n’y aurait rien à dire à cette physique.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Bien tout est bien » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Bien tout est bien », fr.wikisource oldid 2919357.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919357, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919357).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-f27f9c",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | S’il en dépendait, il n’y a personne qui ne fût pa",
+   "text_witness": "S’il en dépendait, il n’y a personne qui ne fût parfait.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Caractère » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Caractère », fr.wikisource oldid 15255257.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 15255257, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2 ; mention Validé (contributeur Wikisource, pas un contrôle indépendant). Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 15255257).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-86f544",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | L’homme n’est né avec aucun principe, mais avec la",
+   "text_witness": "L’homme n’est né avec aucun principe, mais avec la faculté de les recevoir tous.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Conscience » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Conscience », fr.wikisource oldid 2919461.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919461, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919461).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-f0f375",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | C’est aussi l’excuse de tous les malfaiteurs dont ",
+   "text_witness": "C’est aussi l’excuse de tous les malfaiteurs dont on fait justice.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Critique » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Critique », fr.wikisource oldid 2919493.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919493, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919493).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-b95221",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | La prudence est le dieu qu’on doit seul implorer.",
+   "text_witness": "La prudence est le dieu qu’on doit seul implorer.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Destin » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Destin », fr.wikisource oldid 2919527.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919527, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919527).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-240145",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Dieu et la matière existent par la nature des chos",
+   "text_witness": "Dieu et la matière existent par la nature des choses.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Dieu dieux » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Dieu dieux », fr.wikisource oldid 2919531.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919531, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919531).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-28cd4f",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | On sait que toute croyance enseignée par l’Église ",
+   "text_witness": "On sait que toute croyance enseignée par l’Église est un dogme qu’il faut embrasser.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Dogmes » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Dogmes », fr.wikisource oldid 2919545.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919545, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919545).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-6dbe54",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | La nation qui se servira le mieux du fer subjuguer",
+   "text_witness": "La nation qui se servira le mieux du fer subjuguera toujours celle qui aura plus d’or et moins de courage.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Égalité » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Égalité », fr.wikisource oldid 2919909.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919909, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919909).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-5e77c8",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Prêchez-leur, si vous voulez, qu’il n’y a point d’",
+   "text_witness": "Prêchez-leur, si vous voulez, qu’il n’y a point d’enfer, et que l’âme est mortelle.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Enfer » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Enfer », fr.wikisource oldid 2919583.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919583, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919583).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "DARK",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-560691",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Celui qui dans l’ivresse voit les objets doubles e",
+   "text_witness": "Celui qui dans l’ivresse voit les objets doubles est alors privé de la raison.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Enthousiasme » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Enthousiasme », fr.wikisource oldid 2919589.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919589, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919589).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-c6698d",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | On entend aujourd’hui par fanatisme une folie reli",
+   "text_witness": "On entend aujourd’hui par fanatisme une folie religieuse, sombre et cruelle.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Fanatisme » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Fanatisme », fr.wikisource oldid 5455604.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 5455604, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 5455604).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-935ace",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Il est impossible que Dieu fasse ou croie les cont",
+   "text_witness": "Il est impossible que Dieu fasse ou croie les contradictoires.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Foi ou foy » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Foi ou foy », fr.wikisource oldid 2919669.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919669, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919669).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-56c111",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | En un mot, ou mon âme est folle par elle-même, ou ",
+   "text_witness": "En un mot, ou mon âme est folle par elle-même, ou je n’ai point d’âme.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Folie » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Folie », fr.wikisource oldid 15400059.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 15400059, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 15400059).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-7ffba4",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Pensez-vous qu’il suffise aux hommes de croire un ",
+   "text_witness": "Pensez-vous qu’il suffise aux hommes de croire un Dieu qui punit et qui récompense?",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Fraude » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Fraude », fr.wikisource oldid 2919693.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919693, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919693).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-3ed04f",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Chacun marche gaiement au crime sous la bannière d",
+   "text_witness": "Chacun marche gaiement au crime sous la bannière de son saint.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Guerre » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Guerre », fr.wikisource oldid 2919741.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919741, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919741).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-cf0806",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Le devoir d’un historien l’emportera-t-il sur un d",
+   "text_witness": "Le devoir d’un historien l’emportera-t-il sur un devoir plus grand?",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Histoire » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Histoire », fr.wikisource oldid 2919771.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919771, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919771).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-ce27ca",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | La nature agit toujours par les voies les plus cou",
+   "text_witness": "La nature agit toujours par les voies les plus courtes.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Idée » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Idée », fr.wikisource oldid 2919795.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919795, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919795).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-80cba0",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | D’où vient qu’aimant passionnément la vérité nous ",
+   "text_witness": "D’où vient qu’aimant passionnément la vérité nous nous sommes toujours livrés aux plus grossières impostures?",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Ignorance » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Ignorance », fr.wikisource oldid 2919799.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919799, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919799).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-69fbd7",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Si les portes de l’enfer prévalent jamais jusque-l",
+   "text_witness": "Si les portes de l’enfer prévalent jamais jusque-là, que deviendra le saint-office?",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Liberté de penser » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Liberté de penser », fr.wikisource oldid 2973321.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2973321, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2973321).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "IRONIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-518319",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Il n’y a point de roi comparable à un coq.",
+   "text_witness": "Il n’y a point de roi comparable à un coq.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Lois » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Lois », fr.wikisource oldid 3004548.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3004548, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3004548).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-5b6f63",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Il faut que les voleurs de grand chemin soient ver",
+   "text_witness": "Il faut que les voleurs de grand chemin soient vertueux et libres.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Luxe » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Luxe », fr.wikisource oldid 3036793.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3036793, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3036793).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-a63ac4",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | C’est, selon l’opinion vulgaire, ce qui n’était ja",
+   "text_witness": "C’est, selon l’opinion vulgaire, ce qui n’était jamais arrivé et ce qui n’arrivera jamais.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Miracles » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Miracles », fr.wikisource oldid 3166629.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3166629, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3166629).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "IRONIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-591a78",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Avez-vous été trompé, tous les hommes sont des par",
+   "text_witness": "Avez-vous été trompé, tous les hommes sont des parjures.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Méchant » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Méchant », fr.wikisource oldid 3102443.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3102443, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3102443).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-ab4661",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | De tous ceux qu’on a trépanés, il y en a toujours ",
+   "text_witness": "De tous ceux qu’on a trépanés, il y en a toujours plusieurs qui restent imbéciles.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Passions » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Passions », fr.wikisource oldid 3254339.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3254339, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3254339).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-be450a",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Plus cette patrie devient grande, moins on l’aime,",
+   "text_witness": "Plus cette patrie devient grande, moins on l’aime, car l’amour partagé s’affaiblit.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Patrie » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Patrie », fr.wikisource oldid 3264782.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3264782, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3264782).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-ed3219",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Exigera-t-on d’un médecin qu’il soit toujours de l",
+   "text_witness": "Exigera-t-on d’un médecin qu’il soit toujours de l’avis des charlatans?",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Philosophe » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Philosophe », fr.wikisource oldid 3270228.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3270228, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3270228).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-b65174",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Il y a des préjugés universels, nécessaires, et qu",
+   "text_witness": "Il y a des préjugés universels, nécessaires, et qui font la vertu même.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Préjugés » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Préjugés », fr.wikisource oldid 3307279.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3307279, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3307279).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-ed463d",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Si l’un ou l’autre avait démontré la vérité, il n’",
+   "text_witness": "Si l’un ou l’autre avait démontré la vérité, il n’y aurait plus de secte.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Secte » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Secte », fr.wikisource oldid 3433256.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3433256, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3433256).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-40a9cb",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Mais chaque secte prétend avoir la raison de son c",
+   "text_witness": "Mais chaque secte prétend avoir la raison de son côté.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Superstition » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Superstition », fr.wikisource oldid 3453408.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3453408, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3453408).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-99b425",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Faire le bien, voilà son culte ; être soumis à Die",
+   "text_witness": "Faire le bien, voilà son culte ; être soumis à Dieu, voilà sa doctrine.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Théiste » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Théiste », fr.wikisource oldid 3485782.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3485782, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3485782).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-e83eba",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Insensés, qui n’avez jamais pu rendre un culte pur",
+   "text_witness": "Insensés, qui n’avez jamais pu rendre un culte pur au Dieu qui vous a faits!",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Tolérance » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Tolérance », fr.wikisource oldid 3493922.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3493922, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3493922).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "IRONIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-dde58a",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Un bourgeois qui usurpe l’autorité suprême, qui, m",
+   "text_witness": "Un bourgeois qui usurpe l’autorité suprême, qui, malgré toutes les lois, supprime la chambre des pairs, est sans doute un tyran usurpateur.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Tyran » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Tyran », fr.wikisource oldid 11047916.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 11047916, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 11047916).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-8f7089",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Un despote a toujours quelques bons moments ; une ",
+   "text_witness": "Un despote a toujours quelques bons moments ; une assemblée de despotes n’en a jamais.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Tyrannie » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Tyrannie », fr.wikisource oldid 11038700.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 11038700, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 11038700).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-e3acb3",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Cet amour n’est rien s’il n’est agissant : la bien",
+   "text_witness": "Cet amour n’est rien s’il n’est agissant : la bienfaisance est donc la seule vraie vertu.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Vertu » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Vertu », fr.wikisource oldid 3505801.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3505801, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3505801).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-a86499",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | Ainsi le mot sagesse est pris souvent pour folie, ",
+   "text_witness": "Ainsi le mot sagesse est pris souvent pour folie, et esprit pour sottise.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": null,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « Vérité » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/Vérité », fr.wikisource oldid 3503666.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 3503666, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 3503666).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "FUNNY"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-f3cb8d",
+   "locator": "Voltaire, Dictionnaire philosophique — Dictionnaire philosop | À l’égard des dogmes, c’est autre chose : le clima",
+   "text_witness": "À l’égard des dogmes, c’est autre chose : le climat n’y fait rien.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Voltaire",
+   "character": null,
+   "work": {
+    "title": "Dictionnaire philosophique",
+    "year": 1764,
+    "medium": "dictionnaire"
+   },
+   "context_fr": "Article « États, gouvernements » du Dictionnaire philosophique. Phrase autonome, pas une réplique.",
+   "reference": "Voltaire, Dictionnaire philosophique, « Dictionnaire philosophique/Garnier (1878)/États, gouvernements », fr.wikisource oldid 2919931.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 2919931, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Voltaire » : le nom « Voltaire » est dans le HTML de cette page (oldid 2919931).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année 1764 lue sur la page ouverte."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "FRANCE",
+    "APHORISME"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

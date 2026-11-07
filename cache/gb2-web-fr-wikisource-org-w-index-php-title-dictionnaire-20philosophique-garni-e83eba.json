@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-dictionnaire-20philosophique-garni-e83eba",
+    "url": "https://fr.wikisource.org/w/index.php?title=Dictionnaire%20philosophique/Garnier%20%281878%29/Tol%C3%A9rance&oldid=3493922",
+    "title": "Voltaire, Dictionnaire philosophique — Dictionnaire philosophique/Garnier (1878)/Tolérance",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:30:01Z",
+    "revision": "oldid 3493922",
+    "rights": "Voltaire, mort en 1778 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9086"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f369d49a6e54f5acaf37a1d0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f369d49a6e54f5acaf37a1d0/text_witness",
+      "excerpt_sha256": "826246143abb50a69cae5fb08e45cf080ac47b8cd442ba6b9b264b98f192003b"
+    }
+  ]
+}

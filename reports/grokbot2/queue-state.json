@@ -1,5 +1,5 @@
 {
- "next_lot": 9086,
+ "next_lot": 9087,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -49,26 +49,56 @@
   "Le Rouge et le Noir/Chapitre LXVI",
   "Le Rouge et le Noir/Chapitre LXXII",
   "Le Rouge et le Noir/Chapitre VI",
-  "Le Rouge et le Noir/Chapitre XL"
+  "Le Rouge et le Noir/Chapitre XL",
+  "Dictionnaire philosophique/Garnier (1878)/Droit de la guerre",
+  "Dictionnaire philosophique/Garnier (1878)/Envie",
+  "Dictionnaire philosophique/Garnier (1878)/Esprit des lois",
+  "Dictionnaire philosophique/Garnier (1878)/Fausseté des vertus humaines",
+  "Dictionnaire philosophique/Garnier (1878)/Justice",
+  "Dictionnaire philosophique/Garnier (1878)/Liberté de conscience",
+  "Dictionnaire philosophique/Garnier (1878)/Oraison",
+  "Dictionnaire philosophique/Garnier (1878)/Question torture",
+  "Dictionnaire philosophique/Garnier (1878)/Raison",
+  "Dictionnaire philosophique/Garnier (1878)/Amour-propre",
+  "Dictionnaire philosophique/Garnier (1878)/Athéisme",
+  "Dictionnaire philosophique/Garnier (1878)/Autorité",
+  "Dictionnaire philosophique/Garnier (1878)/Chaîne des êtres créés",
+  "Dictionnaire philosophique/Garnier (1878)/Chaîne ou génération des événements",
+  "Dictionnaire philosophique/Garnier (1878)/Crimes ou délits",
+  "Dictionnaire philosophique/Garnier (1878)/Franc arbitre",
+  "Dictionnaire philosophique/Garnier (1878)/Gouvernement",
+  "Dictionnaire philosophique/Garnier (1878)/Intolérance",
+  "Dictionnaire philosophique/Garnier (1878)/Liberté",
+  "Dictionnaire philosophique/Garnier (1878)/Liberté d’imprimer",
+  "Dictionnaire philosophique/Garnier (1878)/Loi naturelle",
+  "Dictionnaire philosophique/Garnier (1878)/Morale",
+  "Dictionnaire philosophique/Garnier (1878)/Nature",
+  "Dictionnaire philosophique/Garnier (1878)/Politique",
+  "Dictionnaire philosophique/Garnier (1878)/Providence",
+  "Dictionnaire philosophique/Garnier (1878)/Religion",
+  "Dictionnaire philosophique/Garnier (1878)/Torture",
+  "Dictionnaire philosophique/Garnier (1878)/Âme"
  ],
- "dup_skipped": [],
+ "dup_skipped": [
+  "Dictionnaire philosophique/Garnier (1878)/Égalité"
+ ],
  "low_yield": [],
  "exhausted": [
   "Madame Bovary/",
   "Salammbô/"
  ],
  "last": {
-  "lot": "9085",
-  "ready": 25,
-  "sha": "33e0ba7c614c9dea9e26e727f6cf8a427a7ede91",
-  "parent": "d5af0c0e5edd15e941638b0a6028887a18ee1418",
+  "lot": "9086",
+  "ready": 41,
+  "sha": null,
+  "parent": "950e0506118229c314d83f234cf31f7cd0e527dc",
   "works": [
-   "Le Rouge et le Noir"
+   "Dictionnaire philosophique"
   ],
   "langs": [
    "fr"
   ],
-  "words": 370
+  "words": 534
  },
  "leads": [
   "fr:L’Éducation sentimentale",
