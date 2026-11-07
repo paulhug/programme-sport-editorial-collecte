@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-87-b3-e6-a8-8-200284",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E8%87%B3%E6%A8%82&oldid=11117704",
+    "title": "莊子 — 至樂",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T16:00:00Z",
+    "revision": "oldid 11117704",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5ae3d99b3959741dbdca1e0e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ae3d99b3959741dbdca1e0e/text_witness",
+      "excerpt_sha256": "f9d40a8b24c7e237c8aba937a93af64fab3b3f931e68260376e87f037a4767a4"
+    }
+  ]
+}

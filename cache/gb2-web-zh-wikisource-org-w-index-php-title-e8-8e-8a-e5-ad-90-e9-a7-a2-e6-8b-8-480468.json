@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-a7-a2-e6-8b-8-480468",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%A7%A2%E6%8B%87&oldid=11117691",
+    "title": "莊子 — 駢拇",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T16:00:00Z",
+    "revision": "oldid 11117691",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e73ad69e68dc0e315355e973",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e73ad69e68dc0e315355e973/text_witness",
+      "excerpt_sha256": "387aa54a2abb8e566eda94144e246b27c46a593f6f899b347bb34798b2fa6731"
+    }
+  ]
+}

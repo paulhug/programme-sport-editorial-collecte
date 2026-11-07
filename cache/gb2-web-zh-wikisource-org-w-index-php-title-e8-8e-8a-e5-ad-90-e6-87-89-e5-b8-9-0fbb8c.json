@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e6-87-89-e5-b8-9-0fbb8c",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E6%87%89%E5%B8%9D%E7%8E%8B&oldid=11117690",
+    "title": "莊子 — 應帝王",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T16:00:00Z",
+    "revision": "oldid 11117690",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d84c3ad57a4d344df38464f8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d84c3ad57a4d344df38464f8/text_witness",
+      "excerpt_sha256": "f6ddcbe647ee5ba6147c1706be564bcae64ce569d8f1d409aaf38d26575028e1"
+    }
+  ]
+}

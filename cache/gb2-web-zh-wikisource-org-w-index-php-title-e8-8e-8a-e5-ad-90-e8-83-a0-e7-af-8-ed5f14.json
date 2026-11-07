@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-83-a0-e7-af-8-ed5f14",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E8%83%A0%E7%AF%8B&oldid=11117696",
+    "title": "莊子 — 胠篋",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T16:00:00Z",
+    "revision": "oldid 11117696",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8f5aa55fe89d4df192abab2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8f5aa55fe89d4df192abab2d/text_witness",
+      "excerpt_sha256": "6819fbdc9ea1a4565f230caeaad93c48a1f4e725225b44efce576eb57dfbcbf5"
+    }
+  ]
+}

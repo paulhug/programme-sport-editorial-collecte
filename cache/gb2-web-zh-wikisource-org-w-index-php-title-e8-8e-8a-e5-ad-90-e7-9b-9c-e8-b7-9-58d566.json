@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-9b-9c-e8-b7-9-58d566",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E7%9B%9C%E8%B7%96&oldid=11117717",
+    "title": "莊子 — 盜跖",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T16:00:00Z",
+    "revision": "oldid 11117717",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-478142324921d16125e06c68",
+      "excerpt_pointer": "data/candidates.jsonl#w2-478142324921d16125e06c68/text_witness",
+      "excerpt_sha256": "9a6e7eac58c5e301a6801fa69bb4db59a7b8db792afb187e73fb8d6da96e3119"
+    }
+  ]
+}

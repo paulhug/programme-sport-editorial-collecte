@@ -1,0 +1,643 @@
+{
+ "lot": "9169",
+ "sources": [
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-9c-a8-e5-ae-a-ef4c6d",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%9C%A8%E5%AE%A5&oldid=11117697",
+   "title": "莊子 — 在宥",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117697",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-ba-9a-e6-a1-9-905ff6",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%BA%9A%E6%A1%91%E6%A5%9A&oldid=11117711",
+   "title": "莊子 — 庚桑楚",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117711",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e6-87-89-e5-b8-9-0fbb8c",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E6%87%89%E5%B8%9D%E7%8E%8B&oldid=11117690",
+   "title": "莊子 — 應帝王",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117690",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e6-bc-81-e7-88-b-cfabff",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E6%BC%81%E7%88%B6&oldid=11117719",
+   "title": "莊子 — 漁父",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117719",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-9b-9c-e8-b7-9-58d566",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E7%9B%9C%E8%B7%96&oldid=11117717",
+   "title": "莊子 — 盜跖",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117717",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-b9-95-e6-80-a-731518",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E7%B9%95%E6%80%A7&oldid=11117702",
+   "title": "莊子 — 繕性",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117702",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-83-a0-e7-af-8-ed5f14",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E8%83%A0%E7%AF%8B&oldid=11117696",
+   "title": "莊子 — 胠篋",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117696",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-87-b3-e6-a8-8-200284",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E8%87%B3%E6%A8%82&oldid=11117704",
+   "title": "莊子 — 至樂",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117704",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-aa-aa-e5-8a-8-31b7e8",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E8%AA%AA%E5%8A%8D&oldid=11117718",
+   "title": "莊子 — 說劍",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117718",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-80-8d-e9-81-9-de5f78",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%80%8D%E9%81%99%E9%81%8A&oldid=11122546",
+   "title": "莊子 — 逍遙遊",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11122546",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-a7-a2-e6-8b-8-480468",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%A7%A2%E6%8B%87&oldid=11117691",
+   "title": "莊子 — 駢拇",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117691",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  {
+   "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-a4-a7-e5-ae-9-ec1996",
+   "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%A4%A7%E5%AE%97%E5%B8%AB&oldid=11117689",
+   "title": "莊子 — 大宗師",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T16:00:00Z",
+   "revision": "oldid 11117689",
+   "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-9c-a8-e5-ae-a-ef4c6d",
+   "locator": "莊子/在宥 | 得吾道者，上爲皇而下",
+   "text_witness": "得吾道者，上爲皇而下爲王；失吾道者，上見光而下爲土。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Qui obtient ma voie est empereur en haut et roi en bas. Qui la perd voit la lumière en haut et devient terre en bas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·在宥",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 在宥 ».",
+   "reference": "莊子, 在宥, zh.wikisource oldid 11117697.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-ba-9a-e6-a1-9-905ff6",
+   "locator": "莊子/庚桑楚 | 其次以爲有物矣，將以",
+   "text_witness": "其次以爲有物矣，將以生爲喪也，以死爲反也，是以分已。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Ensuite on croit qu’il y a des choses. On prend la naissance pour une perte et la mort pour un retour. La division est déjà là.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·庚桑楚",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 庚桑楚 ».",
+   "reference": "莊子, 庚桑楚, zh.wikisource oldid 11117711.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e6-87-89-e5-b8-9-0fbb8c",
+   "locator": "莊子/應帝王 | 吾與之虛而委蛇，不知",
+   "text_witness": "吾與之虛而委蛇，不知其誰何，因以爲弟靡，因以爲波流。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Je vais avec lui, vide et souple, sans savoir qui il est. Ainsi on le prend pour un abandon, ainsi on le prend pour un courant.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·應帝王",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 應帝王 ».",
+   "reference": "莊子, 應帝王, zh.wikisource oldid 11117690.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e6-bc-81-e7-88-b-cfabff",
+   "locator": "莊子/漁父 | 同類相從，同聲相應，",
+   "text_witness": "同類相從，同聲相應，固天之理也。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Le semblable suit le semblable, la même voix répond à la même voix : c’est bien la raison du ciel.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·漁父",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 漁父 ».",
+   "reference": "莊子, 漁父, zh.wikisource oldid 11117719.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 13, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-9b-9c-e8-b7-9-58d566",
+   "locator": "莊子/盜跖 | 及其患至，求盡性竭財",
+   "text_witness": "及其患至，求盡性竭財，單以反一日之无故，而不可得也。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Quand le malheur arrive, on voudrait épuiser sa nature et ses biens pour retrouver un seul jour sans accident, et on ne le peut pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·盜跖",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 盜跖 ».",
+   "reference": "莊子, 盜跖, zh.wikisource oldid 11117717.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e7-b9-95-e6-80-a-731518",
+   "locator": "莊子/繕性 | 心與心識，知而不足以",
+   "text_witness": "心與心識，知而不足以定天下，然後附之以文，益之以博。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Les cœurs se connaissent entre eux. Le savoir ne suffit pas à fixer le monde. Alors on y ajoute les lettres, et encore l’érudition.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·繕性",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 繕性 ».",
+   "reference": "莊子, 繕性, zh.wikisource oldid 11117702.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-83-a0-e7-af-8-ed5f14",
+   "locator": "莊子/胠篋 | 擢亂六律，鑠絕竽瑟，",
+   "text_witness": "擢亂六律，鑠絕竽瑟，塞瞽曠之耳，而天下始人含其聰矣。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Brouille les six tons, brise les flûtes et les cithares, bouche les oreilles de l’aveugle Kuang, et alors chacun gardera son ouïe.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·胠篋",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 胠篋 ».",
+   "reference": "莊子, 胠篋, zh.wikisource oldid 11117696.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-87-b3-e6-a8-8-200284",
+   "locator": "莊子/至樂 | 彼必相與異，其好惡故",
+   "text_witness": "彼必相與異，其好惡故異也，故先聖不一其能，不同其事。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Ils diffèrent forcément les uns des autres, et leurs goûts diffèrent. Aussi les anciens sages n’unifiaient pas les talents ni les tâches.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·至樂",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 至樂 ».",
+   "reference": "莊子, 至樂, zh.wikisource oldid 11117704.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-aa-aa-e5-8a-8-31b7e8",
+   "locator": "莊子/說劍 | 臣之劒，十步一人，千",
+   "text_witness": "臣之劒，十步一人，千里不留行。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Mon épée : un homme tous les dix pas, et sur mille lis elle ne s’arrête pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·說劍",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 說劍 ».",
+   "reference": "莊子, 說劍, zh.wikisource oldid 11117718.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 12, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-80-8d-e9-81-9-de5f78",
+   "locator": "莊子/逍遙遊 | 惠子謂莊子曰：「魏王",
+   "text_witness": "惠子謂莊子曰：「魏王貽我大瓠之種，我樹之成，而實五石。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Huizi dit à Zhuangzi : le roi de Wei m’a donné une graine de grande calebasse. Je l’ai plantée, et le fruit faisait cinq boisseaux.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·逍遙遊",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 逍遙遊 ».",
+   "reference": "莊子, 逍遙遊, zh.wikisource oldid 11122546.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 22, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-a7-a2-e6-8b-8-480468",
+   "locator": "莊子/駢拇 | 多方乎仁義而用之者，",
+   "text_witness": "多方乎仁義而用之者，列於五藏哉，而非道德之正也。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Multiplier les usages de la bonté et de la justice, les ranger parmi les cinq viscères : ce n’est pas la droiture de la voie et de la vertu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·駢拇",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 駢拇 ».",
+   "reference": "莊子, 駢拇, zh.wikisource oldid 11117691.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 21, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-a4-a7-e5-ae-9-ec1996",
+   "locator": "莊子/大宗師 | 孟孫氏特覺，人哭亦哭",
+   "text_witness": "孟孫氏特覺，人哭亦哭，是自其所以乃，且也相與『吾之』耳矣。",
+   "witness_language": "zh",
+   "original_language": "zh",
+   "witness_is_original": true,
+   "translation_fr": "Mengsun était particulièrement éveillé. Les gens pleuraient, il pleurait aussi. C’est ainsi qu’il était, et ils se disaient « moi » ensemble.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "莊周",
+   "character": null,
+   "work": {
+    "title": "莊子·大宗師",
+    "year": null,
+    "medium": "texte classique"
+   },
+   "context_fr": "Chapitre « 大宗師 ».",
+   "reference": "莊子, 大宗師, zh.wikisource oldid 11117689.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : chinois classique Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « 莊周 » : attribution traditionnelle.",
+    "Caractères utiles : 23, sous le plafond de 50.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "LUCID",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

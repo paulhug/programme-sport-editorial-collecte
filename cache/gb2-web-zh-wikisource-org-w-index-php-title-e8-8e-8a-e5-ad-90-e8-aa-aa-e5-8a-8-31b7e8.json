@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e8-aa-aa-e5-8a-8-31b7e8",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E8%AA%AA%E5%8A%8D&oldid=11117718",
+    "title": "莊子 — 說劍",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T16:00:00Z",
+    "revision": "oldid 11117718",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-33b08c660ba46961601024cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-33b08c660ba46961601024cb/text_witness",
+      "excerpt_sha256": "d5e40de3c13d77e56c382e97be9a07a1d1622254d7bbdebedca199e0d6b08ea3"
+    }
+  ]
+}

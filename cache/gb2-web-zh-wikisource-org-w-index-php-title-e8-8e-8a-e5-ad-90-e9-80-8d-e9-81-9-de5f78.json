@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e9-80-8d-e9-81-9-de5f78",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E9%80%8D%E9%81%99%E9%81%8A&oldid=11122546",
+    "title": "莊子 — 逍遙遊",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T16:00:00Z",
+    "revision": "oldid 11122546",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c530d7ff07caacb593cfcf3b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c530d7ff07caacb593cfcf3b/text_witness",
+      "excerpt_sha256": "376fdd148d0672eef9c36243a01f931b2aea3646e3c5888d7edf6a388753eb22"
+    }
+  ]
+}

@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9168**
-- SHA de ce lot : `8d030fcad13f4aba73444b9d803e54fe1d1d2979`
-- Parent avant le lot : `73c9b195888b8f88b213c2b59c1bc36cf91e806d`
-- Phrases prêtes dans le fichier d'entrée : 10 ; langues : en ; mots témoins : 136
-- Œuvres du lot : Grimm's Goblins
-- Prochain lot : **9169**
+- Dernier lot publié : **9169**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `0cb70bdea5e6cea2fae856ed479767b8056cce3d`
+- Phrases prêtes dans le fichier d'entrée : 12 ; langues : zh ; mots témoins : 12
+- Œuvres du lot : 莊子
+- Prochain lot : **9170**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -253,9 +253,10 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
-- Session 9154–9161 : Gitanjali suite, Twain Innocents Abroad, Bécquer, Operette morali, Courteline pièces. Plafond de 50 caractères utiles pour le japonais, le chinois et les langues sans espaces : voir `reports/grokbot2/unspaced-char-budget.json`. Prochain lot 9162.
+- Session 9162–9169 : Machado Dom Casmurro et Brás Cubas, Grimm 1876, Zhuangzi (≤50 caractères), Eça Os Maias, Němcová Babička. Prochain lot 9170.
 - Langues sans espaces : 50 caractères utiles par page, cumulés, hors ponctuation et rubi. `ingest` refuse le dépassement. L’historique n’est pas réécrit. Sept pages déjà au-dessus sont listées dans `reports/grokbot2/unspaced-char-budget.json` pour décision de Claude. Les lots 9146, 9152 et 9153 restent sous le plafond (max 36, 40 et 36). Le lot 9082 dépasse par cumul de page : 草枕 68, 人間失格 57.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

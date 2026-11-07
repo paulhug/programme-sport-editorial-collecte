@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-9c-a8-e5-ae-a-ef4c6d",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%9C%A8%E5%AE%A5&oldid=11117697",
+    "title": "莊子 — 在宥",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T16:00:00Z",
+    "revision": "oldid 11117697",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9b136337ecac2d3b932957c7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b136337ecac2d3b932957c7/text_witness",
+      "excerpt_sha256": "63ce6218bc5b77b98f891ff1ad5d640c8ad74b416d9d84da6d5031c71bc7f940"
+    }
+  ]
+}

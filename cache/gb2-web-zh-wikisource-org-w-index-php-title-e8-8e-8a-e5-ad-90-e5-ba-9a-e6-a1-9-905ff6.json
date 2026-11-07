@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-zh-wikisource-org-w-index-php-title-e8-8e-8a-e5-ad-90-e5-ba-9a-e6-a1-9-905ff6",
+    "url": "https://zh.wikisource.org/w/index.php?title=%E8%8E%8A%E5%AD%90/%E5%BA%9A%E6%A1%91%E6%A5%9A&oldid=11117711",
+    "title": "莊子 — 庚桑楚",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T16:00:00Z",
+    "revision": "oldid 11117711",
+    "rights": "Texte classique attribué à 莊周, domaine public. Chinois lu sur zh.wikisource. Plafond de 50 caractères utiles respecté.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9169"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b14d2e628a0db24ededfe9fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b14d2e628a0db24ededfe9fa/text_witness",
+      "excerpt_sha256": "331bf49f7bdadcbe5a81034423fd8609a1146f144ba63e1759d498fc1ec84d2f"
+    }
+  ]
+}
