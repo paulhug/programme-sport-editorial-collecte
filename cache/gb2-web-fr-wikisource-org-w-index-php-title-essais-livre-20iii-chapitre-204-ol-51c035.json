@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-204-ol-51c035",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%204&oldid=1735504",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 4",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 1735504",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-58822b005b2c41d310ce9796",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58822b005b2c41d310ce9796/text_witness",
+      "excerpt_sha256": "2a33e4d1b8b7710e53cea0e11ac4781d24396ed13cdd7f3d1d88d6080982ab45"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-2010-o-f87343",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%2010&oldid=3559752",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 10",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 3559752",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-32b83d706871331b502789c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32b83d706871331b502789c9/text_witness",
+      "excerpt_sha256": "d059199503a886ec08ebf8ca841c3394bc708087837c0fc8b4104eaf2d639ce2"
+    },
+    {
+      "candidate_id": "w2-ba0fae75bf2951d87cd07225",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba0fae75bf2951d87cd07225/text_witness",
+      "excerpt_sha256": "5f55cdc709e5ff1640f420e9ba921f5477d8ad00debd1bc3635796b5fc81ddfb"
+    }
+  ]
+}

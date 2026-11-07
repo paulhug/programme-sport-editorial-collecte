@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-206-ol-3c4368",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%206&oldid=9203077",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 6",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 9203077",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5f9ab9dcb653d3444544c220",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f9ab9dcb653d3444544c220/text_witness",
+      "excerpt_sha256": "d88f68a575ca5a597e6373f097a43bbe63a353951942959c19070caed01f8023"
+    },
+    {
+      "candidate_id": "w2-a0d514e0fa79f019eb5616fd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a0d514e0fa79f019eb5616fd/text_witness",
+      "excerpt_sha256": "aa7968700dc91a0c4a51a395eb378637d364f197a58cf9cf808cb8b85eabebfd"
+    }
+  ]
+}

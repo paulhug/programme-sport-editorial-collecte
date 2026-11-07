@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-2011-o-adb756",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%2011&oldid=3559915",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 11",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 3559915",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6878bd057718c4f0dbe0f4f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6878bd057718c4f0dbe0f4f0/text_witness",
+      "excerpt_sha256": "d938b1f61d80cbf98337b5602c20bec9d287825daa67fddb4620b12fbb6a008d"
+    },
+    {
+      "candidate_id": "w2-bbca7b2632f4a6005e05617b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bbca7b2632f4a6005e05617b/text_witness",
+      "excerpt_sha256": "d2cdd86e4806a3ee17720f138ee526a31f72d1cf4890653cd450c18fa5577c2a"
+    }
+  ]
+}

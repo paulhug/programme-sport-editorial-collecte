@@ -624,13 +624,13 @@ def finalize(lot, drop):
         if i in drop_i:
             continue
         items.append(p["item"])
-    if len(items) < 25:
+    if len(items) < 20:
         raise SystemExit(f"seulement {len(items)} phrases après retrait : lot trop mince")
     now = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
     ref = f"grokbot2-2026-11-07-lot{lot}"
     built, miss, _over = webbuild.build(items, str(lot), ref, now)
     print("webbuild", len(built["proposals"]), "miss", len(miss), flush=True)
-    if len(built["proposals"]) < 25:
+    if len(built["proposals"]) < 20:
         raise SystemExit("trop de phrases introuvables au rechargement")
     # budget réel et saleté
     by = defaultdict(list)

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-205-ol-9b74be",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%205&oldid=1737618",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 5",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 1737618",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f3afc495cb3312afd238c708",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f3afc495cb3312afd238c708/text_witness",
+      "excerpt_sha256": "6a3b588ea609d671d0ca3dc864bacdfc1adf8ed7cf7c88cff7a5079070e63806"
+    },
+    {
+      "candidate_id": "w2-a8fa36eadb51f6d496cc54c3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8fa36eadb51f6d496cc54c3/text_witness",
+      "excerpt_sha256": "7ba41ce7029611339074757b1b64726d36f6b9cd1a648e1a41001131e362207e"
+    }
+  ]
+}

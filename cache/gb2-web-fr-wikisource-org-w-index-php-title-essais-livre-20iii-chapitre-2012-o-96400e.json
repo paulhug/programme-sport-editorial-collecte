@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-2012-o-96400e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%2012&oldid=1759692",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 12",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 1759692",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6fb494946ef22ebbf8225809",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6fb494946ef22ebbf8225809/text_witness",
+      "excerpt_sha256": "fe6d25b38a631c8a36d39d2766f9480fe533ca5123ae8c93d188ed7e4689e378"
+    },
+    {
+      "candidate_id": "w2-1f46f1ed68d11f873b7bf7f7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f46f1ed68d11f873b7bf7f7/text_witness",
+      "excerpt_sha256": "4223c6fff958c0c4d8523701a3f5f2765d9fd78b518d4f186d086940d804b8b8"
+    }
+  ]
+}

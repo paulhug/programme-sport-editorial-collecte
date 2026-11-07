@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-202-ol-fa492e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%202&oldid=1728619",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 2",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 1728619",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e060a05aa04c1d28e4325c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e060a05aa04c1d28e4325c6/text_witness",
+      "excerpt_sha256": "7d61156ae0a40b6cd841cbc2c4712f6bf24977ac2b9fa1b67bc8f0f48a023625"
+    },
+    {
+      "candidate_id": "w2-89219b437af1badc8d8e669b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-89219b437af1badc8d8e669b/text_witness",
+      "excerpt_sha256": "d706b7868da24c50aa58c7ac33e3b9f3c682ab2298ef7283066c3ad946cc39bb"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-207-ol-752e32",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%207&oldid=6538994",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 7",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 6538994",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-64b093c2755e44568a51aa2c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-64b093c2755e44568a51aa2c/text_witness",
+      "excerpt_sha256": "ae526406992318bb6d97abbb52aca82cae7e01369edd90c18dedb6fae255d1eb"
+    },
+    {
+      "candidate_id": "w2-9fc3f0be5278b2de1adf75e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9fc3f0be5278b2de1adf75e4/text_witness",
+      "excerpt_sha256": "6f2a3f4b96f1e86c05d5ac99796aa8a94d06580074371aaf333003d06d116b25"
+    }
+  ]
+}

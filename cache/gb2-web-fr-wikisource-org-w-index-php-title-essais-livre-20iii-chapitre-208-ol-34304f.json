@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-208-ol-34304f",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%208&oldid=11007926",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 8",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 11007926",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c40e1ebc35fa747af61996ef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c40e1ebc35fa747af61996ef/text_witness",
+      "excerpt_sha256": "24a7143022226dcb8b15231c06d88196bb284fabccacb75fad1ca218b0df6079"
+    },
+    {
+      "candidate_id": "w2-4288d754c5195e494f2bb639",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4288d754c5195e494f2bb639/text_witness",
+      "excerpt_sha256": "6f152b514743c0e4f2a96b8ae97bf580fd3e16db293d8f24c87842421ad88132"
+    }
+  ]
+}

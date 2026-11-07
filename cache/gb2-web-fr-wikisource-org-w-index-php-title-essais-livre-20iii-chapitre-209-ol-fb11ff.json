@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20iii-chapitre-209-ol-fb11ff",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20III/Chapitre%209&oldid=1759673",
+    "title": "Michel de Montaigne, Essais — Essais/Livre III/Chapitre 9",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:45:44Z",
+    "revision": "oldid 1759673",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9094"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-72778a732f4f7006c90df99e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-72778a732f4f7006c90df99e/text_witness",
+      "excerpt_sha256": "45e2beaf6af664eb96a0577c66538655377dab0e078ede44e35e1e4f492dbc09"
+    },
+    {
+      "candidate_id": "w2-4a625845e26828cd80ddf8a8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a625845e26828cd80ddf8a8/text_witness",
+      "excerpt_sha256": "34a86183c675f879368984d8ddaa5e47766d09269b609c9187382d5151bd6265"
+    }
+  ]
+}

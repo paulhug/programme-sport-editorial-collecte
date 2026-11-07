@@ -1,5 +1,5 @@
 {
- "next_lot": 9094,
+ "next_lot": 9095,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -203,7 +203,8 @@
   "SAINT OFF",
   "VALOR OFF",
   "YEAR OFF",
-  "ZEAL OFF"
+  "ZEAL OFF",
+  "Essais/Livre III/Chapitre 13"
  ],
  "low_yield": [],
  "exhausted": [
@@ -211,17 +212,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9093",
-  "ready": 25,
-  "sha": "74000dead6157234bd5b1e0a507c7d0516f5c4be",
-  "parent": "7c985a21fc7255e6c42ed97e228e3bdc4d0369a5",
+  "lot": "9094",
+  "ready": 24,
+  "sha": null,
+  "parent": "902d2f8e5c9d0f7537cf264806339bdbc16c6a58",
   "works": [
    "Essais"
   ],
   "langs": [
    "fr"
   ],
-  "words": 314
+  "words": 286
  },
  "leads": [
   "fr:L’Éducation sentimentale",
