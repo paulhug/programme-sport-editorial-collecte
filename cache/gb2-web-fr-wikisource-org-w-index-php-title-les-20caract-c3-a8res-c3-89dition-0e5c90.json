@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-0e5c90",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/De%20la%20Ville&oldid=6939863",
+    "title": "Jean de La Bruyère, Les Caractères — Les Caractères/Édition Flammarion 1880/De la Ville",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:41:05Z",
+    "revision": "oldid 6939863",
+    "rights": "Jean de La Bruyère, mort en 1696 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9091"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6020a4406f8775f9a0976543",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6020a4406f8775f9a0976543/text_witness",
+      "excerpt_sha256": "eea5db304c2173cee4c9c1cd705e20e2676330c98bacc0e90ea751a526573ac5"
+    }
+  ]
+}

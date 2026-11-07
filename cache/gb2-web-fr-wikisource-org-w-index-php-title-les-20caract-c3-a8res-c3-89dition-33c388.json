@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-33c388",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/Des%20Ouvrages%20de%20l%E2%80%99esprit&oldid=6939853",
+    "title": "Jean de La Bruyère, Les Caractères — Les Caractères/Édition Flammarion 1880/Des Ouvrages de l’esprit",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:41:05Z",
+    "revision": "oldid 6939853",
+    "rights": "Jean de La Bruyère, mort en 1696 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9091"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d8df254dbcd97a6a34ee12d8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d8df254dbcd97a6a34ee12d8/text_witness",
+      "excerpt_sha256": "b11f3180719474f85907385fa5211b1ae554d509e62c933719387324c3b65619"
+    },
+    {
+      "candidate_id": "w2-d7b3c18ae8e0a71dcc84c5f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d7b3c18ae8e0a71dcc84c5f4/text_witness",
+      "excerpt_sha256": "ea53bd0ebdf04a24104b0e864113ed5487c61ee73acc84858afaba10b0e844e8"
+    }
+  ]
+}

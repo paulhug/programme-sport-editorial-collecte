@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-15a825",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/Discours%20sur%20Th%C3%A9ophraste&oldid=2529490",
+    "title": "Jean de La Bruyère, Les Caractères — Les Caractères/Édition Flammarion 1880/Discours sur Théophraste",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:41:05Z",
+    "revision": "oldid 2529490",
+    "rights": "Jean de La Bruyère, mort en 1696 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9091"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-764a5792103b8e47f105786e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-764a5792103b8e47f105786e/text_witness",
+      "excerpt_sha256": "bec8b81a206d474d009640eb1baac7a66a37db0b3dd39b08036f8039ba9b6f2f"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-r-c3-a9flexions-20et-20maximes-20-d27d38",
+    "url": "https://fr.wikisource.org/w/index.php?title=R%C3%A9flexions%20et%20Maximes%20%28Vauvenargues%29/1-330&oldid=12542466",
+    "title": "Luc de Clapiers de Vauvenargues, Réflexions et maximes — Réflexions et Maximes (Vauvenargues)/1-330",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:41:05Z",
+    "revision": "oldid 12542466",
+    "rights": "Luc de Clapiers de Vauvenargues, mort en 1747 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9091"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-50808cbb499ad5dc7d8e8a3d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-50808cbb499ad5dc7d8e8a3d/text_witness",
+      "excerpt_sha256": "7de5eb4528db0dbf402fd7bb6b2d5b774e9464ce57ca177485aea8a366c1f4be"
+    },
+    {
+      "candidate_id": "w2-0c71c620013b60d66ac205c0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0c71c620013b60d66ac205c0/text_witness",
+      "excerpt_sha256": "7748d4c27af5f1c40b52c12a0a07f48f078f659edf021a5ab2808ebd9df0ca9a"
+    }
+  ]
+}

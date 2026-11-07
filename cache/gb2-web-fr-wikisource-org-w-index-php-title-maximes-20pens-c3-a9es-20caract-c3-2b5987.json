@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-maximes-20pens-c3-a9es-20caract-c3-2b5987",
+    "url": "https://fr.wikisource.org/w/index.php?title=Maximes%20Pens%C3%A9es%20Caract%C3%A8res%20et%20Anecdotes/Chapitre%208&oldid=6555704",
+    "title": "Nicolas Chamfort, Maximes, pensées, caractères et anecdotes — Maximes Pensées Caractères et Anecdotes/Chapitre 8",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:41:05Z",
+    "revision": "oldid 6555704",
+    "rights": "Nicolas Chamfort, mort en 1794 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9091"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eed182bc1ed50c17dceffcad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eed182bc1ed50c17dceffcad/text_witness",
+      "excerpt_sha256": "ab8a41d218f7809acdc1959cd4a838addbaf9f68a4150a413bb3807e98616868"
+    },
+    {
+      "candidate_id": "w2-e10f54462b7603b77a6f8acc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e10f54462b7603b77a6f8acc/text_witness",
+      "excerpt_sha256": "89ccae013c93d75f8bec464515a47923c5bb601ca28691e37a1088fbefe3fe35"
+    }
+  ]
+}

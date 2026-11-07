@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-maximes-20pens-c3-a9es-20caract-c3-dd081e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Maximes%20Pens%C3%A9es%20Caract%C3%A8res%20et%20Anecdotes/Chapitre%202&oldid=6554597",
+    "title": "Nicolas Chamfort, Maximes, pensées, caractères et anecdotes — Maximes Pensées Caractères et Anecdotes/Chapitre 2",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:41:05Z",
+    "revision": "oldid 6554597",
+    "rights": "Nicolas Chamfort, mort en 1794 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9091"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5cc85f147e1933769fdf4220",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5cc85f147e1933769fdf4220/text_witness",
+      "excerpt_sha256": "8573bdbe03dd4ed2b313102896d0c807761c62c766e7bfd63f8f696eaf376d59"
+    }
+  ]
+}

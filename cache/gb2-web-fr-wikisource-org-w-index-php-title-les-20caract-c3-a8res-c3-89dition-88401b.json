@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-88401b",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/De%20la%20Mode&oldid=6939872",
+    "title": "Jean de La Bruyère, Les Caractères — Les Caractères/Édition Flammarion 1880/De la Mode",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:41:05Z",
+    "revision": "oldid 6939872",
+    "rights": "Jean de La Bruyère, mort en 1696 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9091"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c79f3ffe85c950986bd55bdd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c79f3ffe85c950986bd55bdd/text_witness",
+      "excerpt_sha256": "47a976b410e7f839047083b2490b802b91680d0cf1c79f6ed6943cbcf8872375"
+    }
+  ]
+}

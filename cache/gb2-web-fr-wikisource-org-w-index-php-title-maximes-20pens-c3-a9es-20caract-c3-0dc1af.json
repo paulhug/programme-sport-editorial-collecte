@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-maximes-20pens-c3-a9es-20caract-c3-0dc1af",
+    "url": "https://fr.wikisource.org/w/index.php?title=Maximes%20Pens%C3%A9es%20Caract%C3%A8res%20et%20Anecdotes/Chapitre%204&oldid=6555460",
+    "title": "Nicolas Chamfort, Maximes, pensées, caractères et anecdotes — Maximes Pensées Caractères et Anecdotes/Chapitre 4",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:41:05Z",
+    "revision": "oldid 6555460",
+    "rights": "Nicolas Chamfort, mort en 1794 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9091"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4f8e7b768b8552e0d91585d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f8e7b768b8552e0d91585d3/text_witness",
+      "excerpt_sha256": "0c6f3cb3d82af83be08bfa356f90792dbd2bce9e3508046b40e232046fb6392b"
+    },
+    {
+      "candidate_id": "w2-5fc17dd6593459c3693a4f76",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5fc17dd6593459c3693a4f76/text_witness",
+      "excerpt_sha256": "008d5599939319617258d01a2bb655462238bca63f4038b1c5fbb6ec92b89808"
+    }
+  ]
+}

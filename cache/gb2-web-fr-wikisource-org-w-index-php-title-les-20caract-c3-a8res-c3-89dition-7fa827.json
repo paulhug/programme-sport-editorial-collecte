@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20caract-c3-a8res-c3-89dition-7fa827",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Caract%C3%A8res/%C3%89dition%20Flammarion%201880/Du%20M%C3%A9rite%20personnel&oldid=6939855",
+    "title": "Jean de La Bruyère, Les Caractères — Les Caractères/Édition Flammarion 1880/Du Mérite personnel",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:41:05Z",
+    "revision": "oldid 6939855",
+    "rights": "Jean de La Bruyère, mort en 1696 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9091"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-55ea635b7d03f44f27e70dcf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-55ea635b7d03f44f27e70dcf/text_witness",
+      "excerpt_sha256": "18a48a0ea3482abf3131d8766e65b64284c5663775b594d6759980f12ab12679"
+    }
+  ]
+}
