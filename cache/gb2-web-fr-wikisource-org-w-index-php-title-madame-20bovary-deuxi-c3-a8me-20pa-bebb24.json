@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-madame-20bovary-deuxi-c3-a8me-20pa-bebb24",
+    "url": "https://fr.wikisource.org/w/index.php?title=Madame%20Bovary/Deuxi%C3%A8me%20partie/05&oldid=4965583",
+    "title": "Gustave Flaubert, Madame Bovary — Madame Bovary/Deuxième partie/05",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:18:58Z",
+    "revision": "oldid 4965583",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9083"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c8bf61270dbd32277e2501df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c8bf61270dbd32277e2501df/text_witness",
+      "excerpt_sha256": "232f06ad0aab4db03303ceb78189d65630417beaa72228c78b65ae034d178293"
+    }
+  ]
+}

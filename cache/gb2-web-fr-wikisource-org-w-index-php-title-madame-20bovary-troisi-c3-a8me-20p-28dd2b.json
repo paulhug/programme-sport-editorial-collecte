@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-madame-20bovary-troisi-c3-a8me-20p-28dd2b",
+    "url": "https://fr.wikisource.org/w/index.php?title=Madame%20Bovary/Troisi%C3%A8me%20partie/01&oldid=7391227",
+    "title": "Gustave Flaubert, Madame Bovary — Madame Bovary/Troisième partie/01",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:18:58Z",
+    "revision": "oldid 7391227",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9083"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-24c3997f63f2f338c623c44d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-24c3997f63f2f338c623c44d/text_witness",
+      "excerpt_sha256": "afd90d902e21c461243eba5ac46336a7c23d8e06218eb50b0afb35c2ff325af2"
+    },
+    {
+      "candidate_id": "w2-944a3e57a5a32b6daa407165",
+      "excerpt_pointer": "data/candidates.jsonl#w2-944a3e57a5a32b6daa407165/text_witness",
+      "excerpt_sha256": "836ab72a8267f3d84ad62104a7298c012797b2515c29c84e16489293b7f73bbb"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-madame-20bovary-deuxi-c3-a8me-20pa-f5b9da",
+    "url": "https://fr.wikisource.org/w/index.php?title=Madame%20Bovary/Deuxi%C3%A8me%20partie/10&oldid=4965588",
+    "title": "Gustave Flaubert, Madame Bovary — Madame Bovary/Deuxième partie/10",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:18:58Z",
+    "revision": "oldid 4965588",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9083"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-80ff3ce5edcfd6ac3508359a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80ff3ce5edcfd6ac3508359a/text_witness",
+      "excerpt_sha256": "f291b0a6714f7d767e6201829ee396a7df180a5cb37950677ceed9ee85a39433"
+    }
+  ]
+}

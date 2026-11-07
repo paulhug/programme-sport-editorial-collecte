@@ -1,0 +1,66 @@
+{
+ "next_lot": 9084,
+ "filter": "gnomic-v1",
+ "empty_scanned": [
+  "Madame Bovary/Première partie/2",
+  "Madame Bovary/Première partie/4",
+  "Madame Bovary/Première partie/5",
+  "Madame Bovary/Première partie/6",
+  "Madame Bovary/Première partie/7",
+  "Madame Bovary/Première partie/8",
+  "Madame Bovary/Deuxième partie/02",
+  "Madame Bovary/Deuxième partie/03",
+  "Madame Bovary/Deuxième partie/04",
+  "Madame Bovary/Troisième partie/03",
+  "Madame Bovary/Roman",
+  "Salammbô/Notice",
+  "Salammbô/Sources accessoires",
+  "Madame Bovary/Première partie/1",
+  "Madame Bovary/Deuxième partie/01",
+  "Madame Bovary/Deuxième partie/08",
+  "Madame Bovary/Deuxième partie/11",
+  "Madame Bovary/Troisième partie/04",
+  "Madame Bovary/Troisième partie/06",
+  "Madame Bovary/Troisième partie/07",
+  "L’Éducation sentimentale (1845)",
+  "Salammbô/En campagne",
+  "Salammbô/La bataille du Macar",
+  "Salammbô/Le Festin",
+  "Salammbô/Matho",
+  "Salammbô/Moloch",
+  "Salammbô/Salammbô et les auteurs contemporains",
+  "Salammbô/Source principale"
+ ],
+ "dup_skipped": [],
+ "low_yield": [],
+ "exhausted": [],
+ "last": {
+  "lot": "9083",
+  "ready": 29,
+  "sha": null,
+  "parent": "d10412ef9ea989c09026e421c78a89f134d28f5d",
+  "works": [
+   "Madame Bovary",
+   "Salammbô"
+  ],
+  "langs": [
+   "fr"
+  ],
+  "words": 420
+ },
+ "leads": [
+  "fr:Madame Bovary",
+  "fr:L’Éducation sentimentale",
+  "fr:Salammbô",
+  "fr:Bouvard et Pécuchet",
+  "fr:Trois contes",
+  "fr:Le Rouge et le Noir",
+  "fr:La Chartreuse de Parme",
+  "fr:Les Misérables",
+  "fr:Notre-Dame de Paris",
+  "fr:L’Homme qui rit",
+  "fr:Les Travailleurs de la mer",
+  "fr:Quatrevingt-treize",
+  "Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf."
+ ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-salammb-c3-b4-hamilcar-20barca-old-e5f0e8",
+    "url": "https://fr.wikisource.org/w/index.php?title=Salammb%C3%B4/Hamilcar%20Barca&oldid=14078667",
+    "title": "Gustave Flaubert, Salammbô — Salammbô/Hamilcar Barca",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:18:58Z",
+    "revision": "oldid 14078667",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9083"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8868291a3ec44a1057e93bb6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8868291a3ec44a1057e93bb6/text_witness",
+      "excerpt_sha256": "0f5b114ec5af0a0acc4df87eeffd2be751bb65775b71245aee7e2fe35e5b537a"
+    },
+    {
+      "candidate_id": "w2-c04b2805010c2032376a4144",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c04b2805010c2032376a4144/text_witness",
+      "excerpt_sha256": "5b1c12936da146db905cccc6a7a6e6a4d60e1832c40829997228b4629b1ed802"
+    }
+  ]
+}

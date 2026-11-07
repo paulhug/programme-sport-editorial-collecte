@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-madame-20bovary-troisi-c3-a8me-20p-f140fd",
+    "url": "https://fr.wikisource.org/w/index.php?title=Madame%20Bovary/Troisi%C3%A8me%20partie/11&oldid=4965609",
+    "title": "Gustave Flaubert, Madame Bovary — Madame Bovary/Troisième partie/11",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:18:58Z",
+    "revision": "oldid 4965609",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9083"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1f760edbc489cfdfa9f9fc6c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1f760edbc489cfdfa9f9fc6c/text_witness",
+      "excerpt_sha256": "fc70592e7b7ba72f234b96259a8b8841b5d4601e55db096dc851ab73ba9c38cf"
+    }
+  ]
+}

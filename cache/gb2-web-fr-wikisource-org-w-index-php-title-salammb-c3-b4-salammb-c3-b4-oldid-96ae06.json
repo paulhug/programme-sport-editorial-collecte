@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-salammb-c3-b4-salammb-c3-b4-oldid-96ae06",
+    "url": "https://fr.wikisource.org/w/index.php?title=Salammb%C3%B4/Salammb%C3%B4&oldid=14073686",
+    "title": "Gustave Flaubert, Salammbô — Salammbô/Salammbô",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:18:58Z",
+    "revision": "oldid 14073686",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9083"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-56536e625af3c6918c574f9f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-56536e625af3c6918c574f9f/text_witness",
+      "excerpt_sha256": "7009a3aee671f150a1425cce76b2c2882c6d470b3931f918f213866fdf6528f7"
+    },
+    {
+      "candidate_id": "w2-e9a3fdc80c3e95088bb8db5a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e9a3fdc80c3e95088bb8db5a/text_witness",
+      "excerpt_sha256": "d9ccee33d800c0551a5cc6ae082782ac98377a55dc4faea1edfd9f7df77bef6e"
+    }
+  ]
+}

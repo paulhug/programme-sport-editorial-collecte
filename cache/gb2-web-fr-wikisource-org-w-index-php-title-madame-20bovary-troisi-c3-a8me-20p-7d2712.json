@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-madame-20bovary-troisi-c3-a8me-20p-7d2712",
+    "url": "https://fr.wikisource.org/w/index.php?title=Madame%20Bovary/Troisi%C3%A8me%20partie/02&oldid=4965596",
+    "title": "Gustave Flaubert, Madame Bovary — Madame Bovary/Troisième partie/02",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:18:58Z",
+    "revision": "oldid 4965596",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9083"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b7b58219f6c25d8e82efca0c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b7b58219f6c25d8e82efca0c/text_witness",
+      "excerpt_sha256": "e2fd142c30fcc54770554194a6ddff0d54340baaa9ec42dcdfb66e054d98e2e2"
+    }
+  ]
+}

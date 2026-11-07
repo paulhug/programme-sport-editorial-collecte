@@ -222,3 +222,24 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 - Horodatages (horloge du box, UTC+2) : début 00:26:45 ; ingestions 9064 00:27:21 … 9073 00:35:38 (voir `tools/grokbot2/phase3/timing3.log`). Même réserve que précédemment : ces intervalles paraissent très courts au regard du travail effectué ; durées par étape non séparables ; ne pas en tirer de cadence.
 - Pistes : Tchekhov (autres nouvelles ; préférer les pages « ПСС 1975 »), Krasicki (≈150 fables non utilisées), *Brás Cubas* (≈55 chapitres), Tiraboschi (autres sections, budget 25 mots par section), autres scénarios Sony Pictures Classics (URL `assets/screenplays/<slug>/<slug>-screenplay.pdf`), Poincaré/Claude Bernard (autres chapitres), Caragiale. Corriger éventuellement le contrôle live (ne pas insérer d’espace aux balises pour le chinois).
 - Reprise exacte : **lot suivant = 9074**, même procédure (`l9074.py`, `./run.sh 9074`, `./pub.sh 9074 "message"` depuis `/workspace/wq/p2`).
+
+<!-- REPRISE-COURANTE-START -->
+## REPRISE COURANTE
+
+Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
+
+- Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
+- Dernier lot publié : **9083**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `d10412ef9ea989c09026e421c78a89f134d28f5d`
+- Phrases prêtes dans le fichier d'entrée : 29 ; langues : fr ; mots témoins : 420
+- Œuvres du lot : Madame Bovary, Salammbô
+- Prochain lot : **9084**
+- Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
+- Préfixes sans pages ou déjà parcourus : aucun
+- Faible rendement (laissés de côté) : aucun
+- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 28
+- Prochaines pistes : fr:Madame Bovary; fr:L’Éducation sentimentale; fr:Salammbô; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
+- Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
+- Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
+<!-- REPRISE-COURANTE-END -->

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-salammb-c3-b4-le-20serpent-oldid-1-8484b9",
+    "url": "https://fr.wikisource.org/w/index.php?title=Salammb%C3%B4/Le%20Serpent&oldid=14083794",
+    "title": "Gustave Flaubert, Salammbô — Salammbô/Le Serpent",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:18:58Z",
+    "revision": "oldid 14083794",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9083"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-12537d1e23fa02c9cc3a31a4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-12537d1e23fa02c9cc3a31a4/text_witness",
+      "excerpt_sha256": "947cdf172bee86c9389d581096556a15ce9513bea4f347d86eaa87bb915270c5"
+    }
+  ]
+}
