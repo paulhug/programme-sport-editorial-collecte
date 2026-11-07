@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-i-20promessi-20sposi-20-281840-29-c5969a",
+    "url": "https://it.wikisource.org/w/index.php?title=I%20promessi%20sposi%20%281840%29/Capitolo%20XIX&oldid=3699542",
+    "title": "Manzoni, I promessi sposi — XIX",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:10:00Z",
+    "revision": "oldid 3699542",
+    "rights": "Alessandro Manzoni, mort en 1873 : domaine public. Italien de l’édition 1840 lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9118"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2067efe86d131df5d4f7321c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2067efe86d131df5d4f7321c/text_witness",
+      "excerpt_sha256": "f1a30ec4e038061c642f86dc0a3c11f09bf5c40986bd7311c9607a8deb03c6f4"
+    }
+  ]
+}

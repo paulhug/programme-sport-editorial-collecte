@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-i-20promessi-20sposi-20-281840-29-393fad",
+    "url": "https://it.wikisource.org/w/index.php?title=I%20promessi%20sposi%20%281840%29/Capitolo%20XXXVIII&oldid=3699565",
+    "title": "Manzoni, I promessi sposi — XXXVIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:10:00Z",
+    "revision": "oldid 3699565",
+    "rights": "Alessandro Manzoni, mort en 1873 : domaine public. Italien de l’édition 1840 lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9118"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e5ef0dcdd52bd69f8bef7e7c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5ef0dcdd52bd69f8bef7e7c/text_witness",
+      "excerpt_sha256": "f907a9c40667a7ca62b97de139eeb3fcca2842d21556b850aaa20ebd37c22802"
+    }
+  ]
+}

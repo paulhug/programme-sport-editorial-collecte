@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-i-20promessi-20sposi-20-281840-29-13e347",
+    "url": "https://it.wikisource.org/w/index.php?title=I%20promessi%20sposi%20%281840%29/Capitolo%20XXIII&oldid=3699550",
+    "title": "Manzoni, I promessi sposi — XXIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:10:00Z",
+    "revision": "oldid 3699550",
+    "rights": "Alessandro Manzoni, mort en 1873 : domaine public. Italien de l’édition 1840 lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9118"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-de0e79bed5aab5df60c866c2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de0e79bed5aab5df60c866c2/text_witness",
+      "excerpt_sha256": "3f9095ac75bc1469f4a3ee2bfce39a00847db4784bcd4c500369a58cefd9b600"
+    }
+  ]
+}

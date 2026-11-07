@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-i-20promessi-20sposi-20-281840-29-0c1d68",
+    "url": "https://it.wikisource.org/w/index.php?title=I%20promessi%20sposi%20%281840%29/Capitolo%20I&oldid=3699528",
+    "title": "Manzoni, I promessi sposi — I",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:10:00Z",
+    "revision": "oldid 3699528",
+    "rights": "Alessandro Manzoni, mort en 1873 : domaine public. Italien de l’édition 1840 lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9118"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fdda0605ed8a664708681eeb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fdda0605ed8a664708681eeb/text_witness",
+      "excerpt_sha256": "a686fcd2a7b3552769c5a81543f1193732e7f4702a72fde3f096895ae1c1da14"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-i-20promessi-20sposi-20-281840-29-3c7748",
+    "url": "https://it.wikisource.org/w/index.php?title=I%20promessi%20sposi%20%281840%29/Capitolo%20XIV&oldid=3699541",
+    "title": "Manzoni, I promessi sposi — XIV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:10:00Z",
+    "revision": "oldid 3699541",
+    "rights": "Alessandro Manzoni, mort en 1873 : domaine public. Italien de l’édition 1840 lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9118"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f9c0b3f92f0dd4cd21b5607",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f9c0b3f92f0dd4cd21b5607/text_witness",
+      "excerpt_sha256": "76df8151f0fb49d48ed05c83bd140f452ccbc1064d8c9baad4270fafa72af123"
+    }
+  ]
+}
