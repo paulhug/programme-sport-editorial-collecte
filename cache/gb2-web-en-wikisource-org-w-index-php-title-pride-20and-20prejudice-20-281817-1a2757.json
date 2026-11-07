@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-1a2757",
+    "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%206&oldid=15399163",
+    "title": "Jane Austen, Pride and Prejudice — Chapter 6",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:30:00Z",
+    "revision": "oldid 15399163",
+    "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9108"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-69eb48b073a0a8c34ce59733",
+      "excerpt_pointer": "data/candidates.jsonl#w2-69eb48b073a0a8c34ce59733/text_witness",
+      "excerpt_sha256": "519762472c4282675f006b3dacd22580f29962c5fa79d85e7a462b05b08703e1"
+    }
+  ]
+}

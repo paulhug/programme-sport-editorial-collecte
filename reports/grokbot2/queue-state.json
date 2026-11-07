@@ -1,5 +1,5 @@
 {
- "next_lot": 9108,
+ "next_lot": 9109,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9107",
+  "lot": "9108",
   "ready": 12,
-  "sha": "efcf3443f3f6f8710c3eecc16f84f7100bc52949",
-  "parent": "cb243a13c59f5b9490ab6f44d406adb09c855862",
+  "sha": null,
+  "parent": "c9a17bd7e1d2b9cba00311893575dbaa36de95e7",
   "works": [
-   "Phèdre"
+   "Pride and Prejudice"
   ],
   "langs": [
-   "fr"
+   "en"
   ],
-  "words": 0
+  "words": 144
  },
  "leads": [
   "fr:L’Éducation sentimentale",

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-87662a",
+    "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2026&oldid=15399126",
+    "title": "Jane Austen, Pride and Prejudice — Chapter 26",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:30:00Z",
+    "revision": "oldid 15399126",
+    "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9108"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-223f60530d469d674099e2b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-223f60530d469d674099e2b3/text_witness",
+      "excerpt_sha256": "e5d13339ffdf065b57e26c02f15bacbd236d6eed944f4b6eac85a7d4daecf384"
+    }
+  ]
+}

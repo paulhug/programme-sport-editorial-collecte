@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-03471d",
+    "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2024&oldid=15399124",
+    "title": "Jane Austen, Pride and Prejudice — Chapter 24",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:30:00Z",
+    "revision": "oldid 15399124",
+    "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9108"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-48062ca1e14261bd6d4fc792",
+      "excerpt_pointer": "data/candidates.jsonl#w2-48062ca1e14261bd6d4fc792/text_witness",
+      "excerpt_sha256": "4e9d740796d7869280c6c7b8049a35d36befe71f19e97db30bf76b8e90d2d81a"
+    }
+  ]
+}
