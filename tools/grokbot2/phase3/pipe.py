@@ -755,7 +755,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
-- Session 9114–9121 : Moby 82-135 14 `5dfe088` ; Fortunata 14 `3564b3f` ; Eyre suite 13 `8904ba3` ; Austen suite 12 `097ec04` ; Promessi suite 12 `3ff819f` ; Dostoïevski I-II `ac4957b`, III-IV `7815ed5`, V-VI `081442a`, 12 chacun. Le nom est dans le titre de page, pas dans le corps. Épilogue sans phrase courte. Prochain lot 9122.
+- Session 9122–9129 : Candide 12 `acd6164` ; Anna I 14 `0a6a4ea` ; Misérables I.1-2 14 `524b501` ; Treasure Island 14 `d61589c` ; Tale of Two Cities 14 `1d1bbbc` ; Gogol Âmes mortes 12 `f6200b0` ; Anna II 14 `feb526c` ; Misérables I.4-5 14 `daf984c`. Guerre et paix : page = tout le livre. Shandy : phrases trop longues. Quichotte 1842 pauvre en phrases courtes. Prochain lot 9130.
 {MARK_E}
 """
     text = HANDOFF.read_text(encoding="utf-8")
