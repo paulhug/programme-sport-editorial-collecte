@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-viii-oldid-51-cb28f3",
+    "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/VIII&oldid=510604",
+    "title": "Eça de Queirós, Os Maias — Livro I/VIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:10:00Z",
+    "revision": "oldid 510604",
+    "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5fdb741e5593d6fd74c2e816",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5fdb741e5593d6fd74c2e816/text_witness",
+      "excerpt_sha256": "c705679547affb28cf2dbf91cd846ebfeae4d4c4c02ce1e6ea4363dc7b5b3144"
+    }
+  ]
+}

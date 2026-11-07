@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-i-oldid-5106-808e1b",
+    "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20II/I&oldid=510607",
+    "title": "Eça de Queirós, Os Maias — Livro II/I",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:10:00Z",
+    "revision": "oldid 510607",
+    "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0560e4e8bb2254be6db6a6e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0560e4e8bb2254be6db6a6e5/text_witness",
+      "excerpt_sha256": "54ac0335285ec9b53df042619b7d0096a52f4abe0040e4eccccd83e798fa0fe7"
+    }
+  ]
+}

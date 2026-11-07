@@ -1,0 +1,749 @@
+{
+ "lot": "9165",
+ "sources": [
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-i-oldid-51059-0aece8",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/I&oldid=510597",
+   "title": "Eça de Queirós, Os Maias — Livro I/I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510597",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-iv-oldid-5107-070af9",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/IV&oldid=510717",
+   "title": "Eça de Queirós, Os Maias — Livro I/IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510717",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-v-oldid-51060-d78382",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/V&oldid=510601",
+   "title": "Eça de Queirós, Os Maias — Livro I/V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510601",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-vi-oldid-5106-62984a",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/VI&oldid=510602",
+   "title": "Eça de Queirós, Os Maias — Livro I/VI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510602",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-vii-oldid-510-45c722",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/VII&oldid=510603",
+   "title": "Eça de Queirós, Os Maias — Livro I/VII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510603",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-viii-oldid-51-cb28f3",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/VIII&oldid=510604",
+   "title": "Eça de Queirós, Os Maias — Livro I/VIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510604",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-ix-oldid-5106-832c1b",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/IX&oldid=510605",
+   "title": "Eça de Queirós, Os Maias — Livro I/IX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510605",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-x-oldid-51060-e06fde",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/X&oldid=510606",
+   "title": "Eça de Queirós, Os Maias — Livro I/X",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510606",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-i-oldid-5106-808e1b",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20II/I&oldid=510607",
+   "title": "Eça de Queirós, Os Maias — Livro II/I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510607",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-iii-oldid-51-0587da",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20II/III&oldid=510609",
+   "title": "Eça de Queirós, Os Maias — Livro II/III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510609",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-iv-oldid-510-e4021a",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20II/IV&oldid=510610",
+   "title": "Eça de Queirós, Os Maias — Livro II/IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510610",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-v-oldid-5106-26d46a",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20II/V&oldid=510611",
+   "title": "Eça de Queirós, Os Maias — Livro II/V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510611",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-vi-oldid-510-be6306",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20II/VI&oldid=510612",
+   "title": "Eça de Queirós, Os Maias — Livro II/VI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 510612",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-ix-oldid-535-d3d1ab",
+   "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20II/IX&oldid=535817",
+   "title": "Eça de Queirós, Os Maias — Livro II/IX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:10:00Z",
+   "revision": "oldid 535817",
+   "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-i-oldid-51059-0aece8",
+   "locator": "Os Maias Livro I/I | O que não tolerava era o m",
+   "text_witness": "O que não tolerava era o mundo de Queluz, bestial e sordido.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Ce qu’il ne supportait pas, c’était le monde de Queluz, bestial et sordide.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro I/I.",
+   "reference": "Eça de Queirós, Os Maias, Livro I/I, pt.wikisource oldid 510597.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-iv-oldid-5107-070af9",
+   "locator": "Os Maias Livro I/IV | Nunca mais respondeu ás ca",
+   "text_witness": "Nunca mais respondeu ás cartas em que Hermengarda lhe chamava seu ideal.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Il ne répondit plus jamais aux lettres où Hermengarda l’appelait son idéal.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro I/IV.",
+   "reference": "Eça de Queirós, Os Maias, Livro I/IV, pt.wikisource oldid 510717.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-v-oldid-51060-d78382",
+   "locator": "Os Maias Livro I/V | Diogo: essas cousas nunca ",
+   "text_witness": "Diogo: essas cousas nunca se sabiam, e era preferivel não se saberem!",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Diogo : ces choses ne se savaient jamais, et il valait mieux qu’elles ne se sussent pas !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro I/V.",
+   "reference": "Eça de Queirós, Os Maias, Livro I/V, pt.wikisource oldid 510601.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-vi-oldid-5106-62984a",
+   "locator": "Os Maias Livro I/VI | Caramba, rapazes, só a idé",
+   "text_witness": "Caramba, rapazes, só a idéa d’essas cousas me põe o coração negro!",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Sapristi, les garçons, rien que l’idée de ces choses me noircit le cœur !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro I/VI.",
+   "reference": "Eça de Queirós, Os Maias, Livro I/VI, pt.wikisource oldid 510602.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-vii-oldid-510-45c722",
+   "locator": "Os Maias Livro I/VII | Aquellas lições, que elle ",
+   "text_witness": "Aquellas lições, que elle sollicitara por amor do chic, íam-se-lhe tornando odiosas.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Ces leçons, qu’il avait demandées par amour du chic, lui devenaient odieuses.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro I/VII.",
+   "reference": "Eça de Queirós, Os Maias, Livro I/VII, pt.wikisource oldid 510603.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-viii-oldid-51-cb28f3",
+   "locator": "Os Maias Livro I/VIII | Carlos bateu-lhe melancoli",
+   "text_witness": "Carlos bateu-lhe melancolicamente no hombro: — ­A vida é assim, Eusebiosinho.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Carlos lui tapa mélancoliquement sur l’épaule : — La vie est ainsi, Eusebiosinho.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro I/VIII.",
+   "reference": "Eça de Queirós, Os Maias, Livro I/VIII, pt.wikisource oldid 510604.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-ix-oldid-5106-832c1b",
+   "locator": "Os Maias Livro I/IX | A condessa fallara-lhe mui",
+   "text_witness": "A condessa fallara-lhe muito livremente, como um homem, d’aquelle desastre do Ega.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "La comtesse lui avait parlé très librement, comme un homme, de ce désastre d’Ega.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro I/IX.",
+   "reference": "Eça de Queirós, Os Maias, Livro I/IX, pt.wikisource oldid 510605.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-x-oldid-51060-e06fde",
+   "locator": "Os Maias Livro I/X | Ahi está por que em Portug",
+   "text_witness": "Ahi está por que em Portugal nunca se faz nada em termos!",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Voilà pourquoi au Portugal on ne fait jamais rien comme il faut !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro I/X.",
+   "reference": "Eça de Queirós, Os Maias, Livro I/X, pt.wikisource oldid 510606.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-i-oldid-5106-808e1b",
+   "locator": "Os Maias Livro II/I | E Carlos sentia, sem saber",
+   "text_witness": "E Carlos sentia, sem saber porque, uma doçura nova penetrar-lhe no coração.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Et Carlos sentait, sans savoir pourquoi, une douceur nouvelle lui entrer dans le cœur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro II/I.",
+   "reference": "Eça de Queirós, Os Maias, Livro II/I, pt.wikisource oldid 510607.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-iii-oldid-51-0587da",
+   "locator": "Os Maias Livro II/III | As nossas relações estão a",
+   "text_witness": "As nossas relações estão acabadas, não temos mais nada que nos dizer!",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Nos relations sont finies, nous n’avons plus rien à nous dire !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro II/III.",
+   "reference": "Eça de Queirós, Os Maias, Livro II/III, pt.wikisource oldid 510609.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-iv-oldid-510-e4021a",
+   "locator": "Os Maias Livro II/IV | Carlos encolhia os hombros",
+   "text_witness": "Carlos encolhia os hombros, achando estes ciumes indignos do coração do Ega.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Carlos haussait les épaules, trouvant ces jalousies indignes du cœur d’Ega.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro II/IV.",
+   "reference": "Eça de Queirós, Os Maias, Livro II/IV, pt.wikisource oldid 510610.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-v-oldid-5106-26d46a",
+   "locator": "Os Maias Livro II/V | A mamã já se queixava da d",
+   "text_witness": "A mamã já se queixava da doença de coração que a matou...",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Maman se plaignait déjà de la maladie de cœur qui la tua…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro II/V.",
+   "reference": "Eça de Queirós, Os Maias, Livro II/V, pt.wikisource oldid 510611.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-vi-oldid-510-be6306",
+   "locator": "Os Maias Livro II/VI | Guimarães ergueu mais a fa",
+   "text_witness": "Guimarães ergueu mais a face, ajuntou infinitamente grave: — É um mundo!",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Guimarães leva plus haut le visage, et ajouta infiniment grave : — C’est un monde !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro II/VI.",
+   "reference": "Eça de Queirós, Os Maias, Livro II/VI, pt.wikisource oldid 510612.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-ix-oldid-535-d3d1ab",
+   "locator": "Os Maias Livro II/IX | E foi para este horror que",
+   "text_witness": "E foi para este horror que Deus me deixou viver até agora!",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Et c’est pour cette horreur que Dieu m’a laissé vivre jusqu’à maintenant !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Eça de Queirós",
+   "character": null,
+   "work": {
+    "title": "Os Maias",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Livro II/IX.",
+   "reference": "Eça de Queirós, Os Maias, Livro II/IX, pt.wikisource oldid 535817.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur : Eça ou Queirós est sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "PORTUGAL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

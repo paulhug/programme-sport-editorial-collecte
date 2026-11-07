@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-iii-oldid-51-0587da",
+    "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20II/III&oldid=510609",
+    "title": "Eça de Queirós, Os Maias — Livro II/III",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:10:00Z",
+    "revision": "oldid 510609",
+    "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-98acb9261fccb15026fc4746",
+      "excerpt_pointer": "data/candidates.jsonl#w2-98acb9261fccb15026fc4746/text_witness",
+      "excerpt_sha256": "d8898f4b93c99a32f32d8495a35bb6e817712040a3573a9746afbb345dd794b1"
+    }
+  ]
+}

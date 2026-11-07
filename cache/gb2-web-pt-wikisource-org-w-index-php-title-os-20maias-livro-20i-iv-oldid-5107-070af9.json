@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20i-iv-oldid-5107-070af9",
+    "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20I/IV&oldid=510717",
+    "title": "Eça de Queirós, Os Maias — Livro I/IV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:10:00Z",
+    "revision": "oldid 510717",
+    "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bb7f027a833cf28167d44aa6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bb7f027a833cf28167d44aa6/text_witness",
+      "excerpt_sha256": "cb4dfcdb5ce74385035b17787a2bee7f9993abbc68951cfc70e883bf95388148"
+    }
+  ]
+}

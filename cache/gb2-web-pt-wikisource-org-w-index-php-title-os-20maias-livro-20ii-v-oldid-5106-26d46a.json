@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-os-20maias-livro-20ii-v-oldid-5106-26d46a",
+    "url": "https://pt.wikisource.org/w/index.php?title=Os%20Maias/Livro%20II/V&oldid=510611",
+    "title": "Eça de Queirós, Os Maias — Livro II/V",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:10:00Z",
+    "revision": "oldid 510611",
+    "rights": "Eça de Queirós, mort en 1900 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9165"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-07205fc834116f7fb2197339",
+      "excerpt_pointer": "data/candidates.jsonl#w2-07205fc834116f7fb2197339/text_witness",
+      "excerpt_sha256": "2ae03a6a4bc1fcaf7e2e4d57b5f12bda5d7b59109194e8917ddebc5c59ed156c"
+    }
+  ]
+}
