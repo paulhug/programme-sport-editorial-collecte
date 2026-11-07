@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-messieurs-20les-20ronds-de-cuir-iv-3a2bfd",
+    "url": "https://fr.wikisource.org/w/index.php?title=Messieurs%20les%20ronds-de-cuir/IV/1&oldid=3967933",
+    "title": "Courteline, Messieurs les ronds-de-cuir — IV/1",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T11:45:00Z",
+    "revision": "oldid 3967933",
+    "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9148"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-de50003f5b3477c098dae14d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-de50003f5b3477c098dae14d/text_witness",
+      "excerpt_sha256": "5f285e92dd56794a06570ac00445b15bea013a78c623af65e0b12665033e82ed"
+    }
+  ]
+}

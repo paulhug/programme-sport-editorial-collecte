@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-messieurs-20les-20ronds-de-cuir-vi-c63184",
+    "url": "https://fr.wikisource.org/w/index.php?title=Messieurs%20les%20ronds-de-cuir/VI/2&oldid=3967951",
+    "title": "Courteline, Messieurs les ronds-de-cuir — VI/2",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T11:45:00Z",
+    "revision": "oldid 3967951",
+    "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9148"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c84c19da62429ac36d3dd9ad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c84c19da62429ac36d3dd9ad/text_witness",
+      "excerpt_sha256": "eb41c21b24837145a7b6a00b968e9ca7e39cd02756754d275900f64bad636d1c"
+    }
+  ]
+}
