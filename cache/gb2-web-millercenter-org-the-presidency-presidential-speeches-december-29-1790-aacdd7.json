@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-december-29-1790-aacdd7",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/december-29-1790-talk-chiefs-and-counselors-seneca-nation",
+    "title": "December 29, 1790: Talk to the Chiefs and Counselors of the Seneca Nation",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1790, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ccb8ee2c17155b432c6bd1d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ccb8ee2c17155b432c6bd1d5/text_witness",
+      "excerpt_sha256": "deffd6a6ecc7e7d017828347e01fa599800046eb0264f527bd2922c716f22dab"
+    }
+  ]
+}

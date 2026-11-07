@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-december-2-1823-efc47d",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/december-2-1823-seventh-annual-message-monroe-doctrine",
+    "title": "December 2, 1823: Seventh Annual Message (Monroe Doctrine)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1823, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3f34e2ec1af11104aa1e3326",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3f34e2ec1af11104aa1e3326/text_witness",
+      "excerpt_sha256": "8581546a6bb27d5db40e07e782a0ae0330c0636536af6793bfb08562b48e61a8"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-november-6-1792-422a46",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/november-6-1792-fourth-annual-message-congress",
+    "title": "November 6, 1792: Fourth Annual Message to Congress",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1792, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4c1e16b04892d642ef15521d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c1e16b04892d642ef15521d/text_witness",
+      "excerpt_sha256": "5344e1f4d933e691329aa28b68f60079ff2fabd33e8698229dd097635927f162"
+    }
+  ]
+}

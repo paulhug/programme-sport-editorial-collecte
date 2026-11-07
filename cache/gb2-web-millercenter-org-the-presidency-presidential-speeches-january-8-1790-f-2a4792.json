@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-january-8-1790-f-2a4792",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/january-8-1790-first-annual-message-congress",
+    "title": "January 8, 1790: First Annual Message to Congress",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1790, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dc2dcad3eb05ff7b33248836",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dc2dcad3eb05ff7b33248836/text_witness",
+      "excerpt_sha256": "a66c678f57807071231f72887e602005f00840a36e3115379cfa942187078270"
+    }
+  ]
+}

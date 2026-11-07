@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-july-12-1801-rep-0e5a93",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/july-12-1801-reply-new-haven-remonstrance",
+    "title": "July 12, 1801: The Reply to New Haven Remonstrance",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1801, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fd9c60f0b301defa13d08502",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fd9c60f0b301defa13d08502/text_witness",
+      "excerpt_sha256": "93c8d6076cbe68a016544fdbc3f08361849c89ced83b733b17b34ed58e71d555"
+    }
+  ]
+}

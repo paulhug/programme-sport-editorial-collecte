@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-august-19-1914-m-7718fc",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/august-19-1914-message-neutrality",
+    "title": "August 19, 1914: Message on Neutrality",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1914, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e9a18763b5831407b920c63e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e9a18763b5831407b920c63e/text_witness",
+      "excerpt_sha256": "eb6989a4b3f411b414349132409c0301dc87f1927aa4dda1d3fa83f6915328b3"
+    }
+  ]
+}

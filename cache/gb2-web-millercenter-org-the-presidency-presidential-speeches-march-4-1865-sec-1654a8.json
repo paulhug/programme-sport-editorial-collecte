@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-march-4-1865-sec-1654a8",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/march-4-1865-second-inaugural-address",
+    "title": "March 4, 1865: Second Inaugural Address",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1865, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9fb5060c52e35ba43e182bda",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9fb5060c52e35ba43e182bda/text_witness",
+      "excerpt_sha256": "ea690e3b013d8d8833d672fb594e41e8dd4d67f8ae98be6b30c2242efbfb9fed"
+    }
+  ]
+}

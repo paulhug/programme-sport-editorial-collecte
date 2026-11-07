@@ -1,0 +1,643 @@
+{
+ "lot": "9151",
+ "sources": [
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-march-4-1801-fir-249c94",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/march-4-1801-first-inaugural-address",
+   "title": "March 4, 1801: First Inaugural Address",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1801, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-march-4-1861-fir-ce9a33",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/march-4-1861-first-inaugural-address",
+   "title": "March 4, 1861: First Inaugural Address",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1861, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-march-4-1865-sec-1654a8",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/march-4-1865-second-inaugural-address",
+   "title": "March 4, 1865: Second Inaugural Address",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1865, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-august-19-1914-m-7718fc",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/august-19-1914-message-neutrality",
+   "title": "August 19, 1914: Message on Neutrality",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1914, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-september-19-179-4fab31",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/september-19-1796-farewell-address",
+   "title": "September 19, 1796: Farewell Address",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1796, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-january-8-1790-f-2a4792",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/january-8-1790-first-annual-message-congress",
+   "title": "January 8, 1790: First Annual Message to Congress",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1790, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-december-29-1790-aacdd7",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/december-29-1790-talk-chiefs-and-counselors-seneca-nation",
+   "title": "December 29, 1790: Talk to the Chiefs and Counselors of the Seneca Nation",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1790, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-november-6-1792-422a46",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/november-6-1792-fourth-annual-message-congress",
+   "title": "November 6, 1792: Fourth Annual Message to Congress",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1792, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-july-12-1801-rep-0e5a93",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/july-12-1801-reply-new-haven-remonstrance",
+   "title": "July 12, 1801: The Reply to New Haven Remonstrance",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1801, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-december-8-1801-6b15d1",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/december-8-1801-first-annual-message",
+   "title": "December 8, 1801: First Annual Message",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1801, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-december-2-1823-efc47d",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/december-2-1823-seventh-annual-message-monroe-doctrine",
+   "title": "December 2, 1823: Seventh Annual Message (Monroe Doctrine)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1823, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  {
+   "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-november-19-1863-04cdf9",
+   "url": "https://millercenter.org/the-presidency/presidential-speeches/november-19-1863-gettysburg-address",
+   "title": "November 19, 1863: Gettysburg Address",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:35:00Z",
+   "revision": "page Miller Center ouverte le 2026-11-07",
+   "rights": "Discours de 1863, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-march-4-1801-fir-249c94",
+   "locator": "March 4, 1801: First Inaugural A | Let us, then, fellow-citizen",
+   "text_witness": "Let us, then, fellow-citizens, unite with one heart and one mind.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Unissons-nous donc, concitoyens, d’un seul cœur et d’un seul esprit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Thomas Jefferson",
+   "character": null,
+   "work": {
+    "title": "March 4, 1801: First Inaugural Address",
+    "year": 1801,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, March 4, 1801: First Inaugural Address.",
+   "reference": "Thomas Jefferson, March 4, 1801: First Inaugural Address, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/march-4-1801-first-inaugural-address",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « Thomas Jefferson » : le discours est daté de 1801 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-march-4-1861-fir-ce9a33",
+   "locator": "March 4, 1861: First Inaugural A | To those, however, who reall",
+   "text_witness": "To those, however, who really love the Union may I not speak?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "À ceux, pourtant, qui aiment vraiment l’Union, ne puis-je pas parler ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "March 4, 1861: First Inaugural Address",
+    "year": 1861,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, March 4, 1861: First Inaugural Address.",
+   "reference": "Abraham Lincoln, March 4, 1861: First Inaugural Address, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/march-4-1861-first-inaugural-address",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le discours est daté de 1861 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-march-4-1865-sec-1654a8",
+   "locator": "March 4, 1865: Second Inaugural  | All knew that this interest ",
+   "text_witness": "All knew that this interest was somehow the cause of the war.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Tous savaient que cet intérêt était, d’une façon ou d’une autre, la cause de la guerre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "March 4, 1865: Second Inaugural Address",
+    "year": 1865,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, March 4, 1865: Second Inaugural Address.",
+   "reference": "Abraham Lincoln, March 4, 1865: Second Inaugural Address, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/march-4-1865-second-inaugural-address",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le discours est daté de 1865 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-august-19-1914-m-7718fc",
+   "locator": "August 19, 1914: Message on Neut | The effect of the war upon t",
+   "text_witness": "The effect of the war upon the United States will depend upon what American citizens say and do.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "L’effet de la guerre sur les États-Unis dépendra de ce que les citoyens américains diront et feront.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Woodrow Wilson",
+   "character": null,
+   "work": {
+    "title": "August 19, 1914: Message on Neutrality",
+    "year": 1914,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, August 19, 1914: Message on Neutrality.",
+   "reference": "Woodrow Wilson, August 19, 1914: Message on Neutrality, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/august-19-1914-message-neutrality",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « Woodrow Wilson » : le discours est daté de 1914 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-september-19-179-4fab31",
+   "locator": "September 19, 1796: Farewell Add | To the efficacy and permanen",
+   "text_witness": "To the efficacy and permanency of your union a government for the whole is indispensable.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "À l’efficacité et à la durée de votre union, un gouvernement pour l’ensemble est indispensable.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "George Washington",
+   "character": null,
+   "work": {
+    "title": "September 19, 1796: Farewell Address",
+    "year": 1796,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, September 19, 1796: Farewell Address.",
+   "reference": "George Washington, September 19, 1796: Farewell Address, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/september-19-1796-farewell-address",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « George Washington » : le discours est daté de 1796 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-january-8-1790-f-2a4792",
+   "locator": "January 8, 1790: First Annual Me | To be prepared for War is on",
+   "text_witness": "To be prepared for War is one of the most effectual means of perserving peace.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Être prêt à la guerre est l’un des moyens les plus efficaces de préserver la paix.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "George Washington",
+   "character": null,
+   "work": {
+    "title": "January 8, 1790: First Annual Message to Congress",
+    "year": 1790,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, January 8, 1790: First Annual Message to Congress.",
+   "reference": "George Washington, January 8, 1790: First Annual Message to Congress, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/january-8-1790-first-annual-message-congress",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « George Washington » : le discours est daté de 1790 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-december-29-1790-aacdd7",
+   "locator": "December 29, 1790: Talk to the C | The general government will ",
+   "text_witness": "The general government will never consent to your being defrauded.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Le gouvernement général ne consentira jamais à ce que l’on vous fraude.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "George Washington",
+   "character": null,
+   "work": {
+    "title": "December 29, 1790: Talk to the Chiefs and Counselors of the Seneca Nation",
+    "year": 1790,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, December 29, 1790: Talk to the Chiefs and Counselors of the Seneca Nation.",
+   "reference": "George Washington, December 29, 1790: Talk to the Chiefs and Counselors of the Seneca Nation, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/december-29-1790-talk-chiefs-and-counselors-seneca-nation",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « George Washington » : le discours est daté de 1790 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-november-6-1792-422a46",
+   "locator": "November 6, 1792: Fourth Annual  | Observations on the value of",
+   "text_witness": "Observations on the value of peace with other Nations are unnecessary.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Des observations sur la valeur de la paix avec les autres nations sont inutiles.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "George Washington",
+   "character": null,
+   "work": {
+    "title": "November 6, 1792: Fourth Annual Message to Congress",
+    "year": 1792,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, November 6, 1792: Fourth Annual Message to Congress.",
+   "reference": "George Washington, November 6, 1792: Fourth Annual Message to Congress, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/november-6-1792-fourth-annual-message-congress",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « George Washington » : le discours est daté de 1792 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-july-12-1801-rep-0e5a93",
+   "locator": "July 12, 1801: The Reply to New  | No duty, at the same time, i",
+   "text_witness": "No duty, at the same time, is more difficult to fulfil.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Aucun devoir, en même temps, n’est plus difficile à remplir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Thomas Jefferson",
+   "character": null,
+   "work": {
+    "title": "July 12, 1801: The Reply to New Haven Remonstrance",
+    "year": 1801,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, July 12, 1801: The Reply to New Haven Remonstrance.",
+   "reference": "Thomas Jefferson, July 12, 1801: The Reply to New Haven Remonstrance, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/july-12-1801-reply-new-haven-remonstrance",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « Thomas Jefferson » : le discours est daté de 1801 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-december-8-1801-6b15d1",
+   "locator": "December 8, 1801: First Annual M | The bey had already declared",
+   "text_witness": "The bey had already declared war in form.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Le bey avait déjà déclaré la guerre en forme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Thomas Jefferson",
+   "character": null,
+   "work": {
+    "title": "December 8, 1801: First Annual Message",
+    "year": 1801,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, December 8, 1801: First Annual Message.",
+   "reference": "Thomas Jefferson, December 8, 1801: First Annual Message, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/december-8-1801-first-annual-message",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « Thomas Jefferson » : le discours est daté de 1801 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-december-2-1823-efc47d",
+   "locator": "December 2, 1823: Seventh Annual | It is by rendering justice t",
+   "text_witness": "It is by rendering justice to other nations that we may expect it from them.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "C’est en rendant justice aux autres nations que nous pouvons l’attendre d’elles.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "James Monroe",
+   "character": null,
+   "work": {
+    "title": "December 2, 1823: Seventh Annual Message (Monroe Doctrine)",
+    "year": 1823,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, December 2, 1823: Seventh Annual Message (Monroe Doctrine).",
+   "reference": "James Monroe, December 2, 1823: Seventh Annual Message (Monroe Doctrine), Miller Center, https://millercenter.org/the-presidency/presidential-speeches/december-2-1823-seventh-annual-message-monroe-doctrine",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « James Monroe » : le discours est daté de 1823 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-november-19-1863-04cdf9",
+   "locator": "November 19, 1863: Gettysburg Ad | We are met on a great battle",
+   "text_witness": "We are met on a great battle-field of that war.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nous sommes réunis sur un grand champ de bataille de cette guerre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "November 19, 1863: Gettysburg Address",
+    "year": 1863,
+    "medium": "discours"
+   },
+   "context_fr": "Transcription Miller Center, November 19, 1863: Gettysburg Address.",
+   "reference": "Abraham Lincoln, November 19, 1863: Gettysburg Address, Miller Center, https://millercenter.org/the-presidency/presidential-speeches/november-19-1863-gettysburg-address",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription HTML du Miller Center, archive institutionnelle, pas un fac-similé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le discours est daté de 1863 sur la page du Miller Center.",
+    "La graphie historique est gardée quand la page l’a (perserving).",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "SOLEMN",
+    "LUCID"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

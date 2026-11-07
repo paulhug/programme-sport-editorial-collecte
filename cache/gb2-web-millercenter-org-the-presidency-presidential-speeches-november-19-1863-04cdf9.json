@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-november-19-1863-04cdf9",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/november-19-1863-gettysburg-address",
+    "title": "November 19, 1863: Gettysburg Address",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1863, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-718de2e94d47a04c402fb830",
+      "excerpt_pointer": "data/candidates.jsonl#w2-718de2e94d47a04c402fb830/text_witness",
+      "excerpt_sha256": "c634bc3aac64804046facc75e3bed0ae2d0aaa4d6d6e70ad7d5567c4151052db"
+    }
+  ]
+}

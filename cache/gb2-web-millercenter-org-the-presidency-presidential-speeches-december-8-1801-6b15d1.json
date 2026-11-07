@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-december-8-1801-6b15d1",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/december-8-1801-first-annual-message",
+    "title": "December 8, 1801: First Annual Message",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1801, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0f68a0c692e116dd4a27e01f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0f68a0c692e116dd4a27e01f/text_witness",
+      "excerpt_sha256": "92539a571e77f35e13592930f5a4d5214557f481849cc9d2031691ec99f97be9"
+    }
+  ]
+}

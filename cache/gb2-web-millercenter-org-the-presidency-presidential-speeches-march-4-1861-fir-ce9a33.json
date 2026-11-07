@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-millercenter-org-the-presidency-presidential-speeches-march-4-1861-fir-ce9a33",
+    "url": "https://millercenter.org/the-presidency/presidential-speeches/march-4-1861-first-inaugural-address",
+    "title": "March 4, 1861: First Inaugural Address",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:35:00Z",
+    "revision": "page Miller Center ouverte le 2026-11-07",
+    "rights": "Discours de 1861, publié avant 1931 : domaine public aux États-Unis. Texte lu dans la transcription du Miller Center (Université de Virginie), pas sur un manuscrit.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9151"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-502aa98577385a3a10fa40ad",
+      "excerpt_pointer": "data/candidates.jsonl#w2-502aa98577385a3a10fa40ad/text_witness",
+      "excerpt_sha256": "a5e55894dd6ef5ca537160faadb572c6033f358bc0fc0e42a81c82a8386a8d8b"
+    }
+  ]
+}
