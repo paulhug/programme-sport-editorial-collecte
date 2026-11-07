@@ -1,0 +1,655 @@
+{
+ "lot": "9121",
+ "sources": [
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-1ec6c8",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20V/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20I&oldid=5614492",
+   "title": "Dostoïevski, Crime et châtiment — Часть V/Глава I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5614492",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-f587c0",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20V/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20II&oldid=5614493",
+   "title": "Dostoïevski, Crime et châtiment — Часть V/Глава II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5614493",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-e10d49",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20V/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20III&oldid=5614494",
+   "title": "Dostoïevski, Crime et châtiment — Часть V/Глава III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5614494",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-93565d",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20V/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20IV&oldid=5614495",
+   "title": "Dostoïevski, Crime et châtiment — Часть V/Глава IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5614495",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-28f31a",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20V/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20V&oldid=5614496",
+   "title": "Dostoïevski, Crime et châtiment — Часть V/Глава V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5614496",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-863074",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20VI/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20I&oldid=5633390",
+   "title": "Dostoïevski, Crime et châtiment — Часть VI/Глава I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5633390",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-f520cb",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20VI/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20II&oldid=5614497",
+   "title": "Dostoïevski, Crime et châtiment — Часть VI/Глава II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5614497",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-f24df4",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20VI/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20III&oldid=5614498",
+   "title": "Dostoïevski, Crime et châtiment — Часть VI/Глава III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5614498",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-0327b2",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20VI/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20IV&oldid=5614499",
+   "title": "Dostoïevski, Crime et châtiment — Часть VI/Глава IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5614499",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-8eb7bc",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20VI/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20V&oldid=5614500",
+   "title": "Dostoïevski, Crime et châtiment — Часть VI/Глава V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5614500",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-97d783",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20VI/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20VI&oldid=5634487",
+   "title": "Dostoïevski, Crime et châtiment — Часть VI/Глава VI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5634487",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  },
+  {
+   "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-5c9260",
+   "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20VI/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20VII&oldid=5633391",
+   "title": "Dostoïevski, Crime et châtiment — Часть VI/Глава VII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:40:00Z",
+   "revision": "oldid 5633391",
+   "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9121"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-1ec6c8",
+   "locator": "Преступление и наказание, Часть V/Глава I | А то вы, пожалуй, и бог знае",
+   "text_witness": "А то вы, пожалуй, и бог знает что подумаете.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Sinon vous allez, ma foi, penser Dieu sait quoi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть V/Глава I. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть V/Глава I, ru.wikisource oldid 5614492.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-f587c0",
+   "locator": "Преступление и наказание, Часть V/Глава II | Смотрите: вскочил, раскланив",
+   "text_witness": "Смотрите: вскочил, раскланивается, смотрите, смотрите: должно быть, совсем голодные, бедные!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Regardez : il a bondi, il salue, regardez, regardez : ils doivent être tout à fait affamés, les pauvres !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть V/Глава II. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть V/Глава II, ru.wikisource oldid 5614493.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-e10d49",
+   "locator": "Преступление и наказание, Часть V/Глава III | Есть на свете суд и правда, ",
+   "text_witness": "Есть на свете суд и правда, есть, я сыщу!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Il y a au monde un jugement et une vérité, il y en a, je les trouverai !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть V/Глава III. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть V/Глава III, ru.wikisource oldid 5614494.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-93565d",
+   "locator": "Преступление и наказание, Часть V/Глава IV | Ничего, ничего не поймут они",
+   "text_witness": "Ничего, ничего не поймут они, Соня, и недостойны понять.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Rien, ils ne comprendront rien, Sonia, et ils ne sont pas dignes de comprendre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть V/Глава IV. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть V/Глава IV, ru.wikisource oldid 5614495.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-28f31a",
+   "locator": "Преступление и наказание, Часть V/Глава V | Никогда, никогда еще не чувс",
+   "text_witness": "Никогда, никогда еще не чувствовал он себя так ужасно одиноким!",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Jamais, jamais encore il ne s’était senti si affreusement seul !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть V/Глава V. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть V/Глава V, ru.wikisource oldid 5614496.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-863074",
+   "locator": "Преступление и наказание, Часть VI/Глава I | Порой овладевала им болезнен",
+   "text_witness": "Порой овладевала им болезненно-мучительная тревога, перерождавшаяся даже в панический страх.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Parfois une angoisse maladive et torturante s’emparait de lui, et tournait même à la peur panique.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть VI/Глава I. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть VI/Глава I, ru.wikisource oldid 5633390.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-f520cb",
+   "locator": "Преступление и наказание, Часть VI/Глава II | Вышло-то подло, это правда, ",
+   "text_witness": "Вышло-то подло, это правда, да вы-то все-таки не безнадежный подлец.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "C’est sorti vil, c’est vrai, mais vous, tout de même, vous n’êtes pas un gredin sans espoir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть VI/Глава II. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть VI/Глава II, ru.wikisource oldid 5614497.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-f24df4",
+   "locator": "Преступление и наказание, Часть VI/Глава III | Ну, вот хоть эта бедная Катя",
+   "text_witness": "Ну, вот хоть эта бедная Катя — видели?..",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Tenez, ne serait-ce que cette pauvre Katia — vous l’avez vue ?..",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть VI/Глава III. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть VI/Глава III, ru.wikisource oldid 5614498.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-0327b2",
+   "locator": "Преступление и наказание, Часть VI/Глава IV | Лужин обвинил вас, что вы да",
+   "text_witness": "Лужин обвинил вас, что вы даже были причиной смерти ребенка.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Loujine vous a accusée d’avoir même été la cause de la mort de l’enfant.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть VI/Глава IV. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть VI/Глава IV, ru.wikisource oldid 5614499.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-8eb7bc",
+   "locator": "Преступление и наказание, Часть VI/Глава V | Правда, что суждение свое Ра",
+   "text_witness": "Правда, что суждение свое Раскольников произнес слишком поспешно и легкомысленно.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Il est vrai que Raskolnikov a porté son jugement trop vite et trop légèrement.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть VI/Глава V. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть VI/Глава V, ru.wikisource oldid 5614500.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-97d783",
+   "locator": "Преступление и наказание, Часть VI/Глава VI | На дворе совершенно густой т",
+   "text_witness": "На дворе совершенно густой туман и ничего разглядеть нельзя.",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Dans la cour, un brouillard tout à fait épais, et on ne peut rien distinguer.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть VI/Глава VI. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть VI/Глава VI, ru.wikisource oldid 5634487.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-5c9260",
+   "locator": "Преступление и наказание, Часть VI/Глава VII | Никогда, никогда не был я си",
+   "text_witness": "Никогда, никогда не был я сильнее и убежденнее, чем теперь!..",
+   "witness_language": "ru",
+   "original_language": "ru",
+   "witness_is_original": true,
+   "translation_fr": "Jamais, jamais je n’ai été plus fort ni plus convaincu que maintenant !..",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Fyodor Dostoevsky",
+   "character": null,
+   "work": {
+    "title": "Преступление и наказание",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Часть VI/Глава VII. Le nom est dans le titre de la page ouverte.",
+   "reference": "F. M. Dostoïevski, Преступление и наказание, Часть VI/Глава VII, ru.wikisource oldid 5633391.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : russe Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur : le titre de la page ouverte porte « (Достоевский) » ; le corps du chapitre ne répète pas le nom.",
+    "Année non lue dans le corps : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "RUSSIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
