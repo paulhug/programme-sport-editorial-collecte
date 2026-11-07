@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-315763",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2051&oldid=11336144",
+    "title": "Melville, Moby-Dick — Chapter 51",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:20:00Z",
+    "revision": "oldid 11336144",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9113"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a7d222fa3e5cc957a1970b5d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a7d222fa3e5cc957a1970b5d/text_witness",
+      "excerpt_sha256": "8a472d5cd900b82c68a207363431f1075e693bb2ff0dea396845cb8e6607e164"
+    }
+  ]
+}

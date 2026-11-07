@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-56d9f4",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2069&oldid=11789029",
+    "title": "Melville, Moby-Dick — Chapter 69",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:20:00Z",
+    "revision": "oldid 11789029",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9113"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7a9af6ea42fe7a54616b244e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7a9af6ea42fe7a54616b244e/text_witness",
+      "excerpt_sha256": "53a8c932cd0c8cb51c578b57512d3a0dcae57efadcf683fb1a3fd6bdf119e34e"
+    }
+  ]
+}

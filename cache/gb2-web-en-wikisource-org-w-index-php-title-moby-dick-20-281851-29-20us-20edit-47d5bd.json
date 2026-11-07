@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-47d5bd",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2074&oldid=11891797",
+    "title": "Melville, Moby-Dick — Chapter 74",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:20:00Z",
+    "revision": "oldid 11891797",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9113"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fae1ea82f98b6cee9b7413b4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fae1ea82f98b6cee9b7413b4/text_witness",
+      "excerpt_sha256": "c3953fc09562323d7e6e23ccafe07c096d83c3c1f126f64fdcc8cfedef52b618"
+    }
+  ]
+}

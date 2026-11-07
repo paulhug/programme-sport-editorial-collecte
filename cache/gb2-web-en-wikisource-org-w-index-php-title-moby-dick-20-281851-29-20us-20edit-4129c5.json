@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-4129c5",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2053&oldid=11336212",
+    "title": "Melville, Moby-Dick — Chapter 53",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:20:00Z",
+    "revision": "oldid 11336212",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9113"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f78c949e8a5c10cc55d857ee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f78c949e8a5c10cc55d857ee/text_witness",
+      "excerpt_sha256": "75f165ee41f2305f5e4aedf63f2122b8dbf018c28d9d8ebd58a6ee60b2c26fbb"
+    }
+  ]
+}

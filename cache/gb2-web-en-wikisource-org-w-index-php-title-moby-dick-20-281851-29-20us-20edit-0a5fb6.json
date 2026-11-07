@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-0a5fb6",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2075&oldid=11892001",
+    "title": "Melville, Moby-Dick — Chapter 75",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:20:00Z",
+    "revision": "oldid 11892001",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9113"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aad3883436e1df9d693d9fd8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aad3883436e1df9d693d9fd8/text_witness",
+      "excerpt_sha256": "ea7288f3719c4e5e823c48073800b671856b039372431be090b2346f8b669c24"
+    }
+  ]
+}

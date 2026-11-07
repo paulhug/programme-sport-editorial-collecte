@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-910be2",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2065&oldid=11397225",
+    "title": "Melville, Moby-Dick — Chapter 65",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:20:00Z",
+    "revision": "oldid 11397225",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9113"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-13824b71c299043324e2b653",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13824b71c299043324e2b653/text_witness",
+      "excerpt_sha256": "fc4118ff76211a8b24f1d341e064374685ff822db76e1064caadf244ef1da1ec"
+    }
+  ]
+}

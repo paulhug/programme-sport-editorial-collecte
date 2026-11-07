@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-1340ba",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2080&oldid=11891836",
+    "title": "Melville, Moby-Dick — Chapter 80",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:20:00Z",
+    "revision": "oldid 11891836",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9113"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b547c636717c9c022b60b1d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b547c636717c9c022b60b1d9/text_witness",
+      "excerpt_sha256": "1658e9d883aa2afe5a36aa6a12073d46596e65be8d27254f91904cd778a022b9"
+    }
+  ]
+}

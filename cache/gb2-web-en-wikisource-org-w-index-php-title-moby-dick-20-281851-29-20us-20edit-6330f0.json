@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-6330f0",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2071&oldid=11891778",
+    "title": "Melville, Moby-Dick — Chapter 71",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:20:00Z",
+    "revision": "oldid 11891778",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9113"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8fdd07a20b1fa489905372fc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8fdd07a20b1fa489905372fc/text_witness",
+      "excerpt_sha256": "6e237057d67202a48e75e0eca3c4c4b5c8b32e4f4e741222ee9c2b6ee2e5d569"
+    }
+  ]
+}
