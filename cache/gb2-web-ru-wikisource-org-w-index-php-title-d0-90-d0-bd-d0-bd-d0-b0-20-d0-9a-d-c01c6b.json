@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-90-d0-bd-d0-bd-d0-b0-20-d0-9a-d-c01c6b",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%90%D0%BD%D0%BD%D0%B0%20%D0%9A%D0%B0%D1%80%D0%B5%D0%BD%D0%B8%D0%BD%D0%B0%20%28%D0%A2%D0%BE%D0%BB%D1%81%D1%82%D0%BE%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20II/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20XI&oldid=4929775",
+    "title": "Tolstoï, Anna Karénine — partie II, Глава XI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:00:00Z",
+    "revision": "oldid 4929775",
+    "rights": "Léon Tolstoï, mort en 1910 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom « Лев Толстой » est dans le titre de la page. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9128"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d21c0dc669f8e63bc4cc2e0c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d21c0dc669f8e63bc4cc2e0c/text_witness",
+      "excerpt_sha256": "89ee28fb713ae306cad3591e1ee6594a5fa9403aabe93ed2f9ebf31ac70e18b3"
+    }
+  ]
+}

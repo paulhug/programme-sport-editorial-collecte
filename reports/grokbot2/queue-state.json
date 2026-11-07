@@ -1,5 +1,5 @@
 {
- "next_lot": 9128,
+ "next_lot": 9129,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9127",
-  "ready": 12,
-  "sha": "f6200b06096b0467d921c0b1176049e3a2f46083",
-  "parent": "e7d9e34a8d3c4a71de21dd464c6116cb283d58ee",
+  "lot": "9128",
+  "ready": 14,
+  "sha": null,
+  "parent": "e9a090f63c9525caf6ff562390470797f2c2cdce",
   "works": [
-   "Мёртвые души"
+   "Анна Каренина"
   ],
   "langs": [
    "ru"
   ],
-  "words": 129
+  "words": 146
  },
  "leads": [
   "fr:L’Éducation sentimentale",
