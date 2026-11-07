@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9135**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `d9fc0386ed445b34c25448031fe9acc82cd8750d`
 - Parent avant le lot : `582ecdb206b650098854026155a6be57c5b8a7fa`
 - Phrases prêtes dans le fichier d'entrée : 14 ; langues : fr ; mots témoins : 162
 - Œuvres du lot : Les Misérables
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9122–9129 : Candide 12 `acd6164` ; Anna I 14 `0a6a4ea` ; Misérables I.1-2 14 `524b501` ; Treasure Island 14 `d61589c` ; Tale of Two Cities 14 `1d1bbbc` ; Gogol Âmes mortes 12 `f6200b0` ; Anna II 14 `feb526c` ; Misérables I.4-5 14 `daf984c`. Guerre et paix : page = tout le livre. Shandy : phrases trop longues. Quichotte 1842 pauvre en phrases courtes. Prochain lot 9130.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
