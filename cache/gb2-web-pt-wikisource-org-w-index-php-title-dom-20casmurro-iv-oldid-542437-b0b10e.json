@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-iv-oldid-542437-b0b10e",
+    "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/IV&oldid=542437",
+    "title": "Machado de Assis, Dom Casmurro — IV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:40:00Z",
+    "revision": "oldid 542437",
+    "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-819e5f78784a42e88db9a9e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-819e5f78784a42e88db9a9e4/text_witness",
+      "excerpt_sha256": "03ff749bbd90d1630c80fdf8e66ca4c3314fd9b0b050711411c55351efa5e303"
+    }
+  ]
+}

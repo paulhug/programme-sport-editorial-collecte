@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xii-oldid-542844-1be94d",
+    "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/XII&oldid=542844",
+    "title": "Machado de Assis, Dom Casmurro — XII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:40:00Z",
+    "revision": "oldid 542844",
+    "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-788a486ddbd1c44dab1c26c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-788a486ddbd1c44dab1c26c5/text_witness",
+      "excerpt_sha256": "8eb2ebb750f7988b4ae4de647fabe16c855da4b6dcb9bc2a876c15ccac67885b"
+    }
+  ]
+}

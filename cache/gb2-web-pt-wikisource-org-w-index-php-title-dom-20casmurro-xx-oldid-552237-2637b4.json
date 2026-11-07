@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xx-oldid-552237-2637b4",
+    "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/XX&oldid=552237",
+    "title": "Machado de Assis, Dom Casmurro — XX",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:40:00Z",
+    "revision": "oldid 552237",
+    "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e6037df49d5af00dbd2dfb58",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e6037df49d5af00dbd2dfb58/text_witness",
+      "excerpt_sha256": "34e3e95766ca9bf184efa241ef35216b8a7f510fc6284069b05771dcb8c977dd"
+    }
+  ]
+}

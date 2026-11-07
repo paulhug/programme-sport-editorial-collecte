@@ -1,5 +1,5 @@
 {
- "next_lot": 9162,
+ "next_lot": 9163,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9161",
-  "ready": 10,
-  "sha": "834ee5c0c2f6eec62f5198c9539f315c4d161c15",
-  "parent": "32a25bcdd85680b7e9a4d2c905eb1be09d0ce570",
+  "lot": "9162",
+  "ready": 12,
+  "sha": null,
+  "parent": "26354bf17da43bc7fc431303eb12e8307ac4b9d5",
   "works": [
-   "Operette morali"
+   "Dom Casmurro"
   ],
   "langs": [
-   "it"
+   "pt"
   ],
-  "words": 151
+  "words": 144
  },
  "leads": [
   "fr:L’Éducation sentimentale",

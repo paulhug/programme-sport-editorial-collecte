@@ -1,0 +1,655 @@
+{
+ "lot": "9162",
+ "sources": [
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-ii-oldid-542433-11577f",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/II&oldid=542433",
+   "title": "Machado de Assis, Dom Casmurro — II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 542433",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-iii-oldid-542434-57813c",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/III&oldid=542434",
+   "title": "Machado de Assis, Dom Casmurro — III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 542434",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-iv-oldid-542437-b0b10e",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/IV&oldid=542437",
+   "title": "Machado de Assis, Dom Casmurro — IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 542437",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-v-oldid-542438-6174c0",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/V&oldid=542438",
+   "title": "Machado de Assis, Dom Casmurro — V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 542438",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-vi-oldid-542457-c98d19",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/VI&oldid=542457",
+   "title": "Machado de Assis, Dom Casmurro — VI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 542457",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xi-oldid-542832-4423f9",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/XI&oldid=542832",
+   "title": "Machado de Assis, Dom Casmurro — XI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 542832",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xii-oldid-542844-1be94d",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/XII&oldid=542844",
+   "title": "Machado de Assis, Dom Casmurro — XII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 542844",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xiv-oldid-542867-4f7ab2",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/XIV&oldid=542867",
+   "title": "Machado de Assis, Dom Casmurro — XIV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 542867",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xv-oldid-552221-26ab70",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/XV&oldid=552221",
+   "title": "Machado de Assis, Dom Casmurro — XV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 552221",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xviii-oldid-544556-301104",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/XVIII&oldid=544556",
+   "title": "Machado de Assis, Dom Casmurro — XVIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 544556",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xx-oldid-552237-2637b4",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/XX&oldid=552237",
+   "title": "Machado de Assis, Dom Casmurro — XX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 552237",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xxii-oldid-552296-37fbb5",
+   "url": "https://pt.wikisource.org/w/index.php?title=Dom%20Casmurro/XXII&oldid=552296",
+   "title": "Machado de Assis, Dom Casmurro — XXII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:40:00Z",
+   "revision": "oldid 552296",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais de l’édition Garnier 1899 lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9162"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-ii-oldid-542433-11577f",
+   "locator": "Dom Casmurro II | Entretanto, vida differente ",
+   "text_witness": "Entretanto, vida differente não quer dizer vida peor; é outra cousa.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Pourtant, une vie différente ne veut pas dire une vie pire ; c’est autre chose.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre II. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, II, pt.wikisource oldid 542433.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-iii-oldid-542434-57813c",
+   "locator": "Dom Casmurro III | E mais que tempo, e já agora",
+   "text_witness": "E mais que tempo, e já agora póde haver uma difficuldade.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Et plus que du temps, et maintenant il peut y avoir une difficulté.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre III. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, III, pt.wikisource oldid 542434.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-iv-oldid-542437-b0b10e",
+   "locator": "Dom Casmurro IV | Foi dos últimos que usaram p",
+   "text_witness": "Foi dos últimos que usaram presilhas no Rio de Janeiro, e talvez neste mundo.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Il fut des derniers à porter des boucles à Rio de Janeiro, et peut-être en ce monde.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre IV. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, IV, pt.wikisource oldid 542437.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-v-oldid-542438-6174c0",
+   "locator": "Dom Casmurro V | Ao cabo, era amigo, não dire",
+   "text_witness": "Ao cabo, era amigo, não direi optimo, mas nem tudo é optimo neste mundo.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Au bout du compte, c’était un ami, je ne dirai pas excellent, mais tout n’est pas excellent en ce monde.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre V. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, V, pt.wikisource oldid 542438.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-vi-oldid-542457-c98d19",
+   "locator": "Dom Casmurro VI | Era gordo e pesado, tinha a ",
+   "text_witness": "Era gordo e pesado, tinha a respiração curta e os olhos dorminhocos.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Il était gros et lourd, il avait le souffle court et les yeux endormis.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre VI. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, VI, pt.wikisource oldid 542457.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xi-oldid-542832-4423f9",
+   "locator": "Dom Casmurro XI | Os projectos vinham do tempo",
+   "text_witness": "Os projectos vinham do tempo em que fui concebido.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Les projets venaient du temps où je fus conçu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XI. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, XI, pt.wikisource oldid 542832.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xii-oldid-542844-1be94d",
+   "locator": "Dom Casmurro XII | E as minhas pernas andavam, ",
+   "text_witness": "E as minhas pernas andavam, desandavam, estacavam, tremulas e crentes de abarcar o mundo.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Et mes jambes allaient, revenaient, s’arrêtaient, tremblantes et croyant embrasser le monde.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XII. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, XII, pt.wikisource oldid 542844.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xiv-oldid-542867-4f7ab2",
+   "locator": "Dom Casmurro XIV | Em verdade, não falámos nada",
+   "text_witness": "Em verdade, não falámos nada; o muro falou por nós.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "En vérité, nous ne dîmes rien ; le mur parla pour nous.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XIV. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, XIV, pt.wikisource oldid 542867.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xv-oldid-552221-26ab70",
+   "locator": "Dom Casmurro XV | E séria, fitou em mim os olh",
+   "text_witness": "E séria, fitou em mim os olhos, convidando-me ao jogo.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Et, sérieuse, elle fixa sur moi les yeux, m’invitant au jeu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XV. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, XV, pt.wikisource oldid 552221.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xviii-oldid-544556-301104",
+   "locator": "Dom Casmurro XVIII | Naquelle tempo jurava muito ",
+   "text_witness": "Naquelle tempo jurava muito e rijo, pela vida e pela morte.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "En ce temps-là je jurais beaucoup et fort, par la vie et par la mort.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XVIII. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, XVIII, pt.wikisource oldid 544556.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xx-oldid-552237-2637b4",
+   "locator": "Dom Casmurro XX | As missas eram numerosas, po",
+   "text_witness": "As missas eram numerosas, podiam empenhar-me outra vez a alma...",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Les messes étaient nombreuses, elles pouvaient de nouveau engager mon âme…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XX. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, XX, pt.wikisource oldid 552237.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-dom-20casmurro-xxii-oldid-552296-37fbb5",
+   "locator": "Dom Casmurro XXII | Não alcancei mais nada, e pa",
+   "text_witness": "Não alcancei mais nada, e para o fim arrependime do pedido: devia ter seguido o conselho de Capitú.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Je n’obtins rien de plus, et à la fin je me repentis de la demande : j’aurais dû suivre le conseil de Capitu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Dom Casmurro",
+    "year": 1899,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXII. Graphie de l’édition 1899.",
+   "reference": "Machado de Assis, Dom Casmurro, XXII, pt.wikisource oldid 552296.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, édition Garnier 1899, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page.",
+    "1899 est l’année de l’édition lue, indiquée sur la page.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
