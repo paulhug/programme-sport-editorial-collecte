@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20conduct-20of-20life-consider-0a09a4",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Conduct%20of%20Life/Considerations%20by%20the%20Way&oldid=3739996",
+    "title": "Ralph Waldo Emerson, The Conduct of Life — The Conduct of Life/Considerations by the Way",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:19Z",
+    "revision": "oldid 3739996",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9105"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b7b832ebade213ec1a9c2840",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b7b832ebade213ec1a9c2840/text_witness",
+      "excerpt_sha256": "4b18f20a54f2a5389c270e04d20ffc583cc64157581ea219faa6d2f12e2bef14"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20conduct-20of-20life-worship-41fdc2",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Conduct%20of%20Life/Worship&oldid=3739995",
+    "title": "Ralph Waldo Emerson, The Conduct of Life — The Conduct of Life/Worship",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:19Z",
+    "revision": "oldid 3739995",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9105"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3d2298c90cd2a5a1b8b267f3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3d2298c90cd2a5a1b8b267f3/text_witness",
+      "excerpt_sha256": "fddb0a0bd93482303c99c34de390bddf3fd09c1700206c45acd7809e4e977a0a"
+    },
+    {
+      "candidate_id": "w2-356d8d1083cc8ce5bd1088e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-356d8d1083cc8ce5bd1088e8/text_witness",
+      "excerpt_sha256": "893e547ebd9ed22a0a8e55a9fc79e18443192577a4d057343fd1c24e877b8a79"
+    }
+  ]
+}

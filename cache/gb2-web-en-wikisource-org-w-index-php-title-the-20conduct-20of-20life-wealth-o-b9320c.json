@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20conduct-20of-20life-wealth-o-b9320c",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Conduct%20of%20Life/Wealth&oldid=3739990",
+    "title": "Ralph Waldo Emerson, The Conduct of Life — The Conduct of Life/Wealth",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:19Z",
+    "revision": "oldid 3739990",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9105"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ed9b2207e0d56c19a0f3c4a0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ed9b2207e0d56c19a0f3c4a0/text_witness",
+      "excerpt_sha256": "2890004c8f959cd936557d694b29b2f92d89bb56af9c79420469cfb71c21b899"
+    }
+  ]
+}

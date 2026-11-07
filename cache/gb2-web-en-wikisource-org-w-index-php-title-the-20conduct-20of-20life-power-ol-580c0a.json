@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20conduct-20of-20life-power-ol-580c0a",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Conduct%20of%20Life/Power&oldid=3739989",
+    "title": "Ralph Waldo Emerson, The Conduct of Life — The Conduct of Life/Power",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:19Z",
+    "revision": "oldid 3739989",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9105"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d13ca843c228122e65a8ef1c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d13ca843c228122e65a8ef1c/text_witness",
+      "excerpt_sha256": "2ca68558484629fb42547973e40840f30c1316b020119aa8727653d23eee2258"
+    }
+  ]
+}

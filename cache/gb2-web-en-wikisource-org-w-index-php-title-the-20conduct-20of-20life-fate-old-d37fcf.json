@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20conduct-20of-20life-fate-old-d37fcf",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Conduct%20of%20Life/Fate&oldid=3739988",
+    "title": "Ralph Waldo Emerson, The Conduct of Life — The Conduct of Life/Fate",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:19Z",
+    "revision": "oldid 3739988",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9105"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-91380a199ffd2140bc9f417e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-91380a199ffd2140bc9f417e/text_witness",
+      "excerpt_sha256": "924b38a6d683fbb691639698b77b6c0bea569e4ae975ba130838e2b160801229"
+    },
+    {
+      "candidate_id": "w2-e68bcce77f8baa61bbd5ba63",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e68bcce77f8baa61bbd5ba63/text_witness",
+      "excerpt_sha256": "0167124a5d86075ff942013e300da81bd87e1ac678a6ad4b7fecea8456a20957"
+    }
+  ]
+}

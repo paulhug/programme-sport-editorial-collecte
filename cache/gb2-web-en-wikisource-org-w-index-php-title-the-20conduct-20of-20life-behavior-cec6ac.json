@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20conduct-20of-20life-behavior-cec6ac",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Conduct%20of%20Life/Behavior&oldid=3739993",
+    "title": "Ralph Waldo Emerson, The Conduct of Life — The Conduct of Life/Behavior",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:19Z",
+    "revision": "oldid 3739993",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9105"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-15c544f1c2e89a1e6dfda7bc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-15c544f1c2e89a1e6dfda7bc/text_witness",
+      "excerpt_sha256": "1298d1d5e3651927a69c8f64a64a1effd788c63dce72ffe1280442af79ad258e"
+    }
+  ]
+}
