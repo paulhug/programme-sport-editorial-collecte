@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-24454-47036-html-3a10f6",
+    "url": "https://www.aozora.gr.jp/cards/000879/files/24454_47036.html",
+    "title": "芥川龍之介『藪の中』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T11:10:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-88fc0efb29747e01293ce847",
+      "excerpt_pointer": "data/candidates.jsonl#w2-88fc0efb29747e01293ce847/text_witness",
+      "excerpt_sha256": "49d8889fe26108b675adaaf6d57b0e78d6fb0bf64bf9d223f3aac1f864131e85"
+    }
+  ]
+}

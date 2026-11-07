@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-55-14824-html-584ffd",
+    "url": "https://www.aozora.gr.jp/cards/000879/files/55_14824.html",
+    "title": "芥川龍之介『芋粥』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T11:10:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f01cbbb6e080e873184774e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f01cbbb6e080e873184774e8/text_witness",
+      "excerpt_sha256": "4adb3bc3273d1c16ef695970336a548db36af0edfc50f9077974997782be2eeb"
+    }
+  ]
+}

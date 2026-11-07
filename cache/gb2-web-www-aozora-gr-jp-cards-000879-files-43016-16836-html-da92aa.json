@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-43016-16836-html-da92aa",
+    "url": "https://www.aozora.gr.jp/cards/000879/files/43016_16836.html",
+    "title": "芥川龍之介『トロッコ』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T11:10:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5b8323cc16d5338738e80c2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b8323cc16d5338738e80c2d/text_witness",
+      "excerpt_sha256": "c53ef7ac8dde46e92619ef301e63a238e36f6e073b15bafaa2fc3ce15bd7e14e"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-49-15269-html-1e707f",
+    "url": "https://www.aozora.gr.jp/cards/000879/files/49_15269.html",
+    "title": "芥川龍之介『奉教人の死』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T11:10:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8ae496a9b83a5a95e2471ab4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8ae496a9b83a5a95e2471ab4/text_witness",
+      "excerpt_sha256": "a92a0117ed489aad7958c62057718f6687aaf82de063d56cf9e467da3d536ccd"
+    }
+  ]
+}

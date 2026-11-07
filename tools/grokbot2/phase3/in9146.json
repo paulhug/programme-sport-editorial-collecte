@@ -1,0 +1,777 @@
+{
+ "lot": "9146",
+ "sources": [
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-42-15228-html-51ed5c",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/42_15228.html",
+   "title": "芥川龍之介『鼻』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-43015-17432-html-988250",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/43015_17432.html",
+   "title": "芥川龍之介『杜子春』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-24453-47037-html-d3b5b6",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/24453_47037.html",
+   "title": "芥川龍之介『蜜柑』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-128-15261-html-878268",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/128_15261.html",
+   "title": "芥川龍之介『羅生門』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-55-14824-html-584ffd",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/55_14824.html",
+   "title": "芥川龍之介『芋粥』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-61-15130-html-2b45eb",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/61_15130.html",
+   "title": "芥川龍之介『地獄変』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-105-15146-html-9edb5d",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/105_15146.html",
+   "title": "芥川龍之介『南京の基督』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-66-14906-html-50abec",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/66_14906.html",
+   "title": "芥川龍之介『開化の殺人』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-116-15168-html-50dfa7",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/116_15168.html",
+   "title": "芥川龍之介『おぎん』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-24454-47036-html-3a10f6",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/24454_47036.html",
+   "title": "芥川龍之介『藪の中』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-49-15269-html-1e707f",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/49_15269.html",
+   "title": "芥川龍之介『奉教人の死』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-72-14932-html-3ba877",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/72_14932.html",
+   "title": "芥川龍之介『枯野抄』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-43016-16836-html-da92aa",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/43016_16836.html",
+   "title": "芥川龍之介『トロッコ』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-16-14570-html-7b780a",
+   "url": "https://www.aozora.gr.jp/cards/000879/files/16_14570.html",
+   "title": "芥川龍之介『秋』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:10:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora. Ruby retiré. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-42-15228-html-51ed5c",
+   "locator": "鼻 | 内供は実にこの鼻によって傷つけられる",
+   "text_witness": "内供は実にこの鼻によって傷つけられる自尊心のために苦しんだのである。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Naigu souffrait, en vérité, d’un amour-propre blessé par ce nez.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "鼻",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 鼻 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『鼻』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/42_15228.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-43015-17432-html-988250",
+   "locator": "杜子春 | どうして又人間に愛想が尽きたのだ？",
+   "text_witness": "どうして又人間に愛想が尽きたのだ？",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Pourquoi, encore une fois, en as-tu eu assez des hommes ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "杜子春",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 杜子春 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『杜子春』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/43015_17432.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-24453-47037-html-d3b5b6",
+   "locator": "蜜柑 | 不可解な、下等な、退屈な人生の象徴で",
+   "text_witness": "不可解な、下等な、退屈な人生の象徴でなくて何であらう。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Qu’était-ce, sinon le symbole d’une vie incompréhensible, basse et ennuyeuse ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "蜜柑",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 蜜柑 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『蜜柑』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/24453_47037.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-128-15261-html-878268",
+   "locator": "羅生門 | 鴉は、勿論、門の上にある死人の肉を、",
+   "text_witness": "鴉は、勿論、門の上にある死人の肉を、啄みに來るのである。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Les corbeaux venaient, bien sûr, becqueter la chair des morts au-dessus de la porte.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "羅生門",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 羅生門 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『羅生門』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/128_15261.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-55-14824-html-584ffd",
+   "locator": "芋粥 | 一体旧記の著者などと云ふ者は、平凡な",
+   "text_witness": "一体旧記の著者などと云ふ者は、平凡な人間や話に、余り興味を持たなかつたらしい。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Les auteurs des vieilles chroniques semblaient s’intéresser fort peu aux gens ordinaires.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "芋粥",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 芋粥 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『芋粥』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/55_14824.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-61-15130-html-2b45eb",
+   "locator": "地獄変 | 兎に角當時天が下で、自分程の偉い人間",
+   "text_witness": "兎に角當時天が下で、自分程の偉い人間はないと思つてゐた男でございます。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "C’était, en tout cas, un homme qui se croyait le plus grand sous le ciel d’alors.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "地獄変",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 地獄変 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『地獄変』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/61_15130.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-105-15146-html-9edb5d",
+   "locator": "南京の基督 | ですから私はこの儘死んでも、必天国に",
+   "text_witness": "ですから私はこの儘死んでも、必天国に行かれると思つて居りました。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Aussi je croyais que, même morte ainsi, j’irais sûrement au paradis.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "南京の基督",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 南京の基督 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『南京の基督』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/105_15146.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-66-14906-html-50abec",
+   "locator": "開化の殺人 | 是に於て予は予の失恋の慰藉を神に求め",
+   "text_witness": "是に於て予は予の失恋の慰藉を神に求めたり。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "C’est alors que je demandai à Dieu la consolation de mon chagrin d’amour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "開化の殺人",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 開化の殺人 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『開化の殺人』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/66_14906.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-116-15168-html-50dfa7",
+   "locator": "おぎん | おぎんの心は両親のように、熱風に吹か",
+   "text_witness": "おぎんの心は両親のように、熱風に吹かれた沙漠ではない。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Le cœur d’Ogin n’était pas, comme celui de ses parents, un désert sous le vent chaud.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "おぎん",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « おぎん ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『おぎん』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/116_15168.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-24454-47036-html-3a10f6",
+   "locator": "藪の中 | あの死骸を見つけたのは、わたしに違ひ",
+   "text_witness": "あの死骸を見つけたのは、わたしに違ひございません。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "C’est bien moi qui ai trouvé ce cadavre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "藪の中",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 藪の中 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『藪の中』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/24454_47036.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-49-15269-html-1e707f",
+   "locator": "奉教人の死 | して父と仰ぐ伴天連も、兄とたのむ「し",
+   "text_witness": "して父と仰ぐ伴天連も、兄とたのむ「しめおん」も、皆その心を知らなんだ。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Ni le prêtre qu’il tenait pour père, ni Siméon qu’il tenait pour frère, ne connurent ce cœur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "奉教人の死",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 奉教人の死 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『奉教人の死』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/49_15269.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-72-14932-html-3ba877",
+   "locator": "枯野抄 | が、この厳な瞬間に突然座敷の片すみか",
+   "text_witness": "が、この厳な瞬間に突然座敷の片すみからは、不気味な笑ひ声が聞え出した。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Mais, en cet instant sévère, un rire inquiétant monta soudain d’un coin de la pièce.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "枯野抄",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 枯野抄 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『枯野抄』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/72_14932.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-43016-16836-html-da92aa",
+   "locator": "トロッコ | 良平は彼等を見た時から、何だか親しみ",
+   "text_witness": "良平は彼等を見た時から、何だか親しみ易いような気がした。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Dès qu’il les vit, Ryōhei eut le sentiment qu’on pouvait les approcher.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "トロッコ",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « トロッコ ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『トロッコ』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/43016_16836.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000879-files-16-14570-html-7b780a",
+   "locator": "秋 | その癖まづ照子を忘れるものは、何時も",
+   "text_witness": "その癖まづ照子を忘れるものは、何時も信子自身であつた。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Et pourtant, celle qui oubliait Teruko la première, c’était toujours Nobuko elle-même.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "芥川龍之介",
+   "character": null,
+   "work": {
+    "title": "秋",
+    "year": null,
+    "medium": "nouvelle"
+   },
+   "context_fr": "Nouvelle « 秋 ». Graphie historique d’Aozora.",
+   "reference": "芥川龍之介, 『秋』, 青空文庫, https://www.aozora.gr.jp/cards/000879/files/16_14570.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora ouvert, phrase lue après retrait des balises ruby. Elle n’est pas toujours contiguë dans le HTML brut. Note Grok Bot 2 : A.",
+    "Auteur « 芥川龍之介 » : le nom est dans le fichier ouvert.",
+    "Le budget de 25 mots compte les blancs : une phrase japonaise sans espace compte pour un seul jeton. La phrase retenue reste courte.",
+    "Année non lue nouvelle par nouvelle : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée. L’orthographe ancienne est modernisée seulement dans cette traduction."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000879-files-105-15146-html-9edb5d",
+    "url": "https://www.aozora.gr.jp/cards/000879/files/105_15146.html",
+    "title": "芥川龍之介『南京の基督』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T11:10:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "芥川龍之介, mort en 1927 : domaine public. Japonais lu sur la page HTML d’Aozora (aozora.gr.jp). Le balisage ruby a été retiré pour lire la phrase. Édition de base non contrôlée en fac-similé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9146"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d502c9b015612a53c0f60372",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d502c9b015612a53c0f60372/text_witness",
+      "excerpt_sha256": "f5e516c46e85584eb39760c8357d8eecc59f23f9bc143b55f2ce6285f390a113"
+    }
+  ]
+}
