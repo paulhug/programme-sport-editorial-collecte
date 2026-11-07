@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-4263c7",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2085&oldid=11891882",
+    "title": "Melville, Moby-Dick — Chapter 85",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:30:00Z",
+    "revision": "oldid 11891882",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9114"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f506e580db88f6796f1daba3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f506e580db88f6796f1daba3/text_witness",
+      "excerpt_sha256": "735adcbf5808ae38b0448e87d5ab2e8c7853e8cac8e4eeddd41de86b421a363d"
+    }
+  ]
+}

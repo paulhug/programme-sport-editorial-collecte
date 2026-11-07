@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-79f293",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%20114&oldid=11896181",
+    "title": "Melville, Moby-Dick — Chapter 114",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:30:00Z",
+    "revision": "oldid 11896181",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9114"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-40fc65341f2d48e76c706540",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40fc65341f2d48e76c706540/text_witness",
+      "excerpt_sha256": "399a25f63cc068e00544eb4bbdd884634d59ddb7c86209ea0dc90ac3f8755c43"
+    }
+  ]
+}

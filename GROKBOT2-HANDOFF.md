@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9113**
-- SHA de ce lot : `8dbe925802c84b20a6d15befb72bf77bd2deded1`
-- Parent avant le lot : `299453284fe34a491127629af766ab9081c16dec`
-- Phrases prêtes dans le fichier d'entrée : 12 ; langues : en ; mots témoins : 134
+- Dernier lot publié : **9114**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `19ee4b9ff62e11245093df492dad7241a8ac8cc5`
+- Phrases prêtes dans le fichier d'entrée : 14 ; langues : en ; mots témoins : 149
 - Œuvres du lot : Moby-Dick
-- Prochain lot : **9114**
+- Prochain lot : **9115**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -252,11 +252,10 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Lot 9089 : Bierce, The Devil’s Dictionary, 26 fiches A, SHA `8f82952ee4dc51075436daa7701f064426f73440`. Réutiliser les sources du lot 9033 sans les réécrire ; respecter le budget déjà entamé. Ne pas reprendre l’entrée « AFRICAN ».
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
-- Session 9108–9113 : 9108 Austen, *Pride and Prejudice*, 12, `34ebd7d74e9678cc7b939c7247cb5dd9bc10af7e` ; 9109 Manzoni, *I promessi sposi*, 14, `657ba4efad7243ac6ec12b03c382131a2fb3f4bf` ; 9110 Brontë, *Jane Eyre*, 15, `6578533dc289921d27fd5f9222d18832ac513ae8` ; 9111 Melville, *Moby-Dick* ch. 1-49, 13, `bbfac8a3a2682840cb081a84d76592de2db7c172` ; 9112 Plutarque, *Vies* (Clough, témoin anglais, original grec), 12, `fa00e03b75acb267d76898697e257c91353709b7` ; 9113 *Moby-Dick* ch. 51-81, 12, `8dbe925802c84b20a6d15befb72bf77bd2deded1`.
-- Reste très fourni, une phrase par page : *Pride and Prejudice* après le ch. 55, *Jane Eyre* chapitres sautés, *Moby-Dick* après le ch. 81 (135 chapitres), *Plutarch's Lives (Clough)* une centaine de vies, *I promessi sposi* chapitres restants, *Fortunata y Jacinta* (77 sous-pages). *Gargantua* Marty-Laveaux mêle le texte et des notes modernes : ne pas prendre ces notes pour du Rabelais. Prochain lot **9114**.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
-- Session 9102–9107 : Épictète IV 13 `2c5f6d6` ; Cid + Encheiridion `1b1e1e0` (deux vers du Cid déjà officiels) ; Emerson First 19 `ca7027a`, Conduct 14 `3044eca`, Second 13 `004d6cb` ; Phèdre Didot 12 `efcf344`. Encheiridion = une page. Dhammapada, Tao (Legge), Proverbes/Ecclésiaste, Walden : pas de chapitres séparés. Prochain lot 9108.
+- Session 9108–9113 : Austen 12 `34ebd7d` ; Manzoni 14 `657ba4e` ; Jane Eyre 15 `6578533` ; Moby-Dick 13 `bbfac8a` puis 12 `8dbe925` ; Plutarque Clough 12 `fa00e03`. Reste : chapitres Austen, Eyre, Melville, vies de Plutarque, Promessi sposi, Fortunata. Gargantua : notes modernes mêlées au texte. Prochain lot 9114.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

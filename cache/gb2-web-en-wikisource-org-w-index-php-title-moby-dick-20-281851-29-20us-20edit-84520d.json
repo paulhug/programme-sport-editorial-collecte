@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-84520d",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%20126&oldid=11896409",
+    "title": "Melville, Moby-Dick — Chapter 126",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:30:00Z",
+    "revision": "oldid 11896409",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9114"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4cd88762038e82d07f0b63d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4cd88762038e82d07f0b63d9/text_witness",
+      "excerpt_sha256": "71730bf695073a2e74e3d3f34c886d6df9f52ee975569e7479192ca1c6228135"
+    }
+  ]
+}

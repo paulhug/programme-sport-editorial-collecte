@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-f634e6",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%20132&oldid=11896603",
+    "title": "Melville, Moby-Dick — Chapter 132",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:30:00Z",
+    "revision": "oldid 11896603",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9114"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-af59b908effcf346f17db0d0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af59b908effcf346f17db0d0/text_witness",
+      "excerpt_sha256": "86f8a97481da9c913a99ed88fb3b9328744677dc867be9915708669c638a2595"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-489788",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%20123&oldid=11896306",
+    "title": "Melville, Moby-Dick — Chapter 123",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:30:00Z",
+    "revision": "oldid 11896306",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9114"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0066583591302708b3d142a3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0066583591302708b3d142a3/text_witness",
+      "excerpt_sha256": "f8cb334c8788a497e39ee6a00765488d76cd1ed48d37a691b61c91ff8ce5422b"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-d15eb8",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%20119&oldid=11896271",
+    "title": "Melville, Moby-Dick — Chapter 119",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:30:00Z",
+    "revision": "oldid 11896271",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9114"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-971c1705a5a724cf0e5749e7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-971c1705a5a724cf0e5749e7/text_witness",
+      "excerpt_sha256": "385831d9780ae5167d4048e96d796168f9bbfbfc5c2347a2732fd8731e4a574e"
+    }
+  ]
+}
