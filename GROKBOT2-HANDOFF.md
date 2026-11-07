@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9149**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `e8e2a36a1ffad762ce4419c2e0f2f2306f8203b1`
 - Parent avant le lot : `ca782962aa3816c4fa2b38df5894a4615b5eebaf`
 - Phrases prêtes dans le fichier d'entrée : 14 ; langues : es ; mots témoins : 125
 - Œuvres du lot : Rimas
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9138–9145, hors Hugo : Allais 14 `93972ab` ; Jerome bateau 14 `eb5c651` ; Twain 14 `37c7205` ; Gitanjali 14 `78f547c` ; Lincoln 12 `971e819` ; Idle Thoughts 12 `86e149d` ; Allais suite 14 `0883d9d` ; Gitanjali suite 14 `965769c`. Rubaiyat non découpé par quatrain. Pierre Dac encore sous droit. Prochain lot 9146.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
