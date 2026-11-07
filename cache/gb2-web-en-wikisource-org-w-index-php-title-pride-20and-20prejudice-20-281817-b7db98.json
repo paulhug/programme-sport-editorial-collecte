@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-b7db98",
+    "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2037&oldid=15399138",
+    "title": "Jane Austen, Pride and Prejudice — Chapter 37",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:00:00Z",
+    "revision": "oldid 15399138",
+    "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c0c094d7f072846757da7cce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c0c094d7f072846757da7cce/text_witness",
+      "excerpt_sha256": "75c8863ecf3f009279ab7ad187952f31e2e050d8b84010f8793fd5d5506acdc1"
+    }
+  ]
+}

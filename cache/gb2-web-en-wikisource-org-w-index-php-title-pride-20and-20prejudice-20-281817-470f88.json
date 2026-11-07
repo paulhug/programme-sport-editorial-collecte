@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-470f88",
+    "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%201&oldid=15399108",
+    "title": "Jane Austen, Pride and Prejudice — Chapter 1",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:00:00Z",
+    "revision": "oldid 15399108",
+    "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e3246d9262ec5e1a2da549cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e3246d9262ec5e1a2da549cb/text_witness",
+      "excerpt_sha256": "908b3347f0e6df11f992f83788d935ee2c761a06dfc1cea8ff6c2d12e5423a09"
+    }
+  ]
+}

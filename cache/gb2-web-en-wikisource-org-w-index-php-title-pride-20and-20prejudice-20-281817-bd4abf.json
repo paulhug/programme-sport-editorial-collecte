@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-bd4abf",
+    "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2020&oldid=15399120",
+    "title": "Jane Austen, Pride and Prejudice — Chapter 20",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:00:00Z",
+    "revision": "oldid 15399120",
+    "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5f9f5b0ec04487adc41d5dbe",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5f9f5b0ec04487adc41d5dbe/text_witness",
+      "excerpt_sha256": "e531649d289647bf35a4ccbaa6f9ce209d30ab4679b70e99689a20a0d3a47f2f"
+    }
+  ]
+}

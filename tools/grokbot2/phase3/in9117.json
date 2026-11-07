@@ -1,0 +1,655 @@
+{
+ "lot": "9117",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-470f88",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%201&oldid=15399108",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 1",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399108",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-d0625f",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%203&oldid=15399130",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 3",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399130",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-5741db",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%204&oldid=15399141",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 4",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399141",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-2c7e94",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%207&oldid=15399166",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 7",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399166",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-aff939",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%208&oldid=15399167",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 8",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399167",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-9002a3",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%209&oldid=15399169",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 9",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399169",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-b05346",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2010&oldid=15399109",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 10",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399109",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-bd4abf",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2020&oldid=15399120",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 20",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399120",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-89a89e",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2023&oldid=15399123",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 23",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399123",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-cd767a",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2029&oldid=15399129",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 29",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399129",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-b7db98",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2037&oldid=15399138",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 37",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399138",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-9ea0cf",
+   "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2039&oldid=15399140",
+   "title": "Jane Austen, Pride and Prejudice — Chapter 39",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T06:00:00Z",
+   "revision": "oldid 15399140",
+   "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-470f88",
+   "locator": "Pride and Prejudice, ch. 1 | A single man of large fortune; four or fiv",
+   "text_witness": "A single man of large fortune; four or five thousand a-year.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Un homme seul, d’une grande fortune : quatre ou cinq mille par an.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 1. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 1, en.wikisource oldid 15399108.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-d0625f",
+   "locator": "Pride and Prejudice, ch. 3 | Jane was so admired, nothing could be like",
+   "text_witness": "Jane was so admired, nothing could be like it.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Jane était si admirée que rien ne pouvait y ressembler.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 3. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 3, en.wikisource oldid 15399130.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-5741db",
+   "locator": "Pride and Prejudice, ch. 4 | Compliments always take you by surprise, a",
+   "text_witness": "Compliments always take you by surprise, and me never.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Les compliments vous prennent toujours au dépourvu, et moi jamais.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 4. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 4, en.wikisource oldid 15399141.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-2c7e94",
+   "locator": "Pride and Prejudice, ch. 7 | The distance is nothing, when one has a mo",
+   "text_witness": "The distance is nothing, when one has a motive; only three miles.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "La distance n’est rien quand on a un motif : trois milles seulement.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 7. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 7, en.wikisource oldid 15399166.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-aff939",
+   "locator": "Pride and Prejudice, ch. 8 | I never met with anybody who delighted me ",
+   "text_witness": "I never met with anybody who delighted me so much.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je n’ai jamais rencontré personne qui me ravît autant.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 8. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 8, en.wikisource oldid 15399167.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-9002a3",
+   "locator": "Pride and Prejudice, ch. 9 | Of a fine, stout, healthy love it may.—Eve",
+   "text_witness": "Of a fine, stout, healthy love it may.—Every thing nourishes what is strong already.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "D’un amour solide, sain, vigoureux, cela se peut. Tout nourrit ce qui est déjà fort.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 9. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 9, en.wikisource oldid 15399169.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-b05346",
+   "locator": "Pride and Prejudice, ch. 10 | He repeated the question, with some surpri",
+   "text_witness": "He repeated the question, with some surprise at her silence.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Il répéta la question, un peu surpris de son silence.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 10. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 10, en.wikisource oldid 15399109.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-bd4abf",
+   "locator": "Pride and Prejudice, ch. 20 | Though her manner varied however, her dete",
+   "text_witness": "Though her manner varied however, her determination never did.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Sa manière variait, mais sa résolution, jamais.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 20. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 20, en.wikisource oldid 15399120.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-89a89e",
+   "locator": "Pride and Prejudice, ch. 23 | Nothing could ​console and nothing appease",
+   "text_witness": "Nothing could ​console and nothing appease her.—Nor did that day wear out her resentment.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Rien ne pouvait la consoler, rien l’apaiser. Ce jour-là n’usa pas non plus son ressentiment.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 23. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 23, en.wikisource oldid 15399123.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-cd767a",
+   "locator": "Pride and Prejudice, ch. 29 | Five daughters brought up at home without ",
+   "text_witness": "Five daughters brought up at home without a governess!—I never heard of such a thing.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Cinq filles élevées à la maison sans gouvernante ! Je n’ai jamais entendu pareille chose.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 29. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 29, en.wikisource oldid 15399129.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-b7db98",
+   "locator": "Pride and Prejudice, ch. 37 | Daughters are never of so much consequence",
+   "text_witness": "Daughters are never of so much consequence to a father.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Les filles ne sont jamais d’une si grande conséquence pour un père.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 37. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 37, en.wikisource oldid 15399138.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-9ea0cf",
+   "locator": "Pride and Prejudice, ch. 39 | I never saw such a long chin in my life.",
+   "text_witness": "I never saw such a long chin in my life.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je n’ai jamais vu un menton aussi long de ma vie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jane Austen",
+   "character": null,
+   "work": {
+    "title": "Pride and Prejudice",
+    "year": 1817,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre 39. 1817 est la date imprimée sur la page.",
+   "reference": "Jane Austen, Pride and Prejudice, chapitre 39, en.wikisource oldid 15399140.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Jane Austen » : le nom est sur la page ouverte.",
+    "1817 est l’année imprimée sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

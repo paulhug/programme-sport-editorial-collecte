@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-89a89e",
+    "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%2023&oldid=15399123",
+    "title": "Jane Austen, Pride and Prejudice — Chapter 23",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:00:00Z",
+    "revision": "oldid 15399123",
+    "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0b3be48676b2d7bf345afea6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b3be48676b2d7bf345afea6/text_witness",
+      "excerpt_sha256": "409ffbdbc48b886930650c8332506ba3ffadfeebfffab4422e2972e42ba3e64e"
+    }
+  ]
+}

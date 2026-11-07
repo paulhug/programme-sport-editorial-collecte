@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-9002a3",
+    "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%209&oldid=15399169",
+    "title": "Jane Austen, Pride and Prejudice — Chapter 9",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:00:00Z",
+    "revision": "oldid 15399169",
+    "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a945083cbd6cee5df7fbd96b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a945083cbd6cee5df7fbd96b/text_witness",
+      "excerpt_sha256": "024e5c2e38f945a57be686885577a821f8ab472a24dd84645550521448677bc2"
+    }
+  ]
+}

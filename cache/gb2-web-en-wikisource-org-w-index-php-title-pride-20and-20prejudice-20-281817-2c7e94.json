@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-pride-20and-20prejudice-20-281817-2c7e94",
+    "url": "https://en.wikisource.org/w/index.php?title=Pride%20and%20Prejudice%20%281817%29/Chapter%207&oldid=15399166",
+    "title": "Jane Austen, Pride and Prejudice — Chapter 7",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:00:00Z",
+    "revision": "oldid 15399166",
+    "rights": "Jane Austen, morte en 1817 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9117"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-25bcab767bf1d8ec0b5fad74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25bcab767bf1d8ec0b5fad74/text_witness",
+      "excerpt_sha256": "5cf55e15ee62d25973d945a4fbf79752f1fa3faa881d0f5ffb169d15f951de66"
+    }
+  ]
+}
