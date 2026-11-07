@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-d2742c",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%208&oldid=14267802",
+    "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 8",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:55:10Z",
+    "revision": "oldid 14267802",
+    "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7b089436b27d9b347958caef",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b089436b27d9b347958caef/text_witness",
+      "excerpt_sha256": "e9f9be45b02a4bc30b6d96e4fb3217dcbe081c786a81ae2707ff53f4b2385de2"
+    },
+    {
+      "candidate_id": "w2-c03ba80e335ce254991a97bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c03ba80e335ce254991a97bd/text_witness",
+      "excerpt_sha256": "c6b68f5ec0902b6ca0f408e1e0a82e9a044a7282dcef6fde122c8e1c04193561"
+    }
+  ]
+}

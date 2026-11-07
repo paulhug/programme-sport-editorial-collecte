@@ -1,0 +1,841 @@
+{
+ "lot": "9100",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-28f73e",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%201&oldid=14267464",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 1",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14267464",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-b9ac62",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%202&oldid=14267783",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 2",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14267783",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-2d6952",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%205&oldid=14267789",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 5",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14267789",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-253d3b",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%206&oldid=14267796",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 6",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14267796",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-d2742c",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%208&oldid=14267802",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 8",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14267802",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-c47e0e",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%209&oldid=14267807",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 9",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14267807",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-53b536",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%2010&oldid=14268146",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 10",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14268146",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-5baf01",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%2012&oldid=14268152",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 12",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14268152",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-bb7676",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%2013&oldid=14268157",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 13",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14268157",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-aa1055",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%2016&oldid=14268174",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 16",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14268174",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-6b7575",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%2017&oldid=14268177",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 17",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14268177",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-41636c",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%202/Chapter%2018&oldid=14268184",
+   "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 18",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:55:10Z",
+   "revision": "oldid 14268184",
+   "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9100"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-28f73e",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | For death or pain is not formidable, but the fear ",
+   "text_witness": "For death or pain is not formidable, but the fear of pain or death.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Car ce n’est pas la mort ou la douleur qui est redoutable, c’est la crainte de la douleur ou de la mort.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 1 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 1 », en.wikisource oldid 14267464.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14267464, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14267464).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "DARK"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-b9ac62",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | I have maintained that which was in my own power.",
+   "text_witness": "I have maintained that which was in my own power.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "J’ai maintenu ce qui était en mon pouvoir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 2 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 2 », en.wikisource oldid 14267783.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14267783, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14267783).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-b9ac62",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | Well, form my mind so as to accommodate itself to ",
+   "text_witness": "Well, form my mind so as to accommodate itself to any event.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Eh bien, forme mon esprit pour qu’il s’accommode de tout événement.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 2 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 2 », en.wikisource oldid 14267783.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14267783, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14267783).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-2d6952",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | How then is it said that some external things are ",
+   "text_witness": "How then is it said that some external things are according to nature and others contrary to nature?",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Comment dit-on alors que certaines choses extérieures sont selon la nature, et d’autres contre elle ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 5 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 5 », en.wikisource oldid 14267789.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14267789, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14267789).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-253d3b",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | But if you will listen to the truth, the way which",
+   "text_witness": "But if you will listen to the truth, the way which the tyrant sends you is shorter.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Mais si tu veux entendre la vérité, le chemin par où le tyran t’envoie est le plus court.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 6 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 6 », en.wikisource oldid 14267796.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14267796, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14267796).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-d2742c",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | No, but dying as becomes a god, sickening as becom",
+   "text_witness": "No, but dying as becomes a god, sickening as becomes a god.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Non : mourir comme il convient à un dieu, être malade comme il convient à un dieu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 8 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 8 », en.wikisource oldid 14267802.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14267802, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14267802).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-d2742c",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | Will you not then seek the nature of good in the r",
+   "text_witness": "Will you not then seek the nature of good in the rational animal?",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Ne chercheras-tu donc pas la nature du bien chez l’être raisonnable ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 8 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 8 », en.wikisource oldid 14267802.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14267802, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14267802).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-c47e0e",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | For this reason philosophers admonish us not to be",
+   "text_witness": "For this reason philosophers admonish us not to be satisfied with learning only, but also to add study, and then practice.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Voilà pourquoi les philosophes nous disent de ne pas nous contenter d’apprendre, mais d’y joindre l’étude, puis l’exercice.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 9 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 9 », en.wikisource oldid 14267807.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14267807, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14267807).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-53b536",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | Consider then from what things you have been separ",
+   "text_witness": "Consider then from what things you have been separated by reason.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Considère donc de quelles choses la raison t’a séparé.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 10 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 10 », en.wikisource oldid 14268146.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14268146, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14268146).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-5baf01",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | Do you also show the illiterate man the truth, and",
+   "text_witness": "Do you also show the illiterate man the truth, and you will see that he follows.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Montre aussi la vérité à l’homme sans lettres, et tu verras qu’il la suit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 12 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 12 », en.wikisource oldid 14268152.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14268152, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14268152).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-bb7676",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | He knows not what a crowd is or what the praise of",
+   "text_witness": "He knows not what a crowd is or what the praise of a crowd is.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Il ne sait ni ce qu’est une foule, ni ce qu’est l’éloge d’une foule.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 13 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 13 », en.wikisource oldid 14268157.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14268157, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14268157).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-aa1055",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | But we neither study these things nor care for the",
+   "text_witness": "But we neither study these things nor care for them.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Mais nous n’étudions pas ces choses, et nous ne nous en soucions pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 16 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 16 », en.wikisource oldid 14268174.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14268174, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14268174).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-6b7575",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | For this is the greatest proof of unhappiness and ",
+   "text_witness": "For this is the greatest proof of unhappiness and misery: I wish for something, and it does not happen.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "En voici la plus grande preuve de malheur : je désire quelque chose, et cela n’arrive pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 17 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 17 », en.wikisource oldid 14268177.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14268177, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14268177).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-41636c",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | Something of the kind happens also in diseases of ",
+   "text_witness": "Something of the kind happens also in diseases of the soul.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Il en va de même dans les maladies de l’âme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 18 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 18 », en.wikisource oldid 14268184.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14268184, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14268184).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-41636c",
+   "locator": "Epictetus, Discourses — The Discourses of Epictetus; with th | In this manner certainly, as philosophers say, als",
+   "text_witness": "In this manner certainly, as philosophers say, also diseases of the mind grow up.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "C’est ainsi, disent les philosophes, que croissent aussi les maladies de l’esprit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Discourses",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Chapter 18 » du Discourses. Phrase autonome, pas une réplique.",
+   "reference": "Epictetus, Discourses, « The Discourses of Epictetus; with the Encheiridion and Fragments/Book 2/Chapter 18 », en.wikisource oldid 14268184.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14268184, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Epictetus » : le nom « Epictetus » est dans le HTML de cette page (oldid 14268184).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Témoin : anglais de George Long (1877), non le grec.",
+    "Les Entretiens sont rapportés par Arrien ; la page les attribue à Épictète.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
