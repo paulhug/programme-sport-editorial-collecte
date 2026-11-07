@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9085**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`
 - Parent avant le lot : `d5af0c0e5edd15e941638b0a6028887a18ee1418`
 - Phrases prêtes dans le fichier d'entrée : 25 ; langues : fr ; mots témoins : 370
 - Œuvres du lot : Le Rouge et le Noir
@@ -243,6 +243,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
