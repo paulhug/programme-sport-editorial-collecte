@@ -141,7 +141,7 @@ def harvest(lot, prefix, lang, author, must, work, died, year_hint, medium, cats
         budget = 0
         kept_here = 0
         for sc, ex, tail in cands:
-            if len(picks) >= target or kept_here >= (2 if lang == "en" else 1):
+            if len(picks) >= target or kept_here >= 2:
                 break
             if budget + pipe.words(ex) > 25:
                 continue

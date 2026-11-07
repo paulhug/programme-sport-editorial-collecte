@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-pens-c3-a9es-20-28pascal-29-2e-20-dfba58",
+    "url": "https://fr.wikisource.org/w/index.php?title=Pens%C3%A9es%20%28Pascal%29/2e%20%C3%A9d.%20Desprez/XXIX&oldid=12466145",
+    "title": "Blaise Pascal, Pensées — Pensées (Pascal)/2e éd. Desprez/XXIX",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:34:56Z",
+    "revision": "oldid 12466145",
+    "rights": "Blaise Pascal, mort en 1662 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9088"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aad691e3accfa23b8f54d668",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aad691e3accfa23b8f54d668/text_witness",
+      "excerpt_sha256": "ae7f876cffa129bcf8ed076c0a9a8f6c26037fb3be2316d40b218256c6632559"
+    }
+  ]
+}

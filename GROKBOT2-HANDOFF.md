@@ -229,16 +229,16 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9087**
-- SHA de ce lot : `8c3b9fd3727d6f5bef84981015664e766480138f`
-- Parent avant le lot : `f368e85d05d767042a9d3e3853bc34be5d581c3b`
-- Phrases prêtes dans le fichier d'entrée : 36 ; langues : en ; mots témoins : 519
-- Œuvres du lot : Essays
-- Prochain lot : **9088**
+- Dernier lot publié : **9088**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `3e3834d8b3428982dfdcd7468d13148819328ae8`
+- Phrases prêtes dans le fichier d'entrée : 25 ; langues : fr ; mots témoins : 287
+- Œuvres du lot : Pensées
+- Prochain lot : **9089**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
-- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 103
+- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 109
 - Prochaines pistes : fr:L’Éducation sentimentale; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; fr:Germinal; fr:L’Assommoir; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
@@ -246,12 +246,12 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Lecture humaine obligatoire avant ingestion : le filtre `gnomic-v1` laisse passer du récit. Écarter les phrases coupées, les pages d’apparat (notes, presse, procès, « auteurs contemporains ») et les épigraphes mal attribuées.
 - Titres Wikisource sans chapitres séparés (ne pas insister) : L’Éducation sentimentale, Trois contes.
 - Session 9083–9085 : 79 fiches A, roman français. Ne pas enchaîner un autre roman français du XIXe.
-- Lot 9086 : Voltaire, Dictionnaire philosophique (Garnier 1878), 41 fiches A, SHA `cd0c3ac92ff6225fd10f24b99d3ee0d8a6a76e3d`.
-- Lot 9087 : Francis Bacon, Essays, 36 fiches A (le message de commit dit 37 ; l’ingestion en a gardé 36, une phrase écartée pour le budget de 25 mots), SHA `8c3b9fd3727d6f5bef84981015664e766480138f`. Traductions françaises de travail, non officielles. « Revenge is a kind of wild justice » était déjà dans l’index officiel.
-- HEAD après confirmation du lot 9087 : `7b11515b10daceb2fa8d17bed33a81e434a14b54`.
-- Prochain lot 9088 : autre langue. Gracián, Oráculo manual, n’a qu’une douzaine d’URL (groupes de 25 aforismos) : au plus une ou deux phrases neuves par URL, et beaucoup sont déjà au corpus. Lichtenberg et les maximes de Goethe ne sont pas découpés en sous-pages sur de.wikisource. Outil : `tools/grokbot2/phase3/maxims.py`.
+- Lot 9086 : Voltaire, Dictionnaire philosophique, 41 fiches A, SHA `cd0c3ac92ff6225fd10f24b99d3ee0d8a6a76e3d`.
+- Lot 9087 : Bacon, Essays, 36 fiches A (message de commit « 37 » inexact), SHA `8c3b9fd3727d6f5bef84981015664e766480138f`, traductions de travail. « Revenge is a kind of wild justice » déjà à l’index officiel.
+- Prochain : autre langue que le français et l’anglais déjà couverts ici. Gracián n’offre qu’une douzaine d’URL. Lichtenberg et Goethe Maximen ne sont pas en sous-pages. Outil : `tools/grokbot2/phase3/maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

@@ -1,5 +1,5 @@
 {
- "next_lot": 9088,
+ "next_lot": 9089,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -104,7 +104,13 @@
   "The Essays of Francis Bacon/XIII Of Goodness and Goodness of Nature",
   "The Essays of Francis Bacon/XLI Of Usury",
   "The Essays of Francis Bacon/XLIV Of Deformity",
-  "The Essays of Francis Bacon/XXXIX Of Custom and Education"
+  "The Essays of Francis Bacon/XXXIX Of Custom and Education",
+  "Pensées (Pascal)/2e éd. Desprez/IX",
+  "Pensées (Pascal)/2e éd. Desprez/X",
+  "Pensées (Pascal)/2e éd. Desprez/XII",
+  "Pensées (Pascal)/2e éd. Desprez/XIX",
+  "Pensées (Pascal)/2e éd. Desprez/XVIII",
+  "Pensées (Pascal)/2e éd. Desprez/XXIV"
  ],
  "dup_skipped": [
   "Dictionnaire philosophique/Garnier (1878)/Égalité",
@@ -117,17 +123,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9087",
-  "ready": 36,
-  "sha": "8c3b9fd3727d6f5bef84981015664e766480138f",
-  "parent": "f368e85d05d767042a9d3e3853bc34be5d581c3b",
+  "lot": "9088",
+  "ready": 25,
+  "sha": null,
+  "parent": "3e3834d8b3428982dfdcd7468d13148819328ae8",
   "works": [
-   "Essays"
+   "Pensées"
   ],
   "langs": [
-   "en"
+   "fr"
   ],
-  "words": 519
+  "words": 287
  },
  "leads": [
   "fr:L’Éducation sentimentale",
