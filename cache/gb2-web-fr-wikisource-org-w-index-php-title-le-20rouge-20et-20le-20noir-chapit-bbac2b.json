@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-bbac2b",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20LXV&oldid=3373607",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre LXV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:22:59Z",
+    "revision": "oldid 3373607",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9085"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-28bc0c05866418b25458f98e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-28bc0c05866418b25458f98e/text_witness",
+      "excerpt_sha256": "c4d8e49863340b45a2fae853c75f5e2e083a83e7ad249a8cb93ddc6212c70341"
+    },
+    {
+      "candidate_id": "w2-7abb0a603443d6977f4d1eca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7abb0a603443d6977f4d1eca/text_witness",
+      "excerpt_sha256": "761cfd7521c01426407f81af7b4bae1963daa2942c739ccdf20070acf75fa434"
+    }
+  ]
+}

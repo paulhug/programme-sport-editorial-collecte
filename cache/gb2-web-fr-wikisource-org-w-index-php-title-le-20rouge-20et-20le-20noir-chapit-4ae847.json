@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-4ae847",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20XLI&oldid=2260672",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre XLI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:22:59Z",
+    "revision": "oldid 2260672",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9085"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-72d7ca4cdd0ba20d2797ec36",
+      "excerpt_pointer": "data/candidates.jsonl#w2-72d7ca4cdd0ba20d2797ec36/text_witness",
+      "excerpt_sha256": "efcb51e03d4f1a284da09866eb2c0a43428edbeaf7b659b3dd619e8009e5c137"
+    },
+    {
+      "candidate_id": "w2-11a12542c9f861081d57ec13",
+      "excerpt_pointer": "data/candidates.jsonl#w2-11a12542c9f861081d57ec13/text_witness",
+      "excerpt_sha256": "08a0a9e0b2f7db94f84d7a0c357f03a81456099cdbd4c98690f6bd976abf3ccd"
+    }
+  ]
+}

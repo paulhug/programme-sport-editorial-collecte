@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-3eb225",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20LXXI&oldid=2261145",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre LXXI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:22:59Z",
+    "revision": "oldid 2261145",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9085"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f528d85ef1322051f39bc3d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f528d85ef1322051f39bc3d9/text_witness",
+      "excerpt_sha256": "eb44facdae63377b8cc4a6a420215cf5036787bdb504e3c8a9adf93a6ccd2646"
+    }
+  ]
+}

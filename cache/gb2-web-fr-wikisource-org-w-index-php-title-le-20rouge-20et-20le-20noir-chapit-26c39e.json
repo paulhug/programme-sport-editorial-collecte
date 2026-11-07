@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-26c39e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20X&oldid=2260090",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre X",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:22:59Z",
+    "revision": "oldid 2260090",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9085"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-638bfa1d996ab2f29363cff2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-638bfa1d996ab2f29363cff2/text_witness",
+      "excerpt_sha256": "91d00c452dce08d963e2380d5beb99ca61eeeef050ac409607cb52eb93150e9c"
+    }
+  ]
+}

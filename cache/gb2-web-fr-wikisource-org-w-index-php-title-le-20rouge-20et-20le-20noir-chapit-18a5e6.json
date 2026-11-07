@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-18a5e6",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20XIX&oldid=2260095",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre XIX",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:22:59Z",
+    "revision": "oldid 2260095",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9085"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bd71a77677e775423a1616a5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bd71a77677e775423a1616a5/text_witness",
+      "excerpt_sha256": "9504f6c4af9249cbede12d6a066985860c8ab378c54e420b445f51278dd178b1"
+    }
+  ]
+}

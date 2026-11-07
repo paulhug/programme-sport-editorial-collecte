@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-c22daf",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20XIII&oldid=2260093",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre XIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:22:59Z",
+    "revision": "oldid 2260093",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9085"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3488280a9fd634224cf6fbee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3488280a9fd634224cf6fbee/text_witness",
+      "excerpt_sha256": "aa5dfec94805ddb7ce072eac0aa5c88daae5a2b023ed72c75308fb6f378af4e1"
+    }
+  ]
+}

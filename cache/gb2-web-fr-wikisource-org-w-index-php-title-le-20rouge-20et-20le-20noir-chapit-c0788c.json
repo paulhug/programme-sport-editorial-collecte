@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-c0788c",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20LXVII&oldid=2261067",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre LXVII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:22:59Z",
+    "revision": "oldid 2261067",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9085"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4f7650f5a9aebe17afa72a8e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4f7650f5a9aebe17afa72a8e/text_witness",
+      "excerpt_sha256": "b3cece5ce5b6a8488686ba0e6c25a0094ae4d0e185084a2f4b04bf47a133ada4"
+    },
+    {
+      "candidate_id": "w2-88795b0b2f7aef3b60c59e08",
+      "excerpt_pointer": "data/candidates.jsonl#w2-88795b0b2f7aef3b60c59e08/text_witness",
+      "excerpt_sha256": "ed3d729bf8afa1a37716ebd5067ff05ed4cfaa9e39a2a23c4d7eb3c2bd1e6136"
+    }
+  ]
+}

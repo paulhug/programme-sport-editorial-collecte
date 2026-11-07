@@ -1,5 +1,5 @@
 {
- "next_lot": 9085,
+ "next_lot": 9086,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -44,31 +44,34 @@
   "Le Rouge et le Noir/Chapitre LVI",
   "Le Rouge et le Noir/Chapitre LXI",
   "Le Rouge et le Noir/Chapitre LXII",
-  "Le Rouge et le Noir/Chapitre LXIII"
+  "Le Rouge et le Noir/Chapitre LXIII",
+  "Le Rouge et le Noir/Chapitre LXIX",
+  "Le Rouge et le Noir/Chapitre LXVI",
+  "Le Rouge et le Noir/Chapitre LXXII",
+  "Le Rouge et le Noir/Chapitre VI",
+  "Le Rouge et le Noir/Chapitre XL"
  ],
  "dup_skipped": [],
  "low_yield": [],
  "exhausted": [
-  "Madame Bovary/"
+  "Madame Bovary/",
+  "Salammbô/"
  ],
  "last": {
-  "lot": "9084",
+  "lot": "9085",
   "ready": 25,
-  "sha": "3716e46790a04ad3312788d206b14c5ab7f3b852",
-  "parent": "8c98521d96557e8a26b8ecbf54ac5e39a5cb6b93",
+  "sha": null,
+  "parent": "d5af0c0e5edd15e941638b0a6028887a18ee1418",
   "works": [
-   "Bouvard et Pécuchet",
-   "Le Rouge et le Noir",
-   "Salammbô"
+   "Le Rouge et le Noir"
   ],
   "langs": [
    "fr"
   ],
-  "words": 408
+  "words": 370
  },
  "leads": [
   "fr:L’Éducation sentimentale",
-  "fr:Salammbô",
   "fr:Bouvard et Pécuchet",
   "fr:Trois contes",
   "fr:Le Rouge et le Noir",
@@ -79,6 +82,7 @@
   "fr:Les Travailleurs de la mer",
   "fr:Quatrevingt-treize",
   "fr:Germinal",
+  "fr:L’Assommoir",
   "Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf."
  ]
 }

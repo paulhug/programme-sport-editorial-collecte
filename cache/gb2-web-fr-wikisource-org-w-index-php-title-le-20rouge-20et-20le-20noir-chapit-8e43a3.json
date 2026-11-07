@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-8e43a3",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20XIV&oldid=2260094",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre XIV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:22:59Z",
+    "revision": "oldid 2260094",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9085"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0106d8ceba6ca2a223645936",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0106d8ceba6ca2a223645936/text_witness",
+      "excerpt_sha256": "df059e6c02fb8fb78ab2ac4d35bb0d25215ff25a2f33e69f4c53248e9754d4e4"
+    }
+  ]
+}

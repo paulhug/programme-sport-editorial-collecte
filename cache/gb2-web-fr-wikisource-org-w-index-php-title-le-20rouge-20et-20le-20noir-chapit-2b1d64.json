@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-2b1d64",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20LXVIII&oldid=2261069",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre LXVIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:22:59Z",
+    "revision": "oldid 2261069",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9085"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2c2a58659a9d45375abd89cf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2c2a58659a9d45375abd89cf/text_witness",
+      "excerpt_sha256": "9e666fff204f3d9da2664a9a18241365d218ba4c52287a0a916e5d7d41baecfe"
+    }
+  ]
+}

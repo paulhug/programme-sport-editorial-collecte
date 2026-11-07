@@ -316,6 +316,8 @@ def score_sentence(sent, lang):
         return None
     if not re.match(r"^[«\"“]*\s*[A-ZÀ-ÖØ-ÞА-ЯЁ]", sent):
         return None
+    if sent.count("(") != sent.count(")") or sent.count("«") != sent.count("»"):
+        return None
     low = sent.lower()
     toks = set(re.findall(r"[^\W\d_]+", low, flags=re.U))
     strong = set(lex.get("strong") or [])
