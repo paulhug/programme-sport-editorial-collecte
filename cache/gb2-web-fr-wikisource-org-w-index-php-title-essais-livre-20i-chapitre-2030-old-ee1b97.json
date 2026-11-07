@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20i-chapitre-2030-old-ee1b97",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20I/Chapitre%2030&oldid=15390692",
+    "title": "Michel de Montaigne, Essais — Essais/Livre I/Chapitre 30",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:39:30Z",
+    "revision": "oldid 15390692",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9090"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8a61c7fd1a959862b31f8f33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8a61c7fd1a959862b31f8f33/text_witness",
+      "excerpt_sha256": "3a914e4fa5b4aee02d800cf232968030bf00c1f9c2b1e07629e530086e3ab425"
+    },
+    {
+      "candidate_id": "w2-5a814a306adca8913cd44cac",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5a814a306adca8913cd44cac/text_witness",
+      "excerpt_sha256": "1a687676144b2af0fc6bbaba70c50b128cf058d22e8207c49f1973651019b6cc"
+    }
+  ]
+}

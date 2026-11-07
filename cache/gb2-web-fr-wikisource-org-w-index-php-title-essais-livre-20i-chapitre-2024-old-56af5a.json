@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20i-chapitre-2024-old-56af5a",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20I/Chapitre%2024&oldid=1875620",
+    "title": "Michel de Montaigne, Essais — Essais/Livre I/Chapitre 24",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:39:30Z",
+    "revision": "oldid 1875620",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9090"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-90483386bc83dbb2d353dfc6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-90483386bc83dbb2d353dfc6/text_witness",
+      "excerpt_sha256": "9a26b9f4c0d2f69e47408e2e75ee155a8c4116efd1d8599d88250c4c2b54b9a3"
+    }
+  ]
+}

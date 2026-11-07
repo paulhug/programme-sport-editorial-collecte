@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20i-chapitre-202-oldi-a29b63",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20I/Chapitre%202&oldid=1875462",
+    "title": "Michel de Montaigne, Essais — Essais/Livre I/Chapitre 2",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:39:30Z",
+    "revision": "oldid 1875462",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9090"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-efead326ca01d312466ce4e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-efead326ca01d312466ce4e4/text_witness",
+      "excerpt_sha256": "bfa10262593d5a855124238a595d673624916a008ce5f9f05334c89c51cf97db"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20i-chapitre-2019-old-304756",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20I/Chapitre%2019&oldid=1875606",
+    "title": "Michel de Montaigne, Essais — Essais/Livre I/Chapitre 19",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:39:30Z",
+    "revision": "oldid 1875606",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9090"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-96fcc94109f988abe8c770b8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-96fcc94109f988abe8c770b8/text_witness",
+      "excerpt_sha256": "186d5424813286ba2ccf89b681d4f2f1f16aee15acfc5006a27fa02fb7dadaec"
+    }
+  ]
+}

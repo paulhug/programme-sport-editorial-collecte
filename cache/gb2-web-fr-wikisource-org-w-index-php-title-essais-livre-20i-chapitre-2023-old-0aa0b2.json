@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20i-chapitre-2023-old-0aa0b2",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20I/Chapitre%2023&oldid=1875619",
+    "title": "Michel de Montaigne, Essais — Essais/Livre I/Chapitre 23",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:39:30Z",
+    "revision": "oldid 1875619",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9090"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9cf15aa9b6a4f9c2f734f589",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cf15aa9b6a4f9c2f734f589/text_witness",
+      "excerpt_sha256": "ad5fb6908b38a23f88aec4077ffbe33aeca3a4f4c8fbdd17b529fff31b7f0834"
+    }
+  ]
+}

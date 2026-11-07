@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20i-chapitre-2018-old-410425",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20I/Chapitre%2018&oldid=1875605",
+    "title": "Michel de Montaigne, Essais — Essais/Livre I/Chapitre 18",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:39:30Z",
+    "revision": "oldid 1875605",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9090"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5d6e8b26f7a8ea2f09c20691",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5d6e8b26f7a8ea2f09c20691/text_witness",
+      "excerpt_sha256": "a71bcee2525eccba4c6d5b1f897a8cb4f7a66d51448b3f3ec79c30918d179f76"
+    },
+    {
+      "candidate_id": "w2-23cbc579adee64d0b5844dc7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23cbc579adee64d0b5844dc7/text_witness",
+      "excerpt_sha256": "c5c006c758af80eaad2ba6828ea6a5eac97f60d484f5222ac8b5c1594922ea7f"
+    }
+  ]
+}

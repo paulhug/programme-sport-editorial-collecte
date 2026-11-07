@@ -229,16 +229,16 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9089**
-- SHA de ce lot : `8f82952ee4dc51075436daa7701f064426f73440`
-- Parent avant le lot : `39b328d1cffb04a0b5211ea2946d35db6d4c8ce8`
-- Phrases prêtes dans le fichier d'entrée : 26 ; langues : en ; mots témoins : 192
-- Œuvres du lot : The Devil's Dictionary
-- Prochain lot : **9090**
+- Dernier lot publié : **9090**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `1bdf0c560d4fbbcb9d06c73a316a6e12e282c654`
+- Phrases prêtes dans le fichier d'entrée : 26 ; langues : fr ; mots témoins : 307
+- Œuvres du lot : Essais
+- Prochain lot : **9091**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
-- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 113
+- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 125
 - Prochaines pistes : fr:L’Éducation sentimentale; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; fr:Germinal; fr:L’Assommoir; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
@@ -248,12 +248,12 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9083–9085 : 79 fiches A, roman français. Ne pas enchaîner un autre roman français du XIXe.
 - Lot 9086 : Voltaire, Dictionnaire philosophique, 41 fiches A, SHA `cd0c3ac92ff6225fd10f24b99d3ee0d8a6a76e3d`.
 - Lot 9087 : Bacon, Essays, 36 fiches A (message de commit « 37 » inexact), SHA `8c3b9fd3727d6f5bef84981015664e766480138f`, traductions de travail. « Revenge is a kind of wild justice » déjà à l’index officiel.
-- Lot 9088 : Pascal, Pensées, édition Desprez 1670, 25 fiches A, SHA `7e426f4e63267227a53f3ce5d792360604904f2c`.
-- Lot 9089 : Bierce, The Devil’s Dictionary, 26 fiches A, SHA `8f82952ee4dc51075436daa7701f064426f73440`, traductions de travail. Les lettres déjà au manifeste (lot 9033) ont été réutilisées sans réécrire la source ; le budget restant de 25 mots a été respecté. L’entrée « AFRICAN » (insulte raciale) n’a pas été retenue.
-- HEAD après confirmation du lot 9089 : `c07bf5b1644b3817dbaf64b3cf8453e0a21bb895`.
-- Pistes écartées pour 9090 : calendrier de Pudd’nhead Wilson, presque entièrement déjà dans l’index officiel ; Lichtenberg et Goethe Maximen sans sous-pages ; Gracián, une douzaine d’URL seulement. Pages uniques encore ouvertes (25 mots chacune) : Vauvenargues (3 URL), La Rochefoucauld, Wilde « Phrases and Philosophies », sections Pascal XXVIII–XXXII non prises. Outil : `tools/grokbot2/phase3/maxims.py`.
+- Lot 9088 : Pascal, Pensées, Desprez 1670, 25 fiches A, SHA `7e426f4e63267227a53f3ce5d792360604904f2c`.
+- Lot 9089 : Bierce, The Devil’s Dictionary, 26 fiches A, SHA `8f82952ee4dc51075436daa7701f064426f73440`. Réutiliser les sources du lot 9033 sans les réécrire ; respecter le budget déjà entamé. Ne pas reprendre l’entrée « AFRICAN ».
+- Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

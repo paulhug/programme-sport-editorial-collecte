@@ -1,5 +1,5 @@
 {
- "next_lot": 9090,
+ "next_lot": 9091,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -114,7 +114,19 @@
   "The Devil's Dictionary/J",
   "The Devil's Dictionary/X",
   "The Devil's Dictionary/M",
-  "The Devil's Dictionary/Z"
+  "The Devil's Dictionary/Z",
+  "Essais/Livre I/Chapitre 5",
+  "Essais/Livre I/Chapitre 6",
+  "Essais/Livre I/Chapitre 8",
+  "Essais/Livre I/Chapitre 22",
+  "Essais/Livre I/Chapitre 1",
+  "Essais/Livre I/Chapitre 10",
+  "Essais/Livre I/Chapitre 15",
+  "Essais/Livre I/Chapitre 16",
+  "Essais/Livre I/Chapitre 17",
+  "Essais/Livre I/Chapitre 21",
+  "Essais/Livre I/Chapitre 29",
+  "Essais/Livre I/Chapitre 31"
  ],
  "dup_skipped": [
   "Dictionnaire philosophique/Garnier (1878)/Égalité",
@@ -188,17 +200,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9089",
+  "lot": "9090",
   "ready": 26,
-  "sha": "8f82952ee4dc51075436daa7701f064426f73440",
-  "parent": "39b328d1cffb04a0b5211ea2946d35db6d4c8ce8",
+  "sha": null,
+  "parent": "1bdf0c560d4fbbcb9d06c73a316a6e12e282c654",
   "works": [
-   "The Devil's Dictionary"
+   "Essais"
   ],
   "langs": [
-   "en"
+   "fr"
   ],
-  "words": 192
+  "words": 307
  },
  "leads": [
   "fr:L’Éducation sentimentale",

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20i-chapitre-209-oldi-4c9e35",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20I/Chapitre%209&oldid=1875562",
+    "title": "Michel de Montaigne, Essais — Essais/Livre I/Chapitre 9",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:39:30Z",
+    "revision": "oldid 1875562",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9090"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-63a915a0f1b3be7d952dc310",
+      "excerpt_pointer": "data/candidates.jsonl#w2-63a915a0f1b3be7d952dc310/text_witness",
+      "excerpt_sha256": "6dcb8ae8b74cd7ba58ddddb7e22600e2ce6ad731b158f2e979f9f59288440568"
+    },
+    {
+      "candidate_id": "w2-d155edc6d7dad854113a058e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d155edc6d7dad854113a058e/text_witness",
+      "excerpt_sha256": "ca478f70ff0eaa84fe662117bb4f853fb9057d5affaf4339ba159bef09ba9a16"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20i-chapitre-2014-old-fea9e7",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20I/Chapitre%2014&oldid=1875622",
+    "title": "Michel de Montaigne, Essais — Essais/Livre I/Chapitre 14",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:39:30Z",
+    "revision": "oldid 1875622",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9090"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4a0eba39f6208eef615c72e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a0eba39f6208eef615c72e3/text_witness",
+      "excerpt_sha256": "5373c073f4b4580e190879143ebc75a5cefd133ccff12db833c846c1bf147592"
+    },
+    {
+      "candidate_id": "w2-13edd0393c22a54b643af0a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-13edd0393c22a54b643af0a1/text_witness",
+      "excerpt_sha256": "09f2d0c4db116e818e3c0a4f266871a935739b388d3d122b17ecf580196bb7f2"
+    }
+  ]
+}
