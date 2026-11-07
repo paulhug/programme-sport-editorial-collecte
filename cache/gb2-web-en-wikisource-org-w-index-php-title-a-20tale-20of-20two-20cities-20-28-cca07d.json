@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-cca07d",
+    "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Second/Chapter%20X&oldid=13657046",
+    "title": "Dickens, A Tale of Two Cities — Book the Second/Chapter X",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:40:00Z",
+    "revision": "oldid 13657046",
+    "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9126"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b63c1d2b334b2fc11f51dc9e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b63c1d2b334b2fc11f51dc9e/text_witness",
+      "excerpt_sha256": "050d1dc8f97747751bdb11c61234d3f41505d81335570b64bbb86f583f17ade0"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-1ca9a8",
+    "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20First/Chapter%20IV&oldid=13657061",
+    "title": "Dickens, A Tale of Two Cities — Book the First/Chapter IV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:40:00Z",
+    "revision": "oldid 13657061",
+    "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9126"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-770d15cb0d561c88934c99b1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-770d15cb0d561c88934c99b1/text_witness",
+      "excerpt_sha256": "e056797ca377cffb0c440b17f63a338d5c44637e2aff500c1b8c85c313b32c15"
+    }
+  ]
+}
