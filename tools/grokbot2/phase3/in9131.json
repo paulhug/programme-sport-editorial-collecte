@@ -1,0 +1,655 @@
+{
+ "lot": "9131",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-652de3",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20First/Chapter%20V&oldid=13657031",
+   "title": "Dickens, A Tale of Two Cities — Book the First/Chapter V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657031",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-799a6b",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Second/Chapter%20XV&oldid=13657028",
+   "title": "Dickens, A Tale of Two Cities — Book the Second/Chapter XV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657028",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-214aa7",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Second/Chapter%20XVI&oldid=13657018",
+   "title": "Dickens, A Tale of Two Cities — Book the Second/Chapter XVI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657018",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-67a8d9",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Second/Chapter%20XXI&oldid=13657029",
+   "title": "Dickens, A Tale of Two Cities — Book the Second/Chapter XXI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657029",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-f36a02",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Second/Chapter%20XXIV&oldid=13657019",
+   "title": "Dickens, A Tale of Two Cities — Book the Second/Chapter XXIV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657019",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-b88178",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Third/Chapter%20VII&oldid=13657036",
+   "title": "Dickens, A Tale of Two Cities — Book the Third/Chapter VII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657036",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-54b51f",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Third/Chapter%20VIII&oldid=13657017",
+   "title": "Dickens, A Tale of Two Cities — Book the Third/Chapter VIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657017",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-4203aa",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Third/Chapter%20X&oldid=13657062",
+   "title": "Dickens, A Tale of Two Cities — Book the Third/Chapter X",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657062",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-dc7b2f",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Third/Chapter%20XI&oldid=13657058",
+   "title": "Dickens, A Tale of Two Cities — Book the Third/Chapter XI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657058",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-79eef1",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Third/Chapter%20XII&oldid=13657037",
+   "title": "Dickens, A Tale of Two Cities — Book the Third/Chapter XII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657037",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-54fcf8",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Third/Chapter%20XIII&oldid=13657054",
+   "title": "Dickens, A Tale of Two Cities — Book the Third/Chapter XIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657054",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-1e583b",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Third/Chapter%20XIV&oldid=13657064",
+   "title": "Dickens, A Tale of Two Cities — Book the Third/Chapter XIV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:30:00Z",
+   "revision": "oldid 13657064",
+   "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-652de3",
+   "locator": "A Tale of Two Cities, Book the First/Chapter V | At last, the top of the staircas",
+   "text_witness": "At last, the top of the staircase was gained, and they stopped for the third time.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Enfin le haut de l’escalier fut atteint, et ils s’arrêtèrent pour la troisième fois.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the First/Chapter V.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the First/Chapter V, en.wikisource oldid 13657031.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-799a6b",
+   "locator": "A Tale of Two Cities, Book the Second/Chapter XV | Never,\" answered the mender of r",
+   "text_witness": "Never,\" answered the mender of roads, recovering his perpendicular.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Jamais, répondit le cantonnier, retrouvant sa verticale.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Second/Chapter XV.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Second/Chapter XV, en.wikisource oldid 13657028.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-214aa7",
+   "locator": "A Tale of Two Cities, Book the Second/Chapter XVI | Not at all, but I hope to know i",
+   "text_witness": "Not at all, but I hope to know it better.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Pas du tout, mais j’espère le connaître mieux.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Second/Chapter XVI.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Second/Chapter XVI, en.wikisource oldid 13657018.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-67a8d9",
+   "locator": "A Tale of Two Cities, Book the Second/Chapter XXI | Even when there were sounds of s",
+   "text_witness": "Even when there were sounds of sorrow among the rest, they were not harsh nor cruel.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Même quand il y avait des bruits de douleur parmi les autres, ils n’étaient ni durs ni cruels.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Second/Chapter XXI.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Second/Chapter XXI, en.wikisource oldid 13657029.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-f36a02",
+   "locator": "A Tale of Two Cities, Book the Second/Chapter XXIV | It was within half an hour or so",
+   "text_witness": "It was within half an hour or so of the time of closing.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "C’était à une demi-heure environ de l’heure de la fermeture.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Second/Chapter XXIV.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Second/Chapter XXIV, en.wikisource oldid 13657019.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-b88178",
+   "locator": "A Tale of Two Cities, Book the Third/Chapter VII | And yet his wife trembled, and a",
+   "text_witness": "And yet his wife trembled, and a vague but heavy fear was upon her.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Et pourtant sa femme tremblait, et une peur vague mais lourde pesait sur elle.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Third/Chapter VII.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Third/Chapter VII, en.wikisource oldid 13657036.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-54b51f",
+   "locator": "A Tale of Two Cities, Book the Third/Chapter VIII | I go on duty soon, and can't ove",
+   "text_witness": "I go on duty soon, and can't overstay my time.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je prends mon service bientôt, et je ne peux pas dépasser mon temps.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Third/Chapter VIII.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Third/Chapter VIII, en.wikisource oldid 13657017.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-4203aa",
+   "locator": "A Tale of Two Cities, Book the Third/Chapter X | I had considered the question, a",
+   "text_witness": "I had considered the question, and had resolved to accept nothing.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "J’avais examiné la question, et j’avais résolu de n’accepter rien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Third/Chapter X.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Third/Chapter X, en.wikisource oldid 13657062.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-dc7b2f",
+   "locator": "A Tale of Two Cities, Book the Third/Chapter XI | We thank you with all our hearts",
+   "text_witness": "We thank you with all our hearts, and all our love and duty.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nous vous remercions de tout notre cœur, de tout notre amour et de tout notre devoir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Third/Chapter XI.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Third/Chapter XI, en.wikisource oldid 13657058.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-79eef1",
+   "locator": "A Tale of Two Cities, Book the Third/Chapter XII | Shall I do well, in the mean tim",
+   "text_witness": "Shall I do well, in the mean time, to show myself?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Ferai-je bien, en attendant, de me montrer ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Third/Chapter XII.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Third/Chapter XII, en.wikisource oldid 13657037.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-54fcf8",
+   "locator": "A Tale of Two Cities, Book the Third/Chapter XIII | He had never seen the instrument",
+   "text_witness": "He had never seen the instrument that was to terminate his life.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Il n’avait jamais vu l’instrument qui devait mettre fin à sa vie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Third/Chapter XIII.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Third/Chapter XIII, en.wikisource oldid 13657054.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-1e583b",
+   "locator": "A Tale of Two Cities, Book the Third/Chapter XIV | She had no time to lose, but mus",
+   "text_witness": "She had no time to lose, but must get ready at once.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Elle n’avait pas de temps à perdre, il fallait se préparer tout de suite.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charles Dickens",
+   "character": null,
+   "work": {
+    "title": "A Tale of Two Cities",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Book the Third/Chapter XIV.",
+   "reference": "Charles Dickens, A Tale of Two Cities, Book the Third/Chapter XIV, en.wikisource oldid 13657064.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, édition 1898, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charles Dickens » : le nom est sur la page ouverte.",
+    "Année de composition non lue : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "DRAMATIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

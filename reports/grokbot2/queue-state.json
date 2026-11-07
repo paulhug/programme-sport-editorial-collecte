@@ -1,5 +1,5 @@
 {
- "next_lot": 9131,
+ "next_lot": 9132,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9130",
+  "lot": "9131",
   "ready": 12,
-  "sha": "3316fbe1a9aec0c0c264c5dae4cb76f536f108be",
-  "parent": "2a5870e9d4df8fc92a252d540e72a68a6539a6f5",
+  "sha": null,
+  "parent": "e87b7ce04f5f3ba6f1d0397785923cc2ccdf9aab",
   "works": [
-   "Les Misérables"
+   "A Tale of Two Cities"
   ],
   "langs": [
-   "fr"
+   "en"
   ],
-  "words": 130
+  "words": 147
  },
  "leads": [
   "fr:L’Éducation sentimentale",

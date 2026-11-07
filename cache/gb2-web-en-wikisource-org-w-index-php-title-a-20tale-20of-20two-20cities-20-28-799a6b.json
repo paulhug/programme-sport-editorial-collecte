@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20tale-20of-20two-20cities-20-28-799a6b",
+    "url": "https://en.wikisource.org/w/index.php?title=A%20Tale%20of%20Two%20Cities%20%281898%29/Book%20the%20Second/Chapter%20XV&oldid=13657028",
+    "title": "Dickens, A Tale of Two Cities — Book the Second/Chapter XV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:30:00Z",
+    "revision": "oldid 13657028",
+    "rights": "Charles Dickens, mort en 1870 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9131"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c265e8433da0c6db275124e8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c265e8433da0c6db275124e8/text_witness",
+      "excerpt_sha256": "52766ed94ace9a4e55a97daaeca7aed32e87b6758504946d8519f210d25cadcb"
+    }
+  ]
+}
