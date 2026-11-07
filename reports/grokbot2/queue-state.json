@@ -1,5 +1,5 @@
 {
- "next_lot": 9087,
+ "next_lot": 9088,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -77,10 +77,39 @@
   "Dictionnaire philosophique/Garnier (1878)/Providence",
   "Dictionnaire philosophique/Garnier (1878)/Religion",
   "Dictionnaire philosophique/Garnier (1878)/Torture",
-  "Dictionnaire philosophique/Garnier (1878)/Âme"
+  "Dictionnaire philosophique/Garnier (1878)/Âme",
+  "The Essays of Francis Bacon/IV Of Revenge",
+  "The Essays of Francis Bacon/LI Of Faction",
+  "The Essays of Francis Bacon/LII Of Ceremonies and Respects",
+  "The Essays of Francis Bacon/Preface",
+  "The Essays of Francis Bacon/Title Page",
+  "The Essays of Francis Bacon/VIII Of Marriage and Single Life",
+  "The Essays of Francis Bacon/XLIX Of Suitors",
+  "The Essays of Francis Bacon/XLVI Of Gardens",
+  "The Essays of Francis Bacon/XLVII Of Negociating",
+  "The Essays of Francis Bacon/XV Of Seditions and Troubles",
+  "The Essays of Francis Bacon/XVII Of Superstition",
+  "The Essays of Francis Bacon/XVIII Of Travel",
+  "The Essays of Francis Bacon/XXII Of Cunning",
+  "The Essays of Francis Bacon/XXIV Of Innovations",
+  "The Essays of Francis Bacon/XXV Of Dispatch",
+  "The Essays of Francis Bacon/XXVI Of Seeming Wise",
+  "The Essays of Francis Bacon/XXXI Of Suspicion",
+  "The Essays of Francis Bacon/XXXIII Of Plantations",
+  "The Essays of Francis Bacon/XXXV Of Prophecies",
+  "The Essays of Francis Bacon/XXXVI Of Ambition",
+  "The Essays of Francis Bacon/XXXVII Of Masques and Triumphs",
+  "The Essays of Francis Bacon/LVIII Of Vicissitude of Things",
+  "The Essays of Francis Bacon/VI Of Simulation and Dissimulation",
+  "The Essays of Francis Bacon/XIII Of Goodness and Goodness of Nature",
+  "The Essays of Francis Bacon/XLI Of Usury",
+  "The Essays of Francis Bacon/XLIV Of Deformity",
+  "The Essays of Francis Bacon/XXXIX Of Custom and Education"
  ],
  "dup_skipped": [
-  "Dictionnaire philosophique/Garnier (1878)/Égalité"
+  "Dictionnaire philosophique/Garnier (1878)/Égalité",
+  "The Essays of Francis Bacon/IV Of Revenge",
+  "The Essays of Francis Bacon/XVI Of Atheism"
  ],
  "low_yield": [],
  "exhausted": [
@@ -88,17 +117,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9086",
-  "ready": 41,
-  "sha": "cd0c3ac92ff6225fd10f24b99d3ee0d8a6a76e3d",
-  "parent": "950e0506118229c314d83f234cf31f7cd0e527dc",
+  "lot": "9087",
+  "ready": 36,
+  "sha": null,
+  "parent": "f368e85d05d767042a9d3e3853bc34be5d581c3b",
   "works": [
-   "Dictionnaire philosophique"
+   "Essays"
   ],
   "langs": [
-   "fr"
+   "en"
   ],
-  "words": 534
+  "words": 519
  },
  "leads": [
   "fr:L’Éducation sentimentale",

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-aa569e",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XXIX%20Of%20the%20True%20Greatness%20of%20Kingdoms%20and%20Estates&oldid=6090506",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XXIX Of the True Greatness of Kingdoms and Estates",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6090506",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-efc3a54b4b067cd3caa9f67d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-efc3a54b4b067cd3caa9f67d/text_witness",
+      "excerpt_sha256": "0afc723b87a7a4b609de62cd6ab3089df0857c5f6358e7ecaf5775d42cc1b0a2"
+    }
+  ]
+}

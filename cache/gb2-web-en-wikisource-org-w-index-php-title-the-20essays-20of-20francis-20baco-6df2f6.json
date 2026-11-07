@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-6df2f6",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XXVIII%20Of%20Expense&oldid=6085184",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XXVIII Of Expense",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6085184",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-311357169feeaa5547d1442a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-311357169feeaa5547d1442a/text_witness",
+      "excerpt_sha256": "cc66f8b89a5b2afe036e14b103f72a44dd452664ed76a117e898f19f9d0d25ef"
+    }
+  ]
+}

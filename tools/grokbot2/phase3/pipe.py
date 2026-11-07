@@ -273,6 +273,9 @@ def strip_content(raw):
     m = re.search(r'id="mw-content-text"', raw)
     raw = raw[m.start():] if m else raw
     raw = re.split(r'id="mw-data-after-content"|class="printfooter"|id="catlinks"', raw)[0]
+    raw = re.sub(r"<ol[^>]*mw-references[\s\S]*?</ol>", " ", raw, flags=re.I)
+    raw = re.sub(r"<sup[\s\S]*?</sup>", " ", raw, flags=re.I)
+    raw = re.sub(r"<table[\s\S]*?</table>", " ", raw, flags=re.I)
     return strip_full(raw)
 
 def fetch_html(lang, title, revid):

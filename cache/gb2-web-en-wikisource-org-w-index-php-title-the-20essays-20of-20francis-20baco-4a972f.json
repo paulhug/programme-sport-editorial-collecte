@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-4a972f",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XXXIV%20Of%20Riches&oldid=6090528",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XXXIV Of Riches",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6090528",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-72f56eb4558c1e5b32158519",
+      "excerpt_pointer": "data/candidates.jsonl#w2-72f56eb4558c1e5b32158519/text_witness",
+      "excerpt_sha256": "891611446d53803f12b8edf9ee39a1e998aeadfc836a272b55a21c345e50ed1a"
+    }
+  ]
+}

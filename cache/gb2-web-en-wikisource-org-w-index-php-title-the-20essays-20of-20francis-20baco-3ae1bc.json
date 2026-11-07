@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-3ae1bc",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/I%20Of%20Truth&oldid=6082962",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/I Of Truth",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6082962",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7ca0984e62c05daa01d8a575",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7ca0984e62c05daa01d8a575/text_witness",
+      "excerpt_sha256": "61ef810381de658fba6ff3f0daaf2baeebac0be526760edf45e03892a510dd62"
+    }
+  ]
+}

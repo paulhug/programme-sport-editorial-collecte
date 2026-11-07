@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-b46018",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/LIV%20Of%20Vain-Glory&oldid=6092086",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/LIV Of Vain-Glory",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6092086",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-839a4318e44d474b1269394b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-839a4318e44d474b1269394b/text_witness",
+      "excerpt_sha256": "1859a343326f3e2f78caa6123072def49ac7a1743b563c73b57444781b4c44ec"
+    }
+  ]
+}

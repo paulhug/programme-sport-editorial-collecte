@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-04a081",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XII%20Of%20Boldness&oldid=6083275",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XII Of Boldness",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6083275",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8a054e7f7e963e31a8172aca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8a054e7f7e963e31a8172aca/text_witness",
+      "excerpt_sha256": "4e9dfbcb5985f83f5e8c640d2634b81088d578ec665307dea0720106e0d01a92"
+    }
+  ]
+}

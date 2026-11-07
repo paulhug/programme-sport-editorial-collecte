@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-e22e99",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XXXVIII%20Of%20Nature%20in%20Men&oldid=6090537",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XXXVIII Of Nature in Men",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6090537",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-755cd206a6de58bd880f77b4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-755cd206a6de58bd880f77b4/text_witness",
+      "excerpt_sha256": "825e97f4bd949f74d2107f27d6127728e344e1702096c1265c5a068b304cd91f"
+    }
+  ]
+}

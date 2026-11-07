@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-67e21a",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/LV%20Of%20Honour%20and%20Reputation&oldid=6092090",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/LV Of Honour and Reputation",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6092090",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-960bb77b56792e549959a4bf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-960bb77b56792e549959a4bf/text_witness",
+      "excerpt_sha256": "865f1266676972793c8d6adeb250db7d25935e05156d7fcb6674ba59959c3ce0"
+    }
+  ]
+}

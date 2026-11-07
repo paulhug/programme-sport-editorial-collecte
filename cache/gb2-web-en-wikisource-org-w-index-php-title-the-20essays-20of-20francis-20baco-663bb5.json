@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-663bb5",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XLII%20Of%20Youth%20and%20Age&oldid=6090568",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XLII Of Youth and Age",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6090568",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b92dcfa40c9b742189095f20",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b92dcfa40c9b742189095f20/text_witness",
+      "excerpt_sha256": "b1f94dd7cb6184e112f124737a8447ba95439701838d57e4918adc8135cf3b2c"
+    },
+    {
+      "candidate_id": "w2-22206aff7652f15093cec190",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22206aff7652f15093cec190/text_witness",
+      "excerpt_sha256": "222787be42631f29abf36f6ae7853fb3d3bfce477ff1dfda654978621ab5fe52"
+    }
+  ]
+}

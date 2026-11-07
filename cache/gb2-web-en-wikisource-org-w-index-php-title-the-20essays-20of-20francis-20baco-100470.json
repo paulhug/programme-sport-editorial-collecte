@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-100470",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XI%20Of%20Great%20Place&oldid=6083272",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XI Of Great Place",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6083272",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9b6da16e977e7bb14212dad6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b6da16e977e7bb14212dad6/text_witness",
+      "excerpt_sha256": "ce505037078f6be860e9afa6b41da99cf9706fe2d0390fcb3b40a5d1fd4ecce1"
+    },
+    {
+      "candidate_id": "w2-0d21a9b59d4074e7a1640502",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0d21a9b59d4074e7a1640502/text_witness",
+      "excerpt_sha256": "61121d124a48f384abb479b312628cfc27afd1bb0afd9e0093d5a0ffd812ef38"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-6e317f",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XLIII%20Of%20Beauty&oldid=6090569",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XLIII Of Beauty",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6090569",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d77d4c4d7a5d89686297fb74",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d77d4c4d7a5d89686297fb74/text_witness",
+      "excerpt_sha256": "d98baefedaba2b942977748d72a830244051a3bf9ecd43c94742b4d383f10fbb"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-7ef07c",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XIX%20Of%20Empire&oldid=6083304",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XIX Of Empire",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6083304",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cd2a86e7d364e15e1338830c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cd2a86e7d364e15e1338830c/text_witness",
+      "excerpt_sha256": "3aad010cc351fff89c6ea5c39e5c05bf7a16d7afe085c74dc2602c224a8a4050"
+    }
+  ]
+}

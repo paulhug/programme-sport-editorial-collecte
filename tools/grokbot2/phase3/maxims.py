@@ -19,7 +19,9 @@ GEN = re.compile(
     r"justice|mort|amour|haine|espoir|illusion|folie|sagesse|devoir|vice|vertu|nature|"
     r"dieu|peur|crainte|loi|tyran|fanatisme|préjugé|superstition|tolérance|"
     r"happiness|misery|truth|virtue|vice|death|love|fear|reason|nature|god|justice|"
-    r"liberty|war|folly|wisdom|duty|soul|pride|vanity)\b|"
+    r"liberty|war|folly|wisdom|duty|soul|pride|vanity|fortune|honou?r|custom|knowledge|"
+    r"stud(y|ies)|reading|speech|anger|mind|power|beauty|riches|friendship|adversity|"
+    r"suspicion|cunning|ambition|praise|deformity|youth|marriage|discourse|counsel)\b|"
     r"\b(glück|wahrheit|tugend|laser|tod|liebe|furcht|vernunft|natur|seele|pflicht)\b|"
     r"\b(siempre|nunca|verdad|virtud|muerte|amor|razón|alma|deber)\b|"
     r"\b(sempre|mai|verità|virtù|morte|amore|ragione|anima|dovere)\b"
@@ -29,7 +31,7 @@ NARR = re.compile(
     r"\b(prit|dit|répondit|répliqua|s'écria|s’écria|alla|entra|sortit|mourut|raconta|"
     r"déclara|ajouta|murmura|demanda|he said|she said|sagte)\b",
     re.I)
-SKIP_TITLE = re.compile(r"table|notice|préface|avertissement|index|sommaire|appendice|notes|bibliographie|portrait", re.I)
+SKIP_TITLE = re.compile(r"table|notice|préface|avertissement|index|sommaire|appendice|notes|bibliographie|portrait|introduction|epistle", re.I)
 
 def ok_sentence(sent, lang):
     if pipe.BAD.search(sent) or any(ch.isdigit() for ch in sent):
@@ -37,7 +39,8 @@ def ok_sentence(sent, lang):
     if sent.count("(") != sent.count(")") or sent.count("«") != sent.count("»"):
         return None
     wc = pipe.words(sent)
-    if wc < 8 or wc > 22:
+    lo, hi = (7, 24) if lang == "en" else (8, 22)
+    if wc < lo or wc > hi:
         return None
     if not re.match(r"^[«\"“]*\s*[A-ZÀ-ÖØ-ÞА-ЯЁ]", sent):
         return None
@@ -138,7 +141,7 @@ def harvest(lot, prefix, lang, author, must, work, died, year_hint, medium, cats
         budget = 0
         kept_here = 0
         for sc, ex, tail in cands:
-            if len(picks) >= target or kept_here >= 1:
+            if len(picks) >= target or kept_here >= (2 if lang == "en" else 1):
                 break
             if budget + pipe.words(ex) > 25:
                 continue

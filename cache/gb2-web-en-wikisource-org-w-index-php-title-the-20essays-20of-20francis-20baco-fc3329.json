@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-fc3329",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XXX%20Of%20Regiment%20of%20Health&oldid=6090509",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XXX Of Regiment of Health",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6090509",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6c718aa2ad364fbcfa6b24ff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c718aa2ad364fbcfa6b24ff/text_witness",
+      "excerpt_sha256": "7fa418046e30ac6a2c3bd75b29250008244d329a9690c60f07d41bef430e6bad"
+    }
+  ]
+}

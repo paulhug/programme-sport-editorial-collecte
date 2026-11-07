@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-ca1ce7",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/II%20Of%20Death&oldid=6082988",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/II Of Death",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6082988",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a5b07b6bab74cb229d3ee2cb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a5b07b6bab74cb229d3ee2cb/text_witness",
+      "excerpt_sha256": "721b6c1f234d2aade17797a88fee3188e83d33f299be310d7b1c9081c4cdb847"
+    }
+  ]
+}

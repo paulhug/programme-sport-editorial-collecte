@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-abefb2",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XXIII%20Of%20Wisdom%20for%20a%20Man%27s%20Self&oldid=6085165",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XXIII Of Wisdom for a Man's Self",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6085165",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aeb708851b234a537e33113b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aeb708851b234a537e33113b/text_witness",
+      "excerpt_sha256": "b7ffa0f176477d295532fb428a5787fab4df0b61169d6e9ab4b7d1e417aa2c7d"
+    }
+  ]
+}

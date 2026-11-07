@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-7e9881",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XXI%20Of%20Delays&oldid=6083307",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XXI Of Delays",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6083307",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2ef0dadd81b2a55472c3a7dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2ef0dadd81b2a55472c3a7dd/text_witness",
+      "excerpt_sha256": "80c7aeae17436c7a30a21a080e787c7a2fe6c473993fe26f4c0ccd4e432c5c17"
+    }
+  ]
+}

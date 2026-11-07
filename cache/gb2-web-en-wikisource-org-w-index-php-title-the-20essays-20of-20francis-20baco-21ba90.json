@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20essays-20of-20francis-20baco-21ba90",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Essays%20of%20Francis%20Bacon/XLV%20Of%20Building&oldid=6090575",
+    "title": "Francis Bacon, Essays — The Essays of Francis Bacon/XLV Of Building",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:32:19Z",
+    "revision": "oldid 6090575",
+    "rights": "Francis Bacon, mort en 1626 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9087"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8f06007d01e91ec3a97093a7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8f06007d01e91ec3a97093a7/text_witness",
+      "excerpt_sha256": "47e5ff48a9ea6ae06705e753a5e5a9be25f8b0c188407456006df576a387aec9"
+    }
+  ]
+}
