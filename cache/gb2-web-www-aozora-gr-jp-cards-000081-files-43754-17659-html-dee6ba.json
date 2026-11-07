@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-43754-17659-html-dee6ba",
+    "url": "https://www.aozora.gr.jp/cards/000081/files/43754_17659.html",
+    "title": "宮沢賢治『注文の多い料理店』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:50:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2eaaf6a595be391935a3355d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2eaaf6a595be391935a3355d/text_witness",
+      "excerpt_sha256": "5991fe5907da52f28ad7779804b2ba0248e621765691fbb6d2273df332b6b120"
+    }
+  ]
+}

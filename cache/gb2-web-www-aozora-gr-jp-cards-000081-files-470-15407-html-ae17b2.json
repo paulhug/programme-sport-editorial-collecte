@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-470-15407-html-ae17b2",
+    "url": "https://www.aozora.gr.jp/cards/000081/files/470_15407.html",
+    "title": "宮沢賢治『セロ弾きのゴーシュ』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:50:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fbb1b3d5d879e379670e2185",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fbb1b3d5d879e379670e2185/text_witness",
+      "excerpt_sha256": "08f8d49d84ea5a3c9724e94d8fa8c5ac455e3126382ab4b56aafb6d46c1a61d9"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "next_lot": 9152,
+ "next_lot": 9153,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9151",
-  "ready": 12,
-  "sha": "397760631414135103ab6d7fa3cc518ae543b90e",
-  "parent": "ca0a77d1caed2990109989fca0239108f72acb06",
+  "lot": "9152",
+  "ready": 10,
+  "sha": null,
+  "parent": "55f5aaa7a9553f3d6f3b1365a1673db679c979b7",
   "works": [
-   "Miller Center"
+   "宮沢賢治"
   ],
   "langs": [
-   "en"
+   "ja"
   ],
-  "words": 148
+  "words": 10
  },
  "leads": [
   "fr:L’Éducation sentimentale",

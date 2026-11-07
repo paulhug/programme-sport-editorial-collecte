@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-4410-26676-html-04e967",
+    "url": "https://www.aozora.gr.jp/cards/000081/files/4410_26676.html",
+    "title": "宮沢賢治『虔十公園林』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:50:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ff21ebbc046ad0706eb4961f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ff21ebbc046ad0706eb4961f/text_witness",
+      "excerpt_sha256": "c74ce3357daf212ccdaa3d6097be1ce1ccde32ffc29901d53670b509a0b2d64d"
+    }
+  ]
+}

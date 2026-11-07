@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-462-15405-html-a3de6d",
+    "url": "https://www.aozora.gr.jp/cards/000081/files/462_15405.html",
+    "title": "宮沢賢治『風の又三郎』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:50:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-826cfe3e11f7813e7da8c778",
+      "excerpt_pointer": "data/candidates.jsonl#w2-826cfe3e11f7813e7da8c778/text_witness",
+      "excerpt_sha256": "df5b59c617bed14dba2ab61767ed36ffefaab24158e34e630e6c63ae2443c40f"
+    }
+  ]
+}

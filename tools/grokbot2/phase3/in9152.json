@@ -1,0 +1,547 @@
+{
+ "lot": "9152",
+ "sources": [
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-466-42316-html-97c994",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/466_42316.html",
+   "title": "宮沢賢治『オツベルと象』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-462-15405-html-a3de6d",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/462_15405.html",
+   "title": "宮沢賢治『風の又三郎』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-1924-14254-html-e4a8fe",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/1924_14254.html",
+   "title": "宮沢賢治『グスコーブドリの伝記』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-4410-26676-html-04e967",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/4410_26676.html",
+   "title": "宮沢賢治『虔十公園林』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-470-15407-html-ae17b2",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/470_15407.html",
+   "title": "宮沢賢治『セロ弾きのゴーシュ』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-43754-17659-html-dee6ba",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/43754_17659.html",
+   "title": "宮沢賢治『注文の多い料理店』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-1925-17912-html-e0acda",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/1925_17912.html",
+   "title": "宮沢賢治『どんぐりと山猫』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-1939-18755-html-c3475c",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/1939_18755.html",
+   "title": "宮沢賢治『なめとこ山の熊』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-45679-22349-html-6fb1ff",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/45679_22349.html",
+   "title": "宮沢賢治『雪渡り』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000081-files-473-42318-html-cf4970",
+   "url": "https://www.aozora.gr.jp/cards/000081/files/473_42318.html",
+   "title": "宮沢賢治『よだかの星』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T12:50:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "宮沢賢治, mort en 1933 : domaine public. Japonais lu sur Aozora. Ruby retiré pour la phrase. Édition de base non contrôlée en fac-similé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9152"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-466-42316-html-97c994",
+   "locator": "オツベルと象 | が、何せ新式稲扱器械が、六台もそ",
+   "text_witness": "が、何せ新式稲扱器械が、六台もそろってまわってるから、のんのんのんのんふるうのだ。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Mais comme six batteuses neuves tournaient ensemble, ça faisait non, non, non, non.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "オツベルと象",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « オツベルと象 ».",
+   "reference": "宮沢賢治, 『オツベルと象』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/466_42316.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-462-15405-html-a3de6d",
+   "locator": "風の又三郎 | 青ぞらで風がどうと鳴り、日光は運",
+   "text_witness": "青ぞらで風がどうと鳴り、日光は運動場いっぱいでした。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Dans le ciel bleu le vent grondait, et le soleil emplissait toute la cour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "風の又三郎",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « 風の又三郎 ».",
+   "reference": "宮沢賢治, 『風の又三郎』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/462_15405.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-1924-14254-html-e4a8fe",
+   "locator": "グスコーブドリの伝記 | 実をとってわき水につけたり、空を",
+   "text_witness": "実をとってわき水につけたり、空を向いてかわるがわる山鳩の鳴くまねをしたりしました。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Il cueillait les fruits, les trempait dans l’eau de source, ou, tourné vers le ciel, imitait tour à tour le ramier.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "グスコーブドリの伝記",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « グスコーブドリの伝記 ».",
+   "reference": "宮沢賢治, 『グスコーブドリの伝記』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/1924_14254.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-4410-26676-html-04e967",
+   "locator": "虔十公園林 | 虔十をばかにして笑ふものですから",
+   "text_witness": "虔十をばかにして笑ふものですから虔十はだんだん笑はないふりをするやうになりました。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Comme on se moquait de Kenjū en riant, il finit par faire semblant de ne plus rire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "虔十公園林",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « 虔十公園林 ».",
+   "reference": "宮沢賢治, 『虔十公園林』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/4410_26676.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-470-15407-html-ae17b2",
+   "locator": "セロ弾きのゴーシュ | ヴァイオリンも二いろ風のように鳴",
+   "text_witness": "ヴァイオリンも二いろ風のように鳴っています。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Le violon aussi sonne de deux couleurs, comme le vent.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "セロ弾きのゴーシュ",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « セロ弾きのゴーシュ ».",
+   "reference": "宮沢賢治, 『セロ弾きのゴーシュ』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/470_15407.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-43754-17659-html-dee6ba",
+   "locator": "注文の多い料理店 | いっしょにめまいを起こして、しば",
+   "text_witness": "いっしょにめまいを起こして、しばらく吠って、それから泡を吐いて死んでしまいました。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Ensemble ils eurent le vertige, aboyèrent un moment, puis rendirent de l’écume et moururent.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "注文の多い料理店",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « 注文の多い料理店 ».",
+   "reference": "宮沢賢治, 『注文の多い料理店』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/43754_17659.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-1925-17912-html-e0acda",
+   "locator": "どんぐりと山猫 | いそいでごはんをたべて、ひとり谷",
+   "text_witness": "いそいでごはんをたべて、ひとり谷川に沿つたこみちを、かみの方へのぼつて行きました。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Il mangea vite son riz et, seul, monta le petit chemin le long du torrent.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "どんぐりと山猫",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « どんぐりと山猫 ».",
+   "reference": "宮沢賢治, 『どんぐりと山猫』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/1925_17912.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-1939-18755-html-c3475c",
+   "locator": "なめとこ山の熊 | なめとこ山の熊のことならおもしろ",
+   "text_witness": "なめとこ山の熊のことならおもしろい。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "S’il s’agit de l’ours du mont Nametoko, voilà une belle histoire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "なめとこ山の熊",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « なめとこ山の熊 ».",
+   "reference": "宮沢賢治, 『なめとこ山の熊』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/1939_18755.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-45679-22349-html-6fb1ff",
+   "locator": "雪渡り | 凍って大理石よりも堅くなり、空も",
+   "text_witness": "凍って大理石よりも堅くなり、空も冷たい滑らかな青い石の板で出来ているらしいのです。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "C’était gelé plus dur que le marbre, et le ciel semblait une dalle de pierre bleue, froide et lisse.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "雪渡り",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « 雪渡り ».",
+   "reference": "宮沢賢治, 『雪渡り』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/45679_22349.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000081-files-473-42318-html-cf4970",
+   "locator": "よだかの星 | よだかは、実にみにくい鳥です。",
+   "text_witness": "よだかは、実にみにくい鳥です。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "L’engoulevent est un oiseau vraiment laid.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "宮沢賢治",
+   "character": null,
+   "work": {
+    "title": "よだかの星",
+    "year": null,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « よだかの星 ».",
+   "reference": "宮沢賢治, 『よだかの星』, 青空文庫, https://www.aozora.gr.jp/cards/000081/files/473_42318.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 宮沢賢治 » : le nom est dans le fichier ouvert. Mort en 1933, domaine public.",
+    "Une phrase japonaise sans espace compte pour un jeton dans le budget de 25 mots. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "LYRIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
