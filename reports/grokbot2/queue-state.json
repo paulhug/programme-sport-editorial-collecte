@@ -1,5 +1,5 @@
 {
- "next_lot": 9155,
+ "next_lot": 9156,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9154",
-  "ready": 12,
-  "sha": "c32765ec6ca8843654bc2e86f109a06d37b1633d",
-  "parent": "7b86abb9e928a3bf9378c071032be62ce8898765",
+  "lot": "9155",
+  "ready": 14,
+  "sha": null,
+  "parent": "2d610c67dd8383d4a30ed7a19628d147b959ee91",
   "works": [
-   "Gitanjali"
+   "The Innocents Abroad"
   ],
   "langs": [
    "en"
   ],
-  "words": 151
+  "words": 150
  },
  "leads": [
   "fr:L’Éducation sentimentale",

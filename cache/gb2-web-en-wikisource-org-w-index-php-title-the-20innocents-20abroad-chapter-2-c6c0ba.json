@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-c6c0ba",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2033&oldid=13593135",
+    "title": "Twain, The Innocents Abroad — Chapter 33",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:30:00Z",
+    "revision": "oldid 13593135",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9155"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4c15c1d5cc66d698248220e7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4c15c1d5cc66d698248220e7/text_witness",
+      "excerpt_sha256": "1c426ffa6f414ddde2b005bc1ce1210020ef88cad65969b4be26c93a4007fe58"
+    }
+  ]
+}

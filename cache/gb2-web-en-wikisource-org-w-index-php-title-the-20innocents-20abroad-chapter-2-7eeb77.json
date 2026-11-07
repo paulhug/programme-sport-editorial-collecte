@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-7eeb77",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2014&oldid=13347633",
+    "title": "Twain, The Innocents Abroad — Chapter 14",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:30:00Z",
+    "revision": "oldid 13347633",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9155"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-14da571650137981ae89bac7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-14da571650137981ae89bac7/text_witness",
+      "excerpt_sha256": "f45a61c1a7933b5926d79171dff12f91c965da7b67ccc2e2b8e2a80e48c44946"
+    }
+  ]
+}

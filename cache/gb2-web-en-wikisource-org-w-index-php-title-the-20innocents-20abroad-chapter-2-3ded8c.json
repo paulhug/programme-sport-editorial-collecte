@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-3ded8c",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2029&oldid=13585469",
+    "title": "Twain, The Innocents Abroad — Chapter 29",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:30:00Z",
+    "revision": "oldid 13585469",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9155"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bfe2204628ec9b2667e35dc2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bfe2204628ec9b2667e35dc2/text_witness",
+      "excerpt_sha256": "dafe183c1b67f2044345a8aa50298ce8e6bd56f5d82ad929832a3aa0d8d3408e"
+    }
+  ]
+}

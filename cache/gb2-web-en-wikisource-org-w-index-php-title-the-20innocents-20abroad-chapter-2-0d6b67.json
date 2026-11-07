@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-0d6b67",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2034&oldid=13599180",
+    "title": "Twain, The Innocents Abroad — Chapter 34",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:30:00Z",
+    "revision": "oldid 13599180",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9155"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1604e824c404ab0febb8f968",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1604e824c404ab0febb8f968/text_witness",
+      "excerpt_sha256": "1d6df0100a5277c7744496548f5d806674e627ba53e9f10cdadd6ea869a01433"
+    }
+  ]
+}

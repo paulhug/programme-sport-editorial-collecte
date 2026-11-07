@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-0e7c58",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2027&oldid=13568473",
+    "title": "Twain, The Innocents Abroad — Chapter 27",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:30:00Z",
+    "revision": "oldid 13568473",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9155"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cff51e6335221a45dd9adfed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cff51e6335221a45dd9adfed/text_witness",
+      "excerpt_sha256": "a74c4944c853b13a1cfddd10fbf9c63234ff2d645c776b62aac1158be17548d2"
+    }
+  ]
+}

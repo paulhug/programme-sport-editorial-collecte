@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-573086",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2025&oldid=13364408",
+    "title": "Twain, The Innocents Abroad — Chapter 25",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:30:00Z",
+    "revision": "oldid 13364408",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9155"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-32519b1a76a2855a5078e572",
+      "excerpt_pointer": "data/candidates.jsonl#w2-32519b1a76a2855a5078e572/text_witness",
+      "excerpt_sha256": "7f151aa6ca405b6d6fc2ccb6cf16ce21d9a16f08ce38e316036628ac74bfb004"
+    }
+  ]
+}
