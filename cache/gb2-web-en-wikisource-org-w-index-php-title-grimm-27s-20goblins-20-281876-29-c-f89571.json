@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-c-f89571",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/Cat-Skin&oldid=14350919",
+    "title": "Grimm, Cat-Skin",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:50:00Z",
+    "revision": "oldid 14350919",
+    "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2cc8eaac0b309feb141f3d2e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2cc8eaac0b309feb141f3d2e/text_witness",
+      "excerpt_sha256": "0a9a7a4b52d33bef8047addf89f429fa18d5879e4c355cf4e8b01b5c08452d77"
+    }
+  ]
+}

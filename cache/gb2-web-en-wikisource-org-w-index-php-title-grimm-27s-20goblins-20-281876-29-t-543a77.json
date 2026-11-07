@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-543a77",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Frog-Prince&oldid=14350930",
+    "title": "Grimm, The Frog-Prince",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:50:00Z",
+    "revision": "oldid 14350930",
+    "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-00c0a0de7cb0838e870c434e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-00c0a0de7cb0838e870c434e/text_witness",
+      "excerpt_sha256": "1091c4de4f715d73ca82c21a77be4339cfd6761a47999a0b3e8232a57b3a7ad5"
+    }
+  ]
+}

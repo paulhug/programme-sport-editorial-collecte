@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-395d80",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Seven%20Ravens&oldid=14350923",
+    "title": "Grimm, The Seven Ravens",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:50:00Z",
+    "revision": "oldid 14350923",
+    "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8b6ab733c0cf1e41557a2797",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8b6ab733c0cf1e41557a2797/text_witness",
+      "excerpt_sha256": "e4d04377dd4ba2e79552a6fabc34779e818f44d8e501ea9667045737c1c5805f"
+    }
+  ]
+}

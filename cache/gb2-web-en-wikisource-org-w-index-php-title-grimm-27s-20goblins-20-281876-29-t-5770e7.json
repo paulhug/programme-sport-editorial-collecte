@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-5770e7",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Crows%20and%20the%20Soldier&oldid=14350903",
+    "title": "Grimm, The Crows and the Soldier",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:50:00Z",
+    "revision": "oldid 14350903",
+    "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ec5bdf4902bff8d53658ffee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec5bdf4902bff8d53658ffee/text_witness",
+      "excerpt_sha256": "bc21c07f47aeadbd585938d9d03483d10cbfe1a0347d42226db15ac26997dab3"
+    }
+  ]
+}

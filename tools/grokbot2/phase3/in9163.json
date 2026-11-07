@@ -1,0 +1,749 @@
+{
+ "lot": "9163",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-c-f89571",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/Cat-Skin&oldid=14350919",
+   "title": "Grimm, Cat-Skin",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350919",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-c-d97351",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/Cherry%2C%20or%20the%20Frog-Bride&oldid=14350909",
+   "title": "Grimm, Cherry, or the Frog-Bride",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350909",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-f-f4b0f2",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/Faithful%20John&oldid=14350899",
+   "title": "Grimm, Faithful John",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350899",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-p-8ffc17",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/Peewit&oldid=14350904",
+   "title": "Grimm, Peewit",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350904",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-r-8b3aa7",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/Rumpel-Stilts-Kin&oldid=14350929",
+   "title": "Grimm, Rumpel-Stilts-Kin",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350929",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-5770e7",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Crows%20and%20the%20Soldier&oldid=14350903",
+   "title": "Grimm, The Crows and the Soldier",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350903",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-eb0531",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Elves%20and%20the%20Shoemaker&oldid=14350964",
+   "title": "Grimm, The Elves and the Shoemaker",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350964",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-433452",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Five%20Servants&oldid=14350918",
+   "title": "Grimm, The Five Servants",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350918",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-543a77",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Frog-Prince&oldid=14350930",
+   "title": "Grimm, The Frog-Prince",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350930",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-d4a43e",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Golden%20Goose&oldid=14350934",
+   "title": "Grimm, The Golden Goose",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350934",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-bb881a",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Goose-Girl&oldid=14350928",
+   "title": "Grimm, The Goose-Girl",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350928",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-ba14d8",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Nose&oldid=14350917",
+   "title": "Grimm, The Nose",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350917",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-395d80",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Seven%20Ravens&oldid=14350923",
+   "title": "Grimm, The Seven Ravens",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350923",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-596efe",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Water%20of%20Life&oldid=14350911",
+   "title": "Grimm, The Water of Life",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:50:00Z",
+   "revision": "oldid 14350911",
+   "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-c-f89571",
+   "locator": "Cat-Skin | So the messengers came hom",
+   "text_witness": "So the messengers came home and had done all their work for nothing.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Ainsi les messagers rentrèrent et avaient fait tout leur travail pour rien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "Cat-Skin",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « Cat-Skin », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), Cat-Skin, en.wikisource oldid 14350919.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-c-d97351",
+   "locator": "Cherry, or the Frog-Brid | THERE was once a king who ",
+   "text_witness": "THERE was once a king who had three sons.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Il était une fois un roi qui avait trois fils.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "Cherry, or the Frog-Bride",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « Cherry, or the Frog-Bride », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), Cherry, or the Frog-Bride, en.wikisource oldid 14350909.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-f-f4b0f2",
+   "locator": "Faithful John | When he had told all, the ",
+   "text_witness": "When he had told all, the king called out, \"O my most faithful John!",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Quand il eut tout dit, le roi s’écria : « Ô mon très fidèle Jean !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "Faithful John",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « Faithful John », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), Faithful John, en.wikisource oldid 14350899.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-p-8ffc17",
+   "locator": "Peewit | Turning round, he saw noth",
+   "text_witness": "Turning round, he saw nothing but a bird that kept crying \"Pee-wit!",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "En se retournant, il ne vit rien qu’un oiseau qui criait sans cesse « Pee-wit !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "Peewit",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « Peewit », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), Peewit, en.wikisource oldid 14350904.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-r-8b3aa7",
+   "locator": "Rumpel-Stilts-Kin | No!\" \"Is it Tom?\" \"No!\" \"C",
+   "text_witness": "No!\" \"Is it Tom?\" \"No!\" \"Can your name be Rumpel-Stilts-Kin?\" \"Some witch told you that!",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Non ! « Est-ce Tom ? » « Non ! » « Ton nom serait-il Rumpel-Stilts-Kin ? » « Une sorcière te l’a dit !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "Rumpel-Stilts-Kin",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « Rumpel-Stilts-Kin », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), Rumpel-Stilts-Kin, en.wikisource oldid 14350929.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-5770e7",
+   "locator": "The Crows and the Soldie | When night came on, he hea",
+   "text_witness": "When night came on, he heard something fluttering over his head.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Quand la nuit vint, il entendit quelque chose qui battait des ailes au-dessus de sa tête.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Crows and the Soldier",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Crows and the Soldier », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), The Crows and the Soldier, en.wikisource oldid 14350903.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-eb0531",
+   "locator": "The Elves and the Shoema | The good man knew not what",
+   "text_witness": "The good man knew not what to say or think of this strange event.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Le bonhomme ne savait que dire ni que penser de cet événement étrange.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Elves and the Shoemaker",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Elves and the Shoemaker », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), The Elves and the Shoemaker, en.wikisource oldid 14350964.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-433452",
+   "locator": "The Five Servants | The prince said, \"What are",
+   "text_witness": "The prince said, \"What are you doing there?\" \"I am listening,\" answered the man.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Le prince dit : « Que fais-tu là ? » « J’écoute », répondit l’homme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Five Servants",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Five Servants », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), The Five Servants, en.wikisource oldid 14350918.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-543a77",
+   "locator": "The Frog-Prince | The king her father asked ",
+   "text_witness": "The king her father asked her what had frightened her.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Le roi son père lui demanda ce qui l’avait effrayée.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Frog-Prince",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Frog-Prince », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), The Frog-Prince, en.wikisource oldid 14350930.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-d4a43e",
+   "locator": "The Golden Goose | And so they kept company w",
+   "text_witness": "And so they kept company with the goose all night.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Et ainsi ils tinrent compagnie à l’oie toute la nuit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Golden Goose",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Golden Goose », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), The Golden Goose, en.wikisource oldid 14350934.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-bb881a",
+   "locator": "The Goose-Girl | AN old queen, whose husban",
+   "text_witness": "AN old queen, whose husband had been dead some years, had a beautiful daughter.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Une vieille reine, dont le mari était mort depuis quelques années, avait une belle fille.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Goose-Girl",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Goose-Girl », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), The Goose-Girl, en.wikisource oldid 14350928.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-ba14d8",
+   "locator": "The Nose | They looked, and could thi",
+   "text_witness": "They looked, and could think of nothing that it was like but a nose.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Ils regardèrent, et ne purent penser à rien d’autre qu’à un nez.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Nose",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Nose », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), The Nose, en.wikisource oldid 14350917.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-395d80",
+   "locator": "The Seven Ravens | There was once a man who h",
+   "text_witness": "There was once a man who had seven sons, and last of all one daughter.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Il était une fois un homme qui avait sept fils, et tout à la fin une fille.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Seven Ravens",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Seven Ravens », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), The Seven Ravens, en.wikisource oldid 14350923.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-596efe",
+   "locator": "The Water of Life | I know what would,\" said t",
+   "text_witness": "I know what would,\" said the old man; \"it is the Water of Life.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "« Je sais ce qui le ferait », dit le vieillard ; « c’est l’Eau de Vie. »",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Water of Life",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Water of Life », anglais de 1876.",
+   "reference": "Grimm’s Goblins (1876), The Water of Life, en.wikisource oldid 14350911.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, recueil Grimm’s Goblins, 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Auteurs : le titre du recueil nomme Grimm. Jacob et Wilhelm Grimm sont les auteurs des contes.",
+    "1876 est l’année de l’édition anglaise lue, pas de l’original allemand.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

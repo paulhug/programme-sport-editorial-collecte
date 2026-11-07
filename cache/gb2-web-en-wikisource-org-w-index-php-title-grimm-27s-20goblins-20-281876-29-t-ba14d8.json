@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-ba14d8",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Nose&oldid=14350917",
+    "title": "Grimm, The Nose",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:50:00Z",
+    "revision": "oldid 14350917",
+    "rights": "Jacob Grimm, mort en 1863, et Wilhelm Grimm, mort en 1859 : domaine public. Anglais de Grimm’s Goblins (1876) lu sur en.wikisource. L’allemand n’est pas sur cette page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9163"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9f3e2fd9b7aaebfb14a60aec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9f3e2fd9b7aaebfb14a60aec/text_witness",
+      "excerpt_sha256": "4816037f997794c042f36b2bc5e326e2642ae3b32ac10aa8651de3e7ccad191f"
+    }
+  ]
+}
