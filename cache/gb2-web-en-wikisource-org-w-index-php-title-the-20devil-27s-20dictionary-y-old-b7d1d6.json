@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-y-old-b7d1d6",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/Y&oldid=3770782",
+    "title": "Ambrose Bierce, The Devil's Dictionary — The Devil's Dictionary/Y",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:36:03Z",
+    "revision": "oldid 3770782",
+    "rights": "The Devil’s Dictionary (1906-1911) : publication antérieure à 1930, domaine public aux États-Unis. Bierce disparu en 1913-1914. Transcription Wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9089"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-16f6a21a15a3c2939b203e78",
+      "excerpt_pointer": "data/candidates.jsonl#w2-16f6a21a15a3c2939b203e78/text_witness",
+      "excerpt_sha256": "3ade91d4235c38fc302b4b36bf136743ff4c15c2f9ac4ee6d4273ab81fbe6ebd"
+    }
+  ]
+}

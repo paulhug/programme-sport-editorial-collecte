@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-k-old-e1934d",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/K&oldid=7428946",
+    "title": "Ambrose Bierce, The Devil's Dictionary — The Devil's Dictionary/K",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:36:03Z",
+    "revision": "oldid 7428946",
+    "rights": "The Devil’s Dictionary (1906-1911) : publication antérieure à 1930, domaine public aux États-Unis. Bierce disparu en 1913-1914. Transcription Wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9089"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1b433547b7c300dcc2324775",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1b433547b7c300dcc2324775/text_witness",
+      "excerpt_sha256": "de92e19b68b5d80375167436fa78062b3a5b6e9b0025341e96debd3ba842e974"
+    },
+    {
+      "candidate_id": "w2-4e9123d7b484e35846389c2d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e9123d7b484e35846389c2d/text_witness",
+      "excerpt_sha256": "b8d060cd219faca40c876a48008559008ffa660992577b371cc141f08036f062"
+    }
+  ]
+}

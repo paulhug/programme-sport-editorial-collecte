@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-g-old-980a6c",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/G&oldid=9427650",
+    "title": "Ambrose Bierce, The Devil's Dictionary — The Devil's Dictionary/G",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:36:03Z",
+    "revision": "oldid 9427650",
+    "rights": "The Devil’s Dictionary (1906-1911) : publication antérieure à 1930, domaine public aux États-Unis. Bierce disparu en 1913-1914. Transcription Wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9089"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c5ab549bd3cc84d6bd97f09a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c5ab549bd3cc84d6bd97f09a/text_witness",
+      "excerpt_sha256": "3492b020a39eb50651f24477882090592cb692e3502c565a0900301f51b9cb7c"
+    }
+  ]
+}

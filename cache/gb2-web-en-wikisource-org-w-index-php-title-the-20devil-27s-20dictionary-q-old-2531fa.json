@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-q-old-2531fa",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/Q&oldid=3770769",
+    "title": "Ambrose Bierce, The Devil's Dictionary — The Devil's Dictionary/Q",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:36:03Z",
+    "revision": "oldid 3770769",
+    "rights": "The Devil’s Dictionary (1906-1911) : publication antérieure à 1930, domaine public aux États-Unis. Bierce disparu en 1913-1914. Transcription Wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9089"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3cb5768a5942c93b7066faed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3cb5768a5942c93b7066faed/text_witness",
+      "excerpt_sha256": "8e4d9d6890c3453f2d7bc6871a2fcd2ee569dc1c32ac3604ddf6511eee28e8ca"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-o-old-2eaab6",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/O&oldid=3770766",
+    "title": "Ambrose Bierce, The Devil's Dictionary — The Devil's Dictionary/O",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:36:03Z",
+    "revision": "oldid 3770766",
+    "rights": "The Devil’s Dictionary (1906-1911) : publication antérieure à 1930, domaine public aux États-Unis. Bierce disparu en 1913-1914. Transcription Wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9089"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea02b94615de291605629523",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea02b94615de291605629523/text_witness",
+      "excerpt_sha256": "e3471235feedd5af667e62c4d8e0f9da712daa8bab46db8a1975f4e4d8b425b0"
+    },
+    {
+      "candidate_id": "w2-9918460ee3c098011935d080",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9918460ee3c098011935d080/text_witness",
+      "excerpt_sha256": "af9829e9f990314f07a31de0a964efd9eae089e9f449ee62042dd009c06a7cd9"
+    }
+  ]
+}

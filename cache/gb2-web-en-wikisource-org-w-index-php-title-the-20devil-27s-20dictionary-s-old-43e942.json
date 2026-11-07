@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-s-old-43e942",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/S&oldid=3770772",
+    "title": "Ambrose Bierce, The Devil's Dictionary — The Devil's Dictionary/S",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:36:03Z",
+    "revision": "oldid 3770772",
+    "rights": "The Devil’s Dictionary (1906-1911) : publication antérieure à 1930, domaine public aux États-Unis. Bierce disparu en 1913-1914. Transcription Wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9089"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4aaae352041be57a42c7d368",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4aaae352041be57a42c7d368/text_witness",
+      "excerpt_sha256": "486760f06bd7870ea50260d48663aedb484542262500b02f29829e8f3bde4e76"
+    }
+  ]
+}

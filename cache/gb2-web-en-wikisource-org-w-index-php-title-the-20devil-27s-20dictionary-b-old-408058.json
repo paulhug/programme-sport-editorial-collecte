@@ -11,5 +11,11 @@
     "quote_budget_words": 25,
     "retrieval_ref": "gb2-p3-9033"
   },
-  "receipts": []
+  "receipts": [
+    {
+      "candidate_id": "w2-2bf6dff70b93172db28e375c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2bf6dff70b93172db28e375c/text_witness",
+      "excerpt_sha256": "7079fc0c01e3fd5e123c5660b6ae2b12b09f270a474bf0b119b4d1baa5672c26"
+    }
+  ]
 }

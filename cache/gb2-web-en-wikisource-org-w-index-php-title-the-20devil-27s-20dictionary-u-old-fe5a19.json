@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-u-old-fe5a19",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/U&oldid=12622703",
+    "title": "Ambrose Bierce, The Devil's Dictionary — The Devil's Dictionary/U",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:36:03Z",
+    "revision": "oldid 12622703",
+    "rights": "The Devil’s Dictionary (1906-1911) : publication antérieure à 1930, domaine public aux États-Unis. Bierce disparu en 1913-1914. Transcription Wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9089"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-65edc48fae672ee1f041e506",
+      "excerpt_pointer": "data/candidates.jsonl#w2-65edc48fae672ee1f041e506/text_witness",
+      "excerpt_sha256": "7d414b2c015f4deb16fcaeae0f535d2ddca158c930f0e80cac2fb5db597b2c84"
+    },
+    {
+      "candidate_id": "w2-df41080fa8512a4223636252",
+      "excerpt_pointer": "data/candidates.jsonl#w2-df41080fa8512a4223636252/text_witness",
+      "excerpt_sha256": "4e4ad2fc5cd181e097ab954652b5fba7fc77b3488d8f297cdd06ccac795633c9"
+    }
+  ]
+}

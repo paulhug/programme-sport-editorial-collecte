@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20devil-27s-20dictionary-t-old-b287d5",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Devil%27s%20Dictionary/T&oldid=15063257",
+    "title": "Ambrose Bierce, The Devil's Dictionary — The Devil's Dictionary/T",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:36:03Z",
+    "revision": "oldid 15063257",
+    "rights": "The Devil’s Dictionary (1906-1911) : publication antérieure à 1930, domaine public aux États-Unis. Bierce disparu en 1913-1914. Transcription Wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9089"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ffc0212f1a5d3c2b55e22cc0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffc0212f1a5d3c2b55e22cc0/text_witness",
+      "excerpt_sha256": "36d250c3165cce109e457815d96bc712aafaa4c4cdf7a67058378dc7e0e52102"
+    },
+    {
+      "candidate_id": "w2-9ceaea9cbf34ebff4bd875f6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ceaea9cbf34ebff4bd875f6/text_witness",
+      "excerpt_sha256": "d46e5b1fd30ea6cd8c41992e015c4accfc0f664b465eec6c9c7090f21f6bb55c"
+    }
+  ]
+}

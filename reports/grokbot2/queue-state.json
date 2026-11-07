@@ -1,5 +1,5 @@
 {
- "next_lot": 9089,
+ "next_lot": 9090,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -110,12 +110,77 @@
   "Pensées (Pascal)/2e éd. Desprez/XII",
   "Pensées (Pascal)/2e éd. Desprez/XIX",
   "Pensées (Pascal)/2e éd. Desprez/XVIII",
-  "Pensées (Pascal)/2e éd. Desprez/XXIV"
+  "Pensées (Pascal)/2e éd. Desprez/XXIV",
+  "The Devil's Dictionary/J",
+  "The Devil's Dictionary/X",
+  "The Devil's Dictionary/M",
+  "The Devil's Dictionary/Z"
  ],
  "dup_skipped": [
   "Dictionnaire philosophique/Garnier (1878)/Égalité",
   "The Essays of Francis Bacon/IV Of Revenge",
-  "The Essays of Francis Bacon/XVI Of Atheism"
+  "The Essays of Francis Bacon/XVI Of Atheism",
+  "ABSURDITY OFF",
+  "ACCORDION OFF",
+  "ADMIRAL OFF",
+  "ADMIRATION OFF",
+  "APOLOGIZE OFF",
+  "BACCHUS OFF",
+  "BAROMETER OFF",
+  "BORE OFF",
+  "BRIDE OFF",
+  "CABBAGE",
+  "COMFORT OFF",
+  "CONNOISSEUR",
+  "CORPORATION OFF",
+  "COWARD OFF",
+  "CRITIC OFF",
+  "DEBT OFF",
+  "DELIBERATION OFF",
+  "DENTIST OFF",
+  "DIPLOMACY OFF",
+  "DISCUSSION OFF",
+  "DISTANCE OFF",
+  "EGOTIST OFF",
+  "ENVY",
+  "ERUDITION OFF",
+  "FIDDLE OFF",
+  "FIDELITY",
+  "FRIENDSHIP OFF",
+  "FUTURE OFF",
+  "GRAVE OFF",
+  "HAPPINESS OFF",
+  "JEALOUS OFF",
+  "LABOR OFF",
+  "LAWYER OFF",
+  "LAZINESS OFF",
+  "LONGEVITY OFF",
+  "MAUSOLEUM OFF",
+  "MAYONNAISE OFF",
+  "OCEAN OFF",
+  "OPPORTUNITY OFF",
+  "PAINTING OFF",
+  "PATIENCE OFF",
+  "PEACE OFF",
+  "PERSEVERANCE OFF",
+  "PHILOSOPHY OFF",
+  "PHYSICIAN OFF",
+  "PIANO OFF",
+  "POLITICS OFF",
+  "POSITIVE OFF",
+  "PRAY OFF",
+  "PREJUDICE OFF",
+  "PRESENT OFF",
+  "QUOTATION OFF",
+  "RASCAL",
+  "RASH OFF",
+  "RECOLLECT OFF",
+  "RECONSIDER OFF",
+  "RELIGION OFF",
+  "SAINT OFF",
+  "VALOR OFF",
+  "YEAR OFF",
+  "ZEAL OFF"
  ],
  "low_yield": [],
  "exhausted": [
@@ -123,17 +188,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9088",
-  "ready": 25,
-  "sha": "7e426f4e63267227a53f3ce5d792360604904f2c",
-  "parent": "3e3834d8b3428982dfdcd7468d13148819328ae8",
+  "lot": "9089",
+  "ready": 26,
+  "sha": null,
+  "parent": "39b328d1cffb04a0b5211ea2946d35db6d4c8ce8",
   "works": [
-   "Pensées"
+   "The Devil's Dictionary"
   ],
   "langs": [
-   "fr"
+   "en"
   ],
-  "words": 287
+  "words": 192
  },
  "leads": [
   "fr:L’Éducation sentimentale",

@@ -11,5 +11,16 @@
     "quote_budget_words": 25,
     "retrieval_ref": "gb2-p3-9033"
   },
-  "receipts": []
+  "receipts": [
+    {
+      "candidate_id": "w2-2037d35d7cd23d08aa6d7fc5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2037d35d7cd23d08aa6d7fc5/text_witness",
+      "excerpt_sha256": "d749b0d63e3d9bea498177c3c68b82fed7b0516b97f1c1f7d728c2b40f987baf"
+    },
+    {
+      "candidate_id": "w2-ffa53b6eb6a3aaad79885081",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ffa53b6eb6a3aaad79885081/text_witness",
+      "excerpt_sha256": "148dcd4b3f0214edc577a10456bd86e8f20d313a687068497e97aaba9044a366"
+    }
+  ]
 }
