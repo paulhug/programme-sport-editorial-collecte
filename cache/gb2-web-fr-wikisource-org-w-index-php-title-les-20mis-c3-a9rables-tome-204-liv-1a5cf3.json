@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-204-liv-1a5cf3",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%204/Livre%2001/03&oldid=7217900",
+    "title": "Hugo, Les Misérables — Tome 4/Livre 01/03",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:00:00Z",
+    "revision": "oldid 7217900",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9134"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7c13a2faffe317c17672996d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c13a2faffe317c17672996d/text_witness",
+      "excerpt_sha256": "bc003b73cb6d80ecc22524d7e93597adc9d8961ae173c45541017c831518c1ba"
+    }
+  ]
+}

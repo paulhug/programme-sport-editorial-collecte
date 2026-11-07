@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-204-liv-709dd4",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%204/Livre%2005/04&oldid=7217943",
+    "title": "Hugo, Les Misérables — Tome 4/Livre 05/04",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:00:00Z",
+    "revision": "oldid 7217943",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9134"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-baf14451f6a8c38d9f76c353",
+      "excerpt_pointer": "data/candidates.jsonl#w2-baf14451f6a8c38d9f76c353/text_witness",
+      "excerpt_sha256": "4f097e6ec2f8f79a70d352e4302b645654192aef9e0bf4969169e62c702209d1"
+    }
+  ]
+}
