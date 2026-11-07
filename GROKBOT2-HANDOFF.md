@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9169**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `f750ed79ff960603841698f794af3b66a828ca3c`
 - Parent avant le lot : `0cb70bdea5e6cea2fae856ed479767b8056cce3d`
 - Phrases prêtes dans le fichier d'entrée : 12 ; langues : zh ; mots témoins : 12
 - Œuvres du lot : 莊子
@@ -256,6 +256,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9162–9169 : Machado Dom Casmurro et Brás Cubas, Grimm 1876, Zhuangzi (≤50 caractères), Eça Os Maias, Němcová Babička. Prochain lot 9170.
 - Langues sans espaces : 50 caractères utiles par page, cumulés, hors ponctuation et rubi. `ingest` refuse le dépassement. L’historique n’est pas réécrit. Sept pages déjà au-dessus sont listées dans `reports/grokbot2/unspaced-char-budget.json` pour décision de Claude. Les lots 9146, 9152 et 9153 restent sous le plafond (max 36, 40 et 36). Le lot 9082 dépasse par cumul de page : 草枕 68, 人間失格 57.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
