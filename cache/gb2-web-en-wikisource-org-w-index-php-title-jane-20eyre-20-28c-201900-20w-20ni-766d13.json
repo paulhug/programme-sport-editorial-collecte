@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-766d13",
+    "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXXV&oldid=10004853",
+    "title": "Charlotte Brontë, Jane Eyre — XXXV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:50:00Z",
+    "revision": "oldid 10004853",
+    "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9116"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5dc3809a86f80c336ce8856b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5dc3809a86f80c336ce8856b/text_witness",
+      "excerpt_sha256": "a899483637d33dfcc5599d7816aa33c67662d59b4087576b7f094f26fb04c38c"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "next_lot": 9116,
+ "next_lot": 9117,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9115",
-  "ready": 14,
-  "sha": "3564b3fea343d209044baff4cdfdab2d4ef77986",
-  "parent": "2e2ff4c07e8fa2bc1dac51e0cbb3982f16e1b1c1",
+  "lot": "9116",
+  "ready": 13,
+  "sha": null,
+  "parent": "47e602bf2d79752e16a0c68e3ec9ba392a6fcf5c",
   "works": [
-   "Fortunata y Jacinta"
+   "Jane Eyre"
   ],
   "langs": [
-   "es"
+   "en"
   ],
-  "words": 153
+  "words": 139
  },
  "leads": [
   "fr:L’Éducation sentimentale",

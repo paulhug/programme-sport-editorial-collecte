@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-628b80",
+    "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20VIII&oldid=10004814",
+    "title": "Charlotte Brontë, Jane Eyre — VIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:50:00Z",
+    "revision": "oldid 10004814",
+    "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9116"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-318e584c390a21f57f7cd3db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-318e584c390a21f57f7cd3db/text_witness",
+      "excerpt_sha256": "6213c0bc4f794ec09af16aea8c29c2e59ab033a84008cdb5a28eb302eb5b668c"
+    }
+  ]
+}

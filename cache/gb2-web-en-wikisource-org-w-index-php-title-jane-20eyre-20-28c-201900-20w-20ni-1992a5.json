@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-1992a5",
+    "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXXVI&oldid=10004854",
+    "title": "Charlotte Brontë, Jane Eyre — XXXVI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:50:00Z",
+    "revision": "oldid 10004854",
+    "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9116"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ecd673dc6495d8fc3d4b6627",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ecd673dc6495d8fc3d4b6627/text_witness",
+      "excerpt_sha256": "13f26aab04fed9ab14dbd0c8cebc8eeb50da835d747f1e22012fae1777e0b497"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-634f05",
+    "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXXVII&oldid=10004856",
+    "title": "Charlotte Brontë, Jane Eyre — XXXVII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:50:00Z",
+    "revision": "oldid 10004856",
+    "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9116"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-24ffefcde37fe87e470a8d26",
+      "excerpt_pointer": "data/candidates.jsonl#w2-24ffefcde37fe87e470a8d26/text_witness",
+      "excerpt_sha256": "b6bf4a2c19199b0f7728aa39eb84513b37b9e4afb3bcc6c9164a8e6dff4ac323"
+    }
+  ]
+}
