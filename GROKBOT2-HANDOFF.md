@@ -242,6 +242,11 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Prochaines pistes : fr:L’Éducation sentimentale; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; fr:Germinal; fr:L’Assommoir; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
+- HEAD courant après confirmation du lot 9085 : `c487e300a63319c3b915971d55841cd851b47d4e`.
+- Correction durable : `w2-8370557de28142f199346310` est l’épigraphe de Chamfort (« toute idée publique »), lue dans le Dictionnaire des idées reçues, pas une phrase de Flaubert. Si la page nomme un autre auteur juste après la phrase, ne pas garder l’auteur du volume.
+- Lecture humaine obligatoire avant ingestion : le filtre `gnomic-v1` laisse passer du récit. Écarter les phrases coupées, les pages d’apparat (notes, presse, procès, « auteurs contemporains ») et les épigraphes mal attribuées.
+- Titres Wikisource sans chapitres séparés (ne pas insister) : L’Éducation sentimentale, Trois contes.
+- Session 9083–9085 : 79 fiches A (29 + 25 + 25), français, Wikisource. SHA des lots : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 <!-- REPRISE-COURANTE-END -->
 
 
