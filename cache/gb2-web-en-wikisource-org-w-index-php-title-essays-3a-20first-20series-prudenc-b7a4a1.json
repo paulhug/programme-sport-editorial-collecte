@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20first-20series-prudenc-b7a4a1",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20First%20Series/Prudence&oldid=3739970",
+    "title": "Ralph Waldo Emerson, Essays: First Series — Essays: First Series/Prudence",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:59:55Z",
+    "revision": "oldid 3739970",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9104"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-51c0d3efd4486d6f233debb9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-51c0d3efd4486d6f233debb9/text_witness",
+      "excerpt_sha256": "94f2b0ae02bb17d014a829990f33a47057d64f868a9e8cf5224b0ee6dcf2b4b0"
+    },
+    {
+      "candidate_id": "w2-4a64eafe65c28091e1e7a698",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4a64eafe65c28091e1e7a698/text_witness",
+      "excerpt_sha256": "2e594c4be2874f2d809a437c1698787dbe86727d47dbd182d3420189ca5499d1"
+    }
+  ]
+}

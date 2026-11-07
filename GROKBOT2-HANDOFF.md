@@ -229,16 +229,16 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9103**
-- SHA de ce lot : `1b1e1e072d9c3b55ff1dbfa9a1fda6b79eb9d522`
-- Parent avant le lot : `844897d1f5f8e8d2d497e5fecb152d1fb2419ace`
-- Phrases prêtes dans le fichier d'entrée : 10 ; langues : fr, en ; mots témoins : 83
-- Œuvres du lot : Le Cid, Encheiridion
-- Prochain lot : **9104**
+- Dernier lot publié : **9104**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `269f7ea0b19d2fa73a11297478673f90c0486713`
+- Phrases prêtes dans le fichier d'entrée : 19 ; langues : en ; mots témoins : 217
+- Œuvres du lot : Essays: First Series
+- Prochain lot : **9105**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
-- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 165
+- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 166
 - Prochaines pistes : fr:L’Éducation sentimentale; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; fr:Germinal; fr:L’Assommoir; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
@@ -254,6 +254,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` (3 doublons officiels écartés) ; Épictète I–III (Long) 16+15+16, SHA `d4d3559`, `43f57a4`, `2050cee`. Témoins anglais, originaux zh/grc/en. Ne pas utiliser Farquharson 1944. *Die Räuber* : le nom de Schiller n’est pas sur les actes. *Le Cid* Ginn : vers par acte. Prochain lot 9102.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

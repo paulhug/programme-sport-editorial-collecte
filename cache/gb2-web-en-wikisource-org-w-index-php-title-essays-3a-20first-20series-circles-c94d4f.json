@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20first-20series-circles-c94d4f",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20First%20Series/Circles&oldid=14988342",
+    "title": "Ralph Waldo Emerson, Essays: First Series — Essays: First Series/Circles",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:59:55Z",
+    "revision": "oldid 14988342",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9104"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-40b236e31306a8fea5f35daa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-40b236e31306a8fea5f35daa/text_witness",
+      "excerpt_sha256": "7623e31bb1fd2da0347326331aeb5ba16dd3c7342ca390c6850099e51d1c06df"
+    },
+    {
+      "candidate_id": "w2-dfbaf8b0aab28b9c97df3e26",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dfbaf8b0aab28b9c97df3e26/text_witness",
+      "excerpt_sha256": "2e1dbfc75c7bd2dba20d89db6b5c299d17adab6f27ac7dece79b42fc31f9d1d9"
+    }
+  ]
+}

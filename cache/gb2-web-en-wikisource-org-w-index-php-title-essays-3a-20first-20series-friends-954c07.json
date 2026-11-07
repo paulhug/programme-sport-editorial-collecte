@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20first-20series-friends-954c07",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20First%20Series/Friendship&oldid=10617200",
+    "title": "Ralph Waldo Emerson, Essays: First Series — Essays: First Series/Friendship",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:59:55Z",
+    "revision": "oldid 10617200",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9104"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f8fd5a96ee2600561257657f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f8fd5a96ee2600561257657f/text_witness",
+      "excerpt_sha256": "69c7211252a667ee3764ae1a44c37ccfc0bb4fde7f9a61cbc46a82ee2227780c"
+    },
+    {
+      "candidate_id": "w2-24559f9fd2038bf7ecfd5579",
+      "excerpt_pointer": "data/candidates.jsonl#w2-24559f9fd2038bf7ecfd5579/text_witness",
+      "excerpt_sha256": "090213e59657acc480b4a1557a0cac0a07a7eeef752006d8b287e254dd60a170"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20first-20series-compens-6cc614",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20First%20Series/Compensation&oldid=3739966",
+    "title": "Ralph Waldo Emerson, Essays: First Series — Essays: First Series/Compensation",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:59:55Z",
+    "revision": "oldid 3739966",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9104"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d1421e1ce32df6138851959e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d1421e1ce32df6138851959e/text_witness",
+      "excerpt_sha256": "b03d4ba42e049f95e94d4d9f13a7cdbbd61a3df8509c04a2b0c1fd2eacbd37de"
+    },
+    {
+      "candidate_id": "w2-22cf0d0d07a7935e5e6566b6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22cf0d0d07a7935e5e6566b6/text_witness",
+      "excerpt_sha256": "b218adb97da4a67cc68a98a5b2d7a1fb3c1f071bb478442643059972b882f264"
+    }
+  ]
+}

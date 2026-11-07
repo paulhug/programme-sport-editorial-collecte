@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20first-20series-art-old-eb390a",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20First%20Series/Art&oldid=3739976",
+    "title": "Ralph Waldo Emerson, Essays: First Series — Essays: First Series/Art",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:59:55Z",
+    "revision": "oldid 3739976",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9104"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-23dac42f55aa2a902c0b2ccf",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23dac42f55aa2a902c0b2ccf/text_witness",
+      "excerpt_sha256": "133976ae93dcff2166d2f678550e6fb405b27d8b780a5cde50d44afc42fe786e"
+    },
+    {
+      "candidate_id": "w2-1dd7dbf3c2c7f7c84f48c7e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1dd7dbf3c2c7f7c84f48c7e4/text_witness",
+      "excerpt_sha256": "e7d6514f7781bf89428f6761d01a5bb607aacaf0528df3d42071274cfd49650f"
+    }
+  ]
+}

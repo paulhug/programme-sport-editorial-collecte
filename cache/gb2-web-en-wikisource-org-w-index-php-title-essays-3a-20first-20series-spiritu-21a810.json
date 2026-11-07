@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20first-20series-spiritu-21a810",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20First%20Series/Spiritual%20Laws&oldid=3739967",
+    "title": "Ralph Waldo Emerson, Essays: First Series — Essays: First Series/Spiritual Laws",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:59:55Z",
+    "revision": "oldid 3739967",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9104"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ec7ec315b13720a1d99d4d94",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec7ec315b13720a1d99d4d94/text_witness",
+      "excerpt_sha256": "35bb955c0a4c9a52d5aa9605d481b857a6dd2dac160c28d51a9963b7a7752ef9"
+    },
+    {
+      "candidate_id": "w2-134c9a4e90d0424df446b4f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-134c9a4e90d0424df446b4f0/text_witness",
+      "excerpt_sha256": "7ada54b2fc611b38a5a7fb50d66f519df140a7b88b1d66b36e2980396d02e1dd"
+    }
+  ]
+}

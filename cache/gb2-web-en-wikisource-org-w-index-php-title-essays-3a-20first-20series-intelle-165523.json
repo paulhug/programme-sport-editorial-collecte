@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20first-20series-intelle-165523",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20First%20Series/Intellect&oldid=3739975",
+    "title": "Ralph Waldo Emerson, Essays: First Series — Essays: First Series/Intellect",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:59:55Z",
+    "revision": "oldid 3739975",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9104"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7c95326b30c79390eddd719e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7c95326b30c79390eddd719e/text_witness",
+      "excerpt_sha256": "7237a97e114bd25b9d711a81656ef24e8d4aebb8eb17bf2f180611726971caf2"
+    },
+    {
+      "candidate_id": "w2-d41e69924827cd83818e19dd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d41e69924827cd83818e19dd/text_witness",
+      "excerpt_sha256": "81a989a481d2135357af19d929023fd90ac217b0f2012ed94f640b12fdf7c170"
+    }
+  ]
+}

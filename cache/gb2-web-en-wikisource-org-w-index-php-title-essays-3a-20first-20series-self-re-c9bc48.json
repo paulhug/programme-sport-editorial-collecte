@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20first-20series-self-re-c9bc48",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20First%20Series/Self-Reliance&oldid=14119978",
+    "title": "Ralph Waldo Emerson, Essays: First Series — Essays: First Series/Self-Reliance",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:59:55Z",
+    "revision": "oldid 14119978",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9104"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3058af508a1033853ed44a7e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3058af508a1033853ed44a7e/text_witness",
+      "excerpt_sha256": "d4ba6190714f8f921187d092b0e0517149a1f6751fe99a5e30c7aec26f0bf408"
+    },
+    {
+      "candidate_id": "w2-6c90b507be89585fca9614db",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6c90b507be89585fca9614db/text_witness",
+      "excerpt_sha256": "658317070a23612849cfa7254c21b007a8bb6efdb796e820bac63406f61d8bdf"
+    }
+  ]
+}

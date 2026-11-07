@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-essays-3a-20first-20series-history-264792",
+    "url": "https://en.wikisource.org/w/index.php?title=Essays%3A%20First%20Series/History&oldid=3739965",
+    "title": "Ralph Waldo Emerson, Essays: First Series — Essays: First Series/History",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:59:55Z",
+    "revision": "oldid 3739965",
+    "rights": "Ralph Waldo Emerson, mort en 1882 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9104"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-295444f7151cc0851881b0b8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-295444f7151cc0851881b0b8/text_witness",
+      "excerpt_sha256": "8bf2df588f34e61d08e208b3598fc1474f02d66a00c3f5762cfd222cf19e8d8b"
+    },
+    {
+      "candidate_id": "w2-c7f581d3975bb286bf6b96f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c7f581d3975bb286bf6b96f0/text_witness",
+      "excerpt_sha256": "8e3d9aa9aa3bd9a572206576ffa9cf7580195d874c6e663e3ad6528a7643d453"
+    }
+  ]
+}

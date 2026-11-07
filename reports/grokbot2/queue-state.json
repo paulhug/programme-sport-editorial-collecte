@@ -1,5 +1,5 @@
 {
- "next_lot": 9104,
+ "next_lot": 9105,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -166,7 +166,8 @@
   "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 3/Chapter 16",
   "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 4/Chapter 13",
   "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 4/Chapter 2",
-  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 4/Chapter 11"
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 4/Chapter 11",
+  "Essays: First Series/Love"
  ],
  "dup_skipped": [
   "Dictionnaire philosophique/Garnier (1878)/Égalité",
@@ -241,19 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9103",
-  "ready": 10,
-  "sha": "1b1e1e072d9c3b55ff1dbfa9a1fda6b79eb9d522",
-  "parent": "844897d1f5f8e8d2d497e5fecb152d1fb2419ace",
+  "lot": "9104",
+  "ready": 19,
+  "sha": null,
+  "parent": "269f7ea0b19d2fa73a11297478673f90c0486713",
   "works": [
-   "Le Cid",
-   "Encheiridion"
+   "Essays: First Series"
   ],
   "langs": [
-   "fr",
    "en"
   ],
-  "words": 83
+  "words": 217
  },
  "leads": [
   "fr:L’Éducation sentimentale",
