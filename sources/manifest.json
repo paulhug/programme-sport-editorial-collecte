@@ -35452,5 +35452,65 @@
     "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
     "quote_budget_words": 25,
     "retrieval_ref": "grokbot2-2026-11-07-lot9102"
+  },
+  {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-fa68c2",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20I&oldid=12358325",
+    "title": "Corneille, Le Cid — Acte I",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:40:00Z",
+    "revision": "oldid 12358325",
+    "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-d4012d",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20II&oldid=13917317",
+    "title": "Corneille, Le Cid — Acte II",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:40:00Z",
+    "revision": "oldid 13917317",
+    "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-aa4d88",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20III&oldid=12358330",
+    "title": "Corneille, Le Cid — Acte III",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:40:00Z",
+    "revision": "oldid 12358330",
+    "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-16176a",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20IV&oldid=12358331",
+    "title": "Corneille, Le Cid — Acte IV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:40:00Z",
+    "revision": "oldid 12358331",
+    "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-26e26f",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/The%20Encheiridion%20or%20Manual&oldid=14269067",
+    "title": "Épictète, Encheiridion (George Long)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:40:00Z",
+    "revision": "oldid 14269067",
+    "rights": "Épictète, mort vers 135 : domaine public. Manuel rapporté dans la tradition d’Arrien. Témoin : anglais de George Long (1877, mort en 1879), une seule page, oldid figé. Le grec n’est pas le témoin cité.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9103"
   }
 ]

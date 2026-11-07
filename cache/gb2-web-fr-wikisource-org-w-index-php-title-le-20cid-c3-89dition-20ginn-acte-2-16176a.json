@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-16176a",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20IV&oldid=12358331",
+    "title": "Corneille, Le Cid — Acte IV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:40:00Z",
+    "revision": "oldid 12358331",
+    "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-81ff2edd5ce4910cd883289d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-81ff2edd5ce4910cd883289d/text_witness",
+      "excerpt_sha256": "d30bf166541aee56a30be18af0f408fafa5fea3f86f3dd67dc18f7f68932124c"
+    },
+    {
+      "candidate_id": "w2-7b632462efdac142db198e7e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b632462efdac142db198e7e/text_witness",
+      "excerpt_sha256": "30e8cacb2840eb897ae9e89cc7c2d305b3b3a77c1c403b140ecc0fbfbad1fe3f"
+    }
+  ]
+}

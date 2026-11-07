@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-26e26f",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/The%20Encheiridion%20or%20Manual&oldid=14269067",
+    "title": "Épictète, Encheiridion (George Long)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:40:00Z",
+    "revision": "oldid 14269067",
+    "rights": "Épictète, mort vers 135 : domaine public. Manuel rapporté dans la tradition d’Arrien. Témoin : anglais de George Long (1877, mort en 1879), une seule page, oldid figé. Le grec n’est pas le témoin cité.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1a6a5d5796d6e2c32bf27a5c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a6a5d5796d6e2c32bf27a5c/text_witness",
+      "excerpt_sha256": "ac057a12f2bd60530f163c7927ad35c8a333500cbf744722823b2fc8165c339c"
+    }
+  ]
+}

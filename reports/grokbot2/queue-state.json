@@ -1,5 +1,5 @@
 {
- "next_lot": 9103,
+ "next_lot": 9104,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -241,17 +241,19 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9102",
-  "ready": 13,
-  "sha": "2c5f6d6f853659d9100b15921bbe39c3dc8e29f4",
-  "parent": "10e7c5a0c28e4583a34c302b33afda7b8e3beef7",
+  "lot": "9103",
+  "ready": 10,
+  "sha": null,
+  "parent": "844897d1f5f8e8d2d497e5fecb152d1fb2419ace",
   "works": [
-   "Discourses"
+   "Le Cid",
+   "Encheiridion"
   ],
   "langs": [
+   "fr",
    "en"
   ],
-  "words": 163
+  "words": 83
  },
  "leads": [
   "fr:L’Éducation sentimentale",

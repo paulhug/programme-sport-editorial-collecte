@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-d4012d",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20II&oldid=13917317",
+    "title": "Corneille, Le Cid — Acte II",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:40:00Z",
+    "revision": "oldid 13917317",
+    "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0211536c8c0ad01e604b99d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0211536c8c0ad01e604b99d9/text_witness",
+      "excerpt_sha256": "58078a41dec2a07944f72975520baee39f8e6ca30c3121ed06340d17cad69f33"
+    }
+  ]
+}

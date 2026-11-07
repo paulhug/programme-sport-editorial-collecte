@@ -1,0 +1,579 @@
+{
+ "lot": "9103",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-fa68c2",
+   "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20I&oldid=12358325",
+   "title": "Corneille, Le Cid — Acte I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:40:00Z",
+   "revision": "oldid 12358325",
+   "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-d4012d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20II&oldid=13917317",
+   "title": "Corneille, Le Cid — Acte II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:40:00Z",
+   "revision": "oldid 13917317",
+   "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-aa4d88",
+   "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20III&oldid=12358330",
+   "title": "Corneille, Le Cid — Acte III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:40:00Z",
+   "revision": "oldid 12358330",
+   "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-16176a",
+   "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20IV&oldid=12358331",
+   "title": "Corneille, Le Cid — Acte IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:40:00Z",
+   "revision": "oldid 12358331",
+   "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-26e26f",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/The%20Encheiridion%20or%20Manual&oldid=14269067",
+   "title": "Épictète, Encheiridion (George Long)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:40:00Z",
+   "revision": "oldid 14269067",
+   "rights": "Épictète, mort vers 135 : domaine public. Manuel rapporté dans la tradition d’Arrien. Témoin : anglais de George Long (1877, mort en 1879), une seule page, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-fa68c2",
+   "locator": "Le Cid, Acte I, Don Diègue | Ô rage ! ô désespoir ! ô vieillesse enne",
+   "text_witness": "Ô rage ! ô désespoir ! ô vieillesse ennemie",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Don Diègue",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte I. Vers de Don Diègue. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte I, Don Diègue, fr.wikisource oldid 12358325.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Don Diègue » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-fa68c2",
+   "locator": "Le Cid, Acte I, Don Diègue | Rodrigue, as-tu du cœur",
+   "text_witness": "Rodrigue, as-tu du cœur",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Don Diègue",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte I. Vers de Don Diègue. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte I, Don Diègue, fr.wikisource oldid 12358325.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Don Diègue » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-fa68c2",
+   "locator": "Le Cid, Acte I, Don Diègue | Ô cruel souvenir de ma gloire passée",
+   "text_witness": "Ô cruel souvenir de ma gloire passée",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Don Diègue",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte I. Vers de Don Diègue. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte I, Don Diègue, fr.wikisource oldid 12358325.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Don Diègue » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-d4012d",
+   "locator": "Le Cid, Acte II, Le Comte | À vaincre sans péril, on triomphe sans g",
+   "text_witness": "À vaincre sans péril, on triomphe sans gloire",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Le Comte",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte II. Vers de Le Comte. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte II, Le Comte, fr.wikisource oldid 13917317.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Le Comte » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-d4012d",
+   "locator": "Le Cid, Acte II, Don Rodrigue | La valeur n’attend point le nombre des a",
+   "text_witness": "La valeur n’attend point le nombre des années",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Don Rodrigue",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte II. Vers de Don Rodrigue. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte II, Don Rodrigue, fr.wikisource oldid 13917317.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Don Rodrigue » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-d4012d",
+   "locator": "Le Cid, Acte II, Don Rodrigue | À qui venge son père il n’est rien d’imp",
+   "text_witness": "À qui venge son père il n’est rien d’impossible",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Don Rodrigue",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte II. Vers de Don Rodrigue. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte II, Don Rodrigue, fr.wikisource oldid 13917317.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Don Rodrigue » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-aa4d88",
+   "locator": "Le Cid, Acte III, Chimène | Va, je ne te hais point",
+   "text_witness": "Va, je ne te hais point",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Chimène",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte III. Vers de Chimène. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte III, Chimène, fr.wikisource oldid 12358330.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Chimène » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-aa4d88",
+   "locator": "Le Cid, Acte III, Elvire | Il vous prive d’un père, et vous l’aimez",
+   "text_witness": "Il vous prive d’un père, et vous l’aimez encore",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Elvire",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte III. Vers de Elvire. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte III, Elvire, fr.wikisource oldid 12358330.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Elvire » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-16176a",
+   "locator": "Le Cid, Acte IV, Chimène | Mon honneur est muet, mon devoir impuiss",
+   "text_witness": "Mon honneur est muet, mon devoir impuissant",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Chimène",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte IV. Vers de Chimène. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte IV, Chimène, fr.wikisource oldid 12358331.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Chimène » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-16176a",
+   "locator": "Le Cid, Acte IV, Chimène | Après mon père mort, je n’ai point à cho",
+   "text_witness": "Après mon père mort, je n’ai point à choisir",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Pierre Corneille",
+   "character": "Chimène",
+   "work": {
+    "title": "Le Cid",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte IV. Vers de Chimène. Le nom de Corneille est sur la page.",
+   "reference": "Pierre Corneille, Le Cid, édition Ginn, Acte IV, Chimène, fr.wikisource oldid 12358331.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français sur Wikisource, édition Ginn, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Chimène » : la réplique appartient à sa tirade sur la page ouverte.",
+    "Vers de théâtre, pas un chant : le plafond retenu est celui de la page (25 mots), non celui des paroles de chanson.",
+    "Année non lue sur la page : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-26e26f",
+   "locator": "Encheiridion | Of things some are in our power, and oth",
+   "text_witness": "Of things some are in our power, and others are not.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Des choses, les unes sont en notre pouvoir, et les autres n’y sont pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Long, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Encheiridion",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Manuel, page unique. Deux phrases courtes, dans la limite de 25 mots pour toute la page.",
+   "reference": "Épictète, Encheiridion, traduction George Long, en.wikisource oldid 14269067.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais de George Long (1877), non le grec. La page entière du Manuel ne permet que 25 mots.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-26e26f",
+   "locator": "Encheiridion | Lameness is an impediment to the leg, bu",
+   "text_witness": "Lameness is an impediment to the leg, but not to the will.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "La claudication gêne la jambe, non la volonté.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Long, non officielle, non publiée",
+   "author": "Epictetus",
+   "character": null,
+   "work": {
+    "title": "Encheiridion",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Manuel, page unique. Deux phrases courtes, dans la limite de 25 mots pour toute la page.",
+   "reference": "Épictète, Encheiridion, traduction George Long, en.wikisource oldid 14269067.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais de George Long (1877), non le grec. La page entière du Manuel ne permet que 25 mots.",
+    "1877 est l’année de la traduction, non de la composition : year reste vide.",
+    "Traduction française de travail de cet anglais, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

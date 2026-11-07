@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20cid-c3-89dition-20ginn-acte-2-fa68c2",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Cid/%C3%89dition%20Ginn/Acte%20I&oldid=12358325",
+    "title": "Corneille, Le Cid — Acte I",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:40:00Z",
+    "revision": "oldid 12358325",
+    "rights": "Pierre Corneille, mort en 1684 : domaine public. Vers lus sur fr.wikisource, édition Ginn, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9103"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9cb74553091b6593ed37b997",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9cb74553091b6593ed37b997/text_witness",
+      "excerpt_sha256": "53e06ae201f24e22a44b0abde22ed5fdb65aaf9d810f4c724c29352287b7d20d"
+    },
+    {
+      "candidate_id": "w2-ce602612b37e34e98a03aee6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ce602612b37e34e98a03aee6/text_witness",
+      "excerpt_sha256": "d84944b30be686adc58a5f46b79ccbd9e17090065ec480ac794b6b41a3146bfa"
+    },
+    {
+      "candidate_id": "w2-5ad0fc44b708416d69d792e5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ad0fc44b708416d69d792e5/text_witness",
+      "excerpt_sha256": "bd183b178c47fcb2f39941bc654fd9de3e8f4a73049133802fad89a8309c88ff"
+    }
+  ]
+}
