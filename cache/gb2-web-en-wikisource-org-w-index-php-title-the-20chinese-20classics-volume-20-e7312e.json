@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-e7312e",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XII&oldid=13426960",
+    "title": "Confucius, Analects — XII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:00Z",
+    "revision": "oldid 13426960",
+    "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6a3c9d57928f817c115cfe31",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6a3c9d57928f817c115cfe31/text_witness",
+      "excerpt_sha256": "0e0af40deada0f794978eb4f143d23c49c0ec4eb1b84ec37bf6d10d969d53967"
+    },
+    {
+      "candidate_id": "w2-8d1414c3db3a69d5d119736d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8d1414c3db3a69d5d119736d/text_witness",
+      "excerpt_sha256": "47fb38034fb1e3a7b442d5bf751035eda948006eb83b3cab8056dcd7450c2f33"
+    }
+  ]
+}

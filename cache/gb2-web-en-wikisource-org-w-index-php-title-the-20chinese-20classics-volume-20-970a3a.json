@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-970a3a",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XI&oldid=13426875",
+    "title": "Confucius, Analects — XI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:00Z",
+    "revision": "oldid 13426875",
+    "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5227923bfc04da1debfe0a6f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5227923bfc04da1debfe0a6f/text_witness",
+      "excerpt_sha256": "26b939c93053e4035ec3dc3488923efdaad9d54dfe2dc8a31cd9027912c3020b"
+    }
+  ]
+}

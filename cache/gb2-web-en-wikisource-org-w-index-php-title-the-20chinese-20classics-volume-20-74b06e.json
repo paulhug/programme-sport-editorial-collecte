@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-74b06e",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XIII&oldid=13427092",
+    "title": "Confucius, Analects — XIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:00Z",
+    "revision": "oldid 13427092",
+    "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-028ec35d2e353db1a71e2901",
+      "excerpt_pointer": "data/candidates.jsonl#w2-028ec35d2e353db1a71e2901/text_witness",
+      "excerpt_sha256": "da993c87cc6849d35333db85f83c23fccc4b9464c4a077ea65b7e02da4d3c301"
+    }
+  ]
+}

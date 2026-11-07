@@ -1,0 +1,973 @@
+{
+ "lot": "9096",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-7e4f38",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/I&oldid=13421904",
+   "title": "Confucius, Analects — I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13421904",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-da2adb",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/V&oldid=13426466",
+   "title": "Confucius, Analects — V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13426466",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-a68276",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/II&oldid=15459529",
+   "title": "Confucius, Analects — II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 15459529",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-fb5238",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/IV&oldid=13426457",
+   "title": "Confucius, Analects — IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13426457",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-fbafd5",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/IX&oldid=13426644",
+   "title": "Confucius, Analects — IX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13426644",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-6350f8",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/VI&oldid=13426545",
+   "title": "Confucius, Analects — VI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13426545",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-970a3a",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XI&oldid=13426875",
+   "title": "Confucius, Analects — XI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13426875",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-d2b55e",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XX&oldid=11390020",
+   "title": "Confucius, Analects — XX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 11390020",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-ca546f",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/III&oldid=13426402",
+   "title": "Confucius, Analects — III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13426402",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-555e81",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/VII&oldid=13426571",
+   "title": "Confucius, Analects — VII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13426571",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-e7312e",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XII&oldid=13426960",
+   "title": "Confucius, Analects — XII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13426960",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-493574",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XIV&oldid=11384353",
+   "title": "Confucius, Analects — XIV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 11384353",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-74b06e",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XIII&oldid=13427092",
+   "title": "Confucius, Analects — XIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 13427092",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-d7aff3",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XVII&oldid=11384360",
+   "title": "Confucius, Analects — XVII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:00:00Z",
+   "revision": "oldid 11384360",
+   "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-7e4f38",
+   "locator": "Analects I | Is it not pleasant to learn with a constant pers",
+   "text_witness": "Is it not pleasant to learn with a constant perseverance and application?",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "N’est-il pas agréable d’apprendre et de s’y appliquer sans cesse ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre I. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre I, traduction James Legge, en.wikisource oldid 13421904.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-7e4f38",
+   "locator": "Analects I | Fine words and an insinuating appearance are sel",
+   "text_witness": "Fine words and an insinuating appearance are seldom associated with true virtue.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Les belles paroles et l’air insinuant vont rarement avec la vraie vertu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre I. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre I, traduction James Legge, en.wikisource oldid 13421904.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-da2adb",
+   "locator": "Analects V | At first, my way with men was to hear their word",
+   "text_witness": "At first, my way with men was to hear their words, and give them credit for their conduct.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "D’abord, ma façon avec les hommes était d’entendre leurs paroles et de leur faire crédit de leur conduite.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre V. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre V, traduction James Legge, en.wikisource oldid 13426466.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-a68276",
+   "locator": "Analects II | At fifteen, I had my mind bent on learning.",
+   "text_witness": "At fifteen, I had my mind bent on learning.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "À quinze ans, mon esprit était tourné vers l’étude.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre II. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre II, traduction James Legge, en.wikisource oldid 15459529.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-a68276",
+   "locator": "Analects II | Parents are anxious lest their children should b",
+   "text_witness": "Parents are anxious lest their children should be sick.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Les parents craignent que leurs enfants ne soient malades.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre II. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre II, traduction James Legge, en.wikisource oldid 15459529.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-fb5238",
+   "locator": "Analects IV | It is virtuous manners which constitute the exce",
+   "text_witness": "It is virtuous manners which constitute the excellence of a neighborhood.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Ce sont les mœurs vertueuses qui font l’excellence d’un voisinage.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre IV. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre IV, traduction James Legge, en.wikisource oldid 13426457.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-fb5238",
+   "locator": "Analects IV | If the will be set on virtue, there will be no p",
+   "text_witness": "If the will be set on virtue, there will be no practice of wickedness.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Si la volonté est fixée sur la vertu, on ne pratiquera pas le mal.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre IV. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre IV, traduction James Legge, en.wikisource oldid 13426457.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-fbafd5",
+   "locator": "Analects IX | Hold faithfulness and sincerity as first princip",
+   "text_witness": "Hold faithfulness and sincerity as first principles.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Tiens la fidélité et la sincérité pour principes premiers.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre IX. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre IX, traduction James Legge, en.wikisource oldid 13426644.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-6350f8",
+   "locator": "Analects VI | Who can go out but by the door?",
+   "text_witness": "Who can go out but by the door?",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Qui peut sortir, sinon par la porte ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre VI. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre VI, traduction James Legge, en.wikisource oldid 13426545.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-970a3a",
+   "locator": "Analects XI | While you are not able to serve men, how can you",
+   "text_witness": "While you are not able to serve men, how can you serve their spirits?",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Tant que vous ne savez pas servir les hommes, comment serviriez-vous leurs esprits ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre XI. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre XI, traduction James Legge, en.wikisource oldid 13426875.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-d2b55e",
+   "locator": "Analects XX | Without recognising the ordinances of Heaven, it",
+   "text_witness": "Without recognising the ordinances of Heaven, it is impossible to be a superior man.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Sans reconnaître les décrets du Ciel, il est impossible d’être un homme supérieur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre XX. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre XX, traduction James Legge, en.wikisource oldid 11390020.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-ca546f",
+   "locator": "Analects III | The business of laying on the colours follows (t",
+   "text_witness": "The business of laying on the colours follows (the preparation of) the plain ground.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "La pose des couleurs vient après la préparation du fond uni.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre III. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre III, traduction James Legge, en.wikisource oldid 13426402.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-555e81",
+   "locator": "Analects VII | Let the will be set on the path of duty.",
+   "text_witness": "Let the will be set on the path of duty.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Que la volonté soit fixée sur la voie du devoir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre VII. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre VII, traduction James Legge, en.wikisource oldid 13426571.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-555e81",
+   "locator": "Analects VII | When I walk along with two others, they may serv",
+   "text_witness": "When I walk along with two others, they may serve me as my teachers.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Quand je marche avec deux autres, ils peuvent me servir de maîtres.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre VII. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre VII, traduction James Legge, en.wikisource oldid 13426571.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-e7312e",
+   "locator": "Analects XII | The man of perfect virtue is cautious and slow i",
+   "text_witness": "The man of perfect virtue is cautious and slow in his speech.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "L’homme de vertu accomplie est circonspect et lent à parler.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre XII. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre XII, traduction James Legge, en.wikisource oldid 13426960.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-e7312e",
+   "locator": "Analects XII | The superior man has neither anxiety nor fear.",
+   "text_witness": "The superior man has neither anxiety nor fear.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "L’homme supérieur n’a ni inquiétude ni crainte.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre XII. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre XII, traduction James Legge, en.wikisource oldid 13426960.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-493574",
+   "locator": "Analects XIV | Superior men, and yet not always virtuous, there",
+   "text_witness": "Superior men, and yet not always virtuous, there have been, alas!",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Il y a eu, hélas, des hommes supérieurs qui n’étaient pas toujours vertueux.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre XIV. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre XIV, traduction James Legge, en.wikisource oldid 11384353.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-74b06e",
+   "locator": "Analects XIII | Go before the people with your example, and be l",
+   "text_witness": "Go before the people with your example, and be laborious in their affairs.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Marchez devant le peuple par l’exemple, et prenez peine à ses affaires.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre XIII. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre XIII, traduction James Legge, en.wikisource oldid 13427092.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-d7aff3",
+   "locator": "Analects XVII | By nature, men are nearly alike; by practice, th",
+   "text_witness": "By nature, men are nearly alike; by practice, they get to be wide apart.",
+   "witness_language": "en",
+   "original_language": "zh",
+   "witness_is_original": false,
+   "translation_fr": "Par nature, les hommes sont presque semblables ; par la pratique, ils s’écartent.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Legge, non officielle, non publiée",
+   "author": "Confucius",
+   "character": null,
+   "work": {
+    "title": "Confucian Analects",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Livre XVII. Parole introduite sur la page par « The Master said ». Témoin = anglais de Legge, non le chinois.",
+   "reference": "Confucius, Confucian Analects, livre XVII, traduction James Legge, en.wikisource oldid 11384360.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : traduction anglaise de James Legge lue sur la page, oldid figé ; le texte chinois voisin n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Confucius » : la page le nomme, et la phrase est introduite par « The Master said ».",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Legge, non sur le chinois, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "CHINE"
+   ],
+   "tones": [
+    "PHILOSOPHICAL",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

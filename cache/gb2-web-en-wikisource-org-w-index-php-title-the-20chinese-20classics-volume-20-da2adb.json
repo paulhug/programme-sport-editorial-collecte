@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-da2adb",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/V&oldid=13426466",
+    "title": "Confucius, Analects — V",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:00Z",
+    "revision": "oldid 13426466",
+    "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-608384c611cd81a2a3cfadb6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-608384c611cd81a2a3cfadb6/text_witness",
+      "excerpt_sha256": "0375f74b8a1d35156a9a511111b89928e13dcbcfcc8179c2a0fd3b9fd8c810fc"
+    }
+  ]
+}

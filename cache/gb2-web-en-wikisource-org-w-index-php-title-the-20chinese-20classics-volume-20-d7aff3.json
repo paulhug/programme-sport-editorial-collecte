@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-d7aff3",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/XVII&oldid=11384360",
+    "title": "Confucius, Analects — XVII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:00Z",
+    "revision": "oldid 11384360",
+    "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2e1e447d4b81ae8e6ba6c3f0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2e1e447d4b81ae8e6ba6c3f0/text_witness",
+      "excerpt_sha256": "1a5ff6f73c5e6d95120dce070e2393a7469b8d0acb7c2cd3f2d6205ca190675d"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-fbafd5",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/IX&oldid=13426644",
+    "title": "Confucius, Analects — IX",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:00Z",
+    "revision": "oldid 13426644",
+    "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-192f285e049200f736ff52df",
+      "excerpt_pointer": "data/candidates.jsonl#w2-192f285e049200f736ff52df/text_witness",
+      "excerpt_sha256": "cea90a9f501d246eaadc8252a87b6f7f9c487d1f09a581a08b961d8c140503c3"
+    }
+  ]
+}

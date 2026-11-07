@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9095**
-- SHA de ce lot : `a898ed5937e1c6c7879c76a613ec52dbe5f2d92a`
-- Parent avant le lot : `6a3dd02a435cca391c89da23c6a62b3c0639cbf4`
-- Phrases prêtes dans le fichier d'entrée : 13 ; langues : en ; mots témoins : 159
-- Œuvres du lot : Beyond Good and Evil
-- Prochain lot : **9096**
+- Dernier lot publié : **9096**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `48363ec874eaa7871a2384e0dd6d295f75a0c97e`
+- Phrases prêtes dans le fichier d'entrée : 19 ; langues : en ; mots témoins : 224
+- Œuvres du lot : Confucian Analects
+- Prochain lot : **9097**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -252,9 +252,8 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Lot 9089 : Bierce, The Devil’s Dictionary, 26 fiches A, SHA `8f82952ee4dc51075436daa7701f064426f73440`. Réutiliser les sources du lot 9033 sans les réécrire ; respecter le budget déjà entamé. Ne pas reprendre l’entrée « AFRICAN ».
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
-- Lots 9090–9095 (ce run) : 9090 Montaigne I, 26, `ff0e10e17d244a0cb618429d6c7392e8c2ba9eac` ; 9091 Bruyère/Chamfort/Vauvenargues, 27, `d1e073e7295b98191e107d718550254136038d89` ; 9092 Sénèque latin, 25, `b03e57d71418c6a1bcea35794bdf9b452d812b0f` ; 9093 Montaigne II, 25, `74000dead6157234bd5b1e0a507c7d0516f5c4be` ; 9094 Montaigne III, 24, `a2392071169648745a733aaaae3f039399863bf6` ; 9095 Nietzsche (témoin = Zimmern 1907, pas l’allemand), 13, `a898ed5937e1c6c7879c76a613ec52dbe5f2d92a`.
-- Prochain lot **9096**. Essais livres I–III couverts. Sénèque : Liber VI déjà saturé (24 mots). Dante (poème, balises difficiles). Quichotte 1842 : le filtre n’a rendu que 11 phrases. Misanthrope : 5 actes, peu de maximes isolées. Reste : autres chapitres de *Beyond Good and Evil*, *Dom Juan* si les scènes existent, Cervantès chapitres restants, proverbes.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

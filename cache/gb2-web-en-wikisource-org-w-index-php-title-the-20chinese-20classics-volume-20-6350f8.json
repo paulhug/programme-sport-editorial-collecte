@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20chinese-20classics-volume-20-6350f8",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Chinese%20Classics/Volume%201/Confucian%20Analects/VI&oldid=13426545",
+    "title": "Confucius, Analects — VI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:00:00Z",
+    "revision": "oldid 13426545",
+    "rights": "Confucius, Ve siècle avant notre ère : domaine public. Témoin ouvert : traduction anglaise de James Legge (mort en 1897), The Chinese Classics, oldid figé, domaine public. Le chinois de la page n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9096"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5c1cd26323a7da0557eda591",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c1cd26323a7da0557eda591/text_witness",
+      "excerpt_sha256": "b0f93a7648a056904c41900f936829c900b41113e056ef9ccd3eefc67c6c547c"
+    }
+  ]
+}
