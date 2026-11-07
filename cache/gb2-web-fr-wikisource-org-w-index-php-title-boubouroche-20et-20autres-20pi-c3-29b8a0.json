@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-29b8a0",
+    "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Les%20Balances&oldid=16229891",
+    "title": "Courteline — Les Balances",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:20:00Z",
+    "revision": "oldid 16229891",
+    "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7d54475512d0de3c9924265f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7d54475512d0de3c9924265f/text_witness",
+      "excerpt_sha256": "16c94ec6564a1e75b42cfb69419aacaeb25cd78840c8821fe6d067cc64a5642e"
+    },
+    {
+      "candidate_id": "w2-d345cf6b7dd24e50c9de4c08",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d345cf6b7dd24e50c9de4c08/text_witness",
+      "excerpt_sha256": "74da79faa20de33ea861620a1ac07da9fbe674144afc21ebd3c63a944f7ec87f"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-df05bf",
+    "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Boubouroche&oldid=16225585",
+    "title": "Courteline — Boubouroche",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:20:00Z",
+    "revision": "oldid 16225585",
+    "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f64670e8460bee730a669c3e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f64670e8460bee730a669c3e/text_witness",
+      "excerpt_sha256": "e7990a89755773ca4d25e595cfc20dd44c5a40398ee0e22dadace7c9b8dce8eb"
+    },
+    {
+      "candidate_id": "w2-ebc44c2184c86dff555bbe50",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ebc44c2184c86dff555bbe50/text_witness",
+      "excerpt_sha256": "17146cac2232e02b3b7c4542d57cf57082e2d32575123e04629430b82b07b343"
+    }
+  ]
+}

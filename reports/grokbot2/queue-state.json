@@ -1,5 +1,5 @@
 {
- "next_lot": 9160,
+ "next_lot": 9161,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9159",
+  "lot": "9160",
   "ready": 14,
-  "sha": "d6b046ce9538692a433642653679a25b7449085d",
-  "parent": "82b301eb1fa79c86b02f23af14e20eb142c85407",
+  "sha": null,
+  "parent": "3eaeaaf683c8d762d5cc28d3f5ee058630789da9",
   "works": [
-   "The Innocents Abroad"
+   "Courteline"
   ],
   "langs": [
-   "en"
+   "fr"
   ],
-  "words": 157
+  "words": 121
  },
  "leads": [
   "fr:L’Éducation sentimentale",

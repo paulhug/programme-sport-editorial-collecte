@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-7ca27e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/La%20Conversion%20d%E2%80%99Alceste&oldid=16213302",
+    "title": "Courteline — La Conversion d’Alceste",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:20:00Z",
+    "revision": "oldid 16213302",
+    "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d775d2b5ded0717f0cdce5ca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d775d2b5ded0717f0cdce5ca/text_witness",
+      "excerpt_sha256": "39b2503c0aae8d365ef3954dec2c49263207e83ea4e11e4dd01a054167602309"
+    },
+    {
+      "candidate_id": "w2-dcd24e97b394337d584191c8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dcd24e97b394337d584191c8/text_witness",
+      "excerpt_sha256": "6a966dcdb6122014b4f439f02a20406fc4b19916de3a9498618e2d70ef0e3a05"
+    }
+  ]
+}

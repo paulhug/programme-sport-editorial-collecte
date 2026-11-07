@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-52f10a",
+    "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Lidoire&oldid=16229495",
+    "title": "Courteline — Lidoire",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:20:00Z",
+    "revision": "oldid 16229495",
+    "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7e6956446029be282d3949b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7e6956446029be282d3949b3/text_witness",
+      "excerpt_sha256": "2d5db3e6973e7f67186d6c83743ab9b26f7039342c4fcc107b4012a47adb1394"
+    },
+    {
+      "candidate_id": "w2-faea8a49e3459580b4acf325",
+      "excerpt_pointer": "data/candidates.jsonl#w2-faea8a49e3459580b4acf325/text_witness",
+      "excerpt_sha256": "f23e8731f1d5e550c9d2f9d925eb3453394a1400eec895166494bff70fdd105b"
+    }
+  ]
+}

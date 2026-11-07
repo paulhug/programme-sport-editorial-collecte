@@ -1,0 +1,651 @@
+{
+ "lot": "9160",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-df05bf",
+   "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Boubouroche&oldid=16225585",
+   "title": "Courteline — Boubouroche",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:20:00Z",
+   "revision": "oldid 16225585",
+   "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-43775d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Gros%20Chagrins&oldid=16229892",
+   "title": "Courteline — Gros Chagrins",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:20:00Z",
+   "revision": "oldid 16229892",
+   "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-7ca27e",
+   "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/La%20Conversion%20d%E2%80%99Alceste&oldid=16213302",
+   "title": "Courteline — La Conversion d’Alceste",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:20:00Z",
+   "revision": "oldid 16213302",
+   "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-29b8a0",
+   "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Les%20Balances&oldid=16229891",
+   "title": "Courteline — Les Balances",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:20:00Z",
+   "revision": "oldid 16229891",
+   "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-777c68",
+   "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Les%20Boulingrin&oldid=16225586",
+   "title": "Courteline — Les Boulingrin",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:20:00Z",
+   "revision": "oldid 16225586",
+   "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-52f10a",
+   "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Lidoire&oldid=16229495",
+   "title": "Courteline — Lidoire",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:20:00Z",
+   "revision": "oldid 16229495",
+   "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-beadbe",
+   "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/L%E2%80%99Article%20330&oldid=16225628",
+   "title": "Courteline — L’Article 330",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T14:20:00Z",
+   "revision": "oldid 16225628",
+   "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-df05bf",
+   "locator": "Boubouroche | Je ne suis pas l’homme que t",
+   "text_witness": "Je ne suis pas l’homme que tu supposes.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Boubouroche",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Boubouroche ».",
+   "reference": "Georges Courteline, Boubouroche, fr.wikisource oldid 16225585.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-df05bf",
+   "locator": "Boubouroche | Je n’en sais rien, mais j’en",
+   "text_witness": "Je n’en sais rien, mais j’en suis sûr.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Boubouroche",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Boubouroche ».",
+   "reference": "Georges Courteline, Boubouroche, fr.wikisource oldid 16225585.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-43775d",
+   "locator": "Gros Chagrins | Pour Dieu, qu’est-ce qui t’e",
+   "text_witness": "Pour Dieu, qu’est-ce qui t’est arrivé?…",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Gros Chagrins",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Gros Chagrins ».",
+   "reference": "Georges Courteline, Gros Chagrins, fr.wikisource oldid 16229892.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-43775d",
+   "locator": "Gros Chagrins | Il se passe que mon mari me ",
+   "text_witness": "Il se passe que mon mari me trompe!",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Gros Chagrins",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Gros Chagrins ».",
+   "reference": "Georges Courteline, Gros Chagrins, fr.wikisource oldid 16229892.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-7ca27e",
+   "locator": "La Conversion d’Alcest | Ma loyauté robuste En ses em",
+   "text_witness": "Ma loyauté robuste En ses emportements ne fut pas toujours juste.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "La Conversion d’Alceste",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « La Conversion d’Alceste ».",
+   "reference": "Georges Courteline, La Conversion d’Alceste, fr.wikisource oldid 16213302.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-7ca27e",
+   "locator": "La Conversion d’Alcest | En somme, S’il est mauvais p",
+   "text_witness": "En somme, S’il est mauvais poète, il est fort honnête homme.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "La Conversion d’Alceste",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « La Conversion d’Alceste ».",
+   "reference": "Georges Courteline, La Conversion d’Alceste, fr.wikisource oldid 16213302.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-29b8a0",
+   "locator": "Les Balances | Je ne dis rien que je ne pro",
+   "text_witness": "Je ne dis rien que je ne prouve.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Les Balances",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Les Balances ».",
+   "reference": "Georges Courteline, Les Balances, fr.wikisource oldid 16229891.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-29b8a0",
+   "locator": "Les Balances | On n’innocente pas un homme ",
+   "text_witness": "On n’innocente pas un homme qui n’a rien fait!…",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Les Balances",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Les Balances ».",
+   "reference": "Georges Courteline, Les Balances, fr.wikisource oldid 16229891.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-777c68",
+   "locator": "Les Boulingrin | Vous êtes la femme qu’il me ",
+   "text_witness": "Vous êtes la femme qu’il me faut.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Les Boulingrin",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Les Boulingrin ».",
+   "reference": "Georges Courteline, Les Boulingrin, fr.wikisource oldid 16225586.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-777c68",
+   "locator": "Les Boulingrin | Cela ne fait rien ; je vous ",
+   "text_witness": "Cela ne fait rien ; je vous les donnerai tout de même.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Les Boulingrin",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Les Boulingrin ».",
+   "reference": "Georges Courteline, Les Boulingrin, fr.wikisource oldid 16225586.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-52f10a",
+   "locator": "Lidoire | C’est y couenne, hein, un ho",
+   "text_witness": "C’est y couenne, hein, un homme qu’est bu!…",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Lidoire",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Lidoire ».",
+   "reference": "Georges Courteline, Lidoire, fr.wikisource oldid 16229495.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-52f10a",
+   "locator": "Lidoire | On entend vaguement : « Saou",
+   "text_witness": "On entend vaguement : « Saoul, bon Dieu!…",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "Lidoire",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « Lidoire ».",
+   "reference": "Georges Courteline, Lidoire, fr.wikisource oldid 16229495.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-beadbe",
+   "locator": "L’Article 330 | Vous n’avez jamais eu de con",
+   "text_witness": "Vous n’avez jamais eu de condamnations?",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "L’Article 330",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « L’Article 330 ».",
+   "reference": "Georges Courteline, L’Article 330, fr.wikisource oldid 16225628.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-beadbe",
+   "locator": "L’Article 330 | Tous les huissiers s’appelle",
+   "text_witness": "Tous les huissiers s’appellent Hyacinthe ; on n’a jamais su pourquoi.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Georges Courteline",
+   "character": null,
+   "work": {
+    "title": "L’Article 330",
+    "year": null,
+    "medium": "pièce"
+   },
+   "context_fr": "Pièce « L’Article 330 ».",
+   "reference": "Georges Courteline, L’Article 330, fr.wikisource oldid 16225628.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Courteline » : le nom est sur la page. Deux phrases de la même pièce, dans la limite de 25 mots."
+   ],
+   "categories": [
+    "HUMOUR",
+    "FRANCE"
+   ],
+   "tones": [
+    "WITTY",
+    "ABSURD"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

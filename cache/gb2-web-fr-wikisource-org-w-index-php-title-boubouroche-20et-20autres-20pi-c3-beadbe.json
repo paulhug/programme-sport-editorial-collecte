@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-beadbe",
+    "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/L%E2%80%99Article%20330&oldid=16225628",
+    "title": "Courteline — L’Article 330",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:20:00Z",
+    "revision": "oldid 16225628",
+    "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8fd7349659948656640e8420",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8fd7349659948656640e8420/text_witness",
+      "excerpt_sha256": "0168bc7e2d105ef37a2c3dba46ca137ffba30535b9450991de1891caadffce3d"
+    },
+    {
+      "candidate_id": "w2-363e4c270d07201a8c7d2551",
+      "excerpt_pointer": "data/candidates.jsonl#w2-363e4c270d07201a8c7d2551/text_witness",
+      "excerpt_sha256": "48b42391552b3fc26a1e6d9ffa1340f2a3e23747f4f87fec23b5cd70e07c4064"
+    }
+  ]
+}

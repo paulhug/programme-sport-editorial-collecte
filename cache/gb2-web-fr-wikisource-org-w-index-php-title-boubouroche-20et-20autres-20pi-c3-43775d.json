@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-43775d",
+    "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Gros%20Chagrins&oldid=16229892",
+    "title": "Courteline — Gros Chagrins",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:20:00Z",
+    "revision": "oldid 16229892",
+    "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b927df1e81f0f2f4c8357d4f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b927df1e81f0f2f4c8357d4f/text_witness",
+      "excerpt_sha256": "7fd94512a0e65fb3aa59ed183ae6c44a4753220bf5a9aea42a3e168ab5755094"
+    },
+    {
+      "candidate_id": "w2-a8067c3291feb822c26e6320",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a8067c3291feb822c26e6320/text_witness",
+      "excerpt_sha256": "9743fb53158a697882c5f27c6eb1a475ef74625673afe3663e35b3a97ea7b2ee"
+    }
+  ]
+}

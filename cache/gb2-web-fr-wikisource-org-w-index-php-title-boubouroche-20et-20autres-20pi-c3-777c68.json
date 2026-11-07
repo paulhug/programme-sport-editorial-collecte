@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-boubouroche-20et-20autres-20pi-c3-777c68",
+    "url": "https://fr.wikisource.org/w/index.php?title=Boubouroche%20et%20autres%20pi%C3%A8ces/Les%20Boulingrin&oldid=16225586",
+    "title": "Courteline — Les Boulingrin",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:20:00Z",
+    "revision": "oldid 16225586",
+    "rights": "Georges Courteline, mort en 1929 : domaine public. Français lu sur fr.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9160"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e5b85afa4330f9f5faab7887",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e5b85afa4330f9f5faab7887/text_witness",
+      "excerpt_sha256": "e179c82a77123ed71efff11ee07dec6e772237f6c9f7260ea2c1792cf6fe5e33"
+    },
+    {
+      "candidate_id": "w2-134d6da59a649deafaf45401",
+      "excerpt_pointer": "data/candidates.jsonl#w2-134d6da59a649deafaf45401/text_witness",
+      "excerpt_sha256": "d686c5cd524db572adecff03b8ac01843b6a1d7d5a0d751f695c832ea0e1ffc9"
+    }
+  ]
+}
