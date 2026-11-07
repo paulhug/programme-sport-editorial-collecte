@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-1515d3",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%207/03&oldid=7061557",
+    "title": "Hugo, Les Misérables — Tome 2/Livre 7/03",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:20:00Z",
+    "revision": "oldid 7061557",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-58bdea1b4083b1076b60a90d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-58bdea1b4083b1076b60a90d/text_witness",
+      "excerpt_sha256": "2db844a0117d1888ffaf0fc920c18ffd31a6997372566556f4a832631fe99997"
+    }
+  ]
+}

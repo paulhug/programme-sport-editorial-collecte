@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-1d4416",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%207/02&oldid=7061556",
+    "title": "Hugo, Les Misérables — Tome 2/Livre 7/02",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:20:00Z",
+    "revision": "oldid 7061556",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1af4c7aa7172ea15f192dc17",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1af4c7aa7172ea15f192dc17/text_witness",
+      "excerpt_sha256": "05ef5d5764d57b598e7b42fc80a957081ef28210a78da4da59cf1af4cb5bb239"
+    }
+  ]
+}

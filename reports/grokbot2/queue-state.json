@@ -1,5 +1,5 @@
 {
- "next_lot": 9130,
+ "next_lot": 9131,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9129",
-  "ready": 14,
-  "sha": "daf984c4db63261055fa2996d522d3d93960e176",
-  "parent": "d2c2914666c2612bfb8e514ccff024b3713bdfdd",
+  "lot": "9130",
+  "ready": 12,
+  "sha": null,
+  "parent": "2a5870e9d4df8fc92a252d540e72a68a6539a6f5",
   "works": [
    "Les Misérables"
   ],
   "langs": [
    "fr"
   ],
-  "words": 160
+  "words": 130
  },
  "leads": [
   "fr:L’Éducation sentimentale",

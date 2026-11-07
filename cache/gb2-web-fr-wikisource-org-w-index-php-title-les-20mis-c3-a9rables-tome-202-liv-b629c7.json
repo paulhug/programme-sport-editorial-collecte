@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-b629c7",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%202/03&oldid=7061242",
+    "title": "Hugo, Les Misérables — Tome 2/Livre 2/03",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:20:00Z",
+    "revision": "oldid 7061242",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8fd18677607a00881f19f41c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8fd18677607a00881f19f41c/text_witness",
+      "excerpt_sha256": "b5276838f3facd34baf0724e614ba393a971ff1c9a2e3253c603a8893d1fcd34"
+    }
+  ]
+}

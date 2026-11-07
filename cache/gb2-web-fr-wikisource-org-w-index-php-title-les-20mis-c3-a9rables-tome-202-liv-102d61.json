@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-102d61",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%206/02&oldid=7061536",
+    "title": "Hugo, Les Misérables — Tome 2/Livre 6/02",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:20:00Z",
+    "revision": "oldid 7061536",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a46ad4065275e0d0944ca409",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a46ad4065275e0d0944ca409/text_witness",
+      "excerpt_sha256": "c199c09beb009f77d75804c2444665b0b2c67f7a2f5b3ae612f1cc56e337a6ea"
+    }
+  ]
+}

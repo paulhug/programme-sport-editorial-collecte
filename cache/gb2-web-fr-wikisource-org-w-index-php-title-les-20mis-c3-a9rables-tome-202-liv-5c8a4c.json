@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-5c8a4c",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%204/01&oldid=7061444",
+    "title": "Hugo, Les Misérables — Tome 2/Livre 4/01",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T08:20:00Z",
+    "revision": "oldid 7061444",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b441eb37c6d8ebb02edd0424",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b441eb37c6d8ebb02edd0424/text_witness",
+      "excerpt_sha256": "9b5f88735f1371d630c78837747a2a47b58c95a2a2b09525b81acbb77a460f86"
+    }
+  ]
+}

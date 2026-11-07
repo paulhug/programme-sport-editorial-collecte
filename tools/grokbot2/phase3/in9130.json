@@ -1,0 +1,643 @@
+{
+ "lot": "9130",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-5c8a4c",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%204/01&oldid=7061444",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 4/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061444",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-bae71f",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%205/01&oldid=7061485",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 5/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061485",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-3f19bd",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%206/01&oldid=7061533",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 6/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061533",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-762a86",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%208/01&oldid=7061569",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 8/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061569",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-9ce124",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%203/02&oldid=7061261",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 3/02",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061261",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-72cb72",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%204/02&oldid=7061469",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 4/02",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061469",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-102d61",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%206/02&oldid=7061536",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 6/02",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061536",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-1d4416",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%207/02&oldid=7061556",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 7/02",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061556",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-b629c7",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%202/03&oldid=7061242",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 2/03",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061242",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-1515d3",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%207/03&oldid=7061557",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 7/03",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061557",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-5921c4",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%208/03&oldid=7061581",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 8/03",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061581",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-3154c0",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%202/Livre%204/04&oldid=7061476",
+   "title": "Hugo, Les Misérables — Tome 2/Livre 4/04",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:20:00Z",
+   "revision": "oldid 7061476",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9130"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-5c8a4c",
+   "locator": "Les Misérables, Tome 2/Livre 4/01 | Rien ne serre le cœur comme la symétrie.",
+   "text_witness": "Rien ne serre le cœur comme la symétrie.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 4/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 4/01, fr.wikisource oldid 7061444.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-bae71f",
+   "locator": "Les Misérables, Tome 2/Livre 5/01 | Il se confiait à Dieu comme elle se conf",
+   "text_witness": "Il se confiait à Dieu comme elle se confiait à lui.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 5/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 5/01, fr.wikisource oldid 7061485.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-3f19bd",
+   "locator": "Les Misérables, Tome 2/Livre 6/01 | Les yeux profanes ne devaient rien voir ",
+   "text_witness": "Les yeux profanes ne devaient rien voir de ce lieu sacré.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 6/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 6/01, fr.wikisource oldid 7061533.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-762a86",
+   "locator": "Les Misérables, Tome 2/Livre 8/01 | Il commençait par se déclarer qu’il n’y ",
+   "text_witness": "Il commençait par se déclarer qu’il n’y comprenait rien.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 8/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 8/01, fr.wikisource oldid 7061569.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-9ce124",
+   "locator": "Les Misérables, Tome 2/Livre 3/02 | Il avait un certain rire froid et paisib",
+   "text_witness": "Il avait un certain rire froid et paisible qui était particulièrement dangereux.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 3/02.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 3/02, fr.wikisource oldid 7061261.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-72cb72",
+   "locator": "Les Misérables, Tome 2/Livre 4/02 | Le même sentiment douloureux, religieux,",
+   "text_witness": "Le même sentiment douloureux, religieux, poignant, lui remplissait le cœur.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 4/02.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 4/02, fr.wikisource oldid 7061469.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-102d61",
+   "locator": "Les Misérables, Tome 2/Livre 6/02 | Elles n’ont rien à elles et ne doivent t",
+   "text_witness": "Elles n’ont rien à elles et ne doivent tenir à rien.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 6/02.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 6/02, fr.wikisource oldid 7061536.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-1d4416",
+   "locator": "Les Misérables, Tome 2/Livre 7/02 | L’archevêque, kislar-aga du ciel, verrou",
+   "text_witness": "L’archevêque, kislar-aga du ciel, verrouillait et espionnait ce sérail d’âmes réservé à Dieu.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 7/02.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 7/02, fr.wikisource oldid 7061556.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-b629c7",
+   "locator": "Les Misérables, Tome 2/Livre 2/03 | Il ne faut s’endormir, ni à l’ombre d’un",
+   "text_witness": "Il ne faut s’endormir, ni à l’ombre d’un mancenillier ni à l’ombre d’une armée.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 2/03.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 2/03, fr.wikisource oldid 7061242.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-1515d3",
+   "locator": "Les Misérables, Tome 2/Livre 7/03 | L’ombre est difficile à prendre à la gor",
+   "text_witness": "L’ombre est difficile à prendre à la gorge et à terrasser.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 7/03.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 7/03, fr.wikisource oldid 7061557.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-5921c4",
+   "locator": "Les Misérables, Tome 2/Livre 8/03 | Dieu subordonné au commissaire de police",
+   "text_witness": "Dieu subordonné au commissaire de police ; tel est le siècle.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 8/03.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 8/03, fr.wikisource oldid 7061581.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-202-liv-3154c0",
+   "locator": "Les Misérables, Tome 2/Livre 4/04 | Dans la rue on le prenait pour un pauvre",
+   "text_witness": "Dans la rue on le prenait pour un pauvre.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 2/Livre 4/04.",
+   "reference": "Victor Hugo, Les Misérables, Tome 2/Livre 4/04, fr.wikisource oldid 7061476.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
