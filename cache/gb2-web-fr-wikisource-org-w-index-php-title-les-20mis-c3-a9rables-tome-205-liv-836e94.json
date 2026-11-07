@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-836e94",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%201/10&oldid=7218315",
+    "title": "Hugo, Les Misérables — Tome 5/Livre 1/10",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:10:00Z",
+    "revision": "oldid 7218315",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9135"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6906f0c85a6d4e6e823f6ef6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6906f0c85a6d4e6e823f6ef6/text_witness",
+      "excerpt_sha256": "27bbd5913f9c7df2916e2269c9112e6538227e8573f5ff4a3df42e01b0749c46"
+    }
+  ]
+}
