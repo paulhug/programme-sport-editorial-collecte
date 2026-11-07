@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20discourses-20of-20epictetus-04cfa4",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Discourses%20of%20Epictetus%3B%20with%20the%20Encheiridion%20and%20Fragments/Book%203/Chapter%203&oldid=14268948",
+    "title": "Epictetus, Discourses — The Discourses of Epictetus; with the Encheiridion and Fragments/Book 3/Chapter 3",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:56:02Z",
+    "revision": "oldid 14268948",
+    "rights": "Épictète, mort vers 135 : domaine public. Entretiens mis par écrit par Arrien. Témoin : traduction anglaise de George Long (1877, mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9101"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a28958b13db0634f77209998",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a28958b13db0634f77209998/text_witness",
+      "excerpt_sha256": "b559a47baf6f0ccf162520c882b0f6ec4a8432d7db68aa869a558d73adbe31d7"
+    }
+  ]
+}
