@@ -1,0 +1,749 @@
+{
+ "lot": "9133",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-9d8746",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%201/01&oldid=7217367",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 1/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217367",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-4b9272",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%201/02&oldid=7217375",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 1/02",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217375",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-a91217",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%201/04&oldid=7217380",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 1/04",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217380",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-ca9eb8",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%201/05&oldid=7217382",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 1/05",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217382",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-e72b9e",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%201/06&oldid=7217384",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 1/06",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217384",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-89ef8e",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%201/09&oldid=7217390",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 1/09",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217390",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-075fbf",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%201/11&oldid=7217395",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 1/11",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217395",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-dc2925",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%201/13&oldid=7217402",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 1/13",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217402",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-4f5dfc",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%203/01&oldid=7217467",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 3/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217467",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-79e393",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%203/03&oldid=7217469",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 3/03",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217469",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-b8941f",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%203/04&oldid=7217470",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 3/04",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217470",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-2d31f1",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%203/05&oldid=7217471",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 3/05",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217471",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-83248d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%203/08&oldid=7217476",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 3/08",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217476",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-03cc49",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%204/01&oldid=7217563",
+   "title": "Hugo, Les Misérables — Tome 3/Livre 4/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:50:00Z",
+   "revision": "oldid 7217563",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9133"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-9d8746",
+   "locator": "Les Misérables, Tome 3/Livre 1/01 | Tant que l’homme est enfant, Dieu veut q",
+   "text_witness": "Tant que l’homme est enfant, Dieu veut qu’il soit innocent.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 1/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 1/01, fr.wikisource oldid 7217367.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-4b9272",
+   "locator": "Les Misérables, Tome 3/Livre 1/02 | Parmi ceux qui accompagnent le mort, il ",
+   "text_witness": "Parmi ceux qui accompagnent le mort, il y a un médecin.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 1/02.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 1/02, fr.wikisource oldid 7217375.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-a91217",
+   "locator": "Les Misérables, Tome 3/Livre 1/04 | Il regarde, prêt à rire ; prêt à autre c",
+   "text_witness": "Il regarde, prêt à rire ; prêt à autre chose aussi.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 1/04.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 1/04, fr.wikisource oldid 7217380.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-ca9eb8",
+   "locator": "Les Misérables, Tome 3/Livre 1/05 | Pour eux, à deux lieues des barrières, i",
+   "text_witness": "Pour eux, à deux lieues des barrières, il n’y a plus rien.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 1/05.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 1/05, fr.wikisource oldid 7217382.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-e72b9e",
+   "locator": "Les Misérables, Tome 3/Livre 1/06 | Tous les crimes de l’homme commencent au",
+   "text_witness": "Tous les crimes de l’homme commencent au vagabondage de l’enfant.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 1/06.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 1/06, fr.wikisource oldid 7217384.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-89ef8e",
+   "locator": "Les Misérables, Tome 3/Livre 1/09 | Cet enfant du bourbier est aussi l’enfan",
+   "text_witness": "Cet enfant du bourbier est aussi l’enfant de l’idéal.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 1/09.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 1/09, fr.wikisource oldid 7217390.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-075fbf",
+   "locator": "Les Misérables, Tome 3/Livre 1/11 | Son rire est une bouche de volcan qui éc",
+   "text_witness": "Son rire est une bouche de volcan qui éclabousse toute la terre.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 1/11.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 1/11, fr.wikisource oldid 7217395.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-dc2925",
+   "locator": "Les Misérables, Tome 3/Livre 1/13 | Cet enfant ne se sentait jamais si bien ",
+   "text_witness": "Cet enfant ne se sentait jamais si bien que dans la rue.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 1/13.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 1/13, fr.wikisource oldid 7217402.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-4f5dfc",
+   "locator": "Les Misérables, Tome 3/Livre 3/01 | Un voleur y est admis, pourvu qu’il soit",
+   "text_witness": "Un voleur y est admis, pourvu qu’il soit dieu.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 3/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 3/01, fr.wikisource oldid 7217467.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-79e393",
+   "locator": "Les Misérables, Tome 3/Livre 3/03 | Cette jeune âme qui s’ouvrait passa d’un",
+   "text_witness": "Cette jeune âme qui s’ouvrait passa d’une prude à un cuistre.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 3/03.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 3/03, fr.wikisource oldid 7217469.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-b8941f",
+   "locator": "Les Misérables, Tome 3/Livre 3/04 | Rien ne pouvait être pour lui plus inatt",
+   "text_witness": "Rien ne pouvait être pour lui plus inattendu, plus surprenant, et, disons-le, plus désagréable.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 3/04.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 3/04, fr.wikisource oldid 7217470.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-2d31f1",
+   "locator": "Les Misérables, Tome 3/Livre 3/05 | Il adorait ce petit, ce pauvre homme!",
+   "text_witness": "Il adorait ce petit, ce pauvre homme!",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 3/05.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 3/05, fr.wikisource oldid 7217471.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-83248d",
+   "locator": "Les Misérables, Tome 3/Livre 3/08 | Une grande heure se passa dans le plus p",
+   "text_witness": "Une grande heure se passa dans le plus profond silence.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 3/08.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 3/08, fr.wikisource oldid 7217476.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-03cc49",
+   "locator": "Les Misérables, Tome 3/Livre 4/01 | Il était pauvre, mais son gousset de bon",
+   "text_witness": "Il était pauvre, mais son gousset de bonne humeur était inépuisable.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 3/Livre 4/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 3/Livre 4/01, fr.wikisource oldid 7217563.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

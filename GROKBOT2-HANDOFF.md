@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9132**
-- SHA de ce lot : `f3310bf3a596adea644c52214980c68bd636a91f`
-- Parent avant le lot : `6299b883557e3a12633dbbe66b85edc64c59121b`
-- Phrases prêtes dans le fichier d'entrée : 14 ; langues : en ; mots témoins : 149
-- Œuvres du lot : Treasure Island
-- Prochain lot : **9133**
+- Dernier lot publié : **9133**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `df922237d52e284b32b543a91a193271c728ff96`
+- Phrases prêtes dans le fichier d'entrée : 14 ; langues : fr ; mots témoins : 149
+- Œuvres du lot : Les Misérables
+- Prochain lot : **9134**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9122–9129 : Candide 12 `acd6164` ; Anna I 14 `0a6a4ea` ; Misérables I.1-2 14 `524b501` ; Treasure Island 14 `d61589c` ; Tale of Two Cities 14 `1d1bbbc` ; Gogol Âmes mortes 12 `f6200b0` ; Anna II 14 `feb526c` ; Misérables I.4-5 14 `daf984c`. Guerre et paix : page = tout le livre. Shandy : phrases trop longues. Quichotte 1842 pauvre en phrases courtes. Prochain lot 9130.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

@@ -1,5 +1,5 @@
 {
- "next_lot": 9133,
+ "next_lot": 9134,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,15 +242,15 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9132",
+  "lot": "9133",
   "ready": 14,
-  "sha": "f3310bf3a596adea644c52214980c68bd636a91f",
-  "parent": "6299b883557e3a12633dbbe66b85edc64c59121b",
+  "sha": null,
+  "parent": "df922237d52e284b32b543a91a193271c728ff96",
   "works": [
-   "Treasure Island"
+   "Les Misérables"
   ],
   "langs": [
-   "en"
+   "fr"
   ],
   "words": 149
  },
