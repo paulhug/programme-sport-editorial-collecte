@@ -1,5 +1,5 @@
 {
- "next_lot": 9123,
+ "next_lot": 9124,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9122",
-  "ready": 12,
-  "sha": "acd6164714ba8057ae6e7a009ba28b866ea42df7",
-  "parent": "ae98034eced5e5fd21695cfe285dbbb11da04bcd",
+  "lot": "9123",
+  "ready": 14,
+  "sha": null,
+  "parent": "3ebfaf9e26e40eb551cd5f3044cb434c3adef2ae",
   "works": [
-   "Candide"
+   "Анна Каренина"
   ],
   "langs": [
-   "fr"
+   "ru"
   ],
-  "words": 145
+  "words": 148
  },
  "leads": [
   "fr:L’Éducation sentimentale",
