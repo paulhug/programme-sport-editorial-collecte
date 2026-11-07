@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-02df8d",
+    "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXXVIII&oldid=10004857",
+    "title": "Charlotte Brontë, Jane Eyre — XXXVIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:50:00Z",
+    "revision": "oldid 10004857",
+    "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c4dbcbc872e6f27fa53bb5de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c4dbcbc872e6f27fa53bb5de/text_witness",
+      "excerpt_sha256": "cd07b2cdac918fff364a2470cdd81fafd659b7a2e92b1146f9884374ea3b4647"
+    }
+  ]
+}

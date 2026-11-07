@@ -1,5 +1,5 @@
 {
- "next_lot": 9110,
+ "next_lot": 9111,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9109",
-  "ready": 14,
-  "sha": "657ba4efad7243ac6ec12b03c382131a2fb3f4bf",
-  "parent": "0983992d459726d402992dd2696be3012b125ace",
+  "lot": "9110",
+  "ready": 15,
+  "sha": null,
+  "parent": "0c441e19cc717930422bf4ed8bd18934009c541f",
   "works": [
-   "I promessi sposi"
+   "Jane Eyre"
   ],
   "langs": [
-   "it"
+   "en"
   ],
-  "words": 155
+  "words": 166
  },
  "leads": [
   "fr:L’Éducation sentimentale",

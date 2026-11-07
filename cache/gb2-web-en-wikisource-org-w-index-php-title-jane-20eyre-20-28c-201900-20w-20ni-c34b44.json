@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-c34b44",
+    "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXXIV&oldid=10004852",
+    "title": "Charlotte Brontë, Jane Eyre — XXXIV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:50:00Z",
+    "revision": "oldid 10004852",
+    "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4ac75ce338025585d31b6c29",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4ac75ce338025585d31b6c29/text_witness",
+      "excerpt_sha256": "16e21beabcdce403f7a9d9d7c7c3b9fc89fd2aa66a863240a7739ba9a8f80c10"
+    }
+  ]
+}

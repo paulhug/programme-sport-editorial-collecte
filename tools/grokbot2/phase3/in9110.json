@@ -1,0 +1,817 @@
+{
+ "lot": "9110",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-70e460",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20IV&oldid=10004808",
+   "title": "Charlotte Brontë, Jane Eyre — IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004808",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-60dd54",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20VII&oldid=10004813",
+   "title": "Charlotte Brontë, Jane Eyre — VII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004813",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-ab64b3",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XV&oldid=10004822",
+   "title": "Charlotte Brontë, Jane Eyre — XV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004822",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-3407d9",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XIX&oldid=10004832",
+   "title": "Charlotte Brontë, Jane Eyre — XIX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004832",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-c68334",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXI&oldid=10004834",
+   "title": "Charlotte Brontë, Jane Eyre — XXI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004834",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-319d85",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXII&oldid=10004835",
+   "title": "Charlotte Brontë, Jane Eyre — XXII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004835",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-2333ea",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXIII&oldid=10004836",
+   "title": "Charlotte Brontë, Jane Eyre — XXIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004836",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-ae47b7",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXIV&oldid=10004837",
+   "title": "Charlotte Brontë, Jane Eyre — XXIV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004837",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-3e511c",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXV&oldid=10004838",
+   "title": "Charlotte Brontë, Jane Eyre — XXV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004838",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-2c81cd",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXVIII&oldid=10004843",
+   "title": "Charlotte Brontë, Jane Eyre — XXVIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004843",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-251a26",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXX&oldid=10004845",
+   "title": "Charlotte Brontë, Jane Eyre — XXX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004845",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-ca194d",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXXI&oldid=10004847",
+   "title": "Charlotte Brontë, Jane Eyre — XXXI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004847",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-aee7f1",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXXII&oldid=10004848",
+   "title": "Charlotte Brontë, Jane Eyre — XXXII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004848",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-c34b44",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXXIV&oldid=10004852",
+   "title": "Charlotte Brontë, Jane Eyre — XXXIV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004852",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-02df8d",
+   "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XXXVIII&oldid=10004857",
+   "title": "Charlotte Brontë, Jane Eyre — XXXVIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:50:00Z",
+   "revision": "oldid 10004857",
+   "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-70e460",
+   "locator": "Jane Eyre, IV | Even for me life had its gleams of sunshin",
+   "text_witness": "Even for me life had its gleams of sunshine.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Même pour moi, la vie avait ses éclats de soleil.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre IV.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre IV, en.wikisource oldid 10004808.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-60dd54",
+   "locator": "Jane Eyre, VII | Yes, but we are not to conform to nature.",
+   "text_witness": "Yes, but we are not to conform to nature.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Oui, mais nous n’avons pas à nous conformer à la nature.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre VII.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre VII, en.wikisource oldid 10004813.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-ab64b3",
+   "locator": "Jane Eyre, XV | I need not ask you; because you never felt",
+   "text_witness": "I need not ask you; because you never felt love.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je n’ai pas besoin de vous le demander : vous n’avez jamais senti l’amour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XV.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XV, en.wikisource oldid 10004822.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-3407d9",
+   "locator": "Jane Eyre, XIX | Chance has meted you a measure of happines",
+   "text_witness": "Chance has meted you a measure of happiness; that I know.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Le hasard vous a mesuré une part de bonheur ; cela, je le sais.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XIX.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XIX, en.wikisource oldid 10004832.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-c68334",
+   "locator": "Jane Eyre, XXI | You had no right to be born, for you make ",
+   "text_witness": "You had no right to be born, for you make no use of life.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Vous n’aviez pas le droit de naître, car vous ne faites aucun usage de la vie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXI.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXI, en.wikisource oldid 10004834.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-319d85",
+   "locator": "Jane Eyre, XXII | One morning she told me I was at liberty.",
+   "text_witness": "One morning she told me I was at liberty.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Un matin, elle me dit que j’étais libre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXII.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXII, en.wikisource oldid 10004835.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-2333ea",
+   "locator": "Jane Eyre, XXIII | Is there not love in my heart, and constan",
+   "text_witness": "Is there not love in my heart, and constancy in my resolves?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "N’y a-t-il pas de l’amour dans mon cœur, et de la constance dans mes résolutions ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXIII.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXIII, en.wikisource oldid 10004836.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-ae47b7",
+   "locator": "Jane Eyre, XXIV | I suppose your love will effervesce in six",
+   "text_witness": "I suppose your love will effervesce in six months, or less.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je suppose que votre amour s’évanouira en six mois, ou moins.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXIV.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXIV, en.wikisource oldid 10004837.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-3e511c",
+   "locator": "Jane Eyre, XXV | Forget visionary woe, and think only of re",
+   "text_witness": "Forget visionary woe, and think only of real happiness!",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Oubliez le malheur imaginaire, et ne songez qu’au bonheur réel !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXV.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXV, en.wikisource oldid 10004838.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-2c81cd",
+   "locator": "Jane Eyre, XXVIII | And why cannot I reconcile myself to the p",
+   "text_witness": "And why cannot I reconcile myself to the prospect of death?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Et pourquoi ne puis-je me résoudre à l’idée de la mort ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXVIII.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXVIII, en.wikisource oldid 10004843.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-251a26",
+   "locator": "Jane Eyre, XXX | I could comprehend the feeling, and share ",
+   "text_witness": "I could comprehend the feeling, and share both its strength and truth.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je pouvais comprendre ce sentiment, et partager sa force et sa vérité.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXX.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXX, en.wikisource oldid 10004845.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-ca194d",
+   "locator": "Jane Eyre, XXXI | He did love me—no one will ever love me so",
+   "text_witness": "He did love me—no one will ever love me so again.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Il m’aimait — personne ne m’aimera plus jamais ainsi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXXI.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXXI, en.wikisource oldid 10004847.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-aee7f1",
+   "locator": "Jane Eyre, XXXII | If I offered my heart, I believe you would",
+   "text_witness": "If I offered my heart, I believe you would accept it.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Si je vous offrais mon cœur, je crois que vous l’accepteriez.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXXII.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXXII, en.wikisource oldid 10004848.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-c34b44",
+   "locator": "Jane Eyre, XXXIV | Do you think God will be satisfied with ha",
+   "text_witness": "Do you think God will be satisfied with half an oblation?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Croyez-vous que Dieu se contente d’une oblation à demi ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXXIV.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXXIV, en.wikisource oldid 10004852.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-02df8d",
+   "locator": "Jane Eyre, XXXVIII | Firm, faithful, and devoted, full of energ",
+   "text_witness": "Firm, faithful, and devoted, full of energy, and zeal, and truth; he labours for his race.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Ferme, fidèle, dévoué, plein d’énergie, de zèle et de vérité, il travaille pour les siens.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Charlotte Brontë",
+   "character": null,
+   "work": {
+    "title": "Jane Eyre",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXXVIII.",
+   "reference": "Charlotte Brontë, Jane Eyre, chapitre XXXVIII, en.wikisource oldid 10004857.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Charlotte Brontë » : le nom est sur la page ouverte.",
+    "Année non lue comme date de composition : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

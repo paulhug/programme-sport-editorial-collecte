@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-3407d9",
+    "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20XIX&oldid=10004832",
+    "title": "Charlotte Brontë, Jane Eyre — XIX",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:50:00Z",
+    "revision": "oldid 10004832",
+    "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7779fe05cc25594dc2f32177",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7779fe05cc25594dc2f32177/text_witness",
+      "excerpt_sha256": "0db4b05c96cabc0b9465103696e128e4d6a258c9f8c96f7b747bcb9bf03bc55d"
+    }
+  ]
+}

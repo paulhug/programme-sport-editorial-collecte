@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-jane-20eyre-20-28c-201900-20w-20ni-60dd54",
+    "url": "https://en.wikisource.org/w/index.php?title=Jane%20Eyre%20%28c.%201900%20W.%20Nicholson%20%26%20Sons%20edition%29/Chapter%20VII&oldid=10004813",
+    "title": "Charlotte Brontë, Jane Eyre — VII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:50:00Z",
+    "revision": "oldid 10004813",
+    "rights": "Charlotte Brontë, morte en 1855 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9110"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b9b37785350be51ff85e81b2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b9b37785350be51ff85e81b2/text_witness",
+      "excerpt_sha256": "d17f5e30dc880af9ee34de932297c73c7d0b4dc2c501c3b9f1b58f11d041f82e"
+    }
+  ]
+}
