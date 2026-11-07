@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9084**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `3716e46790a04ad3312788d206b14c5ab7f3b852`
 - Parent avant le lot : `8c98521d96557e8a26b8ecbf54ac5e39a5cb6b93`
 - Phrases prêtes dans le fichier d'entrée : 25 ; langues : fr ; mots témoins : 408
 - Œuvres du lot : Bouvard et Pécuchet, Le Rouge et le Noir, Salammbô
@@ -243,5 +243,6 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
 <!-- REPRISE-COURANTE-END -->
+
 
 
