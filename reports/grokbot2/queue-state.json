@@ -1,5 +1,5 @@
 {
- "next_lot": 9102,
+ "next_lot": 9103,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -163,7 +163,10 @@
   "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 3/Chapter 4",
   "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 3/Chapter 11",
   "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 3/Chapter 15",
-  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 3/Chapter 16"
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 3/Chapter 16",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 4/Chapter 13",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 4/Chapter 2",
+  "The Discourses of Epictetus; with the Encheiridion and Fragments/Book 4/Chapter 11"
  ],
  "dup_skipped": [
   "Dictionnaire philosophique/Garnier (1878)/Égalité",
@@ -238,17 +241,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9101",
-  "ready": 16,
-  "sha": "2050ceec082e025a02698c7621118e8e851efd8c",
-  "parent": "804c0a34c70135bb2de498933ad4fa13a2ef5ca5",
+  "lot": "9102",
+  "ready": 13,
+  "sha": null,
+  "parent": "10e7c5a0c28e4583a34c302b33afda7b8e3beef7",
   "works": [
    "Discourses"
   ],
   "langs": [
    "en"
   ],
-  "words": 199
+  "words": 163
  },
  "leads": [
   "fr:L’Éducation sentimentale",

@@ -229,16 +229,16 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9101**
-- SHA de ce lot : `2050ceec082e025a02698c7621118e8e851efd8c`
-- Parent avant le lot : `804c0a34c70135bb2de498933ad4fa13a2ef5ca5`
-- Phrases prêtes dans le fichier d'entrée : 16 ; langues : en ; mots témoins : 199
+- Dernier lot publié : **9102**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `10e7c5a0c28e4583a34c302b33afda7b8e3beef7`
+- Phrases prêtes dans le fichier d'entrée : 13 ; langues : en ; mots témoins : 163
 - Œuvres du lot : Discourses
-- Prochain lot : **9102**
+- Prochain lot : **9103**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
-- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 162
+- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 165
 - Prochaines pistes : fr:L’Éducation sentimentale; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; fr:Germinal; fr:L’Assommoir; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
@@ -252,9 +252,9 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Lot 9089 : Bierce, The Devil’s Dictionary, 26 fiches A, SHA `8f82952ee4dc51075436daa7701f064426f73440`. Réutiliser les sources du lot 9033 sans les réécrire ; respecter le budget déjà entamé. Ne pas reprendre l’entrée « AFRICAN ».
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
-- Session 9096–9101 : 9096 Confucius, Analects (Legge, témoin anglais, original chinois), 19, `5d0d50d9f05f28f74928e2e76438c0108da5766b` ; 9097 Marc Aurèle (George Long, témoin anglais, original grec), 17, `32f36284d247d624e83b7d360eafa2dabeecea44` ; 9098 Wilde, quatre pièces, 14 entrées (3 répliques déjà à l’index officiel : vérité rarement pure, les mères, la tentation), `91430c85beb56443aa2d9bb2c9a09720025b2615` ; 9099 Épictète livre I (Long), 16, `d4d355966d7704982d470456fc171352b719a706` ; 9100 livre II, 15, `43f57a4e4fba1b184330eca2b01da8391f1623ce` ; 9101 livre III, 16, `2050ceec082e025a02698c7621118e8e851efd8c`. Traductions françaises de travail sur le témoin anglais, pas sur le grec ni le chinois.
-- Ne pas reprendre la traduction Farquharson (1944) de Marc Aurèle : Long (mort en 1879) est le témoin utilisé. *Beyond Good and Evil* : chapitres déjà entamés au lot 9095, budget restant court. Les actes de *Die Räuber* ne nomment pas Schiller. *Le Cid* (Ginn) a des vers et le nom de Corneille, mais le découpage est par acte, pas par scène. Shakespeare et Faust ne sont pas découpés en scènes propres. Prochain lot **9102** : livre IV d’Épictète, *Encheiridion*, *Le Cid* vers par vers, ou un recueil de proverbes réellement découpé.
+- Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` (3 doublons officiels écartés) ; Épictète I–III (Long) 16+15+16, SHA `d4d3559`, `43f57a4`, `2050cee`. Témoins anglais, originaux zh/grc/en. Ne pas utiliser Farquharson 1944. *Die Räuber* : le nom de Schiller n’est pas sur les actes. *Le Cid* Ginn : vers par acte. Prochain lot 9102.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
