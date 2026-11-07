@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9087**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `8c3b9fd3727d6f5bef84981015664e766480138f`
 - Parent avant le lot : `f368e85d05d767042a9d3e3853bc34be5d581c3b`
 - Phrases prêtes dans le fichier d'entrée : 36 ; langues : en ; mots témoins : 519
 - Œuvres du lot : Essays
@@ -248,6 +248,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9083–9085 : 79 fiches A, roman français. Ensuite : moralistes et autres langues. Ne pas enchaîner un second roman français XIXe. Outil maximes : `tools/grokbot2/phase3/maxims.py`.
 - SHA des lots : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
