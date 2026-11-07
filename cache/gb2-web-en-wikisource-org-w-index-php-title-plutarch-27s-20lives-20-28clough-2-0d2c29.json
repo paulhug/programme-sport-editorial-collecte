@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-0d2c29",
+    "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Antony&oldid=14597323",
+    "title": "Plutarch, Lives — Life of Antony",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:10:00Z",
+    "revision": "oldid 14597323",
+    "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e41650f7718ca5f72da4fff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e41650f7718ca5f72da4fff/text_witness",
+      "excerpt_sha256": "29c9a868725e0d35d6004d22d566e21821330e4c2ef49c527580e7217116621a"
+    }
+  ]
+}

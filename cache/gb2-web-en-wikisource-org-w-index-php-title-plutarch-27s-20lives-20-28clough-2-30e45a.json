@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-30e45a",
+    "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Caius%20Gracchus&oldid=14597345",
+    "title": "Plutarch, Lives — Life of Caius Gracchus",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:10:00Z",
+    "revision": "oldid 14597345",
+    "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a4b689c99bb9c402211316b3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a4b689c99bb9c402211316b3/text_witness",
+      "excerpt_sha256": "1704921e6c2f93a70c908adc41263a37bed3b20c4b0f2ae7c40b32fa7c159b71"
+    }
+  ]
+}

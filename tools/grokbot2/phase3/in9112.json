@@ -1,0 +1,655 @@
+{
+ "lot": "9112",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-0d2c29",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Antony&oldid=14597323",
+   "title": "Plutarch, Lives — Life of Antony",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14597323",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-8c3b64",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Aratus&oldid=14597354",
+   "title": "Plutarch, Lives — Life of Aratus",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14597354",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-30e45a",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Caius%20Gracchus&oldid=14597345",
+   "title": "Plutarch, Lives — Life of Caius Gracchus",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14597345",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-220ca9",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Camillus&oldid=14597288",
+   "title": "Plutarch, Lives — Life of Camillus",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14597288",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-8cca25",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Cato%20the%20Younger&oldid=14961824",
+   "title": "Plutarch, Lives — Life of Cato the Younger",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14961824",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-bc4d05",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Cleomenes&oldid=15029922",
+   "title": "Plutarch, Lives — Life of Cleomenes",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 15029922",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-b1cd12",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Demetrius&oldid=14597015",
+   "title": "Plutarch, Lives — Life of Demetrius",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14597015",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-dbb717",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Demosthenes&oldid=14776094",
+   "title": "Plutarch, Lives — Life of Demosthenes",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14776094",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-e1746d",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Lycurgus&oldid=14594730",
+   "title": "Plutarch, Lives — Life of Lycurgus",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14594730",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-ed53ed",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Otho&oldid=14597349",
+   "title": "Plutarch, Lives — Life of Otho",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14597349",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-f327f3",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Pompey&oldid=14826614",
+   "title": "Plutarch, Lives — Life of Pompey",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14826614",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-1b2b49",
+   "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Alexander&oldid=14640743",
+   "title": "Plutarch, Lives — Life of Alexander",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T05:10:00Z",
+   "revision": "oldid 14640743",
+   "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-0d2c29",
+   "locator": "Lives, Life of Antony | The enemy, also, reaped some benefit of ",
+   "text_witness": "The enemy, also, reaped some benefit of his eagerness for honor.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "L’ennemi, lui aussi, tira quelque profit de son empressement pour l’honneur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Antony. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Antony, traduction Clough, en.wikisource oldid 14597323.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-8c3b64",
+   "locator": "Lives, Life of Aratus | His moderation, also, amidst so great po",
+   "text_witness": "His moderation, also, amidst so great power was very admirable.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Sa modération, au milieu d’un si grand pouvoir, était aussi très admirable.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Aratus. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Aratus, traduction Clough, en.wikisource oldid 14597354.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-30e45a",
+   "locator": "Lives, Life of Caius Gracchus | Faction prevails; power and arms are now",
+   "text_witness": "Faction prevails; power and arms are now the only measures of justice.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "La faction l’emporte ; la force et les armes sont désormais les seules mesures de la justice.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Caius Gracchus. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Caius Gracchus, traduction Clough, en.wikisource oldid 14597345.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-220ca9",
+   "locator": "Lives, Life of Camillus | One could reckon up several that have ha",
+   "text_witness": "One could reckon up several that have had variety of fortune on the same day.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "On pourrait compter plusieurs hommes qui ont eu des fortunes diverses le même jour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Camillus. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Camillus, traduction Clough, en.wikisource oldid 14597288.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-8cca25",
+   "locator": "Lives, Life of Cato the Younger | Must I be disarmed, and hindered from us",
+   "text_witness": "Must I be disarmed, and hindered from using my own reason?",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Faut-il que je sois désarmé, et empêché d’user de ma propre raison ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Cato the Younger. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Cato the Younger, traduction Clough, en.wikisource oldid 14961824.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-bc4d05",
+   "locator": "Lives, Life of Cleomenes | And now that course which is next in hon",
+   "text_witness": "And now that course which is next in honor and virtue, is presented to us.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Et maintenant s’offre à nous la voie qui vient ensuite en honneur et en vertu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Cleomenes. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Cleomenes, traduction Clough, en.wikisource oldid 15029922.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-b1cd12",
+   "locator": "Lives, Life of Demetrius | And to do justice, truly enough, might w",
+   "text_witness": "And to do justice, truly enough, might well be called a king's first business.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Et rendre la justice, à vrai dire, pourrait bien s’appeler la première affaire d’un roi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Demetrius. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Demetrius, traduction Clough, en.wikisource oldid 14597015.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-dbb717",
+   "locator": "Lives, Life of Demosthenes | In fine, it is not easy to determine wha",
+   "text_witness": "In fine, it is not easy to determine what is the truth.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "En somme, il n’est pas facile de déterminer ce qu’est la vérité.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Demosthenes. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Demosthenes, traduction Clough, en.wikisource oldid 14776094.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-e1746d",
+   "locator": "Lives, Life of Lycurgus | The reason, however, I leave others to d",
+   "text_witness": "The reason, however, I leave others to determine.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "La raison, toutefois, je la laisse à d’autres.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Lycurgus. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Lycurgus, traduction Clough, en.wikisource oldid 14594730.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-ed53ed",
+   "locator": "Lives, Life of Otho | Believe it many times over, I can die wi",
+   "text_witness": "Believe it many times over, I can die with more honor than I can reign.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Croyez-le bien des fois : je puis mourir avec plus d’honneur que je ne puis régner.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Otho. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Otho, traduction Clough, en.wikisource oldid 14597349.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-f327f3",
+   "locator": "Lives, Life of Pompey | Events themselves not long after showed ",
+   "text_witness": "Events themselves not long after showed the truth of this.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Les événements eux-mêmes, peu après, montrèrent la vérité de cela.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Pompey. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Pompey, traduction Clough, en.wikisource oldid 14826614.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-1b2b49",
+   "locator": "Lives, Life of Alexander | It must be borne in mind that my design ",
+   "text_witness": "It must be borne in mind that my design is not to write histories, but lives.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Il faut se souvenir que mon dessein n’est pas d’écrire des histoires, mais des vies.",
+   "translation_by": "Grok Bot 2 — traduction française de travail du témoin anglais de Clough, non officielle, non publiée",
+   "author": "Plutarch",
+   "character": null,
+   "work": {
+    "title": "Lives",
+    "year": null,
+    "medium": "biographie"
+   },
+   "context_fr": "Life of Alexander. Témoin = anglais de Clough, non le grec.",
+   "reference": "Plutarque, Lives, Life of Alexander, traduction Clough, en.wikisource oldid 14640743.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Témoin : anglais d’Arthur Hugh Clough, oldid figé ; le grec n’a pas été pris comme témoin. Fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Plutarch » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide.",
+    "Traduction française de travail faite sur l’anglais de Clough, non sur le grec, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE",
+    "PHILOSOPHICAL"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

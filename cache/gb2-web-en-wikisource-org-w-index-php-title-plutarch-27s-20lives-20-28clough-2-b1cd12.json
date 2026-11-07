@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-plutarch-27s-20lives-20-28clough-2-b1cd12",
+    "url": "https://en.wikisource.org/w/index.php?title=Plutarch%27s%20Lives%20%28Clough%29/Life%20of%20Demetrius&oldid=14597015",
+    "title": "Plutarch, Lives — Life of Demetrius",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:10:00Z",
+    "revision": "oldid 14597015",
+    "rights": "Plutarque, mort vers 120 : domaine public. Témoin : traduction anglaise d’Arthur Hugh Clough (mort en 1861), domaine public, oldid figé. Le grec n’est pas le témoin cité.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9112"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f185432b37aaa5e3aea77875",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f185432b37aaa5e3aea77875/text_witness",
+      "excerpt_sha256": "591cea50edfce8ac605898908eb1bd1f7529c8694a6e188847468b544c42533f"
+    }
+  ]
+}

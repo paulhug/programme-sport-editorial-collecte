@@ -1,5 +1,5 @@
 {
- "next_lot": 9112,
+ "next_lot": 9113,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9111",
-  "ready": 13,
-  "sha": "bbfac8a3a2682840cb081a84d76592de2db7c172",
-  "parent": "c6c1e2ed16267215ace22bf486a79740b5881951",
+  "lot": "9112",
+  "ready": 12,
+  "sha": null,
+  "parent": "f4e33114d18a0dbcaf6ab30fea57622d8c3d900e",
   "works": [
-   "Moby-Dick"
+   "Lives"
   ],
   "langs": [
    "en"
   ],
-  "words": 143
+  "words": 0
  },
  "leads": [
   "fr:L’Éducation sentimentale",
