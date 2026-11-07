@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-020235",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2051&oldid=13846916",
+    "title": "Twain, The Innocents Abroad — Chapter 51",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13846916",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-743305447ee0bdc9e79f9bc5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-743305447ee0bdc9e79f9bc5/text_witness",
+      "excerpt_sha256": "8a728a125157579aec186bd9335fcd30f67961cd7a06b03d87cea71b5a82a56d"
+    }
+  ]
+}

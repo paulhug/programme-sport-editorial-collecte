@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-1dd607",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2042&oldid=13817690",
+    "title": "Twain, The Innocents Abroad — Chapter 42",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13817690",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0b802d895a340a638fcf8a46",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b802d895a340a638fcf8a46/text_witness",
+      "excerpt_sha256": "92387c98246fb2c28262aed4b93226ad0907ebfb91101748f39e42c80b30b9bb"
+    }
+  ]
+}

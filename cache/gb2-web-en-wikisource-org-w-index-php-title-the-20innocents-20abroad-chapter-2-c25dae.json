@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-c25dae",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2044&oldid=13822319",
+    "title": "Twain, The Innocents Abroad — Chapter 44",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13822319",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-634335aaad066cd7d5746a2e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-634335aaad066cd7d5746a2e/text_witness",
+      "excerpt_sha256": "cae8efe2278fd49f8caf5196ce967ef8b745b0d3ee2014a8c72ead8aa63af7d0"
+    }
+  ]
+}

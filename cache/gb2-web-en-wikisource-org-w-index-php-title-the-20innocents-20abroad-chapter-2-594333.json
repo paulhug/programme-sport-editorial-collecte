@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-594333",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2040&oldid=13807292",
+    "title": "Twain, The Innocents Abroad — Chapter 40",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13807292",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a1be5891a8c35b264b29a8c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a1be5891a8c35b264b29a8c6/text_witness",
+      "excerpt_sha256": "ab832c6c682d6082e7a50360a685be7b9be5e2d2ddf8c0898ecdf4f05e133bfd"
+    }
+  ]
+}

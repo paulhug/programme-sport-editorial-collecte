@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-f9a2a3",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2035&oldid=13599459",
+    "title": "Twain, The Innocents Abroad — Chapter 35",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13599459",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ba9cc3ff2e5cf9467ebdb97b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ba9cc3ff2e5cf9467ebdb97b/text_witness",
+      "excerpt_sha256": "614262792fec8331dcaeb92042981b7b03a85c9692f6fddb1312693252207a43"
+    }
+  ]
+}

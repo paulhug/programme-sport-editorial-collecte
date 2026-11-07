@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-34282d",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2039&oldid=13804349",
+    "title": "Twain, The Innocents Abroad — Chapter 39",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13804349",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d2a1369ae2bd58529fd289d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d2a1369ae2bd58529fd289d9/text_witness",
+      "excerpt_sha256": "812930ad57f34f397fa123e9995e5985b67e30e2e845f8ef1e56a910710341e8"
+    }
+  ]
+}

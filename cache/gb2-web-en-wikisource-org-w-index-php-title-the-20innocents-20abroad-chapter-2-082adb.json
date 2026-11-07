@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-082adb",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2045&oldid=13822488",
+    "title": "Twain, The Innocents Abroad — Chapter 45",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13822488",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3d95724adc64fe727da6e6d3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3d95724adc64fe727da6e6d3/text_witness",
+      "excerpt_sha256": "73897965d72c8c04a515df759597fdec5f6604ffc5827a830da0ff0d5efb76ab"
+    }
+  ]
+}

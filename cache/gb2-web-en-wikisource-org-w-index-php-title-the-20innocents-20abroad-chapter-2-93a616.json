@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-93a616",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2046&oldid=13825430",
+    "title": "Twain, The Innocents Abroad — Chapter 46",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13825430",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e9d6765d6190e7b38aed883",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e9d6765d6190e7b38aed883/text_witness",
+      "excerpt_sha256": "d42b3104901fb776f659293639b194645af8f937bd674863c0ee740ba44f0888"
+    }
+  ]
+}

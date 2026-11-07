@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-02339d",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2050&oldid=13844651",
+    "title": "Twain, The Innocents Abroad — Chapter 50",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13844651",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0e9f3429bee0b9e8e8d15c85",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0e9f3429bee0b9e8e8d15c85/text_witness",
+      "excerpt_sha256": "0ed7ec29f59fa72a1edbaab547e682a2e264c0a9a9090f61e5b94a5380073d30"
+    }
+  ]
+}

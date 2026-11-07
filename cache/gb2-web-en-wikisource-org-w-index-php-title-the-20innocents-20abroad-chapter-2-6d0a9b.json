@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-6d0a9b",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2047&oldid=13832827",
+    "title": "Twain, The Innocents Abroad — Chapter 47",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13832827",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-732d51d644d491c4c7eb08ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-732d51d644d491c4c7eb08ed/text_witness",
+      "excerpt_sha256": "d6ce4ee0306b72416164830e8059b1de67241fe01f5bda3facf30130ac990a56"
+    }
+  ]
+}

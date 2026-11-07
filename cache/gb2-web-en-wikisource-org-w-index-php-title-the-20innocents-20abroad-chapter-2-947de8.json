@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-947de8",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2048&oldid=13836454",
+    "title": "Twain, The Innocents Abroad — Chapter 48",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13836454",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-80f234d378c0a88922094bc1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-80f234d378c0a88922094bc1/text_witness",
+      "excerpt_sha256": "105111ce5a564199ea1fce0019e47714f217305e56a8b892e33ab228c0976036"
+    }
+  ]
+}

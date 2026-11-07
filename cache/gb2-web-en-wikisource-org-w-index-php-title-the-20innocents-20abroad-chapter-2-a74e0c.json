@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-a74e0c",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2043&oldid=13818002",
+    "title": "Twain, The Innocents Abroad — Chapter 43",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13818002",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b2bcb09b174aca5410495a01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b2bcb09b174aca5410495a01/text_witness",
+      "excerpt_sha256": "926ea15c56fd78ef0040b85d348efa1b24f4e586588f9e47a3fcc1549703cdbc"
+    }
+  ]
+}

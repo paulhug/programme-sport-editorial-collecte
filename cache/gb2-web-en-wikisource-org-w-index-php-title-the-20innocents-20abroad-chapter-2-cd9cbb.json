@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20innocents-20abroad-chapter-2-cd9cbb",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Innocents%20Abroad/Chapter%2038&oldid=13802133",
+    "title": "Twain, The Innocents Abroad — Chapter 38",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:10:00Z",
+    "revision": "oldid 13802133",
+    "rights": "Mark Twain, mort en 1910 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9159"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-31bdb2bae04354ebb9399031",
+      "excerpt_pointer": "data/candidates.jsonl#w2-31bdb2bae04354ebb9399031/text_witness",
+      "excerpt_sha256": "7a763be7de9039dd66c2024889b02130b767143794d9b3e1d7d95d48feaa8449"
+    }
+  ]
+}
