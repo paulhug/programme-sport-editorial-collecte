@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-e185e9",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Queen%20Bee&oldid=14350967",
+    "title": "Grimm, The Queen Bee",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:50:00Z",
+    "revision": "oldid 14350967",
+    "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d79b50979a6b0400a3a7907d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d79b50979a6b0400a3a7907d/text_witness",
+      "excerpt_sha256": "a26254734e5c7b00e0881fc9ed64711a05d2a01ff1f1f566134041f7c4f08972"
+    }
+  ]
+}

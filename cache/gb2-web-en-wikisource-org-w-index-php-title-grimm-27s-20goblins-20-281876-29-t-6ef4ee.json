@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-6ef4ee",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Robber-Bridegroom&oldid=14350921",
+    "title": "Grimm, The Robber-Bridegroom",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:50:00Z",
+    "revision": "oldid 14350921",
+    "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67ca67bba61e80b065f97c01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67ca67bba61e80b065f97c01/text_witness",
+      "excerpt_sha256": "456c5181e83ae61f415ffbb3ef1501656758a8c18af7f93f6c9f55e58eeae9aa"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-e0921f",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Three%20Sluggards&oldid=14350922",
+    "title": "Grimm, The Three Sluggards",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:50:00Z",
+    "revision": "oldid 14350922",
+    "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2f802fd6f0905a2718a6d894",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f802fd6f0905a2718a6d894/text_witness",
+      "excerpt_sha256": "a72aa0497d075bedc5c0516b0fc5e8bb89d63214929c6956ddf452e2253a478c"
+    }
+  ]
+}

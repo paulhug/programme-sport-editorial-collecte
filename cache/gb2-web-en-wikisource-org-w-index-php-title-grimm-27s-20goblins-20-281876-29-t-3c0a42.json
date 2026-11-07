@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-3c0a42",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Twelve%20Dancing%20Princesses&oldid=14350869",
+    "title": "Grimm, The Twelve Dancing Princesses",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:50:00Z",
+    "revision": "oldid 14350869",
+    "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-369836290617c1e730190a4b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-369836290617c1e730190a4b/text_witness",
+      "excerpt_sha256": "87f36683298756c322440ac10b641a423a4414e1c965389076725116e461225b"
+    }
+  ]
+}

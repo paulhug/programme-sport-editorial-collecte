@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-r-c33970",
+    "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/Roland%20and%20Maybird&oldid=14350925",
+    "title": "Grimm, Roland and Maybird",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:50:00Z",
+    "revision": "oldid 14350925",
+    "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2e12186b70ed0c1916e92e33",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2e12186b70ed0c1916e92e33/text_witness",
+      "excerpt_sha256": "fb07db85fba621f55307c6386214ca19bc5bc54816001312e210aef556d9331a"
+    }
+  ]
+}

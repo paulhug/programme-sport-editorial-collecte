@@ -1,5 +1,5 @@
 {
- "next_lot": 9168,
+ "next_lot": 9169,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9167",
-  "ready": 12,
-  "sha": "e65c996f4b12779c5bbeac6e0f501de13ee63978",
-  "parent": "deda75af5cbc784ebeac12b63d78949dcfa98587",
+  "lot": "9168",
+  "ready": 10,
+  "sha": null,
+  "parent": "73c9b195888b8f88b213c2b59c1bc36cf91e806d",
   "works": [
-   "Memórias Póstumas de Brás Cubas"
+   "Grimm's Goblins"
   ],
   "langs": [
-   "pt"
+   "en"
   ],
-  "words": 154
+  "words": 136
  },
  "leads": [
   "fr:L’Éducation sentimentale",

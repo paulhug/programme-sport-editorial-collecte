@@ -1,0 +1,517 @@
+{
+ "lot": "9168",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-k-531818",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/King%20Grisly-Beard&oldid=14350983",
+   "title": "Grimm, King Grisly-Beard",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350983",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-r-c33970",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/Roland%20and%20Maybird&oldid=14350925",
+   "title": "Grimm, Roland and Maybird",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350925",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-f54db6",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Dog%20and%20the%20Sparrow&oldid=14350966",
+   "title": "Grimm, The Dog and the Sparrow",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350966",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-4f55b6",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Giant%20with%20the%20Three%20Golden%20Hairs&oldid=14350931",
+   "title": "Grimm, The Giant with the Three Golden Hairs",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350931",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-d1e27d",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Juniper%20Tree&oldid=14350927",
+   "title": "Grimm, The Juniper Tree",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350927",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-e185e9",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Queen%20Bee&oldid=14350967",
+   "title": "Grimm, The Queen Bee",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350967",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-6ef4ee",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Robber-Bridegroom&oldid=14350921",
+   "title": "Grimm, The Robber-Bridegroom",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350921",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-2b7fe8",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Three%20Children%20of%20Fortune&oldid=14350970",
+   "title": "Grimm, The Three Children of Fortune",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350970",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-e0921f",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Three%20Sluggards&oldid=14350922",
+   "title": "Grimm, The Three Sluggards",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350922",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-3c0a42",
+   "url": "https://en.wikisource.org/w/index.php?title=Grimm%27s%20Goblins%20%281876%29/The%20Twelve%20Dancing%20Princesses&oldid=14350869",
+   "title": "Grimm, The Twelve Dancing Princesses",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:50:00Z",
+   "revision": "oldid 14350869",
+   "rights": "Jacob et Wilhelm Grimm, morts en 1863 et 1859 : domaine public. Anglais de Grimm’s Goblins (1876).",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9168"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-k-531818",
+   "locator": "King Grisly-Beard | It belongs to king Grisl",
+   "text_witness": "It belongs to king Grisly-beard: hadst thou taken him, it had all been thine.\" \"Ah!",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Cela appartient au roi Grisly-beard : si tu l’avais pris, tout eût été à toi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "King Grisly-Beard",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « King Grisly-Beard ».",
+   "reference": "Grimm’s Goblins (1876), King Grisly-Beard, en.wikisource oldid 14350983.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-r-c33970",
+   "locator": "Roland and Maybird | Early in the morning, be",
+   "text_witness": "Early in the morning, before the sun had risen, the woodman's wife came and awoke them.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "De bon matin, avant que le soleil fût levé, la femme du bûcheron vint et les réveilla.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "Roland and Maybird",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « Roland and Maybird ».",
+   "reference": "Grimm’s Goblins (1876), Roland and Maybird, en.wikisource oldid 14350925.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-f54db6",
+   "locator": "The Dog and the Sparro | In the end, however, the",
+   "text_witness": "In the end, however, they caught her: and the wife said.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "À la fin, pourtant, ils la prirent : et la femme dit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Dog and the Sparrow",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Dog and the Sparrow ».",
+   "reference": "Grimm’s Goblins (1876), The Dog and the Sparrow, en.wikisource oldid 14350966.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-4f55b6",
+   "locator": "The Giant with the Thr | THERE was once a poor ma",
+   "text_witness": "THERE was once a poor man who had an only son born to him.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Il était une fois un pauvre homme à qui naquit un fils unique.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Giant with the Three Golden Hairs",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Giant with the Three Golden Hairs ».",
+   "reference": "Grimm’s Goblins (1876), The Giant with the Three Golden Hairs, en.wikisource oldid 14350931.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-d1e27d",
+   "locator": "The Juniper Tree | Bird,\" said he, \"how swe",
+   "text_witness": "Bird,\" said he, \"how sweetly you sing!\" Then he called into the house, \"Wife!",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "« Oiseau, dit-il, comme tu chantes doucement ! » Puis il appela dans la maison : « Femme !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Juniper Tree",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Juniper Tree ».",
+   "reference": "Grimm’s Goblins (1876), The Juniper Tree, en.wikisource oldid 14350927.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-e185e9",
+   "locator": "The Queen Bee | It was to choose out the",
+   "text_witness": "It was to choose out the youngest and the best of the king's three daughters.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Il s’agissait de choisir la plus jeune et la meilleure des trois filles du roi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Queen Bee",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Queen Bee ».",
+   "reference": "Grimm’s Goblins (1876), The Queen Bee, en.wikisource oldid 14350967.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-6ef4ee",
+   "locator": "The Robber-Bridegroom | Haste from the robber's ",
+   "text_witness": "Haste from the robber's den, Haste away home!\" —I only dreamt that, my love.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Hâte-toi hors de l’antre du brigand, hâte-toi de rentrer ! — Je n’ai fait que rêver cela, mon amour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Robber-Bridegroom",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Robber-Bridegroom ».",
+   "reference": "Grimm’s Goblins (1876), The Robber-Bridegroom, en.wikisource oldid 14350921.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-2b7fe8",
+   "locator": "The Three Children of  | About as much gold as an",
+   "text_witness": "About as much gold as an ass can carry,\" said he.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "« À peu près autant d’or qu’un âne peut en porter », dit-il.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Three Children of Fortune",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Three Children of Fortune ».",
+   "reference": "Grimm’s Goblins (1876), The Three Children of Fortune, en.wikisource oldid 14350970.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-e0921f",
+   "locator": "The Three Sluggards | The king of a country a ",
+   "text_witness": "The king of a country a long way off had three sons.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Le roi d’un pays très lointain avait trois fils.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Three Sluggards",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Three Sluggards ».",
+   "reference": "Grimm’s Goblins (1876), The Three Sluggards, en.wikisource oldid 14350922.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-grimm-27s-20goblins-20-281876-29-t-3c0a42",
+   "locator": "The Twelve Dancing Pri | The king asked the soldi",
+   "text_witness": "The king asked the soldier which of them he would choose for his wife.",
+   "witness_language": "en",
+   "original_language": "de",
+   "witness_is_original": false,
+   "translation_fr": "Le roi demanda au soldat laquelle d’entre elles il choisirait pour femme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Jacob Grimm and Wilhelm Grimm",
+   "character": null,
+   "work": {
+    "title": "The Twelve Dancing Princesses",
+    "year": 1876,
+    "medium": "conte"
+   },
+   "context_fr": "Conte « The Twelve Dancing Princesses ».",
+   "reference": "Grimm’s Goblins (1876), The Twelve Dancing Princesses, en.wikisource oldid 14350869.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de 1876, oldid figé. L’allemand n’est pas sur la page. Note Grok Bot 2 : A.",
+    "Traduction française de travail Grok Bot 2, faite sur cet anglais, non officielle."
+   ],
+   "categories": [
+    "CONTES",
+    "ALLEMAGNE"
+   ],
+   "tones": [
+    "WITTY",
+    "FANTASTIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
