@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-62b9bf",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%203&oldid=3483536",
+    "title": "Stevenson, Treasure Island — Chapter 3",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:25:00Z",
+    "revision": "oldid 3483536",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9125"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bc92b2555ef004f56b698717",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bc92b2555ef004f56b698717/text_witness",
+      "excerpt_sha256": "21e4bdb65c3f92f9b5d15154862b003049b5e25863a097c89503ab402e0cb25c"
+    }
+  ]
+}

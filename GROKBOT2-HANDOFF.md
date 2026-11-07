@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9124**
-- SHA de ce lot : `524b501850e6b393b43befad73f6c11cead52983`
-- Parent avant le lot : `a83391005da68e8ca6d467f3a0541823e9d5b121`
-- Phrases prêtes dans le fichier d'entrée : 14 ; langues : fr ; mots témoins : 149
-- Œuvres du lot : Les Misérables
-- Prochain lot : **9125**
+- Dernier lot publié : **9125**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `16ccf643cb8249dd67a111a7702fc8a86295fefb`
+- Phrases prêtes dans le fichier d'entrée : 14 ; langues : en ; mots témoins : 147
+- Œuvres du lot : Treasure Island
+- Prochain lot : **9126**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9114–9121 : Moby 82-135 14 `5dfe088` ; Fortunata 14 `3564b3f` ; Eyre suite 13 `8904ba3` ; Austen suite 12 `097ec04` ; Promessi suite 12 `3ff819f` ; Dostoïevski I-II `ac4957b`, III-IV `7815ed5`, V-VI `081442a`, 12 chacun. Le nom est dans le titre de page, pas dans le corps. Épilogue sans phrase courte. Prochain lot 9122.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

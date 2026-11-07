@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-38ce8d",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2025&oldid=3483526",
+    "title": "Stevenson, Treasure Island — Chapter 25",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:25:00Z",
+    "revision": "oldid 3483526",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9125"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-68180376d8f28065f1a87d96",
+      "excerpt_pointer": "data/candidates.jsonl#w2-68180376d8f28065f1a87d96/text_witness",
+      "excerpt_sha256": "be136f692607cafa995ee09909558d6da45c2686fbfa1b452733c27b7366636c"
+    }
+  ]
+}

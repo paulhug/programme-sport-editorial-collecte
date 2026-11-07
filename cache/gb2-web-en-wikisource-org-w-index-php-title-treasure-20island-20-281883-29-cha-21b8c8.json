@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-21b8c8",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2026&oldid=3483528",
+    "title": "Stevenson, Treasure Island — Chapter 26",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:25:00Z",
+    "revision": "oldid 3483528",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9125"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9b264216e3bd6996c1d83f71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9b264216e3bd6996c1d83f71/text_witness",
+      "excerpt_sha256": "fafcba3d1217e174b11ce0d8d8609a66325bbd7e2c1382c52888e758ce7ce78e"
+    }
+  ]
+}

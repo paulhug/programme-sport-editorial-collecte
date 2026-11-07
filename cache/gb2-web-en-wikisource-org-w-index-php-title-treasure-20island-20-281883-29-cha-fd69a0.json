@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-fd69a0",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2031&oldid=3483540",
+    "title": "Stevenson, Treasure Island — Chapter 31",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:25:00Z",
+    "revision": "oldid 3483540",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9125"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-12fba2818c83630fc9b3db3f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-12fba2818c83630fc9b3db3f/text_witness",
+      "excerpt_sha256": "13ec22b5bd19b6ca8e6eba2562ce2a9d7846f4dcf1c78d44140dd2e23867ed76"
+    }
+  ]
+}

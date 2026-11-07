@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-ff0641",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2018&oldid=3483510",
+    "title": "Stevenson, Treasure Island — Chapter 18",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:25:00Z",
+    "revision": "oldid 3483510",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9125"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b76862315350a55b675d2c9c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b76862315350a55b675d2c9c/text_witness",
+      "excerpt_sha256": "f9659ec8c8b8b02bf590d823876050651f46985d38e4a8efa29278d4da5fdfdf"
+    }
+  ]
+}

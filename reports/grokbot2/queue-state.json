@@ -1,5 +1,5 @@
 {
- "next_lot": 9125,
+ "next_lot": 9126,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9124",
+  "lot": "9125",
   "ready": 14,
-  "sha": "524b501850e6b393b43befad73f6c11cead52983",
-  "parent": "a83391005da68e8ca6d467f3a0541823e9d5b121",
+  "sha": null,
+  "parent": "16ccf643cb8249dd67a111a7702fc8a86295fefb",
   "works": [
-   "Les Misérables"
+   "Treasure Island"
   ],
   "langs": [
-   "fr"
+   "en"
   ],
-  "words": 149
+  "words": 147
  },
  "leads": [
   "fr:L’Éducation sentimentale",

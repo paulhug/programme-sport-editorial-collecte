@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-treasure-20island-20-281883-29-cha-ed721b",
+    "url": "https://en.wikisource.org/w/index.php?title=Treasure%20Island%20%281883%29/Chapter%2014&oldid=3483502",
+    "title": "Stevenson, Treasure Island — Chapter 14",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:25:00Z",
+    "revision": "oldid 3483502",
+    "rights": "Robert Louis Stevenson, mort en 1894 : domaine public. Anglais de l’édition 1883 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9125"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ca5c54d3789fd0364b2668f8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca5c54d3789fd0364b2668f8/text_witness",
+      "excerpt_sha256": "daa0ad1410ef9863f267120f5502cf26f5b295ddb288759eca2eb730437dd974"
+    }
+  ]
+}
