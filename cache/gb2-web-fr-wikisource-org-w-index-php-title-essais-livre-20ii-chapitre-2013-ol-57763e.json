@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-2013-ol-57763e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%2013&oldid=1875935",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 13",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875935",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d03a030c93bd1d17c2913773",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d03a030c93bd1d17c2913773/text_witness",
+      "excerpt_sha256": "f1509bb2e03bbb8e3932ce25414ad06905b6b05cb86a77ce2abbc0597a77097b"
+    }
+  ]
+}

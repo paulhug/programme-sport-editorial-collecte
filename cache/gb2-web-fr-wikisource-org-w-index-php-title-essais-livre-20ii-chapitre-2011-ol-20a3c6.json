@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-2011-ol-20a3c6",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%2011&oldid=1875923",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 11",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875923",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b694430ad62358a63537a5ed",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b694430ad62358a63537a5ed/text_witness",
+      "excerpt_sha256": "c40fcca9b3e42c388c5e77257965081815d6994c11b0d91a18ca5bc134829207"
+    }
+  ]
+}

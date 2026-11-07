@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-2012-ol-e6d869",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%2012&oldid=4708620",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 12",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 4708620",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cb3be35418f7299aea4fd5a2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cb3be35418f7299aea4fd5a2/text_witness",
+      "excerpt_sha256": "0ac10645b9899cd1c616e315631c673c46d128914972d27af5ee1a3dc315c2d6"
+    }
+  ]
+}

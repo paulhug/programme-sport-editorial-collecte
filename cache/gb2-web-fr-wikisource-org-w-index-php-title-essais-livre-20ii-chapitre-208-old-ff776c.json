@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-208-old-ff776c",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%208&oldid=1875906",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 8",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875906",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ab73081476c8914f6f280fd7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ab73081476c8914f6f280fd7/text_witness",
+      "excerpt_sha256": "a4d06cbc38e3db5aa4d36094084efebe7de5f5a83193a143a704707b02b97db4"
+    },
+    {
+      "candidate_id": "w2-d980430ce42ff18c07dd9de5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d980430ce42ff18c07dd9de5/text_witness",
+      "excerpt_sha256": "b80ef2aff44293f1f97610564c89e20f5470f76df200611db96f3d63a60b6d31"
+    }
+  ]
+}

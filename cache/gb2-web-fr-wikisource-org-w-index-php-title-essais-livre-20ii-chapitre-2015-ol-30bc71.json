@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-2015-ol-30bc71",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%2015&oldid=1875938",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 15",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875938",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e535342ff7f25690567b7df8",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e535342ff7f25690567b7df8/text_witness",
+      "excerpt_sha256": "851b1c1c322178c3939a572a025cfbe081a415d554d021dc233c5ba3570626e8"
+    }
+  ]
+}

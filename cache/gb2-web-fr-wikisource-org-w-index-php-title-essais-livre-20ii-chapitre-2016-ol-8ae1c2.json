@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-2016-ol-8ae1c2",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%2016&oldid=1875940",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 16",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875940",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-446a451302fd5af2bf00359c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-446a451302fd5af2bf00359c/text_witness",
+      "excerpt_sha256": "bd03db021e1cae7b92421ce79b944628c432e3466ece312114ce2c8361e39baf"
+    }
+  ]
+}

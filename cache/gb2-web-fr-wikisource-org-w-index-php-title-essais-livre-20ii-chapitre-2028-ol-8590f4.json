@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-2028-ol-8590f4",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%2028&oldid=1875963",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 28",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875963",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1a01eff0e877a7d5963436a0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1a01eff0e877a7d5963436a0/text_witness",
+      "excerpt_sha256": "dddec0607da6d1a170fe12246016500b54f7f046fa0b8e75aa4f90251e055de2"
+    }
+  ]
+}

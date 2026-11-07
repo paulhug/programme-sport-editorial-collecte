@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-2027-ol-8343c9",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%2027&oldid=1875961",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 27",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875961",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3afd3e8a5f8c6398519d369d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3afd3e8a5f8c6398519d369d/text_witness",
+      "excerpt_sha256": "691ddf056f4d08c6a0fdd4fcac2537c39d2722bc7bed5c35036c614ccf1a9cde"
+    }
+  ]
+}

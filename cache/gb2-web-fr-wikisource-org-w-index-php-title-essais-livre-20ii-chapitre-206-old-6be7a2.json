@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-206-old-6be7a2",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%206&oldid=2199682",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 6",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 2199682",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-3e422d6420ce775650e6d18c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-3e422d6420ce775650e6d18c/text_witness",
+      "excerpt_sha256": "dbcf4dcb16bdebbb82b1ecac239c280d8e810e56456bac110379c3f77394cef8"
+    },
+    {
+      "candidate_id": "w2-e45561b3c8403aa1bb4b5c54",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e45561b3c8403aa1bb4b5c54/text_witness",
+      "excerpt_sha256": "d0cd8e456be64888574df01a5e36e6b504e316ac686049ba019f79356f91cf76"
+    }
+  ]
+}

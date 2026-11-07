@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-207-old-3f2a55",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%207&oldid=1875899",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 7",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875899",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2e40aac3cf3cc7eb2b817c23",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2e40aac3cf3cc7eb2b817c23/text_witness",
+      "excerpt_sha256": "621843f51aa352bf3376f089d2231a4bcf77ec2039d9d32366bc786e98d69dcd"
+    }
+  ]
+}

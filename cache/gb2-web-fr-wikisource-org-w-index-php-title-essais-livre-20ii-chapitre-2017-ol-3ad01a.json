@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-2017-ol-3ad01a",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%2017&oldid=1875944",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 17",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875944",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-af54597a9a445f71f4007ba5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af54597a9a445f71f4007ba5/text_witness",
+      "excerpt_sha256": "5b9f4dfd5e9fd8555d1c8754887952a2c2617918b13333a849f775187120c272"
+    },
+    {
+      "candidate_id": "w2-0b06ca40d26e5b36b602bb96",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b06ca40d26e5b36b602bb96/text_witness",
+      "excerpt_sha256": "c8435cdace5c0a1552b00ed87ab53a216cdce0331698181949436d2a3dd33072"
+    }
+  ]
+}

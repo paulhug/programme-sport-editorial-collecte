@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-202-old-5579d2",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%202&oldid=1875849",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 2",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875849",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-83d0e43a0d3b11a53f829b6e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-83d0e43a0d3b11a53f829b6e/text_witness",
+      "excerpt_sha256": "7a1014150df8a0577909cb1d6c21a41aaa8595d4dec96dd3a714ccc9a2c51e91"
+    },
+    {
+      "candidate_id": "w2-c50875f8c4622d98571b8fab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c50875f8c4622d98571b8fab/text_witness",
+      "excerpt_sha256": "7ca76f7a25880e2a62e994ce33e392025a96449d1d4cd675025833cc79f85cf7"
+    }
+  ]
+}

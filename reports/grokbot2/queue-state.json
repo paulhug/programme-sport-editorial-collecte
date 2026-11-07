@@ -1,5 +1,5 @@
 {
- "next_lot": 9093,
+ "next_lot": 9094,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -126,7 +126,18 @@
   "Essais/Livre I/Chapitre 17",
   "Essais/Livre I/Chapitre 21",
   "Essais/Livre I/Chapitre 29",
-  "Essais/Livre I/Chapitre 31"
+  "Essais/Livre I/Chapitre 31",
+  "Essais/Livre II/Chapitre 14",
+  "Essais/Livre II/Chapitre 22",
+  "Essais/Livre II/Chapitre 23",
+  "Essais/Livre II/Chapitre 24",
+  "Essais/Livre II/Chapitre 26",
+  "Essais/Livre II/Chapitre 4",
+  "Essais/Livre II/Chapitre 5",
+  "Essais/Livre II/Chapitre 9",
+  "Essais/Livre II/Chapitre 18",
+  "Essais/Livre II/Chapitre 25",
+  "Essais/Livre II/Chapitre 29"
  ],
  "dup_skipped": [
   "Dictionnaire philosophique/Garnier (1878)/Égalité",
@@ -200,17 +211,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9092",
+  "lot": "9093",
   "ready": 25,
-  "sha": "b03e57d71418c6a1bcea35794bdf9b452d812b0f",
-  "parent": "de488dd7733e954ae5f48abffc61307c8412e3cc",
+  "sha": null,
+  "parent": "7c985a21fc7255e6c42ed97e228e3bdc4d0369a5",
   "works": [
-   "Epistulae morales ad Lucilium"
+   "Essais"
   ],
   "langs": [
-   "la"
+   "fr"
   ],
-  "words": 161
+  "words": 314
  },
  "leads": [
   "fr:L’Éducation sentimentale",

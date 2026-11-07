@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-essais-livre-20ii-chapitre-2010-ol-973305",
+    "url": "https://fr.wikisource.org/w/index.php?title=Essais/Livre%20II/Chapitre%2010&oldid=1875919",
+    "title": "Michel de Montaigne, Essais — Essais/Livre II/Chapitre 10",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:44:56Z",
+    "revision": "oldid 1875919",
+    "rights": "Michel de Montaigne, mort en 1592 : domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9093"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-22eb012920abcd593053f61d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-22eb012920abcd593053f61d/text_witness",
+      "excerpt_sha256": "6dec3dd19235d6c4732ba6c0785e9d11e5a7edf3f83ee98331d91c5bec265fa1"
+    },
+    {
+      "candidate_id": "w2-b139e7a200545bbe048d8efb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b139e7a200545bbe048d8efb/text_witness",
+      "excerpt_sha256": "1a3268ecd8b7cc9e4ea42629c9a8bde302dee035dff7eb32dc451c2f17b578b4"
+    }
+  ]
+}
