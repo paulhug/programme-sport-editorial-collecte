@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-rima-20xcvi-oldid-1399419-12843e",
+    "url": "https://es.wikisource.org/w/index.php?title=Rima%20XCVI&oldid=1399419",
+    "title": "Bécquer, Rima XCVI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:00:00Z",
+    "revision": "oldid 1399419",
+    "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé. Le nom Bécquer est sur la page.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9149"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f39fa8b0127f51395e898277",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f39fa8b0127f51395e898277/text_witness",
+      "excerpt_sha256": "26420e04fc1b73870535706b03a9b800984d6ab1ae8f2349ae6f15e41a6c861a"
+    }
+  ]
+}

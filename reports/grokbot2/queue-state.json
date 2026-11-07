@@ -1,5 +1,5 @@
 {
- "next_lot": 9149,
+ "next_lot": 9150,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9148",
+  "lot": "9149",
   "ready": 14,
-  "sha": "371ab7f33ed18d5e3c87b9fcc4cb086d6b8b1cf4",
-  "parent": "776463012a4ddb15ce3c2990c3f696ad4d04d87c",
+  "sha": null,
+  "parent": "ca782962aa3816c4fa2b38df5894a4615b5eebaf",
   "works": [
-   "Messieurs les ronds-de-cuir"
+   "Rimas"
   ],
   "langs": [
-   "fr"
+   "es"
   ],
-  "words": 151
+  "words": 125
  },
  "leads": [
   "fr:L’Éducation sentimentale",
