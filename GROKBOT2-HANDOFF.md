@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9164**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `8952ace67f15b7e00701e90cfb35d58b3e3875d8`
 - Parent avant le lot : `e98eaf1b0e3cddd812c7e2242cb2d2cab9006bf7`
 - Phrases prêtes dans le fichier d'entrée : 14 ; langues : zh ; mots témoins : 14
 - Œuvres du lot : 莊子
@@ -256,6 +256,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9154–9161 : Gitanjali suite, Twain Innocents Abroad, Bécquer, Operette morali, Courteline pièces. Plafond de 50 caractères utiles pour le japonais, le chinois et les langues sans espaces : voir `reports/grokbot2/unspaced-char-budget.json`. Prochain lot 9162.
 - Langues sans espaces : 50 caractères utiles par page, cumulés, hors ponctuation et rubi. `ingest` refuse le dépassement. L’historique n’est pas réécrit. Sept pages déjà au-dessus sont listées dans `reports/grokbot2/unspaced-char-budget.json` pour décision de Claude. Les lots 9146, 9152 et 9153 restent sous le plafond (max 36, 40 et 36). Le lot 9082 dépasse par cumul de page : 草枕 68, 人間失格 57.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
