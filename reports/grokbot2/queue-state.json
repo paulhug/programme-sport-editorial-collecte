@@ -1,5 +1,5 @@
 {
- "next_lot": 9120,
+ "next_lot": 9121,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,10 +242,10 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9119",
+  "lot": "9120",
   "ready": 12,
-  "sha": "ac4957b6c3490980f1e7bd7cbd1e0b410854a93d",
-  "parent": "79539facf1367be758585831c9c1feb64b6d145d",
+  "sha": null,
+  "parent": "a6159b16a0b445d3c86da1b05dfc5d0095b5320b",
   "works": [
    "Преступление и наказание"
   ],

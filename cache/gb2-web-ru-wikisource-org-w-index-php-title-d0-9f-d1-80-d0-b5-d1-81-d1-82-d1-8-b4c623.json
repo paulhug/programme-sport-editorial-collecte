@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-b4c623",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20III/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20VI&oldid=5640074",
+    "title": "Dostoïevski, Crime et châtiment — Часть III/Глава VI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:30:00Z",
+    "revision": "oldid 5640074",
+    "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom est dans le titre de la page. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9120"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-880fd6c652ac018a210479e3",
+      "excerpt_pointer": "data/candidates.jsonl#w2-880fd6c652ac018a210479e3/text_witness",
+      "excerpt_sha256": "b588400dbe2afca31bbe549228c7718a4dcf5c99ee7b8308496204134a4f2b79"
+    }
+  ]
+}
