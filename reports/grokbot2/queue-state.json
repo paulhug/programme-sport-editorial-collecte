@@ -1,5 +1,5 @@
 {
- "next_lot": 9154,
+ "next_lot": 9155,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9153",
+  "lot": "9154",
   "ready": 12,
-  "sha": "10344fba0bb7f8e9951445ce48c205d56dd370ad",
-  "parent": "b4ab56b653f23e16154ce9d336ae0cb995f8dcd1",
+  "sha": null,
+  "parent": "7b86abb9e928a3bf9378c071032be62ce8898765",
   "works": [
-   "夏目漱石"
+   "Gitanjali"
   ],
   "langs": [
-   "ja"
+   "en"
   ],
-  "words": 12
+  "words": 151
  },
  "leads": [
   "fr:L’Éducation sentimentale",

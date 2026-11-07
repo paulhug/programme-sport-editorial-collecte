@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-49-oldid-4672650-e83915",
+    "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/49&oldid=4672650",
+    "title": "Tagore, Gitanjali — 49",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:20:00Z",
+    "revision": "oldid 4672650",
+    "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9154"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-887825b41c261a8e88d6188c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-887825b41c261a8e88d6188c/text_witness",
+      "excerpt_sha256": "782ea31e015b534c50a353873c2295e9810b85c0b18d223a27039d81ae709d4d"
+    }
+  ]
+}
