@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-fortunata-20y-20jacinta-3a-201-05-8498b7",
+    "url": "https://es.wikisource.org/w/index.php?title=Fortunata%20y%20Jacinta%3A%201.05.07&oldid=1633521",
+    "title": "Galdós, Fortunata y Jacinta — 1.05.07",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:40:00Z",
+    "revision": "oldid 1633521",
+    "rights": "Benito Pérez Galdós, mort en 1920 : domaine public. Espagnol lu sur es.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9115"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eaf6b7f804fa799d7532dbab",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eaf6b7f804fa799d7532dbab/text_witness",
+      "excerpt_sha256": "e27a432c5ddff85a3ad5b1e8c022a03b0fecc9706a70f367e671994eba29cafb"
+    }
+  ]
+}
