@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-idle-20thoughts-20of-20an-20idle-2-d9c714",
+    "url": "https://en.wikisource.org/w/index.php?title=Idle%20Thoughts%20of%20an%20Idle%20Fellow/On%20cats%20and%20dogs&oldid=14247400",
+    "title": "Jerome, Idle Thoughts — On cats and dogs",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:35:00Z",
+    "revision": "oldid 14247400",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9143"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-106a86051051f42f022ab84e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-106a86051051f42f022ab84e/text_witness",
+      "excerpt_sha256": "83b6008ddc3d2a997e1b1d3a9d9de2d56506e5ed38c3291759471260e3d612ef"
+    }
+  ]
+}

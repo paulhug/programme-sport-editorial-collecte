@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-idle-20thoughts-20of-20an-20idle-2-ed31df",
+    "url": "https://en.wikisource.org/w/index.php?title=Idle%20Thoughts%20of%20an%20Idle%20Fellow/On%20eating%20and%20drinking&oldid=14247405",
+    "title": "Jerome, Idle Thoughts — On eating and drinking",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:35:00Z",
+    "revision": "oldid 14247405",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9143"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-498a50cc519eb8dc749dc366",
+      "excerpt_pointer": "data/candidates.jsonl#w2-498a50cc519eb8dc749dc366/text_witness",
+      "excerpt_sha256": "22a68f8134c46295ef3d3d20210242dd55d3fc9bde5988582d14efc64dc0a8a3"
+    }
+  ]
+}

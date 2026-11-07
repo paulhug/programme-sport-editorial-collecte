@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-idle-20thoughts-20of-20an-20idle-2-77ae21",
+    "url": "https://en.wikisource.org/w/index.php?title=Idle%20Thoughts%20of%20an%20Idle%20Fellow/On%20the%20weather&oldid=14247398",
+    "title": "Jerome, Idle Thoughts — On the weather",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:35:00Z",
+    "revision": "oldid 14247398",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9143"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-45fb57d896576bb9a388a4ec",
+      "excerpt_pointer": "data/candidates.jsonl#w2-45fb57d896576bb9a388a4ec/text_witness",
+      "excerpt_sha256": "f995203ee32d0a07c05aeffe15aabc6b9f101238fdb37231cb4437efc658f725"
+    }
+  ]
+}

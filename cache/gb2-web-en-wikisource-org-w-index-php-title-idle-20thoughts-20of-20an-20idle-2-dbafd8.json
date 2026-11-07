@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-idle-20thoughts-20of-20an-20idle-2-dbafd8",
+    "url": "https://en.wikisource.org/w/index.php?title=Idle%20Thoughts%20of%20an%20Idle%20Fellow/On%20dress%20and%20deportment&oldid=14251518",
+    "title": "Jerome, Idle Thoughts — On dress and deportment",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:35:00Z",
+    "revision": "oldid 14251518",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9143"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-317eace2d8d7b19e60ce3d8b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-317eace2d8d7b19e60ce3d8b/text_witness",
+      "excerpt_sha256": "609ee66cdf28ce805ec87f673800f711f576da05294245db9ef32dc44eea116c"
+    }
+  ]
+}

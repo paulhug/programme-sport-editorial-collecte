@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-idle-20thoughts-20of-20an-20idle-2-3e6d4d",
+    "url": "https://en.wikisource.org/w/index.php?title=Idle%20Thoughts%20of%20an%20Idle%20Fellow/On%20getting%20on%20in%20the%20world&oldid=14247391",
+    "title": "Jerome, Idle Thoughts — On getting on in the world",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:35:00Z",
+    "revision": "oldid 14247391",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9143"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-782cb9d117963e98f7e33e13",
+      "excerpt_pointer": "data/candidates.jsonl#w2-782cb9d117963e98f7e33e13/text_witness",
+      "excerpt_sha256": "e80d30e8ce84d498014ee36eabb87ac2e72769f36ffce06d1e781fe292e5b442"
+    }
+  ]
+}

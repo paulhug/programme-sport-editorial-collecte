@@ -1,5 +1,5 @@
 {
- "next_lot": 9143,
+ "next_lot": 9144,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9142",
+  "lot": "9143",
   "ready": 12,
-  "sha": "971e8193ea2caf7c8ec06429b3213a369380e50b",
-  "parent": "bfe45ebbd234c3892057d149fedee1afb6648a23",
+  "sha": null,
+  "parent": "9a39c478a6102a53c1bd2abe38cd47d08db056f4",
   "works": [
-   "discours de Lincoln"
+   "Idle Thoughts of an Idle Fellow"
   ],
   "langs": [
    "en"
   ],
-  "words": 141
+  "words": 132
  },
  "leads": [
   "fr:L’Éducation sentimentale",

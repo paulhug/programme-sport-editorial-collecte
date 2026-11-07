@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-idle-20thoughts-20of-20an-20idle-2-e4c1a3",
+    "url": "https://en.wikisource.org/w/index.php?title=Idle%20Thoughts%20of%20an%20Idle%20Fellow/On%20being%20in%20love&oldid=14247396",
+    "title": "Jerome, Idle Thoughts — On being in love",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:35:00Z",
+    "revision": "oldid 14247396",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9143"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8045d2175f1030e8c4eef18e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8045d2175f1030e8c4eef18e/text_witness",
+      "excerpt_sha256": "bba82d7be82fb20165f0d2598e3a796228b982274af37f00290d96bd94fdd666"
+    }
+  ]
+}

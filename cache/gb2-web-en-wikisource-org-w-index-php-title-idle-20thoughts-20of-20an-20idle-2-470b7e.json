@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-idle-20thoughts-20of-20an-20idle-2-470b7e",
+    "url": "https://en.wikisource.org/w/index.php?title=Idle%20Thoughts%20of%20an%20Idle%20Fellow/On%20being%20in%20the%20blues&oldid=14247387",
+    "title": "Jerome, Idle Thoughts — On being in the blues",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:35:00Z",
+    "revision": "oldid 14247387",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9143"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-654fb81d7b672394b2eecf92",
+      "excerpt_pointer": "data/candidates.jsonl#w2-654fb81d7b672394b2eecf92/text_witness",
+      "excerpt_sha256": "4ff33f9ec60750c6f41a585fce8f2eeffedfa54fdf3b77ec358170f5acc8de8b"
+    }
+  ]
+}

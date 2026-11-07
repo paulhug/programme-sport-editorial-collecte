@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-idle-20thoughts-20of-20an-20idle-2-0bd317",
+    "url": "https://en.wikisource.org/w/index.php?title=Idle%20Thoughts%20of%20an%20Idle%20Fellow/On%20being%20hard%20up&oldid=14247381",
+    "title": "Jerome, Idle Thoughts — On being hard up",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:35:00Z",
+    "revision": "oldid 14247381",
+    "rights": "Jerome K. Jerome, mort en 1927 : domaine public. Anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9143"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-cc4fab97594ccb4efa3317ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-cc4fab97594ccb4efa3317ce/text_witness",
+      "excerpt_sha256": "8bf9a14cee6cee504d45527307209b9551d2d79d1510cb04d12438b06f8f365b"
+    }
+  ]
+}
