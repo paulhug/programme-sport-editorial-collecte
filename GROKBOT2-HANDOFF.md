@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9114**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `5dfe088c9aaee4816f1094366aeac3c7388f2466`
 - Parent avant le lot : `19ee4b9ff62e11245093df492dad7241a8ac8cc5`
 - Phrases prêtes dans le fichier d'entrée : 14 ; langues : en ; mots témoins : 149
 - Œuvres du lot : Moby-Dick
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9108–9113 : Austen 12 `34ebd7d` ; Manzoni 14 `657ba4e` ; Jane Eyre 15 `6578533` ; Moby-Dick 13 `bbfac8a` puis 12 `8dbe925` ; Plutarque Clough 12 `fa00e03`. Reste : chapitres Austen, Eyre, Melville, vies de Plutarque, Promessi sposi, Fortunata. Gargantua : notes modernes mêlées au texte. Prochain lot 9114.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
