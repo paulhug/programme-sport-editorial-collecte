@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-987341",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20VI&oldid=10781569",
+    "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:50:28Z",
+    "revision": "oldid 10781569",
+    "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6cd050edd9387670b1e1569e",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6cd050edd9387670b1e1569e/text_witness",
+      "excerpt_sha256": "b18aa7dc1c77a772c4b7c4e17746232a1191ca4013c7d4da9bd6972df19f3b95"
+    }
+  ]
+}

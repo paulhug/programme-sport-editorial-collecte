@@ -1,5 +1,5 @@
 {
- "next_lot": 9097,
+ "next_lot": 9098,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -138,7 +138,8 @@
   "Essais/Livre II/Chapitre 18",
   "Essais/Livre II/Chapitre 25",
   "Essais/Livre II/Chapitre 29",
-  "Beyond Good and Evil/Chapter VI"
+  "Beyond Good and Evil/Chapter VI",
+  "The Thoughts of the Emperor Marcus Aurelius Antoninus/Book I"
  ],
  "dup_skipped": [
   "Dictionnaire philosophique/Garnier (1878)/Égalité",
@@ -213,17 +214,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9096",
-  "ready": 19,
-  "sha": "5d0d50d9f05f28f74928e2e76438c0108da5766b",
-  "parent": "48363ec874eaa7871a2384e0dd6d295f75a0c97e",
+  "lot": "9097",
+  "ready": 17,
+  "sha": null,
+  "parent": "5115bcd0d4a4595f79236e793443fccebbdd50ba",
   "works": [
-   "Confucian Analects"
+   "Meditations"
   ],
   "langs": [
    "en"
   ],
-  "words": 224
+  "words": 206
  },
  "leads": [
   "fr:L’Éducation sentimentale",

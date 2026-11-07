@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-cf8d4c",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20XI&oldid=10781587",
+    "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book XI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:50:28Z",
+    "revision": "oldid 10781587",
+    "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-087f6bbbf162a30fcc661d3a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-087f6bbbf162a30fcc661d3a/text_witness",
+      "excerpt_sha256": "78ae5fc7f3c8921863c2b4aa42bbbb86fd0dde6afded73c49a7a513987de085d"
+    }
+  ]
+}

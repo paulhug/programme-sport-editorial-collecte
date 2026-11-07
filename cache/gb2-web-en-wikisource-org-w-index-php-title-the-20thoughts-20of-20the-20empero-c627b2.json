@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-c627b2",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20IV&oldid=10781559",
+    "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book IV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:50:28Z",
+    "revision": "oldid 10781559",
+    "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0ecd8049aa24e8c7de77d4f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0ecd8049aa24e8c7de77d4f9/text_witness",
+      "excerpt_sha256": "9830442fc4935cba22aa08888eb7d4e5f84642bc7bfd907c170c912cb6e071d6"
+    },
+    {
+      "candidate_id": "w2-26619716b23ef5aca25f7dfa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-26619716b23ef5aca25f7dfa/text_witness",
+      "excerpt_sha256": "e5d44189feb27a69882891605e50ca330b7ad6feb6f1543cf91bc0bc940b3bd4"
+    }
+  ]
+}

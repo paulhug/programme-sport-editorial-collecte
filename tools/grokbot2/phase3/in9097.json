@@ -1,0 +1,887 @@
+{
+ "lot": "9097",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-b7c73c",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20II&oldid=10781505",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 10781505",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-ef4cc2",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20III&oldid=13750052",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 13750052",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-c627b2",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20IV&oldid=10781559",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 10781559",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-c6b564",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20IX&oldid=10781584",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book IX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 10781584",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-6a8ffa",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20V&oldid=14147113",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 14147113",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-987341",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20VI&oldid=10781569",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 10781569",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-396ad0",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20VII&oldid=13402914",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 13402914",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-2d6ac7",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20VIII&oldid=10781838",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 10781838",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-c886a2",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20X&oldid=10781586",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book X",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 10781586",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-cf8d4c",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20XI&oldid=10781587",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book XI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 10781587",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-b2a64c",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20XII&oldid=10781589",
+   "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book XII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T02:50:28Z",
+   "revision": "oldid 10781589",
+   "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-b7c73c",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | For it is according to nature, and nothing is evil",
+   "text_witness": "For it is according to nature, and nothing is evil which is according to nature.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Car c’est selon la nature, et rien n’est mal de ce qui est selon la nature.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book II » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book II », en.wikisource oldid 10781505.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781505, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781505).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-ef4cc2",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | Body, soul, intelligence: to the body belong sensa",
+   "text_witness": "Body, soul, intelligence: to the body belong sensation, to the soul appetites, to the intelligence principles.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Corps, âme, intelligence : au corps les sensations, à l’âme les appétits, à l’intelligence les principes.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book III » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book III », en.wikisource oldid 13750052.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 13750052, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 13750052).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-c627b2",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | Thou must turn to profit the present by the aid of",
+   "text_witness": "Thou must turn to profit the present by the aid of reason and justice.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Il faut tourner le présent à profit, avec l’aide de la raison et de la justice.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book IV » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book IV », en.wikisource oldid 10781559.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781559, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781559).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-c627b2",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | What is the investigation into the truth in this m",
+   "text_witness": "What is the investigation into the truth in this matter?",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Quelle est, en cette matière, la recherche de la vérité ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book IV » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book IV », en.wikisource oldid 10781559.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781559, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781559).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-c6b564",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | Either the gods have no power or they have power.",
+   "text_witness": "Either the gods have no power or they have power.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Ou bien les dieux n’ont aucun pouvoir, ou bien ils en ont.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book IX » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book IX », en.wikisource oldid 10781584.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781584, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781584).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-c6b564",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | And it is in thy power also; or say, who hinders t",
+   "text_witness": "And it is in thy power also; or say, who hinders thee?",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Et cela est aussi en ton pouvoir ; ou bien dis : qui t’en empêche ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book IX » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book IX », en.wikisource oldid 10781584.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781584, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781584).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-6a8ffa",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | But is not this the very reason why pleasure decei",
+   "text_witness": "But is not this the very reason why pleasure deceives us?",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Mais n’est-ce pas précisément pour cela que le plaisir nous trompe ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book V » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book V », en.wikisource oldid 14147113.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14147113, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 14147113).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-6a8ffa",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | Why do unskilled and ignorant souls disturb him wh",
+   "text_witness": "Why do unskilled and ignorant souls disturb him who has skill and knowledge?",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Pourquoi des âmes inhabiles et ignorantes troublent-elles celui qui a l’art et le savoir ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book V » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book V », en.wikisource oldid 14147113.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 14147113, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 14147113).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-987341",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | But all things are made and perfected according to",
+   "text_witness": "But all things are made and perfected according to this reason.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Mais toutes choses sont faites et achevées selon cette raison.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book VI » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VI », en.wikisource oldid 10781569.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781569, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781569).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-396ad0",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | To the rational animal the same act is according t",
+   "text_witness": "To the rational animal the same act is according to nature and according to reason.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Pour l’être raisonnable, le même acte est selon la nature et selon la raison.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book VII » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VII », en.wikisource oldid 13402914.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 13402914, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 13402914).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-396ad0",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | And it is in my power not to think so.",
+   "text_witness": "And it is in my power not to think so.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Et il est en mon pouvoir de ne pas le penser ainsi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book VII » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VII », en.wikisource oldid 13402914.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 13402914, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 13402914).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-2d6ac7",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | All things are change, yet we need not fear anythi",
+   "text_witness": "All things are change, yet we need not fear anything new.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Tout change, et pourtant nous n’avons à craindre rien de nouveau.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book VIII » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VIII », en.wikisource oldid 10781838.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781838, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781838).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-2d6ac7",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | In one way an arrow moves, in another way the mind",
+   "text_witness": "In one way an arrow moves, in another way the mind.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "La flèche se meut d’une manière, l’esprit d’une autre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book VIII » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VIII », en.wikisource oldid 10781838.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781838, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781838).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-c886a2",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | I say then to the universe, that I love as thou lo",
+   "text_witness": "I say then to the universe, that I love as thou lovest.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Je dis donc à l’univers : j’aime comme tu aimes.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book X » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book X », en.wikisource oldid 10781586.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781586, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781586).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-cf8d4c",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | Thus the right reason differs not at all from the ",
+   "text_witness": "Thus the right reason differs not at all from the reason of justice.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Ainsi la droite raison ne diffère en rien de la raison de la justice.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book XI » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book XI », en.wikisource oldid 10781587.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781587, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781587).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-b2a64c",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | Consider that everything is opinion, and opinion i",
+   "text_witness": "Consider that everything is opinion, and opinion is in thy power.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Considère que tout est opinion, et que l’opinion est en ton pouvoir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book XII » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book XII », en.wikisource oldid 10781589.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781589, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781589).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-b2a64c",
+   "locator": "Marcus Aurelius, Meditations — The Thoughts of the Emperor M | There is one intelligent soul, though it seems to ",
+   "text_witness": "There is one intelligent soul, though it seems to be divided.",
+   "witness_language": "en",
+   "original_language": "grc",
+   "witness_is_original": false,
+   "translation_fr": "Il y a une seule âme intelligente, bien qu’elle semble divisée.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Marcus Aurelius",
+   "character": null,
+   "work": {
+    "title": "Meditations",
+    "year": null,
+    "medium": "essai"
+   },
+   "context_fr": "Article « Book XII » du Meditations. Phrase autonome, pas une réplique.",
+   "reference": "Marcus Aurelius, Meditations, « The Thoughts of the Emperor Marcus Aurelius Antoninus/Book XII », en.wikisource oldid 10781589.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : transcription Wikisource oldid 10781589, page ouverte, phrase appariée sur le HTML ; fac-similé non contrôlé par Grok Bot 2. Note Grok Bot 2 : A.",
+    "Auteur « Marcus Aurelius » : le nom « Marcus » est dans le HTML de cette page (oldid 10781589).",
+    "Phrase tenue pour une formulation de l’auteur sur cette page, pas une réplique de fiction.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Le témoin ouvert est la traduction anglaise de George Long, lue sur la page, non le grec.",
+    "La traduction française est une traduction de travail de cet anglais, non officielle, non publiée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ANTIQUITE"
+   ],
+   "tones": [
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

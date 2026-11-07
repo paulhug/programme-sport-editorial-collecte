@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-2d6ac7",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20VIII&oldid=10781838",
+    "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book VIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:50:28Z",
+    "revision": "oldid 10781838",
+    "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b02004c94b58a69b356bba6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b02004c94b58a69b356bba6b/text_witness",
+      "excerpt_sha256": "361b1bd6f4e7d22c51aa35957c3eb380fd2f5557c81a00b4c4cc8554c262590a"
+    },
+    {
+      "candidate_id": "w2-6bc89194e41f0949559f3503",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6bc89194e41f0949559f3503/text_witness",
+      "excerpt_sha256": "a59bd1808e56054e463542b0fce9c999d9ec19fbdb66c795fa29c5c4f5add3be"
+    }
+  ]
+}

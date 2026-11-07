@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20thoughts-20of-20the-20empero-b2a64c",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Thoughts%20of%20the%20Emperor%20Marcus%20Aurelius%20Antoninus/Book%20XII&oldid=10781589",
+    "title": "Marcus Aurelius, Meditations — The Thoughts of the Emperor Marcus Aurelius Antoninus/Book XII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:50:28Z",
+    "revision": "oldid 10781589",
+    "rights": "Marc Aurèle, mort en 180 : domaine public. Témoin ouvert : traduction anglaise de George Long (mort en 1879), domaine public, oldid figé. Le grec n’est pas le témoin cité. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9097"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-11cf7cb094bfcfe18e395437",
+      "excerpt_pointer": "data/candidates.jsonl#w2-11cf7cb094bfcfe18e395437/text_witness",
+      "excerpt_sha256": "96afb0da32dd0ad7b622228ce42bb8655ccc61ec2aac5fb1dc6f29df9b1917a4"
+    },
+    {
+      "candidate_id": "w2-90c6652143b895c82a542aff",
+      "excerpt_pointer": "data/candidates.jsonl#w2-90c6652143b895c82a542aff/text_witness",
+      "excerpt_sha256": "c6fbf7f1f2c5b12ea7dfb9dbca051107795f15344484308cfcffba5b935628a7"
+    }
+  ]
+}
