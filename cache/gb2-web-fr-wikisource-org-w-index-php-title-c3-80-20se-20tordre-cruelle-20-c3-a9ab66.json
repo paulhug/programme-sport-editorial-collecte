@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-cruelle-20-c3-a9ab66",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Cruelle%20%C3%89nigme&oldid=11839717",
+    "title": "Allais, À se tordre — Cruelle Énigme",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839717",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6178d01102161d61a32ac1c9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6178d01102161d61a32ac1c9/text_witness",
+      "excerpt_sha256": "36491255c43e52b16876157587fd7651f53810afa6c8b856eeb6ea226b504da8"
+    }
+  ]
+}

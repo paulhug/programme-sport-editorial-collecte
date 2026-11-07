@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-allumons-20la-8aba2d",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Allumons%20la%20bacchante&oldid=11839820",
+    "title": "Allais, À se tordre — Allumons la bacchante",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839820",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0aa51f640a456b9b3831fcd6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0aa51f640a456b9b3831fcd6/text_witness",
+      "excerpt_sha256": "e493aac14f077789b303fc8b4723322adcc076facf1a188d1c9ca7adb58e6315"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-anesth-c3-a9si-156da7",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Anesth%C3%A9sie&oldid=11839801",
+    "title": "Allais, À se tordre — Anesthésie",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839801",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-60b1751371b84aa88a77e296",
+      "excerpt_pointer": "data/candidates.jsonl#w2-60b1751371b84aa88a77e296/text_witness",
+      "excerpt_sha256": "16094b124d3474877e5a5e10d3ce5fb493e323952bc60e78655ed94bd9930f0a"
+    }
+  ]
+}

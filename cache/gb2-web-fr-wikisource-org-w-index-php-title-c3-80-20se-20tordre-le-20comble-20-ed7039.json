@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-le-20comble-20-ed7039",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Le%20Comble%20du%20darwinisme&oldid=11839709",
+    "title": "Allais, À se tordre — Le Comble du darwinisme",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839709",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-25e0f9adb0e2bf3baeda1340",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25e0f9adb0e2bf3baeda1340/text_witness",
+      "excerpt_sha256": "0e25ada8d87e5059a2712b81f60d6f8f756a37a78b67f1a1e909e00c07cff354"
+    }
+  ]
+}

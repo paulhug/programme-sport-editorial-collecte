@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-excentric-e2-8-ae5a6f",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Excentric%E2%80%99s&oldid=11839859",
+    "title": "Allais, À se tordre — Excentric’s",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839859",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7eb4c944fea9ef3deef2bb91",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7eb4c944fea9ef3deef2bb91/text_witness",
+      "excerpt_sha256": "17f57242906b6066fc77a033cd81be09b418756fc326730289b8b0e937cc06fe"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "next_lot": 9138,
+ "next_lot": 9139,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9137",
+  "lot": "9138",
   "ready": 14,
-  "sha": "abee54dc12473aaeec28a86669b580ab4131c3d2",
-  "parent": "8c378afd67b187af0ddaa1e16f300dc87217c523",
+  "sha": null,
+  "parent": "4a37d74661a3d7754052d62c8f72d482ad8c1f4d",
   "works": [
-   "Les Misérables"
+   "À se tordre"
   ],
   "langs": [
    "fr"
   ],
-  "words": 167
+  "words": 156
  },
  "leads": [
   "fr:L’Éducation sentimentale",

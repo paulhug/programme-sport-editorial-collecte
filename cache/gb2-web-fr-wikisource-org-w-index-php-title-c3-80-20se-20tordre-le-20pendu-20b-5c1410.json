@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-le-20pendu-20b-5c1410",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Le%20Pendu%20bienveillant&oldid=11839765",
+    "title": "Allais, À se tordre — Le Pendu bienveillant",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839765",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6b9d98cfe0f475e1d22de8d2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6b9d98cfe0f475e1d22de8d2/text_witness",
+      "excerpt_sha256": "160a4f3df6c0c90362126bb17814b9b470a317b1e1ff598e5db477c9e95391c3"
+    }
+  ]
+}

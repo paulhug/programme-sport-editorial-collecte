@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-collage-oldid-e59ad0",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Collage&oldid=11839747",
+    "title": "Allais, À se tordre — Collage",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839747",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-743779d8b1963e8a9bb7c6a1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-743779d8b1963e8a9bb7c6a1/text_witness",
+      "excerpt_sha256": "16b3b6d5cd2a057858dc5c18864d6d3496174f8e9068d08d7bf5cebdfbab69bd"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-le-20palmier-o-177850",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Le%20Palmier&oldid=11839755",
+    "title": "Allais, À se tordre — Le Palmier",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839755",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fff0370d8261979e2c1ad94f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fff0370d8261979e2c1ad94f/text_witness",
+      "excerpt_sha256": "eb8d19e4cb1e2e03cf43cda542dd9a32248f18f02a8d70692976770d1cc9b1f3"
+    }
+  ]
+}

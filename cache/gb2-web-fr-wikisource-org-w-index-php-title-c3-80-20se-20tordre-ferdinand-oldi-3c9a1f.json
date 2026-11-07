@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-ferdinand-oldi-3c9a1f",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Ferdinand&oldid=11839463",
+    "title": "Allais, À se tordre — Ferdinand",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839463",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ca3a9985206f59f84ddd3e0a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ca3a9985206f59f84ddd3e0a/text_witness",
+      "excerpt_sha256": "364c8666949f6f2289307d33ff11d95c844dd703869108c2c9cb8d14e3e1e0ce"
+    }
+  ]
+}

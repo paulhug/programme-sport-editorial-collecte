@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-le-20m-c3-a9de-a10fdd",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Le%20M%C3%A9decin&oldid=11839713",
+    "title": "Allais, À se tordre — Le Médecin",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839713",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9737b07b2c47dc6aa301799b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9737b07b2c47dc6aa301799b/text_witness",
+      "excerpt_sha256": "9573658aee1633ec0870b7b064568e280e00c8ab79a42b80e045c5224c6d5d06"
+    }
+  ]
+}

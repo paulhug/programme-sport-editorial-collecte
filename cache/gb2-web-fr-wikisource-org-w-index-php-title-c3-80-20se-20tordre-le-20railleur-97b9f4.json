@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-le-20railleur-97b9f4",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Le%20Railleur%20puni&oldid=11839838",
+    "title": "Allais, À se tordre — Le Railleur puni",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839838",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d71d77535924a85396bd4640",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d71d77535924a85396bd4640/text_witness",
+      "excerpt_sha256": "052c50cb054001dd38c8e6310e9473a4ae7319771078bc1ce422c6830a991ed7"
+    }
+  ]
+}

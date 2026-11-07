@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-aphasie-oldid-06126b",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Aphasie&oldid=11839829",
+    "title": "Allais, À se tordre — Aphasie",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839829",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b115a3c76d2d230369a3c7e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b115a3c76d2d230369a3c7e1/text_witness",
+      "excerpt_sha256": "269026bd04f9231ce5a655789adac9cb8f65fc638a779a370055fbc412314338"
+    }
+  ]
+}

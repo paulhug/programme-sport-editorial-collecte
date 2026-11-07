@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9137**
-- SHA de ce lot : `abee54dc12473aaeec28a86669b580ab4131c3d2`
-- Parent avant le lot : `8c378afd67b187af0ddaa1e16f300dc87217c523`
-- Phrases prêtes dans le fichier d'entrée : 14 ; langues : fr ; mots témoins : 167
-- Œuvres du lot : Les Misérables
-- Prochain lot : **9138**
+- Dernier lot publié : **9138**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `4a37d74661a3d7754052d62c8f72d482ad8c1f4d`
+- Phrases prêtes dans le fichier d'entrée : 14 ; langues : fr ; mots témoins : 156
+- Œuvres du lot : À se tordre
+- Prochain lot : **9139**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -252,11 +252,10 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Lot 9089 : Bierce, The Devil’s Dictionary, 26 fiches A, SHA `8f82952ee4dc51075436daa7701f064426f73440`. Réutiliser les sources du lot 9033 sans les réécrire ; respecter le budget déjà entamé. Ne pas reprendre l’entrée « AFRICAN ».
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
-- Session 9130–9137 : 9130 *Misérables* II, 12, `3316fbe1a9aec0c0c264c5dae4cb76f536f108be` ; 9131 *A Tale of Two Cities* restants, 12, `465428dea2b14037a0c45d4c58be8909b04c77c0` ; 9132 *Treasure Island* restants, 14, `f3310bf3a596adea644c52214980c68bd636a91f` ; 9133 *Misérables* III, 14, `255008b9f372dda915a25950fdc26912d1edf541` ; 9134 tome IV, 14, `54648773ccc75066250f849d89a099468781826d` ; 9135 tome V barricade, 14, `d9fc0386ed445b34c25448031fe9acc82cd8750d` ; 9136 tome V égout, 14, `a82ee1b53f9f4e9efdaf1e93284aeceabd3301f1` ; 9137 tome III suite, 14, `abee54dc12473aaeec28a86669b580ab4131c3d2`.
-- *Anna Karénine* sur ru.wikisource s’arrête aux parties I et II : pas de parties III à VIII en pages séparées. *Candide* Beuchot : les chapitres encore libres n’ont presque plus de phrases courtes (5 seulement). Prochain lot **9138** : chapitres encore libres des *Misérables* (tomes II à V), et le reste de Dickens si une page n’a pas encore servi.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
-- Session 9122–9129 : Candide 12 `acd6164` ; Anna I 14 `0a6a4ea` ; Misérables I.1-2 14 `524b501` ; Treasure Island 14 `d61589c` ; Tale of Two Cities 14 `1d1bbbc` ; Gogol Âmes mortes 12 `f6200b0` ; Anna II 14 `feb526c` ; Misérables I.4-5 14 `daf984c`. Guerre et paix : page = tout le livre. Shandy : phrases trop longues. Quichotte 1842 pauvre en phrases courtes. Prochain lot 9130.
+- Session 9130–9137 : Misérables II 12 `3316fbe` ; Dickens restants 12 `465428d` ; Treasure Island restants 14 `f3310bf` ; Misérables III 14 `255008b` ; IV 14 `5464877` ; V barricade 14 `d9fc038` ; V égout 14 `a82ee1b` ; III suite 14 `abee54d`. Anna s’arrête aux parties I-II. Candide Beuchot presque épuisé en phrases courtes. Prochain lot 9138.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

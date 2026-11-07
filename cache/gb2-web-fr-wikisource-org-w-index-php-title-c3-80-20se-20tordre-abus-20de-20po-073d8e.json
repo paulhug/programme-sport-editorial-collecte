@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-c3-80-20se-20tordre-abus-20de-20po-073d8e",
+    "url": "https://fr.wikisource.org/w/index.php?title=%C3%80%20se%20tordre/Abus%20de%20pouvoir&oldid=11839882",
+    "title": "Allais, À se tordre — Abus de pouvoir",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:40:00Z",
+    "revision": "oldid 11839882",
+    "rights": "Alphonse Allais, mort en 1905 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9138"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-23fc5e8cd6d7f513453ca784",
+      "excerpt_pointer": "data/candidates.jsonl#w2-23fc5e8cd6d7f513453ca784/text_witness",
+      "excerpt_sha256": "c27acc8f338b709077e0d1ad1c74cf6ea35254d29718c16b95dab3b21fd23fb2"
+    }
+  ]
+}
