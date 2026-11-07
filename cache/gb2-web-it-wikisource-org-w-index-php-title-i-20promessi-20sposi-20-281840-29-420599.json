@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-i-20promessi-20sposi-20-281840-29-420599",
+    "url": "https://it.wikisource.org/w/index.php?title=I%20promessi%20sposi%20%281840%29/Capitolo%20XXVI&oldid=3699554",
+    "title": "Manzoni, I promessi sposi — XXVI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:40:00Z",
+    "revision": "oldid 3699554",
+    "rights": "Alessandro Manzoni, mort en 1873 : domaine public. Italien de l’édition 1840 lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9109"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c9d483235a2bd51cc7a4efbb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c9d483235a2bd51cc7a4efbb/text_witness",
+      "excerpt_sha256": "edbcfa09044deb7ef87f91a0165a204d01225fc18c3bba5b40b61253164d6995"
+    }
+  ]
+}

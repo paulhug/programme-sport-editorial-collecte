@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-i-20promessi-20sposi-20-281840-29-935961",
+    "url": "https://it.wikisource.org/w/index.php?title=I%20promessi%20sposi%20%281840%29/Capitolo%20XI&oldid=3699538",
+    "title": "Manzoni, I promessi sposi — XI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:40:00Z",
+    "revision": "oldid 3699538",
+    "rights": "Alessandro Manzoni, mort en 1873 : domaine public. Italien de l’édition 1840 lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9109"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e0634c949fb156c366642420",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e0634c949fb156c366642420/text_witness",
+      "excerpt_sha256": "886d4f4bd54746c22d363aad83b255d0adf32aa1d32e62d37179319e2a8a76f0"
+    }
+  ]
+}

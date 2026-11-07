@@ -1,5 +1,5 @@
 {
- "next_lot": 9109,
+ "next_lot": 9110,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9108",
-  "ready": 12,
-  "sha": "34ebd7d74e9678cc7b939c7247cb5dd9bc10af7e",
-  "parent": "c9a17bd7e1d2b9cba00311893575dbaa36de95e7",
+  "lot": "9109",
+  "ready": 14,
+  "sha": null,
+  "parent": "0983992d459726d402992dd2696be3012b125ace",
   "works": [
-   "Pride and Prejudice"
+   "I promessi sposi"
   ],
   "langs": [
-   "en"
+   "it"
   ],
-  "words": 144
+  "words": 155
  },
  "leads": [
   "fr:L’Éducation sentimentale",

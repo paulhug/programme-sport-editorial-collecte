@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-i-20promessi-20sposi-20-281840-29-786ed2",
+    "url": "https://it.wikisource.org/w/index.php?title=I%20promessi%20sposi%20%281840%29/Capitolo%20XXXI&oldid=3699558",
+    "title": "Manzoni, I promessi sposi — XXXI",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:40:00Z",
+    "revision": "oldid 3699558",
+    "rights": "Alessandro Manzoni, mort en 1873 : domaine public. Italien de l’édition 1840 lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9109"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9a7a29d65ce1e7ca8b9f1a71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9a7a29d65ce1e7ca8b9f1a71/text_witness",
+      "excerpt_sha256": "9836f046c3411894dcc6a166bb639f373dab29bfae88c3cf59de13cd57d19f0c"
+    }
+  ]
+}
