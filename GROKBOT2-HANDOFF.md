@@ -242,6 +242,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Prochaines pistes : fr:L’Éducation sentimentale; fr:Salammbô; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; fr:Germinal; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
+- Correction après le lot 9084 : `w2-8370557de28142f199346310` (« toute idée publique ») est l’épigraphe de Chamfort, pas une phrase de Flaubert. Identifiant inchangé.
 <!-- REPRISE-COURANTE-END -->
 
 
