@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-detti-20memorabi-bb3f41",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Detti%20memorabili%20di%20Filippo%20Ottonieri/Capitolo%20quarto&oldid=3736101",
+    "title": "Leopardi, Operette morali — Detti memorabili di Filippo Ottonieri/Capi",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736101",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6ae6a4d7d11002c978ae6866",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6ae6a4d7d11002c978ae6866/text_witness",
+      "excerpt_sha256": "af7b468726b1c9b7331872eed3bf78ca5485f791abb95f5610af4465e7da100d"
+    }
+  ]
+}

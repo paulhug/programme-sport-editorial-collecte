@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-il-20parini-2c-2-8ceb18",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Il%20Parini%2C%20ovvero%20Della%20Gloria/Capitolo%20undecimo&oldid=3736144",
+    "title": "Leopardi, Operette morali — Il Parini, ovvero Della Gloria/Capitolo un",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736144",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bcdd32883010a38fa6fb27cd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bcdd32883010a38fa6fb27cd/text_witness",
+      "excerpt_sha256": "ef154914681b9dd247eb540fc4fa5f5de0cb5ade02fbfedbd01f9e5855f3aa5c"
+    }
+  ]
+}

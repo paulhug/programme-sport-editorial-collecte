@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-il-20parini-2c-2-2203a9",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Il%20Parini%2C%20ovvero%20Della%20Gloria/Capitolo%20secondo&oldid=3736140",
+    "title": "Leopardi, Operette morali — Il Parini, ovvero Della Gloria/Capitolo se",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736140",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-150809dff757efba8e154df2",
+      "excerpt_pointer": "data/candidates.jsonl#w2-150809dff757efba8e154df2/text_witness",
+      "excerpt_sha256": "bc3962e480d5c8aa9ab8a5ac3ba67cc1bd38b59610127a4fd9b2484bfb138b87"
+    }
+  ]
+}

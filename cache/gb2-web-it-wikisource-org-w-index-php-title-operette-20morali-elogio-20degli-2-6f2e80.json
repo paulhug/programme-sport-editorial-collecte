@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-elogio-20degli-2-6f2e80",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Elogio%20degli%20uccelli&oldid=3736128",
+    "title": "Leopardi, Operette morali — Elogio degli uccelli",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736128",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f6c1acc1d02fc85aa749e6b7",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f6c1acc1d02fc85aa749e6b7/text_witness",
+      "excerpt_sha256": "291c363160b671ead425c4019f3735e3d074e43d41c99b3404d555f3485b03ca"
+    }
+  ]
+}

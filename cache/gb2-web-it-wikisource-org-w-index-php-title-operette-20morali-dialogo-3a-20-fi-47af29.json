@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-3a-20-fi-47af29",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%3A%20...filosofo%20greco%2C%20Murco%20senatore%20romano%2C%20popolo%20romano%2C%20congiurati&oldid=3736107",
+    "title": "Leopardi, Operette morali — Dialogo: ...filosofo greco, Murco senatore",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736107",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-290514d3a7bf2296987920c5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-290514d3a7bf2296987920c5/text_witness",
+      "excerpt_sha256": "cd685d1fad6dd7d1f858241ef5572db0236181a2261facf453f7cc10f1cde932"
+    }
+  ]
+}

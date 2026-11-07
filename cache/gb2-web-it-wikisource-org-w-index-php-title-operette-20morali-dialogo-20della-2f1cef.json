@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20della-2f1cef",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20della%20Terra%20e%20della%20Luna&oldid=3736113",
+    "title": "Leopardi, Operette morali — Dialogo della Terra e della Luna",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736113",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f43f414b06765b7a503c55d6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f43f414b06765b7a503c55d6/text_witness",
+      "excerpt_sha256": "64672a1561ccda9671c51539cfd46f16afbb368c817fea9bbdb6b5de7e1c9e76"
+    }
+  ]
+}

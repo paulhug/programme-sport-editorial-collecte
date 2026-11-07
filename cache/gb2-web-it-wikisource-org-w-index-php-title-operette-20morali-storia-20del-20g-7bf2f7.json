@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-storia-20del-20g-7bf2f7",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Storia%20del%20genere%20umano&oldid=3736151",
+    "title": "Leopardi, Operette morali — Storia del genere umano",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736151",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6251cd40a38ae8b28dcd43f4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6251cd40a38ae8b28dcd43f4/text_witness",
+      "excerpt_sha256": "7d96bda20518c3aa0b99aafc7a0d053771cc26c5bf533b56dd14e7f1af2b5c0b"
+    }
+  ]
+}

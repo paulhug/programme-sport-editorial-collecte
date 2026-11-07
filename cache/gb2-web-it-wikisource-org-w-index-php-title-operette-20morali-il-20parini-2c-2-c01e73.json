@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-il-20parini-2c-2-c01e73",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Il%20Parini%2C%20ovvero%20Della%20Gloria/Capitolo%20settimo&oldid=3736142",
+    "title": "Leopardi, Operette morali — Il Parini, ovvero Della Gloria/Capitolo se",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736142",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-dfd4aed5b29d59196e03b7ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dfd4aed5b29d59196e03b7ce/text_witness",
+      "excerpt_sha256": "b0264b95ba7bd0fb23feb311a4b3373f3b117757ae2156c73145a330e215215f"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20tra-20-d5496f",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20tra%20due%20bestie%2C%20p.%20e.%20un%20cavallo%20e%20un%20toro&oldid=3736127",
+    "title": "Leopardi, Operette morali — Dialogo tra due bestie, p. e. un cavallo e",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736127",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1bd8e987ee98336bea27f5c4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1bd8e987ee98336bea27f5c4/text_witness",
+      "excerpt_sha256": "5d8be84bc3e8ca471010a921c5b9bf474e105779be071d62ed67b2f257ffaa4a"
+    }
+  ]
+}

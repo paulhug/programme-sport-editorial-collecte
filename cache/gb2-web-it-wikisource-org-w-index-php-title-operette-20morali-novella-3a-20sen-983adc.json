@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-novella-3a-20sen-983adc",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Novella%3A%20Senofonte%20e%20Niccol%C3%B2%20Machiavello/Per%20la%20novella%20Senofonte%20e%20Machiavello&oldid=3736149",
+    "title": "Leopardi, Operette morali — Novella: Senofonte e Niccolò Machiavello/P",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:30:00Z",
+    "revision": "oldid 3736149",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9161"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1c7120179aa3fd425e09802f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1c7120179aa3fd425e09802f/text_witness",
+      "excerpt_sha256": "a971b4f616fbc87b702274621a5c5f58ee29611aff8bc04c2f7ba333dd05f394"
+    }
+  ]
+}
