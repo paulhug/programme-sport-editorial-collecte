@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9145**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `965769cef353e8b28b02f83953dfe2a69a379235`
 - Parent avant le lot : `65b512bbd03cd3e8ff64c77ea9ffab8a45933058`
 - Phrases prêtes dans le fichier d'entrée : 14 ; langues : en ; mots témoins : 177
 - Œuvres du lot : Gitanjali
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9138–9145, hors Hugo : Allais, Jerome (bateau et Idle Thoughts), Twain Innocents Abroad, Tagore Gitanjali, Lincoln. Rubaiyat non découpé par quatrain. Pierre Dac encore sous droit (mort en 1975). Prochain lot 9146.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
