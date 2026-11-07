@@ -1,0 +1,612 @@
+{
+ "lot": "9147",
+ "sources": [
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xxv-oldi-88959b",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XXV&oldid=3737747",
+   "title": "Leopardi, Pensieri — XXV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737747",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xxvi-old-85a5b6",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XXVI&oldid=3737748",
+   "title": "Leopardi, Pensieri — XXVI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737748",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-lxx-oldi-d75109",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/LXX&oldid=3737687",
+   "title": "Leopardi, Pensieri — LXX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737687",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-lxxiv-ol-1ae187",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/LXXIV&oldid=3737691",
+   "title": "Leopardi, Pensieri — LXXIV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737691",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-lxxv-old-c7cef6",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/LXXV&oldid=3737693",
+   "title": "Leopardi, Pensieri — LXXV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737693",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-lxxix-ol-45abfa",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/LXXIX&oldid=3737692",
+   "title": "Leopardi, Pensieri — LXXIX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737692",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xcii-old-4757a9",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XCII&oldid=3737714",
+   "title": "Leopardi, Pensieri — XCII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737714",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xciii-ol-594411",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XCIII&oldid=3737715",
+   "title": "Leopardi, Pensieri — XCIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737715",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xciv-old-785d71",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XCIV&oldid=3737716",
+   "title": "Leopardi, Pensieri — XCIV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737716",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xcvi-old-cf4632",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XCVI&oldid=3737719",
+   "title": "Leopardi, Pensieri — XCVI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737719",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  {
+   "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-cviii-ol-f3f3a0",
+   "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/CVIII&oldid=3737659",
+   "title": "Leopardi, Pensieri — CVIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T11:35:00Z",
+   "revision": "oldid 3737659",
+   "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xxv-oldi-88959b",
+   "locator": "Pensieri XXV | Le quali osservazioni vagliono a",
+   "text_witness": "Le quali osservazioni vagliono a dimostrare la debolezza dell’uomo, non a giustificare né i malvagi né il mondo.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Ces observations valent à montrer la faiblesse de l’homme, non à justifier les méchants ni le monde.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero XXV.",
+   "reference": "Giacomo Leopardi, Pensieri, XXV, it.wikisource oldid 3737747.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xxvi-old-85a5b6",
+   "locator": "Pensieri XXVI | Cosí è l’immaginazione dell’uomo",
+   "text_witness": "Cosí è l’immaginazione dell’uomo ne’ suoi concetti, e la ragione stessa, naturalmente lontana e aborrente dalla realtá della vita.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Ainsi est l’imagination de l’homme dans ses concepts, et la raison même, naturellement loin de la réalité de la vie, et qui la fuit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero XXVI.",
+   "reference": "Giacomo Leopardi, Pensieri, XXVI, it.wikisource oldid 3737748.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-lxx-oldi-d75109",
+   "locator": "Pensieri LXX | Perché al contrario gli uomini i",
+   "text_witness": "Perché al contrario gli uomini in generalitá, per quanto procedano negli anni, sempre continuano a vivere in molta parte fanciullescamente.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Car au contraire les hommes en général, si avancés soient-ils en années, continuent toujours à vivre en grande partie en enfants.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero LXX.",
+   "reference": "Giacomo Leopardi, Pensieri, LXX, it.wikisource oldid 3737687.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-lxxiv-ol-1ae187",
+   "locator": "Pensieri LXXIV | Verso gli uomini grandi, e speci",
+   "text_witness": "Verso gli uomini grandi, e specialmente verso quelli in cui risplende una straordinaria virilitá, il mondo è come donna.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Envers les grands hommes, et surtout ceux en qui brille une virilité extraordinaire, le monde est comme une femme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero LXXIV.",
+   "reference": "Giacomo Leopardi, Pensieri, LXXIV, it.wikisource oldid 3737691.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-lxxv-old-c7cef6",
+   "locator": "Pensieri LXXV | E il mondo è, come le donne, di ",
+   "text_witness": "E il mondo è, come le donne, di chi lo seduce, gode di lui, e lo calpesta.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Et le monde est, comme les femmes, à qui le séduit, jouit de lui et le foule aux pieds.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero LXXV.",
+   "reference": "Giacomo Leopardi, Pensieri, LXXV, it.wikisource oldid 3737693.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-lxxix-ol-45abfa",
+   "locator": "Pensieri LXXIX | Piú ch’egli si raffredda, piú di",
+   "text_witness": "Piú ch’egli si raffredda, piú diventa abile a trattare gli uomini e sé stesso.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Plus il se refroidit, plus il devient habile à traiter les hommes et lui-même.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero LXXIX.",
+   "reference": "Giacomo Leopardi, Pensieri, LXXIX, it.wikisource oldid 3737692.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xcii-old-4757a9",
+   "locator": "Pensieri XCII | Chi vuole, per quanto possono le",
+   "text_witness": "Chi vuole, per quanto possono le maniere, farsi gli uomini amici, anzi amanti, dimostri di stimarli.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Qui veut, autant que les manières le permettent, se faire des hommes des amis, voire des amants, qu’il montre qu’il les estime.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero XCII.",
+   "reference": "Giacomo Leopardi, Pensieri, XCII, it.wikisource oldid 3737714.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xciii-ol-594411",
+   "locator": "Pensieri XCIII | Il giovane galante, festeggiato ",
+   "text_witness": "Il giovane galante, festeggiato dalle donne e dai pari suoi, resta negletto e confuso nella societá degli uomini d’affari.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Le jeune galant, fêté par les femmes et par ses pairs, reste négligé et confus dans la société des hommes d’affaires.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero XCIII.",
+   "reference": "Giacomo Leopardi, Pensieri, XCIII, it.wikisource oldid 3737715.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xciv-old-785d71",
+   "locator": "Pensieri XCIV | E nel particolare dell’amicizia,",
+   "text_witness": "E nel particolare dell’amicizia, la crede cosa appartenente ai poemi ed alle storie, non alla vita.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Et pour l’amitié en particulier, il la croit chose des poèmes et des histoires, non de la vie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero XCIV.",
+   "reference": "Giacomo Leopardi, Pensieri, XCIV, it.wikisource oldid 3737716.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xcvi-old-cf4632",
+   "locator": "Pensieri XCVI | L’uomo onesto, coll’andar degli ",
+   "text_witness": "L’uomo onesto, coll’andar degli anni, facilmente diviene insensibile alla lode e all’onore, ma non mai, credo, al biasimo né al disprezzo.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "L’homme honnête, avec les années, devient facilement insensible à la louange et à l’honneur, mais jamais, je crois, au blâme ni au mépris.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero XCVI.",
+   "reference": "Giacomo Leopardi, Pensieri, XCVI, it.wikisource oldid 3737719.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-cviii-ol-f3f3a0",
+   "locator": "Pensieri CVIII | Grande studio degli uomini finch",
+   "text_witness": "Grande studio degli uomini finché sono immaturi, è di parere uomini fatti, e poiché sono tali, di parere immaturi.",
+   "witness_language": "it",
+   "original_language": "it",
+   "witness_is_original": true,
+   "translation_fr": "Grande étude des hommes, tant qu’ils sont immatures : paraître des hommes faits ; et une fois qu’ils le sont : paraître immatures.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Giacomo Leopardi",
+   "character": null,
+   "work": {
+    "title": "Pensieri",
+    "year": null,
+    "medium": "pensées"
+   },
+   "context_fr": "Pensiero CVIII.",
+   "reference": "Giacomo Leopardi, Pensieri, CVIII, it.wikisource oldid 3737659.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : italien Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Giacomo Leopardi » : le nom est sur la page ouverte.",
+    "Beaucoup de pensées étaient déjà au registre : celles-ci viennent de pages encore libres.",
+    "Graphie du témoin conservée. Année non lue pensée par pensée.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "PHILOSOPHIE",
+    "ITALIE"
+   ],
+   "tones": [
+    "LUCID",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

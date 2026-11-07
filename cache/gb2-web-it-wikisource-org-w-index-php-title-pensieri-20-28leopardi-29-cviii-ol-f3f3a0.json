@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-cviii-ol-f3f3a0",
+    "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/CVIII&oldid=3737659",
+    "title": "Leopardi, Pensieri — CVIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T11:35:00Z",
+    "revision": "oldid 3737659",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ad8d27a335a87aa67688870a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ad8d27a335a87aa67688870a/text_witness",
+      "excerpt_sha256": "7cd0685813a3c8fbb6dade2f55869706a3fd561165070db8eff3617025832844"
+    }
+  ]
+}

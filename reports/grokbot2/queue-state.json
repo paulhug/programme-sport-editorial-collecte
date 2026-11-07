@@ -1,5 +1,5 @@
 {
- "next_lot": 9147,
+ "next_lot": 9148,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9146",
-  "ready": 14,
-  "sha": "76ed9190edd856318e19633ed4c39e82d21cd9c4",
-  "parent": "9b153f8090453a4f68da65acf0d6cffbb54fb309",
+  "lot": "9147",
+  "ready": 11,
+  "sha": null,
+  "parent": "9136afde1e6c2948dfd71f13fb684c3bbeefd6b4",
   "works": [
-   "芥川龍之介"
+   "Pensieri"
   ],
   "langs": [
-   "ja"
+   "it"
   ],
-  "words": 14
+  "words": 198
  },
  "leads": [
   "fr:L’Éducation sentimentale",

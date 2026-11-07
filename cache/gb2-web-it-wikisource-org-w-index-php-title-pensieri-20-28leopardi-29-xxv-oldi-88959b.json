@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-pensieri-20-28leopardi-29-xxv-oldi-88959b",
+    "url": "https://it.wikisource.org/w/index.php?title=Pensieri%20%28Leopardi%29/XXV&oldid=3737747",
+    "title": "Leopardi, Pensieri — XXV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T11:35:00Z",
+    "revision": "oldid 3737747",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9147"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b956ccb5b1486ee913a12d24",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b956ccb5b1486ee913a12d24/text_witness",
+      "excerpt_sha256": "77705d9c08a4e9290cf4899d7858ac372825f4dde1522bb908662292d130f6a6"
+    }
+  ]
+}

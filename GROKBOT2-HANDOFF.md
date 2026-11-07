@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9146**
-- SHA de ce lot : `76ed9190edd856318e19633ed4c39e82d21cd9c4`
-- Parent avant le lot : `9b153f8090453a4f68da65acf0d6cffbb54fb309`
-- Phrases prêtes dans le fichier d'entrée : 14 ; langues : ja ; mots témoins : 14
-- Œuvres du lot : 芥川龍之介
-- Prochain lot : **9147**
+- Dernier lot publié : **9147**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `9136afde1e6c2948dfd71f13fb684c3bbeefd6b4`
+- Phrases prêtes dans le fichier d'entrée : 11 ; langues : it ; mots témoins : 198
+- Œuvres du lot : Pensieri
+- Prochain lot : **9148**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9138–9145, hors Hugo : Allais 14 `93972ab` ; Jerome bateau 14 `eb5c651` ; Twain 14 `37c7205` ; Gitanjali 14 `78f547c` ; Lincoln 12 `971e819` ; Idle Thoughts 12 `86e149d` ; Allais suite 14 `0883d9d` ; Gitanjali suite 14 `965769c`. Rubaiyat non découpé par quatrain. Pierre Dac encore sous droit. Prochain lot 9146.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
