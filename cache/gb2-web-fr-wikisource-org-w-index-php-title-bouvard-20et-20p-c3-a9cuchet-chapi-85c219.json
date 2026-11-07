@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-bouvard-20et-20p-c3-a9cuchet-chapi-85c219",
+    "url": "https://fr.wikisource.org/w/index.php?title=Bouvard%20et%20P%C3%A9cuchet/Chapitre%20I&oldid=3391561",
+    "title": "Gustave Flaubert, Bouvard et Pécuchet — Bouvard et Pécuchet/Chapitre I",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:21:08Z",
+    "revision": "oldid 3391561",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9084"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8e5809d7964a0229593cdbca",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8e5809d7964a0229593cdbca/text_witness",
+      "excerpt_sha256": "f6d17436459015559ea1e934c61f2cc02e69ba062457b7a39afe2f409e0e5228"
+    },
+    {
+      "candidate_id": "w2-f34df4b8fb60587cbbfb5b01",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f34df4b8fb60587cbbfb5b01/text_witness",
+      "excerpt_sha256": "0471fab5e9877d9d6e041ccd4c9bbe61f9e5abcad2686fb405771e6840315123"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "next_lot": 9084,
+ "next_lot": 9085,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -29,27 +29,44 @@
   "Salammbô/Matho",
   "Salammbô/Moloch",
   "Salammbô/Salammbô et les auteurs contemporains",
-  "Salammbô/Source principale"
+  "Salammbô/Source principale",
+  "Dictionnaire des idées reçues/Catalogue des idées chic",
+  "Dictionnaire des idées reçues/Catalogue des opinions chic",
+  "Dictionnaire des idées reçues/Extraits d’auteurs célèbres",
+  "Trois Contes (Flaubert)/Trois Contes et les auteurs contemporains",
+  "Le Rouge et le Noir/Chapitre II",
+  "Le Rouge et le Noir/Chapitre LIII",
+  "Salammbô/Sous les murs de Carthage",
+  "Salammbô/À Sicca",
+  "Bouvard et Pécuchet/Chapitre II",
+  "Bouvard et Pécuchet/Chapitre VII",
+  "Le Rouge et le Noir/Chapitre I",
+  "Le Rouge et le Noir/Chapitre LVI",
+  "Le Rouge et le Noir/Chapitre LXI",
+  "Le Rouge et le Noir/Chapitre LXII",
+  "Le Rouge et le Noir/Chapitre LXIII"
  ],
  "dup_skipped": [],
  "low_yield": [],
- "exhausted": [],
+ "exhausted": [
+  "Madame Bovary/"
+ ],
  "last": {
-  "lot": "9083",
-  "ready": 29,
-  "sha": "59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c",
-  "parent": "d10412ef9ea989c09026e421c78a89f134d28f5d",
+  "lot": "9084",
+  "ready": 25,
+  "sha": null,
+  "parent": "8c98521d96557e8a26b8ecbf54ac5e39a5cb6b93",
   "works": [
-   "Madame Bovary",
+   "Bouvard et Pécuchet",
+   "Le Rouge et le Noir",
    "Salammbô"
   ],
   "langs": [
    "fr"
   ],
-  "words": 420
+  "words": 408
  },
  "leads": [
-  "fr:Madame Bovary",
   "fr:L’Éducation sentimentale",
   "fr:Salammbô",
   "fr:Bouvard et Pécuchet",
@@ -61,6 +78,7 @@
   "fr:L’Homme qui rit",
   "fr:Les Travailleurs de la mer",
   "fr:Quatrevingt-treize",
+  "fr:Germinal",
   "Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf."
  ]
 }

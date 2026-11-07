@@ -229,18 +229,19 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9083**
-- SHA de ce lot : `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`
-- Parent avant le lot : `d10412ef9ea989c09026e421c78a89f134d28f5d`
-- Phrases prêtes dans le fichier d'entrée : 29 ; langues : fr ; mots témoins : 420
-- Œuvres du lot : Madame Bovary, Salammbô
-- Prochain lot : **9084**
+- Dernier lot publié : **9084**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `8c98521d96557e8a26b8ecbf54ac5e39a5cb6b93`
+- Phrases prêtes dans le fichier d'entrée : 25 ; langues : fr ; mots témoins : 408
+- Œuvres du lot : Bouvard et Pécuchet, Le Rouge et le Noir, Salammbô
+- Prochain lot : **9085**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
-- Préfixes sans pages ou déjà parcourus : aucun
+- Préfixes sans pages ou déjà parcourus : Madame Bovary/
 - Faible rendement (laissés de côté) : aucun
-- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 28
-- Prochaines pistes : fr:Madame Bovary; fr:L’Éducation sentimentale; fr:Salammbô; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
+- Pages ouvertes sans phrase retenue (ne pas les rouvrir avec le même filtre) : 43
+- Prochaines pistes : fr:L’Éducation sentimentale; fr:Salammbô; fr:Bouvard et Pécuchet; fr:Trois contes; fr:Le Rouge et le Noir; fr:La Chartreuse de Parme; fr:Les Misérables; fr:Notre-Dame de Paris; fr:L’Homme qui rit; fr:Les Travailleurs de la mer; fr:Quatrevingt-treize; fr:Germinal; Puis : Zola (La Curée, Pot-Bouille, L'Œuvre), Balzac suite, Dumas, Sand, Maupassant (Bel-Ami, Une vie), Dickens suite, Tolstoï Guerre et paix, Proust si pages séparées, Aozora (Ōgai, Higuchi, Nakajima, Kajii), Eça (O Crime do Padre Amaro), Pirandello novelle, Strindberg, Lagerlöf.
 - Outil : `tools/grokbot2/phase3/pipe.py` ; file : `queue_works.json` ; état : `reports/grokbot2/queue-state.json`.
 - Contrôle au moment du push : `python3 tools/collect.py verify` et `python3 -m unittest discover -s tests`.
 <!-- REPRISE-COURANTE-END -->
+
 

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-salammb-c3-b4-sous-20la-20tente-ol-9c5109",
+    "url": "https://fr.wikisource.org/w/index.php?title=Salammb%C3%B4/Sous%20la%20tente&oldid=14090254",
+    "title": "Gustave Flaubert, Salammbô — Salammbô/Sous la tente",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:21:08Z",
+    "revision": "oldid 14090254",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9084"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-7cea65191eb5b40be993d3a6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7cea65191eb5b40be993d3a6/text_witness",
+      "excerpt_sha256": "5ad3ea5a17dfde0a3e7fb49184fb307d584cca9f24025dd0fdaa592c79526708"
+    }
+  ]
+}

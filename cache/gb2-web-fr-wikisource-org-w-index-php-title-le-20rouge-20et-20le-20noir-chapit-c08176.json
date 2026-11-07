@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-c08176",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20IX&oldid=2260085",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre IX",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:21:08Z",
+    "revision": "oldid 2260085",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9084"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b41e8bfd15f7bf8db8ca83de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b41e8bfd15f7bf8db8ca83de/text_witness",
+      "excerpt_sha256": "e9a35869d5fe46a41b052fe1ed25c9c0fe0128f038867565a4027bd7d86e1c9e"
+    },
+    {
+      "candidate_id": "w2-a849cd71ca81e4def19d8795",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a849cd71ca81e4def19d8795/text_witness",
+      "excerpt_sha256": "08f502a4da0464166b2216cbc833d92e26e4b05c465c45c8f5721e062ceda2c2"
+    }
+  ]
+}

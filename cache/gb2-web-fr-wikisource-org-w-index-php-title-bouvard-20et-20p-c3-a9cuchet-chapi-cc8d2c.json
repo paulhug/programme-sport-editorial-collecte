@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-bouvard-20et-20p-c3-a9cuchet-chapi-cc8d2c",
+    "url": "https://fr.wikisource.org/w/index.php?title=Bouvard%20et%20P%C3%A9cuchet/Chapitre%20VIII&oldid=3391570",
+    "title": "Gustave Flaubert, Bouvard et Pécuchet — Bouvard et Pécuchet/Chapitre VIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:21:08Z",
+    "revision": "oldid 3391570",
+    "rights": "Gustave Flaubert : auteur mort en 1880, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9084"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f1e1f7ddd0fdf6d27c25847f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f1e1f7ddd0fdf6d27c25847f/text_witness",
+      "excerpt_sha256": "1c2f1005e95154d0f8a286cd556b8e38deb1b60ab41134bb055983d12f44ad7f"
+    }
+  ]
+}

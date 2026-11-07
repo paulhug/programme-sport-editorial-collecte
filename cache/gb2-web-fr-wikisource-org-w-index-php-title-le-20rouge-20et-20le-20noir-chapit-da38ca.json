@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-da38ca",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20LIV&oldid=2260773",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre LIV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:21:08Z",
+    "revision": "oldid 2260773",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9084"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-244d44bf14effbedd512c964",
+      "excerpt_pointer": "data/candidates.jsonl#w2-244d44bf14effbedd512c964/text_witness",
+      "excerpt_sha256": "4a70fdda905d4c1ec05ee47359f7299ccf5777fa52dcb6a84bf0246ff7b49eec"
+    }
+  ]
+}

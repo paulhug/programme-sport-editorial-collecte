@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-7f7441",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20III&oldid=2260169",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre III",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:21:08Z",
+    "revision": "oldid 2260169",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9084"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ede2d7fe7aaa389fc042ec1a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ede2d7fe7aaa389fc042ec1a/text_witness",
+      "excerpt_sha256": "198f91bf73cae7f765a096f93f7dc6c7159101118c7e0cd1a7449f9c66a8e369"
+    }
+  ]
+}

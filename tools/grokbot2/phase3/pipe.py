@@ -344,7 +344,7 @@ def score_sentence(sent, lang):
         sc -= 1
     if re.search(r"\b(prit|prirent|dit|dirent|fit|firent|alla|allèrent|vint|vinrent|sortit|objecta|fréquenta|fréquentait|s’écria|s'écria)\b", low):
         sc -= 3
-    if any(x in low for x in ("avec plaisir", "fait plaisir", "par plaisir", "quel plaisir")):
+    if any(x in low for x in ("avec plaisir", "fait plaisir", "par plaisir", "quel plaisir", "par bonheur", "heureusement")):
         sc -= 3
     caps = 0
     for w in sent.split()[1:]:
@@ -506,6 +506,17 @@ def prepare(lot, target):
                 fails += 1
                 continue
             if url in seen_urls:
+                continue
+            if prefix_used.endswith("/") and "/" not in canon:
+                scanned_empty.append(norm_title(canon))
+                continue
+            root_name = work["work"].lower().replace("’", "'").replace("'", "")
+            canon_n = norm_title(canon).lower().replace("’", "'").replace("'", "")
+            if not canon_n.startswith(root_name[:24].rstrip()):
+                scanned_empty.append(norm_title(canon))
+                continue
+            if re.search(r"auteurs contemporains|source principale|origine de|écriture de", canon, re.I):
+                scanned_empty.append(norm_title(canon))
                 continue
             if work["author_must"].lower() not in (content or "").lower():
                 scanned_empty.append(norm_title(t))

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-le-20rouge-20et-20le-20noir-chapit-09a99a",
+    "url": "https://fr.wikisource.org/w/index.php?title=Le%20Rouge%20et%20le%20Noir/Chapitre%20LVIII&oldid=2260812",
+    "title": "Stendhal, Le Rouge et le Noir — Le Rouge et le Noir/Chapitre LVIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T02:21:08Z",
+    "revision": "oldid 2260812",
+    "rights": "Stendhal : auteur mort en 1842, domaine public dans l’UE au 7 novembre 2026. Transcription Wikisource à révision figée. Fac-similé non contrôlé. L’hébergement Wikisource n’est pas un avis juridique.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9084"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e67c9b0006094a6dce0c3ab0",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e67c9b0006094a6dce0c3ab0/text_witness",
+      "excerpt_sha256": "b0197616df7f48abc4b91b920850757a7d0bd972147b8b8b8dc537e6688d4df5"
+    }
+  ]
+}
