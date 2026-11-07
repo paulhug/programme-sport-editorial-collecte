@@ -754,6 +754,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Lot 9089 : Bierce, The Devil’s Dictionary, 26 fiches A, SHA `8f82952ee4dc51075436daa7701f064426f73440`. Réutiliser les sources du lot 9033 sans les réécrire ; respecter le budget déjà entamé. Ne pas reprendre l’entrée « AFRICAN ».
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
+- Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` (3 doublons officiels écartés) ; Épictète I–III (Long) 16+15+16, SHA `d4d3559`, `43f57a4`, `2050cee`. Témoins anglais, originaux zh/grc/en. Ne pas utiliser Farquharson 1944. *Die Räuber* : le nom de Schiller n’est pas sur les actes. *Le Cid* Ginn : vers par acte. Prochain lot 9102.
 {MARK_E}
 """
     text = HANDOFF.read_text(encoding="utf-8")
