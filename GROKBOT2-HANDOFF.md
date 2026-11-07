@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9118**
-- SHA de ce lot : `3ff819fdde1272f03ef7018cb3cb283e07b851d3`
-- Parent avant le lot : `036c62bd995827a63ecd9a4ace3ed0208113b9d2`
-- Phrases prêtes dans le fichier d'entrée : 12 ; langues : it ; mots témoins : 130
-- Œuvres du lot : I promessi sposi
-- Prochain lot : **9119**
+- Dernier lot publié : **9119**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `79539facf1367be758585831c9c1feb64b6d145d`
+- Phrases prêtes dans le fichier d'entrée : 12 ; langues : ru ; mots témoins : 115
+- Œuvres du lot : Преступление и наказание
+- Prochain lot : **9120**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9108–9113 : Austen 12 `34ebd7d` ; Manzoni 14 `657ba4e` ; Jane Eyre 15 `6578533` ; Moby-Dick 13 `bbfac8a` puis 12 `8dbe925` ; Plutarque Clough 12 `fa00e03`. Reste : chapitres Austen, Eyre, Melville, vies de Plutarque, Promessi sposi, Fortunata. Gargantua : notes modernes mêlées au texte. Prochain lot 9114.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

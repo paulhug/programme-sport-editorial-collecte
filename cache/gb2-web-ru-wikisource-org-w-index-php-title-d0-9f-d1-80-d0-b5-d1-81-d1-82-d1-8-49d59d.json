@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-9f-d1-80-d0-b5-d1-81-d1-82-d1-8-49d59d",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D1%81%D1%82%D1%83%D0%BF%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B8%20%D0%BD%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D0%BD%D0%B8%D0%B5%20%28%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%B8%D0%B9%29/%D0%A7%D0%B0%D1%81%D1%82%D1%8C%20I/%D0%93%D0%BB%D0%B0%D0%B2%D0%B0%20II&oldid=5633386",
+    "title": "Dostoïevski, Crime et châtiment — Часть I/Глава II",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:20:00Z",
+    "revision": "oldid 5633386",
+    "rights": "Fiodor Dostoïevski, mort en 1881 : domaine public. Russe lu sur ru.wikisource, oldid figé. Le nom de l’auteur est dans le titre de la page, pas répété dans le corps du chapitre. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9119"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0a7532e1fef365d0b2848db9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0a7532e1fef365d0b2848db9/text_witness",
+      "excerpt_sha256": "269e85ce82105ceaff2e563f51ef0b3084f2c91bd9f592a56be329d6d25dfb17"
+    }
+  ]
+}

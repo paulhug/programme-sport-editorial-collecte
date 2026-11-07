@@ -1,5 +1,5 @@
 {
- "next_lot": 9119,
+ "next_lot": 9120,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9118",
+  "lot": "9119",
   "ready": 12,
-  "sha": "3ff819fdde1272f03ef7018cb3cb283e07b851d3",
-  "parent": "036c62bd995827a63ecd9a4ace3ed0208113b9d2",
+  "sha": null,
+  "parent": "79539facf1367be758585831c9c1feb64b6d145d",
   "works": [
-   "I promessi sposi"
+   "Преступление и наказание"
   ],
   "langs": [
-   "it"
+   "ru"
   ],
-  "words": 130
+  "words": 115
  },
  "leads": [
   "fr:L’Éducation sentimentale",
