@@ -755,7 +755,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
-- Session 9130–9137 : Misérables II 12 `3316fbe` ; Dickens restants 12 `465428d` ; Treasure Island restants 14 `f3310bf` ; Misérables III 14 `255008b` ; IV 14 `5464877` ; V barricade 14 `d9fc038` ; V égout 14 `a82ee1b` ; III suite 14 `abee54d`. Anna s’arrête aux parties I-II. Candide Beuchot presque épuisé en phrases courtes. Prochain lot 9138.
+- Session 9138–9145, hors Hugo : Allais, Jerome (bateau et Idle Thoughts), Twain Innocents Abroad, Tagore Gitanjali, Lincoln. Rubaiyat non découpé par quatrain. Pierre Dac encore sous droit (mort en 1975). Prochain lot 9146.
 {MARK_E}
 """
     text = HANDOFF.read_text(encoding="utf-8")

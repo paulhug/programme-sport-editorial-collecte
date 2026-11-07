@@ -1,5 +1,5 @@
 {
- "next_lot": 9145,
+ "next_lot": 9146,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9144",
+  "lot": "9145",
   "ready": 14,
-  "sha": "0883d9d0d459daf4393a8f61845b3f061fab2a74",
-  "parent": "7ee399d61f076cb4f49b073561832bd42940d0e1",
+  "sha": null,
+  "parent": "65b512bbd03cd3e8ff64c77ea9ffab8a45933058",
   "works": [
-   "À se tordre"
+   "Gitanjali"
   ],
   "langs": [
-   "fr"
+   "en"
   ],
-  "words": 173
+  "words": 177
  },
  "leads": [
   "fr:L’Éducation sentimentale",

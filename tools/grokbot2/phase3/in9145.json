@@ -1,0 +1,777 @@
+{
+ "lot": "9145",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-28-oldid-4671264-90c9d8",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/28&oldid=4671264",
+   "title": "Tagore, Gitanjali — 28",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4671264",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-30-oldid-4671271-e0aaca",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/30&oldid=4671271",
+   "title": "Tagore, Gitanjali — 30",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4671271",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-32-oldid-4671279-1d352c",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/32&oldid=4671279",
+   "title": "Tagore, Gitanjali — 32",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4671279",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-34-oldid-4671288-26311e",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/34&oldid=4671288",
+   "title": "Tagore, Gitanjali — 34",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4671288",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-36-oldid-4671296-b96ab1",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/36&oldid=4671296",
+   "title": "Tagore, Gitanjali — 36",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4671296",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-38-oldid-4671302-3a59dc",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/38&oldid=4671302",
+   "title": "Tagore, Gitanjali — 38",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4671302",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-39-oldid-16167428-3c2d46",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/39&oldid=16167428",
+   "title": "Tagore, Gitanjali — 39",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 16167428",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-41-oldid-4671312-2c4bdc",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/41&oldid=4671312",
+   "title": "Tagore, Gitanjali — 41",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4671312",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-46-oldid-4672634-fa50a8",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/46&oldid=4672634",
+   "title": "Tagore, Gitanjali — 46",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4672634",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-50-oldid-4672651-d86434",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/50&oldid=4672651",
+   "title": "Tagore, Gitanjali — 50",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4672651",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-51-oldid-4672733-29abad",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/51&oldid=4672733",
+   "title": "Tagore, Gitanjali — 51",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4672733",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-52-oldid-4672734-861899",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/52&oldid=4672734",
+   "title": "Tagore, Gitanjali — 52",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4672734",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-54-oldid-4672737-499585",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/54&oldid=4672737",
+   "title": "Tagore, Gitanjali — 54",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4672737",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-55-oldid-4672741-c6d5be",
+   "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/55&oldid=4672741",
+   "title": "Tagore, Gitanjali — 55",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:55:00Z",
+   "revision": "oldid 4672741",
+   "rights": "Rabindranath Tagore, mort en 1941 : domaine public. Anglais de Tagore lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9145"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-28-oldid-4671264-90c9d8",
+   "locator": "Gitanjali 28 | Freedom is all I want, but to hope f",
+   "text_witness": "Freedom is all I want, but to hope for it I feel ashamed.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "La liberté est tout ce que je veux, mais j’ai honte de l’espérer.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 28. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 28, en.wikisource oldid 4671264.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-30-oldid-4671271-e0aaca",
+   "locator": "Gitanjali 30 | But who is this that follows me in t",
+   "text_witness": "But who is this that follows me in the silent dark?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Mais qui est celui qui me suit dans le noir silencieux ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 30. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 30, en.wikisource oldid 4671271.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-32-oldid-4671279-1d352c",
+   "locator": "Gitanjali 32 | But day passes by after day and thou",
+   "text_witness": "But day passes by after day and thou art not seen.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Mais les jours passent, et l’on ne te voit pas.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 32. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 32, en.wikisource oldid 4671279.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-34-oldid-4671288-26311e",
+   "locator": "Gitanjali 34 | Let only that little be left of me w",
+   "text_witness": "Let only that little be left of me whereby I may never hide thee.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Qu’il ne me reste que ce peu par lequel je ne puisse jamais te cacher.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 34. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 34, en.wikisource oldid 4671288.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-36-oldid-4671296-b96ab1",
+   "locator": "Gitanjali 36 | Give me the strength to raise my min",
+   "text_witness": "Give me the strength to raise my mind high above daily trifles.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Donne-moi la force d’élever mon esprit bien au-dessus des riens du jour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 36. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 36, en.wikisource oldid 4671296.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-38-oldid-4671302-3a59dc",
+   "locator": "Gitanjali 38 | All desires that distract me, day an",
+   "text_witness": "All desires that distract me, day and night, are false and empty to the core.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Tous les désirs qui me distraient, jour et nuit, sont faux et vides jusqu’au cœur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 38. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 38, en.wikisource oldid 4671302.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-39-oldid-16167428-3c2d46",
+   "locator": "Gitanjali 39 | When grace is lost from life, come w",
+   "text_witness": "When grace is lost from life, come with a burst of song.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Quand la grâce se retire de la vie, viens avec un éclat de chant.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 39. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 39, en.wikisource oldid 16167428.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-41-oldid-4671312-2c4bdc",
+   "locator": "Gitanjali 41 | Ah, I hug this pride in the secret o",
+   "text_witness": "Ah, I hug this pride in the secret of my heart.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Ah, je serre cette fierté dans le secret de mon cœur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 41. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 41, en.wikisource oldid 4671312.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-46-oldid-4672634-fa50a8",
+   "locator": "Gitanjali 46 | Thy sun and stars can never keep the",
+   "text_witness": "Thy sun and stars can never keep thee hidden from me for aye.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Ton soleil et tes étoiles ne pourront jamais te cacher de moi pour toujours.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 46. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 46, en.wikisource oldid 4672634.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-50-oldid-4672651-d86434",
+   "locator": "Gitanjali 50 | I felt that the luck of my life had ",
+   "text_witness": "I felt that the luck of my life had come at last.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "J’ai senti que la chance de ma vie était enfin venue.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 50. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 50, en.wikisource oldid 4672651.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-51-oldid-4672733-29abad",
+   "locator": "Gitanjali 51 | Bring out thy tattered piece of mat ",
+   "text_witness": "Bring out thy tattered piece of mat and spread it in the courtyard.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Sors ton bout de natte déchirée et étends-la dans la cour.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 51. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 51, en.wikisource oldid 4672733.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-52-oldid-4672734-861899",
+   "locator": "Gitanjali 52 | I sit and muse in wonder, what gift ",
+   "text_witness": "I sit and muse in wonder, what gift is this of thine.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je suis assis et je m’étonne : quel don est celui-ci, de toi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 52. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 52, en.wikisource oldid 4672734.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-54-oldid-4672737-499585",
+   "locator": "Gitanjali 54 | Indeed, what had I done for thee to ",
+   "text_witness": "Indeed, what had I done for thee to keep me in remembrance?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "En vérité, qu’avais-je fait pour toi, pour que tu me gardes en mémoire ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 54. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 54, en.wikisource oldid 4672737.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-55-oldid-4672741-c6d5be",
+   "locator": "Gitanjali 55 | Has not the word come to you that th",
+   "text_witness": "Has not the word come to you that the flower is reigning in splendour among thorns?",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Le mot ne t’est-il pas venu que la fleur règne en splendeur parmi les épines ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Rabindranath Tagore",
+   "character": null,
+   "work": {
+    "title": "Gitanjali",
+    "year": null,
+    "medium": "poèmes en prose"
+   },
+   "context_fr": "Poème 55. Anglais de Tagore.",
+   "reference": "Rabindranath Tagore, Gitanjali, poème 55, en.wikisource oldid 4672741.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais de Tagore sur Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Rabindranath Tagore » : le nom est sur la page ouverte.",
+    "L’anglais est de Tagore. Le bengali n’est pas sur cette page.",
+    "Année non lue poème par poème : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "INDE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
