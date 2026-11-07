@@ -1,0 +1,749 @@
+{
+ "lot": "9129",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-5edbfc",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%204/01&oldid=7060394",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 4/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 7060394",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-5ff9b5",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%204/02&oldid=7060401",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 4/02",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 7060401",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-5d9b7c",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%204/03&oldid=7060428",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 4/03",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 7060428",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-47f286",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/01&oldid=9370858",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9370858",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-4967f8",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/03&oldid=9370855",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/03",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9370855",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-ac6dab",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/04&oldid=9370853",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/04",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9370853",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-8cb858",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/05&oldid=9369614",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/05",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9369614",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-dd7e9d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/06&oldid=10099347",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/06",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 10099347",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-7a6fbc",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/07&oldid=9370862",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/07",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9370862",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-2bd555",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/08&oldid=9370863",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/08",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9370863",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-9a5394",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/09&oldid=9370864",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/09",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9370864",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-50246d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/10&oldid=9370865",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/10",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9370865",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-374264",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/11&oldid=9370866",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/11",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9370866",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-ca17ff",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%205/13&oldid=9370869",
+   "title": "Hugo, Les Misérables — Tome 1/Livre 5/13",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T08:10:00Z",
+   "revision": "oldid 9370869",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9129"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-5edbfc",
+   "locator": "Les Misérables, Tome 1/Livre 4/01 | C’est le bon Dieu qui m’a fait passer de",
+   "text_witness": "C’est le bon Dieu qui m’a fait passer devant votre auberge.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 4/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 4/01, fr.wikisource oldid 7060394.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-5ff9b5",
+   "locator": "Les Misérables, Tome 1/Livre 4/02 | L’ombre qu’ils ont dans le regard les dé",
+   "text_witness": "L’ombre qu’ils ont dans le regard les dénonce.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 4/02.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 4/02, fr.wikisource oldid 7060401.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-5d9b7c",
+   "locator": "Les Misérables, Tome 1/Livre 4/03 | L’injustice l’avait faite hargneuse et l",
+   "text_witness": "L’injustice l’avait faite hargneuse et la misère l’avait rendue laide.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 4/03.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 4/03, fr.wikisource oldid 7060428.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-47f286",
+   "locator": "Les Misérables, Tome 1/Livre 5/01 | De son origine, on ne savait rien ; de s",
+   "text_witness": "De son origine, on ne savait rien ; de ses commencements, peu de chose.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/01, fr.wikisource oldid 9370858.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-4967f8",
+   "locator": "Les Misérables, Tome 1/Livre 5/03 | Le pauvre homme se récriait : quelque ma",
+   "text_witness": "Le pauvre homme se récriait : quelque malfaiteur est venu!",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/03.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/03, fr.wikisource oldid 9370855.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-ac6dab",
+   "locator": "Les Misérables, Tome 1/Livre 5/04 | Le cœur, cette céleste fleur obscure, en",
+   "text_witness": "Le cœur, cette céleste fleur obscure, entre dans un épanouissement mystérieux.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/04.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/04, fr.wikisource oldid 9370853.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-8cb858",
+   "locator": "Les Misérables, Tome 1/Livre 5/05 | Il semblait qu’il eût pour âme le livre ",
+   "text_witness": "Il semblait qu’il eût pour âme le livre de la loi naturelle.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/05.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/05, fr.wikisource oldid 9369614.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-dd7e9d",
+   "locator": "Les Misérables, Tome 1/Livre 5/06 | Le vieillard lui baisait les genoux et l",
+   "text_witness": "Le vieillard lui baisait les genoux et l’appelait le bon Dieu.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/06.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/06, fr.wikisource oldid 10099347.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-7a6fbc",
+   "locator": "Les Misérables, Tome 1/Livre 5/07 | La charrette était brisée et le cheval é",
+   "text_witness": "La charrette était brisée et le cheval était mort.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/07.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/07, fr.wikisource oldid 9370862.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-2bd555",
+   "locator": "Les Misérables, Tome 1/Livre 5/08 | C’étaient les moments où elle songeait à",
+   "text_witness": "C’étaient les moments où elle songeait à son enfant, peut-être aussi à l’homme qu’elle avait aimé.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/08.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/08, fr.wikisource oldid 9370863.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-9a5394",
+   "locator": "Les Misérables, Tome 1/Livre 5/09 | Derrière vivre de peu, il y a vivre de r",
+   "text_witness": "Derrière vivre de peu, il y a vivre de rien.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/09.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/09, fr.wikisource oldid 9370864.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-50246d",
+   "locator": "Les Misérables, Tome 1/Livre 5/10 | L’hiver change en pierre l’eau du ciel e",
+   "text_witness": "L’hiver change en pierre l’eau du ciel et le cœur de l’homme.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/10.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/10, fr.wikisource oldid 9370865.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-374264",
+   "locator": "Les Misérables, Tome 1/Livre 5/11 | Elle est résignée de cette résignation q",
+   "text_witness": "Elle est résignée de cette résignation qui ressemble à l’indifférence comme la mort ressemble au sommeil.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/11.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/11, fr.wikisource oldid 9370866.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-ca17ff",
+   "locator": "Les Misérables, Tome 1/Livre 5/13 | Je ne savais rien de ce que vous avez di",
+   "text_witness": "Je ne savais rien de ce que vous avez dit.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 1/Livre 5/13.",
+   "reference": "Victor Hugo, Les Misérables, Tome 1/Livre 5/13, fr.wikisource oldid 9370869.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "REFLECTIVE"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
