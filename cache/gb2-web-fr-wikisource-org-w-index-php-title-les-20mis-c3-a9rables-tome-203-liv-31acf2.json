@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-31acf2",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%205/02&oldid=7217596",
+    "title": "Hugo, Les Misérables — Tome 3/Livre 5/02",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:30:00Z",
+    "revision": "oldid 7217596",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9137"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-abfd8df7b9e8534b80f7bd2b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-abfd8df7b9e8534b80f7bd2b/text_witness",
+      "excerpt_sha256": "378e72d3d72dc548b87b1674a8d2c358061a0e01c82e76542f48c293e789154c"
+    }
+  ]
+}

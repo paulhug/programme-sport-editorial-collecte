@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-203-liv-a8868d",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%203/Livre%202/08&oldid=7217455",
+    "title": "Hugo, Les Misérables — Tome 3/Livre 2/08",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:30:00Z",
+    "revision": "oldid 7217455",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9137"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6075667d12afed79fa714651",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6075667d12afed79fa714651/text_witness",
+      "excerpt_sha256": "e238a9b5e0b65a954dcb215a501441baef7a3e69768a2e1649c16e0340192995"
+    }
+  ]
+}
