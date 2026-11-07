@@ -1,0 +1,899 @@
+{
+ "lot": "9098",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20importance-20of-20being-20ea-4c0a4b",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Importance%20of%20Being%20Earnest/Act%20I&oldid=9685868",
+   "title": "Oscar Wilde, The Importance of Being Earnest — Act I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 9685868",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20importance-20of-20being-20ea-bb105f",
+   "url": "https://en.wikisource.org/w/index.php?title=The%20Importance%20of%20Being%20Earnest/Act%20II&oldid=5757269",
+   "title": "Oscar Wilde, The Importance of Being Earnest — Act II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 5757269",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-0c9dc3",
+   "url": "https://en.wikisource.org/w/index.php?title=Lady%20Windermere%27s%20Fan/Act%20I&oldid=10841096",
+   "title": "Oscar Wilde, Lady Windermere's Fan — Act I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 10841096",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-abe665",
+   "url": "https://en.wikisource.org/w/index.php?title=Lady%20Windermere%27s%20Fan/Act%20III&oldid=10781092",
+   "title": "Oscar Wilde, Lady Windermere's Fan — Act III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 10781092",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20iii-old-f8681a",
+   "url": "https://en.wikisource.org/w/index.php?title=An%20Ideal%20Husband/Act%20III&oldid=3794848",
+   "title": "Oscar Wilde, An Ideal Husband — Act III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 3794848",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20ii-oldi-ae8979",
+   "url": "https://en.wikisource.org/w/index.php?title=An%20Ideal%20Husband/Act%20II&oldid=3794851",
+   "title": "Oscar Wilde, An Ideal Husband — Act II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 3794851",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20woman-20of-20no-20importance-a-1f30ae",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Woman%20of%20No%20Importance/Act%202&oldid=7231378",
+   "title": "Oscar Wilde, A Woman of No Importance — Act 2",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 7231378",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20woman-20of-20no-20importance-a-a0e1ac",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Woman%20of%20No%20Importance/Act%203&oldid=7231377",
+   "title": "Oscar Wilde, A Woman of No Importance — Act 3",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 7231377",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20i-oldid-c8d667",
+   "url": "https://en.wikisource.org/w/index.php?title=An%20Ideal%20Husband/Act%20I&oldid=3794854",
+   "title": "Oscar Wilde, An Ideal Husband — Act I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 3794854",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-475b6d",
+   "url": "https://en.wikisource.org/w/index.php?title=Lady%20Windermere%27s%20Fan/Act%20IV&oldid=10781093",
+   "title": "Oscar Wilde, Lady Windermere's Fan — Act IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 10781093",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20woman-20of-20no-20importance-a-0766e8",
+   "url": "https://en.wikisource.org/w/index.php?title=A%20Woman%20of%20No%20Importance/Act%201&oldid=7231380",
+   "title": "Oscar Wilde, A Woman of No Importance — Act 1",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 7231380",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-5a851d",
+   "url": "https://en.wikisource.org/w/index.php?title=Lady%20Windermere%27s%20Fan/Act%20II&oldid=10781090",
+   "title": "Oscar Wilde, Lady Windermere's Fan — Act II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T03:20:00Z",
+   "revision": "oldid 10781090",
+   "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20importance-20of-20being-20ea-4c0a4b",
+   "locator": "The Importance of Being Earnest, Act I, Algernon | The truth is rarely pure and never simpl",
+   "text_witness": "The truth is rarely pure and never simple.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "La vérité est rarement pure, et jamais simple.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Algernon",
+   "work": {
+    "title": "The Importance of Being Earnest",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act I. Réplique de Algernon, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, The Importance of Being Earnest, Act I, Algernon, en.wikisource oldid 9685868.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Algernon » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20importance-20of-20being-20ea-4c0a4b",
+   "locator": "The Importance of Being Earnest, Act I, Algernon | All women become like their mothers. Tha",
+   "text_witness": "All women become like their mothers. That is their tragedy.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Toutes les femmes finissent par ressembler à leur mère. C’est leur tragédie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Algernon",
+   "work": {
+    "title": "The Importance of Being Earnest",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act I. Réplique de Algernon, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, The Importance of Being Earnest, Act I, Algernon, en.wikisource oldid 9685868.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Algernon » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20importance-20of-20being-20ea-bb105f",
+   "locator": "The Importance of Being Earnest, Act II, Gwendolen | I never travel without my diary.",
+   "text_witness": "I never travel without my diary.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je ne voyage jamais sans mon journal.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Gwendolen",
+   "work": {
+    "title": "The Importance of Being Earnest",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act II. Réplique de Gwendolen, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, The Importance of Being Earnest, Act II, Gwendolen, en.wikisource oldid 5757269.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Gwendolen » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-the-20importance-20of-20being-20ea-bb105f",
+   "locator": "The Importance of Being Earnest, Act II, Gwendolen | One should always have something sensati",
+   "text_witness": "One should always have something sensational to read in the train.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Il faut toujours avoir quelque chose de sensationnel à lire dans le train.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Gwendolen",
+   "work": {
+    "title": "The Importance of Being Earnest",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act II. Réplique de Gwendolen, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, The Importance of Being Earnest, Act II, Gwendolen, en.wikisource oldid 5757269.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Gwendolen » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-0c9dc3",
+   "locator": "Lady Windermere's Fan, Act I, Lord Darlington | I can resist everything except temptatio",
+   "text_witness": "I can resist everything except temptation.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Je peux résister à tout, sauf à la tentation.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lord Darlington",
+   "work": {
+    "title": "Lady Windermere's Fan",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act I. Réplique de Lord Darlington, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, Lady Windermere's Fan, Act I, Lord Darlington, en.wikisource oldid 10841096.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lord Darlington » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-0c9dc3",
+   "locator": "Lady Windermere's Fan, Act I, Lord Darlington | It is absurd to divide people into good ",
+   "text_witness": "It is absurd to divide people into good and bad.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Il est absurde de partager les gens en bons et en méchants.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lord Darlington",
+   "work": {
+    "title": "Lady Windermere's Fan",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act I. Réplique de Lord Darlington, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, Lady Windermere's Fan, Act I, Lord Darlington, en.wikisource oldid 10841096.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lord Darlington » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-0c9dc3",
+   "locator": "Lady Windermere's Fan, Act I, Lord Darlington | People are either charming or tedious.",
+   "text_witness": "People are either charming or tedious.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Les gens sont charmants, ou bien ils sont ennuyeux.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lord Darlington",
+   "work": {
+    "title": "Lady Windermere's Fan",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act I. Réplique de Lord Darlington, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, Lady Windermere's Fan, Act I, Lord Darlington, en.wikisource oldid 10841096.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lord Darlington » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-abe665",
+   "locator": "Lady Windermere's Fan, Act III, Lord Darlington | No, we are all in the gutter, but some o",
+   "text_witness": "No, we are all in the gutter, but some of us are looking at the stars.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Non : nous sommes tous dans le ruisseau, mais quelques-uns regardent les étoiles.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lord Darlington",
+   "work": {
+    "title": "Lady Windermere's Fan",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act III. Réplique de Lord Darlington, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, Lady Windermere's Fan, Act III, Lord Darlington, en.wikisource oldid 10781092.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lord Darlington » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20iii-old-f8681a",
+   "locator": "An Ideal Husband, Act III, Lord Goring | To love oneself is the beginning of a li",
+   "text_witness": "To love oneself is the beginning of a lifelong romance, Phipps.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "S’aimer soi-même, c’est le commencement d’une idylle qui dure toute la vie, Phipps.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lord Goring",
+   "work": {
+    "title": "An Ideal Husband",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act III. Réplique de Lord Goring, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, An Ideal Husband, Act III, Lord Goring, en.wikisource oldid 3794848.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lord Goring » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20ii-oldi-ae8979",
+   "locator": "An Ideal Husband, Act II, Lady Markby | Nothing is so dangerous as being too mod",
+   "text_witness": "Nothing is so dangerous as being too modern.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Rien n’est si dangereux que d’être trop moderne.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lady Markby",
+   "work": {
+    "title": "An Ideal Husband",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act II. Réplique de Lady Markby, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, An Ideal Husband, Act II, Lady Markby, en.wikisource oldid 3794851.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lady Markby » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20ii-oldi-ae8979",
+   "locator": "An Ideal Husband, Act II, Mrs. Cheveley | The higher education of men is what I sh",
+   "text_witness": "The higher education of men is what I should like to see.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Ce que je voudrais voir, c’est l’instruction supérieure des hommes.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Mrs. Cheveley",
+   "work": {
+    "title": "An Ideal Husband",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act II. Réplique de Mrs. Cheveley, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, An Ideal Husband, Act II, Mrs. Cheveley, en.wikisource oldid 3794851.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Mrs. Cheveley » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20woman-20of-20no-20importance-a-1f30ae",
+   "locator": "A Woman of No Importance, Act 2, Mrs. Allonby | Men always want to be a woman's first lo",
+   "text_witness": "Men always want to be a woman's first love.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Les hommes veulent toujours être le premier amour d’une femme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Mrs. Allonby",
+   "work": {
+    "title": "A Woman of No Importance",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act 2. Réplique de Mrs. Allonby, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, A Woman of No Importance, Act 2, Mrs. Allonby, en.wikisource oldid 7231378.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Mrs. Allonby » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20woman-20of-20no-20importance-a-a0e1ac",
+   "locator": "A Woman of No Importance, Act 3, Lord Illingworth | But the happiness of a married man, my d",
+   "text_witness": "But the happiness of a married man, my dear Gerald, depends on the people he has not married.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Mais le bonheur d’un homme marié, mon cher Gerald, dépend des gens qu’il n’a pas épousés.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lord Illingworth",
+   "work": {
+    "title": "A Woman of No Importance",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act 3. Réplique de Lord Illingworth, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, A Woman of No Importance, Act 3, Lord Illingworth, en.wikisource oldid 7231377.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lord Illingworth » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20i-oldid-c8d667",
+   "locator": "An Ideal Husband, Act I, Sir Robert Chiltern | Besides, Gertrude, public and private li",
+   "text_witness": "Besides, Gertrude, public and private life are different things.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "D’ailleurs, Gertrude, la vie publique et la vie privée sont deux choses distinctes.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Sir Robert Chiltern",
+   "work": {
+    "title": "An Ideal Husband",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act I. Réplique de Sir Robert Chiltern, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, An Ideal Husband, Act I, Sir Robert Chiltern, en.wikisource oldid 3794854.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Sir Robert Chiltern » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-475b6d",
+   "locator": "Lady Windermere's Fan, Act IV, Lady Windermere | If I lost my ideals, I should lose every",
+   "text_witness": "If I lost my ideals, I should lose everything.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Si je perdais mes idéaux, je perdrais tout.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lady Windermere",
+   "work": {
+    "title": "Lady Windermere's Fan",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act IV. Réplique de Lady Windermere, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, Lady Windermere's Fan, Act IV, Lady Windermere, en.wikisource oldid 10781093.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lady Windermere » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-a-20woman-20of-20no-20importance-a-0766e8",
+   "locator": "A Woman of No Importance, Act 1, Lady Caroline | Women are always on the side of morality",
+   "text_witness": "Women are always on the side of morality, public and private.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Les femmes sont toujours du côté de la morale, publique et privée.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lady Caroline",
+   "work": {
+    "title": "A Woman of No Importance",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act 1. Réplique de Lady Caroline, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, A Woman of No Importance, Act 1, Lady Caroline, en.wikisource oldid 7231380.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lady Caroline » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-5a851d",
+   "locator": "Lady Windermere's Fan, Act II, Lady Windermere | London is full of women who trust their ",
+   "text_witness": "London is full of women who trust their husbands.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Londres est plein de femmes qui font confiance à leur mari.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Oscar Wilde",
+   "character": "Lady Windermere",
+   "work": {
+    "title": "Lady Windermere's Fan",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Act II. Réplique de Lady Windermere, le nom est sur la page juste avant la phrase.",
+   "reference": "Oscar Wilde, Lady Windermere's Fan, Act II, Lady Windermere, en.wikisource oldid 10781090.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : texte anglais Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Lady Windermere » : le nom précède la réplique sur la page ouverte.",
+    "Année non lue sur la page : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "ANGLETERRE",
+    "HUMOUR"
+   ],
+   "tones": [
+    "WITTY",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

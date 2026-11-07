@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20woman-20of-20no-20importance-a-a0e1ac",
+    "url": "https://en.wikisource.org/w/index.php?title=A%20Woman%20of%20No%20Importance/Act%203&oldid=7231377",
+    "title": "Oscar Wilde, A Woman of No Importance — Act 3",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:20:00Z",
+    "revision": "oldid 7231377",
+    "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-67ec4cebc543c2ea81393012",
+      "excerpt_pointer": "data/candidates.jsonl#w2-67ec4cebc543c2ea81393012/text_witness",
+      "excerpt_sha256": "3145611104be65cbcfc12947f8ac3a00a9cd6ecd44b8cbfd1f7a8da1a7c78880"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20i-oldid-c8d667",
+    "url": "https://en.wikisource.org/w/index.php?title=An%20Ideal%20Husband/Act%20I&oldid=3794854",
+    "title": "Oscar Wilde, An Ideal Husband — Act I",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:20:00Z",
+    "revision": "oldid 3794854",
+    "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8828b68cfbbd845694d015f6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8828b68cfbbd845694d015f6/text_witness",
+      "excerpt_sha256": "981771f858a982f82137de5b58065384b7050987a64d1fba93ef342db5d63018"
+    }
+  ]
+}

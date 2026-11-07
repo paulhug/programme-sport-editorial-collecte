@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-a-20woman-20of-20no-20importance-a-1f30ae",
+    "url": "https://en.wikisource.org/w/index.php?title=A%20Woman%20of%20No%20Importance/Act%202&oldid=7231378",
+    "title": "Oscar Wilde, A Woman of No Importance — Act 2",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:20:00Z",
+    "revision": "oldid 7231378",
+    "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ef37b1082db8f2e6cb9c51cc",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ef37b1082db8f2e6cb9c51cc/text_witness",
+      "excerpt_sha256": "660394110ea6be9bcb024e437d71af6a50084c2e236239d1e3b74db5de9f2b2c"
+    }
+  ]
+}

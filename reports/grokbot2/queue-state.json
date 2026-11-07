@@ -1,5 +1,5 @@
 {
- "next_lot": 9098,
+ "next_lot": 9099,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -214,17 +214,20 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9097",
+  "lot": "9098",
   "ready": 17,
-  "sha": "32f36284d247d624e83b7d360eafa2dabeecea44",
-  "parent": "5115bcd0d4a4595f79236e793443fccebbdd50ba",
+  "sha": null,
+  "parent": "410e51750b358a5e51ff102fbc372e20c48714ba",
   "works": [
-   "Meditations"
+   "The Importance of Being Earnest",
+   "Lady Windermere's Fan",
+   "An Ideal Husband",
+   "A Woman of No Importance"
   ],
   "langs": [
    "en"
   ],
-  "words": 206
+  "words": 169
  },
  "leads": [
   "fr:L’Éducation sentimentale",

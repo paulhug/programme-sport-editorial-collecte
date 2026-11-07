@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-lady-20windermere-27s-20fan-act-20-0c9dc3",
+    "url": "https://en.wikisource.org/w/index.php?title=Lady%20Windermere%27s%20Fan/Act%20I&oldid=10841096",
+    "title": "Oscar Wilde, Lady Windermere's Fan — Act I",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:20:00Z",
+    "revision": "oldid 10841096",
+    "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5b6715a0b8665df5ba85aa26",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5b6715a0b8665df5ba85aa26/text_witness",
+      "excerpt_sha256": "0422eb20cbbe5e22f66b36d00bd554999e8b0e8ea7199b70d3c3dc12921aaf94"
+    },
+    {
+      "candidate_id": "w2-8bc8065c1711f358ec3e4184",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8bc8065c1711f358ec3e4184/text_witness",
+      "excerpt_sha256": "87c7a4a4413fb7777e38db7818f532b520753d5af93b32c65f05372f6524ad5c"
+    }
+  ]
+}

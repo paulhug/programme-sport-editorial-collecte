@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-the-20importance-20of-20being-20ea-bb105f",
+    "url": "https://en.wikisource.org/w/index.php?title=The%20Importance%20of%20Being%20Earnest/Act%20II&oldid=5757269",
+    "title": "Oscar Wilde, The Importance of Being Earnest — Act II",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:20:00Z",
+    "revision": "oldid 5757269",
+    "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4bf8bb179cd089bbd488f479",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4bf8bb179cd089bbd488f479/text_witness",
+      "excerpt_sha256": "568288280b4be6f15c4764c02519c8a49165b6b2d062078414fe25a88f5a8236"
+    },
+    {
+      "candidate_id": "w2-ec980cc6794bf70e2d612856",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ec980cc6794bf70e2d612856/text_witness",
+      "excerpt_sha256": "185097ecc5f1368753893d99f4ada52e3e79286526ec6ac977c22034b3327c55"
+    }
+  ]
+}

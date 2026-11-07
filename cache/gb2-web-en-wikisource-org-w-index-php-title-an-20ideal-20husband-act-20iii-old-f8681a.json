@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20iii-old-f8681a",
+    "url": "https://en.wikisource.org/w/index.php?title=An%20Ideal%20Husband/Act%20III&oldid=3794848",
+    "title": "Oscar Wilde, An Ideal Husband — Act III",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:20:00Z",
+    "revision": "oldid 3794848",
+    "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-222fab1b0edbbad922c7221b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-222fab1b0edbbad922c7221b/text_witness",
+      "excerpt_sha256": "aed04a0721527c24270ae4da30f2ecae3701e2d7e613781c648a094901f73e7b"
+    }
+  ]
+}

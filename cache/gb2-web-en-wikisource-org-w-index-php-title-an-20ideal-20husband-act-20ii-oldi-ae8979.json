@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-an-20ideal-20husband-act-20ii-oldi-ae8979",
+    "url": "https://en.wikisource.org/w/index.php?title=An%20Ideal%20Husband/Act%20II&oldid=3794851",
+    "title": "Oscar Wilde, An Ideal Husband — Act II",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T03:20:00Z",
+    "revision": "oldid 3794851",
+    "rights": "Oscar Wilde, mort en 1900 : domaine public. Texte anglais lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9098"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fbf62940efee88d73a06dca1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fbf62940efee88d73a06dca1/text_witness",
+      "excerpt_sha256": "b388d334d05707ec4b829e6145d390069d6cbcea72319eda3c5a5969e76f197f"
+    },
+    {
+      "candidate_id": "w2-1d9c0d849f9500f1a27a812a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1d9c0d849f9500f1a27a812a/text_witness",
+      "excerpt_sha256": "69516bfc043d5f4ddce80716dea8d6ddec641213be54732d31b9207fd374b98d"
+    }
+  ]
+}
