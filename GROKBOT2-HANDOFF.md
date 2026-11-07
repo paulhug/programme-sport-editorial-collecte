@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9160**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `1cad909cad082425c8fba55b5c8438cea4eee2aa`
 - Parent avant le lot : `3eaeaaf683c8d762d5cc28d3f5ee058630789da9`
 - Phrases prêtes dans le fichier d'entrée : 14 ; langues : fr ; mots témoins : 121
 - Œuvres du lot : Courteline
@@ -256,6 +256,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9146–9153 : Aozora Akutagawa 14 `76ed919` ; Leopardi Pensieri 11 `0fd8d09` ; Courteline 14 `371ab7f` ; Bécquer 14 `e8e2a36` ; Tchekhov 10 `e20163c` ; Miller Center 12 `3977606` ; Miyazawa 10 `f6c1381` ; Sōseki suite 12 `10344fb`. Renard Journal, Kafka, Rilke, Machado : pas de découpage propre. Intertitres muets non ouverts. Prochain lot 9154.
 - Langues sans espaces : 50 caractères utiles par page, cumulés, hors ponctuation et rubi. `ingest` refuse le dépassement. L’historique n’est pas réécrit. Sept pages déjà au-dessus sont listées dans `reports/grokbot2/unspaced-char-budget.json` pour décision de Claude. Les lots 9146, 9152 et 9153 restent sous le plafond (max 36, 40 et 36). Le lot 9082 dépasse par cumul de page : 草枕 68, 人間失格 57.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
