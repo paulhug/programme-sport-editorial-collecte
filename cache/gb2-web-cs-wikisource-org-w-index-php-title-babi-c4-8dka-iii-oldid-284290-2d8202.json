@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-iii-oldid-284290-2d8202",
+    "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/III&oldid=284290",
+    "title": "Němcová, Babička — III",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:20:00Z",
+    "revision": "oldid 284290",
+    "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-2f3e960b173d4c5991401389",
+      "excerpt_pointer": "data/candidates.jsonl#w2-2f3e960b173d4c5991401389/text_witness",
+      "excerpt_sha256": "6e2da50f3e464fbb236640ba25865aa1e6021c740ab16d29d6fd72c53894567b"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
- "next_lot": 9166,
+ "next_lot": 9167,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9165",
+  "lot": "9166",
   "ready": 14,
-  "sha": "605f27cfa0445a57696bff0b79efec009fcf9317",
-  "parent": "f37bd5948dd79ef00b1f87ec0be888fdff50767b",
+  "sha": null,
+  "parent": "4398705a7ae9784f7e0f5f6127e0b22978de9e4a",
   "works": [
-   "Os Maias"
+   "Babička"
   ],
   "langs": [
-   "pt"
+   "cs"
   ],
-  "words": 167
+  "words": 156
  },
  "leads": [
   "fr:L’Éducation sentimentale",

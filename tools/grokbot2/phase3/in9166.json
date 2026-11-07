@@ -1,0 +1,749 @@
+{
+ "lot": "9166",
+ "sources": [
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-i-oldid-284292-68f0cb",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/I&oldid=284292",
+   "title": "Němcová, Babička — I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 284292",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-ii-oldid-284289-e5b903",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/II&oldid=284289",
+   "title": "Němcová, Babička — II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 284289",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-iii-oldid-284290-2d8202",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/III&oldid=284290",
+   "title": "Němcová, Babička — III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 284290",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-v-oldid-220482-ed2200",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/V&oldid=220482",
+   "title": "Němcová, Babička — V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220482",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-vi-oldid-220483-96f6a7",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/VI&oldid=220483",
+   "title": "Němcová, Babička — VI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220483",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-vii-oldid-220484-65a91a",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/VII&oldid=220484",
+   "title": "Němcová, Babička — VII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220484",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-ix-oldid-220481-0eb1c6",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/IX&oldid=220481",
+   "title": "Němcová, Babička — IX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220481",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-x-oldid-220486-7f5003",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/X&oldid=220486",
+   "title": "Němcová, Babička — X",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220486",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xii-oldid-220488-db8a24",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/XII&oldid=220488",
+   "title": "Němcová, Babička — XII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220488",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xiii-oldid-220489-5c7888",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/XIII&oldid=220489",
+   "title": "Němcová, Babička — XIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220489",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xiv-oldid-220490-00c9ab",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/XIV&oldid=220490",
+   "title": "Němcová, Babička — XIV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220490",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xv-oldid-220491-edea58",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/XV&oldid=220491",
+   "title": "Němcová, Babička — XV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220491",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xvii-oldid-220493-c7784e",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/XVII&oldid=220493",
+   "title": "Němcová, Babička — XVII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220493",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  {
+   "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xviii-oldid-220494-b6dc13",
+   "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/XVIII&oldid=220494",
+   "title": "Němcová, Babička — XVIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:20:00Z",
+   "revision": "oldid 220494",
+   "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-i-oldid-284292-68f0cb",
+   "locator": "Babička I | Babička doufala, že se č",
+   "text_witness": "Babička doufala, že se časem srozumí, a zatím si pomáhala jak mohla.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Grand-mère espérait qu’avec le temps on se comprendrait, et en attendant elle s’aidait comme elle pouvait.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre I.",
+   "reference": "Božena Němcová, Babička, I, cs.wikisource oldid 284292.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-ii-oldid-284289-e5b903",
+   "locator": "Babička II | Babičku měly všecky ty z",
+   "text_witness": "Babičku měly všecky ty zvířátka tak velmi rády, a ona je.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Tous ces petits animaux aimaient tant grand-mère, et elle les aimait.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre II.",
+   "reference": "Božena Němcová, Babička, II, cs.wikisource oldid 284289.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-iii-oldid-284290-2d8202",
+   "locator": "Babička III | Oči ale zpod visutého hu",
+   "text_witness": "Oči ale zpod visutého hustého obočí vesele se do světa dívaly.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Mais les yeux, sous le sourcil épais et tombant, regardaient le monde avec gaieté.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre III.",
+   "reference": "Božena Němcová, Babička, III, cs.wikisource oldid 284290.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-v-oldid-220482-ed2200",
+   "locator": "Babička V | Ale věřte, babičko, že m",
+   "text_witness": "Ale věřte, babičko, že mi sedí strach celý den v zádech.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Mais croyez-moi, grand-mère, la peur me reste dans le dos toute la journée.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre V.",
+   "reference": "Božena Němcová, Babička, V, cs.wikisource oldid 220482.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-vi-oldid-220483-96f6a7",
+   "locator": "Babička VI | Otec prý nemohl skonat a",
+   "text_witness": "Otec prý nemohl skonat a všickni soudili, že ona mu duši drží.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Le père, dit-on, ne pouvait pas mourir, et tous jugeaient qu’elle lui retenait l’âme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre VI.",
+   "reference": "Božena Němcová, Babička, VI, cs.wikisource oldid 220483.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-vii-oldid-220484-65a91a",
+   "locator": "Babička VII | Musí mít člověk k lidem ",
+   "text_witness": "Musí mít člověk k lidem srdce, tak ho mají také rádi.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Il faut avoir du cœur pour les gens, alors ils vous aiment aussi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre VII.",
+   "reference": "Božena Němcová, Babička, VII, cs.wikisource oldid 220484.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-ix-oldid-220481-0eb1c6",
+   "locator": "Babička IX | Babička se podívala naho",
+   "text_witness": "Babička se podívala nahoru, zaslechla v ratolestech povzdech, tichounké šepotání a típání.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Grand-mère regarda en haut, et entendit dans les branches un soupir, un tout petit chuchotement et un pépiement.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre IX.",
+   "reference": "Božena Němcová, Babička, IX, cs.wikisource oldid 220481.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-x-oldid-220486-7f5003",
+   "locator": "Babička X | Vařila jsem mu, kdo co r",
+   "text_witness": "Vařila jsem mu, kdo co radil, makovice, božcovo koření, nic platno.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Je lui ai fait des tisanes, tout ce qu’on me conseillait, des têtes de pavot, de l’anis, rien n’y fit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre X.",
+   "reference": "Božena Němcová, Babička, X, cs.wikisource oldid 220486.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xii-oldid-220488-db8a24",
+   "locator": "Babička XII | Odpoledne se všecky děvč",
+   "text_witness": "Odpoledne se všecky děvčata shromáždily ve mlýně, kdež se strojila smrt.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "L’après-midi toutes les filles se réunirent au moulin, où l’on habillait la mort.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XII.",
+   "reference": "Božena Němcová, Babička, XII, cs.wikisource oldid 220488.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xiii-oldid-220489-5c7888",
+   "locator": "Babička XIII | Ty, Jeníku, nesněz chléb",
+   "text_witness": "Ty, Jeníku, nesněz chléb před časem a pak na ostatních nemámi!",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Toi, Jeník, ne mange pas le pain avant l’heure, et puis je n’en ai pas pour les autres !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XIII.",
+   "reference": "Božena Němcová, Babička, XIII, cs.wikisource oldid 220489.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xiv-oldid-220490-00c9ab",
+   "locator": "Babička XIV | Na trávu chodívala jsem ",
+   "text_witness": "Na trávu chodívala jsem časninko z rána, když ještě všecko spalo.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "J’allais à l’herbe de très bon matin, quand tout dormait encore.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XIV.",
+   "reference": "Božena Němcová, Babička, XIV, cs.wikisource oldid 220490.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xv-oldid-220491-edea58",
+   "locator": "Babička XV | Babička vstala, po tváři",
+   "text_witness": "Babička vstala, po tváři hrnula se jí slza, také Barunka plakala.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Grand-mère se leva, une larme lui coulait sur le visage, et Barunka pleurait aussi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XV.",
+   "reference": "Božena Němcová, Babička, XV, cs.wikisource oldid 220491.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xvii-oldid-220493-c7784e",
+   "locator": "Babička XVII | Někdy bývá slovo v čas a",
+   "text_witness": "Někdy bývá slovo v čas a k místu prospěšné,“ odpověděla babička.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Parfois un mot, au bon moment et au bon endroit, est utile, répondit grand-mère.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XVII.",
+   "reference": "Božena Němcová, Babička, XVII, cs.wikisource oldid 220493.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xviii-oldid-220494-b6dc13",
+   "locator": "Babička XVIII | Babička měla též svatebn",
+   "text_witness": "Babička měla též svatební svoje šaty, na hlavě sváteční holubičku.",
+   "witness_language": "cs",
+   "original_language": "cs",
+   "witness_is_original": true,
+   "translation_fr": "Grand-mère avait aussi sa robe de noces, et sur la tête sa colombe du dimanche.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Božena Němcová",
+   "character": null,
+   "work": {
+    "title": "Babička",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XVIII.",
+   "reference": "Božena Němcová, Babička, XVIII, cs.wikisource oldid 220494.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : tchèque Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Němcová » : le nom est sur la page.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "TCHEQUIE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "TENDER"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-cs-wikisource-org-w-index-php-title-babi-c4-8dka-xvii-oldid-220493-c7784e",
+    "url": "https://cs.wikisource.org/w/index.php?title=Babi%C4%8Dka/XVII&oldid=220493",
+    "title": "Němcová, Babička — XVII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:20:00Z",
+    "revision": "oldid 220493",
+    "rights": "Božena Němcová, morte en 1862 : domaine public. Tchèque lu sur cs.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9166"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-f822a0d5d9df0acf969e861f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-f822a0d5d9df0acf969e861f/text_witness",
+      "excerpt_sha256": "7b232cf9795cd1cf33e51d775b4744e23639e534e23da199b56d71cfbbe93066"
+    }
+  ]
+}
