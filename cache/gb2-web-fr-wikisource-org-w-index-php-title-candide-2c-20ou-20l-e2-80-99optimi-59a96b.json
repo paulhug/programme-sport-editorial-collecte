@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-59a96b",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Beuchot%201829/Chapitre%2021&oldid=9081635",
+    "title": "Voltaire, Candide — chapitre 21",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:50:00Z",
+    "revision": "oldid 9081635",
+    "rights": "Voltaire, mort en 1778 : domaine public. Français de l’édition Beuchot 1829 lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9122"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-6d4a81e14320ade80349169d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-6d4a81e14320ade80349169d/text_witness",
+      "excerpt_sha256": "e2a513f869b4109224064fee65849fdd8c5a39fa4c6d8bfbbd608662f89ab4a6"
+    }
+  ]
+}

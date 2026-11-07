@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-6bfae0",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Beuchot%201829/Chapitre%205&oldid=9081270",
+    "title": "Voltaire, Candide — chapitre 5",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:50:00Z",
+    "revision": "oldid 9081270",
+    "rights": "Voltaire, mort en 1778 : domaine public. Français de l’édition Beuchot 1829 lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9122"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4921725d7353b8caf681ff1c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4921725d7353b8caf681ff1c/text_witness",
+      "excerpt_sha256": "964b3f8d9bd06d7de20f5902d09bac2ba3bca4780ec2e8e6b277b248f20d6932"
+    }
+  ]
+}

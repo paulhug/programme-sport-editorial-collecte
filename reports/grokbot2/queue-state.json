@@ -1,5 +1,5 @@
 {
- "next_lot": 9122,
+ "next_lot": 9123,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9121",
+  "lot": "9122",
   "ready": 12,
-  "sha": "081442ac5a49c7e7f455f8c1a2e4295a879a244f",
-  "parent": "ef12d753ea0c907b4deca9b54847c71ba611a1c7",
+  "sha": null,
+  "parent": "ae98034eced5e5fd21695cfe285dbbb11da04bcd",
   "works": [
-   "Преступление и наказание"
+   "Candide"
   ],
   "langs": [
-   "ru"
+   "fr"
   ],
-  "words": 114
+  "words": 145
  },
  "leads": [
   "fr:L’Éducation sentimentale",

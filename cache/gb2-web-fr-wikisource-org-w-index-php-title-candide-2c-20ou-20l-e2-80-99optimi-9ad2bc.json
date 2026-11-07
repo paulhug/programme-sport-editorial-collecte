@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-9ad2bc",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Beuchot%201829/Chapitre%2014&oldid=9081526",
+    "title": "Voltaire, Candide — chapitre 14",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:50:00Z",
+    "revision": "oldid 9081526",
+    "rights": "Voltaire, mort en 1778 : domaine public. Français de l’édition Beuchot 1829 lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9122"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4dfeaf4b938d137e0d1b2373",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4dfeaf4b938d137e0d1b2373/text_witness",
+      "excerpt_sha256": "7c9a7827aaf67873009bc4c5659b67fa2aaac4ef8c8376d33222cbe2c74490a9"
+    }
+  ]
+}

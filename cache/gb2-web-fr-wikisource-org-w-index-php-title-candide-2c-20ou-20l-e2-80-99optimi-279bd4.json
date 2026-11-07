@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-279bd4",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Beuchot%201829/Chapitre%203&oldid=13159675",
+    "title": "Voltaire, Candide — chapitre 3",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:50:00Z",
+    "revision": "oldid 13159675",
+    "rights": "Voltaire, mort en 1778 : domaine public. Français de l’édition Beuchot 1829 lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9122"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9e24f965a48352d8249cae2f",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9e24f965a48352d8249cae2f/text_witness",
+      "excerpt_sha256": "6e189aa201e4748d028e7f36f54ef39c2ea95b0911717ad661a38a3482b8d375"
+    }
+  ]
+}

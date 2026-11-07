@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-16a329",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Beuchot%201829/Chapitre%2029&oldid=9082527",
+    "title": "Voltaire, Candide — chapitre 29",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:50:00Z",
+    "revision": "oldid 9082527",
+    "rights": "Voltaire, mort en 1778 : domaine public. Français de l’édition Beuchot 1829 lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9122"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-af0e84b6dd5c1b6bff95f026",
+      "excerpt_pointer": "data/candidates.jsonl#w2-af0e84b6dd5c1b6bff95f026/text_witness",
+      "excerpt_sha256": "ae6a71e48d35a46ac28574eb8a5949bfe3e7a48d8a7c39e1c8fbb97355c9f8f5"
+    }
+  ]
+}

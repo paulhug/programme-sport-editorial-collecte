@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-7c599f",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Beuchot%201829/Chapitre%2018&oldid=9081588",
+    "title": "Voltaire, Candide — chapitre 18",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:50:00Z",
+    "revision": "oldid 9081588",
+    "rights": "Voltaire, mort en 1778 : domaine public. Français de l’édition Beuchot 1829 lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9122"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c76f46beb180e76238ad87a5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c76f46beb180e76238ad87a5/text_witness",
+      "excerpt_sha256": "a6303e18995069de94c10e18eb83338c76a164e46ef394a331ae043fd9252508"
+    }
+  ]
+}

@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9121**
-- SHA de ce lot : `081442ac5a49c7e7f455f8c1a2e4295a879a244f`
-- Parent avant le lot : `ef12d753ea0c907b4deca9b54847c71ba611a1c7`
-- Phrases prêtes dans le fichier d'entrée : 12 ; langues : ru ; mots témoins : 114
-- Œuvres du lot : Преступление и наказание
-- Prochain lot : **9122**
+- Dernier lot publié : **9122**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `ae98034eced5e5fd21695cfe285dbbb11da04bcd`
+- Phrases prêtes dans le fichier d'entrée : 12 ; langues : fr ; mots témoins : 145
+- Œuvres du lot : Candide
+- Prochain lot : **9123**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -252,11 +252,10 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Lot 9089 : Bierce, The Devil’s Dictionary, 26 fiches A, SHA `8f82952ee4dc51075436daa7701f064426f73440`. Réutiliser les sources du lot 9033 sans les réécrire ; respecter le budget déjà entamé. Ne pas reprendre l’entrée « AFRICAN ».
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
-- Session 9114–9121 : 9114 *Moby-Dick* ch. 82-135, 14, `5dfe088c9aaee4816f1094366aeac3c7388f2466` ; 9115 Galdós, *Fortunata y Jacinta*, 14, `3564b3fea343d209044baff4cdfdab2d4ef77986` ; 9116 *Jane Eyre* chapitres restants, 13, `8904ba38fcb9413f5ec69bfe4043fe002bb5f3e1` ; 9117 Austen chapitres restants, 12, `097ec0485b76c40e0f5933b3a2cc4c790cc5ca8f` ; 9118 *Promessi sposi* chapitres restants, 12, `3ff819fdde1272f03ef7018cb3cb283e07b851d3` ; 9119 Dostoïevski parties I-II, 12, `ac4957b6c3490980f1e7bd7cbd1e0b410854a93d` ; 9120 parties III-IV, 12, `7815ed59e7bdcd6abf1bc0acf4a1dac00e1ef95c` ; 9121 parties V-VI, 12, `081442ac5a49c7e7f455f8c1a2e4295a879a244f`.
-- Pour Dostoïevski, le nom est dans le titre de la page (« Достоевский »), pas dans le corps du chapitre. L’épilogue n’a pas donné de phrase courte au filtre. Aozora *Botchan* et *Die Verwandlung* : une seule page. Prochain lot **9122** : suite de *Fortunata*, vies de Plutarque encore libres, chapitres Austen après le 39, chapitres de *Moby-Dick* sautés, autres parties russes.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
-- Session 9108–9113 : Austen 12 `34ebd7d` ; Manzoni 14 `657ba4e` ; Jane Eyre 15 `6578533` ; Moby-Dick 13 `bbfac8a` puis 12 `8dbe925` ; Plutarque Clough 12 `fa00e03`. Gargantua : notes modernes mêlées au texte.
+- Session 9114–9121 : Moby 82-135 14 `5dfe088` ; Fortunata 14 `3564b3f` ; Eyre suite 13 `8904ba3` ; Austen suite 12 `097ec04` ; Promessi suite 12 `3ff819f` ; Dostoïevski I-II `ac4957b`, III-IV `7815ed5`, V-VI `081442a`, 12 chacun. Le nom est dans le titre de page, pas dans le corps. Épilogue sans phrase courte. Prochain lot 9122.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

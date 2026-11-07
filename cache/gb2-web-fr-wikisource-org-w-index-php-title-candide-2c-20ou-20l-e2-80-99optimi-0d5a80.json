@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-candide-2c-20ou-20l-e2-80-99optimi-0d5a80",
+    "url": "https://fr.wikisource.org/w/index.php?title=Candide%2C%20ou%20l%E2%80%99Optimisme/Beuchot%201829/Chapitre%2030&oldid=9082554",
+    "title": "Voltaire, Candide — chapitre 30",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T06:50:00Z",
+    "revision": "oldid 9082554",
+    "rights": "Voltaire, mort en 1778 : domaine public. Français de l’édition Beuchot 1829 lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9122"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d57cced622b7b8664cac11d9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d57cced622b7b8664cac11d9/text_witness",
+      "excerpt_sha256": "b3ac9ce3f2e39e28f770a04b5564c511e14fde3b46f93baf4460b4353602a17d"
+    }
+  ]
+}
