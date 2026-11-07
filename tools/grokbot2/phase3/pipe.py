@@ -755,7 +755,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
-- Session 9102–9107 : Épictète IV 13 `2c5f6d6` ; Cid + Encheiridion `1b1e1e0` (deux vers du Cid déjà officiels) ; Emerson First 19 `ca7027a`, Conduct 14 `3044eca`, Second 13 `004d6cb` ; Phèdre Didot 12 `efcf344`. Encheiridion = une page. Dhammapada, Tao (Legge), Proverbes/Ecclésiaste, Walden : pas de chapitres séparés. Prochain lot 9108.
+- Session 9108–9113 : Austen 12 `34ebd7d` ; Manzoni 14 `657ba4e` ; Jane Eyre 15 `6578533` ; Moby-Dick 13 `bbfac8a` puis 12 `8dbe925` ; Plutarque Clough 12 `fa00e03`. Reste : chapitres Austen, Eyre, Melville, vies de Plutarque, Promessi sposi, Fortunata. Gargantua : notes modernes mêlées au texte. Prochain lot 9114.
 {MARK_E}
 """
     text = HANDOFF.read_text(encoding="utf-8")
