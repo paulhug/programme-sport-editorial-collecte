@@ -1,5 +1,5 @@
 {
- "next_lot": 9167,
+ "next_lot": 9168,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9166",
-  "ready": 14,
-  "sha": "3dd5c05d47139683ccfd4eb4b3e77fed2045ace3",
-  "parent": "4398705a7ae9784f7e0f5f6127e0b22978de9e4a",
+  "lot": "9167",
+  "ready": 12,
+  "sha": null,
+  "parent": "deda75af5cbc784ebeac12b63d78949dcfa98587",
   "works": [
-   "Babička"
+   "Memórias Póstumas de Brás Cubas"
   ],
   "langs": [
-   "cs"
+   "pt"
   ],
-  "words": 156
+  "words": 154
  },
  "leads": [
   "fr:L’Éducation sentimentale",

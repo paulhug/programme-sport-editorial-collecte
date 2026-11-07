@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-9f4b45",
+    "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/IX&oldid=296622",
+    "title": "Machado de Assis, Memórias Póstumas — IX",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:40:00Z",
+    "revision": "oldid 296622",
+    "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-eab960d640d83ab26f714f62",
+      "excerpt_pointer": "data/candidates.jsonl#w2-eab960d640d83ab26f714f62/text_witness",
+      "excerpt_sha256": "0808ba6555d2d394d17deaf1f62cba31c2190b42733b7b9cd9a7b2460770a473"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-b02c3d",
+    "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XIII&oldid=296657",
+    "title": "Machado de Assis, Memórias Póstumas — XIII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T15:40:00Z",
+    "revision": "oldid 296657",
+    "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-10da6d5d844def9ae8bc306b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-10da6d5d844def9ae8bc306b/text_witness",
+      "excerpt_sha256": "4e62fde83c96f6e4bbeb811ab83d98057b2238bf990214178763e7bc1459ccc2"
+    }
+  ]
+}

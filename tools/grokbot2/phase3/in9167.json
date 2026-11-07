@@ -1,0 +1,643 @@
+{
+ "lot": "9167",
+ "sources": [
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-406e76",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/I&oldid=545853",
+   "title": "Machado de Assis, Memórias Póstumas — I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 545853",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-734752",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/VI&oldid=545859",
+   "title": "Machado de Assis, Memórias Póstumas — VI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 545859",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-9f4b45",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/IX&oldid=296622",
+   "title": "Machado de Assis, Memórias Póstumas — IX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 296622",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-eeca31",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/X&oldid=296623",
+   "title": "Machado de Assis, Memórias Póstumas — X",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 296623",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-5b64cf",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XII&oldid=296645",
+   "title": "Machado de Assis, Memórias Póstumas — XII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 296645",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-b02c3d",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XIII&oldid=296657",
+   "title": "Machado de Assis, Memórias Póstumas — XIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 296657",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-c47f77",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XX&oldid=545674",
+   "title": "Machado de Assis, Memórias Póstumas — XX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 545674",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-88db35",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXXI&oldid=296706",
+   "title": "Machado de Assis, Memórias Póstumas — XXXI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 296706",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-46f183",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXXII&oldid=296707",
+   "title": "Machado de Assis, Memórias Póstumas — XXXII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 296707",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-dfc776",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XLIX&oldid=296724",
+   "title": "Machado de Assis, Memórias Póstumas — XLIX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 296724",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-1aae42",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/LVII&oldid=296732",
+   "title": "Machado de Assis, Memórias Póstumas — LVII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 296732",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  },
+  {
+   "id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-00f35b",
+   "url": "https://pt.wikisource.org/w/index.php?title=Mem%C3%B3rias%20P%C3%B3stumas%20de%20Br%C3%A1s%20Cubas/XXIX&oldid=510378",
+   "title": "Machado de Assis, Memórias Póstumas — XXIX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T15:40:00Z",
+   "revision": "oldid 510378",
+   "rights": "Machado de Assis, mort en 1908 : domaine public. Portugais lu sur pt.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9167"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-406e76",
+   "locator": "Brás Cubas I | Juro-lhes que essa orche",
+   "text_witness": "Juro-lhes que essa orchestra da morte foi muito menos triste do que podia parecer.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Je vous jure que cet orchestre de la mort fut bien moins triste qu’il n’aurait pu le paraître.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre I.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, I, pt.wikisource oldid 545853.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-734752",
+   "locator": "Brás Cubas VI | Não tinha a caricia lacr",
+   "text_witness": "Não tinha a caricia lacrymosa de outro tempo; mas a voz era amiga e doce.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Elle n’avait plus la caresse larmoyante d’autrefois ; mais la voix était amie et douce.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre VI.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, VI, pt.wikisource oldid 545859.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-9f4b45",
+   "locator": "Brás Cubas IX | Nenhuma juntura apparent",
+   "text_witness": "Nenhuma juntura apparente, nada que divirta a attenção pausada do leitor; nada.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Aucune jointure apparente, rien qui divertisse l’attention posée du lecteur ; rien.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre IX.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, IX, pt.wikisource oldid 296622.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-eeca31",
+   "locator": "Brás Cubas X | Item, comecei a andar, n",
+   "text_witness": "Item, comecei a andar, não sei bem quando, mas antes do tempo.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Item, je commençai à marcher, je ne sais bien quand, mais avant l’heure.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre X.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, X, pt.wikisource oldid 296623.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-5b64cf",
+   "locator": "Brás Cubas XII | Pois esse homem tão dado",
+   "text_witness": "Pois esse homem tão dado, tão simples, além de pleitear com poetas, discreteava com duquezas!",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Eh bien cet homme si donné, si simple, outre qu’il plaidait avec des poètes, devisait avec des duchesses !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XII.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, XII, pt.wikisource oldid 296645.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-b02c3d",
+   "locator": "Brás Cubas XIII | Um de nós, o Quincas Bor",
+   "text_witness": "Um de nós, o Quincas Borba, esse então era cruel com o pobre homem.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "L’un de nous, Quincas Borba, celui-là était cruel avec le pauvre homme.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XIII.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, XIII, pt.wikisource oldid 296657.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-c47f77",
+   "locator": "Brás Cubas XX | Adeus, amores; adeus, Ma",
+   "text_witness": "Adeus, amores; adeus, Marcella; dias de delirio, joias sem preço, vida sem regimen, adeus.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Adieu, amours ; adieu, Marcela ; jours de délire, joyaux sans prix, vie sans régime, adieu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XX.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, XX, pt.wikisource oldid 545674.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-88db35",
+   "locator": "Brás Cubas XXXI | Era tempo; aí vinham já ",
+   "text_witness": "Era tempo; aí vinham já as próvidas formigas...",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Il était temps ; voilà que venaient déjà les fourmis prévoyantes…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXXI.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, XXXI, pt.wikisource oldid 296706.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-46f183",
+   "locator": "Brás Cubas XXXII | Com efeito, a simples po",
+   "text_witness": "Com efeito, a simples possibilidade de ser coxa era bastante para lhe não perguntar nada.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "En effet, la simple possibilité qu’elle fût boiteuse suffisait à ne lui rien demander.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXXII.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, XXXII, pt.wikisource oldid 296707.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-dfc776",
+   "locator": "Brás Cubas XLIX | Leitor obtuso, isso prov",
+   "text_witness": "Leitor obtuso, isso prova que nunca entraste no cérebro de um chapeleiro.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Lecteur obtus, cela prouve que tu n’es jamais entré dans le cerveau d’un chapelier.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XLIX.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, XLIX, pt.wikisource oldid 296724.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-1aae42",
+   "locator": "Brás Cubas LVII | Disse eu commigo que já ",
+   "text_witness": "Disse eu commigo que já agora seria o que Deus quisesse.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Je me dis que désormais ce serait ce que Dieu voudrait.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre LVII.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, LVII, pt.wikisource oldid 296732.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-pt-wikisource-org-w-index-php-title-mem-c3-b3rias-20p-c3-b3stumas-20de-00f35b",
+   "locator": "Brás Cubas XXIX | Meu pai torceu o nariz, ",
+   "text_witness": "Meu pai torceu o nariz, mas não disse nada; despediu-se e desceu.",
+   "witness_language": "pt",
+   "original_language": "pt",
+   "witness_is_original": true,
+   "translation_fr": "Mon père fronça le nez, mais ne dit rien ; il prit congé et descendit.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Machado de Assis",
+   "character": null,
+   "work": {
+    "title": "Memórias Póstumas de Brás Cubas",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Chapitre XXIX.",
+   "reference": "Machado de Assis, Memórias Póstumas de Brás Cubas, XXIX, pt.wikisource oldid 510378.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : portugais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Machado de Assis » : le nom est sur la page. Chapitres déjà budgétés laissés de côté.",
+    "Graphie historique conservée. Traduction française de travail Grok Bot 2, non officielle."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "BRESIL"
+   ],
+   "tones": [
+    "IRONIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}
