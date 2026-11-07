@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-760-14940-html-36a5d6",
+    "url": "https://www.aozora.gr.jp/cards/000148/files/760_14940.html",
+    "title": "夏目漱石『硝子戸の中』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:05:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8225ec9b03811d30a05357e9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8225ec9b03811d30a05357e9/text_witness",
+      "excerpt_sha256": "525d05c1e0c209f19b2ef0f20481760032255f0378e2f365abfc27daeb445337"
+    }
+  ]
+}

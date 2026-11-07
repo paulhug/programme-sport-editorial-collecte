@@ -1,5 +1,5 @@
 {
- "next_lot": 9153,
+ "next_lot": 9154,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9152",
-  "ready": 10,
-  "sha": "f6c1381f37ba344ccf8b30f2d2b5bdcec133dc41",
-  "parent": "55f5aaa7a9553f3d6f3b1365a1673db679c979b7",
+  "lot": "9153",
+  "ready": 12,
+  "sha": null,
+  "parent": "b4ab56b653f23e16154ce9d336ae0cb995f8dcd1",
   "works": [
-   "宮沢賢治"
+   "夏目漱石"
   ],
   "langs": [
    "ja"
   ],
-  "words": 10
+  "words": 12
  },
  "leads": [
   "fr:L’Éducation sentimentale",

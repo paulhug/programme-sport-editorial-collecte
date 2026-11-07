@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-799-14972-html-f389a4",
+    "url": "https://www.aozora.gr.jp/cards/000148/files/799_14972.html",
+    "title": "夏目漱石『夢十夜』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:05:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0a790bb6b1bb493342f224e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0a790bb6b1bb493342f224e1/text_witness",
+      "excerpt_sha256": "4a361344c7388788a2ed3cbc8d01159d2fb345435341f15a1220f363530dc817"
+    }
+  ]
+}

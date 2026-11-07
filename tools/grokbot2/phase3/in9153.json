@@ -1,0 +1,655 @@
+{
+ "lot": "9153",
+ "sources": [
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-758-14936-html-27e3ef",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/758_14936.html",
+   "title": "夏目漱石『永日小品』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-760-14940-html-36a5d6",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/760_14940.html",
+   "title": "夏目漱石『硝子戸の中』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-773-14560-html-7472f7",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+   "title": "夏目漱石『こころ』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-799-14972-html-f389a4",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/799_14972.html",
+   "title": "夏目漱石『夢十夜』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-1076-14974-html-83dc47",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/1076_14974.html",
+   "title": "夏目漱石『倫敦塔』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-56923-66719-html-4bfd2e",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/56923_66719.html",
+   "title": "夏目漱石『門』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-59017-70177-html-cc8205",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/59017_70177.html",
+   "title": "夏目漱石『おはなし』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-792-14937-html-5b2a9d",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/792_14937.html",
+   "title": "夏目漱石『思い出す事など』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-2314-13564-html-da4523",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/2314_13564.html",
+   "title": "夏目漱石『イズムの功過』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-775-14942-html-8224d6",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/775_14942.html",
+   "title": "夏目漱石『行人』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-1104-14948-html-d81e1b",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/1104_14948.html",
+   "title": "夏目漱石『趣味の遺伝』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  {
+   "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-1046-14938-html-62dc27",
+   "url": "https://www.aozora.gr.jp/cards/000148/files/1046_14938.html",
+   "title": "夏目漱石『カーライル博物館』 — 青空文庫",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:05:00Z",
+   "revision": "青空文庫 HTML ouvert le 2026-11-07",
+   "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-758-14936-html-27e3ef",
+   "locator": "永日小品 | この連中は元来謡のうの字も心得な",
+   "text_witness": "この連中は元来謡のうの字も心得ないもの共である。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Ces gens-là, au fond, ne connaissent même pas la première lettre du chant nô.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "永日小品",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« 永日小品 ».",
+   "reference": "夏目漱石, 『永日小品』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/758_14936.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-760-14940-html-36a5d6",
+   "locator": "硝子戸の中 | 心持が悪いから読書もあまりしない",
+   "text_witness": "心持が悪いから読書もあまりしない。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Je me sens mal, alors je ne lis pas beaucoup non plus.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "硝子戸の中",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« 硝子戸の中 ».",
+   "reference": "夏目漱石, 『硝子戸の中』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/760_14940.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-773-14560-html-7472f7",
+   "locator": "こころ | 筆を執っても心持は同じ事である。",
+   "text_witness": "筆を執っても心持は同じ事である。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Même la plume à la main, le sentiment reste le même.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "こころ",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« こころ ».",
+   "reference": "夏目漱石, 『こころ』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/773_14560.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-799-14972-html-f389a4",
+   "locator": "夢十夜 | 仰向に寝た女が、静かな声でもう死",
+   "text_witness": "仰向に寝た女が、静かな声でもう死にますと云う。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "La femme couchée sur le dos dit, d’une voix calme, qu’elle va mourir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "夢十夜",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« 夢十夜 ».",
+   "reference": "夏目漱石, 『夢十夜』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/799_14972.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-1076-14974-html-83dc47",
+   "locator": "倫敦塔 | まるで御殿場の兎が急に日本橋の真",
+   "text_witness": "まるで御殿場の兎が急に日本橋の真中へ抛り出されたような心持ちであった。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "C’était le sentiment d’un lièvre de Gotemba jeté tout à coup au milieu de Nihonbashi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "倫敦塔",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« 倫敦塔 ».",
+   "reference": "夏目漱石, 『倫敦塔』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/1076_14974.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-56923-66719-html-4bfd2e",
+   "locator": "門 | 肱枕をして軒から上を見上ると、奇",
+   "text_witness": "肱枕をして軒から上を見上ると、奇麗な空が一面に蒼く澄んでゐる。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "La tête sur le coude, il regardait au-dessus de l’auvent : le ciel était d’un bleu pur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "門",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« 門 ».",
+   "reference": "夏目漱石, 『門』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/56923_66719.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-59017-70177-html-cc8205",
+   "locator": "おはなし | その結果は――分りません、恐らく",
+   "text_witness": "その結果は――分りません、恐らく死ぬまで分らないでしょう。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Le résultat… je ne sais pas, et je ne le saurai sans doute pas avant de mourir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "おはなし",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« おはなし ».",
+   "reference": "夏目漱石, 『おはなし』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/59017_70177.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-792-14937-html-5b2a9d",
+   "locator": "思い出す事など | 余は坑の底に寝かされたような心持",
+   "text_witness": "余は坑の底に寝かされたような心持で、時々暗い中で眼を開いた。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "J’avais le sentiment d’être couché au fond d’une fosse, et parfois j’ouvrais les yeux dans le noir.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "思い出す事など",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« 思い出す事など ».",
+   "reference": "夏目漱石, 『思い出す事など』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/792_14937.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-2314-13564-html-da4523",
+   "locator": "イズムの功過 | 保銭を脊負う代りに紙幣を懐にする",
+   "text_witness": "保銭を脊負う代りに紙幣を懐にすると同じく小さな人間として軽便だからである。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "C’est commode pour un petit homme, comme de porter des billets plutôt qu’un sac de monnaie.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "イズムの功過",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« イズムの功過 ».",
+   "reference": "夏目漱石, 『イズムの功過』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/2314_13564.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-775-14942-html-8224d6",
+   "locator": "行人 | 自分は彼がはたして母の何に当るか",
+   "text_witness": "自分は彼がはたして母の何に当るかを知らずにただ疎い親類とばかり覚えていた。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "J’ignorais ce qu’il était au juste pour ma mère, et je ne le tenais que pour un parent lointain.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "行人",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« 行人 ».",
+   "reference": "夏目漱石, 『行人』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/775_14942.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-1104-14948-html-d81e1b",
+   "locator": "趣味の遺伝 | 怖い事だと例の通り空想に耽りなが",
+   "text_witness": "怖い事だと例の通り空想に耽りながらいつしか新橋へ来た。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Tout en rêvant, comme toujours, que c’était effrayant, je me trouvai sans m’en apercevoir à Shimbashi.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "趣味の遺伝",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« 趣味の遺伝 ».",
+   "reference": "夏目漱石, 『趣味の遺伝』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/1104_14948.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-www-aozora-gr-jp-cards-000148-files-1046-14938-html-62dc27",
+   "locator": "カーライル博物館 | 古ぼけた外套を猫背に着た爺さんが",
+   "text_witness": "古ぼけた外套を猫背に着た爺さんがそこへ歩みを佇めて演説者を見る。",
+   "witness_language": "ja",
+   "original_language": "ja",
+   "witness_is_original": true,
+   "translation_fr": "Un vieillard voûté, dans un manteau fané, s’arrêta là et regarda l’orateur.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "夏目漱石",
+   "character": null,
+   "work": {
+    "title": "カーライル博物館",
+    "year": null,
+    "medium": "prose"
+   },
+   "context_fr": "« カーライル博物館 ».",
+   "reference": "夏目漱石, 『カーライル博物館』, 青空文庫, https://www.aozora.gr.jp/cards/000148/files/1046_14938.html",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : HTML Aozora, phrase lue après retrait des ruby. Note Grok Bot 2 : A.",
+    "Auteur « 夏目漱石 » : le nom est dans le fichier ouvert.",
+    "Une phrase japonaise sans espace compte pour un jeton. La phrase reste courte.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "JAPON"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

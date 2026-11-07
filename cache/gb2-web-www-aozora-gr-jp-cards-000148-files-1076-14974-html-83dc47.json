@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-1076-14974-html-83dc47",
+    "url": "https://www.aozora.gr.jp/cards/000148/files/1076_14974.html",
+    "title": "夏目漱石『倫敦塔』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:05:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-903b4078ee935580386b70b4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-903b4078ee935580386b70b4/text_witness",
+      "excerpt_sha256": "c8c70e7aca23261d46cc1cf46b960cc981e71db5a07a71e35b353e6b962c540a"
+    }
+  ]
+}

@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9152**
-- SHA de ce lot : `f6c1381f37ba344ccf8b30f2d2b5bdcec133dc41`
-- Parent avant le lot : `55f5aaa7a9553f3d6f3b1365a1673db679c979b7`
-- Phrases prêtes dans le fichier d'entrée : 10 ; langues : ja ; mots témoins : 10
-- Œuvres du lot : 宮沢賢治
-- Prochain lot : **9153**
+- Dernier lot publié : **9153**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `b4ab56b653f23e16154ce9d336ae0cb995f8dcd1`
+- Phrases prêtes dans le fichier d'entrée : 12 ; langues : ja ; mots témoins : 12
+- Œuvres du lot : 夏目漱石
+- Prochain lot : **9154**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -253,8 +253,9 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Pudd’nhead Wilson : épigraphes du calendrier déjà dans l’index officiel, sauf quelques phrases trop longues pour 25 mots. Lichtenberg et Goethe Maximen : pas de sous-pages. Gracián : une douzaine d’URL. Reste utile en pages uniques (25 mots) : Vauvenargues (3), La Rochefoucauld, Wilde Phrases and Philosophies, Pascal XXVIII–XXXII. Outil : `maxims.py`.
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
-- Session 9138–9145, hors Hugo : Allais 14 `93972ab` ; Jerome bateau 14 `eb5c651` ; Twain 14 `37c7205` ; Gitanjali 14 `78f547c` ; Lincoln 12 `971e819` ; Idle Thoughts 12 `86e149d` ; Allais suite 14 `0883d9d` ; Gitanjali suite 14 `965769c`. Rubaiyat non découpé par quatrain. Pierre Dac encore sous droit. Prochain lot 9146.
+- Session 9146–9153 : Aozora Akutagawa 14 `76ed919` ; Leopardi Pensieri 11 `0fd8d09` ; Courteline 14 `371ab7f` ; Bécquer 14 `e8e2a36` ; Tchekhov 10 `e20163c` ; Miller Center 12 `3977606` ; Miyazawa 10 `f6c1381` ; Sōseki suite, SHA du lot 9153. Renard Journal, Kafka, Rilke, Machado : pas de découpage propre. Intertitres muets non ouverts. Prochain lot 9154.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

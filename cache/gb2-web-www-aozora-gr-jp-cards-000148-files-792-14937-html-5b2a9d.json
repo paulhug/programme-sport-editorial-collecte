@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-www-aozora-gr-jp-cards-000148-files-792-14937-html-5b2a9d",
+    "url": "https://www.aozora.gr.jp/cards/000148/files/792_14937.html",
+    "title": "夏目漱石『思い出す事など』 — 青空文庫",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:05:00Z",
+    "revision": "青空文庫 HTML ouvert le 2026-11-07",
+    "rights": "夏目漱石, mort en 1916 : domaine public. Japonais lu sur Aozora. Ruby retiré. Les fichiers déjà utilisés de 『吾輩は猫である』, 『坊っちゃん』 et 『草枕』 ont été laissés.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9153"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-0b2a60ce1dd2495b1a292ac6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-0b2a60ce1dd2495b1a292ac6/text_witness",
+      "excerpt_sha256": "fd763a879d77a1ea9245ca35d700856d22c3e8f22609808db53faa540996ff91"
+    }
+  ]
+}
