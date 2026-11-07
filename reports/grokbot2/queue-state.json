@@ -1,5 +1,5 @@
 {
- "next_lot": 9142,
+ "next_lot": 9143,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9141",
-  "ready": 14,
-  "sha": "78f547c82ec5609341d3d3770ac004d8db1c148d",
-  "parent": "b7af089f20e941aca7d9126016aabf58925cf71a",
+  "lot": "9142",
+  "ready": 12,
+  "sha": null,
+  "parent": "bfe45ebbd234c3892057d149fedee1afb6648a23",
   "works": [
-   "Gitanjali"
+   "discours de Lincoln"
   ],
   "langs": [
    "en"
   ],
-  "words": 169
+  "words": 141
  },
  "leads": [
   "fr:L’Éducation sentimentale",

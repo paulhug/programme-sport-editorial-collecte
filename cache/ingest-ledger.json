@@ -15250,10 +15250,11 @@
     ]
   },
   "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20second-20i-7b8847": {
-    "quoted_words": 17,
+    "quoted_words": 24,
     "processed": [
       "c49aba211956f9332bd7ea1487598c05c152d4f9e09c4d52a1a1fbe987917762",
-      "e18f09a0f2d39755ae86e137c72262c0c1cf402f449d19dd4f5770a96ec7e249"
+      "e18f09a0f2d39755ae86e137c72262c0c1cf402f449d19dd4f5770a96ec7e249",
+      "0dbaf7661e45be7523bbfa7f9f3c2599d2b2c1394c074945350d22d0650fc048"
     ]
   },
   "gb2-web-en-wikisource-org-w-index-php-title-life-20and-20works-20of-20abraham-1d643a": {
@@ -22621,6 +22622,52 @@
     "quoted_words": 10,
     "processed": [
       "266347dffb66ac7926a5412d3022f051a5f31fccf2143b7ebfd26f52990f65a4"
+    ]
+  },
+  "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20farewell-2-73cf34": {
+    "quoted_words": 22,
+    "processed": [
+      "27baadcd2f2b3977ac3116035b3c1f44de815d053496c83e28c77dd0bc8a98e8",
+      "0f188729d3d8175a5acbf506368e9ea448d91da30bc734667482f0c78dbcd8bf"
+    ]
+  },
+  "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20first-20in-b25571": {
+    "quoted_words": 24,
+    "processed": [
+      "7272f727681baf789483a592d4fb88c1dc5532cdd751e842c0fc8db2b0bb236d",
+      "3d906c2dcda77003fbb6627b0a6547a0951ae6db02bb6dfb45beaba7bd0e91ce"
+    ]
+  },
+  "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20first-20st-e13866": {
+    "quoted_words": 14,
+    "processed": [
+      "d537135d5bc40238b2f2a7dca7319d5e1e32ce0a5ab725fa17998569205abc94"
+    ]
+  },
+  "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20second-20s-2b86b8": {
+    "quoted_words": 14,
+    "processed": [
+      "8d9de7f92f1a3643dcccc691c59125a7b5eed9116d8f55abfd531fa6d80c0297"
+    ]
+  },
+  "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20third-20st-bed4d9": {
+    "quoted_words": 23,
+    "processed": [
+      "10e96227068e02186d60de7408909bb1338aa075c08cc9aa02ab5a1b070f09c3",
+      "fdf484f7d28cce99743f1928e77ac9e2d2a6b952df0ef20b76a9937aceb879e5"
+    ]
+  },
+  "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20fourth-20s-887464": {
+    "quoted_words": 15,
+    "processed": [
+      "dd855956cd9ccbbcb834e76e80b2c32d51dddf58ae5485b4de64869513180cc1"
+    ]
+  },
+  "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20final-20pu-b9ca96": {
+    "quoted_words": 22,
+    "processed": [
+      "e131ebf79b80f13d7ffcbbd6cd6701cf52bf6035a83263a7fb398f24601cc6fe",
+      "cca221f4ffc194395ff3596a11e306a1aaeb1168ace9c2839580d044bc05259b"
     ]
   }
 }

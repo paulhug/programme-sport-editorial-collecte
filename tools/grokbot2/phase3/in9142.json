@@ -1,0 +1,607 @@
+{
+ "lot": "9142",
+ "sources": [
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20farewell-2-73cf34",
+   "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Farewell%20Address&oldid=15693576",
+   "title": "Lincoln — Farewell Address",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:25:00Z",
+   "revision": "oldid 15693576",
+   "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20first-20in-b25571",
+   "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20First%20Inaugural%20Address&oldid=11248229",
+   "title": "Lincoln — First Inaugural Address",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:25:00Z",
+   "revision": "oldid 11248229",
+   "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20second-20i-7b8847",
+   "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Second%20Inaugural%20Address&oldid=14253755",
+   "title": "Abraham Lincoln, « Abraham Lincoln's Second Inaugural Address » — en.wikisource (révision 14253755)",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-10-12T00:09:00+02:00",
+   "revision": "oldid 14253755",
+   "rights": "Texte de 1865 : domaine public.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-10-12-lot9043"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20first-20st-e13866",
+   "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20First%20State%20of%20the%20Union%20Address&oldid=14588213",
+   "title": "Lincoln — First State of the Union",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:25:00Z",
+   "revision": "oldid 14588213",
+   "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20second-20s-2b86b8",
+   "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Second%20State%20of%20the%20Union%20Address&oldid=11568558",
+   "title": "Lincoln — Second State of the Union",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:25:00Z",
+   "revision": "oldid 11568558",
+   "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20third-20st-bed4d9",
+   "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Third%20State%20of%20the%20Union%20Address&oldid=11568562",
+   "title": "Lincoln — Third State of the Union",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:25:00Z",
+   "revision": "oldid 11568562",
+   "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20fourth-20s-887464",
+   "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Fourth%20State%20of%20the%20Union%20Address&oldid=11792350",
+   "title": "Lincoln — Fourth State of the Union",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:25:00Z",
+   "revision": "oldid 11792350",
+   "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  {
+   "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20final-20pu-b9ca96",
+   "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20final%20public%20address&oldid=13844068",
+   "title": "Lincoln — final public address",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T10:25:00Z",
+   "revision": "oldid 13844068",
+   "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20farewell-2-73cf34",
+   "locator": "Farewell Address | To this place, and the kindness of t",
+   "text_witness": "To this place, and the kindness of these people, I owe everything.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "À ce lieu, et à la bonté de ces gens, je dois tout.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "Farewell Address",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "Farewell Address.",
+   "reference": "Abraham Lincoln, Farewell Address, en.wikisource oldid 15693576.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20farewell-2-73cf34",
+   "locator": "Farewell Address | Here my children have been born, and",
+   "text_witness": "Here my children have been born, and one is buried.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Ici mes enfants sont nés, et l’un y est enterré.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "Farewell Address",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "Farewell Address.",
+   "reference": "Abraham Lincoln, Farewell Address, en.wikisource oldid 15693576.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20first-20in-b25571",
+   "locator": "First Inaugural Address | If the minority will not acquiesce, ",
+   "text_witness": "If the minority will not acquiesce, the majority must, or the government must cease.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Si la minorité ne s’incline pas, c’est à la majorité de le faire, ou le gouvernement doit cesser.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "First Inaugural Address",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "First Inaugural Address.",
+   "reference": "Abraham Lincoln, First Inaugural Address, en.wikisource oldid 11248229.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20first-20in-b25571",
+   "locator": "First Inaugural Address | There has never been any reasonable ",
+   "text_witness": "There has never been any reasonable cause for such apprehension.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Il n’y a jamais eu de motif raisonnable à une telle appréhension.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "First Inaugural Address",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "First Inaugural Address.",
+   "reference": "Abraham Lincoln, First Inaugural Address, en.wikisource oldid 11248229.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20second-20i-7b8847",
+   "locator": "Second Inaugural Address | All dreaded it—all sought to avert i",
+   "text_witness": "All dreaded it—all sought to avert it.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Tous la redoutaient — tous cherchaient à l’écarter.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "Second Inaugural Address",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "Second Inaugural Address.",
+   "reference": "Abraham Lincoln, Second Inaugural Address, en.wikisource oldid 14253755.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20first-20st-e13866",
+   "locator": "First State of the Union | Capital has its rights, which are as",
+   "text_witness": "Capital has its rights, which are as worthy of protection as any other rights.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Le capital a ses droits, aussi dignes de protection que n’importe quels autres.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "First State of the Union",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "First State of the Union.",
+   "reference": "Abraham Lincoln, First State of the Union, en.wikisource oldid 14588213.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20second-20s-2b86b8",
+   "locator": "Second State of the Union | Doubtless some of those who are to p",
+   "text_witness": "Doubtless some of those who are to pay and not to receive will object.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Sans doute, certains de ceux qui doivent payer sans rien recevoir objecteront.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "Second State of the Union",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "Second State of the Union.",
+   "reference": "Abraham Lincoln, Second State of the Union, en.wikisource oldid 11568558.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20third-20st-bed4d9",
+   "locator": "Third State of the Union | It came, and, as was anticipated, it",
+   "text_witness": "It came, and, as was anticipated, it was followed by dark and doubtful days.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Elle vint et, comme on s’y attendait, des jours sombres et douteux la suivirent.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "Third State of the Union",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "Third State of the Union.",
+   "reference": "Abraham Lincoln, Third State of the Union, en.wikisource oldid 11568562.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20third-20st-bed4d9",
+   "locator": "Third State of the Union | We remain in peace and friendship wi",
+   "text_witness": "We remain in peace and friendship with foreign powers.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nous restons en paix et en amitié avec les puissances étrangères.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "Third State of the Union",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "Third State of the Union.",
+   "reference": "Abraham Lincoln, Third State of the Union, en.wikisource oldid 11568562.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20fourth-20s-887464",
+   "locator": "Fourth State of the Union | It is an issue which can only be tri",
+   "text_witness": "It is an issue which can only be tried by war and decided by victory.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "C’est une question qui ne peut s’éprouver que par la guerre et se décider que par la victoire.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "Fourth State of the Union",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "Fourth State of the Union.",
+   "reference": "Abraham Lincoln, Fourth State of the Union, en.wikisource oldid 11792350.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20final-20pu-b9ca96",
+   "locator": "final public address | No one man has authority to give up ",
+   "text_witness": "No one man has authority to give up the rebellion for any other man.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Nul homme n’a autorité pour abandonner la rébellion à la place d’un autre.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "final public address",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "final public address.",
+   "reference": "Abraham Lincoln, final public address, en.wikisource oldid 13844068.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20final-20pu-b9ca96",
+   "locator": "final public address | But I have not yet been so convinced",
+   "text_witness": "But I have not yet been so convinced.",
+   "witness_language": "en",
+   "original_language": "en",
+   "witness_is_original": true,
+   "translation_fr": "Mais je n’en suis pas encore convaincu.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Abraham Lincoln",
+   "character": null,
+   "work": {
+    "title": "final public address",
+    "year": null,
+    "medium": "discours"
+   },
+   "context_fr": "final public address.",
+   "reference": "Abraham Lincoln, final public address, en.wikisource oldid 13844068.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : anglais Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Abraham Lincoln » : le nom est sur la page ouverte.",
+    "Les phrases les plus citées étaient déjà au registre ; celles-ci sont d’autres phrases de la même page.",
+    "Année non recopiée : champ year laissé vide.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "DISCOURS",
+    "ETATS-UNIS"
+   ],
+   "tones": [
+    "LUCID",
+    "SOLEMN"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

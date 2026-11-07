@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20fourth-20s-887464",
+    "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Fourth%20State%20of%20the%20Union%20Address&oldid=11792350",
+    "title": "Lincoln — Fourth State of the Union",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:25:00Z",
+    "revision": "oldid 11792350",
+    "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-25868fa5eae5dba771438b94",
+      "excerpt_pointer": "data/candidates.jsonl#w2-25868fa5eae5dba771438b94/text_witness",
+      "excerpt_sha256": "394ae101133b05b1a353e47cc7731e17671c6c326fbfb9374a780dfb34783e50"
+    }
+  ]
+}

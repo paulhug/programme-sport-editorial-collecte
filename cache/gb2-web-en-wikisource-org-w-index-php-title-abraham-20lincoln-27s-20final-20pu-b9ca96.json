@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20final-20pu-b9ca96",
+    "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20final%20public%20address&oldid=13844068",
+    "title": "Lincoln — final public address",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:25:00Z",
+    "revision": "oldid 13844068",
+    "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5c129e6db0429494605c9f26",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5c129e6db0429494605c9f26/text_witness",
+      "excerpt_sha256": "4f72f9d48d89c659c2ee29281df4510f748c97ad20e97f265944b8944eea854a"
+    },
+    {
+      "candidate_id": "w2-7b8071308b5c0ab50ec489de",
+      "excerpt_pointer": "data/candidates.jsonl#w2-7b8071308b5c0ab50ec489de/text_witness",
+      "excerpt_sha256": "441f2790c624c55c63d96a91807c23b6b3395303ff3df348352686c2622a9f8b"
+    }
+  ]
+}

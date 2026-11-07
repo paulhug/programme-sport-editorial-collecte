@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20first-20st-e13866",
+    "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20First%20State%20of%20the%20Union%20Address&oldid=14588213",
+    "title": "Lincoln — First State of the Union",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:25:00Z",
+    "revision": "oldid 14588213",
+    "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b31a4d9c4655933c565947b9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b31a4d9c4655933c565947b9/text_witness",
+      "excerpt_sha256": "2779a152b6781498f0faa89c9848bc916f4742d49f8e35fb6e5123f658c968bf"
+    }
+  ]
+}

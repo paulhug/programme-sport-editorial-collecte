@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20third-20st-bed4d9",
+    "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Third%20State%20of%20the%20Union%20Address&oldid=11568562",
+    "title": "Lincoln — Third State of the Union",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:25:00Z",
+    "revision": "oldid 11568562",
+    "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4381c702b29dacf3eb89a0bd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4381c702b29dacf3eb89a0bd/text_witness",
+      "excerpt_sha256": "163364733fd7ce7e096c10f0accfedef5d80e25bcab80837e34e3a866f7ae990"
+    },
+    {
+      "candidate_id": "w2-76da4f00f17fc031db124612",
+      "excerpt_pointer": "data/candidates.jsonl#w2-76da4f00f17fc031db124612/text_witness",
+      "excerpt_sha256": "0dad399293e199b54fe0816aef835a0de363d0e6c08c277412b1489fad9a0d36"
+    }
+  ]
+}

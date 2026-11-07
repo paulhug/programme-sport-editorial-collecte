@@ -21,6 +21,11 @@
       "candidate_id": "w2-7e567936a14938f4742f9dc8",
       "excerpt_pointer": "data/candidates.jsonl#w2-7e567936a14938f4742f9dc8/text_witness",
       "excerpt_sha256": "0dc6ec3f2d4d59c248126dd478d337194e580dc05596605b376264501753bc1c"
+    },
+    {
+      "candidate_id": "w2-d51e66e6a7ff34eca31045e1",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d51e66e6a7ff34eca31045e1/text_witness",
+      "excerpt_sha256": "9c51e1427e12f8ec79eb87713c1d670944d94377cb0a2cb79f95e7610a204074"
     }
   ]
 }

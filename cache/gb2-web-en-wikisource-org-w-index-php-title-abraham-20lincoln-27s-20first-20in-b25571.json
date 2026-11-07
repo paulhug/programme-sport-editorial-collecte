@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20first-20in-b25571",
+    "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20First%20Inaugural%20Address&oldid=11248229",
+    "title": "Lincoln — First Inaugural Address",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:25:00Z",
+    "revision": "oldid 11248229",
+    "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ae62c4e2c227545e8e19ca6c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ae62c4e2c227545e8e19ca6c/text_witness",
+      "excerpt_sha256": "114a63115569c3c43c6e0bc468d5021f52f88862d2ab5f3440612ef4f325d671"
+    },
+    {
+      "candidate_id": "w2-c60978d99642a0d0be1e6115",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c60978d99642a0d0be1e6115/text_witness",
+      "excerpt_sha256": "c769ecb431105c9f5a4e7378bfda0ff93edbca66b52ff9fc6dcbc1295120b34a"
+    }
+  ]
+}

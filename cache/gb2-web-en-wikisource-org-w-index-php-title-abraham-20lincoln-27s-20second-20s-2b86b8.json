@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20second-20s-2b86b8",
+    "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Second%20State%20of%20the%20Union%20Address&oldid=11568558",
+    "title": "Lincoln — Second State of the Union",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:25:00Z",
+    "revision": "oldid 11568558",
+    "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-068d2fe28a6f5638255a0055",
+      "excerpt_pointer": "data/candidates.jsonl#w2-068d2fe28a6f5638255a0055/text_witness",
+      "excerpt_sha256": "ad3e29ead9c793c8eadd8dd943f8fc110cb2f1e6cd65e16b840a20f302259db8"
+    }
+  ]
+}

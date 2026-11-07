@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-abraham-20lincoln-27s-20farewell-2-73cf34",
+    "url": "https://en.wikisource.org/w/index.php?title=Abraham%20Lincoln%27s%20Farewell%20Address&oldid=15693576",
+    "title": "Lincoln — Farewell Address",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:25:00Z",
+    "revision": "oldid 15693576",
+    "rights": "Abraham Lincoln, mort en 1865 : domaine public. Anglais lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9142"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b6ffdc9373ace23bb8463783",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b6ffdc9373ace23bb8463783/text_witness",
+      "excerpt_sha256": "97711cadcb63bc1654baffa3cfb470185453ed3c6a47cf624fbbd6db50b98b98"
+    },
+    {
+      "candidate_id": "w2-43e1a726df2007a4c031a180",
+      "excerpt_pointer": "data/candidates.jsonl#w2-43e1a726df2007a4c031a180/text_witness",
+      "excerpt_sha256": "5c40d748666aea2e06832c0360bfc48c805c37a63c7639ede09ea23d05ba24f8"
+    }
+  ]
+}
