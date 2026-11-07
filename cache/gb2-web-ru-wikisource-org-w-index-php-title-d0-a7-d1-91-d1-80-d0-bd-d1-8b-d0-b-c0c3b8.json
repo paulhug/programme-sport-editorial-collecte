@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-a7-d1-91-d1-80-d0-bd-d1-8b-d0-b-c0c3b8",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9%20%D0%BC%D0%BE%D0%BD%D0%B0%D1%85%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5617586",
+    "title": "Чехов — Чёрный монах (Чехов)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:20:00Z",
+    "revision": "oldid 5617586",
+    "rights": "Антон Чехов, mort en 1904 : domaine public. Russe lu sur ru.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9150"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a3cf8f335a1e19b2ad2cf35b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a3cf8f335a1e19b2ad2cf35b/text_witness",
+      "excerpt_sha256": "040b6a3d9e481df8d1797e2126d83dae905526667929258f6d777ac364a5c05d"
+    }
+  ]
+}

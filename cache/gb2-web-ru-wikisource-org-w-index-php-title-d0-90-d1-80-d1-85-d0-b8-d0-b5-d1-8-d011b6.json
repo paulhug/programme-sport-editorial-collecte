@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-ru-wikisource-org-w-index-php-title-d0-90-d1-80-d1-85-d0-b8-d0-b5-d1-8-d011b6",
+    "url": "https://ru.wikisource.org/w/index.php?title=%D0%90%D1%80%D1%85%D0%B8%D0%B5%D1%80%D0%B5%D0%B9%20%28%D0%A7%D0%B5%D1%85%D0%BE%D0%B2%29&oldid=5628269",
+    "title": "Чехов — Архиерей (Чехов)",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T12:20:00Z",
+    "revision": "oldid 5628269",
+    "rights": "Антон Чехов, mort en 1904 : domaine public. Russe lu sur ru.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9150"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fbf84ef0cd124c935b81e835",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fbf84ef0cd124c935b81e835/text_witness",
+      "excerpt_sha256": "67b1e3dbad70dafc5b735aff542a742a6eb4ad1dcd6b030a13f900b7379e3966"
+    }
+  ]
+}

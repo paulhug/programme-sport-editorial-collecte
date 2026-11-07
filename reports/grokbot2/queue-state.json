@@ -1,5 +1,5 @@
 {
- "next_lot": 9150,
+ "next_lot": 9151,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9149",
-  "ready": 14,
-  "sha": "e8e2a36a1ffad762ce4419c2e0f2f2306f8203b1",
-  "parent": "ca782962aa3816c4fa2b38df5894a4615b5eebaf",
+  "lot": "9150",
+  "ready": 10,
+  "sha": null,
+  "parent": "a9aee24885c235e00e40395a878a55129bd17efa",
   "works": [
-   "Rimas"
+   "Чехов"
   ],
   "langs": [
-   "es"
+   "ru"
   ],
-  "words": 125
+  "words": 103
  },
  "leads": [
   "fr:L’Éducation sentimentale",
