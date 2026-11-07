@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-858280",
+    "url": "https://fr.wikisource.org/w/index.php?title=Ph%C3%A8dre%20%28Racine%29%2C%20Didot%2C%201854/Acte%20II&oldid=12358303",
+    "title": "Racine, Phèdre — Acte II",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:10:00Z",
+    "revision": "oldid 12358303",
+    "rights": "Jean Racine, mort en 1699 : domaine public. Vers lus sur fr.wikisource, édition Didot 1854, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9107"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-70098dfea887af39e91f7d71",
+      "excerpt_pointer": "data/candidates.jsonl#w2-70098dfea887af39e91f7d71/text_witness",
+      "excerpt_sha256": "7fac58d230dea6f398c56375faa4b49086f97d182d93999d63ea8b25a2ec2686"
+    },
+    {
+      "candidate_id": "w2-e2e8b3e5b87e4efd0c243528",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e2e8b3e5b87e4efd0c243528/text_witness",
+      "excerpt_sha256": "5cee1f4010c732ab2abecbafa81b0f20b2926c47654d174fd82835a775c13f0c"
+    }
+  ]
+}

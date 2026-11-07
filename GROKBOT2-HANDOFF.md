@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9106**
-- SHA de ce lot : `004d6cb93c122f5edcf51b43494042353c60dbbc`
-- Parent avant le lot : `1b7f985bd09dc56477388881c6f1f2584ac88fac`
-- Phrases prêtes dans le fichier d'entrée : 13 ; langues : en ; mots témoins : 157
-- Œuvres du lot : Essays: Second Series
-- Prochain lot : **9107**
+- Dernier lot publié : **9107**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `cb243a13c59f5b9490ab6f44d406adb09c855862`
+- Phrases prêtes dans le fichier d'entrée : 12 ; langues : fr ; mots témoins : 0
+- Œuvres du lot : Phèdre
+- Prochain lot : **9108**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -254,6 +254,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` (3 doublons officiels écartés) ; Épictète I–III (Long) 16+15+16, SHA `d4d3559`, `43f57a4`, `2050cee`. Témoins anglais, originaux zh/grc/en. Ne pas utiliser Farquharson 1944. *Die Räuber* : le nom de Schiller n’est pas sur les actes. *Le Cid* Ginn : vers par acte. Prochain lot 9102.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

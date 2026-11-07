@@ -1,5 +1,5 @@
 {
- "next_lot": 9107,
+ "next_lot": 9108,
  "filter": "gnomic-v1",
  "empty_scanned": [
   "Madame Bovary/Première partie/2",
@@ -242,17 +242,17 @@
   "Salammbô/"
  ],
  "last": {
-  "lot": "9106",
-  "ready": 13,
-  "sha": "004d6cb93c122f5edcf51b43494042353c60dbbc",
-  "parent": "1b7f985bd09dc56477388881c6f1f2584ac88fac",
+  "lot": "9107",
+  "ready": 12,
+  "sha": null,
+  "parent": "cb243a13c59f5b9490ab6f44d406adb09c855862",
   "works": [
-   "Essays: Second Series"
+   "Phèdre"
   ],
   "langs": [
-   "en"
+   "fr"
   ],
-  "words": 157
+  "words": 0
  },
  "leads": [
   "fr:L’Éducation sentimentale",

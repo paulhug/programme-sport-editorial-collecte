@@ -1,0 +1,583 @@
+{
+ "lot": "9107",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-d459ca",
+   "url": "https://fr.wikisource.org/w/index.php?title=Ph%C3%A8dre%20%28Racine%29%2C%20Didot%2C%201854/Acte%20I&oldid=12357936",
+   "title": "Racine, Phèdre — Acte I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:10:00Z",
+   "revision": "oldid 12357936",
+   "rights": "Jean Racine, mort en 1699 : domaine public. Vers lus sur fr.wikisource, édition Didot 1854, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9107"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-858280",
+   "url": "https://fr.wikisource.org/w/index.php?title=Ph%C3%A8dre%20%28Racine%29%2C%20Didot%2C%201854/Acte%20II&oldid=12358303",
+   "title": "Racine, Phèdre — Acte II",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:10:00Z",
+   "revision": "oldid 12358303",
+   "rights": "Jean Racine, mort en 1699 : domaine public. Vers lus sur fr.wikisource, édition Didot 1854, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9107"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-f9e439",
+   "url": "https://fr.wikisource.org/w/index.php?title=Ph%C3%A8dre%20%28Racine%29%2C%20Didot%2C%201854/Acte%20III&oldid=14879833",
+   "title": "Racine, Phèdre — Acte III",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:10:00Z",
+   "revision": "oldid 14879833",
+   "rights": "Jean Racine, mort en 1699 : domaine public. Vers lus sur fr.wikisource, édition Didot 1854, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9107"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-50a5b2",
+   "url": "https://fr.wikisource.org/w/index.php?title=Ph%C3%A8dre%20%28Racine%29%2C%20Didot%2C%201854/Acte%20IV&oldid=14882383",
+   "title": "Racine, Phèdre — Acte IV",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:10:00Z",
+   "revision": "oldid 14882383",
+   "rights": "Jean Racine, mort en 1699 : domaine public. Vers lus sur fr.wikisource, édition Didot 1854, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9107"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-8f92d0",
+   "url": "https://fr.wikisource.org/w/index.php?title=Ph%C3%A8dre%20%28Racine%29%2C%20Didot%2C%201854/Acte%20V&oldid=12358310",
+   "title": "Racine, Phèdre — Acte V",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T04:10:00Z",
+   "revision": "oldid 12358310",
+   "rights": "Jean Racine, mort en 1699 : domaine public. Vers lus sur fr.wikisource, édition Didot 1854, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9107"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-d459ca",
+   "locator": "Phèdre, Acte I, Phèdre | C’est Vénus tout entière à sa proie atta",
+   "text_witness": "C’est Vénus tout entière à sa proie attachée",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Phèdre",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte I. Vers de Phèdre. Le nom de Racine est sur la page.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte I, Phèdre, fr.wikisource oldid 12357936.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Phèdre » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page, non celui des chansons.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-d459ca",
+   "locator": "Phèdre, Acte I, Phèdre | Je le vis, je rougis, je pâlis à sa vue",
+   "text_witness": "Je le vis, je rougis, je pâlis à sa vue",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Phèdre",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte I. Vers de Phèdre. Le nom de Racine est sur la page.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte I, Phèdre, fr.wikisource oldid 12357936.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Phèdre » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page, non celui des chansons.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-858280",
+   "locator": "Phèdre, Acte II, Hippolyte | Et que la vérité passe la renommée",
+   "text_witness": "Et que la vérité passe la renommée",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Hippolyte",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte II. Vers de Hippolyte. Le nom de Racine est sur la page.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte II, Hippolyte, fr.wikisource oldid 12358303.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Hippolyte » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page, non celui des chansons.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-f9e439",
+   "locator": "Phèdre, Acte III, Phèdre | Dans le trouble où je suis, je ne puis r",
+   "text_witness": "Dans le trouble où je suis, je ne puis rien pour moi",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Phèdre",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte III. Vers de Phèdre. Le nom de Racine est sur la page.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte III, Phèdre, fr.wikisource oldid 14879833.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Phèdre » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page, non celui des chansons.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-f9e439",
+   "locator": "Phèdre, Acte III, Œnone | Il a pour tout le sexe une haine fatale",
+   "text_witness": "Il a pour tout le sexe une haine fatale",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Œnone",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte III. Vers de Œnone. Le nom de Racine est sur la page.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte III, Œnone, fr.wikisource oldid 14879833.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Œnone » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page, non celui des chansons.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-50a5b2",
+   "locator": "Phèdre, Acte IV, Hippolyte | Le jour n’est pas plus pur que le fond d",
+   "text_witness": "Le jour n’est pas plus pur que le fond de mon cœur",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Hippolyte",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte IV. Vers de Hippolyte. Le nom de Racine est sur la page.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte IV, Hippolyte, fr.wikisource oldid 14882383.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Hippolyte » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page, non celui des chansons.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-50a5b2",
+   "locator": "Phèdre, Acte IV, Phèdre | Hippolyte est sensible, et ne sent rien ",
+   "text_witness": "Hippolyte est sensible, et ne sent rien pour moi",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Phèdre",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte IV. Vers de Phèdre. Le nom de Racine est sur la page.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte IV, Phèdre, fr.wikisource oldid 14882383.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Phèdre » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page, non celui des chansons.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-8f92d0",
+   "locator": "Phèdre, Acte V, Aricie | Mon cœur pour s’épancher n’a que vous et",
+   "text_witness": "Mon cœur pour s’épancher n’a que vous et les dieux",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Aricie",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte V. Vers de Aricie. Le nom de Racine est sur la page.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte V, Aricie, fr.wikisource oldid 12358310.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Aricie » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page, non celui des chansons.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-8f92d0",
+   "locator": "Phèdre, Acte V, Aricie | Discernez-vous si mal le crime et l’inno",
+   "text_witness": "Discernez-vous si mal le crime et l’innocence",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Aricie",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte V. Vers de Aricie. Le nom de Racine est sur la page.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte V, Aricie, fr.wikisource oldid 12358310.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Aricie » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page, non celui des chansons.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-d459ca",
+   "locator": "Phèdre, Acte I, Théramène | Enfin d’un chaste amour pourquoi vous ef",
+   "text_witness": "Enfin d’un chaste amour pourquoi vous effrayer",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Théramène",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte I. Vers de Théramène.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte I, Théramène, fr.wikisource oldid 12357936.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Théramène » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-858280",
+   "locator": "Phèdre, Acte II, Aricie | Quel dieu, seigneur, quel dieu l’a mis d",
+   "text_witness": "Quel dieu, seigneur, quel dieu l’a mis dans votre sein",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Aricie",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte II. Vers de Aricie.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte II, Aricie, fr.wikisource oldid 12358303.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Aricie » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-8f92d0",
+   "locator": "Phèdre, Acte V, Thésée | J’entends : il vous jurait une amour éte",
+   "text_witness": "J’entends : il vous jurait une amour éternelle",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Jean Racine",
+   "character": "Thésée",
+   "work": {
+    "title": "Phèdre",
+    "year": null,
+    "medium": "théâtre"
+   },
+   "context_fr": "Acte V. Vers de Thésée.",
+   "reference": "Jean Racine, Phèdre, Didot 1854, Acte V, Thésée, fr.wikisource oldid 12358310.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author",
+    "character"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : vers français, édition Didot 1854, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Personnage « Thésée » : la réplique est dans sa tirade sur la page ouverte.",
+    "Vers de théâtre : plafond de 25 mots par page.",
+    "Année de composition non lue comme telle : year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "DRAMATIC",
+    "MELANCHOLIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

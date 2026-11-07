@@ -1,0 +1,26 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-50a5b2",
+    "url": "https://fr.wikisource.org/w/index.php?title=Ph%C3%A8dre%20%28Racine%29%2C%20Didot%2C%201854/Acte%20IV&oldid=14882383",
+    "title": "Racine, Phèdre — Acte IV",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:10:00Z",
+    "revision": "oldid 14882383",
+    "rights": "Jean Racine, mort en 1699 : domaine public. Vers lus sur fr.wikisource, édition Didot 1854, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9107"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-ea0b59fa6116f93485f9428a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-ea0b59fa6116f93485f9428a/text_witness",
+      "excerpt_sha256": "41497b8e77d399532af4d2d921cb13f88b22505c1de4041e54b9a11376c9930c"
+    },
+    {
+      "candidate_id": "w2-147805fd717034b0f3b2c6c6",
+      "excerpt_pointer": "data/candidates.jsonl#w2-147805fd717034b0f3b2c6c6/text_witness",
+      "excerpt_sha256": "f1dbd2a5581d3b19cd3593e128a7d8de89334da8131e53e49e5c3bf29d93adba"
+    }
+  ]
+}

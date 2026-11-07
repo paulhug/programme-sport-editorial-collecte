@@ -1,0 +1,31 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-ph-c3-a8dre-20-28racine-29-2c-20di-8f92d0",
+    "url": "https://fr.wikisource.org/w/index.php?title=Ph%C3%A8dre%20%28Racine%29%2C%20Didot%2C%201854/Acte%20V&oldid=12358310",
+    "title": "Racine, Phèdre — Acte V",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T04:10:00Z",
+    "revision": "oldid 12358310",
+    "rights": "Jean Racine, mort en 1699 : domaine public. Vers lus sur fr.wikisource, édition Didot 1854, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9107"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-024b7fda4d649cec798ded3d",
+      "excerpt_pointer": "data/candidates.jsonl#w2-024b7fda4d649cec798ded3d/text_witness",
+      "excerpt_sha256": "97de50e932b354dd287580a8db3f76dac155bd8f93616728c072797443127bf3"
+    },
+    {
+      "candidate_id": "w2-dd3ad32621110833840f4514",
+      "excerpt_pointer": "data/candidates.jsonl#w2-dd3ad32621110833840f4514/text_witness",
+      "excerpt_sha256": "08f2484a475b6e7db7ac84ef0675fd73b6675e2144f9a82d4578abc862d9e945"
+    },
+    {
+      "candidate_id": "w2-38d65b6a83c6aaa9ec164d95",
+      "excerpt_pointer": "data/candidates.jsonl#w2-38d65b6a83c6aaa9ec164d95/text_witness",
+      "excerpt_sha256": "e79cbcfe8d598f63d4a3923042f19aeac33b46cafab5264750677a613bc74ba0"
+    }
+  ]
+}
