@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-86d298",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%202/09&oldid=7060295",
+    "title": "Hugo, Les Misérables — Tome 1/Livre 2/09",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:15:00Z",
+    "revision": "oldid 7060295",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9124"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b0ff11c21dc70354dc8f28fa",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b0ff11c21dc70354dc8f28fa/text_witness",
+      "excerpt_sha256": "e15335c95437d31ecf4d9c9b7295da2f304cd04efdceb6404bffd0dcfd4dc349"
+    }
+  ]
+}

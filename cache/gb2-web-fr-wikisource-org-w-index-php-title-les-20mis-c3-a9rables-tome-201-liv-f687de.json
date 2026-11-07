@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-f687de",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%202/07&oldid=7060293",
+    "title": "Hugo, Les Misérables — Tome 1/Livre 2/07",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:15:00Z",
+    "revision": "oldid 7060293",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9124"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-bfa6ab509a5a8b0c7776b2f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-bfa6ab509a5a8b0c7776b2f9/text_witness",
+      "excerpt_sha256": "ab02e704fc96495799eaa2465f25d27b42c98d624f112203ca99a55b67005d57"
+    }
+  ]
+}

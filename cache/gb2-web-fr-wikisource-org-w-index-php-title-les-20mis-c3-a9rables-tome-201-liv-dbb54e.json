@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-201-liv-dbb54e",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%201/Livre%201/11&oldid=7060262",
+    "title": "Hugo, Les Misérables — Tome 1/Livre 1/11",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T07:15:00Z",
+    "revision": "oldid 7060262",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9124"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-569280df92655f72ac57cd4a",
+      "excerpt_pointer": "data/candidates.jsonl#w2-569280df92655f72ac57cd4a/text_witness",
+      "excerpt_sha256": "4d5092b5b0945109d97ddb197e95f7fc1f736a2fa81a6ab95df91839c4b8cc03"
+    }
+  ]
+}
