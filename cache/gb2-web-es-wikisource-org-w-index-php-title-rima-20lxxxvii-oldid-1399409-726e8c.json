@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-rima-20lxxxvii-oldid-1399409-726e8c",
+    "url": "https://es.wikisource.org/w/index.php?title=Rima%20LXXXVII&oldid=1399409",
+    "title": "Bécquer, Rima LXXXVII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:40:00Z",
+    "revision": "oldid 1399409",
+    "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-d505870b233765c4a4c9c286",
+      "excerpt_pointer": "data/candidates.jsonl#w2-d505870b233765c4a4c9c286/text_witness",
+      "excerpt_sha256": "480ffe15cd79d79a0e9d207070af9ae113201fb9b694359be19e0ddae6cb6e39"
+    }
+  ]
+}

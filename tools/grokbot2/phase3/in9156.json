@@ -1,0 +1,631 @@
+{
+ "lot": "9156",
+ "sources": [
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-9e9842",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20XII&oldid=1614299",
+   "title": "Bécquer, Rima XII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614299",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-5ccb4a",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20XIX&oldid=1614306",
+   "title": "Bécquer, Rima XIX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614306",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-0a8699",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20XXIX&oldid=1614297",
+   "title": "Bécquer, Rima XXIX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614297",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-506776",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20XXXII&oldid=1614280",
+   "title": "Bécquer, Rima XXXII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614280",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-4c8861",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20XLVI&oldid=1614274",
+   "title": "Bécquer, Rima XLVI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614274",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-556bff",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20LVIII&oldid=1614249",
+   "title": "Bécquer, Rima LVIII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614249",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-6a0bcf",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20LIX&oldid=1614248",
+   "title": "Bécquer, Rima LIX",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614248",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-756289",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20LXII&oldid=1614260",
+   "title": "Bécquer, Rima LXII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614260",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-6246e1",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20LXVI&oldid=1614264",
+   "title": "Bécquer, Rima LXVI",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614264",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-1d30b5",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20LXVII&oldid=1614265",
+   "title": "Bécquer, Rima LXVII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614265",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-ded461",
+   "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20LXXII&oldid=1614245",
+   "title": "Bécquer, Rima LXXII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1614245",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  {
+   "id": "gb2-web-es-wikisource-org-w-index-php-title-rima-20lxxxvii-oldid-1399409-726e8c",
+   "url": "https://es.wikisource.org/w/index.php?title=Rima%20LXXXVII&oldid=1399409",
+   "title": "Bécquer, Rima LXXXVII",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T13:40:00Z",
+   "revision": "oldid 1399409",
+   "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-9e9842",
+   "locator": "Rima XII | Entre sus siete colores Bril",
+   "text_witness": "Entre sus siete colores Brillante el Iris lo ostenta.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Entre ses sept couleurs, l’arc-en-ciel le montre, brillant.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima XII",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima XII.",
+   "reference": "Gustavo Adolfo Bécquer, Rima XII, es.wikisource oldid 1614299.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-5ccb4a",
+   "locator": "Rima XIX | Cuando sobre el pecho inclin",
+   "text_witness": "Cuando sobre el pecho inclinas La melancólica frente, Una azucena tronchada Me pareces.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Quand tu penches sur la poitrine le front mélancolique, tu me sembles un lys coupé.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima XIX",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima XIX.",
+   "reference": "Gustavo Adolfo Bécquer, Rima XIX, es.wikisource oldid 1614306.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-0a8699",
+   "locator": "Rima XXIX | Creación de Dante era el lib",
+   "text_witness": "Creación de Dante era el libro, Era su Infierno.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Le livre était une création de Dante, c’était son Enfer.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima XXIX",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima XXIX.",
+   "reference": "Gustavo Adolfo Bécquer, Rima XXIX, es.wikisource oldid 1614297.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-506776",
+   "locator": "Rima XXXII | Quién reunió la tarde á la m",
+   "text_witness": "Quién reunió la tarde á la mañana?",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Qui a réuni le soir au matin ?",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima XXXII",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima XXXII.",
+   "reference": "Gustavo Adolfo Bécquer, Rima XXXII, es.wikisource oldid 1614280.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-4c8861",
+   "locator": "Rima XLVI | Porque no brota sangre de la",
+   "text_witness": "Porque no brota sangre de la herida...",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Parce qu’il ne jaillit pas de sang de la blessure…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima XLVI",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima XLVI.",
+   "reference": "Gustavo Adolfo Bécquer, Rima XLVI, es.wikisource oldid 1614274.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-556bff",
+   "locator": "Rima LVIII | Pues aspírale, acércale á tu",
+   "text_witness": "Pues aspírale, acércale á tus labios, Y déjale después.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Alors aspire-le, approche-le de tes lèvres, et laisse-le ensuite.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima LVIII",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima LVIII.",
+   "reference": "Gustavo Adolfo Bécquer, Rima LVIII, es.wikisource oldid 1614249.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-6a0bcf",
+   "locator": "Rima LIX | Algún día Sabrás, niña, por ",
+   "text_witness": "Algún día Sabrás, niña, por qué; Tú acaso lo sospechas, Y yo lo sé.",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Un jour tu sauras, petite, pourquoi ; toi tu le soupçonnes peut-être, et moi je le sais.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima LIX",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima LIX.",
+   "reference": "Gustavo Adolfo Bécquer, Rima LIX, es.wikisource oldid 1614248.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-756289",
+   "locator": "Rima LXII | La brilladora luz es la aleg",
+   "text_witness": "La brilladora luz es la alegría, La temerosa sombra es el pesar: ¡Ay!",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "La lumière qui brille est la joie, l’ombre craintive est le chagrin.",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima LXII",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima LXII.",
+   "reference": "Gustavo Adolfo Bécquer, Rima LXII, es.wikisource oldid 1614260.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-6246e1",
+   "locator": "Rima LXVI | Qué hermoso es ver el día!",
+   "text_witness": "Qué hermoso es ver el día!",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Qu’il est beau de voir le jour !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima LXVI",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima LXVI.",
+   "reference": "Gustavo Adolfo Bécquer, Rima LXVI, es.wikisource oldid 1614264.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-1d30b5",
+   "locator": "Rima LXVII | Qué hermoso es cuando hay su",
+   "text_witness": "Qué hermoso es cuando hay sueño Dormir bien...",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Qu’il est beau, quand on a sommeil, de bien dormir…",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima LXVII",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima LXVII.",
+   "reference": "Gustavo Adolfo Bécquer, Rima LXVII, es.wikisource oldid 1614265.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-ded461",
+   "locator": "Rima LXXII | Lo que yo adoro Sólo es verd",
+   "text_witness": "Lo que yo adoro Sólo es verdad: ¡La Libertad!",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Ce que j’adore n’a qu’une vérité : la Liberté !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima LXXII",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima LXXII.",
+   "reference": "Gustavo Adolfo Bécquer, Rima LXXII, es.wikisource oldid 1614245.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-es-wikisource-org-w-index-php-title-rima-20lxxxvii-oldid-1399409-726e8c",
+   "locator": "Rima LXXXVII | Quién fuera luna, quién fuer",
+   "text_witness": "Quién fuera luna, quién fuera brisa, quién fuera sol!",
+   "witness_language": "es",
+   "original_language": "es",
+   "witness_is_original": true,
+   "translation_fr": "Qui serait lune, qui serait brise, qui serait soleil !",
+   "translation_by": "Grok Bot 2 — traduction française de travail, non officielle, non publiée",
+   "author": "Gustavo Adolfo Bécquer",
+   "character": null,
+   "work": {
+    "title": "Rima LXXXVII",
+    "year": null,
+    "medium": "poème"
+   },
+   "context_fr": "Rima LXXXVII.",
+   "reference": "Gustavo Adolfo Bécquer, Rima LXXXVII, es.wikisource oldid 1399409.",
+   "kind": "real_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : espagnol Wikisource, oldid figé. Note Grok Bot 2 : A.",
+    "Auteur « Bécquer » : le nom est sur la page. Mort en 1870.",
+    "Traduction française de travail Grok Bot 2, non officielle, non publiée."
+   ],
+   "categories": [
+    "POESIE",
+    "ESPAGNE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "LYRIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

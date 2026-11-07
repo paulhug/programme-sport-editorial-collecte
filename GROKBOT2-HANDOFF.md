@@ -229,12 +229,12 @@ Pages Wikiquote déjà consommées par Grok Bot 2 : voir les `source_id` `gb2-*`
 Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre ici.
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
-- Dernier lot publié : **9155**
-- SHA de ce lot : `8069b7a10f13d83ecc18d72b9fbbb7651a64e089`
-- Parent avant le lot : `2d610c67dd8383d4a30ed7a19628d147b959ee91`
-- Phrases prêtes dans le fichier d'entrée : 14 ; langues : en ; mots témoins : 150
-- Œuvres du lot : The Innocents Abroad
-- Prochain lot : **9156**
+- Dernier lot publié : **9156**
+- SHA de ce lot : `en attente de confirmation post-push`
+- Parent avant le lot : `b37b1de461a9eed0260eeeb223b02e00426879b1`
+- Phrases prêtes dans le fichier d'entrée : 12 ; langues : es ; mots témoins : 113
+- Œuvres du lot : Rimas
+- Prochain lot : **9157**
 - Filtre de sélection : `gnomic-v1` (phrases générales, 8–24 mots, page Wikisource rouverte). Ce n'est pas une sélection éditoriale finale.
 - Préfixes sans pages ou déjà parcourus : Madame Bovary/, Salammbô/
 - Faible rendement (laissés de côté) : aucun
@@ -256,6 +256,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9146–9153 : Aozora Akutagawa 14 `76ed919` ; Leopardi Pensieri 11 `0fd8d09` ; Courteline 14 `371ab7f` ; Bécquer 14 `e8e2a36` ; Tchekhov 10 `e20163c` ; Miller Center 12 `3977606` ; Miyazawa 10 `f6c1381` ; Sōseki suite 12 `10344fb`. Renard Journal, Kafka, Rilke, Machado : pas de découpage propre. Intertitres muets non ouverts. Prochain lot 9154.
 - Langues sans espaces : 50 caractères utiles par page, cumulés, hors ponctuation et rubi. `ingest` refuse le dépassement. L’historique n’est pas réécrit. Sept pages déjà au-dessus sont listées dans `reports/grokbot2/unspaced-char-budget.json` pour décision de Claude. Les lots 9146, 9152 et 9153 restent sous le plafond (max 36, 40 et 36). Le lot 9082 dépasse par cumul de page : 草枕 68, 人間失格 57.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 

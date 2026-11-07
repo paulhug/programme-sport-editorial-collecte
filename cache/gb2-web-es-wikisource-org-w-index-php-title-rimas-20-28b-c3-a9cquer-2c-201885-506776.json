@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-es-wikisource-org-w-index-php-title-rimas-20-28b-c3-a9cquer-2c-201885-506776",
+    "url": "https://es.wikisource.org/w/index.php?title=Rimas%20%28B%C3%A9cquer%2C%201885%29/Rima%20XXXII&oldid=1614280",
+    "title": "Bécquer, Rima XXXII",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T13:40:00Z",
+    "revision": "oldid 1614280",
+    "rights": "Gustavo Adolfo Bécquer, mort en 1870 : domaine public. Espagnol lu sur es.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9156"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-9ec2451f9b4fbcb3b4d39636",
+      "excerpt_pointer": "data/candidates.jsonl#w2-9ec2451f9b4fbcb3b4d39636/text_witness",
+      "excerpt_sha256": "eb9d7f8b2f3f33616332c076384fcf1ff0b0ab5083fa1268421cc37642073692"
+    }
+  ]
+}
