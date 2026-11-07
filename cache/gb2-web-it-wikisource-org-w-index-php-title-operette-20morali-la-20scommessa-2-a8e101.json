@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-la-20scommessa-2-a8e101",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/La%20scommessa%20di%20Prometeo&oldid=3736145",
+    "title": "Leopardi, Operette morali — La scommessa di Prometeo",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736145",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fb3ff4fdb6d9e0540516b35c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb3ff4fdb6d9e0540516b35c/text_witness",
+      "excerpt_sha256": "d7506ea20c923a7d7efacfd8b2fa30a3e16bcbdd7afa8d41ac61646e0d691fdf"
+    }
+  ]
+}

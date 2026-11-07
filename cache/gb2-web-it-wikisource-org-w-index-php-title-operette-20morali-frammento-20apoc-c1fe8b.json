@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-frammento-20apoc-c1fe8b",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Frammento%20apocrifo%20di%20Stratone%20da%20Lampsaco/Della%20origine%20del%20mondo&oldid=3736130",
+    "title": "Leopardi, Operette morali — Frammento apocrifo di Stratone da Lampsaco",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736130",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-5ad0d846172b8f934a4977e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-5ad0d846172b8f934a4977e4/text_witness",
+      "excerpt_sha256": "df990b1f22429a342059a9be46d2715c5b16b439d22a8f34e64b2104c5dab519"
+    }
+  ]
+}

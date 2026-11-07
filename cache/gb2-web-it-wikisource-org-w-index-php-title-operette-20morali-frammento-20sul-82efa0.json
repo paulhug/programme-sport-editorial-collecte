@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-frammento-20sul-82efa0",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Frammento%20sul%20suicidio&oldid=3736132",
+    "title": "Leopardi, Operette morali — Frammento sul suicidio",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736132",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-aee6794cacebab8168472edb",
+      "excerpt_pointer": "data/candidates.jsonl#w2-aee6794cacebab8168472edb/text_witness",
+      "excerpt_sha256": "7f49f467141c83a0b727a19115c1ae6bc932f5a5c66290cc1a3ff3bf6eef8941"
+    }
+  ]
+}

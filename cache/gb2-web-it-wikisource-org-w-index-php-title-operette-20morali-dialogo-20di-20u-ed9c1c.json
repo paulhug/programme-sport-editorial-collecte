@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20di-20u-ed9c1c",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20di%20un%20lettore%20di%20umanit%C3%A0%20e%20di%20Sallustio&oldid=3736125",
+    "title": "Leopardi, Operette morali — Dialogo di un lettore di umanità e di Sall",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736125",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-e973537ae2339f9237f91fee",
+      "excerpt_pointer": "data/candidates.jsonl#w2-e973537ae2339f9237f91fee/text_witness",
+      "excerpt_sha256": "214ce460a7f3e93aeba069561b4faddca4a0f56e4e91905cc76cfe33c33d8bbd"
+    }
+  ]
+}

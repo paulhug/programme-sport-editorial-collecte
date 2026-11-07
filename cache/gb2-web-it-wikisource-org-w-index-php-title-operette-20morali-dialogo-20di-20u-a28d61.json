@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20di-20u-a28d61",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20di%20un%20venditore%20d%27almanacchi%20e%20di%20un%20passeggere&oldid=3736126",
+    "title": "Leopardi, Operette morali — Dialogo di un venditore d'almanacchi e di ",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736126",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b90311a569b1fca43f1623e4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b90311a569b1fca43f1623e4/text_witness",
+      "excerpt_sha256": "b18d30eb6c45e3ad491bd6f8469b3092ed6568faa402581147f6cf52be2394a1"
+    }
+  ]
+}

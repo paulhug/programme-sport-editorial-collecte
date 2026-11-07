@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20di-20u-c0495b",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20di%20un%20fisico%20e%20di%20un%20metafisico&oldid=3736124",
+    "title": "Leopardi, Operette morali — Dialogo di un fisico e di un metafisico",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736124",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-8cfc7c38c0d3d479121a1ffd",
+      "excerpt_pointer": "data/candidates.jsonl#w2-8cfc7c38c0d3d479121a1ffd/text_witness",
+      "excerpt_sha256": "72cdcb7c8182ad82571dae012f57a274b827b2db0ead60c6199cefbae95648d3"
+    }
+  ]
+}

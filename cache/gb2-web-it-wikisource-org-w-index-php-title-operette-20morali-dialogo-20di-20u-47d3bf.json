@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20di-20u-47d3bf",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20di%20un%20Folletto%20e%20di%20uno%20Gnomo&oldid=3736121",
+    "title": "Leopardi, Operette morali — Dialogo di un Folletto e di uno Gnomo",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736121",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c770ac0ed49543d50273e3c4",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c770ac0ed49543d50273e3c4/text_witness",
+      "excerpt_sha256": "85edf62b3ebe48c3a740b7c5035249c74877240dcf524db6f094a3dd78737f8a"
+    }
+  ]
+}

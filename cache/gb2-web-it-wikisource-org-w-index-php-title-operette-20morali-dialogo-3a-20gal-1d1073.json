@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-3a-20gal-1d1073",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%3A%20Galantuomo%20e%20Mondo&oldid=3736108",
+    "title": "Leopardi, Operette morali — Dialogo: Galantuomo e Mondo",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736108",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-097171c5b3a3d80a379b9a06",
+      "excerpt_pointer": "data/candidates.jsonl#w2-097171c5b3a3d80a379b9a06/text_witness",
+      "excerpt_sha256": "14366727369534de3119afd6d5740fd5979f61b1e448cacbf48b493f67231c0e"
+    }
+  ]
+}

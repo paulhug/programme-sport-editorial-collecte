@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-proposta-20di-20-9e744c",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Proposta%20di%20premi%20fatta%20dall%27Accademia%20dei%20Sillografi&oldid=3736150",
+    "title": "Leopardi, Operette morali — Proposta di premi fatta dall'Accademia dei",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736150",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-883cd0706ba50718d0a1c9be",
+      "excerpt_pointer": "data/candidates.jsonl#w2-883cd0706ba50718d0a1c9be/text_witness",
+      "excerpt_sha256": "29995bf07a475d94a81999f032ae581d6d27633dc64d30f02b6249301392e9c0"
+    }
+  ]
+}

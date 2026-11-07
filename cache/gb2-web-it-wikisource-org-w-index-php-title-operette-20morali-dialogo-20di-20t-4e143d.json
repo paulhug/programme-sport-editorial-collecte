@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20di-20t-4e143d",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20di%20Timandro%20e%20di%20Eleandro&oldid=3736118",
+    "title": "Leopardi, Operette morali — Dialogo di Timandro e di Eleandro",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736118",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-887ae29642eb79c5f133a5f9",
+      "excerpt_pointer": "data/candidates.jsonl#w2-887ae29642eb79c5f133a5f9/text_witness",
+      "excerpt_sha256": "8440d6607588a2b6b2d093ef1636d3389e4d8d1c30f06372f248070f3792ca48"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-it-wikisource-org-w-index-php-title-operette-20morali-dialogo-20di-20t-307de8",
+    "url": "https://it.wikisource.org/w/index.php?title=Operette%20morali/Dialogo%20di%20Tristano%20e%20di%20un%20amico&oldid=3736120",
+    "title": "Leopardi, Operette morali — Dialogo di Tristano e di un amico",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T14:00:00Z",
+    "revision": "oldid 3736120",
+    "rights": "Giacomo Leopardi, mort en 1837 : domaine public. Italien lu sur it.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9158"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-fb705aba794c10fb9aab5167",
+      "excerpt_pointer": "data/candidates.jsonl#w2-fb705aba794c10fb9aab5167/text_witness",
+      "excerpt_sha256": "c048f7498a4df84d464bff91b068b8932e75d48c2fc52061b4001ac9f988fc8c"
+    }
+  ]
+}
