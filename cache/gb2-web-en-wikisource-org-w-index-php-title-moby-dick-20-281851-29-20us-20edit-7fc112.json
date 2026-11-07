@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-7fc112",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2032&oldid=11320584",
+    "title": "Melville, Moby-Dick — Chapter 32",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:00:00Z",
+    "revision": "oldid 11320584",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9111"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b09bca772c81d5405cd4c752",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b09bca772c81d5405cd4c752/text_witness",
+      "excerpt_sha256": "cae1bb67c2ca3fd17d160535bb96a35e71bd16a650e83c0442d909160722622e"
+    }
+  ]
+}

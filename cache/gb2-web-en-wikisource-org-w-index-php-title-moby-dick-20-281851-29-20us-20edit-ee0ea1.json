@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-ee0ea1",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2041&oldid=11321400",
+    "title": "Melville, Moby-Dick — Chapter 41",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:00:00Z",
+    "revision": "oldid 11321400",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9111"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-66ee6ada6902f20d2a1a4a88",
+      "excerpt_pointer": "data/candidates.jsonl#w2-66ee6ada6902f20d2a1a4a88/text_witness",
+      "excerpt_sha256": "b847c62a5dc2e3e6304d29914fd5431f9756b48d3ad1005eb0bce76753eb2e8d"
+    }
+  ]
+}

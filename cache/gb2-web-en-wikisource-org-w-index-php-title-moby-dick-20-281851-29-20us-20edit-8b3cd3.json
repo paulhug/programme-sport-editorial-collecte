@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-8b3cd3",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%209&oldid=11319177",
+    "title": "Melville, Moby-Dick — Chapter 9",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:00:00Z",
+    "revision": "oldid 11319177",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9111"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-77bb644295cc9bd5d28c5e6b",
+      "excerpt_pointer": "data/candidates.jsonl#w2-77bb644295cc9bd5d28c5e6b/text_witness",
+      "excerpt_sha256": "643f5601fcd6ffb5ba71e500a354a3bfd06c8f75bf5be3ab35f2e0ffb1d5dddc"
+    }
+  ]
+}

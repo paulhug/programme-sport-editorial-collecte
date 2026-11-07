@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-566b37",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%201&oldid=10617656",
+    "title": "Melville, Moby-Dick — Chapter 1",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:00:00Z",
+    "revision": "oldid 10617656",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9111"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-a50b6a4d1a7a483017755814",
+      "excerpt_pointer": "data/candidates.jsonl#w2-a50b6a4d1a7a483017755814/text_witness",
+      "excerpt_sha256": "3506e133a9584993457140c7e29cf7a819c4dd7439286df9cbdbd39ee0ac3780"
+    }
+  ]
+}

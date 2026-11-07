@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-57112c",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2037&oldid=11320765",
+    "title": "Melville, Moby-Dick — Chapter 37",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:00:00Z",
+    "revision": "oldid 11320765",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9111"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-c256aa28627f9a7ac1890a8c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-c256aa28627f9a7ac1890a8c/text_witness",
+      "excerpt_sha256": "07d6856b5a90e6680a44341fc5e7a23b2683ae710b33d003ca2a958a7b44884c"
+    }
+  ]
+}

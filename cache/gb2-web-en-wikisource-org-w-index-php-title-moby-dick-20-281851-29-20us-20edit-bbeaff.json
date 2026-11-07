@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-moby-dick-20-281851-29-20us-20edit-bbeaff",
+    "url": "https://en.wikisource.org/w/index.php?title=Moby-Dick%20%281851%29%20US%20edition/Chapter%2026&oldid=11320378",
+    "title": "Melville, Moby-Dick — Chapter 26",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T05:00:00Z",
+    "revision": "oldid 11320378",
+    "rights": "Herman Melville, mort en 1891 : domaine public. Anglais de l’édition américaine de 1851 lu sur en.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9111"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-b912fefdbc19995527cc9fb5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-b912fefdbc19995527cc9fb5/text_witness",
+      "excerpt_sha256": "5a9c70b3d8ebeeeb4cfecceeb0f85e61756980e906544125910a8baabf9e6591"
+    }
+  ]
+}
