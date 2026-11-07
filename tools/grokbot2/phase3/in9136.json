@@ -1,0 +1,749 @@
+{
+ "lot": "9136",
+ "sources": [
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-b9d4cb",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%201/02&oldid=7218297",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 1/02",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218297",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-0d2442",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%201/06&oldid=7218306",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 1/06",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218306",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-a8d1a8",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%201/12&oldid=7218319",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 1/12",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218319",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-ab159d",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%201/17&oldid=7218334",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 1/17",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218334",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-a8b3b6",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%201/18&oldid=7218336",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 1/18",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218336",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-05ce57",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%202/03&oldid=7218352",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 2/03",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218352",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-f0ae27",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%202/04&oldid=7218354",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 2/04",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218354",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-dab2b2",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%202/05&oldid=7218355",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 2/05",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218355",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-8b63a9",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%202/06&oldid=7218358",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 2/06",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218358",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-1ee260",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%203/01&oldid=7218360",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 3/01",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218360",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-18aa58",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%203/02&oldid=7218362",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 3/02",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218362",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-b2aac5",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%203/05&oldid=7218368",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 3/05",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218368",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-3a67a0",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%203/07&oldid=7218374",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 3/07",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218374",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  {
+   "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-1804bb",
+   "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%203/09&oldid=7218378",
+   "title": "Hugo, Les Misérables — Tome 5/Livre 3/09",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-07T09:20:00Z",
+   "revision": "oldid 7218378",
+   "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  }
+ ],
+ "proposals": [
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-b9d4cb",
+   "locator": "Les Misérables, Tome 5/Livre 1/02 | Des oiseaux y volaient avec des cris de ",
+   "text_witness": "Des oiseaux y volaient avec des cris de bonheur.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 1/02.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 1/02, fr.wikisource oldid 7218297.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-0d2442",
+   "locator": "Les Misérables, Tome 5/Livre 1/06 | Marius, insistons-y, était sous l’ombre ",
+   "text_witness": "Marius, insistons-y, était sous l’ombre des grandes ailes ténébreuses ouvertes sur les agonisants.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 1/06.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 1/06, fr.wikisource oldid 7218306.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-a8d1a8",
+   "locator": "Les Misérables, Tome 5/Livre 1/12 | Le prosaïsme du mobile n’ôtait rien à la",
+   "text_witness": "Le prosaïsme du mobile n’ôtait rien à la bravoure du mouvement.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 1/12.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 1/12, fr.wikisource oldid 7218319.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-ab159d",
+   "locator": "Les Misérables, Tome 5/Livre 1/17 | Il y en eut assez pour le vieillard et p",
+   "text_witness": "Il y en eut assez pour le vieillard et pour l’enfant.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 1/17.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 1/17, fr.wikisource oldid 7218334.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-a8b3b6",
+   "locator": "Les Misérables, Tome 5/Livre 1/18 | Rien de ce qui caractérise cette surpren",
+   "text_witness": "Rien de ce qui caractérise cette surprenante guerre des rues ne doit être omis.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 1/18.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 1/18, fr.wikisource oldid 7218336.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-05ce57",
+   "locator": "Les Misérables, Tome 5/Livre 2/03 | Il y avait, chose infâme, des inondation",
+   "text_witness": "Il y avait, chose infâme, des inondations d’égout.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 2/03.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 2/03, fr.wikisource oldid 7218352.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-f0ae27",
+   "locator": "Les Misérables, Tome 5/Livre 2/04 | Le pauvre diable avait fini par se noyer",
+   "text_witness": "Le pauvre diable avait fini par se noyer dans l’égout.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 2/04.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 2/04, fr.wikisource oldid 7218354.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-dab2b2",
+   "locator": "Les Misérables, Tome 5/Livre 2/05 | Entre l’égout ancien et l’égout actuel, ",
+   "text_witness": "Entre l’égout ancien et l’égout actuel, il y a une révolution.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 2/05.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 2/05, fr.wikisource oldid 7218355.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-8b63a9",
+   "locator": "Les Misérables, Tome 5/Livre 2/06 | L’égout est le vice que la ville a dans ",
+   "text_witness": "L’égout est le vice que la ville a dans le sang.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 2/06.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 2/06, fr.wikisource oldid 7218358.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-1ee260",
+   "locator": "Les Misérables, Tome 5/Livre 3/01 | L’obscurité était plus profonde que jama",
+   "text_witness": "L’obscurité était plus profonde que jamais, mais cette profondeur le rassurait.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 3/01.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 3/01, fr.wikisource oldid 7218360.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-18aa58",
+   "locator": "Les Misérables, Tome 5/Livre 3/02 | Elle était la lumière et il était l’ombr",
+   "text_witness": "Elle était la lumière et il était l’ombre.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 3/02.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 3/02, fr.wikisource oldid 7218362.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-b2aac5",
+   "locator": "Les Misérables, Tome 5/Livre 3/05 | La mort rachète quelquefois son atrocité",
+   "text_witness": "La mort rachète quelquefois son atrocité par une certaine dignité terrible.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 3/05.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 3/05, fr.wikisource oldid 7218368.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-3a67a0",
+   "locator": "Les Misérables, Tome 5/Livre 3/07 | Cette fois, ce n’était pas la lumière te",
+   "text_witness": "Cette fois, ce n’était pas la lumière terrible, c’était la lumière bonne et blanche.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 3/07.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 3/07, fr.wikisource oldid 7218374.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  },
+  {
+   "source_id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-1804bb",
+   "locator": "Les Misérables, Tome 5/Livre 3/09 | C’était la part du feu, qu’il ne faut ja",
+   "text_witness": "C’était la part du feu, qu’il ne faut jamais refuser.",
+   "witness_language": "fr",
+   "original_language": "fr",
+   "witness_is_original": true,
+   "translation_fr": null,
+   "translation_by": null,
+   "author": "Victor Hugo",
+   "character": null,
+   "work": {
+    "title": "Les Misérables",
+    "year": null,
+    "medium": "roman"
+   },
+   "context_fr": "Tome 5/Livre 3/09.",
+   "reference": "Victor Hugo, Les Misérables, Tome 5/Livre 3/09, fr.wikisource oldid 7218378.",
+   "kind": "fiction_quote",
+   "verification": "opened_text_match",
+   "verified_fields": [
+    "text_witness",
+    "work.title",
+    "author"
+   ],
+   "uncertainties": [
+    "Niveau de témoin : français Wikisource, oldid figé ; fac-similé non contrôlé. Note Grok Bot 2 : A.",
+    "Auteur « Victor Hugo » : le nom est sur la page ouverte.",
+    "Année non lue : champ year laissé vide."
+   ],
+   "categories": [
+    "LITTERATURE",
+    "FRANCE"
+   ],
+   "tones": [
+    "MELANCHOLIC",
+    "IRONIC"
+   ],
+   "protected": false,
+   "rights_review_required": false
+  }
+ ]
+}

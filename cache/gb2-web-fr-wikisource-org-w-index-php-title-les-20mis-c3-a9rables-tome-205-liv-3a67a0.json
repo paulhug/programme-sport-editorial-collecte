@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-3a67a0",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%203/07&oldid=7218374",
+    "title": "Hugo, Les Misérables — Tome 5/Livre 3/07",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:20:00Z",
+    "revision": "oldid 7218374",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-4e1a8b35ab6b44ff1a6ec3d5",
+      "excerpt_pointer": "data/candidates.jsonl#w2-4e1a8b35ab6b44ff1a6ec3d5/text_witness",
+      "excerpt_sha256": "3e09620eb6befdce5b57e249a796c67790f6f526e6673629bfe7af92b0a20965"
+    }
+  ]
+}

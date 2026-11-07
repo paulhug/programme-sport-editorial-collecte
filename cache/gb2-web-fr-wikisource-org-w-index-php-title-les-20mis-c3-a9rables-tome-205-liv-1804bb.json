@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-fr-wikisource-org-w-index-php-title-les-20mis-c3-a9rables-tome-205-liv-1804bb",
+    "url": "https://fr.wikisource.org/w/index.php?title=Les%20Mis%C3%A9rables/Tome%205/Livre%203/09&oldid=7218378",
+    "title": "Hugo, Les Misérables — Tome 5/Livre 3/09",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T09:20:00Z",
+    "revision": "oldid 7218378",
+    "rights": "Victor Hugo, mort en 1885 : domaine public. Français lu sur fr.wikisource, oldid figé. Fac-similé non contrôlé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9136"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-1df300780c585299ef35909c",
+      "excerpt_pointer": "data/candidates.jsonl#w2-1df300780c585299ef35909c/text_witness",
+      "excerpt_sha256": "4c0c77d01cf71a82125097589c2a55787e47b1144507b3ae28e4eb46252a912b"
+    }
+  ]
+}
