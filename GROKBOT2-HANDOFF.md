@@ -230,7 +230,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 
 - Branche exclusive : `grokbot/editorial-citations-2027` (fast-forward uniquement, pas de PR, pas de fusion).
 - Dernier lot publié : **9140**
-- SHA de ce lot : `en attente de confirmation post-push`
+- SHA de ce lot : `37c7205a1ba5da654b3da208b6a371421975559e`
 - Parent avant le lot : `b38b3aab05dab034dfc1533499205513cbb1bad3`
 - Phrases prêtes dans le fichier d'entrée : 14 ; langues : en ; mots témoins : 157
 - Œuvres du lot : The Innocents Abroad
@@ -255,6 +255,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9130–9137 : Misérables II 12 `3316fbe` ; Dickens restants 12 `465428d` ; Treasure Island restants 14 `f3310bf` ; Misérables III 14 `255008b` ; IV 14 `5464877` ; V barricade 14 `d9fc038` ; V égout 14 `a82ee1b` ; III suite 14 `abee54d`. Anna s’arrête aux parties I-II. Candide Beuchot presque épuisé en phrases courtes. Prochain lot 9138.
 <!-- REPRISE-COURANTE-END -->
+
 
 
 
