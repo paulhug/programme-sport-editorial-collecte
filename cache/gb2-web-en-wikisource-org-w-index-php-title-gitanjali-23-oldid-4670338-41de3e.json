@@ -1,0 +1,21 @@
+{
+  "source": {
+    "id": "gb2-web-en-wikisource-org-w-index-php-title-gitanjali-23-oldid-4670338-41de3e",
+    "url": "https://en.wikisource.org/w/index.php?title=Gitanjali/23&oldid=4670338",
+    "title": "Tagore, Gitanjali — 23",
+    "nature": "primary",
+    "access": "opened",
+    "checked_at": "2026-11-07T10:10:00Z",
+    "revision": "oldid 4670338",
+    "rights": "Rabindranath Tagore, mort en 1941 : domaine public (délai de 70 ans écoulé ; publication de 1912-1913, antérieure à 1930). Anglais de Tagore lu sur en.wikisource, oldid figé.",
+    "quote_budget_words": 25,
+    "retrieval_ref": "grokbot2-2026-11-07-lot9141"
+  },
+  "receipts": [
+    {
+      "candidate_id": "w2-94aa053eb4dd27747045d4ce",
+      "excerpt_pointer": "data/candidates.jsonl#w2-94aa053eb4dd27747045d4ce/text_witness",
+      "excerpt_sha256": "1c70fea41b8214d0e0f856974ce01e31e020d2c58db41ebc230e6afc9779382e"
+    }
+  ]
+}
