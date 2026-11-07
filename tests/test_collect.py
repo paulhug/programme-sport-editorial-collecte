@@ -126,6 +126,23 @@ class CollectTest(unittest.TestCase):
         self.assertEqual("2026-10-10T19:02:00+00:00", collect.retry_after("Sat, 10 Oct 2026 19:02:00 GMT", now).isoformat())
         self.assertIsNone(collect.retry_after("invalid", now))
 
+    def test_unspaced_script_counts_characters_not_one_token(self):
+        self.assertEqual(1, collect.words("よだかは、実にみにくい鳥です。"))
+        self.assertEqual(13, collect.substantive_chars("よだかは、実にみにくい鳥です。"))
+        self.assertTrue(collect.uses_unspaced_budget("よだかは、実にみにくい鳥です。", "ja"))
+        self.assertFalse(collect.uses_unspaced_budget("A spaced English sentence.", "en"))
+        source = dict(self.source, id="ja", url="https://example.org/ja", quote_budget_words=25)
+        short = dict(self.p, source_id="ja", locator="ja-1", witness_language="ja", original_language="ja",
+                     text_witness="あ" * 30, translation_fr="Court.")
+        more = dict(short, locator="ja-2", text_witness="い" * 30)
+        with self.assertRaisesRegex(ValueError, "Unspaced-script page budget"):
+            self.ingest([short, more], [source])
+        self.assertFalse((self.root / "data/candidates.jsonl").exists())
+        self.ingest([short], [source])
+        self.assertEqual(1, len(collect.read_rows(self.root / "data/candidates.jsonl")))
+        audit = collect.unspaced_page_audit(self.root)
+        self.assertEqual(0, audit["over_budget"])
+
     def test_lot_730_identities_stay_frozen(self):
         root = Path(__file__).resolve().parents[1]
         rows = collect.read_rows(root / "data/candidates.jsonl")

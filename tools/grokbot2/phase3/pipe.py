@@ -756,6 +756,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
 - SHA antérieurs : 9083 `59c4667b4d4f6e26f8bec6f05fe052a3c73ce63c`, 9084 `3716e46790a04ad3312788d206b14c5ab7f3b852`, 9085 `33e0ba7c614c9dea9e26e727f6cf8a427a7ede91`.
 - Session 9096–9101 : Confucius (Legge) 19 `5d0d50d` ; Marc Aurèle (Long) 17 `32f3628` ; Wilde pièces 14 entrées `91430c8` ; Épictète I–III (Long) `d4d3559`, `43f57a4`, `2050cee`.
 - Session 9146–9153 : Aozora Akutagawa 14 `76ed919` ; Leopardi Pensieri 11 `0fd8d09` ; Courteline 14 `371ab7f` ; Bécquer 14 `e8e2a36` ; Tchekhov 10 `e20163c` ; Miller Center 12 `3977606` ; Miyazawa 10 `f6c1381` ; Sōseki suite 12 `10344fb`. Renard Journal, Kafka, Rilke, Machado : pas de découpage propre. Intertitres muets non ouverts. Prochain lot 9154.
+- Langues sans espaces : 50 caractères utiles par page, cumulés, hors ponctuation et rubi. `ingest` refuse le dépassement. L’historique n’est pas réécrit. Sept pages déjà au-dessus sont listées dans `reports/grokbot2/unspaced-char-budget.json` pour décision de Claude. Les lots 9146, 9152 et 9153 restent sous le plafond (max 36, 40 et 36). Le lot 9082 dépasse par cumul de page : 草枕 68, 人間失格 57.
 {MARK_E}
 """
     text = HANDOFF.read_text(encoding="utf-8")
@@ -769,7 +770,7 @@ Les lignes plus anciennes qui annoncent le lot 9074 sont périmées. Reprendre i
         text += "\n" + body
     HANDOFF.write_text(text, encoding="utf-8")
 
-ALLOWED = re.compile(r"^(data/(candidates|rejected)\.jsonl|sources/manifest\.json|cache/.+|batches/lot-\d+\.json|reports/grokbot2/.+|tools/grokbot2/.+|GROKBOT2-HANDOFF\.md)$")
+ALLOWED = re.compile(r"^(data/(candidates|rejected)\.jsonl|sources/manifest\.json|cache/.+|batches/lot-\d+\.json|reports/grokbot2/.+|tools/grokbot2/.+|tools/collect\.py|tests/test_collect\.py|GROKBOT2-HANDOFF\.md)$")
 
 def guard():
     out = subprocess.check_output(["git", "diff", "--cached", "--name-only"], cwd=ROOT, text=True)

@@ -1,0 +1,275 @@
+{
+ "rule": "Langues sans espaces (ja, zh, th, lo, km, my, ou témoin CJK d'un seul jeton) : au plus 50 caractères utiles par page, cumulés. La ponctuation et les rubi ne comptent pas. Les lettres et les chiffres comptent.",
+ "enforced_on": "ingest des nouveaux lots, à partir de ce commit. verify signale le nombre de pages au-dessus du plafond et ne rejette pas l'historique.",
+ "history": "Aucune fiche supprimée, aucun texte réécrit.",
+ "focus_lots_within_cap": [
+  {
+   "lot": "9146",
+   "pages": 14,
+   "max_chars": 36,
+   "within_cap": true
+  },
+  {
+   "lot": "9152",
+   "pages": 10,
+   "max_chars": 40,
+   "within_cap": true
+  },
+  {
+   "lot": "9153",
+   "pages": 12,
+   "max_chars": 36,
+   "within_cap": true
+  }
+ ],
+ "pages_measured": 82,
+ "pages_over_cap": 7,
+ "over_budget": [
+  {
+   "url": "https://www.aozora.gr.jp/cards/000148/files/789_14547.html",
+   "language": "ja",
+   "chars": 112,
+   "cap": 50,
+   "over_by": 62,
+   "lots": [
+    "741",
+    "9079"
+   ],
+   "candidate_ids": [
+    "w2-c5b6a63abeb429e6c50d4e66",
+    "w2-a9d29696a6191f21acdda06f",
+    "w2-6a298802dbd07256499a23dd",
+    "w2-4ec45d285bba90311f2ceb35",
+    "w2-5b3c379cc32bce950aa04158"
+   ],
+   "fragments": [
+    {
+     "id": "w2-c5b6a63abeb429e6c50d4e66",
+     "lot": "741",
+     "chars": 14,
+     "witness": "吾輩は猫である。名前はまだ無い。"
+    },
+    {
+     "id": "w2-a9d29696a6191f21acdda06f",
+     "lot": "741",
+     "chars": 15,
+     "witness": "人間と生れたら教師となるに限る。"
+    },
+    {
+     "id": "w2-6a298802dbd07256499a23dd",
+     "lot": "9079",
+     "chars": 34,
+     "witness": "人間は自分よりほかに笑えるものが無いように思っているのは間違いである"
+    },
+    {
+     "id": "w2-4ec45d285bba90311f2ceb35",
+     "lot": "9079",
+     "chars": 26,
+     "witness": "真似をする点において蝉は人間に劣らぬくらい馬鹿である"
+    },
+    {
+     "id": "w2-5b3c379cc32bce950aa04158",
+     "lot": "9079",
+     "chars": 23,
+     "witness": "だから人から珍重される人間ほど怪しいものはない"
+    }
+   ],
+   "decision": "laissé en place ; à trancher par Claude. Historique non réécrit."
+  },
+  {
+   "url": "https://www.aozora.gr.jp/cards/000148/files/752_14964.html",
+   "language": "ja",
+   "chars": 100,
+   "cap": 50,
+   "over_by": 50,
+   "lots": [
+    "9079"
+   ],
+   "candidate_ids": [
+    "w2-40205b74a59c48c0940765c5",
+    "w2-f0d701799f13c31679a53851",
+    "w2-33b8f6bb02983f021a9980a2"
+   ],
+   "fragments": [
+    {
+     "id": "w2-40205b74a59c48c0940765c5",
+     "lot": "9079",
+     "chars": 38,
+     "witness": "野だの云う事は言語はあるが意味がない、漢語をのべつに陳列するぎりで訳が分らない"
+    },
+    {
+     "id": "w2-f0d701799f13c31679a53851",
+     "lot": "9079",
+     "chars": 29,
+     "witness": "正直に白状してしまうが、おれは勇気のある割合に智慧が足りない"
+    },
+    {
+     "id": "w2-33b8f6bb02983f021a9980a2",
+     "lot": "9079",
+     "chars": 33,
+     "witness": "校長は狸、教頭は赤シャツ、英語の教師はうらなり、数学は山嵐、画学はのだいこ"
+    }
+   ],
+   "decision": "laissé en place ; à trancher par Claude. Historique non réécrit."
+  },
+  {
+   "url": "https://www.aozora.gr.jp/cards/000081/files/456_15050.html",
+   "language": "ja",
+   "chars": 87,
+   "cap": 50,
+   "over_by": 37,
+   "lots": [
+    "741"
+   ],
+   "candidate_ids": [
+    "w2-8764c67a5b08cc79132088ca",
+    "w2-cda3bae98b5998e6d1827664"
+   ],
+   "fragments": [
+    {
+     "id": "w2-8764c67a5b08cc79132088ca",
+     "lot": "741",
+     "chars": 65,
+     "witness": "「ではみなさんは、そういうふうに川だと云われたり、乳の流れたあとだと云われたりしていたこのぼんやりと白いものがほんとうは何かご承知ですか。」"
+    },
+    {
+     "id": "w2-cda3bae98b5998e6d1827664",
+     "lot": "741",
+     "chars": 22,
+     "witness": "「ジョバンニさん。あなたはわかっているのでしょう。」"
+    }
+   ],
+   "decision": "laissé en place ; à trancher par Claude. Historique non réécrit."
+  },
+  {
+   "url": "https://www.aozora.gr.jp/cards/000148/files/776_14941.html",
+   "language": "ja",
+   "chars": 68,
+   "cap": 50,
+   "over_by": 18,
+   "lots": [
+    "9082"
+   ],
+   "candidate_ids": [
+    "w2-074773b2ddc3703ff596dd34",
+    "w2-34f867a8d2972d7b0880e952",
+    "w2-1fff6f82cc04b6614a7c0ff5"
+   ],
+   "fragments": [
+    {
+     "id": "w2-074773b2ddc3703ff596dd34",
+     "lot": "9082",
+     "chars": 28,
+     "witness": "智に働けば角が立つ。情に棹させば流される。意地を通せば窮屈だ"
+    },
+    {
+     "id": "w2-34f867a8d2972d7b0880e952",
+     "lot": "9082",
+     "chars": 13,
+     "witness": "とかくに人の世は住みにくい"
+    },
+    {
+     "id": "w2-1fff6f82cc04b6614a7c0ff5",
+     "lot": "9082",
+     "chars": 27,
+     "witness": "どこへ越しても住みにくいと悟った時、詩が生れて、画が出来る"
+    }
+   ],
+   "decision": "laissé en place ; à trancher par Claude. Historique non réécrit."
+  },
+  {
+   "url": "https://www.aozora.gr.jp/cards/000035/files/301_14912.html",
+   "language": "ja",
+   "chars": 57,
+   "cap": 50,
+   "over_by": 7,
+   "lots": [
+    "9082"
+   ],
+   "candidate_ids": [
+    "w2-225a7799f20c9640bebf6dd1",
+    "w2-871096b9af35025fdf74586b",
+    "w2-b4d8fe4c4759488ebe28f7f2"
+   ],
+   "fragments": [
+    {
+     "id": "w2-225a7799f20c9640bebf6dd1",
+     "lot": "9082",
+     "chars": 14,
+     "witness": "恥の多い生涯を送って来ました"
+    },
+    {
+     "id": "w2-871096b9af35025fdf74586b",
+     "lot": "9082",
+     "chars": 25,
+     "witness": "世間とは、いったい、何の事でしょう。人間の複数でしょうか"
+    },
+    {
+     "id": "w2-b4d8fe4c4759488ebe28f7f2",
+     "lot": "9082",
+     "chars": 18,
+     "witness": "いまは自分には、幸福も不幸もありません"
+    }
+   ],
+   "decision": "laissé en place ; à trancher par Claude. Historique non réécrit."
+  },
+  {
+   "url": "https://th.wikiquote.org/wiki/%E0%B8%9E%E0%B8%B5%E0%B9%88%E0%B8%A1%E0%B8%B2%E0%B8%81..%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B9%82%E0%B8%82%E0%B8%99%E0%B8%87",
+   "language": "th",
+   "chars": 56,
+   "cap": 50,
+   "over_by": 6,
+   "lots": [
+    "467"
+   ],
+   "candidate_ids": [
+    "w2-47a08fec60479b1d100f2198",
+    "w2-e5d4da18c0591044a2e6fe94"
+   ],
+   "fragments": [
+    {
+     "id": "w2-47a08fec60479b1d100f2198",
+     "lot": "467",
+     "chars": 31,
+     "witness": "นากของเค้าสวยขนาดนี้ จะเป็นผีได้ไง เนอะ"
+    },
+    {
+     "id": "w2-e5d4da18c0591044a2e6fe94",
+     "lot": "467",
+     "chars": 25,
+     "witness": "ถ้าไม่มีตัวเองง่ะ เค้าอยู่ไม่ได้หรอก"
+    }
+   ],
+   "decision": "laissé en place ; à trancher par Claude. Historique non réécrit."
+  },
+  {
+   "url": "https://www.nintendo.com/jp/topics/article/8b7459ca-deac-11e9-b641-063b7ac45a6d",
+   "language": "ja",
+   "chars": 51,
+   "cap": 50,
+   "over_by": 1,
+   "lots": [
+    "430"
+   ],
+   "candidate_ids": [
+    "w2-8560ca0d8e06e697b595c78e",
+    "w2-96bb871dde2f7cbb4d73d738"
+   ],
+   "fragments": [
+    {
+     "id": "w2-8560ca0d8e06e697b595c78e",
+     "lot": "430",
+     "chars": 22,
+     "witness": "実は……ちゃんと名前を決めてなかっただけなんです。"
+    },
+    {
+     "id": "w2-96bb871dde2f7cbb4d73d738",
+     "lot": "430",
+     "chars": 29,
+     "witness": "もちろんです！羽ばたくことで、ガチョウになりきることができます！"
+    }
+   ],
+   "decision": "laissé en place ; à trancher par Claude. Historique non réécrit."
+  }
+ ]
+}

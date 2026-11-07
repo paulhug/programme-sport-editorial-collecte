@@ -35,6 +35,28 @@ def words(text):
     return len(re.findall(r"\S+", text))
 
 
+# Japanese, Chinese, and other scripts that do not separate words with spaces.
+# A whitespace word-count treats a whole sentence as one token.
+UNSPACED_CHAR_CAP = 50
+UNSPACED_LANGS = {"ja", "zh", "th", "lo", "km", "my"}
+
+
+def substantive_chars(text):
+    """Letters and numbers only: punctuation, spaces and ruby marks do not count."""
+    return sum(1 for ch in text if unicodedata.category(ch)[0] in "LN")
+
+
+def uses_unspaced_budget(text, language):
+    lang = (language or "").lower().replace("_", "-")
+    if lang in UNSPACED_LANGS or lang.startswith("zh-"):
+        return True
+    if words(text) <= 1 and any(
+        "\u3040" <= ch <= "\u30ff" or "\u3400" <= ch <= "\u9fff" for ch in text
+    ):
+        return True
+    return False
+
+
 def retry_after(value, now=None):
     """Report earliest retry; never sleep or retry a blocked provider."""
     now = now or datetime.now(timezone.utc)
@@ -164,6 +186,10 @@ def ingest(payload, root=ROOT):
     used_by_url = Counter()
     for sid, state in ledger.items():
         used_by_url[sources[sid]["url"]] += state["quoted_words"]
+    unspaced_chars_by_url = Counter()
+    for c in candidates:
+        if uses_unspaced_budget(c["text_witness"], c.get("witness_language")):
+            unspaced_chars_by_url[c["proof"]["url"]] += substantive_chars(c["text_witness"])
     for p in payload["proposals"]:
         sid = p["source_id"]
         s = sources[sid]
@@ -186,6 +212,12 @@ def ingest(payload, root=ROOT):
         cap = min(s["quote_budget_words"], 10 if p["kind"] == "lyric" else 25)
         if used_by_url[s["url"]] > cap:
             raise ValueError(f"Source quotation budget exceeded: {sid}")
+        if uses_unspaced_budget(p["text_witness"], p.get("witness_language")):
+            unspaced_chars_by_url[s["url"]] += substantive_chars(p["text_witness"])
+            if unspaced_chars_by_url[s["url"]] > UNSPACED_CHAR_CAP:
+                raise ValueError(
+                    f"Unspaced-script page budget exceeded ({UNSPACED_CHAR_CAP} characters): {sid}"
+                )
         state["quoted_words"] += n
         state["processed"].append(key)
         prepared.append((p, cid, fingerprint(p["text_witness"])))
@@ -275,6 +307,40 @@ def identity_matches(candidate):
     return frozen == (candidate.get("source_id"), candidate.get("locator"))
 
 
+def unspaced_page_audit(root=ROOT):
+    """Cumulative substantive characters per page for scripts without spaces.
+
+    Historical rows stay in the ledger. This only reports pages over the cap
+    so a later review can decide; it does not delete or rewrite them.
+    """
+    candidates = read_rows(root / "data/candidates.jsonl")
+    pages = {}
+    for c in candidates:
+        if not uses_unspaced_budget(c.get("text_witness", ""), c.get("witness_language")):
+            continue
+        url = c.get("proof", {}).get("url")
+        if not url:
+            continue
+        rec = pages.setdefault(url, {
+            "url": url, "chars": 0, "cap": UNSPACED_CHAR_CAP,
+            "language": c.get("witness_language"), "lots": [], "candidate_ids": [],
+            "fragments": [],
+        })
+        n = substantive_chars(c["text_witness"])
+        rec["chars"] += n
+        lot = str(c.get("lot", ""))
+        if lot and lot not in rec["lots"]:
+            rec["lots"].append(lot)
+        rec["candidate_ids"].append(c["id"])
+        rec["fragments"].append({
+            "id": c["id"], "lot": lot, "chars": n,
+            "witness": c["text_witness"],
+        })
+    rows = sorted(pages.values(), key=lambda r: (-r["chars"], r["url"]))
+    over = [r for r in rows if r["chars"] > UNSPACED_CHAR_CAP]
+    return {"cap": UNSPACED_CHAR_CAP, "pages": len(rows), "over_budget": len(over), "rows": over}
+
+
 def verify(root=ROOT):
     candidates = read_rows(root / "data/candidates.jsonl")
     sources = {s["id"]: s for s in read_json(root / "sources/manifest.json", [])}
@@ -309,7 +375,12 @@ def verify(root=ROOT):
             wc[1] += words(c["text_witness"])
             if wc[0] > 15 or wc[1] > 400 or (c["kind"] == "lyric" and wc[0] > 1):
                 raise ValueError("Work rights budget exceeded")
-    return {"verified_offline": len(candidates), "meaning": "integrity_only_not_external_reverification"}
+    audit = unspaced_page_audit(root)
+    return {
+        "verified_offline": len(candidates),
+        "meaning": "integrity_only_not_external_reverification",
+        "unspaced_pages_over_50": audit["over_budget"],
+    }
 
 
 def report(root=ROOT, lot=None):
