@@ -3,28 +3,29 @@
 Branche : `minimax/editorial-citations-5000-20261108`
 Base : `grokbot/editorial-citations-2027` au SHA `c80b9b490a22a7f2478c9f80567e5c121739d518`
 (lot 9169, dernier commit de Grok Bot 2 daté du 7 novembre 2026)
-Lots : **9201** (1 239), **9202** (65), **9203** (1 940), **9204** (88) — **3 332 citations**, 1 807 sources
+Lots : **9201** (1 239), **9202** (65), **9203** (1 940), **9204** (88), **9205** (1 717), **9206** (411) — **5 460 citations**, 2 947 sources
+
+**Objectif de 5 000 atteint : 5 460 citations nouvelles déposées.**
 
 ---
 
 ## 1. Ce qui est déposé
 
-**3 332 citations nouvelles** sourcées, déposées au format du dépôt éditorial
+**5 460 citations nouvelles** sourcées, déposées au format du dépôt éditorial
 (`tools/collect.py ingest`), avec reçus de preuve, lots et rapports.
 
 | | Valeur |
 |---|---|
-| Candidats | **3 332** (tous `opened_text_match`) |
-| Sources | 1 807 (URL distinctes) |
-| Œuvres | 1 807 |
-| Rejets à l'ingestion | 11 (10 doublons de la réserve, 1 doublon de l'index officiel) |
-| Voisins (similarité ≥ 0,65) | 7 écartés avant dépôt |
-| Langues des témoins | français 3 332 |
-| Supports | livre 3 022, pièce de théâtre 157, série 151, film 2 |
-| Catégories | littérature 2 960, séries 151, philosophie 73, histoire 48, politique 35, noir 25, militaire 16, humour 14 |
-| Moyenne | 11,0 mots par extrait |
-| Droits | 1 179 domaine public, 2 153 extraits protégés (revue de droits requise) |
-| Personnages attribués | 144 |
+| Candidats | **5 460** (tous `opened_text_match`) |
+| Sources / œuvres distinctes | 2 947 |
+| Rejets à l'ingestion | 22 (doublons de la réserve et de l'index officiel) |
+| Voisins écartés avant dépôt | 12 doublons exacts + 7 voisins |
+| Langues des témoins | français 5 460 |
+| Supports | livre 4 729, série 374, film 188, pièce de théâtre 167, animation 2 |
+| Catégories | littérature 4 570, séries 374, cinéma 188, philosophie 101, histoire 75, politique 45, noir 41, militaire 27, humour 21, mélancolie 16, sciences 13 |
+| Moyenne | 10,9 mots par extrait |
+| Droits | 1 179 domaine public, 4 281 extraits protégés (revue de droits requise) |
+| Répliques avec personnage | 512 |
 
 | Lot | Contenu | Candidats | Sources |
 |---|---|---|---|
@@ -32,6 +33,8 @@ Lots : **9201** (1 239), **9202** (65), **9203** (1 940), **9204** (88) — **3 
 | 9202 | Écran et séries (Wikiquote,pages ouvertes) | 65 | 36 |
 | 9203 | 1 412 ouvrages supplémentaires du domaine public | 1 940 | 1 036 |
 | 9204 | Écran et séries — incrément | 88 | 47 |
+| 9205 | Campagnes 5 et 6 : 1 350 ouvrages, priorité humour, théâtre, mémoires et histoire | 1 717 | 916 |
+| 9206 | Écran et séries — 224 pages de films et de séries | 411 | 224 |
 
 Corpus d'origine : **2 393 œuvres du domaine public** lues en texte intégral sur
 Project Gutenberg (auteurs des XVe au XIXe siècles, français, plus quelques
