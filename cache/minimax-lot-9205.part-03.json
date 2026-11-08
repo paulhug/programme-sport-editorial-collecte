@@ -1,0 +1,1788 @@
+{
+ "mm-gutenberg-77329": {
+  "source": {
+   "id": "mm-gutenberg-77329",
+   "url": "https://www.gutenberg.org/cache/epub/77329/pg77329.txt",
+   "title": "Le vrai bonheur",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77329"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-e9b577181a5aae6e8644cd7d",
+    "excerpt_pointer": "data/candidates.jsonl#w2-e9b577181a5aae6e8644cd7d/text_witness",
+    "excerpt_sha256": "17d89080ad121d4f22c810106e9b6fffe229dc33b91366cc7ee56143dcac7262"
+   },
+   {
+    "candidate_id": "w2-c871d86b801508ac3517ec19",
+    "excerpt_pointer": "data/candidates.jsonl#w2-c871d86b801508ac3517ec19/text_witness",
+    "excerpt_sha256": "d6e4cbb662f37190aa541ad434c14c830ca1a2daa519e36e08c53422b8b1735a"
+   }
+  ]
+ },
+ "mm-gutenberg-77330": {
+  "source": {
+   "id": "mm-gutenberg-77330",
+   "url": "https://www.gutenberg.org/cache/epub/77330/pg77330.txt",
+   "title": "La rive d'Asie",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77330"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-7fa3da30934085ba9d56d924",
+    "excerpt_pointer": "data/candidates.jsonl#w2-7fa3da30934085ba9d56d924/text_witness",
+    "excerpt_sha256": "35c7407d234c12b8848418e3bf2a99dbd2dcbba7aa046f2e2b4c6d23fdbdd6ea"
+   },
+   {
+    "candidate_id": "w2-0dc2182bed9fbb07dd77f9b5",
+    "excerpt_pointer": "data/candidates.jsonl#w2-0dc2182bed9fbb07dd77f9b5/text_witness",
+    "excerpt_sha256": "e2b95565a023d8020e025e4651fd8a0672b4c052ddb67585ace3473ce74413ef"
+   }
+  ]
+ },
+ "mm-gutenberg-77395": {
+  "source": {
+   "id": "mm-gutenberg-77395",
+   "url": "https://www.gutenberg.org/cache/epub/77395/pg77395.txt",
+   "title": "Virginie de Leyva",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77395"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-8a3bfa607515c0031e4a6618",
+    "excerpt_pointer": "data/candidates.jsonl#w2-8a3bfa607515c0031e4a6618/text_witness",
+    "excerpt_sha256": "3e69b512be0b76af262510e209d0e91914e402f735cd65e443fe49e9a7aa8fb9"
+   },
+   {
+    "candidate_id": "w2-9e8f11a6313aac8e68632d82",
+    "excerpt_pointer": "data/candidates.jsonl#w2-9e8f11a6313aac8e68632d82/text_witness",
+    "excerpt_sha256": "40586eaddfe2db9092a7cab6272411be6391c34eee04d416b462d9774ba80014"
+   }
+  ]
+ },
+ "mm-gutenberg-77461": {
+  "source": {
+   "id": "mm-gutenberg-77461",
+   "url": "https://www.gutenberg.org/cache/epub/77461/pg77461.txt",
+   "title": "Le second voyage de Vasco da Gama à Calicut",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77461"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-ab224d840e955fff8c2a3a24",
+    "excerpt_pointer": "data/candidates.jsonl#w2-ab224d840e955fff8c2a3a24/text_witness",
+    "excerpt_sha256": "ad5eaf422ef042b67e23fac72e2e2eee9c2d8d54cac5886f0920aae68f0c1d89"
+   },
+   {
+    "candidate_id": "w2-60eaaa7fc690d307abc1dec0",
+    "excerpt_pointer": "data/candidates.jsonl#w2-60eaaa7fc690d307abc1dec0/text_witness",
+    "excerpt_sha256": "a038b818cde045aca1b9912133e0927ac43db9cef39980951182281ba742bcf4"
+   }
+  ]
+ },
+ "mm-gutenberg-77482": {
+  "source": {
+   "id": "mm-gutenberg-77482",
+   "url": "https://www.gutenberg.org/cache/epub/77482/pg77482.txt",
+   "title": "Les enfants du Ghetto",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77482"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-037166d406ae7835082c6ba3",
+    "excerpt_pointer": "data/candidates.jsonl#w2-037166d406ae7835082c6ba3/text_witness",
+    "excerpt_sha256": "01339bd6dd8127deb6a7bd0044b0fedebb68e21d3915a88a0dcbaa0fa280af0c"
+   },
+   {
+    "candidate_id": "w2-571f73eb19d7c3992e8390c3",
+    "excerpt_pointer": "data/candidates.jsonl#w2-571f73eb19d7c3992e8390c3/text_witness",
+    "excerpt_sha256": "ff882f7f897a04083b2302483ab155348ecb6b28efb9bf02a4a44ea2bda86266"
+   }
+  ]
+ },
+ "mm-gutenberg-77666": {
+  "source": {
+   "id": "mm-gutenberg-77666",
+   "url": "https://www.gutenberg.org/cache/epub/77666/pg77666.txt",
+   "title": "Mon curé chez les riches",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77666"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-f0529fdd2b43190f7ec79f50",
+    "excerpt_pointer": "data/candidates.jsonl#w2-f0529fdd2b43190f7ec79f50/text_witness",
+    "excerpt_sha256": "ad47a650dc52589dc24c8931e7f7156340eb47126dac596e31198a880ee536d7"
+   },
+   {
+    "candidate_id": "w2-677f6b244d01a0112a7515ab",
+    "excerpt_pointer": "data/candidates.jsonl#w2-677f6b244d01a0112a7515ab/text_witness",
+    "excerpt_sha256": "cd966fd7c1fc0929b8cf6271650f8e8b7208d5cd27142b4d47a1ed8ae559c167"
+   }
+  ]
+ },
+ "mm-gutenberg-77790": {
+  "source": {
+   "id": "mm-gutenberg-77790",
+   "url": "https://www.gutenberg.org/cache/epub/77790/pg77790.txt",
+   "title": "Mylord et Mylady",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77790"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-fcd3c3e167c19c0df893c9bb",
+    "excerpt_pointer": "data/candidates.jsonl#w2-fcd3c3e167c19c0df893c9bb/text_witness",
+    "excerpt_sha256": "95bd0587778cd734ff2bc44766f814c8bf0ce5f8a4a100e7bfa5a6c9c46d0ef8"
+   },
+   {
+    "candidate_id": "w2-abb4226f0137f9d823d26a4e",
+    "excerpt_pointer": "data/candidates.jsonl#w2-abb4226f0137f9d823d26a4e/text_witness",
+    "excerpt_sha256": "8c8bbb103b90f8b1e27d70e2c1c833aa86742d07debbe3f969c5dc5443841d2d"
+   }
+  ]
+ },
+ "mm-gutenberg-77899": {
+  "source": {
+   "id": "mm-gutenberg-77899",
+   "url": "https://www.gutenberg.org/cache/epub/77899/pg77899.txt",
+   "title": "Opinions sur le roman",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77899"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-ba6513adbad6eb316ea2368a",
+    "excerpt_pointer": "data/candidates.jsonl#w2-ba6513adbad6eb316ea2368a/text_witness",
+    "excerpt_sha256": "5d1a0e569ccebbbc1aec4399f349a22a70d745b606f4a8bb7a0035cfe2eefea5"
+   },
+   {
+    "candidate_id": "w2-f3ef144b087cd1349b81c063",
+    "excerpt_pointer": "data/candidates.jsonl#w2-f3ef144b087cd1349b81c063/text_witness",
+    "excerpt_sha256": "6b6be5fa332f46dc74e39d5e82b1aaeccefbac724ea54b5e716a34030ef80442"
+   }
+  ]
+ },
+ "mm-gutenberg-77907": {
+  "source": {
+   "id": "mm-gutenberg-77907",
+   "url": "https://www.gutenberg.org/cache/epub/77907/pg77907.txt",
+   "title": "Les voyageurs français dans l'Orient européen",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77907"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-b923c54b59cfa1a4959270c1",
+    "excerpt_pointer": "data/candidates.jsonl#w2-b923c54b59cfa1a4959270c1/text_witness",
+    "excerpt_sha256": "b7759b38c1d69a0129d4ab0f22ce61cf7560377a75b80b89b51b7d8064bc95b6"
+   }
+  ]
+ },
+ "mm-gutenberg-77908": {
+  "source": {
+   "id": "mm-gutenberg-77908",
+   "url": "https://www.gutenberg.org/cache/epub/77908/pg77908.txt",
+   "title": "L'hôte inconnu",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77908"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-e7e5037d2f182f423bf5fd23",
+    "excerpt_pointer": "data/candidates.jsonl#w2-e7e5037d2f182f423bf5fd23/text_witness",
+    "excerpt_sha256": "9003d77b704b67f61742d2c99db72b56bcfbd9ed8f7aa9fb4cc280ad6a77a858"
+   },
+   {
+    "candidate_id": "w2-ac670edcc02f1d313666933a",
+    "excerpt_pointer": "data/candidates.jsonl#w2-ac670edcc02f1d313666933a/text_witness",
+    "excerpt_sha256": "537b5ef5bbaa828e919025ba7aa62d87e2d41e8668e87a4b161aa9cd7c3f8693"
+   }
+  ]
+ },
+ "mm-gutenberg-77967": {
+  "source": {
+   "id": "mm-gutenberg-77967",
+   "url": "https://www.gutenberg.org/cache/epub/77967/pg77967.txt",
+   "title": "Le trois-mâts fantôme",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77967"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-272bd5ec5a14c1ee9ad4b05f",
+    "excerpt_pointer": "data/candidates.jsonl#w2-272bd5ec5a14c1ee9ad4b05f/text_witness",
+    "excerpt_sha256": "dc4e33815f8799589f6b38ed91d646c72833b32c434d8d4a4aa82c4be1818432"
+   },
+   {
+    "candidate_id": "w2-812c5ee57642a5b4af21ddad",
+    "excerpt_pointer": "data/candidates.jsonl#w2-812c5ee57642a5b4af21ddad/text_witness",
+    "excerpt_sha256": "e9e8e596a50723c99c805401fe3ef5dda12478501e81ae12b4e5eee735aff563"
+   }
+  ]
+ },
+ "mm-gutenberg-77973": {
+  "source": {
+   "id": "mm-gutenberg-77973",
+   "url": "https://www.gutenberg.org/cache/epub/77973/pg77973.txt",
+   "title": "Les dieux de la tribu",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77973"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-578e142f2da65c65b691e458",
+    "excerpt_pointer": "data/candidates.jsonl#w2-578e142f2da65c65b691e458/text_witness",
+    "excerpt_sha256": "b3717721e8b82ca24aff8acdf80470570ce67a462fe63572a6712910ac19c1a8"
+   },
+   {
+    "candidate_id": "w2-d7c97857413aab72253b5564",
+    "excerpt_pointer": "data/candidates.jsonl#w2-d7c97857413aab72253b5564/text_witness",
+    "excerpt_sha256": "60cc38b52bea60617b142a70c73b299ae61905a1477b127f34ab2656aa21b4b8"
+   }
+  ]
+ },
+ "mm-gutenberg-77994": {
+  "source": {
+   "id": "mm-gutenberg-77994",
+   "url": "https://www.gutenberg.org/cache/epub/77994/pg77994.txt",
+   "title": "Mon curé chez les pauvres",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-77994"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-7b6b8e44ab1687adb26101ed",
+    "excerpt_pointer": "data/candidates.jsonl#w2-7b6b8e44ab1687adb26101ed/text_witness",
+    "excerpt_sha256": "25a3a2c4289993f15cf7f948d49a5cf00beeb1703de9ca0159695051bbcf55e4"
+   },
+   {
+    "candidate_id": "w2-3b2b86ae5d8fab9326bd1ef1",
+    "excerpt_pointer": "data/candidates.jsonl#w2-3b2b86ae5d8fab9326bd1ef1/text_witness",
+    "excerpt_sha256": "8b08f8b14a163879c1df882ce25158ae5bd1508a4e35a50bf6b66dd63d933328"
+   }
+  ]
+ },
+ "mm-gutenberg-78027": {
+  "source": {
+   "id": "mm-gutenberg-78027",
+   "url": "https://www.gutenberg.org/cache/epub/78027/pg78027.txt",
+   "title": "Les enchantements de la forêt",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78027"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-1a330cd3cb5f9721a404bdcd",
+    "excerpt_pointer": "data/candidates.jsonl#w2-1a330cd3cb5f9721a404bdcd/text_witness",
+    "excerpt_sha256": "2a3d775309ef7ca131f5197a840bee1836949b7e0f1a8be3d2a5b03dafa74573"
+   },
+   {
+    "candidate_id": "w2-41b94698c8041f5a273c583b",
+    "excerpt_pointer": "data/candidates.jsonl#w2-41b94698c8041f5a273c583b/text_witness",
+    "excerpt_sha256": "1b905cbd802f386f9b37c92b709f551422b45b8eabeef08b2372cd649b6b721b"
+   }
+  ]
+ },
+ "mm-gutenberg-78074": {
+  "source": {
+   "id": "mm-gutenberg-78074",
+   "url": "https://www.gutenberg.org/cache/epub/78074/pg78074.txt",
+   "title": "Chroniques de J. Froissart, tome 09/13",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78074"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-0fb292bf4f8e4f01cb1319dc",
+    "excerpt_pointer": "data/candidates.jsonl#w2-0fb292bf4f8e4f01cb1319dc/text_witness",
+    "excerpt_sha256": "023b8c5535a97aeb88f4a04af754bf3b5eb54db9a9bc740ad144948348e8ab32"
+   }
+  ]
+ },
+ "mm-gutenberg-7812": {
+  "source": {
+   "id": "mm-gutenberg-7812",
+   "url": "https://www.gutenberg.org/cache/epub/7812/pg7812.txt",
+   "title": "Delphine",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-7812"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-5365c61947b0bc14d2008d9a",
+    "excerpt_pointer": "data/candidates.jsonl#w2-5365c61947b0bc14d2008d9a/text_witness",
+    "excerpt_sha256": "f067719865d2d96710ecbb3fbd10eb1d4e4fcdedd3268c7eee6a7b9ab6710013"
+   },
+   {
+    "candidate_id": "w2-16aaa36c1683301559cc4feb",
+    "excerpt_pointer": "data/candidates.jsonl#w2-16aaa36c1683301559cc4feb/text_witness",
+    "excerpt_sha256": "22bb0250d45c1982272bdf867ed1973bf447c01600e3046aa3163abb36f4b740"
+   }
+  ]
+ },
+ "mm-gutenberg-78128": {
+  "source": {
+   "id": "mm-gutenberg-78128",
+   "url": "https://www.gutenberg.org/cache/epub/78128/pg78128.txt",
+   "title": "Pour comprendre Einstein",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78128"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-ea4d840e462e799d9a40c9c9",
+    "excerpt_pointer": "data/candidates.jsonl#w2-ea4d840e462e799d9a40c9c9/text_witness",
+    "excerpt_sha256": "644b5b22d881a246f22c7f06ff16293aa9de6d14ecd59c77c8f63ecfbb1306b2"
+   }
+  ]
+ },
+ "mm-gutenberg-78165": {
+  "source": {
+   "id": "mm-gutenberg-78165",
+   "url": "https://www.gutenberg.org/cache/epub/78165/pg78165.txt",
+   "title": "Marco Polo",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78165"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-93c484888c89ea78fdf83514",
+    "excerpt_pointer": "data/candidates.jsonl#w2-93c484888c89ea78fdf83514/text_witness",
+    "excerpt_sha256": "f081021de6bbdcfa18ef77fcf0b78f038d47101cffd2e5ee631d38d7de734782"
+   },
+   {
+    "candidate_id": "w2-a44380375359b0ef8b7857bc",
+    "excerpt_pointer": "data/candidates.jsonl#w2-a44380375359b0ef8b7857bc/text_witness",
+    "excerpt_sha256": "2a1d01f5fb07b4eb2d2cc49e4c20f7d276c0e97eba8b52a658e5d593c76fe093"
+   }
+  ]
+ },
+ "mm-gutenberg-7818": {
+  "source": {
+   "id": "mm-gutenberg-7818",
+   "url": "https://www.gutenberg.org/cache/epub/7818/pg7818.txt",
+   "title": "Niels Henrik Abel",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-7818"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-87bc45c5cf2d01880d9527f6",
+    "excerpt_pointer": "data/candidates.jsonl#w2-87bc45c5cf2d01880d9527f6/text_witness",
+    "excerpt_sha256": "cecd946ecc0f54a9f0b3c289afadbeb8a0dd3cec711de8d7db0fb5cd39c31cb3"
+   },
+   {
+    "candidate_id": "w2-4395bf40c23601b77c12d280",
+    "excerpt_pointer": "data/candidates.jsonl#w2-4395bf40c23601b77c12d280/text_witness",
+    "excerpt_sha256": "f0010878f91a9a94dad081c1bee3b960088919b51aa91085078941d2b5ea76eb"
+   }
+  ]
+ },
+ "mm-gutenberg-78298": {
+  "source": {
+   "id": "mm-gutenberg-78298",
+   "url": "https://www.gutenberg.org/cache/epub/78298/pg78298.txt",
+   "title": "Sept ans en Afrique Occidentale",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78298"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-4ee797cb3e6ae50145723663",
+    "excerpt_pointer": "data/candidates.jsonl#w2-4ee797cb3e6ae50145723663/text_witness",
+    "excerpt_sha256": "f528692369676f4944d3259fbaea3f41d8bd129c1fd31c7d6cbd1d548783cfeb"
+   }
+  ]
+ },
+ "mm-gutenberg-78321": {
+  "source": {
+   "id": "mm-gutenberg-78321",
+   "url": "https://www.gutenberg.org/cache/epub/78321/pg78321.txt",
+   "title": "Un voyage botanique au Sahara",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78321"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-d73c65c2844370306adc4acd",
+    "excerpt_pointer": "data/candidates.jsonl#w2-d73c65c2844370306adc4acd/text_witness",
+    "excerpt_sha256": "13350dc6581042ae557eb2b99118ce3098e7602edc25648e50143f19e9c5bfe3"
+   },
+   {
+    "candidate_id": "w2-4f01a22e1c51074db2efc587",
+    "excerpt_pointer": "data/candidates.jsonl#w2-4f01a22e1c51074db2efc587/text_witness",
+    "excerpt_sha256": "8757e64bd173697c61696fc0785dd39baf7f7f7eb63f195f38a0d7881ee43dd0"
+   }
+  ]
+ },
+ "mm-gutenberg-78350": {
+  "source": {
+   "id": "mm-gutenberg-78350",
+   "url": "https://www.gutenberg.org/cache/epub/78350/pg78350.txt",
+   "title": "Plainte contre inconnu",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78350"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-64d75c7f24f56907870f3628",
+    "excerpt_pointer": "data/candidates.jsonl#w2-64d75c7f24f56907870f3628/text_witness",
+    "excerpt_sha256": "ea118f54fbf019224744512bcc57ff0a100a6bade33092af2b95079aa221ae42"
+   },
+   {
+    "candidate_id": "w2-91bd59e94d1f22da35c304c4",
+    "excerpt_pointer": "data/candidates.jsonl#w2-91bd59e94d1f22da35c304c4/text_witness",
+    "excerpt_sha256": "d6bc1f47eceda865ea9d7c419998b4087741b1508c9abe04d00056bac3870ee1"
+   }
+  ]
+ },
+ "mm-gutenberg-78398": {
+  "source": {
+   "id": "mm-gutenberg-78398",
+   "url": "https://www.gutenberg.org/cache/epub/78398/pg78398.txt",
+   "title": "Sébastien Roch",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78398"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-db1dfcece388615b86c30b58",
+    "excerpt_pointer": "data/candidates.jsonl#w2-db1dfcece388615b86c30b58/text_witness",
+    "excerpt_sha256": "c47f992ddfa920451f0e5712ccc0b683b145169c9cd484e6cd8d10329bf434a6"
+   },
+   {
+    "candidate_id": "w2-4d5e42b6bd384ffd96543819",
+    "excerpt_pointer": "data/candidates.jsonl#w2-4d5e42b6bd384ffd96543819/text_witness",
+    "excerpt_sha256": "6fcd54ced80a901b159ad3dc0a8ab846f2cda43548ef72ec3cf9d4ea15d59bbc"
+   }
+  ]
+ },
+ "mm-gutenberg-78518": {
+  "source": {
+   "id": "mm-gutenberg-78518",
+   "url": "https://www.gutenberg.org/cache/epub/78518/pg78518.txt",
+   "title": "Paroles d'un solitaire",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78518"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-60c41c2f69a16379803dc744",
+    "excerpt_pointer": "data/candidates.jsonl#w2-60c41c2f69a16379803dc744/text_witness",
+    "excerpt_sha256": "078bfb9204668ea65923c76233738572d42b1c154994678207bd86ee11e1654f"
+   },
+   {
+    "candidate_id": "w2-516fcebfa25a1a80e2c5c089",
+    "excerpt_pointer": "data/candidates.jsonl#w2-516fcebfa25a1a80e2c5c089/text_witness",
+    "excerpt_sha256": "19e0077fe9b3e98ed0b7dca9640bbd5842a511a34722ca21d65f56b3894cc19b"
+   }
+  ]
+ },
+ "mm-gutenberg-7854": {
+  "source": {
+   "id": "mm-gutenberg-7854",
+   "url": "https://www.gutenberg.org/cache/epub/7854/pg7854.txt",
+   "title": "Les Noces Chimiques",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-7854"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-153d34d9cd8541fc3506d4f2",
+    "excerpt_pointer": "data/candidates.jsonl#w2-153d34d9cd8541fc3506d4f2/text_witness",
+    "excerpt_sha256": "8070d01797aaeaa2d8d71af537f545acdbe0557225ad84f35910678508dbc3c7"
+   },
+   {
+    "candidate_id": "w2-e0f21aa820829d0755609031",
+    "excerpt_pointer": "data/candidates.jsonl#w2-e0f21aa820829d0755609031/text_witness",
+    "excerpt_sha256": "d95010f65357d4a256d0c2e50d4b5f23323d50e3d8bb1f6b1cf7b6e8402c33ab"
+   }
+  ]
+ },
+ "mm-gutenberg-78671": {
+  "source": {
+   "id": "mm-gutenberg-78671",
+   "url": "https://www.gutenberg.org/cache/epub/78671/pg78671.txt",
+   "title": "Un bagne russe: l'île de Sakhaline",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-78671"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-bf8b173dc659d3b1e6cfcf6b",
+    "excerpt_pointer": "data/candidates.jsonl#w2-bf8b173dc659d3b1e6cfcf6b/text_witness",
+    "excerpt_sha256": "901711f27815bea24812a82355b04e1c7b30e44ea865559f12561ef350effe93"
+   }
+  ]
+ },
+ "mm-gutenberg-79011": {
+  "source": {
+   "id": "mm-gutenberg-79011",
+   "url": "https://www.gutenberg.org/cache/epub/79011/pg79011.txt",
+   "title": "Petite ville",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79011"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-a4d8c21e9012cbfc33e3eff5",
+    "excerpt_pointer": "data/candidates.jsonl#w2-a4d8c21e9012cbfc33e3eff5/text_witness",
+    "excerpt_sha256": "3eaddc0daf3abe6280ca74603fd6fce7496b95196fba52698041d6f905375169"
+   },
+   {
+    "candidate_id": "w2-dfbebbe408a02d39d2887345",
+    "excerpt_pointer": "data/candidates.jsonl#w2-dfbebbe408a02d39d2887345/text_witness",
+    "excerpt_sha256": "2c08b281b94f6ad6068f3b9ac3f0e868d4eea16718570085b5dc7aabd7835738"
+   }
+  ]
+ },
+ "mm-gutenberg-79046": {
+  "source": {
+   "id": "mm-gutenberg-79046",
+   "url": "https://www.gutenberg.org/cache/epub/79046/pg79046.txt",
+   "title": "Un vieux célibataire",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79046"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-b922cfab04f2898b9d612b96",
+    "excerpt_pointer": "data/candidates.jsonl#w2-b922cfab04f2898b9d612b96/text_witness",
+    "excerpt_sha256": "173e7ac3c5ad859b7b849e1a87d54f57ce2c7c05052892e18aaedd3fd70aaa90"
+   },
+   {
+    "candidate_id": "w2-426865294f8b3ed011c9df7e",
+    "excerpt_pointer": "data/candidates.jsonl#w2-426865294f8b3ed011c9df7e/text_witness",
+    "excerpt_sha256": "995db799f7509d637a56fb917ddc4c1206773d5a3bcef8054d74383374111575"
+   }
+  ]
+ },
+ "mm-gutenberg-79078": {
+  "source": {
+   "id": "mm-gutenberg-79078",
+   "url": "https://www.gutenberg.org/cache/epub/79078/pg79078.txt",
+   "title": "La politique comparée de Montesquieu, Rousseau et Voltaire",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79078"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-e9e74dd89b3923bc1f91877f",
+    "excerpt_pointer": "data/candidates.jsonl#w2-e9e74dd89b3923bc1f91877f/text_witness",
+    "excerpt_sha256": "ab1efc09714e39ce0a42c1f32e13a5195b44e9c973cfdb8757eae43f38e4dfef"
+   },
+   {
+    "candidate_id": "w2-05811aa0359166df7b6335d8",
+    "excerpt_pointer": "data/candidates.jsonl#w2-05811aa0359166df7b6335d8/text_witness",
+    "excerpt_sha256": "069e231d93e15eb2f8e7441c912ecea13338d2b6ec5ead841fc4d79b3ccdeeb0"
+   }
+  ]
+ },
+ "mm-gutenberg-79108": {
+  "source": {
+   "id": "mm-gutenberg-79108",
+   "url": "https://www.gutenberg.org/cache/epub/79108/pg79108.txt",
+   "title": "Le roman de mon enfance et de ma jeunesse",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79108"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-4c409c0d243f0036d9ee6316",
+    "excerpt_pointer": "data/candidates.jsonl#w2-4c409c0d243f0036d9ee6316/text_witness",
+    "excerpt_sha256": "dc6083a2f875196a79404430b47b2620cce6c3e68633bea1d9808bb67486ab9b"
+   }
+  ]
+ },
+ "mm-gutenberg-79132": {
+  "source": {
+   "id": "mm-gutenberg-79132",
+   "url": "https://www.gutenberg.org/cache/epub/79132/pg79132.txt",
+   "title": "Un mot sur les postes",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79132"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-9873b113caef92b47a3beec5",
+    "excerpt_pointer": "data/candidates.jsonl#w2-9873b113caef92b47a3beec5/text_witness",
+    "excerpt_sha256": "2dc1407b4114a74b7693bf5c5c1c189fdeeb371a32d71cdc53a34111629c76c2"
+   }
+  ]
+ },
+ "mm-gutenberg-79144": {
+  "source": {
+   "id": "mm-gutenberg-79144",
+   "url": "https://www.gutenberg.org/cache/epub/79144/pg79144.txt",
+   "title": "Les Robinsons de terre ferme",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79144"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-03ddbf14ccd0e482488e4fc9",
+    "excerpt_pointer": "data/candidates.jsonl#w2-03ddbf14ccd0e482488e4fc9/text_witness",
+    "excerpt_sha256": "d2f4a6a206deaa62e83d0d32df81b95e92029e339c4bfe22ca8ad0f3e3c2ec9f"
+   },
+   {
+    "candidate_id": "w2-44dda43c11a81685d3fb83df",
+    "excerpt_pointer": "data/candidates.jsonl#w2-44dda43c11a81685d3fb83df/text_witness",
+    "excerpt_sha256": "0906cced3da245ff8bd0c966b43d4fa722b53aa72b8c9cbf6f4d3b37504e1ac5"
+   }
+  ]
+ },
+ "mm-gutenberg-79165": {
+  "source": {
+   "id": "mm-gutenberg-79165",
+   "url": "https://www.gutenberg.org/cache/epub/79165/pg79165.txt",
+   "title": "Voyage au Darfour",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79165"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-389c12f1c8caba81d1f1fec1",
+    "excerpt_pointer": "data/candidates.jsonl#w2-389c12f1c8caba81d1f1fec1/text_witness",
+    "excerpt_sha256": "c6b7f68de7e7171b358a4cef64515fe59c563fa8080b08a787881e3d32ba4640"
+   },
+   {
+    "candidate_id": "w2-6977d64a7e3d0cd28fa8d73f",
+    "excerpt_pointer": "data/candidates.jsonl#w2-6977d64a7e3d0cd28fa8d73f/text_witness",
+    "excerpt_sha256": "dfeac6b1588cdd307e794dbe1d5e3048116f0b7cf0ec2dbbecd1012957a4a5ea"
+   }
+  ]
+ },
+ "mm-gutenberg-79211": {
+  "source": {
+   "id": "mm-gutenberg-79211",
+   "url": "https://www.gutenberg.org/cache/epub/79211/pg79211.txt",
+   "title": "Morgane",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79211"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-1a80ef1955e094cbec52e512",
+    "excerpt_pointer": "data/candidates.jsonl#w2-1a80ef1955e094cbec52e512/text_witness",
+    "excerpt_sha256": "025808cdce969966eb7ee82fc3e39f7088ea3a795391276139a8e76865f28fcd"
+   },
+   {
+    "candidate_id": "w2-6e917b071c9140d9fb018856",
+    "excerpt_pointer": "data/candidates.jsonl#w2-6e917b071c9140d9fb018856/text_witness",
+    "excerpt_sha256": "477fa47d884b023578fa1d362f7e4862784bf2ee617e088758ba8f87fc8c0959"
+   }
+  ]
+ },
+ "mm-gutenberg-79233": {
+  "source": {
+   "id": "mm-gutenberg-79233",
+   "url": "https://www.gutenberg.org/cache/epub/79233/pg79233.txt",
+   "title": "Voyage au Ouadây",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79233"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-80bf77eb4bd03bd729b770a9",
+    "excerpt_pointer": "data/candidates.jsonl#w2-80bf77eb4bd03bd729b770a9/text_witness",
+    "excerpt_sha256": "556a4bd10dcf40436ea3dd8445aadb900896609471d279ff2771f03f4d305e38"
+   },
+   {
+    "candidate_id": "w2-c8602672c6a034c815faa714",
+    "excerpt_pointer": "data/candidates.jsonl#w2-c8602672c6a034c815faa714/text_witness",
+    "excerpt_sha256": "6785f470bf5423c5fe6f4fbc57ead043b50f66e9c9e68b6cc24c731dcfcee03f"
+   }
+  ]
+ },
+ "mm-gutenberg-79314": {
+  "source": {
+   "id": "mm-gutenberg-79314",
+   "url": "https://www.gutenberg.org/cache/epub/79314/pg79314.txt",
+   "title": "Souvenirs entomologiques",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79314"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-8054f79af6ac0ac2085e5222",
+    "excerpt_pointer": "data/candidates.jsonl#w2-8054f79af6ac0ac2085e5222/text_witness",
+    "excerpt_sha256": "b52cd8c4d8a8c60329fc62c5ae4437287ec2c5016f5dea3eebc509b76c471464"
+   },
+   {
+    "candidate_id": "w2-8394d5a3a78d75b8f0489c5c",
+    "excerpt_pointer": "data/candidates.jsonl#w2-8394d5a3a78d75b8f0489c5c/text_witness",
+    "excerpt_sha256": "1ad371b0728d767e532ba177792ab2c7c2a2ab8d3d997d5aaf28b8ac1b51a1b8"
+   }
+  ]
+ },
+ "mm-gutenberg-79328": {
+  "source": {
+   "id": "mm-gutenberg-79328",
+   "url": "https://www.gutenberg.org/cache/epub/79328/pg79328.txt",
+   "title": "Yvonne l'Islaise",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79328"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-e8e3a84e81ce321a86854050",
+    "excerpt_pointer": "data/candidates.jsonl#w2-e8e3a84e81ce321a86854050/text_witness",
+    "excerpt_sha256": "1e462f56a0b9e0b37d6387d8cdd6145bd16ae42739374b44def2e90dc0d3e68f"
+   },
+   {
+    "candidate_id": "w2-9d966d32097b99e3036d907e",
+    "excerpt_pointer": "data/candidates.jsonl#w2-9d966d32097b99e3036d907e/text_witness",
+    "excerpt_sha256": "854ffe1150355e55c10e3a0c9f730c12c973c6261fe4d2e4354a9f860a5843da"
+   }
+  ]
+ },
+ "mm-gutenberg-79359": {
+  "source": {
+   "id": "mm-gutenberg-79359",
+   "url": "https://www.gutenberg.org/cache/epub/79359/pg79359.txt",
+   "title": "Seule en Russie",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79359"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-e272a1040f8990c0eb8b4c97",
+    "excerpt_pointer": "data/candidates.jsonl#w2-e272a1040f8990c0eb8b4c97/text_witness",
+    "excerpt_sha256": "ac8011cd52fca93c2e210431d84392291e8bfaae15a6e7a0045c935be5b4813e"
+   },
+   {
+    "candidate_id": "w2-f31a0a75632f4b979b87e271",
+    "excerpt_pointer": "data/candidates.jsonl#w2-f31a0a75632f4b979b87e271/text_witness",
+    "excerpt_sha256": "4e29e66981075d49d1a6027de51bd21cc88faeae3c04fb248bc15db9d8b57667"
+   }
+  ]
+ },
+ "mm-gutenberg-79411": {
+  "source": {
+   "id": "mm-gutenberg-79411",
+   "url": "https://www.gutenberg.org/cache/epub/79411/pg79411.txt",
+   "title": "Les chambres du plaisir",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79411"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-ccb18b9e7e55b7677f6ea7a9",
+    "excerpt_pointer": "data/candidates.jsonl#w2-ccb18b9e7e55b7677f6ea7a9/text_witness",
+    "excerpt_sha256": "4972e4f97a1f0d6601b89b3258b384d6663384d47cb33329d7da282c5296ff83"
+   },
+   {
+    "candidate_id": "w2-0c98a496e26fe89345657880",
+    "excerpt_pointer": "data/candidates.jsonl#w2-0c98a496e26fe89345657880/text_witness",
+    "excerpt_sha256": "8f44e4203ba3568a631cb016ce20a6441b22685f25a26c3f7b07832428883162"
+   }
+  ]
+ },
+ "mm-gutenberg-79423": {
+  "source": {
+   "id": "mm-gutenberg-79423",
+   "url": "https://www.gutenberg.org/cache/epub/79423/pg79423.txt",
+   "title": "Observations importantes sur la pétition des maîtres de postes à l'Assemblée nationale",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79423"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-830618ca64da51c42eeb697d",
+    "excerpt_pointer": "data/candidates.jsonl#w2-830618ca64da51c42eeb697d/text_witness",
+    "excerpt_sha256": "44193d9169775a5b24ae1d61ba317f8852631c50389c0e4e72ef2a432554dba6"
+   }
+  ]
+ },
+ "mm-gutenberg-79438": {
+  "source": {
+   "id": "mm-gutenberg-79438",
+   "url": "https://www.gutenberg.org/cache/epub/79438/pg79438.txt",
+   "title": "Les morts qui parlent",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79438"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-6cb8e5594f0e5f5545f2708e",
+    "excerpt_pointer": "data/candidates.jsonl#w2-6cb8e5594f0e5f5545f2708e/text_witness",
+    "excerpt_sha256": "09850f059ff3870ce1d787fafa5673683b254be4ecefec3d1e4d071085311536"
+   },
+   {
+    "candidate_id": "w2-6c616b6db512cb4afea0eafb",
+    "excerpt_pointer": "data/candidates.jsonl#w2-6c616b6db512cb4afea0eafb/text_witness",
+    "excerpt_sha256": "717623731cde2ee631f559fd7d8f24264410290844b66fd58370f64b6da90c24"
+   }
+  ]
+ },
+ "mm-gutenberg-79447": {
+  "source": {
+   "id": "mm-gutenberg-79447",
+   "url": "https://www.gutenberg.org/cache/epub/79447/pg79447.txt",
+   "title": "Nationalisme",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79447"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-f5f098bf1c75f87a1684a8d4",
+    "excerpt_pointer": "data/candidates.jsonl#w2-f5f098bf1c75f87a1684a8d4/text_witness",
+    "excerpt_sha256": "23e0bc29c8c1f64457ab365caaa4d29aa4d690e6aca9979a86010344cd402b08"
+   },
+   {
+    "candidate_id": "w2-9799250e33985cecb86bd625",
+    "excerpt_pointer": "data/candidates.jsonl#w2-9799250e33985cecb86bd625/text_witness",
+    "excerpt_sha256": "18c800d38cc4e436802bd6a8ccd8cb8c8131e9ae8651d871f16cd125a82cd693"
+   }
+  ]
+ },
+ "mm-gutenberg-79454": {
+  "source": {
+   "id": "mm-gutenberg-79454",
+   "url": "https://www.gutenberg.org/cache/epub/79454/pg79454.txt",
+   "title": "Un crime étrange",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79454"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-0b6f4ec20867aede1acc66d4",
+    "excerpt_pointer": "data/candidates.jsonl#w2-0b6f4ec20867aede1acc66d4/text_witness",
+    "excerpt_sha256": "1894e2d035d9f4c24b0e9811fdca379ce996344e6d7b3646731c3bc72f965452"
+   },
+   {
+    "candidate_id": "w2-4a9654505e77f2f4626d0d57",
+    "excerpt_pointer": "data/candidates.jsonl#w2-4a9654505e77f2f4626d0d57/text_witness",
+    "excerpt_sha256": "3f717f94b4592edb7f6e17252139a7c03c87905827b3ac39432fddb69938c780"
+   }
+  ]
+ },
+ "mm-gutenberg-79484": {
+  "source": {
+   "id": "mm-gutenberg-79484",
+   "url": "https://www.gutenberg.org/cache/epub/79484/pg79484.txt",
+   "title": "Le meneur de louves",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79484"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-c0809b2eb71480755aad7768",
+    "excerpt_pointer": "data/candidates.jsonl#w2-c0809b2eb71480755aad7768/text_witness",
+    "excerpt_sha256": "a7bac401cf4fd703bd764845c323bb0b038d9a1b2ebbb75b60363857e029dc21"
+   }
+  ]
+ },
+ "mm-gutenberg-79485": {
+  "source": {
+   "id": "mm-gutenberg-79485",
+   "url": "https://www.gutenberg.org/cache/epub/79485/pg79485.txt",
+   "title": "Simon le pathétique",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79485"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-c75a7b8c606b5a602ad27bfe",
+    "excerpt_pointer": "data/candidates.jsonl#w2-c75a7b8c606b5a602ad27bfe/text_witness",
+    "excerpt_sha256": "778cf9d8e2acd8aa75620eb6c7c8593cda0eb2476506cc8bb6e3978f4a6a6fcb"
+   },
+   {
+    "candidate_id": "w2-525bb59713eda432ca7b9c96",
+    "excerpt_pointer": "data/candidates.jsonl#w2-525bb59713eda432ca7b9c96/text_witness",
+    "excerpt_sha256": "bb0eb96a5e927469f482994610de090cf6ddd3b64c53804f7e11dfd11f325f8b"
+   }
+  ]
+ },
+ "mm-gutenberg-79506": {
+  "source": {
+   "id": "mm-gutenberg-79506",
+   "url": "https://www.gutenberg.org/cache/epub/79506/pg79506.txt",
+   "title": "Lucien",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79506"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-3172219fe47f84628a33d9f2",
+    "excerpt_pointer": "data/candidates.jsonl#w2-3172219fe47f84628a33d9f2/text_witness",
+    "excerpt_sha256": "8ce2b0ae363952c22fb8f44872654c54f004b98dea07ccdc833ab29004f0a512"
+   },
+   {
+    "candidate_id": "w2-7851aa4ebe88179b61304683",
+    "excerpt_pointer": "data/candidates.jsonl#w2-7851aa4ebe88179b61304683/text_witness",
+    "excerpt_sha256": "a2e7e2e9419ac14ba3d774f9734efa5527859c9d9ea2e749f33d0cfaece2ab96"
+   }
+  ]
+ },
+ "mm-gutenberg-79514": {
+  "source": {
+   "id": "mm-gutenberg-79514",
+   "url": "https://www.gutenberg.org/cache/epub/79514/pg79514.txt",
+   "title": "Sous les murs de Bagdad",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79514"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-d3a5f9ba8aa9522219624301",
+    "excerpt_pointer": "data/candidates.jsonl#w2-d3a5f9ba8aa9522219624301/text_witness",
+    "excerpt_sha256": "f4f90c8028e3effe475d68ccbc2ac05c8242d91590e3505a9d70e7195e32c09d"
+   },
+   {
+    "candidate_id": "w2-944b15964db75dd9c4db0807",
+    "excerpt_pointer": "data/candidates.jsonl#w2-944b15964db75dd9c4db0807/text_witness",
+    "excerpt_sha256": "82e51706deb38c0ac468f6703f89ca9d9ea60136bdba694e83e4228f86c4a8f2"
+   }
+  ]
+ },
+ "mm-gutenberg-79519": {
+  "source": {
+   "id": "mm-gutenberg-79519",
+   "url": "https://www.gutenberg.org/cache/epub/79519/pg79519.txt",
+   "title": "Les Russes en Extrême-Orient",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79519"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-d1c5f6bfadf86acf7522059c",
+    "excerpt_pointer": "data/candidates.jsonl#w2-d1c5f6bfadf86acf7522059c/text_witness",
+    "excerpt_sha256": "72d0b0c486533278f6800e80d9196aaf1940069fb1d4a887f0afab4346baafee"
+   },
+   {
+    "candidate_id": "w2-98453c2b52e71d62bc501a4e",
+    "excerpt_pointer": "data/candidates.jsonl#w2-98453c2b52e71d62bc501a4e/text_witness",
+    "excerpt_sha256": "bcf27ae63ae8d66035b66a67f53afc010a5e6915e8c0b5b13e297e7cdf8c1f64"
+   }
+  ]
+ },
+ "mm-gutenberg-79532": {
+  "source": {
+   "id": "mm-gutenberg-79532",
+   "url": "https://www.gutenberg.org/cache/epub/79532/pg79532.txt",
+   "title": "Les enfants de Caïn",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79532"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-009d1569ccfc4a79a516b46a",
+    "excerpt_pointer": "data/candidates.jsonl#w2-009d1569ccfc4a79a516b46a/text_witness",
+    "excerpt_sha256": "e86ae731f0757f4791e73256582afc74a1f4709e0c2be7f4ae90f667fbacc4cf"
+   },
+   {
+    "candidate_id": "w2-5613732d16748457f7197f9b",
+    "excerpt_pointer": "data/candidates.jsonl#w2-5613732d16748457f7197f9b/text_witness",
+    "excerpt_sha256": "cbe3dd1bbbc4b111eb1b6c898a5e93fc5ab741544deed83067612a244bc537bd"
+   }
+  ]
+ },
+ "mm-gutenberg-79547": {
+  "source": {
+   "id": "mm-gutenberg-79547",
+   "url": "https://www.gutenberg.org/cache/epub/79547/pg79547.txt",
+   "title": "Manuel historique de politique étrangère, tome II [de 4]",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79547"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-0849ce8fdb56f2c9dca23ee1",
+    "excerpt_pointer": "data/candidates.jsonl#w2-0849ce8fdb56f2c9dca23ee1/text_witness",
+    "excerpt_sha256": "d88930a5b16c162666342c804fabe16a4a185795692d2ad5080f2d0811ee9b22"
+   },
+   {
+    "candidate_id": "w2-efddee0dc48e292a5941d7d3",
+    "excerpt_pointer": "data/candidates.jsonl#w2-efddee0dc48e292a5941d7d3/text_witness",
+    "excerpt_sha256": "003c41d5fec851f0ae7f3ca10d22525c6eea2b7e9d709fc65111a0f3c9aaf153"
+   }
+  ]
+ },
+ "mm-gutenberg-79599": {
+  "source": {
+   "id": "mm-gutenberg-79599",
+   "url": "https://www.gutenberg.org/cache/epub/79599/pg79599.txt",
+   "title": "Sahara et Soudan, tome premier",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79599"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-b19f91503c980df8264e48c2",
+    "excerpt_pointer": "data/candidates.jsonl#w2-b19f91503c980df8264e48c2/text_witness",
+    "excerpt_sha256": "b38ec4ad0e7146e13f26c01412f353de32b4eddb5880d5d7ff06dbb1c0ce0476"
+   },
+   {
+    "candidate_id": "w2-e914bbc99eaf1a090cf61e9a",
+    "excerpt_pointer": "data/candidates.jsonl#w2-e914bbc99eaf1a090cf61e9a/text_witness",
+    "excerpt_sha256": "60ee9295f3bba0567a1f59b74f441647d7e3934f8f3a01c4331c55515cbb9293"
+   }
+  ]
+ },
+ "mm-gutenberg-79651": {
+  "source": {
+   "id": "mm-gutenberg-79651",
+   "url": "https://www.gutenberg.org/cache/epub/79651/pg79651.txt",
+   "title": "Le voyage de Nachtigal au Ouadaï",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79651"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-d4283e9448aafab1b35a4f5e",
+    "excerpt_pointer": "data/candidates.jsonl#w2-d4283e9448aafab1b35a4f5e/text_witness",
+    "excerpt_sha256": "79120c50cd9663060a5eb01a664841661d11c11094b4f76e7b06383e343e0888"
+   }
+  ]
+ },
+ "mm-gutenberg-79688": {
+  "source": {
+   "id": "mm-gutenberg-79688",
+   "url": "https://www.gutenberg.org/cache/epub/79688/pg79688.txt",
+   "title": "Les grandes enquêtes de Mega Sulvan",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79688"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-d6d0475e6bd2a445f173cacc",
+    "excerpt_pointer": "data/candidates.jsonl#w2-d6d0475e6bd2a445f173cacc/text_witness",
+    "excerpt_sha256": "61c235e64d384e97d90f6e4ec529e2b30461eec020175c8bc749cc85c43462be"
+   },
+   {
+    "candidate_id": "w2-2c1f856751c5dc15f52150de",
+    "excerpt_pointer": "data/candidates.jsonl#w2-2c1f856751c5dc15f52150de/text_witness",
+    "excerpt_sha256": "77ded75aca73ada284e6434301c3245edcbff8d76af5025cd0396d13217876d0"
+   }
+  ]
+ },
+ "mm-gutenberg-79711": {
+  "source": {
+   "id": "mm-gutenberg-79711",
+   "url": "https://www.gutenberg.org/cache/epub/79711/pg79711.txt",
+   "title": "Voyages de Monsieur le chevalier Chardin en Perse et autres lieux de l'Orient.",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79711"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-3bf06c58b9331ae327fc2ec6",
+    "excerpt_pointer": "data/candidates.jsonl#w2-3bf06c58b9331ae327fc2ec6/text_witness",
+    "excerpt_sha256": "59bc1d3d7f47633a76f4273a28153088b640d9a20af8be635e456cb7ca90ca20"
+   }
+  ]
+ },
+ "mm-gutenberg-79746": {
+  "source": {
+   "id": "mm-gutenberg-79746",
+   "url": "https://www.gutenberg.org/cache/epub/79746/pg79746.txt",
+   "title": "Les liens invisibles",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79746"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-4f98a2e9c24f0375cde187d9",
+    "excerpt_pointer": "data/candidates.jsonl#w2-4f98a2e9c24f0375cde187d9/text_witness",
+    "excerpt_sha256": "ff7f1be035a7a2049fe2160b22580ff31a34939bba157f7249894b6112a9adc4"
+   },
+   {
+    "candidate_id": "w2-557db062c6034847a6b94b93",
+    "excerpt_pointer": "data/candidates.jsonl#w2-557db062c6034847a6b94b93/text_witness",
+    "excerpt_sha256": "9404489fbf2fa6f5e8e7c93f6c1dea2a2a5b39521c7a031c11956f6d2374ffbd"
+   }
+  ]
+ },
+ "mm-gutenberg-79762": {
+  "source": {
+   "id": "mm-gutenberg-79762",
+   "url": "https://www.gutenberg.org/cache/epub/79762/pg79762.txt",
+   "title": "Le parement et triumphe des dames",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79762"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-4b984335f38ddd938016beb7",
+    "excerpt_pointer": "data/candidates.jsonl#w2-4b984335f38ddd938016beb7/text_witness",
+    "excerpt_sha256": "c65ea4f7c9d2f3d92cab095f3aa1a333c3484d42fee942e4ac5c7e50c5987b61"
+   }
+  ]
+ },
+ "mm-gutenberg-79836": {
+  "source": {
+   "id": "mm-gutenberg-79836",
+   "url": "https://www.gutenberg.org/cache/epub/79836/pg79836.txt",
+   "title": "Pendragon",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-79836"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-9ac82bfc549a66578cb8e317",
+    "excerpt_pointer": "data/candidates.jsonl#w2-9ac82bfc549a66578cb8e317/text_witness",
+    "excerpt_sha256": "5262768244733f81187fa3516fb6e723b249c19544fe9b74478cb51ba97e4bdd"
+   },
+   {
+    "candidate_id": "w2-3063a7cf054d7f3cbeb19440",
+    "excerpt_pointer": "data/candidates.jsonl#w2-3063a7cf054d7f3cbeb19440/text_witness",
+    "excerpt_sha256": "dd75a5f2c0f083b36ef8109b7a6a3f4197cade7c1075519a5066d047d03b3cf9"
+   }
+  ]
+ },
+ "mm-gutenberg-8174": {
+  "source": {
+   "id": "mm-gutenberg-8174",
+   "url": "https://www.gutenberg.org/cache/epub/8174/pg8174.txt",
+   "title": "Kéraban-Le-Têtu, Volume I",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8174"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-431c7adcacbc7552d2ead97d",
+    "excerpt_pointer": "data/candidates.jsonl#w2-431c7adcacbc7552d2ead97d/text_witness",
+    "excerpt_sha256": "5c81263a37c0f3d025f2135e0c0130d5a611781a574aa64b8f68a12c399e1c58"
+   },
+   {
+    "candidate_id": "w2-66acb5e4590fb5df25c0fa44",
+    "excerpt_pointer": "data/candidates.jsonl#w2-66acb5e4590fb5df25c0fa44/text_witness",
+    "excerpt_sha256": "75fa1e1ddd06b7a1ce172342160285bfeb99e9b607a11c855c9ac30640dc9039"
+   }
+  ]
+ },
+ "mm-gutenberg-8520": {
+  "source": {
+   "id": "mm-gutenberg-8520",
+   "url": "https://www.gutenberg.org/cache/epub/8520/pg8520.txt",
+   "title": "Voyage d'un Habitant de la Lune à Paris à la Fin du XVIIIe Siècle",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8520"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-49530715b5f8ce573d967c05",
+    "excerpt_pointer": "data/candidates.jsonl#w2-49530715b5f8ce573d967c05/text_witness",
+    "excerpt_sha256": "675bae73089a4d20f47828c430ba7158af8a5765cc38f36f337a252427cbc3bd"
+   },
+   {
+    "candidate_id": "w2-2d9e315f73eff23386cc45d0",
+    "excerpt_pointer": "data/candidates.jsonl#w2-2d9e315f73eff23386cc45d0/text_witness",
+    "excerpt_sha256": "ba0d95fa11b19058cc789eb8422e900eb3af484c903b7e29ccb39b720163fae6"
+   }
+  ]
+ },
+ "mm-gutenberg-8541": {
+  "source": {
+   "id": "mm-gutenberg-8541",
+   "url": "https://www.gutenberg.org/cache/epub/8541/pg8541.txt",
+   "title": "Les mains pleines de roses, pleines d'or et pleines de sang",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8541"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-9bf1eed953252374e9aeb301",
+    "excerpt_pointer": "data/candidates.jsonl#w2-9bf1eed953252374e9aeb301/text_witness",
+    "excerpt_sha256": "497b78800f2ce90313068a51259ccdd2f17733672753a7d2a072444c364d1d76"
+   },
+   {
+    "candidate_id": "w2-af34f85daa4367c9ee083999",
+    "excerpt_pointer": "data/candidates.jsonl#w2-af34f85daa4367c9ee083999/text_witness",
+    "excerpt_sha256": "ace8fa52d146655405687ed9e14c735a19f4f9f3ba27656afa505612ed5a9548"
+   }
+  ]
+ },
+ "mm-gutenberg-8563": {
+  "source": {
+   "id": "mm-gutenberg-8563",
+   "url": "https://www.gutenberg.org/cache/epub/8563/pg8563.txt",
+   "title": "La Terre",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8563"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-09027b7833688d82e65aae2b",
+    "excerpt_pointer": "data/candidates.jsonl#w2-09027b7833688d82e65aae2b/text_witness",
+    "excerpt_sha256": "d97f058a5b7668e086b2ac925923d199e90bf0227024d6cf5bcb847257c9c64a"
+   },
+   {
+    "candidate_id": "w2-09b29225176065128fd93770",
+    "excerpt_pointer": "data/candidates.jsonl#w2-09b29225176065128fd93770/text_witness",
+    "excerpt_sha256": "8163bb87076388aec19479b7cb34087b6059d01492a3618ce49552d7ebdf3fac"
+   }
+  ]
+ },
+ "mm-gutenberg-8712": {
+  "source": {
+   "id": "mm-gutenberg-8712",
+   "url": "https://www.gutenberg.org/cache/epub/8712/pg8712.txt",
+   "title": "La Conquête de Plassans",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8712"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-ee592676856cead4b515b891",
+    "excerpt_pointer": "data/candidates.jsonl#w2-ee592676856cead4b515b891/text_witness",
+    "excerpt_sha256": "5d5358403dd98d96e98c91011aa6edec505d3a553d235154239218dab2309fcb"
+   },
+   {
+    "candidate_id": "w2-d831ad15c3702081e5b447d5",
+    "excerpt_pointer": "data/candidates.jsonl#w2-d831ad15c3702081e5b447d5/text_witness",
+    "excerpt_sha256": "fc72ae9d42adf100d54a5df1b95e0b822fde382de0a62a8e786bc8b4f11bc6db"
+   }
+  ]
+ },
+ "mm-gutenberg-8739": {
+  "source": {
+   "id": "mm-gutenberg-8739",
+   "url": "https://www.gutenberg.org/cache/epub/8739/pg8739.txt",
+   "title": "Thermidor: d'après les sources originales et les documents authentiques",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8739"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-2ca5afbaf35200d02d6fbcfa",
+    "excerpt_pointer": "data/candidates.jsonl#w2-2ca5afbaf35200d02d6fbcfa/text_witness",
+    "excerpt_sha256": "6be30a8db770ad382a882761700dbcd3ae66b5b95548fc366f5868180812636a"
+   },
+   {
+    "candidate_id": "w2-4671889a6000a0b8aad080ac",
+    "excerpt_pointer": "data/candidates.jsonl#w2-4671889a6000a0b8aad080ac/text_witness",
+    "excerpt_sha256": "21a48c6786fa5dfa05c37d6ae0c963dfa975c2cc57dae771a3e4da466576f631"
+   }
+  ]
+ },
+ "mm-gutenberg-8822": {
+  "source": {
+   "id": "mm-gutenberg-8822",
+   "url": "https://www.gutenberg.org/cache/epub/8822/pg8822.txt",
+   "title": "Les grands orateurs de la Révolution\nMirabeau, Vergniaud, Danton, Robespierre",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8822"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-dd4af9356e1ebc8c301c516c",
+    "excerpt_pointer": "data/candidates.jsonl#w2-dd4af9356e1ebc8c301c516c/text_witness",
+    "excerpt_sha256": "b97f82240d0269b14a0bdff8938ba39ba0949844df496ec698042d5fd15429a2"
+   },
+   {
+    "candidate_id": "w2-d605f279454d81006fe69432",
+    "excerpt_pointer": "data/candidates.jsonl#w2-d605f279454d81006fe69432/text_witness",
+    "excerpt_sha256": "97aadcef405d8965ad4d536ed60b0830ed52a65c2c2bac7dd1300544043d48ea"
+   }
+  ]
+ },
+ "mm-gutenberg-8876": {
+  "source": {
+   "id": "mm-gutenberg-8876",
+   "url": "https://www.gutenberg.org/cache/epub/8876/pg8876.txt",
+   "title": "Ma captivité en Abyssinie ...sous l'empereur Théodoros",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8876"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-fb22fe0e176d4d9334fe876d",
+    "excerpt_pointer": "data/candidates.jsonl#w2-fb22fe0e176d4d9334fe876d/text_witness",
+    "excerpt_sha256": "9b03b0fb2868bfaa887c3f6efe5172660678614847e6f5e1182c2c0ec5a19b02"
+   },
+   {
+    "candidate_id": "w2-71f0a2d70d6b3b940a44ba1d",
+    "excerpt_pointer": "data/candidates.jsonl#w2-71f0a2d70d6b3b940a44ba1d/text_witness",
+    "excerpt_sha256": "28e45a4b06ba02c920039e3b51cc4d07f208d16d5a1de1fee8e75236f4c7ded7"
+   }
+  ]
+ },
+ "mm-gutenberg-8907": {
+  "source": {
+   "id": "mm-gutenberg-8907",
+   "url": "https://www.gutenberg.org/cache/epub/8907/pg8907.txt",
+   "title": "Pot-Bouille",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8907"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-5b4ef56df64339589794d756",
+    "excerpt_pointer": "data/candidates.jsonl#w2-5b4ef56df64339589794d756/text_witness",
+    "excerpt_sha256": "65f0cbfa156b5c3c5420aa24dcbab5ad16906d79cff9cff3809e4bcb270eee02"
+   },
+   {
+    "candidate_id": "w2-33a01866df02bdebd4aadd8d",
+    "excerpt_pointer": "data/candidates.jsonl#w2-33a01866df02bdebd4aadd8d/text_witness",
+    "excerpt_sha256": "75317f781ff4c8b294ad09516f66e1ffa52e0a887dd6de1f4bdcec1958ed0be9"
+   }
+  ]
+ },
+ "mm-gutenberg-8946": {
+  "source": {
+   "id": "mm-gutenberg-8946",
+   "url": "https://www.gutenberg.org/cache/epub/8946/pg8946.txt",
+   "title": "Le Côté de Guermantes - Première partie",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-8946"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-fcd38615573c90666870ea37",
+    "excerpt_pointer": "data/candidates.jsonl#w2-fcd38615573c90666870ea37/text_witness",
+    "excerpt_sha256": "bf78f21f6315580bc287c3088e8b38c587b9a18a32f845d98a30d4a7ebcd132a"
+   },
+   {
+    "candidate_id": "w2-1f2fe73c8216e3d66231a806",
+    "excerpt_pointer": "data/candidates.jsonl#w2-1f2fe73c8216e3d66231a806/text_witness",
+    "excerpt_sha256": "f78df92826bc2416137171f6cfb9e1f8754aa5b6c2c243a2f12a0d222ef39729"
+   }
+  ]
+ },
+ "mm-gutenberg-9261": {
+  "source": {
+   "id": "mm-gutenberg-9261",
+   "url": "https://www.gutenberg.org/cache/epub/9261/pg9261.txt",
+   "title": "Les grandes dames",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-9261"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-9b55b230eb3b5283ab841451",
+    "excerpt_pointer": "data/candidates.jsonl#w2-9b55b230eb3b5283ab841451/text_witness",
+    "excerpt_sha256": "a42bdb2c9bdaac10951b451b299840ee3d3c093ada22415034036663d5ae79d8"
+   },
+   {
+    "candidate_id": "w2-9a482a74fcfe405a9bc519a9",
+    "excerpt_pointer": "data/candidates.jsonl#w2-9a482a74fcfe405a9bc519a9/text_witness",
+    "excerpt_sha256": "20b73678bccbff1cf3c83ec0fe042a99c24efb2dd5ab819fa427ee27bdd57efa"
+   }
+  ]
+ },
+ "mm-gutenberg-9645": {
+  "source": {
+   "id": "mm-gutenberg-9645",
+   "url": "https://www.gutenberg.org/cache/epub/9645/pg9645.txt",
+   "title": "Quatrevingt-Treize",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-9645"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-1cbacb12001d70d2d0541f0d",
+    "excerpt_pointer": "data/candidates.jsonl#w2-1cbacb12001d70d2d0541f0d/text_witness",
+    "excerpt_sha256": "5b1b5bb710545df6e82f55304d7d849f7feef1be88cc67c0f4c7a3b174af3481"
+   },
+   {
+    "candidate_id": "w2-7f9866931103b42fd9223a34",
+    "excerpt_pointer": "data/candidates.jsonl#w2-7f9866931103b42fd9223a34/text_witness",
+    "excerpt_sha256": "048aaf24dfa439d871ad52bb47c37bfc4bc6afc9fb65bc5ae6e5ec948fdccd4b"
+   }
+  ]
+ },
+ "mm-gutenberg-9655": {
+  "source": {
+   "id": "mm-gutenberg-9655",
+   "url": "https://www.gutenberg.org/cache/epub/9655/pg9655.txt",
+   "title": "Stello",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-9655"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-12568146512fe9c8c65fc0d9",
+    "excerpt_pointer": "data/candidates.jsonl#w2-12568146512fe9c8c65fc0d9/text_witness",
+    "excerpt_sha256": "4d780cfacda25ec2d4e8aaa81a04f0a346dd5c5a8fa01cacb2a70eea8efcbdf2"
+   },
+   {
+    "candidate_id": "w2-da06e78bf79b5d6814a23122",
+    "excerpt_pointer": "data/candidates.jsonl#w2-da06e78bf79b5d6814a23122/text_witness",
+    "excerpt_sha256": "280ed72d637387090315403a82c8715ab628e27cb982522a5506019ef08582bd"
+   }
+  ]
+ },
+ "mm-gutenberg-9818": {
+  "source": {
+   "id": "mm-gutenberg-9818",
+   "url": "https://www.gutenberg.org/cache/epub/9818/pg9818.txt",
+   "title": "Les grandes journées de la Constituante",
+   "nature": "primary",
+   "access": "opened",
+   "checked_at": "2026-11-08T09:00:00+00:00",
+   "revision": null,
+   "rights": "Auteur mort en None : œuvre encore protégée. Extrait court attribué ; revue de droits requise.",
+   "quote_budget_words": 25,
+   "retrieval_ref": "minimax-2026-11-08/gutenberg-9818"
+  },
+  "receipts": [
+   {
+    "candidate_id": "w2-c2ddaf5925fd9709bef107d4",
+    "excerpt_pointer": "data/candidates.jsonl#w2-c2ddaf5925fd9709bef107d4/text_witness",
+    "excerpt_sha256": "b652818298da2d938dc1671759fd8739470921141d2f8fde897b326928a99ddf"
+   },
+   {
+    "candidate_id": "w2-e06d22804e3fa518a97dabd7",
+    "excerpt_pointer": "data/candidates.jsonl#w2-e06d22804e3fa518a97dabd7/text_witness",
+    "excerpt_sha256": "e9dcf4b1471ae0280c14be0a366fc7a9926ac9724d62992be0df361f188116e4"
+   }
+  ]
+ }
+}
