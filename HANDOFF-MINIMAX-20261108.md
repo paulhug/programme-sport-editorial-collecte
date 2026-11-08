@@ -103,6 +103,76 @@ Les 1 239 candidats déposés ont donc passé : le dédoublonnage global, le bud
 cités dans le corpus hérité ont été écartés), les règles de `validate_proposal` et le
 budget par œuvre protégée (15 extraits, 400 mots).
 
+
+## 3 bis. Audit transversal des doublons
+
+`tools/audit_doublons_minimax.py` croise **six corpus** et l'index officiel :
+
+| Corpus | Volume indexé |
+|---|---|
+| Catalogue consolidé (Claude, Work 2, Grok classique, Grok Bot 2) | 8 443 |
+| `data/candidates.jsonl` de `grokbot` (lots 9012-9169, post-consolidation) | 5 943 |
+| `data/candidates.jsonl` de `grok` | 3 230 |
+| `data/candidates.jsonl` de `main` (Work 2) | 2 642 |
+| `data/candidates.jsonl` de `mistral-audit` | 2 642 |
+| Mes six lots | 11 403 |
+| **Total des fiches croisées** | **34 303** |
+
+**Nombre réel de citations distinctes : 15 229** (textes normalisés, union des six
+corpus). 6 149 textes apparaissent dans plus d'un corpus : ce sont les recouvrements
+entre collecteurs, comptés une seule fois. L'index officiel de l'application (3 374
+empreintes, sans texte) n'est pas inclus dans cette union : il n'apparaît qu'à travers
+les 3 378 rapprochements signalés.
+
+**14 199 rapprochements** relevés :
+
+| Relation | Nombre | Certitude |
+|---|---|---|
+| Doublon exact (texte identique après normalisation) | 10 764 | certain |
+| Doublon de l'index officiel de l'application | 3 378 | certain |
+| Variante de transcription (recouvrement lexical élevé) | 16 | à valider |
+| Extrait raccourci (fragment contiguous d'une citation plus longue) | 9 | certain |
+| Même réplique, attribution différente | 8 | certain |
+| Traduction équivalente (même réplique dans deux langues) | 24 | à valider |
+
+Le registre complet est déposé en sept parties TSV
+(`reports/registre-doublons-audit.part-01..07.tsv`) : une ligne par rapprochement avec
+les identifiants, les corpus, les œuvres, les auteurs, les sources et le motif. Les
+**57 cas qui demandent un arbitrage humain** (variantes, traductions, attributions
+divergentes, extraits raccourcis) sont détaillés dans
+`reports/registre-doublons-curation.jsonl`.
+
+**Aucune fiche n'a été supprimée.** Les originaux sont préservés ; le registre porte
+pour chaque cas une `action_proposee` : « conserver les deux, proposition de fusion
+documentaire à valider » pour les rapprochements certains, « aucune action automatique ;
+rapprochement à arbitrer » pour les autres. Le dépôt d'origine est inchangé : aucune
+écriture sur `main`, sur les branches des collecteurs, ni sur les fichiers consolidés.
+
+Contrôle de cohérence : les 2 doublons exacts et les 5 variantes que le dépôt avait
+déjà identifiés dans `consolidation/audits/doublons-variantes.jsonl` (Dac, nana-korobi,
+Python, Jérôme, Pt-Boh) sont retrouvés par l'outil, avec les mêmes paires.
+
+### Les 266 fiches provisoires « GrokBot V17 »
+
+**Elles ne sont pas identifiables dans les données accessibles et ne sont donc pas
+comptées comme nouveautés.** Recherche menée le 8 novembre 2026 :
+
+- les six branches du dépôt ont été parcourues (4 112 à 6 714 fichiers chacune) :
+  aucun fichier, rapport, registre ou lot nommé « V17 » ;
+- le catalogue consolidé (8 443 fiches) ne comporte aucun statut « provisoire » :
+  8 425 `pending_audit`, 16 `contested`, 2 `duplicate_candidate` ;
+- `reports/grokbot2/status-registry.json` (2 920 entrées) et
+  `reports/grokbot2/stats*.json` ne mentionnent ni « V17 » ni un groupe de 266 ;
+- `reports/cumulative.json` de la consolidation : pas de « V17 », pas de total 266 ;
+- le Drive Matrix (8 dossiers de session) est vide ; le dépôt `programme-sport` ne
+  contient aucun dépôt éditorial concurrent ;
+- les deux issues ouvertes du dépôt ne portent pas sur ce lot.
+
+Tant que leurs données complètes ne sont pas accessibles, ces 266 fiches restent
+**hors du décompte** : mon total de 5 460 ne les inclut pas, et le rapprochement
+transversal ne peut pas les couvrir. Elles devront être réintégrées au registre dès que
+la source sera identifiée.
+
 ## 4. Fichiers déposés et fusion
 
 Le connecteur GitHub refuse un envoi de plus de ~500 Ko, et `data/candidates.jsonl`
