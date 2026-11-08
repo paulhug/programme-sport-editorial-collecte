@@ -3,28 +3,37 @@
 Branche : `minimax/editorial-citations-5000-20261108`
 Base : `grokbot/editorial-citations-2027` au SHA `c80b9b490a22a7f2478c9f80567e5c121739d518`
 (lot 9169, dernier commit de Grok Bot 2 daté du 7 novembre 2026)
-Lots : **9201** (1 239 candidats, 688 sources) et **9202** (65 répliques d'écran et de séries, 36 sources)
+Lots : **9201** (1 239), **9202** (65), **9203** (1 940), **9204** (88) — **3 332 citations**, 1 807 sources
 
 ---
 
 ## 1. Ce qui est déposé
 
-**1 239 citations nouvelles** sourcées, déposées au format du dépôt éditorial
-(`tools/collect.py ingest`), avec reçus de preuve, lot et rapports.
+**3 332 citations nouvelles** sourcées, déposées au format du dépôt éditorial
+(`tools/collect.py ingest`), avec reçus de preuve, lots et rapports.
 
 | | Valeur |
 |---|---|
-| Candidats | 1 239 (tous `opened_text_match`) |
-| Sources | 688 (URL distinctes, 1 226 mots cités au total) |
-| Rejets | 0 |
-| Voisins (similarité ≥ 0,65) | 0 |
-| Langues des témoins | français 1 239 |
-| Langues originales | français 1 173, inconnue 66 (éditions françaises d'œuvres étrangères) |
-| Supports | livre 1 092, pièce de théâtre 147 |
-| Moyenne | 11,1 mots par extrait |
-| Droits | 1 179 domaine public, 60 extraits protégés (auteurs morts après 1955) |
+| Candidats | **3 332** (tous `opened_text_match`) |
+| Sources | 1 807 (URL distinctes) |
+| Œuvres | 1 807 |
+| Rejets à l'ingestion | 11 (10 doublons de la réserve, 1 doublon de l'index officiel) |
+| Voisins (similarité ≥ 0,65) | 7 écartés avant dépôt |
+| Langues des témoins | français 3 332 |
+| Supports | livre 3 022, pièce de théâtre 157, série 151, film 2 |
+| Catégories | littérature 2 960, séries 151, philosophie 73, histoire 48, politique 35, noir 25, militaire 16, humour 14 |
+| Moyenne | 11,0 mots par extrait |
+| Droits | 1 179 domaine public, 2 153 extraits protégés (revue de droits requise) |
+| Personnages attribués | 144 |
 
-Corpus d'origine : **981 œuvres du domaine public** lues en texte intégral sur
+| Lot | Contenu | Candidats | Sources |
+|---|---|---|---|
+| 9201 | Littérature et théâtre français du domaine public | 1 239 | 688 |
+| 9202 | Écran et séries (Wikiquote,pages ouvertes) | 65 | 36 |
+| 9203 | 1 412 ouvrages supplémentaires du domaine public | 1 940 | 1 036 |
+| 9204 | Écran et séries — incrément | 88 | 47 |
+
+Corpus d'origine : **2 393 œuvres du domaine public** lues en texte intégral sur
 Project Gutenberg (auteurs des XVe au XIXe siècles, français, plus quelques
 traductions en français d'œuvres étrangères). Chaque candidat a été **découpé dans le
 fichier source**, jamais dans un extrait de moteur : la preuve est le fichier ouvert,
@@ -51,8 +60,8 @@ par page.
 
 ## 2. Contrôles exécutés
 
-- `python3 tools/collect.py verify` sur le lot isolé : **1 239 vérifiés hors ligne**.
-- `python3 tools/collect.py report --lot 9201` : rapport produit (compteurs, voisins).
+- `python3 tools/collect.py verify` sur chaque lot isolé : **1 239 + 65 + 1 940 + 88 vérifiés hors ligne**.
+- `python3 tools/collect.py report --lot 920N` : rapport produit pour chaque lot.
 - `python3 -m unittest discover -s tests` : **14 tests, OK**.
 - `verify` et `report` rejoués séparément sur le lot 9202 : **65 vérifiés hors ligne**,
   36 sources, 0 doublon rejeté par l'ingestion.
@@ -82,8 +91,8 @@ Deux limites honnêtes :
 | `consolidation/export/citations.jsonl` (catalogue consolidé) | 8 443 fiches |
 | `data/candidates.jsonl` de `main`, `grok`, `grokbot`, `mistral-audit` | 5 943 + 3 230 + 5 943 + 2 642 |
 
-**12 074 textes distincts** indexés. Sur mes 17 952 citations extraites :
-**11 doublons exacts** et **7 voisins à revoir** écartés avant constitution du lot.
+**12 074 textes distincts** indexés. Sur mes 21 284 citations extraites :
+**12 doublons exacts** et **7 voisins à revoir** écartés avant constitution des lots.
 Le rapport est dans `reports/dedup-global-minimax.json`.
 
 Les 1 239 candidats déposés ont donc passé : le dédoublonnage global, le budget de
@@ -99,11 +108,13 @@ modifier un seul fichier hérité.
 
 | Fichier | Contenu |
 |---|---|
-| `data/candidates-minimax.part-01..09.jsonl` | les 1 239 candidats au schéma du dépôt |
-| `sources/manifest-minimax.part-01.json` | les 688 sources (URL, nature, budget, droits) |
-| `cache/minimax-lot-9201.part-01..02.json` | les 688 reçus de preuve, regroupés |
-| `batches/lot-9201.json` | identifiants acceptés du lot |
-| `reports/lot-9201.json` / `.tsv` | compteurs et relecture en français |
+| `data/candidates-minimax.part-01..09.jsonl` | les 1 239 candidats du lot 9201 |
+| `data/candidates-minimax-9203.part-01..08.jsonl` | les 1 940 candidats du lot 9203 |
+| `data/candidates-minimax-9202.part-01.jsonl` / `-9204.part-01.jsonl` | les 65 + 88 répliques d'écran |
+| `sources/manifest-minimax.part-01.json` + `-9203` / `-9204` | les 1 807 sources (URL, nature, budget, droits) |
+| `cache/minimax-lot-9201.part-01..02.json`, `-9203.part-01..04`, `-9204.part-01` | les reçus de preuve, regroupés |
+| `batches/lot-9201.json`, `lot-9202.json`, `lot-9203.json`, `lot-9204.json` | identifiants acceptés par lot |
+| `reports/lot-920N.json` / `.tsv` | compteurs et relecture en français, lot par lot |
 | `data/candidates-minimax-9202.part-01.jsonl` | les 65 répliques d'écran et de séries |
 | `sources/manifest-minimax-9202.part-01.json` | les 36 pages Wikiquote (révision figée) |
 | `cache/minimax-lot-9202.part-01.json` | reçus de preuve du lot 9202 |
@@ -120,10 +131,13 @@ modifier un seul fichier hérité.
 Pour intégrer le lot dans la réserve (clone local complet) :
 
 ```sh
-python3 tools/split_cache.py cache/minimax-lot-9201.part-01.json cache/minimax-lot-9201.part-02.json
+python3 tools/split_cache.py cache/minimax-lot-9201.part-01.json cache/minimax-lot-9201.part-02.json \
+    cache/minimax-lot-9203.part-01.json cache/minimax-lot-9203.part-02.json \
+    cache/minimax-lot-9203.part-03.json cache/minimax-lot-9203.part-04.json \
+    cache/minimax-lot-9202.part-01.json cache/minimax-lot-9204.part-01.json
 python3 tools/merge_minimax_lot.py
 python3 tools/collect.py verify
-python3 tools/collect.py report --lot 9201
+python3 tools/collect.py report --lot 9203
 ```
 
 ## 5. La campagne « pop culture » du second GrokBot : introuvable
