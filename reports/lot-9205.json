@@ -1,0 +1,139 @@
+{
+  "lot": "9205",
+  "scope": "batch",
+  "total_candidates": 1717,
+  "total_rejected_duplicates": 21,
+  "status": "CANDIDATS_NON_INTEGRES",
+  "candidates": 1717,
+  "sources_with_candidates": 916,
+  "source_manifest_entries": 916,
+  "media": {
+    "BOOK": 1707,
+    "PLAY": 10
+  },
+  "lots": {
+    "9205": 1717
+  },
+  "distinct_source_urls_with_candidates": 916,
+  "opened_text_proofs": 1717,
+  "opened_primary_text_proofs": 1717,
+  "opened_secondary_text_proofs": 0,
+  "verification_levels": {
+    "opened_text_match": 1717
+  },
+  "rejected_duplicates": 21,
+  "rejection_reasons": {
+    "reserve_duplicate": 21
+  },
+  "categories": {
+    "LITERATURE": 1610,
+    "HUMOR": 7,
+    "PHILOSOPHY": 28,
+    "DOUBLE_MEANING": 5,
+    "MELANCHOLY": 7,
+    "HISTORY": 27,
+    "POLITICS": 10,
+    "NOIR": 16,
+    "MILITARY": 11,
+    "SCIENCE": 4,
+    "ABSURD": 2
+  },
+  "tones": {
+    "PHILOSOPHICAL": 737,
+    "CULTURAL": 924,
+    "TENDER": 36,
+    "DOUBLE_MEANING": 6,
+    "MELANCHOLIC": 15,
+    "DARK": 17,
+    "MOTIVATING": 13,
+    "WARRIOR": 10,
+    "CONTEMPLATIVE": 2,
+    "ABSURD": 2,
+    "STRANGE": 1,
+    "IRONIC": 1
+  },
+  "witness_languages": {
+    "fr": 1717
+  },
+  "original_languages": {
+    "fr": 1673,
+    "und": 44
+  },
+  "unavailable_originals": [
+    "w2-92cc44261f1287d30d76d5f9",
+    "w2-bd0844881e62145aca4db888",
+    "w2-4f57179c3b0bc2cfaaa5e7a2",
+    "w2-a6314b663d829239c5af965a",
+    "w2-1842783784d753dd0a8be61f",
+    "w2-78c7eef2595b31077d8b9a14",
+    "w2-631d2db7bc0d97b05b647fbb",
+    "w2-4f98a2e9c24f0375cde187d9",
+    "w2-cdba9a3f351957227c1846f9",
+    "w2-8fd4b9f1e24f7c462fe65ae9",
+    "w2-0aa74a270bea697727847cd8",
+    "w2-2f077a4b3d6686a60c274848",
+    "w2-ba54bd22dcff0b290ba0aac0",
+    "w2-e8b105dd9847430798ce6b44",
+    "w2-557db062c6034847a6b94b93",
+    "w2-495be33c25ef519fa04c00a6",
+    "w2-71ffb022534f7bbfef555a1b",
+    "w2-5fd70d24a9cdbaf566bbcb9e",
+    "w2-b4da33d4291ccc2e0aff1f87",
+    "w2-422790221593e501c1611794",
+    "w2-e80a71cdb77fb249bb3df007",
+    "w2-1c84d46d898900a8266cd16b",
+    "w2-eeca9b95fbdc16941d7557f4",
+    "w2-8278617be0e32a0f3b0462dd",
+    "w2-4948ce44dcff7200fb5fb88e",
+    "w2-a7a89b53a7b138377abde9e5",
+    "w2-eb78bd4baa67f699a7ec1cc3",
+    "w2-ca8616f5fd80f0b56f6c50b8",
+    "w2-c29fb7945829fd3b3e7942ec",
+    "w2-06f338f92e562753de943bf5",
+    "w2-dd3ec75d3f071e861d479395",
+    "w2-52c88e9fdca171492a7932c9",
+    "w2-8d4140e4414b1cb74efb05fe",
+    "w2-1aaf70952db3e10cde539105",
+    "w2-e14966fcf2d28da08fdcf154",
+    "w2-4c76aaa11c7fe4897f3be7de",
+    "w2-30dacfe7560e9141c85c2c2e",
+    "w2-1b99fedbece69b296e72218c",
+    "w2-8bbb257172ae1285f44dc642",
+    "w2-1ec3103d0b2a823191035fed",
+    "w2-8f2f8407905edc49fe2f3f6e",
+    "w2-fc9611722cbf12038e07faaf",
+    "w2-22ab167221228ead833d1a76",
+    "w2-51ed92eac0dc89cb84b1ed4a"
+  ],
+  "near_neighbours": [
+    {
+      "left": "w2-646cd0c85627462dc1126222",
+      "right": "w2-d527e07f94c779e203dd790e",
+      "similarity": 0.789,
+      "decision": "editorial_review_only"
+    },
+    {
+      "left": "w2-c39c9cde430d3000f35928e3",
+      "right": "w2-d43bb1d6094f3ecad6069feb",
+      "similarity": 0.955,
+      "decision": "editorial_review_only"
+    }
+  ],
+  "deferred": [],
+  "official_snapshot": {
+    "repository": "paulhug/programme-sport",
+    "branch": "claude/v2-specialized-systems",
+    "commit": "bf21d4a4af682295f9757fc7c4ed0f898c8110db",
+    "files": 43,
+    "count": 3374,
+    "read_only": true
+  },
+  "limits": [
+    "No audio or video watched",
+    "No scan-level comparison",
+    "No legal publication clearance",
+    "Source-page hashes unavailable; stored hashes cover excerpt only",
+    "Exact/subtext dedup only; semantic and translation equivalents need Claude review",
+    "Snapshot dated; Claude may have added candidates since it was read"
+  ]
+}
