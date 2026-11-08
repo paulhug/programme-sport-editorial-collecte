@@ -3,7 +3,7 @@
 Branche : `minimax/editorial-citations-5000-20261108`
 Base : `grokbot/editorial-citations-2027` au SHA `c80b9b490a22a7f2478c9f80567e5c121739d518`
 (lot 9169, dernier commit de Grok Bot 2 daté du 7 novembre 2026)
-Lot : **9201** — 1 239 candidats, 688 sources
+Lots : **9201** (1 239 candidats, 688 sources) et **9202** (65 répliques d'écran et de séries, 36 sources)
 
 ---
 
@@ -30,11 +30,32 @@ traductions en français d'œuvres étrangères). Chaque candidat a été **déc
 fichier source**, jamais dans un extrait de moteur : la preuve est le fichier ouvert,
 son empreinte SHA-256 et l'offset du caractère dans le texte.
 
+## 1 bis. Lot 9202 — écran, séries, films
+
+**65 répliques** relevées sur **36 pages Wikiquote** ouvertes une à une (révision figée
+`?oldid=` quand elle est connue), couvrant *The Wire*, *Fargo*, *True Detective*,
+*House of the Dragon*, *The Sopranos*, *Rick and Morty*, *BoJack Horseman*,
+*Malcolm in the Middle*, *Black Mirror*, *Sherlock*, *Daredevil*, *Ozark*, *Mr. Robot*,
+*The White Lotus*, *The Bear*, *Breaking Bad*, *Fleabag*, *South Park*, *Game of Thrones*,
+*Harry Potter* et leurs équivalents français (*Kaamelott*, *Les Deschiens*, *Les Tontons
+flingueurs*, *Le Parrain*, *Casablanca*, *Pulp Fiction*, *La Classe américaine*…).
+
+Chaque réplique est **retrouvée mot pour mot dans le texte de la révision citée**, le
+personnage est celui que la page attribue, et le contexte (épisode, chapitre) est
+reporté dans `context_fr`. Les réserves sont explicites : œuvre audiovisuelle non
+visionnée, épisode ou timecode non contrôlé, témoin secondaire.
+
+Ce lot complète le déficit du dépôt sur les répliques de fiction : Grok Bot 2 en avait
+17 sur 5 943 fiches. La limite reste le budget de 25 mots par URL, donc 1 à 2 répliques
+par page.
+
 ## 2. Contrôles exécutés
 
 - `python3 tools/collect.py verify` sur le lot isolé : **1 239 vérifiés hors ligne**.
 - `python3 tools/collect.py report --lot 9201` : rapport produit (compteurs, voisins).
 - `python3 -m unittest discover -s tests` : **14 tests, OK**.
+- `verify` et `report` rejoués séparément sur le lot 9202 : **65 vérifiés hors ligne**,
+  36 sources, 0 doublon rejeté par l'ingestion.
 - `python3 tools/collect.py ingest` : exécuté avec l'outil de référence du dépôt, sur
   un bac contenant le corpus hérité (5 943 candidats de Grok Bot 2) et l'index officiel.
   Le lot a été accepté sans rejet.
@@ -83,6 +104,13 @@ modifier un seul fichier hérité.
 | `cache/minimax-lot-9201.part-01..02.json` | les 688 reçus de preuve, regroupés |
 | `batches/lot-9201.json` | identifiants acceptés du lot |
 | `reports/lot-9201.json` / `.tsv` | compteurs et relecture en français |
+| `data/candidates-minimax-9202.part-01.jsonl` | les 65 répliques d'écran et de séries |
+| `sources/manifest-minimax-9202.part-01.json` | les 36 pages Wikiquote (révision figée) |
+| `cache/minimax-lot-9202.part-01.json` | reçus de preuve du lot 9202 |
+| `batches/lot-9202.json` | identifiants acceptés du lot 9202 |
+| `reports/lot-9202.json` / `.tsv` | compteurs et relecture du lot 9202 |
+| `tools/build_lot_screen_minimax.py` | construction du lot 9202 depuis les pages ouvertes |
+| `tools/wikiquote_minimax.py` | client Wikiquote (révisions figées, reprise sur 429) |
 | `reports/dedup-global-minimax.json` | preuves de dédoublonnage global |
 | `tools/build_lot_minimax.py` | construction du lot depuis les sources ouvertes |
 | `tools/global_dedup.py` | index anti-doublons global |

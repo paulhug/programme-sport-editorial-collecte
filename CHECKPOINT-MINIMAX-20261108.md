@@ -33,5 +33,12 @@ est **introuvable** : branche absente, aucun commit correspondant, aucune mentio
 le rapport de couverture des collecteurs, Drive vide. Détail dans
 `HANDOFF-MINIMAX-20261108.md`.
 
-Prochain lot : **9202**. Voie la plus productive : une page Wikisource par chapitre
+Lot **9202** déposé : 65 répliques d'écran et de séries relevées sur 36 pages Wikiquote
+ouvertes (The Wire, Fargo, True Detective, House of the Dragon, The Sopranos, Rick and
+Morty, BoJack Horseman, South Park, Kaamelott, Le Parrain…), chacune retrouvée mot pour
+mot dans la révision citée. `verify` et `report --lot 9202` : 65 vérifiés, 0 doublon.
+Ces pages sont des sources secondaires : l'œuvre n'a pas été visionnée, réserve inscrite
+sur chaque fiche.
+
+Prochain lot : **9203**. Voie la plus productive : une page Wikisource par chapitre
 (budget de 25 mots par URL), puis les répliques de séries et de films.
