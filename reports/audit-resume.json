@@ -1,0 +1,36 @@
+{
+ "fiches_indexees": 34303,
+ "corpus": {
+  "consolidation": 8443,
+  "grok": 3230,
+  "grokbot": 5943,
+  "minimax": 11403,
+  "mistral-audit": 2642,
+  "work2": 2642
+ },
+ "rapprochements": 14199,
+ "par_relation": {
+  "attribution_differente": 8,
+  "doublon_exact": 10764,
+  "doublon_index_officiel": 3378,
+  "variante_transcription": 16,
+  "extrait_raccourci": 9,
+  "traduction_equivalente": 24
+ },
+ "par_certitude": {
+  "certain": 14159,
+  "a_valider": 40
+ },
+ "par_couple_de_corpus": {
+  "consolidation↔grokbot": 4628,
+  "consolidation↔official-index": 3378,
+  "grok↔grokbot": 3025,
+  "grokbot↔minimax": 2922,
+  "consolidation↔grok": 211,
+  "consolidation↔consolidation": 23,
+  "minimax↔minimax": 7,
+  "consolidation↔minimax": 4,
+  "grok↔minimax": 1
+ },
+ "principe": "Aucune suppression automatique : les originaux sont préservés et le registre propose des rapprochements à valider."
+}
