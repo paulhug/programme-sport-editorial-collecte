@@ -4,6 +4,9 @@ on:
   push:
     branches:
       - work/editorial-qualification-run-20261110
+  pull_request:
+    branches:
+      - integration/editorial-qualification-20261108
 
 permissions:
   contents: read
@@ -39,9 +42,9 @@ jobs:
           echo '## MiniMax exhaustive qualification (review only; NOT an APK import)' >> "$GITHUB_STEP_SUMMARY"
           if [ -f "$RUNNER_TEMP/editorial-intake/summary.json" ]; then
             echo '### Full structural result' >> "$GITHUB_STEP_SUMMARY"
-            echo '\`\`\`json' >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
             cat "$RUNNER_TEMP/editorial-intake/summary.json" >> "$GITHUB_STEP_SUMMARY"
-            echo '\`\`\`' >> "$GITHUB_STEP_SUMMARY"
+            echo '~~~' >> "$GITHUB_STEP_SUMMARY"
           else
             echo 'No qualification summary was produced; investigate the workflow logs.' >> "$GITHUB_STEP_SUMMARY"
           fi
